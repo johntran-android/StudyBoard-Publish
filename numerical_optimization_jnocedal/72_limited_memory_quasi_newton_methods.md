@@ -549,9 +549,9 @@
 >
 > G^k = Qᵀ Λ Q
 >
-> Ta có zkT Qᵀ Λ Q zk = (Qᵀzk)ᵀ Λ Qzk. Đặt y = Qᵀzk. Ta có yTΛy
+> Ta có zkT Qᵀ Λ Q zk = (Qᵀzk)ᵀ Λ Qzk. Đặt y = Qᵀzk. Ta có yᵀΛy
 >
-> = yT[λ1y1, ..λnyn] = λ1y1² + λ2y2² + ...= Σλi yi²
+> = yᵀ[λ1y1, ..λnyn] = λ1y1² + λ2y2² + ...= Σλi yi²
 >
 > Ta có bất đẳng thức sau:
 >
@@ -561,9 +561,9 @@
 >
 > ⇔ λmin Σi yi² ≤ Σλi yi² ≤ λmax Σi yi²
 >
-> ⇔ λmin yTy ≤ Σλi yi² ≤ λmax Σi yTy
+> ⇔ λmin yᵀy ≤ Σλi yi² ≤ λmax Σi yᵀy
 >
-> ⇔ λmin ≤ Σλi yi² / yTy ≤ λmax
+> ⇔ λmin ≤ Σλi yi² / yᵀy ≤ λmax
 >
 > ⇔ λmin ≤ zkT QᵀΛQ zk / zkQᵀQᵀzk ≤ λmax
 >
