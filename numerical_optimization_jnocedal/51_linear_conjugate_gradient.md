@@ -1,6 +1,6 @@
 # 5.1 Linear Conjugate Gradient
 
-📊 **Progress:** `23` Notes | `70` Screenshots | `22` AI Reviews
+📊 **Progress:** `23` Notes | `70` Screenshots | `23` AI Reviews
 
 ---
 <a id="node-ezxbb8s"></a>
@@ -4641,273 +4641,52 @@
 
 <p align="center"><kbd><img src="assets/u7ytp5lazdp.png" width="80%"></kbd></p>
 
-<p align="center"><kbd><img src="assets/ql7v6t47b4j.png" width="80%"></kbd></p>
+<p align="center"><kbd><img src="assets/5jdstzuqnrq.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > Đại khái là theorem này nói rằng: Nếu như A có các eigenvalues λ1 ≤ λ2 ≤ ....≤ λn, ta sẽ có:
+>
+>
 >
 > (||xk+1 - x\*||\_A)² ≤ \[(λn-k - λ1)/(λn-k + λ1)\]² (||x0 - x\*||\_A)²
 >
 >
 >
-> Gs sẽ không chứng minh theorem này, nhưng gs cho rằng có thể mô tả làm sao ta có kết quả này từ kết quả 5.33:
+> Ví dụ cụ thể dễ hiểu: ví như n = 10 thì:
 >
 >
 >
-> (||xk+1 - x\*||\_A)² ≤ {min_Pk \[max_1≤i≤n \[1 + λi Pk(λi)\]²\]} × (||x0 - x\*||\_A)².
+> (||x6 - x\*||\_A)² ≤ \[(λ5 - λ1)/(λ5 + λ1)\]² (||x0 - x\*||\_A)² (k=5)
 >
 >
 >
-> Mình viết lại cho gọn bằng cách gọi e_k là sai số tại step k = (||xk+1 - x\*||\_A)²:
+> (||x4 - x\*||\_A)² ≤ \[(λ7 - λ1)/(λ7 + λ1)\]² (||x0 - x\*||\_A)² (k=3)
 >
 >
 >
-> e_k ≤ {min_Pk \[max_1≤i≤n \[1 + λi Pk(λi)\]²\]} × e_0
+> Và chỉ cần như vậy là thấy nếu có 10 trị riêng xếp từ nhỏ đến lớn λ1, λ2 ,,,λ10 với đặc điểm (λ1-λ7 nhỏ co thành cụm quanh mốc 1) sau đó là λ8, 9, 10 lớn. Thì áp dụng theorem trên:
 >
 >
 >
-> Có dạng: e_k = \[scalar\] × e_0
+> (||x4 - x\*||\_A)² ≤ \[(λ7 - λ1)/(λ7 + λ1)\]² (||x0 - x\*||\_A)² (k=3)
 >
 >
 >
-> Thì đại ý gs nói là, nếu ta chọn một hàm đa thức bậc k, Pk sao cho \[1 + λi Pk(λi)\] (đặt là Qk+1(λ)) bằng giá trị 0 tại k λi lớn nhất, tức Qk+1(λn) = Qk+1(λn-1) = ... = Qk+1(λn-k+1) = 0, cũng như tại điểm nào đó nằm giữa λ1 và λn-l, thì khi đó dựa vào theorem 5.5 ta có thể chứng minh rằng giá trị lớn nhất đạt được của Qk+1 trong các giá trị eigenvalue còn lại λ1,...λn-k sẽ chính xác là (λn-k - λ1) / (λn-k + λ1) (i)
->
->
->
-> Tiếp, ông nói ta sẽ minh họa việc có thể dùng Theorem 5.5 để dự đoán hành vi của CG method trong một bài toán cụ thể. Ví dụ ta ở trong hoàn cảnh như hình 5.3. trong đó trong n trị riêng của ma trận A thì m trị riêng lớn λn-m+1 → λn, còn lại n-m cái còn lại từ λ1 → λn-m thì nhỏ, và tập trung quanh mốc 1.
->
->
->
-> Thế thì nếu ta đặt ε = λn-m - λ1, thì theorem 5.5 nói rằng, sau m+1 bước của thuật toán CG thì ta sẽ có:
->
-> ||xm+1 - x\*||\_A ≈ ε||x0 - x\*||\_A
->
->
->
-> Để rồi nếu như ε nhỏ, thì coi như ta có ||xm+1 - x\*||\_A ≈ 0, đồng nghĩa xm+1 đã là một gía trị ước lượng đủ tốt cho x\* rồi.
->
->
->
-> ====
->
->
->
-> Để hiểu được cần ôn lại chút xíu từ bài trước, ta đã có cái này:
->
->
->
-> (||xk+1 - x\*||\_A)² = min_Pk Σi λi\[1 + λiPk(λi)\]² ξi² = min_Pk Σi \[1 + λiPk(λi)\]² λiξi²
->
->
->
-> Ý nghĩa là, ta có n cục rác λiξi² cấu thành nên cục rác to và ta muốn tạo ra n bộ lọc giúp bắt giữ được n cục rác này. Và nói bắt giữ, tức là nó phải có mắt lưới nhỏ đủ để bắt được cục rác. Mắt lưới to → tỉ lệ rác lọt qua 100%, mắt lưới nhỏ → tỉ lệ rác lọt qua 0%.
->
->
->
-> Thuật toán CG sẽ tìm cách giảm nó xuống tối thiểu bằng cách tìm Pk tốt nhất tức P\*k:
->
->
->
-> (||xk+1 - x\*||\_A)² = min_Pk Σi λi\[1 + λiPk(λi)\]² ξi² = Σi \[1 + λiP\*k(λi)\]² λiξi²
->
->
->
-> Nhớ rằng P*k là là solution tốt nhất mà CG sẽ tìm ra. Ta có thể ví von điều này giống như tại bước thứ k, CG sẽ tìm kiếm / thiết kế ra n bộ lọc có mắt lưới nhỏ tối ưu, tuy có thể chưa chặn hết được rác nhưng nó có tỉ lệ lọt rác là (p*1,..,p\*n) ví dụ n = 3, (10%, 20%, 50%)
->
->
->
-> Thế thì tiếp theo, mình mới hình dung là có một phương pháp khác làm theo cách khác, không tối ưu được như CG, nhưng cũng có thể có ích, bằng cách làm sau đây: Nó tiếp cận theo cách không tối ưu như CG (tìm ra đúng kích thước cần thiết để bắt mỗi cụ rác) nhưng tìm sẽ xem xét / thiết kế trong các bộ \[bộ lọc\] có dạng n bộ lọc đều có mắt lưới bằng nhau, hay cũng là siết lại các mắt lưới.
->
->
->
-> Và cái tốt nhất nó tìm ra được sẽ có tỉ lệ lọt rác là (10%, 10%, 10%). vì nó xài 3 bộ lọc có mắt lướt bằng nhau nên tỉ lệ lọc rác cũng như nhau, và nó cũng đạt tỉ lệ lọt chỉ ở 10% ở loại rác thứ nhất cũng như hai loại kia.
->
->
->
-> Và thể hiện toán học cho phương pháp X này là:
->
->
->
-> ek bởi phương pháp X = {min_Pk \[max_1≤i≤n \[1 + λi Pk(λi)\]²\]} × e_0
->
->
->
-> Hành động chọn trong các bộ lọc có size như nhau thì cũng giống như coi mọi bộ lọc trong bộ đều có size bằng cái có size lớn nhất, ví dụ coi cái có size (1,2,3) như một cái có size (3,3,3) và coi cái có size (2,4,6) như cái có size (6,6,6), nên đây chính là tương ứng với cái chữ max
->
->
->
-> Và tìm cách siết nó lại / tìm cái có size nhỏ nhất chính là chữ min (bỏ qua (6,6,6) để chọn (3,3,3) ví dụ vậy)
->
->
->
-> Và dễ thấy là vì ông X dùng bộ lọc size như nhau, nên khi ổng đạt được tỉ lệ lọt 10% trong việc lọc loại rác thứ 1 để bằng với ông CG, thì ổng cũng đã CHẠM GIỚI HẠN. VÌ CÁI 10% trong việc lọc loại rác thứ nhất là kết quả tốt nhất CÓ THỂ ĐƯỢC RỒI, vì ngay cả CG cũng chỉ làm được 10%. Và vì ÔNG X DÙNG LỌC SIZE BẰNG NHAU, nên ổng cũng đạt tỉ lệ lọt 10% ở các loại rác khác. DO ĐÓ, mức tỉ lệ lọc rác tổng cộng của ông CG PHẢI NHỎ HƠN ông X
->
->
->
-> Do đó mới có bất đẳng thức:
->
->
->
-> e_k bởi CG = ≤ e_k bởi X = {min_Pk \[max_1≤i≤n \[1 + λi Pk(λi)\]²\]} × e_0
->
->
->
-> Từ đó chính cái này giúp chứng minh theorem vừa rồi rằng khi trong n trị riêng của A thì chỉ có r cái có giá trị khác nhau thì CG sẽ hội tụ tại nhiều nhất là trong r bước. Cách chứng minh có thể ôn lại đại khái là ta chỉ ra rằng bằng cách chọn đa thức bậc k, Qk sao cho tại mọi λi thì nó bằng 0 thì ngay lập tức ta sẽ thấy với Qk này (và Pk-1 tương ứng) thì vế phải đã bằng 0, đồng nghĩa tồn tại một đa thức Pk-1 khiến bài toán có thể hội tụ trong r bước, thì chắc chắc P\*k của CG cũng phải làm được vậy. Ôn lại luôn cho nhớ lập luận tóan học:
->
->
->
-> er = Σi λi \[1 + λi P\*r-1(λi)\]² ξi² = min_Pr-1 Σi λi \[1 + λi Pr-1(λi)\]² ξi²
->
->
->
-> ≤ {min_Pr-1 \[max_1≤i≤n \[1 + λi Pr-1(λi)\]²\]} × e0
->
->
->
-> Vì bất đẳng thức này đúng với mọi Pr-1 nên nó đúng với P^r-1 mà ta chủ đích chọn:
->
->
->
-> er ≤ {\[max_1≤i≤n \[1 + λi P^r-1(λi)\]²\]} × e0
->
-> ≤ {\[max_1≤i≤n \[Qr(λi)\]²\]} × e0
->
-> = {\[max_1≤i≤n 0\]} × e0
->
-> = 0 × e0
->
-> = 0
->
->
->
-> Hay er ≤ 0. Mà er dĩ nhiên ≥ 0 ⇨ er = 0.
->
->
->
-> ====
->
->
->
-> Như vậy thì quay lại theorem này, đại khái là người ta cũng dùng lối tương tự, bằng cách chỉ ra rằng trong bài toán mà trong n trị riêng của A xếp từ nhỏ đến lớn λ1 → λn với CÁCH PHÂN BỐ (về giá trị và vị trí) đặc biệt đó là \[đám gồm n-m cái từ λ1,..λn-m có giá trị nhỏ quây quanh mốc 1, và sau đó là m trị riêng giá trị lớn: λn-m+1 → λn). Thì khi đó, bằng cách chỉ ra, dựng nên một đa thức Qk(λ) sao cho nó bằng 0 tại các trị riêng lớn (λn-m+1 → λn) cũng như tại một giá trị nào đó giữa đám trị riêng nhỏ (λ1,..λn-m) thì ta sẽ có chuỗi lập luận sau:
->
->
->
-> Viết lại
->
->
->
-> ek = Σi λi \[1 + λi P\*k-1(λi)\]² ξi² = min_Pk-1 Σi λi \[1 + λi Pk-1(λi)\]² ξi²
->
-> ≤ {min_Pk-1 \[max_1≤i≤n \[1 + λi Pk-1(λi)\]²\]} × e0
->
->
->
-> Đặt Q(λi) = 1 + λi Pk-1(λi)
->
-> ≤ {\[max_1≤i≤n Qk(λi)²\]} × e0
->
-> = max {Qk(λ1)², ...,Qk(λn-m)², Qk(λn-m+1)²,...,Qk(λn)²} × e0 (1)
->
->
->
-> Rồi, tới đây dừng lại chút để ôn lại Qk, hay Pk, là cái quái gì.
->
-> Câu trả lời: nó là hàm đa thức (polynomial) bậc k: Qk(α) = γ0 α^0 + γ1 α^1 + ... + γk α^k với bộ hệ số γ0,..γk nào đó. Và hàm đa thức bậc 1 thì có 1 nghiệm, đa thức bậc 2 thì có 2 nghiệm,...đa thức bậc k thì có k nghiệm. Nghiệm, tức là root, là giá trị khiến đa thức bằng 0. Vậy nếu là đa thức bậc 4 thì sẽ có có thể có 4 giá trị khiến tại đó nó bằng 0. Tương tự, đang thức Qk(α) bậc k thì có thể có k giá trị α khiến Qk(α) = 0.
->
-> Vậy thì giả sử người ta muốn xây dựng đa thức Q^ (bậc chưa biết), sao cho tại đám m cái các trị riêng lớn {λn-m+1, ...,λn} và một giá trị nữa giữa đám trị riêng nhỏ bằng 0, thì dĩ nhiên bậc của Q^ phải là k = m+1: Qm+1.
->
-> Vậy thì trước khi gắn Q^ vô, ta cứ viết lại cái chuỗi ở trên với k=m+1 cái đã. Nên nhớ cái chuỗi này luôn đúng với k bằng bao nhiêu cũng được chả liên quan gì. Và cũng lưu ý luôn là ta chưa
->
->
->
-> em+1 ≤ {\[max_1≤i≤n \[1 + λi Pm(λi)\]²\]} × e0
->
-> ≤ {\[max_1≤i≤n Qm+1(λi)²\]} × e0
->
-> = max {Qk(λ1)², ...,Qk(λn-m)², Qk(λn-m+1)²,...,Qk(λn)²} × e0
->
->
->
-> Rồi, giờ ta mới gắn Q^m+1 đặc biệt trên vào (dĩ nhiên Qm+1 có hàng vạn cái, những ta chọn cái có nghiệm là đám trị riêng lớn, còn vì sao phải là bậc m+1 thì hiểu rồi)
->
->
->
-> em+1 ≤ {\[max_1≤i≤n \[1 + λi P^m(λi)\]²\]} × e0
->
-> ≤ {\[max_1≤i≤n Q^m+1(λi)²\]} × e0
->
-> = max {Q^m+1(λ1)², ...,Q^m+1(λn-m)², Q^m+1(λn-m+1)²,..., Q^m+1(λn)²} × e0
->
-> = max {Q^m+1(λ1)², ...,Q^m+1(λn-m)², 0,..., 0} × e0 (tại các λ là nghiệm của nó, Q^m+1(λ) = 0)
->
-> = max {Q^m+1(λ1)², ...,Q^m+1(λn-m)²} × e0
->
-> = max_1≤i≤n-m {Q^m+1(λ1)², ...,Q^m+1(λn-m)²} × e0 (ii)
->
->
->
-> Và như ông giáo sư Nocedal nói, theorem 5.5 nói rằng, giả sử ta có bài toán mà A có n eigenvalues phân bố theo kiểu từ λ1 → λn-k là giá trị nhỏ, còn từ λn-k+1 → λn là giá trị lớn thì ta có thể chứng minh rằng có thể chọn ra Qk+1 sao cho giá trị lớn nhất đạt được của Qk+1 trong các giá trị eigenvalue còn lại λ1,...λn-k sẽ chính xác là (λn-k - λ1) / (λn-k + λ1).
->
->
->
-> Áp dụng vào đây, tương tự, mình sẽ có thể nói rằng: THEOREM 5.5 CHO PHÉP TA CHẮC CHẮN LÀ CÓ THỂ CHỌN Qm+1 SAO CHO GIÁ TRỊ LỚN NHẤT CỦA QM+1 TẠI CÁC GIÁ TRỊ RIÊNG CÒN LẠI λ1,...λn-m SẼ BẰNG CHÍNH XÁC LÀ (λn-m - λ1) / (λn-m + λ1).
->
->
->
-> Như vậy tiếp nối (ii)
->
->
->
-> = \[(λn-m - λ1) / (λn-m + λ1)\]² × e0
->
->
->
-> Viết lại:
->
->
->
-> em+1 ≤ \[(λn-m - λ1) / (λn-m + λ1)\]² × e0
->
->
->
-> Và từ đó, nếu đám trị riêng CÓ GIÁ TRỊ NHỎ λ1 → λn-m PHÂN BỐ TỤ LẠI TRONG MỘT PHẠM VI NHỎ NỮA, thì đồng nghĩa (λn-m - λ1) sẽ nhỏ → (λn-m - λ1) / (λn-m + λ1), đặt là ε sẽ nhỏ. Gíúp kết luận
->
->
->
-> em+1 ≤ ε² × e0 ≈ 0 với eps nhỏ
->
->
->
-> ⇨ thuật toán hội tụ trong m+1 step (sau khi tính xm+1)
->
->
->
-> Đây chính là giúp ta hiểu chỗ giáo sư Nocedal viết là nếu define ε = λn-m - λ1, Theorem 5.5 cho ta biết sau m+1 step thì ||xm+1 - x\*||\_A (chính là √em+1, vì mình đặt em+1 = (||xm+1 - x\*||\_A)²) ≈ ε ||x0 - x\*||\_A.
+> ta sẽ thấy (||x4 - x\*||\_A)² chỉ còn = 1 phần nhỏ của error ban đâù., có nghĩa là chỉ sau 4 bước, (x0 → x1 → x2 → x3 → x4), error đã rất nhỏ
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=oXPpOjqmydk)
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
 >
-> Ghi chú thể hiện sự hiểu bài rất sâu sắc về bản chất của Theorem 5.5 và cơ chế khử các trị riêng biệt lập bằng đa thức trong phương pháp CG. Một vài chỗ ký hiệu chỉ số (index) và định nghĩa chính xác của epsilon còn hơi lỏng lẻo nhưng không ảnh hưởng tới bản chất suy luận.
->
-> **🟡 Minor issues**
->
-> **1.** *"Mình viết lại cho gọn bằng cách gọi e_k là sai số tại step k = (||xk+1 - x*||_A)²"*
->
-> Có sự lệch chỉ số (offset) nhẹ: ban đầu bạn đặt e_k tương ứng với bước k+1 (||x_{k+1} - x*||_A^2), nhưng ở phần sau lại dùng e_{m+1} = (||x_{m+1} - x*||_A)^2 tương ứng với bậc đa thức Q_{m+1}. Nên thống nhất ký hiệu để tránh nhầm lẫn giữa bước lặp thứ k và thứ k+1.
->
-> **2.** *"(λn-m - λ1) sẽ nhỏ → (λn-m - λ1) / (λn-m + λ1), đặt là ε sẽ nhỏ."*
->
-> Trong sách, tác giả định nghĩa chính xác ε = λ_{n-m} - λ_1. Do cụm trị riêng nhỏ tập trung quanh mốc 1 (clustered around 1) nên mẫu số λ_{n-m} + λ_1 ≈ 2, dẫn đến tỉ số xấp xỉ ε/2 ≤ ε. Bạn gộp luôn cả phân thức thành ε tuy không làm sai lệch bản chất hội tụ nhưng bỏ qua chi tiết giả thiết cụm trị riêng quanh 1.
->
+> Ghi chú rất chuẩn xác và trực quan; bạn đã áp dụng đúng công thức của Định lý 5.5 với ví dụ số cụ thể (n=10, m=3) và giải thích đúng bản chất hội tụ nhanh khi các trị riêng co cụm.
 >
 > **✓ Strengths**
-> - Nắm rất vững tư duy xấp xỉ bằng đa thức của CG: dùng m nghiệm của đa thức bậc m+1 để triệt tiêu m trị riêng lớn và 1 nghiệm tại trung điểm để ép giá trị trên cụm trị riêng còn lại.
-> - Hình dung và diễn giải trực quan rất tốt về việc chặn trên qua bài toán min-max đa thức (phương pháp X và phép so sánh qua bộ lọc).
-> - Kết nối mạch lạc từ công thức tổng quát (5.33), qua Theorem 5.5, đến trường hợp cụ thể minh họa ở Hình 5.3.
+> - Thay số chính xác chỉ số n - k và k + 1 theo định lý với các ví dụ k = 5 và k = 3.
+> - Nắm bắt trọn vẹn trực giác hình học của hiện tượng eigenvalue clustering: m trị riêng lớn bị triệt tiêu sau m bước, phần còn lại co cụm quanh 1 giúp sai số giảm mạnh ở bước m + 1.
 >
 > **💡 Deeper notes**
-> - Đa thức Q_{k+1}(λ) = 1 + λ P_k(λ) bị ràng buộc điều kiện chuẩn hóa Q_{k+1}(0) = 1, đây là lý do ta không thể tùy ý chọn đa thức bằng 0 ở mọi nơi mà phải 'tiết kiệm' bậc đa thức để đặt nghiệm vào các trị riêng quan trọng.
-> - Tỉ số (λ_{n-k} - λ_1) / (λ_{n-k} + λ_1) đạt được chính là giá trị cực trị của đa thức Chebyshev bậc 1 trên đoạn [λ_1, λ_{n-k}] sau khi đã khử k trị riêng lớn.
+> - Vì các trị riêng nhỏ co cụm quanh 1 nên mẫu số (λ_{n-m} + λ_1) xấp xỉ bằng 2, do đó hệ số co sai số thực tế xấp xỉ bằng (ε / 2)^2, thậm chí còn nhỏ hơn ε^2.
 
 **🔗 See also:** [Rate of Convergence](#node-3zg5huu)
 
@@ -4928,51 +4707,74 @@
 > [!NOTE]
 > Hình ảnh minh họa một bài toán cụ thể nơi có 5 trị riêng lớn, và đám trị riêng nhỏ tụ quanh mức 0.95-1.05 (quanh 1), đồ thị của error (chính xác hơn là log error) cho thấy nó giảm mạnh sau iteration thứ 6 còn đường chấm chấm là của bài toán mà trị riêng phân bố đều (uniform)
 >
+>
+>
 > Một ý nữa, đại khái là liên hệ với theorem 5.4 nói khi A chỉ có r distict eigenvalues thì thuật toán CG sẽ hội tụ trong at most là r step. Thì ở đây, với cái kiểu phân bố như vậy, tác giả cho rằng ta có thẻ coi như A chỉ có 6 distinct eigenvalues (5 cái lớn, và cụm nhỏ tập trung quanh mốc 1 có thể coi như là một cái thứ 6). Từ đó ta thấy tình hình phù hợp với theorem 5.4, vì thêm một iteration nữa (iteration 7) thì error đã giảm mạnh ≈ 0. (Với 6 iteration, error giảm đã nhỏ rồi, nhưng cần thêm một iteration nữa thì nó mới ≈ 0).
+>
+>
 >
 > Đoạn sau hiểu đại ý là có thể có thêm hiện tượng này: khi phân bố của n eigenvalues tập trung tại r cụm (cluster) (mà trong đoạn trên vừa nói, có thể coi như có 6 cluster, với cụm từ 1 đến 5 là các cụm chỉ có một cái, nhưng là cái to, còn cụm còn lại là đám có giá trị nhỏ tụ lại) thì khi đó có thể chứng minh là thuật toán sẽ gần như (approximatelly) converge tại r step.
 >
-> Để chứng minh thì đại khái là, ta chỉ cần dùng cách thức tương tự như trên để chứng minh bằng cách chỉ ra một đa thức P^r sao cho có r nghiệm (tại các điểm trong các cụm này). Khi đó, ví dụ như c1, nằm trong cụm 1, là nghiệm của đa thức, tức là tại đó đa thức bằng 0, thì vì các λ trong cụm 1 nằm gần c1 nên tại các λ đó, giá trị đa thức cũng sẽ nhỏ. Và như vậy, với bất đẳng thức:
 >
-> e_k ≤ {min_Pk [max_1≤i≤n [1 + λiPk(λi)]²]} × e_0
 >
-> ⇨ e_k ≤ {max_1≤i≤n [1 + λiPk(λi)]²]} × e_0
+> Để chứng minh thì đại khái là, ta chỉ cần dùng cách thức tương tự như trên để chứng minh bằng cách chỉ ra một đa thức Q̂r = 1 + λP̂\_r-1(λ) sao cho có r nghiệm (tại các điểm trong các cụm này). Khi đó, ví dụ như c1, nằm trong cụm 1, là nghiệm của đa thức, tức là tại đó đa thức bằng 0, thì vì các λ trong cụm 1 nằm gần c1 nên tại các λ đó, giá trị đa thức cũng sẽ nhỏ. Và như vậy, với bất đẳng thức:
 >
-> thì thay k bằng r (chỉ là thay index, vì cái này đúng với mọi k)
 >
-> e_r ≤ {max_1≤i≤n [1 + λiPr(λi)]²]} × e_0
 >
->  và áp dụng với P^r là đa thức đặc biệt vừa nói
+> e_k ≤ {min_Pk \[max_1≤i≤n \[1 + λiPk(λi)\]²\]} × e_0
 >
-> e_r ≤ {max_1≤i≤n [1 + λiP^r(λi)]²]} × e_0
 >
-> e_r ≤ {ε²} × e_0 với ε là số nhỏ ⇨ ² trở nên rất nhỏ. và điều này coi như xr đã ≈ x*. 
 >
-> Giáo sư minh họa với hình 5.5, khi bài toán có matrix A coi như có 4 cụm eigenvalues: {một cái tại 140}, {một cái tại 120}, {đám 10 cái tập trung quanh giá trị 10}, {một đám tại 0.95}, {một đám tại 1.05}. Và biểu đồ cho thấy sau sau 4 iterations là error đã giảm rất đáng kể rồi.
+> ⇨ e_k ≤ {max_1≤i≤n \[1 + λiPk(λi)\]²\]} × e_0
+>
+>
+>
+> Thay k bằng r (chỉ là thay index, vì cái này đúng với mọi k)
+>
+>
+>
+> e_r ≤ {max_1≤i≤n \[1 + λiPr(λi)\]²\]} × e_0
+>
+>
+>
+> và áp dụng với P^r là đa thức đặc biệt vừa nói
+>
+>
+>
+> e_r ≤ {max_1≤i≤n \[1 + λiP^r(λi)\]²\]} × e_0
+>
+>
+>
+> e_r ≤ {ε²} × e_0 với ε là số nhỏ ⇨ ² trở nên rất nhỏ. và điều này coi như xr đã ≈ x\*.
+>
+>
+>
+> Giáo sư minh họa với hình 5.5, khi bài toán có matrix A coi như có 4 cụm eigenvalues: {một cái tại 140}, {một cái tại 120}, {đám 10 cái tập trung quanh giá trị 10}, {một đám từ 0.95 1.05}. Và biểu đồ cho thấy sau sau 4 iterations là error đã giảm rất đáng kể rồi.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **92/100** · ✓ Move on
 >
-> Ghi chú nắm rất tốt bản chất việc các cụm trị riêng (eigenvalue clusters) giúp phương pháp CG hội tụ nhanh thông qua góc nhìn đa thức triệt tiêu sai số. Có một lỗi nhỏ khi liệt kê 4 cụm ở Hình 5.5 thành 5 nhóm riêng biệt.
+> Ghi chú rất tốt, nắm bắt chính xác hiện tượng cụm trị riêng (eigenvalue clustering) và trực giác toán học đằng sau việc sử dụng đa thức xấp xỉ trong phương pháp Conjugate Gradient.
 >
 > **🟡 Minor issues**
 >
-> **1.** *"{một cái tại 140}, {một cái tại 120}, {đám 10 cái tập trung quanh giá trị 10}, {một đám tại 0.95}, {một đám tại 1.05}"*
+> **1.** *"Thay k bằng r (chỉ là thay index, vì cái này đúng với mọi k) 
+
+ e_r ≤ {max_1≤i≤n [1 + λiPr(λi)]²]} × e_0 
+
+ và áp dụng với P^r là đa thức đặc biệt vừa nói"*
 >
-> Trong sách ghi ma trận n = 14 có 4 cụm gồm: (1) trị riêng tại 140, (2) trị riêng tại 120, (3) cụm 10 trị riêng rất gần 10, và (4) các trị riêng còn lại (2 trị riêng) nằm rải trong khoảng từ 0.95 đến 1.05. Khoảng [0.95, 1.05] là một cụm duy nhất chứ không phải tách thành hai cụm riêng {0.95} và {1.05}.
->
-> **2.** *"chỉ ra một đa thức P^r sao cho có r nghiệm (tại các điểm trong các cụm này)"*
->
-> Về mặt ký hiệu và bậc đa thức, sách định nghĩa đa thức $\bar{P}_{r-1}$ có bậc $r-1$, để đa thức sai số tổng quát $Q_r(\lambda) = 1 + \lambda \bar{P}_{r-1}(\lambda)$ đạt bậc $r$ và có đúng $r$ nghiệm nằm trong $r$ cụm. Ký hiệu của bạn hơi lẫn giữa bậc của đa thức nhân với $\lambda$ và bậc của đa thức tổng.
+> Có sự lệch nhẹ về bậc chỉ số: đa thức có $r$ nghiệm thì có dạng $1 + \lambda \bar{P}_{r-1}(\lambda)$ (với $\bar{P}_{r-1}$ có bậc $r-1$), tương ứng với bước lặp $k = r$. Bạn viết ký hiệu $P_r$ thay vì $P_{r-1}$ hoặc $Q_r$.
 >
 >
 > **✓ Strengths**
-> - Hiểu rất chính xác trực giác của Định lý 5.4 khi mở rộng sang các cụm trị riêng: mỗi cụm hoạt động gần như một trị riêng phân biệt đơn lẻ.
-> - Nắm được cốt lõi phép chứng minh tốc độ hội tụ của CG thông qua bài toán xấp xỉ đa thức triệt tiêu gần 0 trên phổ trị riêng.
-> - Đọc và đối chiếu chính xác diễn biến giảm sai số trên các đồ thị 5.4 và 5.5 theo từng bước lặp.
+> - Hiểu rất rõ mối liên hệ giữa Theorem 5.4 (số trị riêng phân biệt) và trường hợp trị riêng tập trung thành từng cụm (clusters).
+> - Nắm được cốt lõi của phép chứng minh: xây dựng đa thức triệt tiêu (bằng 0) tại tâm cụm để làm giá trị đa thức rất nhỏ trên toàn bộ các cụm lân cận.
+> - Đọc và diễn giải chính xác thông tin trên cả hai biểu đồ Hình 5.4 và Hình 5.5.
 >
 > **💡 Deeper notes**
-> - Đa thức phụ thuộc vào ràng buộc chuẩn hóa tại gốc tọa độ $Q(0) = 1$ (do dạng $1 + \lambda P(\lambda)$), vì vậy nó không thể nhận giá trị 0 tại gốc mà chỉ có thể đặt các nghiệm tại các cụm $\lambda_i > 0$.
+> - Ở Hình 5.4, sai số thực tế có hai cú giảm mạnh: cú giảm đầu tiên xuất hiện ở bước 5 (thay vì bước 6 như chặn trên lý thuyết của Định lý 5.5 dự báo), sau đó đi ngang và tiếp tục giảm sâu vượt trội ở bước 7 (khi đa thức bao phủ được cả cụm dao động quanh 1).
+> - Sai số trong đồ thị CG được đo theo A-norm bình phương ($\|x - x^*\|_A^2$), do đó việc log sai số giảm từ 0 xuống dưới -10 tương ứng với độ chính xác số học rất cao.
 
 <br>
 
@@ -4985,17 +4787,29 @@
 <p align="center"><kbd><img src="assets/c58buklpcz.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> đại ý là. ông nói có một biểu thức nữa thể hiện tính chất hội tụ của thuật toán CG và cái này thì dự vào condition number của matrix A:
+> đại ý là. ông nói có một biểu thức nữa thể hiện tính chất hội tụ của thuật toán CG và cái này thì dựa vào condition number của matrix A:
 >
-> ||xk - x*||_A ≤ 2[(√κ(A) - 1)/(√κ(A) + 1)] ||x0 - x*||_A
+>
+>
+> ||xk - x\*||\_A ≤ 2\[(√κ(A) - 1)/(√κ(A) + 1)\]^k ||x0 - x\*||\_A
+>
+>
 >
 > Và ông nói cái này nó giống với steepest descent method, cũng có một biểu thức thể hiện sự hội tụ của phương pháp đó, nhưng là dùng κ(A) thay vì √κ(A).
 >
+>
+>
 > Một ý nữa là tuy biểu thức này thường cho ra kết quả overestimate của error nhưng có thể hữu ích trong một số tình huống.
+>
+>
 >
 > Nhân tiện ôn lại condition number κ(A) là gì:
 >
+>
+>
 > Còn nhớ đã học trong MIT 18.06, nó được định nghĩa là: Tỉ số giữa stretch factor lớn nhất và nhỏ nhất bởi matrix A.
+>
+>
 >
 > = max_x ||Ax|| / ||x|| / min_x ||Ax|| / ||x||
 >
@@ -5007,63 +4821,93 @@
 >
 > maximize (||Ax|| / ||x||)² = (Ax)ᵀ(Ax) / (xᵀx) = xᵀAᵀAx / xᵀx
 >
-> Đây là bài toán tối ưu không ràng buộc.
 >
-> Xét xᵀAᵀAx = xᵀ(QΛQᵀ)x. 
 >
-> Đặt y = Qᵀx → yTΛy = yT(λ1y1, ...λnyn) = Σi λi yi²
+> Xét xᵀAᵀAx = xᵀ(QΛQᵀ)x.
 >
-> Mà λi ≤  λmax(A) ⇨ yi² ≤ λmax(A) yi² (vì yi² không âm)
+> Đặt y = Qᵀx → yᵀΛy = yᵀ(λ1y1, ...λnyn) = Σi λi yi²
 >
-> Cộng vế theo vế các bất đẳng thức ta có: 
+> Mà λi ≤ λmax(AᵀA) ⇨ yi² ≤ λmax(AᵀA) yi² (vì yi² không âm)
 >
-> Σi λi yi² ≤ Σi λmax(AᵀA) yi² = λmax(AᵀA) Σi yi² = λmax(AᵀA) yTy = λmax(AᵀA) ||y||² = λmax(AᵀA) ||x||² (vì  Q là orthogonal matrix, ||y||= ||Qx|| = ||x||)
+>
+>
+> Cộng vế theo vế các bất đẳng thức ta có:
+>
+>
+>
+> Σi λi yi² ≤ Σi λmax(AᵀA) yi² = λmax(AᵀA) Σi yi² = λmax(AᵀA) yᵀy = λmax(AᵀA) ||y||² = λmax(AᵀA) ||x||² (vì Q là orthogonal matrix, ||y||= ||Qᵀx|| = ||x||)
+>
+>
 >
 > Viết lại: xᵀ(QΛQᵀ)x ≤ λmax(AᵀA) ||x||²
 >
+>
+>
 > Vì 1 / ||x||² không âm nên nhân hai vế (chú ý đừng ngáo, kể cả ||x||² có lớn hay bé hơn 1 đều không đổi chiều bđt):
 >
-> xᵀ(QΛQᵀ)x / ||x||² ≤ λmax(AᵀA) 
+> xᵀ(QΛQᵀ)x / ||x||² ≤ λmax(AᵀA)
 >
 > ⇔ ||Ax||² / ||x||² ≤ λmax(AᵀA)
 >
-> ⇔ ||Ax|| / ||x|| ≤ √λmax(AᵀA) 
+> ⇔ ||Ax|| / ||x|| ≤ √λmax(AᵀA)
 >
 > ⇨ max_x ||Ax|| / ||x|| = √λmax(AᵀA)
 >
+>
+>
 > Thế còn mẫu số: min_x ||Ax|| / ||x||. Lập luận hoàn tương tự ta sẽ có kết qủa là: √λmin(AᵀA)
 >
-> ⇨ κ(A) = √λmax(AᵀA) / √λmin(AᵀA) 
+> ⇨ κ(A) = √λmax(AᵀA) / √λmin(AᵀA)
 >
-> Có thể làm tiếp: Trong bối cảnh A xác định dương thì AᵀA cũng vậy λi(AᵀA) > 0 với mọi i (tức là mọi trị riêng của nó đều dương). Và ta cũng biết trị riêng của A⁻¹ là nghịch đảo của trị riêng của A. Chứng minh rất dễ: gọi λ, u là trị riêng của A: Au = λu. Nhân hai vế cho A⁻¹: A⁻¹Au = A⁻¹ λu ⇔ u = A⁻¹ λ u ⇔ (1/λ) u = A⁻¹ u, và cái này cho thấy u cũng là vector riêng của A với trị riêng là 1/λ: λ(A) = 1/λ(A⁻¹)
 >
-> ⇨ λmax(AᵀA) = 1/λmin(AᵀA⁻¹) và λmin(AᵀA) = 1/λmax(AᵀA⁻¹)
 >
-> ⇨ κ(A) = √λmax(AᵀA) / √λmin(AᵀA) 
+> Có thể làm tiếp: Trong bối cảnh A xác định dương thì AᵀA cũng vậy λi(AᵀA) &gt; 0 với mọi i (tức là mọi trị riêng của nó đều dương). Và ta cũng biết trị riêng của A⁻¹ là nghịch đảo của trị riêng của A. Chứng minh rất dễ: gọi λ, u là trị riêng của A: Au = λu. Nhân hai vế cho A⁻¹: A⁻¹Au = A⁻¹ λu ⇔ u = A⁻¹ λ u ⇔ (1/λ) u = A⁻¹ u, và cái này cho thấy u cũng là vector riêng của A với trị riêng là 1/λ: λ(A) = 1/λ(A⁻¹)
 >
-> = √λmax(AᵀA) / [1/√λmax(AᵀA⁻¹)] 
 >
-> = √λmax(AᵀA) √λmax(AᵀA⁻¹) 
+>
+> ⇨ λmax(AᵀA) = 1/λmin\[(AᵀA)⁻¹)\] và λmin(AᵀA) = 1/λmax\[(AᵀA)⁻¹\]
+>
+> ⇨ κ(A) = √λmax(AᵀA) / √λmin(AᵀA)
+>
+> = √λmax(AᵀA) / \[1/√λmax\[(AᵀA)⁻¹\]
+>
+> = √λmax(AᵀA) √λmax\[(AᵀA)⁻¹\]
+>
+>
 >
 > Tiếp, cái stretching factor lớn nhất ở trên: max_x ||Ax|| / ||x|| có cái tên cho nó: norm of A: ||A||. Nên ta có:
 >
-> max_x ||Ax|| / ||x|| = (theo kết quả trên) √λmax(AᵀA) 
 >
-> ⇨ ||A|| = √λmax(AᵀA) 
 >
-> Và tương tự ||A⁻¹|| = √λmax(AᵀA⁻¹) 
+> max_x ||Ax|| / ||x|| = (theo kết quả trên) √λmax(AᵀA)
 >
-> ⇨ κ(A) = √λmax(AᵀA) √λmax(AᵀA⁻¹) =  ||A|| ||A⁻¹|| → Đây là công thức trong sách
 >
-> -----
+>
+> ⇨ ||A|| = √λmax(AᵀA)
+>
+>
+>
+> Và tương tự ||A⁻¹|| = √λmax\[(AᵀA)⁻¹\]
+>
+> ⇨ κ(A) = √λmax(AᵀA) √λmax\[(AᵀA)⁻¹\]= ||A|| ||A⁻¹|| → Đây là công thức trong sách
+>
+>
+>
+> ---
+>
+>
 >
 > Tiếp, A là matrix xác định dương nó có một tính chất đặc biệt nữa.
 >
 > Nhờ 1806 ta đã biết: Ngay cả khi A là matrix thường, thì AᵀA luôn là matrix đối xứng, và cả xác định bán dương (Vì chỉ cần xét quadratic form xᵀAᵀAx = ||Ax||² sẽ luôn không âm 0). Và với matrix đối xứng, luôn tồn tại n eigenvector độc lập giúp cho phép phân tách eigendecomposition: AᵀA = F L FT với F là orthogonal matrix có các cột là vector riêng của AᵀA, là L là diagonal matrix các trị riêng của AᵀA (đáng lẽ dùng Q Λ nhưng để tránh confuse với việc đã dùng ở trên).
 >
-> Viết lại AᵀA = F L FT, nhớ rằng đây là A thường.
 >
-> Còn nếu quay lại xét A là xác định dương như bữa giờ, thì A =  Q Λ Qᵀ, Q là orthogonal matrix tạo bởi các cột là eigenvector của A, Λ là diagonal matrix tạo bởi chứa các eigenvalues của A trên đường chéo như ở trên:
+>
+> Viết lại AᵀA = F L Fᵀ, nhớ rằng đây là A thường.
+>
+>
+>
+> Còn nếu quay lại xét A là xác định dương như bữa giờ, thì A = Q Λ Qᵀ, Q là orthogonal matrix tạo bởi các cột là eigenvector của A, Λ là diagonal matrix tạo bởi chứa các eigenvalues của A trên đường chéo như ở trên:
 >
 > Vậy ta có (Q Λ Qᵀ)ᵀ(Q Λ Qᵀ) = F L FT
 >
@@ -5073,11 +4917,15 @@
 >
 > ⇔ Q Λ² Qᵀ = F L FT (i)
 >
-> ====
 >
-> Tiếp, lại qua lại xét A thường, và phép SVD của nó: Ta biết SVD tồn tại ở mọi matrix: Bản chất là tìm một bộ orthogonal basis của rowspace R^n: vi để map với một orthogonal basis của columnspace ui:
 >
-> Av1 = σ1u1, ...Avr = σrur  
+> ---
+>
+>
+>
+> Tiếp, lại qua lại xét A thường, và phép SVD của nó: Ta biết SVD tồn tại ở mọi matrix: Bản chất là tìm một bộ orthonormal basis của rowspace R^n: vi để map với một orthonormal basis của columnspace ui:
+>
+> Av1 = σ1u1, ...Avr = σrur
 >
 > Đương nhiên, số basis của rowspace, hay số vector vi, cũng bằng số basis của columnspace ui, và bằng rank A.
 >
@@ -5085,112 +4933,133 @@
 >
 > AVr = UrΣr
 >
-> Vì Vr có các cột orthogonal (Vr chưa phải là orthogonal matrix vì đang xét Vr chỉ là basis của rowspace, với A ko full rank thì rowspace chưa span hết Rn, nên các cột của Vr chưa có đủ số lượng để tạo thành n basis của R^n) nên VrTVr = Ir (matrix đơn vị size r × r)  
 >
-> Còn VrVrT? Đây chính là projection matrix lên rowspace C(Aᵀ), vì sao? 
 >
-> → Ôn lại vụ projection: Muốn project b lên C(A): gọi p^ là projection, residual là e = b - p^. Vì là projection nên e phải vuông góc với C(A) ⇨ nó nằm trong N(Aᵀ): Aᵀe = 0, ⇨ Aᵀ(b - p^) = 0. Vì p^ là projection, nên đương nhiên ∈ C(A) ⇨ p^ = Ax̂: Ta có Aᵀ(b - Ax̂) = 0 ⇨ Aᵀb = AᵀAx̂, đây là normal equation. Nếu A full column rank thì AᵀA full rank ⇨ x̂ = (AᵀA)⁻¹ Aᵀb ⇨ p^ = Ax̂ = A(AᵀA)⁻¹ Aᵀb = Pb ⇨ projection matrix lên C(A) là P = A(AᵀA)⁻¹ Aᵀ. 
+> Vì Vr có các cột orthonormal (Vr chưa phải là orthogonal matrix vì đang xét Vr chỉ là basis của rowspace, với A ko full rank thì rowspace chưa span hết Rn, nên các cột của Vr chưa có đủ số lượng để tạo thành n basis của R^n) nên VrᵀVr = Ir (matrix đơn vị size r × r)
+>
+>
+>
+> Còn VrVrᵀ? Đây chính là projection matrix lên rowspace C(Aᵀ), vì sao?
+>
+>
+>
+> → Ôn lại vụ projection: Muốn project b lên C(A): gọi p̂ là projection, residual là e = b - p̂. Vì là projection nên e phải vuông góc với C(A) ⇨ nó nằm trong N(Aᵀ): Aᵀe = 0, ⇨ Aᵀ(b - p^) = 0. Vì p^ là projection, nên đương nhiên ∈ C(A) ⇨ p^ = Ax̂: Ta có Aᵀ(b - Ax̂) = 0 ⇨ Aᵀb = AᵀAx̂, đây là normal equation. Nếu A full column rank thì AᵀA full rank ⇨ x̂ = (AᵀA)⁻¹ Aᵀb ⇨ p^ = Ax̂ = A(AᵀA)⁻¹ Aᵀb = Pb ⇨ projection matrix lên C(A) là P = A(AᵀA)⁻¹ Aᵀ.
+>
+>
 >
 > Chú ý, trong công thức trên, đang assume A full column rank, tức là nó chứa các basis của C(A).
 >
+>
+>
 > Vậy tương tự giờ nếu ta muốn chiếu lên rowspace, thì có thể nghĩ đến việc thay Aᵀ vào, tuy nhiên để làm vậy ta phải assump là A full row rank, hay, nó chứa các basis của rowspace. Thế thì, ta đã có Vr là matrix chứa các basis của rowspace, nên chỉ việc dùng nó, từ đó ta có matrix chiếu lên rowspace C(Aᵀ):
 >
-> P = Vr(VrTVr)⁻¹ VrT = Vr (IR⁻¹) VrT 
 >
-> = Vr VrT (vì Vr Ir = Vr)
 >
-> Vậy VrVrT chính là projection onto C(Aᵀ)
+> P = Vr(VVr)⁻¹ Vrᵀ = Vr (IR⁻¹) Vrᵀ
 >
-> Và ta sẽ chứng minh AVrVrT = A.
+> = Vr Vrᵀ (vì Vr Ir = Vr)
+>
+>
+>
+> Vậy VrVrᵀ chính là projection onto C(Aᵀ)
+>
+>
+>
+> Và ta sẽ chứng minh AVrVrᵀ = A.
+>
+>
 >
 > Với một vector x bất kì trong R^n, nó sẽ được tách thành hai orthogonal vector x_row + x_null. ⇨ Ax = A(x_row + x_null) = Ax_row + Ax_null = Ax_row.
 >
-> Thế thì xét VrVrTx, = VrVrT(x_row + x_null) = VrVrTx_row + VrVrTx_null
 >
-> = VrVrTx_row + 0 (vì x_null vuông góc rowspace, nên projection của nó lên rowpscpace là 0)
 >
-> = VrVrTx_row
+> Thế thì xét VrVrᵀx, = VrVrᵀ(x_row + x_null) = VrVrᵀx_row + VrVrᵀx_null
+>
+> = VrVrᵀx_row + 0 (vì x_null vuông góc rowspace, nên projection của nó lên rowpscpace là 0)
+>
+> = VrVrᵀx_row
 >
 > Mà cái này thì sao, với x_row đã nằm trong rowspace thì chiếu nó lên rowspace sẽ ra chính nó
 >
-> ⇨ VrVrTx_row = xrow
+> ⇨ VrVrᵀx_row = xrow
 >
-> ⇨ AVrVrTx_row = Axrow 
+> ⇨ AVrVrᵀx_row = Axrow
 >
-> Vậy Ax = AVrVrTx ∀x ∈ R^n ⇨ A = AVrVrT
+> Vậy Ax = AVrVrᵀx ∀x ∈ R^n ⇨ A = AVrVrᵀ
 >
 > Quay lại đây, ta đang có AVr = UrΣr:
 >
-> Nhân hai vế với VrT: 
+> Nhân hai vế với Vrᵀ:
 >
-> AVr = UrΣr ⇔ AVrVrT = UrΣrVrT ⇔ A = UrΣrVrT đây chính là công thức phân rã SVD thu gọn.
+> AVr = UrΣr ⇔ AVrVrᵀ = UrΣrVrᵀ ⇔ A = UrΣrVrᵀ đây chính là công thức phân rã SVD thu gọn.
 >
-> ====
 >
-> Bây giờ, nếu xét A là matrix xác định dương thì Vr có thể mở rộng thành V, là full rank matrix chứa basis của R^n và Ur cũng trở thành full rank matrix chứa basis của column space, cũng là R^n nốt (tức là rowspace và columnspace đều là R^n) Ta có: A = U Σ Vᵀ. Σ lúc này là diagonal matrix với các  entries trên đường chéo đều là singular value khác 0 của A. 
+>
+> ---
+>
+>
+>
+> Bây giờ, nếu xét A là matrix xác định dương thì Vr có thể mở rộng thành V, là full rank matrix chứa basis của R^n và Ur cũng trở thành full rank matrix chứa basis của column space, cũng là R^n nốt (tức là rowspace và columnspace đều là R^n) Ta có: A = U Σ Vᵀ. Σ lúc này là diagonal matrix với các entries trên đường chéo đều là singular value khác 0 của A.
+>
+>
 >
 > Lúc này đối chiếu với phép phân rã trị riêng A = Q Λ Qᵀ, ta có:
 >
+>
+>
 > U Σ Vᵀ = Q Λ Qᵀ (ii)
+>
+>
 >
 > Còn nếu A không xác định dương thì vẫn có thể mở rộng V ra bằng cách thêm vào các basis của nullspace và mở rộng U bằng cách basis của left null space. Áp dụng cho AᵀA:
 >
-> AᵀA = U' Σ' V'T  (dùng U', Σ', V' để phân biệt với SVD của A) 
+> AᵀA = U' Σ' V'T (dùng U', Σ', V' để phân biệt với SVD của A)
 >
-> ====
 >
-> Tổng hợp: 
 >
-> (i) AᵀA = Q Λ² Qᵀ = F L FT 
+> ---
 >
-> (ii) U Σ Vᵀ = Q Λ Qᵀ 
+>
+>
+> Tổng hợp:
+>
+> (i) AᵀA = Q Λ² Qᵀ = F L FT
+>
+> (ii) U Σ Vᵀ = Q Λ Qᵀ
 >
 > (iii) AᵀA = U' Σ' V'T
 >
-> (i) ⇨ Eigenvector của A cũng là eigenvector của AᵀA, eigenvalue của A, λ(A) là căn bậc hai của eigenvalue của AᵀA:  λ(A) = √λ(AᵀA)
+> (i) ⇨ Eigenvector của A cũng là eigenvector của AᵀA, eigenvalue của A, λ(A) là căn bậc hai của eigenvalue của AᵀA: λ(A) = √λ(AᵀA)
 >
 > (ii) ⇨ Eigenvector của A cũng chính là left & right singular vector của A, eigenvalue λ(A) cũng chính là singular value của A, σ(A): λ(A) = σ(A)
 >
-> (iii) ⇨ AᵀA = F L FT = U' Σ' V'T ⇨ eigenvector của AᵀA cũng là left/right singular vector của nó. Và eigenvalue của AᵀA cũng là singular vector của nó: λ(AᵀA) = σ(AᵀA)
+> (iii) ⇨ AᵀA = F L FT = U' Σ' V'T ⇨ eigenvector của AᵀA cũng là left/right singular vector của nó. Và eigenvalue của AᵀA cũng là singular value của nó: λ(AᵀA) = σ(AᵀA)
 >
 > Rồi đây là cái nhìn toàn cảnh. còn quay lại công thức κ(A) ở trên ta có đang là:
 >
->  κ(A) =  κ(A) = √λmax(AᵀA) / √λmin(AᵀA)  = √λmax(AᵀA) / √λmax(AᵀA⁻¹) =  ||A|| ||A⁻¹||
+> κ(A) = κ(A) = √λmax(AᵀA) / √λmin(AᵀA) = √λmax(AᵀA) . √λmax\[(AᵀA)⁻¹\] = ||A|| ||A⁻¹||
 >
 > với kết quả của (i) λ(A) = √λ(AᵀA) hay λ(AᵀA) = λ²(A)ở trên
 >
-> ⇨ κ(A) =  √λmax(AᵀA) / √λmin(AᵀA) = √(λmax(A))² / √(λmin(A))²
+> ⇨ κ(A) = √λmax(AᵀA) / √λmin(AᵀA) = √(λmax(A))² / √(λmin(A))²
+>
+>
 >
 > = λmax(A) / λmin(A) chính là λn(A) / λ1(A) như ghi trong sách
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
 >
-> Ghi chú thể hiện sự đào sâu và liên kết kiến thức đại số tuyến tính rất tốt khi tự chứng minh nguồn gốc của condition number qua chuẩn toán tử, thương số Rayleigh và SVD. Có một vài lỗi gõ nhỏ ở công thức hội tụ và thuật ngữ nhưng không ảnh hưởng đến mạch tư duy chính.
->
-> **🟡 Minor issues**
->
-> **1.** *"||xk - x*||_A ≤ 2[(√κ(A) - 1)/(√κ(A) + 1)] ||x0 - x*||_A"*
->
-> Chép thiếu số mũ k ở cụm ((√κ(A) - 1)/(√κ(A) + 1))^k. Số mũ k là thành phần cốt lõi thể hiện sai số co dần theo từng bước lặp.
->
-> **2.** *"λmax(AᵀA) = 1/λmin(AᵀA⁻¹)"*
->
-> Thiếu ngoặc đơn khi biểu diễn nghịch đảo của tích ma trận: đúng ra phải viết là (AᵀA)⁻¹ thay vì AᵀA⁻¹, vì viết như trong ghi chú dễ bị hiểu nhầm thành Aᵀ nhân với A⁻¹.
->
-> **3.** *"Và eigenvalue của AᵀA cũng là singular vector của nó: λ(AᵀA) = σ(AᵀA)"*
->
-> Nhầm lẫn thuật ngữ chữ viết: phải là 'singular value' (giá trị kỳ dị) chứ không phải 'singular vector' (vector kỳ dị).
->
+> Ghi chú nắm rất chắc nội dung sách và thực hiện xuất sắc phần tự chứng minh, kết nối mạch lạc giữa tỉ số co giãn hình học, chuẩn ma trận, thương số Rayleigh, phép phân rã phổ (eigendecomposition) và SVD đối với ma trận đối xứng xác định dương.
 >
 > **✓ Strengths**
-> - Hiểu đúng và so sánh chuẩn xác bản chất chặn hội tụ của CG (phụ thuộc căn bậc hai của condition number) so với Steepest Descent.
-> - Chứng minh chuẩn toán tử 2 và condition number rất chi tiết từ bài toán tối ưu hóa Rayleigh quotient trên mặt cầu đơn vị.
-> - Tự liên kết và giải thích bản chất hình học của phép chiếu lên row space để dẫn dắt ra dạng SVD rút gọn một cách mạch lạc.
+> - Nắm chuẩn xác ý nghĩa của chặn hội tụ CG, so sánh chính xác với Steepest Descent (phụ thuộc vào căn bậc hai của condition number thay vì condition number bậc 1).
+> - Tự derivation bài toán cực trị Rayleigh quotient để tìm chuẩn Euclid và tỉ số co giãn cực đại/cực tiểu một cách chặt chẽ và chuẩn xác.
+> - Chứng minh hình học rất đẹp về phép chiếu lên row space và phân rã SVD thu gọn trước khi tổng hợp về trường hợp ma trận đối xứng xác định dương.
 >
 > **💡 Deeper notes**
-> - Đồng nhất A = QΛQᵀ với SVD UΣVᵀ (tức U = V = Q và Σ = Λ) chỉ đúng khi A là ma trận đối xứng xác định dương (mọi λi > 0). Nếu A đối xứng nhưng có trị riêng âm, thì giá trị kỳ dị là σi = |λi| và vector riêng tương ứng phải đổi dấu ở một trong hai ma trận U hoặc V.
-> - Chặn (5.36) được thiết lập thông qua đa thức Chebyshev xấp xỉ trên toàn bộ đoạn [λ1, λn], do đó nó là chặn worst-case; nếu các trị riêng của A phân bố theo cụm (clustered), CG thực tế sẽ hội tụ nhanh hơn nhiều so với dự báo của chặn này.
+> - Khi chia cho ||x|| hoặc nghịch đảo trị riêng λ, ngầm giả định x ≠ 0 và ma trận khả nghịch (λ > 0), điều này hoàn toàn thỏa mãn trong bối cảnh ma trận đối xứng xác định dương (SPD).
+> - Quy ước chỉ số trị riêng của sách ngầm định λ1 ≤ λ2 ≤ ... ≤ λn, do đó λmax/λmin tương ứng chính xác với λn/λ1.
 
 <br>
 
@@ -5207,15 +5076,21 @@
 >
 > Để hiểu ý này, ôn lại một chút mấy bài vừa rồi cũng như bối cảnh bài toán đang xét trong chapter này.
 >
-> Mình nhớ chương này đặt ra bài toán lớn cần giải là tìm nghiệm của hệ phương trình tuyến tính Ax = b với matrix A ≻ 0. Bằng cách xem nó là điều kiện tối ưu cần và đủ bậc một của hàm φ(x) = (1/2)xᵀAx - bᵀx, ta sẽ chuyển việc tìm nghiệm của hệ phương trình tuyến tính thành bài toán tối ưu hàm quadratic không ràng buộc, để áp dụng cách tiếp cận iterative vào. Từ đó, thuật toán conjugate gradient (CG) đã chứng minh được hiệu quả của nó trong việc có thể giúp tạo ra chuỗi {xk} từ x0 → x* chỉ trong nhiều nhất là n vòng lặp. Hơn nữa, thậm chí là với việc matrix A có thể có những phân phối giá trị riêng đặc biệt hơn thì sự hội tụ có thể còn nhanh hơn nữa. Ví dụ như ta đã chứng minh được rằng khi trong n trị riêng của A thì chỉ có r distinct values, thì CG sẽ giúp hội tụ trong nhiều nhất là r bước thay vì n. Hoặc trong trường hợp trị riêng khác nhau hết, nhưng lại co cụm lại thành m cụm, thì ta cũng đã chứng minh rằng sau m + 1 bước, CG sẽ đưa ta đến một điểm có thể xấp xỉ rất tốt solution rồi.
+> Mình nhớ chương này đặt ra bài toán lớn cần giải là tìm nghiệm của hệ phương trình tuyến tính Ax = b với matrix A ≻ 0. Bằng cách xem nó là điều kiện tối ưu cần và đủ bậc một của hàm φ(x) = (1/2)xᵀAx - bᵀx, ta sẽ chuyển việc tìm nghiệm của hệ phương trình tuyến tính thành bài toán tối ưu hàm quadratic không ràng buộc, để áp dụng cách tiếp cận iterative vào. Từ đó, thuật toán conjugate gradient (CG) đã chứng minh được hiệu quả của nó trong việc có thể giúp tạo ra chuỗi {xk} từ x0 → x\* chỉ trong nhiều nhất là n vòng lặp. Hơn nữa, thậm chí là với việc matrix A có thể có những phân phối giá trị riêng đặc biệt hơn thì sự hội tụ có thể còn nhanh hơn nữa. Ví dụ như ta đã chứng minh được rằng khi trong n trị riêng của A thì chỉ có r distinct values, thì CG sẽ giúp hội tụ trong nhiều nhất là r bước thay vì n. Hoặc trong trường hợp trị riêng khác nhau hết, nhưng lại co cụm lại thành m cụm, thì ta cũng đã chứng minh rằng số bước lặp để đạt xấp xỉ tốt là 'không lớn hơn nhiều so với số cụm m' , CG sẽ đưa ta đến một điểm có thể xấp xỉ rất tốt solution rồi.
+>
+>
 >
 > Do đó, qua phần này, ý tưởng đó là, nếu bằng cách nào đó, ta có thể đưa bài toán về một không gian khác, nơi matrix Hessian của hàm Φ (tức là A) có phân phối trị riêng lí tưởng, hay tốt hơn, thì có thể giúp ta lợi dụng được những tính chất vừa nói của CG. Và đó là kĩ thuật gọi là Preconditioning
 >
-> -----
+>
+>
+> ---
 >
 > Thế thì, chìa khóa của kĩ thuật này là "đổi biến", dùng một matrix full rank C:
 >
-> x̂ = Cx 
+>
+>
+> x̂ = Cx
 >
 > ⇔ C⁻¹ x̂ = x (C full rank mà, nên invertible)
 >
@@ -5223,7 +5098,7 @@
 >
 > = (1/2)(C⁻¹ x̂)ᵀ A (C⁻¹ x̂) - bᵀ (C⁻¹ x̂), dĩ nhiên giờ nó là hàm theo x̂, đặt là φ(x̂)
 >
-> = (1/2)x̂T (C⁻¹ᵀ A C⁻¹) x̂ - bᵀ C⁻¹ x̂ 
+> = (1/2)x̂T (C⁻¹ᵀ A C⁻¹) x̂ - bᵀ C⁻¹ x̂
 >
 > = (1/2)x̂T (C⁻¹ᵀ A C⁻¹) x̂ - (C⁻¹ᵀb)ᵀ x̂ (trong sách kí hiệu (C⁻¹)ᵀ là C^-T)
 >
@@ -5231,37 +5106,43 @@
 >
 > (C⁻¹ᵀ A C⁻¹) x̂ = C⁻¹ᵀb
 >
+>
+>
 > Dừng lại chút: Vậy hai phương trình này có tương đương không, vì cuối cùng thì ta đang muốn giải Ax = b cơ mà.
 >
-> Dễ thấy dĩ nhiên là chúng tương đương, vì việc đổi biến x = C⁻¹ x̂ sẽ cho ra phương trình sau: Ax = b ⇔ AC⁻¹ x̂ = b ⇔ C⁻¹ᵀAC⁻¹ x̂ = C⁻¹ᵀb. Do đó ta minimize hàm φ^(x̂) để tìm được x̂* thì khi đó C⁻¹ x̂* chính là x*. (Cái này là kiến thức equivalent optimization problem đã nghe gs S. Boyd nói trong EE364A, tất nhiên điều kiện phải là hàm số dùng để đổi biến phải là hàm one-to-one)
+>
+>
+> Dễ thấy dĩ nhiên là chúng tương đương, vì việc đổi biến x = C⁻¹ x̂ sẽ cho ra phương trình sau: Ax = b ⇔ AC⁻¹ x̂ = b ⇔ C⁻¹ᵀAC⁻¹ x̂ = C⁻¹ᵀb. Do đó ta minimize hàm φ^(x̂) để tìm được x̂\* thì khi đó C⁻¹ x̂\* chính là x\*. (Cái này là kiến thức equivalent optimization problem đã nghe gs S. Boyd nói trong EE364A, tất nhiên điều kiện phải là hàm số dùng để đổi biến phải là hàm one-to-one)
+>
+>
 >
 > Rồi, nói thêm chút. bữa trước đã ôn lại cái vụ change of basis. Nên còn nhớ C⁻¹ x̂ hay C⁻¹ chính là chuyển tọa độ vector trong basis e's sang tọa độ basis c's, và trong hệ tọa độ basis c's thì Hessian matrix là C⁻¹ᵀAC⁻¹, và nó có thể có phân phối trị riêng tốt hơn A.
 >
+>
+>
 > Thế thì đường hướng chính là vậy, và ta có thể có nhiều cách để chọn C khiến cho phân phối trị riêng của C⁻¹ᵀAC⁻¹ trở nên thuận lợi: ví dụ nó khiến cho C⁻¹ᵀAC⁻¹ có condition number nhỏ hoặc khiến trị riêng của C⁻¹ᵀAC⁻¹ tụ lại thành vài cụm để hưởng lợi từ mấy điều hồi nãy đã nói.
 >
-> Tiện đây ôn lại vụ condition number, ý là note trước ta đã thấy tác giả nhắc đến cái bất đẳng thức ||xk - x*||_A ≤ 2[(√κ(A) - 1)/(√κ(A) + 1)]^k ||x0 - x*||_A, để rồi thể hiện một cái chặn trên (upper bound) của sai số tại step k. Từ đó dễ thấy nếu k(A) mà càng gần 1 (gọi là good condition) thì ta sẽ có cái chặn trên nhỏ → sai số nhỏ tại step k nhỏ → hội tụ nhanh.
 >
-> Vậy thử nghĩ xem C thế nào thì κ(C⁻¹ᵀAC⁻¹) = 1. Như đã biết. condition number có bản chất là tỉ lệ giữa stretching factor lớn nhất và nhỏ nhất bởi matrix. Nên bằng condition number 1 là khi nó chính là I. Vậy ta muốn C⁻¹ᵀAC⁻¹ = I, và nếu chọn A phân tách Cholesky thành LLᵀ thì bằng cách chọn C = Lᵀ ⇨  C⁻¹ᵀAC⁻¹ = L⁻¹(LLᵀ)Lᵀ⁻¹ = I
+>
+> Tiện đây ôn lại vụ condition number, ý là note trước ta đã thấy tác giả nhắc đến cái bất đẳng thức ||xk - x\*||\_A ≤ 2\[(√κ(A) - 1)/(√κ(A) + 1)\]^k ||x0 - x\*||\_A, để rồi thể hiện một cái chặn trên (upper bound) của sai số tại step k. Từ đó dễ thấy nếu k(A) mà càng gần 1 (gọi là good condition) thì ta sẽ có cái chặn trên nhỏ → sai số nhỏ tại step k nhỏ → hội tụ nhanh.
+>
+>
+>
+> Vậy thử nghĩ xem C thế nào thì κ(C⁻¹ᵀAC⁻¹) = 1. Như đã biết. condition number có bản chất là tỉ lệ giữa stretching factor lớn nhất và nhỏ nhất bởi matrix. Nên bằng condition number 1 là khi nó chính là I. Vậy ta muốn C⁻¹ᵀAC⁻¹ = I, và nếu chọn A phân tách Cholesky thành LLᵀ thì bằng cách chọn C = Lᵀ ⇨ C⁻¹ᵀAC⁻¹ = L⁻¹(LLᵀ)Lᵀ⁻¹ = I
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
 >
-> Ghi chú rất xuất sắc, nắm bắt bản chất của preconditioning từ góc nhìn tối ưu hóa, đại số tuyến tính đến lý thuyết hội tụ của Conjugate Gradient. Việc liên hệ với phân tích Cholesky để đưa condition number về 1 thể hiện tư duy mở rộng bài toán rất tốt.
->
-> **🟡 Minor issues**
->
-> **1.** *"nhưng lại co cụm lại thành m cụm, thì ta cũng đã chứng minh rằng sau m + 1 bước, CG sẽ đưa ta đến một điểm có thể xấp xỉ rất tốt solution rồi"*
->
-> Định lý lý thuyết chỉ phát biểu số bước lặp để đạt xấp xỉ tốt là 'không lớn hơn nhiều so với số cụm m' (not much larger than the number of clusters, phụ thuộc độ rộng của từng cụm), chứ không khẳng định cố định chính xác là m + 1 bước.
->
+> Ghi chú rất xuất sắc, nắm chắc bản chất toán học từ mục tiêu tối ưu, phép đổi biến cho đến sự thay đổi phân bố trị riêng và condition number.
 >
 > **✓ Strengths**
-> - Hiểu rất rõ và xâu chuỗi mạch lạc bối cảnh từ việc biến đổi hệ Ax = b thành bài toán tối ưu hàm bậc hai lồi cho đến vai trò của phân phối trị riêng trong CG.
-> - Tự thực hiện biến đổi đại số đổi biến x = C⁻¹x̂ cho hàm mục tiêu và hệ phương trình tuyến tính một cách chính xác.
-> - Liên hệ sâu sắc và chính xác với phép phân tích Cholesky A = LLᵀ (với C = Lᵀ) để minh họa trường hợp lý tưởng đạt condition number bằng 1.
+> - Liên hệ và hệ thống hóa rất tốt toàn bộ bối cảnh của phương pháp CG từ bài toán tối ưu bậc hai đến cấu trúc phổ trị riêng.
+> - Biến đổi đại số cho hàm mục tiêu mới và hệ phương trình tương đương hoàn toàn chính xác.
+> - Có trực giác sâu sắc khi liên hệ ma trận điều kiện lý tưởng với phân tích Cholesky để đưa condition number về 1.
 >
 > **💡 Deeper notes**
-> - Dù việc chọn C = Lᵀ từ phân tích Cholesky cho κ = 1 trên lý thuyết, nhưng trong thực tế tính toán Cholesky đầy đủ cho A tốn O(n³) tương đương giải trực tiếp hệ phương trình; vì vậy thực tế người ta thường dùng Incomplete Cholesky để tìm C xấp xỉ sao cho việc giải hệ với C rẻ hơn.
+> - Biến đổi ma trận ở đây là biến đổi tương đẳng (congruence: C⁻ᵀ A C⁻¹) chứ không phải biến đổi đồng dạng (similarity: M A M⁻¹), vì vậy trị riêng của hệ mới thực sự bị thay đổi — đây chính là lý do preconditioning có thể cải thiện phổ trị riêng.
+> - Về mặt tính toán thực tế, nếu phân tích Cholesky chính xác A = LLᵀ thì chi phí là O(n³), làm mất đi ý nghĩa của phương pháp lặp CG; do đó trong thực tế người ta thường dùng Incomplete Cholesky hoặc xấp xỉ ma trận điều kiện C sao cho giải hệ liên quan đến C rẻ hơn nhiều.
 
 <br>
 
@@ -5274,19 +5155,23 @@
 <p align="center"><kbd><img src="assets/77uq88r2uw3.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Đại ý là, tác giả nói ta thật ra không cần phải tiến hành cái bước đổi biến một cách explicitly. Là sao ta? 
+> Đại ý là, tác giả nói ta thật ra không cần phải tiến hành cái bước đổi biến một cách explicitly. Là sao ta?
 >
 > → Đại khái là, nếu làm **EXPLICITLY**, thì mình sẽ dùng C, C⁻¹ để đổi biến như vừa nói, và chuyển qua giải bài toán minimize hàm φ^(x̂) = (1/2)x̂T(C⁻¹ᵀAC⁻¹)x̂- (C⁻¹ᵀb)ᵀx̂. Rồi áp dụng thuật toán CG vào bài toán này.
 >
-> ----
+>
+>
+> ---
+>
+>
 >
 > Dừng lại chút để ôn lại thuật toán CG:
 >
-> Đầu tiên là với điểm khởi đầu x0, ta sẽ chọn p0 là steepest descent tại x0: p0 = -∇Φ(x0), gán k = 0, r0 = Ax0 - b0. Bắt đầu vòng lặp:
+> Đầu tiên là với điểm khởi đầu x0, ta sẽ chọn p0 là steepest descent tại x0: p0 = -∇Φ(x0), gán k = 0, r0 = Ax0 - b. Bắt đầu vòng lặp:
 >
 > Đi theo hướng pk sao cho hàm Φ giảm xuống thấp nhất. Dĩ nhiên đây là bài toán exact line search thôi. Giới hạn theo hướng pk, thì hàm g(α) = φ(xk + αpk) chỉ là hàm bậc hai. Dùng điều kiện tối ưu cần và đủ bậc một, cho đạo hàm bằng 0 thì ta sẽ giải ra α tối ưu
 >
-> αk = rkᵀrk / pkᵀApk 
+> αk = rkᵀrk / pkᵀApk
 >
 > Dùng optimal stepsize để đến xk+1:
 >
@@ -5298,210 +5183,357 @@
 >
 > Tìm conjugate direction pk+1 (sao cho pkᵀApk+1 = 0):
 >
-> βk+1 := rk+1Trk+1 / rkᵀrk
+> βk+1 := rk+1ᵀrk+1 / rkᵀrk
 >
 > pk+1 := -rk+1 + βk+1pk
 >
 > Update chỉ số k := k + 1
 >
-> ----
 >
-> Quay lại đây, để áp dụng CG vào bài toán minimize φ^(x̂) thì ta sẽ thay A bằng A^ = C⁻¹ᵀAC⁻¹, b^ = C⁻¹ᵀb,...
+>
+> ---
+>
+>
+>
+> Quay lại đây, để áp dụng CG vào bài toán minimize φ^(x̂) thì ta sẽ thay A bằng Â = C⁻¹ᵀAC⁻¹,b̂ = C⁻¹ᵀb,...
 >
 > Bắt đầu với x̂0 = C x0
 >
-> Gán k = 0, r^0 = A^x̂0 - b^, p^0 = - r^0. Bắt đầu vòng lặp cho đến khi r^0 = 0
+> Gán k = 0,r̂0 = Âx̂0 -b̂, p̂0 = -r̂0. Bắt đầu vòng lặp cho đến khi r̂k = 0
 >
-> α^k := r^kTr^k / p^kTA^p^k 
+> α̂k :=r̂kᵀr̂K / p̂kᵀÂp̂k
 >
-> x̂k+1 := x̂k + α^k p^k
+> x̂k+1 := x̂k + α̂k p̂k
 >
-> r^k+1 = r^k + α^kC⁻¹ᵀAC⁻¹p^k
+> r̂K+1 =r̂k + α̂kC⁻¹ᵀAC⁻¹p̂k
 >
-> β^k+1 := r^k+1Tr^k+1 / r^kTr^k
+> β̂k+1 :=r̂k+1ᵀr̂K+1 /r̂kᵀr̂K
 >
-> p^k+1 := -r^k+1 + β^k+1p^k
+> p̂k+1 := -r̂K+1 + β̂k+1p̂k
 >
-> Update chỉ số k := k + 1  
+> Update chỉ số k := k + 1
 >
-> Và cái này sẽ hội tụ về x̂* rất nhanh vì ta đã cố tình chọn C khiến matrix A^ có phân bố trị riêng tốt như đã nói.
+> Và cái này sẽ hội tụ về x̂\* rất nhanh vì ta đã cố tình chọn C khiến matrix Â có phân bố trị riêng tốt như đã nói.
+>
+>
+>
+> ---
+>
+>
 >
 > Vấn đề mà tác giả Nocedal không nói, hoặc chỉ nói ngắn gọn là "không cần thiết phải tính toán một cách tường minh (explicitly)..." đó là:
 >
-> **TA SẼ PHẢI ĐI TÍNH C⁻¹ ĐỂ MÀ CÓ C⁻¹ᵀb0, RỒI PHẢI TÍNH A^ = C⁻¹ᵀAC⁻¹, C⁻¹ᵀb0,...**
+>
+>
+> **TA SẼ PHẢI ĐI TÍNH C⁻¹ ĐỂ MÀ CÓ C⁻¹ᵀb0, RỒI PHẢI TÍNH** Â **= C⁻¹ᵀAC⁻¹, C⁻¹ᵀb0,...**
+>
+>
 >
 > Làm vậy sẽ **RẤT TỐN KÉM VỀ CHI PHÍ TÍNH TOÁN**.
 >
-> -----
 >
-> Do đó cách làm khác gs nói trong sách đại khái là dùng các quan hệ: 
+>
+> ---
+>
+>
+>
+> Do đó cách làm khác gs nói trong sách đại khái là dùng các quan hệ:
+>
+>
 >
 > x̂ = Cx cũng là x̂k = Cxk
 >
-> p^k = Cpk (vì tương tự như tọa độ của xk theo basis c's là Cxk thì tạo độ của pk theo basis c's là Cpk)
 >
-> A^ = C⁻¹ᵀAC⁻¹
 >
-> b^ = C⁻¹ᵀb 
+> p̂k = Cpk (vì tương tự như tọa độ của xk theo basis c's là Cxk thì tạo độ của pk theo basis c's là Cpk)
 >
-> r^k = A^x̂k - b^ = C⁻¹ᵀAC⁻¹Cxk - C⁻¹ᵀb = C⁻¹ᵀ(Axk - b) = C⁻¹ᵀrk
+>
+>
+> Â = C⁻¹ᵀAC⁻¹
+>
+>
+>
+> b̂ = C⁻¹ᵀb
+>
+>
+>
+> r̂K = Âx̂k -b̂ = C⁻¹ᵀAC⁻¹Cxk - C⁻¹ᵀb = C⁻¹ᵀ(Axk - b) = C⁻¹ᵀrk
+>
+>
 >
 > Từ đó:
 >
-> ⇨ α^k = r^kTr^k / p^kTC⁻¹ᵀAC⁻¹p^k 
 >
-> = [C⁻¹ᵀrk]ᵀC⁻¹ᵀrk / (Cpk)ᵀC⁻¹ᵀAC⁻¹Cpk
+>
+> ⇨ α̂k =r̂kᵀr̂K / p̂kᵀC⁻¹ᵀAC⁻¹p̂k
+>
+>
+>
+> = \[C⁻¹ᵀrk\]ᵀC⁻¹ᵀrk / (Cpk)ᵀC⁻¹ᵀAC⁻¹Cpk
+>
+>
 >
 > = rkᵀC⁻¹C⁻¹ᵀrk / pkᵀCᵀC⁻¹ᵀAC⁻¹Cpk
 >
+>
+>
 > Dùng identity (AB)⁻¹ = B⁻¹A⁻¹ ⇨ C⁻¹C⁻¹ᵀ = (CᵀC)⁻¹
+>
+>
 >
 > = rkᵀ(CᵀC)⁻¹rk / pkᵀApk
 >
+>
+>
 > Đặt M = CᵀC
+>
+>
 >
 > = rkᵀM⁻¹rk / pkᵀApk
 >
-> → α^k = rkᵀM⁻¹rk / pkᵀApk
 >
-> Sau đó, khi đã có α^k thì tính x̂k+1:
 >
-> x̂k+1 = x̂k + α^k p^k
+> → α̂k = rkᵀM⁻¹rk / pkᵀApk
 >
-> Vấn đề là: nếu ta có x̂* thì để dịch ra lại x*, ta sẽ lại cần C⁻¹: x* = C⁻¹ x̂*. 
 >
-> Do đó, phải nghĩ ra một cách nào đó để ta sinh ra chuỗi {x0,...x*} ngay trong thuật toán mà không cần phải đợi về x*^ rồi mới nhờ C⁻¹ để dịch lại thành x*.
+>
+> Sau đó, khi đã có α̂k thì tính x̂k+1:
+>
+>
+>
+> x̂k+1 = x̂k + α̂k p̂k
+>
+>
+>
+> ---
+>
+>
+>
+> Vấn đề là: nếu ta có x̂\* thì để dịch ra lại x\*, ta sẽ lại cần C⁻¹: x\* = C⁻¹ x̂\*.
+>
+>
+>
+> Do đó, phải nghĩ ra một cách nào đó để ta sinh ra chuỗi {x0,...x\*} ngay trong thuật toán mà không cần phải đợi về x̂\* rồi mới nhờ C⁻¹ để dịch lại thành x\*.
 >
 > Vậy làm bằng cách nào?
 >
 > Hãy xem xét cái này:
 >
-> x̂k+1 = x̂k + α^k p^k
+> x̂k+1 = x̂k + α̂k p̂k
 >
-> ⇔ Cxk+1 = Cxk + α^k Cpk
+> ⇔ Cxk+1 = Cxk + α̂k Cpk
 >
 > nhân hai vế cho C⁻¹ ta sẽ có:
 >
-> xk+1 = xk + α^k pk (*)
+> xk+1 = xk + α̂k pk (\*)
 >
-> Nên dĩ nhiên khi chuỗi {x̂k} converge về x̂* thì chuỗi {xk} converge về x*. Bên cạnh đó, cần hiểu là chuỗi {xk} ở đây sẽ đi một con đường khác so với thuật toán CG, vì mỗi điểm của {xk} sẽ tương ứng với một điểm của {x̂k} và vì chuỗi {x̂k} sẽ hội tụ nhanh hơn nên chuỗi kia cũng vậy.
+> Nên dĩ nhiên khi chuỗi {x̂k} converge về x̂\* thì chuỗi {xk} converge về x\*.
+>
+>
+>
+> ---
+>
+>
+>
+> Lưu ý: Cần hiểu là chuỗi {xk} ở đây sẽ đi một con đường khác so với thuật toán CG (CG gốc, cái Algo sau CG sơ bộ, nhưng trước khi có precondition), vì mỗi điểm của {xk} sẽ tương ứng với một điểm của {x̂k} và vì chuỗi {x̂k} sẽ hội tụ nhanh hơn nên chuỗi kia cũng vậy.
+>
+>
+>
+> Hình dung thế này:
+>
+>
+>
+> CG gốc (sau CG sơ bộ): chuỗi x0, x1,...x\*, tự hiểu là tọa độ cơ sở e's của các vector x0,x1,...
+>
+>
+>
+> Ghi thành chuỗi (vector, tọa độ):
+>
+>
+>
+> (x0, \[x0\]\_e), (x1, \[x1\]\_e),......(x\*, \[x\*\]\_e)
+>
+>
+>
+> Có precondition: Đổi sang x̂ dùng matrix C: cơ bản ta đã chuyển sang tọa độ hệ trục basis c's, trong hệ trục đó matrix Hessian của bài toán (Â có phân bố trị riêng tốt hơn, giúp hội tụ nhanh). Vậy chuỗi x̂1, x̂2,...là tọa độ trong hệ trục basis c's ứng với các vector khác, chứ ko phải chỉ là tọa độ c's của các vector x0, x1,x2 ở trên.
+>
+>
+>
+> Ghi thành chuỗi (vector, tọa độ):
+>
+>
+>
+> Vector, tọa độ: (x̂1, \[x̂1\]\_c), (x̂2, \[x̂2\]\_c) ... (x̂\*, \[x̂\*\]\_c)
+>
+>
+>
+> Vì đích đến chỉ có 1, điểm minimize Φ thì trong hệ tọa độ nào cũng như nhau, nên vector x̂\* cũng là vector x\* (tức là cùng một vector, điểm trong không gian chỉ là tọa độ khác nhau trong basis e's và c's liên hệ nhau qua \[x̂\*\]\_c = C \[x̂\*\]\_e)
+>
+>
+>
+> Nên với \[x̂\*\]\_c, ta sẽ nhân với C⁻¹ để có \[x\*\]\_e
+>
+>
+>
+> Nhưng, ta sẽ khỏi cần vậy, khi chạy tính chuỗi "tọa độ của x̂1, x̂2,...thì tính luôn tọa độ e's luôn. Từ đó khi xong là có \[x\*\]\_e luôn.
+>
+>
 >
 > NHƯ VẬY, TA CHỈ CẦN DÙNG CÁCH THỨC NÀY ĐỂ TẠO CHUỖI {xk (=C⁻¹ x̂k)} NGAY TRONG THUẬT TOÁN MÀ KHÔNG CẦN TÍNH C⁻¹
 >
-> Thế thì, như vậy với việc đã có công thức của α^k, ta cần thêm pk. Chú ý lần nữa pk này là tọa độ của p^k trong basis e's, VỐN DĨ SẼ LÀ CÁI HƯỚNG HOÀN TOÀN KHÁC SO VỚI pk TRONG CG. (Y NHƯ NÓI CÁI CHUỖI {xk} MÀ MỖI ĐIỂM TƯƠNG ỨNG VỚI MỘT ĐIỂM x̂k ở ĐÂY SẼ HOÀN TOÀN KHÁC VỚI CHUỖI {xk} CỦA CG, VÌ NÓ SẼ ÍT ĐIỂM HƠN} 
 >
-> Để có pk (tức là bước tính pk+1, vì pk ở đây là kết quả pk+1 ở vòng lặp trước đó) thì theo thuật toán tường minh ta sẽ tính p^k+1 theo các bước của thuật toán thôi:
 >
-> βk+1 := r^k+1Tr^k+1 / r^kTr^k
+> Thế thì, như vậy với việc đã có công thức của α̂k, ta cần thêm pk. chú ý lần nữa pk này là tọa độ của p̂k trong basis e's, vốn dĩ sẽ là cái hướng hoàn toàn khác so với pk trong cg. (y như nói cái chuỗi {xk} mà mỗi điểm tương ứng với một điểm x̂k ở đây sẽ hoàn toàn khác với chuỗi {xk} của cg, vì nó sẽ ít điểm hơn}
 >
-> p^k+1 := -r^k+1 + β^k+1p^k
 >
-> Nhận xét, ta cần tính r^k+1, r^k, tính hai cái dot product, đem chia nhau, sau đó nhân scalar β^k+1 với p^k và cộng với -r^k+1. Mà để có r^k+1, và r^k thì như đã nói ta sẽ phải có cái nùi C⁻¹ᵀAC⁻¹, rất tốn kém. Và nếu xong hết để có p^k+1 thì lại phải dịch ra pk+1 = C⁻¹ p^k+1 để phục vụ cho (*) ở vòng sau.
+>
+> Để có pk (tức là bước tính pk+1, vì pk ở đây là kết quả pk+1 ở vòng lặp trước đó) thì theo thuật toán tường minh ta sẽ tính p̂k+1 theo các bước của thuật toán thôi:
+>
+> βk+1 :=r̂k+1ᵀr̂K+1 /r̂kᵀr̂K
+>
+> p̂k+1 := -r̂K+1 + β̂k+1p̂k
+>
+> Nhận xét, ta cần tínhr̂k+1,r̂k, tính hai cái dot product, đem chia nhau, sau đó nhân scalar β̂k+1 với p̂k và cộng với -r̂K+1. Mà để cór̂k+1, vàr̂k thì như đã nói ta sẽ phải có cái nùi C⁻¹ᵀAC⁻¹, rất tốn kém. Và nếu xong hết để có p̂k+1 thì lại phải dịch ra pk+1 = C⁻¹ p̂k+1 để phục vụ cho (\*) ở vòng sau.
 >
 > Vậy phải làm sao đó để có thể có pk+1 luôn, và đồng thời phải đảm bảo việc tính pk+1 rẻ.
 >
 > Để có công thức tính pk+1 ngay trong thuật toán, mình bắt đầu bằng cái này:
 >
-> p^k+1 := -r^k+1 + β^k+1p^k
+> p̂k+1 := -r̂K+1 + β̂k+1p̂k
 >
-> ⇔ C pk+1 = -C⁻¹ᵀrk+1 + β^k+1 C pk (thay các quan hệ vào)
+> ⇔ C pk+1 = -C⁻¹ᵀrk+1 + β̂k+1 C pk (thay các quan hệ vào)
 >
-> ⇔ C⁻¹C pk+1 = -C⁻¹C⁻¹ᵀrk+1 + C β^k+1 C⁻¹ pk (nhân C vào hai vế)
+> ⇔ C⁻¹C pk+1 = -C⁻¹C⁻¹ᵀrk+1 + C⁻¹ β̂k+1 C pk (nhân C⁻¹ vào hai vế)
 >
-> ⇔ pk+1 = -C⁻¹C⁻¹ᵀrk+1 + β^k+1 pk
+> ⇔ pk+1 = -C⁻¹C⁻¹ᵀrk+1 + β̂k+1 pk
 >
-> ⇔ pk+1 = -(CᵀC)⁻¹ rk+1 + β^k+1 pk
+> ⇔ pk+1 = -(CᵀC)⁻¹ rk+1 + β̂k+1 pk
 >
-> À, như vậy là ta sẽ cần (CᵀC)⁻¹ rk+1 bên cạnh β^k+1 sao cho tính toán rẻ thì ta sẽ có pk+1.
 >
-> Xét cái β^k+1 trước:
 >
-> β^k+1 := r^k+1Tr^k+1 / r^kTr^k
+> À, như vậy là ta sẽ cần (CᵀC)⁻¹ rk+1 bên cạnh β̂k+1 sao cho tính toán rẻ thì ta sẽ có pk+1.
 >
-> Thì ta cần có r^k+1, r^k, nhưng như đã nói, ta ko có hai cái này, nên tiếp tục mấy cái quan hệ trên, cụ thể là r^k = C⁻¹ᵀrk ta có:
+> Xét cái β̂k+1 trước:
 >
-> Nếu xét r^k+1Tr^k+1 = (C⁻¹ᵀrk+1)ᵀ(C⁻¹ᵀrk+1)
+> β̂k+1 :=r̂k+1ᵀr̂K+1 /r̂kᵀr̂K
 >
-> = rk+1TC⁻¹C⁻¹ᵀrk+1
+> Thì ta cần cór̂k+1,r̂k, nhưng như đã nói, ta ko có hai cái này, nên tiếp tục mấy cái quan hệ trên, cụ thể làr̂k = C⁻¹ᵀrk ta có:
 >
-> = rk+1T(CᵀC)⁻¹rk+1
+> Nếu xétr̂k+1ᵀr̂K+1 = (C⁻¹ᵀrk+1)ᵀ(C⁻¹ᵀrk+1)
 >
-> = rk+1TM⁻¹rk+1
+> = rk+1ᵀC⁻¹C⁻¹ᵀrk+1
 >
-> Tương tự, r^kTr^k = r^kTM⁻¹r^k
+> = rk+1ᵀ(CᵀC)⁻¹rk+1
 >
-> Do đó β^k+1 = r^k+1Tr^k+1 / r^kTr^k 
+> = rk+1ᵀM⁻¹rk+1
 >
-> = rk+1TM⁻¹rk+1 / rkᵀM⁻¹rk 
+> Tương tự, r̂kᵀr̂k = rkᵀM⁻¹rk
+>
+> Do đó β̂k+1 =r̂k+1ᵀr̂K+1 /r̂kᵀr̂K
+>
+> = rk+1ᵀM⁻¹rk+1 / rkᵀM⁻¹rk
+>
+>
+>
+> ---
+>
+>
 >
 > Như vậy có thể tổng kết lại bức tranh sẽ là như sau:
 >
-> Ta cần tính: 
+> Ta cần tính:
 >
-> 1) α^k = rkᵀM⁻¹rk / pkᵀApk
+> 1. α̂k = rkᵀM⁻¹rk / pkᵀApk
 >
-> 2) β^k+1 = rk+1TM⁻¹rk+1 / rkᵀM⁻¹rk 
+> 2. β̂k+1 = rk+1ᵀM⁻¹rk+1 / rkᵀM⁻¹rk
 >
-> 3) -(CᵀC)⁻¹ rk+1 = -M⁻¹ rk+1 để rồi có pk+1 = -(CᵀC)⁻¹ rk+1 + β^k+1 pk đóng vai pk ở vòng sau.
+> 3. \-(CᵀC)⁻¹ rk+1 = -M⁻¹ rk+1 để rồi có pk+1 = -(CᵀC)⁻¹ rk+1 + β̂k+1 pk đóng vai pk ở vòng sau.
 >
-> khi đó dựa vào (*) xk+1 = xk + α^k pk, ta sẽ về cơ bản là TẠO CHUỖI {xk} TƯƠNG ỨNG CHUỖI {x̂k} (là chuỗi hội tụ nhanh) NGAY TRONG THUẬN TOÁN PCG
+> khi đó dựa vào (\*) xk+1 = xk + α̂k pk, ta sẽ về cơ bản là TẠO CHUỖI {xk} TƯƠNG ỨNG CHUỖI {x̂k} (là chuỗi hội tụ nhanh) NGAY TRONG THUẬN TOÁN PCG
+>
+>
 >
 > Vậy vấn đề là làm sao để chi phí tính 3 cái trên rẻ.
 >
-> Đặt yk = M⁻¹ rk ⇔ M yk = rk 
+> Đặt yk = M⁻¹ rk ⇔ M yk = rk
 >
-> Nếu có thể chọn M = CᵀC sao cho vừa giúp thỏa yêu cầu **C khiến phân phối trị riêng của C⁻¹ᵀAC⁻¹ tốt** mà vừa **giúp giải yk = M⁻¹ rk nhanh**, thì việc tính α^k sẽ cơ bản là nhanh (nhanh hơn nhiều so với tính bằng r^kTr^k / p^kTC⁻¹ᵀAC⁻¹p^k)
+> Nếu có thể chọn M = CᵀC sao cho vừa giúp thỏa yêu cầu **C khiến phân phối trị riêng của C⁻¹ᵀAC⁻¹ tốt** mà vừa **giúp giải yk = M⁻¹ rk nhanh**, thì việc tính α̂k sẽ cơ bản là nhanh (nhanh hơn nhiều so với tính bằngr̂kᵀr̂K / p̂kᵀC⁻¹ᵀAC⁻¹p̂k)
 >
 > Tương tự, đặt yk+1 = M⁻¹ rk+1 ⇨ M yk+1 = rk+1
 >
-> ⇨ βk+1 = rk+1TM⁻¹rk+1 / rkᵀM⁻¹rk = rk+1Tyk+1 / rkᵀyk, nếu giải ra yk+1 nhanh thì tính βk+1 cũng nhanh (vì chỉ là tính hai cái dot product với rk và rk+1, dĩ nhiên trước đó ta phải có rk, rk+1)
+> ⇨ βk+1 = rk+1ᵀM⁻¹rk+1 / rkᵀM⁻¹rk = rk+1ᵀyk+1 / rkᵀyk, nếu giải ra yk+1 nhanh thì tính βk+1 cũng nhanh (vì chỉ là tính hai cái dot product với rk và rk+1, dĩ nhiên trước đó ta phải có rk, rk+1)
 >
-> Và với yk+1 = M⁻¹ rk+1 thì 3) cũng trở thành pk+1 = -M⁻¹ rk+1 + β^k+1 pk
+> Và với yk+1 = M⁻¹ rk+1 thì 3) cũng trở thành pk+1 = -M⁻¹ rk+1 + β̂k+1 pk
 >
-> = -yk+1 + β^k+1 pk và tới đây thì đã có hết rồi (đã có yk+1, β^k+1, pk)
+> = -yk+1 + β̂k+1 pk và tới đây thì đã có hết rồi (đã có yk+1, β̂k+1, pk)
 >
-> -----
+>
+>
+> ---
+>
+>
 >
 > Vẫn còn một vấn đề: Cần rk+1, tức là ta cần công thức update rk+1:
 >
-> r^k+1 = r^k + α^kC⁻¹ᵀAC⁻¹p^k
+> r̂K+1 =r̂k + α̂kC⁻¹ᵀAC⁻¹p̂k
 >
-> ⇔ C⁻¹ᵀrk+1 = C⁻¹ᵀrk + α^kC⁻¹ᵀAC⁻¹Cpk
+> ⇔ C⁻¹ᵀrk+1 = C⁻¹ᵀrk + α̂kC⁻¹ᵀAC⁻¹Cpk
 >
-> ⇔ C⁻¹ᵀrk+1 = C⁻¹ᵀrk + C⁻¹ᵀ α^k Apk
+> ⇔ C⁻¹ᵀrk+1 = C⁻¹ᵀrk + C⁻¹ᵀ α̂k Apk
 >
-> ⇔ CᵀC⁻¹ᵀrk+1 = CᵀC⁻¹ᵀrk + CᵀC⁻¹ᵀ α^k Apk
+> ⇔ CᵀC⁻¹ᵀrk+1 = CᵀC⁻¹ᵀrk + CᵀC⁻¹ᵀ α̂k Apk
 >
-> ⇔ rk+1 = rk + α^k Apk
+> ⇔ rk+1 = rk + α̂k Apk
 >
-> -----
+>
+>
+> ---
+>
+>
 >
 > NHƯ VẬY THUẬT TOÁN PCG SẼ LÀ NHƯ SAU:
 >
+> Chọn x0
+>
+> r0 = Ax0 - b
+>
+> Giải M y0 = r0 để có y0
+>
+> p0 = -y0
+>
 > Chạy vòng lặp k cho đến khi rk = 0:
 >
-> Giải M yk = rk để có yk
+> α̂k = rkᵀyk / pkᵀApk
 >
-> α^k = rkᵀyk / pkᵀApk
+> xk+1 := xk + α̂k pk
 >
-> xk+1 := xk + α^k pk
->
-> rk+1 = rk + α^k Apk
+> rk+1 = rk + α̂k Apk
 >
 > Giải M yk+1 = rk+1 để có yk+1
 >
-> βk+1 := rk+1Tyk+1 / rkᵀyk
+> βk+1 := rk+1ᵀyk+1 / rkᵀyk
 >
-> pk+1 := -yk+1 + β^k+1 pk
+> pk+1 := -yk+1 + β̂k+1 pk
 >
 > k := k + 1
+>
+>
 >
 > ĐÂY CHÍNH LÀ THUẬT TOÁN PCG TRONG SÁCH
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
 >
-> Bài giải thể hiện sự hiểu biết sâu sắc về thuật toán PCG, từ việc nhận diện vấn đề của tính toán tường minh đến việc thiết lập các mối quan hệ chuyển đổi để dẫn đến thuật toán PCG tiêu chuẩn. Các công thức và thuật toán cuối cùng đều chính xác và khớp với tài liệu. Tuy nhiên, để đảm bảo tính chặt chẽ toán học tuyệt đối, các bước suy luận về mối quan hệ giữa `p^k` và `pk` cũng như định nghĩa `A^ = CinvTACinv` (đặc biệt là việc giả định `CinvT = Cinv` hay `C` đối xứng) cần được làm rõ và biện minh một cách tường minh hơn.
+> Ghi chú xuất sắc! Bạn đã tự tay biến đổi và dẫn dắt trọn vẹn từng bước từ thuật toán CG trên biến đổi x̂ về thuật toán PCG (Algorithm 5.3) với ma trận M mà không cần tính C hay C⁻¹ một cách tường minh.
+>
+> **✓ Strengths**
+> - Dẫn dắt trực giác và bản chất toán học rất rõ ràng: giải thích cặn kẽ vì sao không biến đổi tường minh (chi phí tính C⁻¹ và C⁻¹ᵀAC⁻¹ quá đắt).
+> - Từng phép biến đổi đại số tuyến tính (cho αk, βk+1, xk+1, rk+1, pk+1) đều chính xác và chặt chẽ.
+> - Khéo léo đưa ra phép thế biến phụ y = M⁻¹r (giải hệ My = r) giúp hoàn thiện đúng dạng thuật toán 5.3 trong sách.
+>
+> **💡 Deeper notes**
+> - Trong thực tế triển khai, hệ My = r thường được giải bằng phép phân rã Cholesky không đầy đủ (Incomplete Cholesky) hoặc các phương pháp lặp/đa lưới (multigrid) thay vì tính nghịch đảo ma trận M, đảm bảo chi phí mỗi vòng lặp xấp xỉ O(n).
+> - Có một lỗi gõ nhỏ ở đoạn biểu diễn tọa độ: bạn viết '[x̂*]_c = C [x̂*]_e' (đúng ra là '[x*]_c = C [x*]_e' hoặc x̂* = C x*), tuy nhiên ngữ cảnh giải thích vẫn hoàn toàn chính xác.
 
 <br>
 
@@ -5513,6 +5545,18 @@
 
 > [!NOTE]
 > QUAY LẠI SAU
+
+> [!TIP]
+> 🤖 **AI Check** — 🔴 Critical issues — ❌ **0/100** · ✗ Fix first
+>
+> Ghi chú chưa có bất kỳ nội dung tóm tắt hay xử lý kiến thức nào từ tài liệu gốc. Bạn cần hoàn thiện các ý chính về bộ tiền điều kiện (practical preconditioners) trước khi tiếp tục.
+>
+> **🔴 Critical issues**
+>
+> **1.** *"QUAY LẠI SAU"*
+>
+> Chưa có nội dung học tập hoặc ghi chép nào được thực hiện đối với phần tài liệu này.
+>
 
 <br>
 
