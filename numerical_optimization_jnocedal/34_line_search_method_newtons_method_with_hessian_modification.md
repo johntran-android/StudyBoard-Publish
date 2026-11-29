@@ -147,9 +147,9 @@
 >
 > ⇨ k(A) = ||A|| . ||A⁻¹||
 >
-> = √ λmax(AᵀA) . √λmax(AᵀA⁻¹)
+> = √ λmax(AᵀA) . √λmax(AᵀA)⁻¹)
 >
-> Mà λ(AᵀA) thì chính là σ(A)² (cũng như λ(AᵀA⁻¹) = σ(A⁻¹)²
+> Mà λ(AᵀA) thì chính là σ(A)² (cũng như λ(AᵀA)⁻¹) = σ(A⁻¹)²
 >
 > ⇨ [max stret] = √λmax(AᵀA) = σmax(A)
 >
@@ -161,7 +161,7 @@
 >
 > k(A) = [stretching factor max] / [stretching factor min] = ||A|| ||A⁻¹||
 >
-> = √λmax(AᵀA) . √λmax(AᵀA⁻¹)
+> = √λmax(AᵀA) . √λmax(AᵀA)⁻¹)
 >
 > = √λmax(AᵀA) / √λmin(AᵀA) 
 >
