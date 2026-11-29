@@ -68,15 +68,15 @@
 >
 >
 >
-> = (1/2) \[(xᵀJᵀ + dxᵀJᵀ - yT)(Jx + Jdx - y) - (xᵀJᵀ - yT)(Jx - y)\]
+> = (1/2) \[(xᵀJᵀ + dxᵀJᵀ - yᵀ)(Jx + Jdx - y) - (xᵀJᵀ - yᵀ)(Jx - y)\]
 >
 >
 >
-> = (1/2) \[xᵀJᵀJx + dxᵀJᵀJx - yTJx + xᵀJᵀJdx + dxᵀJᵀJdx - yTJdx - xᵀJᵀy - dxᵀJᵀy + yTy - (xᵀJᵀJx - yTJx - xᵀJᵀy + yTy)\]
+> = (1/2) \[xᵀJᵀJx + dxᵀJᵀJx - yᵀJx + xᵀJᵀJdx + dxᵀJᵀJdx - yᵀJdx - xᵀJᵀy - dxᵀJᵀy + yᵀy - (xᵀJᵀJx - yᵀJx - xᵀJᵀy + yᵀy)\]
 >
 >
 >
-> = (1/2) \[xᵀJᵀJx + dxᵀJᵀJx - yTJx + xᵀJᵀJdx + dxᵀJᵀJdx - yTJdx - xᵀJᵀy - dxᵀJᵀy + yTy - xᵀJᵀJx + yTJx + xᵀJᵀy - yTy\]
+> = (1/2) \[xᵀJᵀJx + dxᵀJᵀJx - yᵀJx + xᵀJᵀJdx + dxᵀJᵀJdx - yᵀJdx - xᵀJᵀy - dxᵀJᵀy + yᵀy - xᵀJᵀJx + yᵀJx + xᵀJᵀy - yᵀy\]
 >
 >
 >
@@ -84,23 +84,23 @@
 >
 >
 >
-> = (1/2) \[2xᵀJᵀJdx - 2yTJdx\]
+> = (1/2) \[2xᵀJᵀJdx - 2yᵀJdx\]
 >
 >
 >
-> = (xᵀJᵀJ - yTJ)dx
+> = (xᵀJᵀJ - yᵀJ)dx
 >
 >
 >
-> = \[(xᵀJᵀ - yT)J\]dx
+> = \[(xᵀJᵀ - yᵀ)J\]dx
 >
 >
 >
-> Vậy tại đây ta có df = (xᵀJᵀJ - yTJ)dx
+> Vậy tại đây ta có df = (xᵀJᵀJ - yᵀJ)dx
 >
 >
 >
-> ⇨ ∇f(x) = \[(xᵀJᵀ - yT)J\]ᵀ = Jᵀ((xᵀJᵀ - yT)ᵀ = **Jᵀ(Jx - y)** → đây **chính là công thức trong sách.**
+> ⇨ ∇f(x) = \[(xᵀJᵀ - yᵀ)J\]ᵀ = Jᵀ((xᵀJᵀ - yᵀ)ᵀ = **Jᵀ(Jx - y)** → đây **chính là công thức trong sách.**
 >
 >
 >
@@ -290,27 +290,27 @@
 >
 >
 >
-> Tiếp, nhận ra AᵀA là Gram matrix, là matrix đối xứng, nên luôn tồn tại phép phân rã eigenvalue với bộ eigenvector vuông góc: (AᵀA) = Q Λ Qᵀ. ⇨ xᵀAᵀAx / xᵀx = xᵀQΛQᵀx / xᵀx. Bài toán trở thành maximize_x xᵀQΛQᵀx / xᵀx , đổi biến: Đặt y = Qᵀx ⇨ yTy = (xᵀQQᵀx) = xᵀx ta có bài toán maximize yTΛy / yTy
+> Tiếp, nhận ra AᵀA là Gram matrix, là matrix đối xứng, nên luôn tồn tại phép phân rã eigenvalue với bộ eigenvector vuông góc: (AᵀA) = Q Λ Qᵀ. ⇨ xᵀAᵀAx / xᵀx = xᵀQΛQᵀx / xᵀx. Bài toán trở thành maximize_x xᵀQΛQᵀx / xᵀx , đổi biến: Đặt y = Qᵀx ⇨ yᵀy = (xᵀQQᵀx) = xᵀx ta có bài toán maximize yᵀΛy / yᵀy
 >
 >
 >
-> Σi λmin(AᵀA) yi² ≤ yTΛy = Σi λi yi² ≤ Σi λmax(AᵀA) yi²
+> Σi λmin(AᵀA) yi² ≤ yᵀΛy = Σi λi yi² ≤ Σi λmax(AᵀA) yi²
 >
 >
 >
-> ⇔ λmin(AᵀA) Σi yi² ≤ yTΛy = Σi λi yi² ≤ λmax(AᵀA) Σi yi²
+> ⇔ λmin(AᵀA) Σi yi² ≤ yᵀΛy = Σi λi yi² ≤ λmax(AᵀA) Σi yi²
 >
 >
 >
-> ⇔ λmin(AᵀA) ||y||² ≤ yTΛy = Σi λi yi² ≤ λmax(AᵀA) ||y||²
+> ⇔ λmin(AᵀA) ||y||² ≤ yᵀΛy = Σi λi yi² ≤ λmax(AᵀA) ||y||²
 >
 >
 >
-> ⇨ λmin(AᵀA) ≤ yTΛy / yTy = Σi λi yi² ≤ λmax(AᵀA)
+> ⇨ λmin(AᵀA) ≤ yᵀΛy / yᵀy = Σi λi yi² ≤ λmax(AᵀA)
 >
 >
 >
-> ⇨ yTΛy / yTy, cũng là ||Ax||² / ||x||² đạt max = λmax(AᵀA) và đạt min = λmin(AᵀA)
+> ⇨ yᵀΛy / yᵀy, cũng là ||Ax||² / ||x||² đạt max = λmax(AᵀA) và đạt min = λmin(AᵀA)
 >
 >
 >
@@ -814,7 +814,7 @@
 >
 >
 >
-> = yT Λ y (đặt y = Qᵀx, vì Q orthogonal ||y|| = ||x||)
+> = yᵀ Λ y (đặt y = Qᵀx, vì Q orthogonal ||y|| = ||x||)
 >
 >
 >
