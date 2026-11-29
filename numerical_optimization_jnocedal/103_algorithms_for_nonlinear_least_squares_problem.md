@@ -245,7 +245,7 @@
 > [!NOTE]
 > Ôn lại chút xíu, nói một cách ngắn gọn thì Gauss Newton method là khi ta dùng JkᵀJk (vốn chỉ là phần thứ nhất trong công thức của Hessian = ∇²fk = JkᵀJk + term thứ 2) để xấp xỉ Hessian, và đây là một ưu điểm của bài toán least square vì thực tế thường cho phép xấp xỉ này, và cũng như là nhờ vậy, việc có Hessian trở nên không tốn kém mấy. Và như vậy, công thức Newton step trở thành công thức Gauss Newton: pkGN = -(JkᵀJk)⁻¹ Jkᵀr, là solution của (JkᵀJk) pkGN = -Jkᵀr → Công thức này chính là 10.23,
 >
-> Vậy thì ở đây ta sẽ nhớ lại bài toán linear least square: Nói một cách ngắn gọn, là khi residual r(x) là tuyến tính (tí quay lại chỗ này), để rồi có dạng r(x) = Jx - y. Khi đó objective là (1/2)||r(x)||² = (1/2)(Jx - y)ᵀ(Jx - y) = (1/2)(xᵀJᵀ - yT)(Jx - y) = (1/2)xᵀJᵀJx - (1/2)yTJx - (1/2)xᵀJᵀy + (1/2)yTy = (1/2)xᵀJᵀJx - yTJx + (1/2)yTy. Và gradient lúc này là JᵀJx-Jᵀy và Hessian là JᵀJ.
+> Vậy thì ở đây ta sẽ nhớ lại bài toán linear least square: Nói một cách ngắn gọn, là khi residual r(x) là tuyến tính (tí quay lại chỗ này), để rồi có dạng r(x) = Jx - y. Khi đó objective là (1/2)||r(x)||² = (1/2)(Jx - y)ᵀ(Jx - y) = (1/2)(xᵀJᵀ - yᵀ)(Jx - y) = (1/2)xᵀJᵀJx - (1/2)yᵀJx - (1/2)xᵀJᵀy + (1/2)yᵀy = (1/2)xᵀJᵀJx - yᵀJx + (1/2)yᵀy. Và gradient lúc này là JᵀJx-Jᵀy và Hessian là JᵀJ.
 >
 > Lúc này bài toán minimize hàm ||r(x)||², là bài toán tối ưu hàm quadratic, có closed form solution: là nghiệm của phương trình normal equation: JᵀJx - Jᵀy = 0 ⇔ JᵀJx = Jᵀy → đây là 10.14.
 >
