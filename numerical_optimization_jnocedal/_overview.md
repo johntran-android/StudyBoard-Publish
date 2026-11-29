@@ -12,7 +12,7 @@ Vì Deep Learning (DL) chủ yếu là giải bài toán **Tối ưu hóa không
 
 ### 🔥 MỨC ĐỘ 1: SỐNG CHẾT PHẢI ĐỌC (The Deep Learning Core)
 
-*(Đây là những chương giải thích trực tiếp cơ chế hoạt động của PyTorch/TensorFlow)*
+*(Đây là những chương giải thích trực tiếp cơ chế hoạt động của Pyᵀorch/TensorFlow)*
 
 \- **Chapter 2: Fundamentals of Unconstrained Optimization**
 \- **Tại sao:** Đây là nền tảng. Mày sẽ hiểu thế nào là Global vs Local Minima, Convexity (Lồi) và tại sao bài toán không lồi (Non-convex) của Neural Network lại khó giải.
@@ -29,7 +29,7 @@ Vì Deep Learning (DL) chủ yếu là giải bài toán **Tối ưu hóa không
 \- **Chapter 8: Calculating Derivatives**
 \- **Tại sao:** Đây là chương **QUAN TRỌNG NHẤT** về mặt kỹ thuật.
 \- **Nội dung:** Nó nói về Finite Differencing (Sai phân hữu hạn) và quan trọng hơn cả: **Automatic Differentiation (AutoDiff)**.
-\- **Liên hệ:** **Backpropagation** trong Deep Learning chính là Reverse-mode AutoDiff. Đọc chương này mày sẽ hiểu tại sao `loss.backward()` trong PyTorch lại thần thánh như vậy.
+\- **Liên hệ:** **Backpropagation** trong Deep Learning chính là Reverse-mode AutoDiff. Đọc chương này mày sẽ hiểu tại sao `loss.backward()` trong Pyᵀorch lại thần thánh như vậy.
 
  
 
