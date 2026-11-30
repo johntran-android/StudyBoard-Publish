@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1795648886968,
+  "publishedAt": 1796082765757,
   "sections": [
     {
       "title": "📋 Overview",
@@ -321,16 +321,16 @@
       "imageCount": 7
     },
     {
-      "title": "4.1.1 Discriminant Functions",
-      "path": "pattern_recognition_machine_learning_cbishop/411_discriminant_functions.md",
-      "noteCount": 1,
-      "imageCount": 3
-    },
-    {
       "title": "4.1.3 Least squares for classification",
       "path": "pattern_recognition_machine_learning_cbishop/413_least_squares_for_classification.md",
       "noteCount": 7,
       "imageCount": 13
+    },
+    {
+      "title": "4.1.1 Discriminant Functions",
+      "path": "pattern_recognition_machine_learning_cbishop/411_discriminant_functions.md",
+      "noteCount": 1,
+      "imageCount": 3
     },
     {
       "title": "4.1.4 Fisher's linear discriminant",
@@ -605,8 +605,14 @@
     {
       "title": "5.5.7 Soft weight sharing",
       "path": "pattern_recognition_machine_learning_cbishop/557_soft_weight_sharing.md",
-      "noteCount": 4,
+      "noteCount": 5,
       "imageCount": 12
+    },
+    {
+      "title": "5.6. Mixture Density Networks",
+      "path": "pattern_recognition_machine_learning_cbishop/56_mixture_density_networks.md",
+      "noteCount": 5,
+      "imageCount": 11
     },
     {
       "title": "5.7 Ex",
@@ -627,8 +633,8 @@
       "imageCount": 7
     }
   ],
-  "totalNotes": 539,
-  "totalImages": 926,
+  "totalNotes": 545,
+  "totalImages": 937,
   "videos": [
     {
       "id": "2aWLf4m1SxY",
