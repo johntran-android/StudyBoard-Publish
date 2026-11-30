@@ -1,6 +1,6 @@
 # 5.5.7 Soft weight sharing
 
-📊 **Progress:** `4` Notes | `12` Screenshots | `4` AI Reviews
+📊 **Progress:** `5` Notes | `12` Screenshots | `4` AI Reviews
 
 ---
 <a id="node-k7zk8tb"></a>
@@ -839,6 +839,9 @@
 <p align="center"><kbd><img src="assets/c4lb8m8jlwg.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/fbbyridx3dp.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Quay lại sau
 
 <br>
 
