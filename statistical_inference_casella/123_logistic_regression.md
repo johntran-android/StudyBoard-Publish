@@ -1,6 +1,6 @@
 # 12.3 Logistic Regression
 
-📊 **Progress:** `9` Notes | `14` Screenshots | `9` AI Reviews
+📊 **Progress:** `11` Notes | `17` Screenshots | `11` AI Reviews
 
 ---
 <a id="node-holzhx7"></a>
@@ -1289,6 +1289,206 @@
 > **💡 Deeper notes**
 > - Hiện tượng MLE không tồn tại ở giá trị hữu hạn như trong bài tập này được gọi là vấn đề phân tách dữ liệu (complete separation hoặc quasi-complete separation) trong hồi quy logistic.
 > - Khi tìm nghiệm θ1 = 1, giá trị cực đại nằm ở biên của không gian tham số [0, 1], vì vậy việc đạo hàm bằng 0 không áp dụng được tại điểm biên mà phải dựa vào tính đơn điệu.
+
+<br>
+
+<a id="node-z2j5ode"></a>
+
+###### Example 12.3.1 Challenger Data
+
+<p align="center"><kbd><img src="assets/o8jj4r20xd.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Giả định về phân phối xác suất sinh dữ liệu.
+>
+>
+>
+> (x1,y1), (x2,y2)....(xn, yn)
+>
+>
+>
+> Giả định: 
+>
+>
+>
+> x1,x2,...chỉ là những giá trị đã biết trước
+>
+>
+>
+> y1,y2,....là observed values của các random variable Y1,Y2,...Yn, độc lập.
+>
+>
+>
+> Yi \~ Bern(π(xi)), P(Yi=1|xi) = π(xi) = σ(α + βxi). 
+>
+>
+>
+> P(Yi=yi|xi) = \[π(xi)\]^yi × \[1 - π(xi)\]^(1-yi)
+>
+>
+>
+> ---
+>
+>
+>
+> Joint pmf: 
+>
+>
+>
+> f(y1,y2,....,x1,x2,..)
+>
+>
+>
+> P(Y1=y1, Y2=y2....|x1,x2,..)
+>
+>
+>
+> = P(Y1=y1|x1)P(Y2=y2|x2).... 
+>
+>
+>
+> = Πi \[π(xi)\]^yi × \[1 - π(xi)\]^(1-yi)
+>
+>
+>
+> = Πi \[σ(α + βxi)\]^yi × \[1 - σ(α + βxi)\]^(1-yi)
+>
+>
+>
+> Likelihood L(α,β|𝐱,𝐲) = joint pmf evaluate tại data (x1,y1), (x2,y2),...
+>
+>
+>
+> L(α,β|𝐱,𝐲) = Πi \[σ(α + βxi)\]^yi × \[1 - σ(α + βxi)\]^(1-yi)
+>
+>
+>
+> Log likelihood: log {Πi \[σ(α + βxi)\]^yi × \[1 - σ(α + βxi)\]^(1-yi)}
+>
+>
+>
+> = Σi {log \[σ(α + βxi)\]^yi + log \[1 - σ(α + βxi)\]^(1-yi)}
+>
+>
+>
+> = Σi {yi log \[σ(α + βxi)\] + (1-yi) log \[1 - σ(α + βxi)\]}
+>
+>
+>
+> = Σi {yi log \[σ(α + βxi)\] + log \[1 - σ(α + βxi)\] - yi log \[1 - σ(α + βxi)\]}
+>
+>
+>
+> = Σi {yi log \[σ(α + βxi)\] - yi log \[1 - σ(α + βxi)\] + log \[1 - σ(α + βxi)\]}
+>
+>
+>
+> = Σi {yi \[log \[σ(α + βxi)\] - log \[1 - σ(α + βxi)\]\] + log \[1 - σ(α + βxi)\]}
+>
+>
+>
+> = Σi {yi \[log \[σ(α + βxi)/(1 - σ(α + βxi)\] + log \[1 - σ(α + βxi)\]}
+>
+>
+>
+> Lấy đạo hàm theo α, β và dùng thuật toán để giải ta sẽ có MLE của α, β (ko có công thức nghiệm đóng)
+>
+>
+>
+> ---
+>
+>
+>
+> α̂ = 15.043, β̂ = -0.232
+>
+>
+>
+> Maximum Likelihood Estimate
+>
+>
+>
+> Yi \~ Bern(π(xi)), π(xi) = σ(α + βxi)
+>
+>
+>
+> ML estimate của  π(xi) = σ(α̂  + β̂ xi)
+>
+>
+>
+> Với xi = 31 độ F, π(xi), P(Yi=1|xi) = σ(α̂  + β̂ xi)|xi=31 độ F
+>
+>
+>
+> = σ(15.043 -0.232 × 31)
+>
+>
+>
+> = 0.99961
+>
+>
+>
+> Có nghĩa là, với xi = 31, và dùng MLE của α, β, thì dự đoán Y=1 lên tới 99.96%
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=ep2pXPzn1IQ)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, trình bày mạch lạc từ giả định mô hình Bernoulli/Logistic regression, thiết lập hàm log-likelihood đến việc kiểm chứng lại kết quả dự báo tại 31°F theo ví dụ trong sách.
+>
+> **✓ Strengths**
+> - Xác định chính xác mô hình xác suất điều kiện Bernoulli với hàm liên kết sigmoid/logistic cho biến cố O-ring hỏng.
+> - Khai triển hàm log-likelihood chuẩn xác và hiểu rõ bài toán tối ưu MLE cho hồi quy logistic không có nghiệm đóng (closed-form solution).
+> - Thực hiện phép tính kiểm chứng chính xác xác suất hỏng hóc 99.96% tại nhiệt độ 31°F tương ứng với số liệu của thảm họa Challenger.
+>
+> **💡 Deeper notes**
+> - Khai triển log-likelihood có thể rút gọn thêm một bước rất đẹp nhờ tính chất của hàm sigmoid: log[σ(z)/(1 - σ(z))] chính là logit(σ(z)) = z = α + βx_i, và log[1 - σ(z)] = -log(1 + e^(α + βx_i)).
+> - Ký hiệu 'f(y1,y2,...,x1,x2,...)' ban đầu có thể dễ gây nhầm lẫn là hàm mật độ đồng thời của cả Y và X, dù các dòng sau bạn đã viết rõ ràng dưới dạng xác suất có điều kiện P(Y|X).
+
+<br>
+
+<a id="node-qjr2c3j"></a>
+
+###### Grouped Data Binomial Likelihood
+
+<p align="center"><kbd><img src="assets/n2guny6xcs.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/gm2rw11i2p7.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Phần này đại ý là mô hình logistic regression đang giả định là mỗi giá trị xi sẽ chỉ có một observed value của yi mà thôi
+>
+>
+>
+> Nếu như thay vào đó, mỗi value xi có thể có nhiều observed value Yi. Đây sẽ là mô hình khác
+>
+>
+>
+> Ta sẽ xét likelihood cho dạng tình huống này
+>
+>
+>
+> x1,...xJ
+>
+>
+>
+> nj là số observed value tại xj
+>
+>
+>
+> y\*1, y\*2,... là là số success trong nj oservation. Khi đó, nó sẽ là  observed values của các random variable Y\*j độc lập, \~ binomial(nj, π(xj))
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ⚠️ **88/100** · ✓ Move on
+>
+> Ghi chú tóm tắt rất chính xác bối cảnh dữ liệu nhóm khi có nhiều quan sát Bernoulli tại mỗi giá trị của biến giải thích dẫn đến phân phối nhị thức.
+>
+> **✓ Strengths**
+> - Nắm bắt chính xác việc chuyển từ quan sát Bernoulli đơn lẻ sang mô hình nhị thức với tổng số lần thành công Y_j* ~ binomial(n_j, π(x_j)).
+> - Hiểu đúng ký hiệu và cấu trúc dữ liệu với J giá trị phân biệt của biến dự báo x.
+>
+> **💡 Deeper notes**
+> - Hàm likelihood trong tài liệu bỏ qua hệ số tổ hợp C(n_j, y_j*) vì nó không phụ thuộc vào tham số (α, β), do đó các phương trình likelihood cực đại hóa (score equations) không bị ảnh hưởng.
 
 <br>
 
