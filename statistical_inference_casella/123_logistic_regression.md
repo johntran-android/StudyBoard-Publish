@@ -1477,6 +1477,38 @@
 >
 >
 > y\*1, y\*2,... là là số success trong nj oservation. Khi đó, nó sẽ là  observed values của các random variable Y\*j độc lập, \~ binomial(nj, π(xj))
+>
+>
+>
+> PMF: P(Y\*j = y\*j) = (nj choose π(xj)) π(xj)^y\*j × (1-π(xj))^(nj-y\*j)
+>
+>
+>
+> Joint pmf:
+>
+>
+>
+> Πj P(Y\*j = y\*j) = Πj (nj choose π(xj)) π(xj)^y\*j × (1-π(xj))^(nj-y\*j)
+>
+>
+>
+> Likelihood = joint pmf tại dat values:
+>
+>
+>
+> L(α, β|𝐲\*,𝐱) = Πj (nj choose π(xj)) π(xj)^y\*j × (1-π(xj))^(nj-y\*j)
+>
+>
+>
+> = Πj (nj choose π(xj)) \[σ(α + βxj)\]^y\*j × (1-σ(α + βxj))^(nj-y\*j)
+>
+>
+>
+> hay trong sách là Πj (nj choose π(xj)) Fj^y\*j × (1-Fj)^(nj-y\*j)
+>
+>
+>
+> Likelihood equation như sách
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ⚠️ **88/100** · ✓ Move on
