@@ -1,6 +1,6 @@
 {
   "title": "Statistical Inference - Casella",
-  "publishedAt": 1795826894896,
+  "publishedAt": 1796061506856,
   "sections": [
     {
       "title": "📋 Overview",
@@ -329,13 +329,24 @@
     {
       "title": "12.3 Logistic Regression",
       "path": "statistical_inference_casella/123_logistic_regression.md",
-      "noteCount": 9,
-      "imageCount": 14
+      "noteCount": 11,
+      "imageCount": 17
     }
   ],
-  "totalNotes": 953,
-  "totalImages": 1276,
+  "totalNotes": 955,
+  "totalImages": 1279,
   "videos": [
+    {
+      "id": "ep2pXPzn1IQ",
+      "title": "Làm sao logistic regression dự đoán thảm họa tàu Challenger ở 31°F?",
+      "uploadedAt": 1796059360430,
+      "at": [
+        "Section 12.3.2 Estimation",
+        "12.3.1 The Model",
+        "Section 12.3 Logistic Regression",
+        "12.3 LOGISTIC REGRESSION"
+      ]
+    },
     {
       "id": "ciIfBvGwo9w",
       "title": "Vì sao MLE của Logistic Regression không tồn tại với extreme data?",
