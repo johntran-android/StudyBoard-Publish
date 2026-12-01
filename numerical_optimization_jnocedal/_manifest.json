@@ -1,6 +1,6 @@
 {
   "title": "Numerical Optimization_J.Nocedal",
-  "publishedAt": 1796145505069,
+  "publishedAt": 1796148510125,
   "sections": [
     {
       "title": "📋 Overview",
@@ -260,28 +260,8 @@
   "videos": [
     {
       "id": "h9LjOsBxP8s",
-      "title": "Tỷ số (√κ - 1)/(√κ + 1) đánh giá sai số conjugate gradient thế nào? (phần 4)",
+      "title": "Ôn lại condition number và tỷ số (√κ - 1)/(√κ + 1) đánh giá sai số conjugate gradient thế nào?",
       "uploadedAt": 1796143435583,
-      "at": [
-        "5.1 The Linear Conjugate Gradient Method",
-        "5.1 Linear Conjugate Gradient",
-        "5.1 Linear Conjugate Gradient"
-      ]
-    },
-    {
-      "id": "WoG96CH6Szg",
-      "title": "Tại sao condition number nhỏ giúp conjugate gradient hội tụ nhanh? (phần 3)",
-      "uploadedAt": 1796142644742,
-      "at": [
-        "5.1 The Linear Conjugate Gradient Method",
-        "5.1 Linear Conjugate Gradient",
-        "5.1 Linear Conjugate Gradient"
-      ]
-    },
-    {
-      "id": "UaXk778wf-U",
-      "title": "Vì sao condition number bằng tỷ số giữa λ_max và λ_min? (phần 2)",
-      "uploadedAt": 1796096325545,
       "at": [
         "5.1 The Linear Conjugate Gradient Method",
         "5.1 Linear Conjugate Gradient",
