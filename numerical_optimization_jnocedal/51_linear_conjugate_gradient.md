@@ -4787,100 +4787,6 @@
 <p align="center"><kbd><img src="assets/c58buklpcz.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> ||A|| = sup_x ||Ax||/||x|| stretch factor lớn nhất
->
->
->
-> inf_x ||Ax||/||x|| stretch factor nhỏ nhất
->
->
->
-> κ(A) = sup_x ||Ax||/||x|| / inf_x ||Ax||/||x||
->
->
->
-> ---
->
->
->
-> maximize_x ||Ax||/||x||
->
->
->
-> tương đương 
->
->
->
-> maximize_x (||Ax||/||x||)² = (Ax)ᵀ(Ax) / xᵀx (||u||² = uᵀu)
->
->
->
-> = xᵀAᵀAx / xᵀx 
->
->
->
-> A đối xứng xác định dương.
->
->
->
-> Luôn có đủ n eigenvector độc lập, từ đó luôn có thể tồn tại phép eigendecomposition: A = S Λ S⁻¹ 
->
->
->
-> Còn có thể chọn bộ n eigenvector orthonormal: Q orthogonal matrix
->
->
->
-> A = Q Λ Qᵀ
->
->
->
-> ⇒ xᵀAᵀAx / xᵀx = xᵀ(Q Λ Qᵀ)ᵀ(Q Λ Qᵀ)x / xᵀx
->
->
->
-> = xᵀQΛᵀQᵀQΛQᵀx / xᵀx
->
->
->
-> = xᵀQΛ²Qᵀx / xᵀx
->
->
->
-> y = Qᵀx
->
->
->
-> .. = yᵀΛ²y / xᵀx 
->
->
->
-> = (λ1² y1² + λ2² y2² + ...) / xᵀx
->
->
->
-> λmin(A) ≤ λi ≤ λmax(A) ∀i
->
->
->
-> λmin(A) ≤ λ1 ≤ λmax(A), λmin(A) ≤ λ2 ≤ λmax(A),....
->
->
->
-> ⇔ λmin(A)²y1² ≤ λ1²y1² ≤ λmax(A)² y1², λmin(A)² y2² ≤ λ2² y2² ≤ λmax(A)² y2²,....
->
->
->
-> Cộng vế theo vế:
->
->
->
-> λmin(A)²y1² + λmin(A)² y2² + .. ≤ λ1²y1² 
->
->
->
->
->
 > Đại ý là. ông nói có một biểu thức nữa thể hiện tính chất hội tụ của thuật toán CG và cái này thì dựa vào condition number của matrix A:
 >
 >
@@ -5143,7 +5049,9 @@
 >
 > = λmax(A) / λmin(A) chính là λn(A) / λ1(A) như ghi trong sách
 
-📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=UaXk778wf-U)
+📹 Video 1: [Vì sao condition number bằng tỷ số giữa λ_max và λ_min? (phần 2)](https://youtu.be/UaXk778wf-U)
+
+📹 Video 2: [Tại sao condition number nhỏ giúp conjugate gradient hội tụ nhanh? (phần 3)](https://www.youtube.com/watch?v=WoG96CH6Szg)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
@@ -5253,6 +5161,52 @@
 <p align="center"><kbd><img src="assets/77uq88r2uw3.png" width="80%"></kbd></p>
 
 > [!NOTE]
+> Ax = b
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
 > Đại ý là, tác giả nói ta thật ra không cần phải tiến hành cái bước đổi biến một cách explicitly. Là sao ta?
 >
 > → Đại khái là, nếu làm **EXPLICITLY**, thì mình sẽ dùng C, C⁻¹ để đổi biến như vừa nói, và chuyển qua giải bài toán minimize hàm φ^(x̂) = (1/2)x̂T(C⁻¹ᵀAC⁻¹)x̂- (C⁻¹ᵀb)ᵀx̂. Rồi áp dụng thuật toán CG vào bài toán này.
@@ -5491,7 +5445,7 @@
 >
 > p̂k+1 := -r̂K+1 + β̂k+1p̂k
 >
-> Nhận xét, ta cần tínhr̂k+1,r̂k, tính hai cái dot product, đem chia nhau, sau đó nhân scalar β̂k+1 với p̂k và cộng với -r̂K+1. Mà để cór̂k+1, vàr̂k thì như đã nói ta sẽ phải có cái nùi C⁻¹ᵀAC⁻¹, rất tốn kém. Và nếu xong hết để có p̂k+1 thì lại phải dịch ra pk+1 = C⁻¹ p̂k+1 để phục vụ cho (\*) ở vòng sau.
+> Nhận xét, ta cần tính r̂k+1,r̂k, tính hai cái dot product, đem chia nhau, sau đó nhân scalar β̂k+1 với p̂k và cộng với -r̂K+1. Mà để cór̂k+1, vàr̂k thì như đã nói ta sẽ phải có cái nùi C⁻¹ᵀAC⁻¹, rất tốn kém. Và nếu xong hết để có p̂k+1 thì lại phải dịch ra pk+1 = C⁻¹ p̂k+1 để phục vụ cho (\*) ở vòng sau.
 >
 > Vậy phải làm sao đó để có thể có pk+1 luôn, và đồng thời phải đảm bảo việc tính pk+1 rẻ.
 >
