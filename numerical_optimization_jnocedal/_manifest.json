@@ -1,6 +1,6 @@
 {
   "title": "Numerical Optimization_J.Nocedal",
-  "publishedAt": 1796144308919,
+  "publishedAt": 1796145505069,
   "sections": [
     {
       "title": "📋 Overview",
@@ -258,6 +258,16 @@
   "totalNotes": 456,
   "totalImages": 712,
   "videos": [
+    {
+      "id": "h9LjOsBxP8s",
+      "title": "Tỷ số (√κ - 1)/(√κ + 1) đánh giá sai số conjugate gradient thế nào? (phần 4)",
+      "uploadedAt": 1796143435583,
+      "at": [
+        "5.1 The Linear Conjugate Gradient Method",
+        "5.1 Linear Conjugate Gradient",
+        "5.1 Linear Conjugate Gradient"
+      ]
+    },
     {
       "id": "WoG96CH6Szg",
       "title": "Tại sao condition number nhỏ giúp conjugate gradient hội tụ nhanh? (phần 3)",
