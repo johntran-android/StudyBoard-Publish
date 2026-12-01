@@ -5053,6 +5053,8 @@
 
 📹 Video 2: [Tại sao condition number nhỏ giúp conjugate gradient hội tụ nhanh? (phần 3)](https://www.youtube.com/watch?v=WoG96CH6Szg)
 
+📹 Video 3: [Tỷ số (√κ - 1)/(√κ + 1) đánh giá sai số conjugate gradient thế nào? (phần 4)](https://www.youtube.com/watch?v=h9LjOsBxP8s)
+
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
 >
@@ -5161,7 +5163,67 @@
 <p align="center"><kbd><img src="assets/77uq88r2uw3.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Ax = b
+> Ax = b 
+>
+>
+>
+> Đối xứng xác định dương: mọi eigenvalue đều dương, tích eigenvalue &gt; 0 ⇔ det (A) &gt; 0 ⇒ A invertible / non singular
+>
+>
+>
+> minimize Φ(x) = (1/2)xᵀAx - bᵀx 
+>
+>
+>
+> ---
+>
+>
+>
+> x, \[x\]\_v
+>
+>
+>
+> T(x), \[T(x)\]\_w
+>
+>
+>
+> \[T(x)\]\_w = A \[x\]\_v
+>
+>
+>
+> A: cột j của A chính là: \[T(vj)\]\_w
+>
+>
+>
+> T(x) = x
+>
+>
+>
+> A: cột j của A chính là: \[vj\]\_w
+>
+>
+>
+> Nên v1 = a11 w1 + a21 w2 + .. ⇒ \[v1\]\_e = \[a11 w1 + a21 w2 + ..\]\_e
+>
+>
+>
+> ⇔ \[v1\]\_e = a11 \[w1\]\_e + a21 \[w2\]\_e + ..
+>
+>
+>
+> tương tự \[v21\]\_e = a12 \[w1\]\_e + a22 \[w2\]\_e
+>
+>
+>
+> ..
+>
+>
+>
+> V = W A hay A = W V⁻¹
+>
+>
+>
+> Khi đó để chuyển từ tọa độ e's sang q
 >
 >
 >
