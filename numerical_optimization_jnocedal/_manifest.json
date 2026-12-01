@@ -1,6 +1,6 @@
 {
   "title": "Numerical Optimization_J.Nocedal",
-  "publishedAt": 1796098105620,
+  "publishedAt": 1796144308919,
   "sections": [
     {
       "title": "📋 Overview",
@@ -258,6 +258,16 @@
   "totalNotes": 456,
   "totalImages": 712,
   "videos": [
+    {
+      "id": "WoG96CH6Szg",
+      "title": "Tại sao condition number nhỏ giúp conjugate gradient hội tụ nhanh? (phần 3)",
+      "uploadedAt": 1796142644742,
+      "at": [
+        "5.1 The Linear Conjugate Gradient Method",
+        "5.1 Linear Conjugate Gradient",
+        "5.1 Linear Conjugate Gradient"
+      ]
+    },
     {
       "id": "UaXk778wf-U",
       "title": "Vì sao condition number bằng tỷ số giữa λ_max và λ_min? (phần 2)",
