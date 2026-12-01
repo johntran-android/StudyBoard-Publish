@@ -5049,11 +5049,7 @@
 >
 > = λmax(A) / λmin(A) chính là λn(A) / λ1(A) như ghi trong sách
 
-📹 Video 1: [Vì sao condition number bằng tỷ số giữa λ_max và λ_min? (phần 2)](https://youtu.be/UaXk778wf-U)
-
-📹 Video 2: [Tại sao condition number nhỏ giúp conjugate gradient hội tụ nhanh? (phần 3)](https://www.youtube.com/watch?v=WoG96CH6Szg)
-
-📹 Video 3: [Tỷ số (√κ - 1)/(√κ + 1) đánh giá sai số conjugate gradient thế nào? (phần 4)](https://www.youtube.com/watch?v=h9LjOsBxP8s)
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=h9LjOsBxP8s)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
@@ -5163,7 +5159,7 @@
 <p align="center"><kbd><img src="assets/77uq88r2uw3.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Ax = b 
+> Ax = b
 >
 >
 >
@@ -5171,7 +5167,7 @@
 >
 >
 >
-> minimize Φ(x) = (1/2)xᵀAx - bᵀx 
+> minimize Φ(x) = (1/2)xᵀAx - bᵀx
 >
 >
 >
@@ -5199,31 +5195,123 @@
 >
 >
 >
-> A: cột j của A chính là: \[vj\]\_w
+> A: cột 2 của A chính là: \[v2\]\_w
 >
 >
 >
-> Nên v1 = a11 w1 + a21 w2 + .. ⇒ \[v1\]\_e = \[a11 w1 + a21 w2 + ..\]\_e
+> v1 = a11 w1 + a21 w2 + ..
 >
 >
 >
-> ⇔ \[v1\]\_e = a11 \[w1\]\_e + a21 \[w2\]\_e + ..
+> \[v1\]\_e = \[a11 w1 + a21 w2 + ..\]\_e = a11 \[w1\]\_e + a21 \[w2\]\_e + ..
 >
 >
 >
-> tương tự \[v21\]\_e = a12 \[w1\]\_e + a22 \[w2\]\_e
+> v2 = a12 w1 + a22 w2 + ..
 >
 >
 >
-> ..
+> \[v2\]\_e = \[a12 w1 + a22 w2 + ..\]\_e = a12 \[w1\]\_e + a22 \[w2\]\_e + ...
 >
 >
 >
-> V = W A hay A = W V⁻¹
+> V = W A ⇔ A = W⁻¹ V
 >
 >
 >
-> Khi đó để chuyển từ tọa độ e's sang q
+> Chuyển cở sở v's sang w's: A = W⁻¹ V
+>
+>
+>
+> \[x\]\_e sang \[x\]\_u
+>
+>
+>
+> A = U⁻¹ I = U⁻¹
+>
+>
+>
+> \[x\]\_u = U⁻¹ \[x\]\_e
+>
+>
+>
+> ---
+>
+>
+>
+> x̂ = Cx ⇔ C⁻¹ x̂ = x
+>
+>
+>
+> \[x\]\_d = C \[x\]\_e = (D)⁻¹ \[x\]\_e (D = C⁻¹)
+>
+>
+>
+> minimize φ̂(x̂) = (1/2)(C⁻¹ x̂ )ᵀA(C⁻¹ x̂ ) - bᵀ(C⁻¹ x̂ )
+>
+>
+>
+> = (1/2)(x̂ ᵀC⁻¹ᵀAC⁻¹ x̂ ) - bᵀC⁻¹ x̂
+>
+>
+>
+> C⁻¹ᵀAC⁻¹
+>
+>
+>
+> ---
+>
+>
+>
+> preliminary CG: (Φ(x̂), giải Âx=b̂ ) với C⁻¹ᵀAC⁻¹, b̂ = C⁻¹ᵀb
+>
+>
+>
+> x̂0. Chọn p̂0 = -(Âxx̂0-b̂ )
+>
+>
+>
+> Từ x0, đi theo p0, sải bước α0 = - r0ᵀp0/ p0ᵀAp0 đến x1: x1 = x0 + α0 p0
+>
+>
+>
+> Tại x1: tính p1: liên hợp với p1 (p1ᵀAp0 = 0)
+>
+>
+>
+> tính r1 = Ax1 - b, tính β1 = r1ᵀAp0/p0ᵀAp0
+>
+>
+>
+> tính p1: -r1 + β1p0
+>
+>
+>
+> Đi từ x1, theo hướng p1, với sải bước α1 đến x2
+>
+>
+>
+> p2ᵀAp1 = 0, p2ᵀAp0 = 0
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
 >
 >
 >
@@ -5371,7 +5459,7 @@
 >
 >
 >
-> r̂K = Âx̂k -b̂ = C⁻¹ᵀAC⁻¹Cxk - C⁻¹ᵀb = C⁻¹ᵀ(Axk - b) = C⁻¹ᵀrk
+> r̂k = Âx̂k -b̂ = C⁻¹ᵀAC⁻¹Cxk - C⁻¹ᵀb = C⁻¹ᵀ(Axk - b) = C⁻¹ᵀrk
 >
 >
 >
@@ -5388,6 +5476,10 @@
 >
 >
 > = rkᵀC⁻¹C⁻¹ᵀrk / pkᵀCᵀC⁻¹ᵀAC⁻¹Cpk
+>
+>
+>
+> = rkᵀC⁻¹C⁻¹ᵀrk / pkᵀApk
 >
 >
 >
