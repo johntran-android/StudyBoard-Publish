@@ -5727,6 +5727,8 @@
 >
 > ĐÂY CHÍNH LÀ THUẬT TOÁN PCG TRONG SÁCH
 
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=Wtj-a6RmYeI)
+
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
 >
