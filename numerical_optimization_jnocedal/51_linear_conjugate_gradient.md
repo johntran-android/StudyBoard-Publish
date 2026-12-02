@@ -5457,13 +5457,7 @@
 >
 > Như vậy, con đường đi vẫn là con đường của bài toán minimize φ̂, vốn dĩ sẽ nhanh hơn, nhưng tọa độ các điểm thì luôn tính theo tọa độ cơ sở e's, thay vì tính theo cơ sở d's để rồi cuối cùng phải chuyển đổi lại tọa độ của x̂\* từ cơ sở d's sang e's.
 
-📹 Video 1: [Tại sao ma trận C giúp conjugate gradient hội tụ nhanh hơn? (phần 3)](https://youtu.be/Wtj-a6RmYeI)
-
-📹 Video 2: [Tại sao đổi biến trong conjugate gradient là phép đổi cơ sở? (phần 4)](https://www.youtube.com/watch?v=MJudXFWpkBM)
-
-📹 Video 3: [Tại sao dùng ma trận M thay vì C trong conjugate gradient? (phần 5)](https://www.youtube.com/watch?v=jZDWOYUJGK8)
-
-📹 Video 4: [Tại sao quỹ đạo conjugate gradient đổi biến khác bài toán gốc? (phần 6)](https://www.youtube.com/watch?v=y32g58ig4uE)
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=y32g58ig4uE)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
