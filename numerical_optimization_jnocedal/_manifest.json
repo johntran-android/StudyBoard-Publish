@@ -1,6 +1,6 @@
 {
   "title": "Numerical Optimization_J.Nocedal",
-  "publishedAt": 1796180757309,
+  "publishedAt": 1796187017244,
   "sections": [
     {
       "title": "📋 Overview",
@@ -260,7 +260,7 @@
   "videos": [
     {
       "id": "y32g58ig4uE",
-      "title": "Thuật toán preconditioning CG",
+      "title": "Thuật toán Preconditioned CG",
       "uploadedAt": 1796176327549,
       "at": [
         "5.1 The Linear Conjugate Gradient Method",
