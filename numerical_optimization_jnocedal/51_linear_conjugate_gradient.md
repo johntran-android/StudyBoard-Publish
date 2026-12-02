@@ -1,6 +1,6 @@
 # 5.1 Linear Conjugate Gradient
 
-📊 **Progress:** `23` Notes | `70` Screenshots | `23` AI Reviews
+📊 **Progress:** `23` Notes | `72` Screenshots | `23` AI Reviews
 
 ---
 <a id="node-ezxbb8s"></a>
@@ -5158,216 +5158,14 @@
 
 <p align="center"><kbd><img src="assets/77uq88r2uw3.png" width="80%"></kbd></p>
 
+<p align="center"><kbd><img src="assets/bzo8mcs8ga.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/jkxm90f8nn.png" width="80%"></kbd></p>
+
 > [!NOTE]
-> Ax = b
+> Ôn lại thuật toán CG:
 >
 >
->
-> Đối xứng xác định dương: mọi eigenvalue đều dương, tích eigenvalue &gt; 0 ⇔ det (A) &gt; 0 ⇒ A invertible / non singular
->
->
->
-> minimize Φ(x) = (1/2)xᵀAx - bᵀx
->
->
->
-> ---
->
->
->
-> x, \[x\]\_v
->
->
->
-> T(x), \[T(x)\]\_w
->
->
->
-> \[T(x)\]\_w = A \[x\]\_v
->
->
->
-> A: cột j của A chính là: \[T(vj)\]\_w
->
->
->
-> T(x) = x
->
->
->
-> A: cột 2 của A chính là: \[v2\]\_w
->
->
->
-> v1 = a11 w1 + a21 w2 + ..
->
->
->
-> \[v1\]\_e = \[a11 w1 + a21 w2 + ..\]\_e = a11 \[w1\]\_e + a21 \[w2\]\_e + ..
->
->
->
-> v2 = a12 w1 + a22 w2 + ..
->
->
->
-> \[v2\]\_e = \[a12 w1 + a22 w2 + ..\]\_e = a12 \[w1\]\_e + a22 \[w2\]\_e + ...
->
->
->
-> V = W A ⇔ A = W⁻¹ V
->
->
->
-> Chuyển cở sở v's sang w's: A = W⁻¹ V
->
->
->
-> \[x\]\_e sang \[x\]\_u
->
->
->
-> A = U⁻¹ I = U⁻¹
->
->
->
-> \[x\]\_u = U⁻¹ \[x\]\_e
->
->
->
-> ---
->
->
->
-> x̂ = Cx ⇔ C⁻¹ x̂ = x
->
->
->
-> \[x\]\_d = C \[x\]\_e = (D)⁻¹ \[x\]\_e (D = C⁻¹)
->
->
->
-> minimize φ̂(x̂) = (1/2)(C⁻¹ x̂ )ᵀA(C⁻¹ x̂ ) - bᵀ(C⁻¹ x̂ )
->
->
->
-> = (1/2)(x̂ ᵀC⁻¹ᵀAC⁻¹ x̂ ) - bᵀC⁻¹ x̂
->
->
->
-> C⁻¹ᵀAC⁻¹
->
->
->
-> ---
->
->
->
-> preliminary CG: (Φ(x̂), giải Âx=b̂ ) với C⁻¹ᵀAC⁻¹, b̂ = C⁻¹ᵀb
->
->
->
-> x̂0. Chọn p̂0 = -(Âxx̂0-b̂ )
->
->
->
-> Từ x0, đi theo p0, sải bước α0 = - r0ᵀp0/ p0ᵀAp0 đến x1: x1 = x0 + α0 p0
->
->
->
-> Tại x1: tính p1: liên hợp với p1 (p1ᵀAp0 = 0)
->
->
->
-> tính r1 = Ax1 - b, tính β1 = r1ᵀAp0/p0ᵀAp0
->
->
->
-> tính p1: -r1 + β1p0
->
->
->
-> Đi từ x1, theo hướng p1, với sải bước α1 đến x2
->
->
->
-> p2ᵀAp1 = 0, p2ᵀAp0 = 0
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
-> Đại ý là, tác giả nói ta thật ra không cần phải tiến hành cái bước đổi biến một cách explicitly. Là sao ta?
->
-> → Đại khái là, nếu làm **EXPLICITLY**, thì mình sẽ dùng C, C⁻¹ để đổi biến như vừa nói, và chuyển qua giải bài toán minimize hàm φ^(x̂) = (1/2)x̂T(C⁻¹ᵀAC⁻¹)x̂- (C⁻¹ᵀb)ᵀx̂. Rồi áp dụng thuật toán CG vào bài toán này.
->
->
->
-> ---
->
->
->
-> Dừng lại chút để ôn lại thuật toán CG:
 >
 > Đầu tiên là với điểm khởi đầu x0, ta sẽ chọn p0 là steepest descent tại x0: p0 = -∇Φ(x0), gán k = 0, r0 = Ax0 - b. Bắt đầu vòng lặp:
 >
@@ -5387,7 +5185,7 @@
 >
 > βk+1 := rk+1ᵀrk+1 / rkᵀrk
 >
-> pk+1 := -rk+1 + βk+1pk
+> pk+1 := -rk+1 + βk+1 pk
 >
 > Update chỉ số k := k + 1
 >
@@ -5397,247 +5195,149 @@
 >
 >
 >
-> Quay lại đây, để áp dụng CG vào bài toán minimize φ^(x̂) thì ta sẽ thay A bằng Â = C⁻¹ᵀAC⁻¹,b̂ = C⁻¹ᵀb,...
+> Quay lại đây, để áp dụng CG vào bài toán minimize φ̂(x̂) thì ta sẽ:
+>
+> Thay A bằng Â = C⁻ᵀAC⁻¹, b̂ = C⁻ᵀb
 >
 > Bắt đầu với x̂0 = C x0
 >
-> Gán k = 0,r̂0 = Âx̂0 -b̂, p̂0 = -r̂0. Bắt đầu vòng lặp cho đến khi r̂k = 0
+> Gán k = 0, r̂0 = Âx̂0 -b̂, p̂0 = -∇φ̂(x̂0) = r̂0.
 >
-> α̂k :=r̂kᵀr̂K / p̂kᵀÂp̂k
+> Lặp cho đến khi r̂k = 0:
 >
-> x̂k+1 := x̂k + α̂k p̂k
+> {
 >
-> r̂K+1 =r̂k + α̂kC⁻¹ᵀAC⁻¹p̂k
+> α̂k := r̂kᵀr̂K / p̂kᵀÂp̂k (a)
 >
-> β̂k+1 :=r̂k+1ᵀr̂K+1 /r̂kᵀr̂K
+> x̂k+1 := x̂k + α̂k p̂k (b)
 >
-> p̂k+1 := -r̂K+1 + β̂k+1p̂k
+> r̂k+1 := r̂k + α̂kC⁻ᵀAC⁻¹p̂k (c)
+>
+> β\_k+1 := r̂k+1ᵀr̂k+1 / r̂kᵀr̂k (d)
+>
+> p̂k+1 := -r̂k+1 + β\_k+1p̂k (e)
 >
 > Update chỉ số k := k + 1
 >
+> }
+>
+>
+>
 > Và cái này sẽ hội tụ về x̂\* rất nhanh vì ta đã cố tình chọn C khiến matrix Â có phân bố trị riêng tốt như đã nói.
 >
->
->
-> ---
->
->
->
-> Vấn đề mà tác giả Nocedal không nói, hoặc chỉ nói ngắn gọn là "không cần thiết phải tính toán một cách tường minh (explicitly)..." đó là:
->
->
->
-> **TA SẼ PHẢI ĐI TÍNH C⁻¹ ĐỂ MÀ CÓ C⁻¹ᵀb0, RỒI PHẢI TÍNH** Â **= C⁻¹ᵀAC⁻¹, C⁻¹ᵀb0,...**
->
->
->
-> Làm vậy sẽ **RẤT TỐN KÉM VỀ CHI PHÍ TÍNH TOÁN**.
->
->
+> Có được x̂\* = \[x\*\]\_d, chuyển thành x\*: x\* = C⁻¹ x̂\*
 >
 > ---
 >
 >
 >
-> Do đó cách làm khác gs nói trong sách đại khái là dùng các quan hệ:
+> Vấn đề mà tác giả Nocedal không nói, hoặc chỉ nói ngắn gọn là "không cần thiết phải tính toán một cách tường minh (explicitly)...":
 >
 >
 >
-> x̂ = Cx cũng là x̂k = Cxk
+> ta sẽ phải đi tính c⁻¹ để mà có C⁻ᵀb0, rồi phải tính Â = C⁻ᵀAC⁻¹, C⁻ᵀb0,...
 >
 >
 >
-> p̂k = Cpk (vì tương tự như tọa độ của xk theo basis c's là Cxk thì tạo độ của pk theo basis c's là Cpk)
->
->
->
-> Â = C⁻¹ᵀAC⁻¹
->
->
->
-> b̂ = C⁻¹ᵀb
->
->
->
-> r̂k = Âx̂k -b̂ = C⁻¹ᵀAC⁻¹Cxk - C⁻¹ᵀb = C⁻¹ᵀ(Axk - b) = C⁻¹ᵀrk
->
->
->
-> Từ đó:
->
->
->
-> ⇨ α̂k =r̂kᵀr̂K / p̂kᵀC⁻¹ᵀAC⁻¹p̂k
->
->
->
-> = \[C⁻¹ᵀrk\]ᵀC⁻¹ᵀrk / (Cpk)ᵀC⁻¹ᵀAC⁻¹Cpk
->
->
->
-> = rkᵀC⁻¹C⁻¹ᵀrk / pkᵀCᵀC⁻¹ᵀAC⁻¹Cpk
->
->
->
-> = rkᵀC⁻¹C⁻¹ᵀrk / pkᵀApk
->
->
->
-> Dùng identity (AB)⁻¹ = B⁻¹A⁻¹ ⇨ C⁻¹C⁻¹ᵀ = (CᵀC)⁻¹
->
->
->
-> = rkᵀ(CᵀC)⁻¹rk / pkᵀApk
->
->
->
-> Đặt M = CᵀC
->
->
->
-> = rkᵀM⁻¹rk / pkᵀApk
->
->
->
-> → α̂k = rkᵀM⁻¹rk / pkᵀApk
->
->
->
-> Sau đó, khi đã có α̂k thì tính x̂k+1:
->
->
->
-> x̂k+1 = x̂k + α̂k p̂k
+> Làm vậy sẽ rất tốn kém về chi phí tính toán.
 >
 >
 >
 > ---
 >
->
->
-> Vấn đề là: nếu ta có x̂\* thì để dịch ra lại x\*, ta sẽ lại cần C⁻¹: x\* = C⁻¹ x̂\*.
+> Không dùng tường minh C và re-express theo x (basis e's):
 >
 >
 >
-> Do đó, phải nghĩ ra một cách nào đó để ta sinh ra chuỗi {x0,...x\*} ngay trong thuật toán mà không cần phải đợi về x̂\* rồi mới nhờ C⁻¹ để dịch lại thành x\*.
+> Cần chuyển:
 >
-> Vậy làm bằng cách nào?
 >
-> Hãy xem xét cái này:
 >
-> x̂k+1 = x̂k + α̂k p̂k
+> Công thức tọa độ của vector rk+1 tính bởi (c) từ tọa độ c's sang e's
 >
-> ⇔ Cxk+1 = Cxk + α̂k Cpk
 >
-> nhân hai vế cho C⁻¹ ta sẽ có:
 >
-> xk+1 = xk + α̂k pk (\*)
+> r̂ = Âx̂ - b̂ = C⁻ᵀAC⁻¹x̂ - C⁻ᵀb = C⁻ᵀAC⁻¹ Cx - C⁻ᵀb = C⁻ᵀAx - C⁻ᵀb = C⁻ᵀ(Ax - b) = C⁻ᵀr
 >
-> Nên dĩ nhiên khi chuỗi {x̂k} converge về x̂\* thì chuỗi {xk} converge về x\*.
+> ⇒ Cᵀr̂ = r
+>
+> Từ (c) r̂k+1 := r̂k + α̂kC⁻ᵀAC⁻¹p̂k, nhân hai vế cho Cᵀ, và thay p̂k=Cpk
+>
+> ⇔ Cᵀr̂k+1 := Cᵀr̂k + Cᵀα̂kC⁻ᵀAC⁻¹Cpk
+>
+> ⇔ rk+1 := rk + α̂kCᵀC⁻ᵀApk
+>
+> ⇔ rk+1 := rk + α̂kApk
+>
+>
+>
+> Công thức này cho ta tọa độ cơ sở e's của vector rk+1 tính bởi (c) (trong (c) là tọa độ cơ sở (c⁻¹)'s
+>
+> ---
+>
+> Update công thức tính scalar β\_k+1 theo tọa độ vector rk+1 trong basis e's:
+>
+>
+>
+> Áp dụng r̂ = C⁻ᵀr ⇒ r̂ ᵀr̂ = (C⁻ᵀr)ᵀC⁻ᵀr = rᵀ(C⁻ᵀ)ᵀC⁻ᵀr = rᵀC⁻¹C⁻ᵀr = rᵀM⁻¹r
+>
+>
+>
+> M = CᵀC ⇒ M⁻¹ = (CᵀC)⁻¹ = C⁻¹C⁻ᵀ
+>
+>
+>
+> β\_k+1 := r̂k+1ᵀr̂k+1 / r̂kᵀr̂k = rk+1ᵀM⁻¹rk+1 / rkᵀM⁻¹rk
 >
 >
 >
 > ---
 >
+> Update công thức tính pk+1 để có tọa độ e's của (e) và tính từ tọa độ e's của rk+1 và pk
 >
 >
-> Lưu ý: Cần hiểu là chuỗi {xk} ở đây sẽ đi một con đường khác so với thuật toán CG (CG gốc, cái Algo sau CG sơ bộ, nhưng trước khi có precondition), vì mỗi điểm của {xk} sẽ tương ứng với một điểm của {x̂k} và vì chuỗi {x̂k} sẽ hội tụ nhanh hơn nên chuỗi kia cũng vậy.
 >
+> (e): p̂k+1 := -r̂k+1 + β\_k+1p̂k  
 >
+> ⇔ C⁻¹ p̂k+1 := -C⁻¹r̂k+1 + C⁻¹β\_k+1p̂k  
 >
-> Hình dung thế này:
+> ⇔ pk+1 := -C⁻¹r̂k+1 + β\_k+1 C⁻¹p̂k  
 >
+> Thay r̂ = C⁻ᵀr và C⁻¹p̂k = pk
 >
+> ⇔ pk+1 := -C⁻¹C⁻ᵀrk+1 + β\_k+1 pk  
 >
-> CG gốc (sau CG sơ bộ): chuỗi x0, x1,...x\*, tự hiểu là tọa độ cơ sở e's của các vector x0,x1,...
+> ⇔ pk+1 := -(CᵀC)⁻¹ rk+1 + β\_k+1 pk  (do (CᵀC)⁻¹ = C⁻¹C⁻ᵀ)
 >
+> ⇔ pk+1 := -M⁻¹ rk+1 + β\_k+1 pk
 >
 >
-> Ghi thành chuỗi (vector, tọa độ):
 >
+> ---
 >
+> Update công thức tính α̂k theo rk, pk
 >
-> (x0, \[x0\]\_e), (x1, \[x1\]\_e),......(x\*, \[x\*\]\_e)
 >
 >
+> x̂ = Cx ⇒ x̂k = Cxk, và p̂k = Cpk, Â = C⁻ᵀAC⁻¹, b̂ = C⁻ᵀb
 >
-> Có precondition: Đổi sang x̂ dùng matrix C: cơ bản ta đã chuyển sang tọa độ hệ trục basis c's, trong hệ trục đó matrix Hessian của bài toán (Â có phân bố trị riêng tốt hơn, giúp hội tụ nhanh). Vậy chuỗi x̂1, x̂2,...là tọa độ trong hệ trục basis c's ứng với các vector khác, chứ ko phải chỉ là tọa độ c's của các vector x0, x1,x2 ở trên.
+> r̂k = C⁻ᵀrk
 >
+> ⇨ α̂k =r̂kᵀr̂k / p̂kᵀC⁻ᵀAC⁻¹p̂k
 >
+>  = (C⁻ᵀrk)ᵀC⁻ᵀrk / (Cpk)ᵀC⁻ᵀAC⁻¹Cpk
 >
-> Ghi thành chuỗi (vector, tọa độ):
+>  = rkᵀC⁻¹C⁻ᵀrk / pkᵀCᵀC⁻ᵀAC⁻¹Cpk
 >
+>  = rkᵀC⁻¹C⁻ᵀrk / pkᵀApk
 >
+>  = rkᵀ(CᵀC)⁻¹rk / pkᵀApk (Dùng identity (AB)⁻¹ = B⁻¹A⁻¹ ⇨ C⁻¹C⁻ᵀ = (CᵀC)⁻¹)
 >
-> Vector, tọa độ: (x̂1, \[x̂1\]\_c), (x̂2, \[x̂2\]\_c) ... (x̂\*, \[x̂\*\]\_c)
+>  = rkᵀM⁻¹rk / pkᵀApk (Đặt M = CᵀC)
 >
 >
 >
-> Vì đích đến chỉ có 1, điểm minimize Φ thì trong hệ tọa độ nào cũng như nhau, nên vector x̂\* cũng là vector x\* (tức là cùng một vector, điểm trong không gian chỉ là tọa độ khác nhau trong basis e's và c's liên hệ nhau qua \[x̂\*\]\_c = C \[x̂\*\]\_e)
->
->
->
-> Nên với \[x̂\*\]\_c, ta sẽ nhân với C⁻¹ để có \[x\*\]\_e
->
->
->
-> Nhưng, ta sẽ khỏi cần vậy, khi chạy tính chuỗi "tọa độ của x̂1, x̂2,...thì tính luôn tọa độ e's luôn. Từ đó khi xong là có \[x\*\]\_e luôn.
->
->
->
-> NHƯ VẬY, TA CHỈ CẦN DÙNG CÁCH THỨC NÀY ĐỂ TẠO CHUỖI {xk (=C⁻¹ x̂k)} NGAY TRONG THUẬT TOÁN MÀ KHÔNG CẦN TÍNH C⁻¹
->
->
->
-> Thế thì, như vậy với việc đã có công thức của α̂k, ta cần thêm pk. chú ý lần nữa pk này là tọa độ của p̂k trong basis e's, vốn dĩ sẽ là cái hướng hoàn toàn khác so với pk trong cg. (y như nói cái chuỗi {xk} mà mỗi điểm tương ứng với một điểm x̂k ở đây sẽ hoàn toàn khác với chuỗi {xk} của cg, vì nó sẽ ít điểm hơn}
->
->
->
-> Để có pk (tức là bước tính pk+1, vì pk ở đây là kết quả pk+1 ở vòng lặp trước đó) thì theo thuật toán tường minh ta sẽ tính p̂k+1 theo các bước của thuật toán thôi:
->
-> βk+1 :=r̂k+1ᵀr̂K+1 /r̂kᵀr̂K
->
-> p̂k+1 := -r̂K+1 + β̂k+1p̂k
->
-> Nhận xét, ta cần tính r̂k+1,r̂k, tính hai cái dot product, đem chia nhau, sau đó nhân scalar β̂k+1 với p̂k và cộng với -r̂K+1. Mà để cór̂k+1, vàr̂k thì như đã nói ta sẽ phải có cái nùi C⁻¹ᵀAC⁻¹, rất tốn kém. Và nếu xong hết để có p̂k+1 thì lại phải dịch ra pk+1 = C⁻¹ p̂k+1 để phục vụ cho (\*) ở vòng sau.
->
-> Vậy phải làm sao đó để có thể có pk+1 luôn, và đồng thời phải đảm bảo việc tính pk+1 rẻ.
->
-> Để có công thức tính pk+1 ngay trong thuật toán, mình bắt đầu bằng cái này:
->
-> p̂k+1 := -r̂K+1 + β̂k+1p̂k
->
-> ⇔ C pk+1 = -C⁻¹ᵀrk+1 + β̂k+1 C pk (thay các quan hệ vào)
->
-> ⇔ C⁻¹C pk+1 = -C⁻¹C⁻¹ᵀrk+1 + C⁻¹ β̂k+1 C pk (nhân C⁻¹ vào hai vế)
->
-> ⇔ pk+1 = -C⁻¹C⁻¹ᵀrk+1 + β̂k+1 pk
->
-> ⇔ pk+1 = -(CᵀC)⁻¹ rk+1 + β̂k+1 pk
->
->
->
-> À, như vậy là ta sẽ cần (CᵀC)⁻¹ rk+1 bên cạnh β̂k+1 sao cho tính toán rẻ thì ta sẽ có pk+1.
->
-> Xét cái β̂k+1 trước:
->
-> β̂k+1 :=r̂k+1ᵀr̂K+1 /r̂kᵀr̂K
->
-> Thì ta cần cór̂k+1,r̂k, nhưng như đã nói, ta ko có hai cái này, nên tiếp tục mấy cái quan hệ trên, cụ thể làr̂k = C⁻¹ᵀrk ta có:
->
-> Nếu xétr̂k+1ᵀr̂K+1 = (C⁻¹ᵀrk+1)ᵀ(C⁻¹ᵀrk+1)
->
-> = rk+1ᵀC⁻¹C⁻¹ᵀrk+1
->
-> = rk+1ᵀ(CᵀC)⁻¹rk+1
->
-> = rk+1ᵀM⁻¹rk+1
->
-> Tương tự, r̂kᵀr̂k = rkᵀM⁻¹rk
->
-> Do đó β̂k+1 =r̂k+1ᵀr̂K+1 /r̂kᵀr̂K
->
-> = rk+1ᵀM⁻¹rk+1 / rkᵀM⁻¹rk
+> Công thức mới này, ta quay lại kí hiệu αk
 >
 >
 >
@@ -5645,33 +5345,81 @@
 >
 >
 >
-> Như vậy có thể tổng kết lại bức tranh sẽ là như sau:
->
-> Ta cần tính:
->
-> 1. α̂k = rkᵀM⁻¹rk / pkᵀApk
->
-> 2. β̂k+1 = rk+1ᵀM⁻¹rk+1 / rkᵀM⁻¹rk
->
-> 3. \-(CᵀC)⁻¹ rk+1 = -M⁻¹ rk+1 để rồi có pk+1 = -(CᵀC)⁻¹ rk+1 + β̂k+1 pk đóng vai pk ở vòng sau.
->
-> khi đó dựa vào (\*) xk+1 = xk + α̂k pk, ta sẽ về cơ bản là TẠO CHUỖI {xk} TƯƠNG ỨNG CHUỖI {x̂k} (là chuỗi hội tụ nhanh) NGAY TRONG THUẬN TOÁN PCG
+> Update công thức tính xk+1 (tọa độ cơ sở e's của (b)):
 >
 >
 >
-> Vậy vấn đề là làm sao để chi phí tính 3 cái trên rẻ.
+> x̂k+1 := x̂k + α̂k p̂k ⇔ Cxk+1 := Cxk + Cα̂k pk ⇔ xk+1 := xk + α̂k pk
 >
-> Đặt yk = M⁻¹ rk ⇔ M yk = rk
 >
-> Nếu có thể chọn M = CᵀC sao cho vừa giúp thỏa yêu cầu **C khiến phân phối trị riêng của C⁻¹ᵀAC⁻¹ tốt** mà vừa **giúp giải yk = M⁻¹ rk nhanh**, thì việc tính α̂k sẽ cơ bản là nhanh (nhanh hơn nhiều so với tính bằngr̂kᵀr̂K / p̂kᵀC⁻¹ᵀAC⁻¹p̂k)
 >
-> Tương tự, đặt yk+1 = M⁻¹ rk+1 ⇨ M yk+1 = rk+1
+> ---
 >
-> ⇨ βk+1 = rk+1ᵀM⁻¹rk+1 / rkᵀM⁻¹rk = rk+1ᵀyk+1 / rkᵀyk, nếu giải ra yk+1 nhanh thì tính βk+1 cũng nhanh (vì chỉ là tính hai cái dot product với rk và rk+1, dĩ nhiên trước đó ta phải có rk, rk+1)
+> Cập nhật p0: Là tọa độ basis e's của p̂0:
 >
-> Và với yk+1 = M⁻¹ rk+1 thì 3) cũng trở thành pk+1 = -M⁻¹ rk+1 + β̂k+1 pk
 >
-> = -yk+1 + β̂k+1 pk và tới đây thì đã có hết rồi (đã có yk+1, β̂k+1, pk)
+>
+> = - ∇φ̂0 = - Âx̂0 + b̂ = - C⁻ᵀAC⁻¹ Cx0 + C⁻ᵀb
+>
+> = - C⁻ᵀAx0 + C⁻ᵀb = -C⁻ᵀ(Ax0 - b)
+>
+>
+>
+> ⇒ p0 = C⁻¹p̂0 = C⁻¹\[-C⁻ᵀ(Ax0 - b)\] = -C⁻¹C⁻ᵀ(Ax0 - b) = -(CᵀC)⁻¹(Ax0 - b)
+>
+> = -M⁻¹(Ax0 - b) = -M⁻¹r0
+>
+>
+>
+> ---
+>
+> Vậy thuật toán trở thành:
+>
+>
+>
+> Bắt đầu với x0
+>
+> Gán k = 0, r0 = Ax0 -b
+>
+> p0 = -M⁻¹r0 (i)
+>
+> Lặp cho đến khi rk = 0:
+>
+> {
+>
+> αk := rkᵀM⁻¹rk / pkᵀApk (iii)
+>
+> xk+1 := xk + αk pk
+>
+> rk+1 := rk + αkApk
+>
+> giải Myk+1 = rk+1
+>
+> βk+1 := rk+1ᵀM⁻¹rk+1 / rkᵀM⁻¹rk (ii)
+>
+> pk+1 := -M⁻¹ rk+1 + β\_k+1 pk (ii)
+>
+> Update chỉ số k := k + 1
+>
+> }
+>
+>
+>
+> Và để lợi về tính toán những chỗ có M⁻¹r ta sẽ làm như sau:
+>
+> (i) Giải My = r0, để có y0 = M⁻¹ r0 gán cho p0 = -y0
+>
+> (ii) Khi có rk+1, giải Myk+1 = rk+1 để có yk+1 = M⁻¹ rk+1 giúp tính pk+1
+>
+> (iii) Và chỗ (iii) khi tính αk ta sẽ dùng yk từ vòng trước (yk = M⁻¹ rk)
+>
+>
+>
+> Và để gỉai My = r cho nhanh, ta sẽ dùng Cholesky factor: Factor M = LLᵀ, giải Lz = r rồi giải Lᵀy = z
+>
+>
+>
+> Đây sẽ là thuật toán 5.3 trong sách.
 >
 >
 >
@@ -5679,55 +5427,39 @@
 >
 >
 >
-> Vẫn còn một vấn đề: Cần rk+1, tức là ta cần công thức update rk+1:
->
-> r̂K+1 =r̂k + α̂kC⁻¹ᵀAC⁻¹p̂k
->
-> ⇔ C⁻¹ᵀrk+1 = C⁻¹ᵀrk + α̂kC⁻¹ᵀAC⁻¹Cpk
->
-> ⇔ C⁻¹ᵀrk+1 = C⁻¹ᵀrk + C⁻¹ᵀ α̂k Apk
->
-> ⇔ CᵀC⁻¹ᵀrk+1 = CᵀC⁻¹ᵀrk + CᵀC⁻¹ᵀ α̂k Apk
->
-> ⇔ rk+1 = rk + α̂k Apk
+> Chỉ cần hiểu ngắn gọn Đại ý của 5.3:
 >
 >
 >
-> ---
+> Con đường xét theo \[vector (điểm trong không gian), tọa độ d's, tọa độ e's\] vẫn là:
 >
 >
 >
-> NHƯ VẬY THUẬT TOÁN PCG SẼ LÀ NHƯ SAU:
->
-> Chọn x0
->
-> r0 = Ax0 - b
->
-> Giải M y0 = r0 để có y0
->
-> p0 = -y0
->
-> Chạy vòng lặp k cho đến khi rk = 0:
->
-> α̂k = rkᵀyk / pkᵀApk
->
-> xk+1 := xk + α̂k pk
->
-> rk+1 = rk + α̂k Apk
->
-> Giải M yk+1 = rk+1 để có yk+1
->
-> βk+1 := rk+1ᵀyk+1 / rkᵀyk
->
-> pk+1 := -yk+1 + β̂k+1 pk
->
-> k := k + 1
+> Từ điểm ban đầu: \[vector x0, x̂0 = \[x0\]\_d's, \[x0\]\_e's\]
 >
 >
 >
-> ĐÂY CHÍNH LÀ THUẬT TOÁN PCG TRONG SÁCH
+> Đi theo hướng \[vector p0, p̂0 = \[p0\]\_d's, \[p0\]\_e's\] với sải bước α0,...
+>
+>
+>
+> đến điểm x1: \[vector x1, x̂1 = \[x1\]\_d's, \[x1\]\_e's\]
+>
+>
+>
+> tính β1, và tính ra vector p1: \[vector p1, p̂1 = \[p1\]\_d's, \[p1\]\_e's\]
+>
+>
+>
+> tiếp tục vậy
+>
+>
+>
+> Như vậy, con đường đi vẫn là con đường của bài toán minimize φ̂, vốn dĩ sẽ nhanh hơn, nhưng tọa độ các điểm thì luôn tính theo tọa độ cơ sở e's, thay vì tính theo cơ sở d's để rồi cuối cùng phải chuyển đổi lại tọa độ của x̂\* từ cơ sở d's sang e's.
 
-📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=Wtj-a6RmYeI)
+📹 Video 1: [Tại sao ma trận C giúp conjugate gradient hội tụ nhanh hơn? (phần 3)](https://youtu.be/Wtj-a6RmYeI)
+
+📹 Video 2: [Tại sao đổi biến trong conjugate gradient là phép đổi cơ sở? (phần 4)](https://www.youtube.com/watch?v=MJudXFWpkBM)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
