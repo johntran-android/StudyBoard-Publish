@@ -1,6 +1,6 @@
 {
   "title": "Numerical Optimization_J.Nocedal",
-  "publishedAt": 1796176096591,
+  "publishedAt": 1796176694287,
   "sections": [
     {
       "title": "📋 Overview",
@@ -258,6 +258,16 @@
   "totalNotes": 456,
   "totalImages": 714,
   "videos": [
+    {
+      "id": "jZDWOYUJGK8",
+      "title": "Tại sao dùng ma trận M thay vì C trong conjugate gradient? (phần 5)",
+      "uploadedAt": 1796175148027,
+      "at": [
+        "5.1 The Linear Conjugate Gradient Method",
+        "5.1 Linear Conjugate Gradient",
+        "5.1 Linear Conjugate Gradient"
+      ]
+    },
     {
       "id": "MJudXFWpkBM",
       "title": "Tại sao đổi biến trong conjugate gradient là phép đổi cơ sở? (phần 4)",
