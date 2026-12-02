@@ -5461,6 +5461,8 @@
 
 📹 Video 2: [Tại sao đổi biến trong conjugate gradient là phép đổi cơ sở? (phần 4)](https://www.youtube.com/watch?v=MJudXFWpkBM)
 
+📹 Video 3: [Tại sao dùng ma trận M thay vì C trong conjugate gradient? (phần 5)](https://www.youtube.com/watch?v=jZDWOYUJGK8)
+
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
 >
