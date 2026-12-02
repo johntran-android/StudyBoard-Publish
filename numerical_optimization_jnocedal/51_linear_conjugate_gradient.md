@@ -5463,6 +5463,8 @@
 
 📹 Video 3: [Tại sao dùng ma trận M thay vì C trong conjugate gradient? (phần 5)](https://www.youtube.com/watch?v=jZDWOYUJGK8)
 
+📹 Video 4: [Tại sao quỹ đạo conjugate gradient đổi biến khác bài toán gốc? (phần 6)](https://www.youtube.com/watch?v=y32g58ig4uE)
+
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
 >
