@@ -1,6 +1,6 @@
 {
   "title": "Numerical Optimization_J.Nocedal",
-  "publishedAt": 1796178504326,
+  "publishedAt": 1796179695675,
   "sections": [
     {
       "title": "📋 Overview",
@@ -260,38 +260,8 @@
   "videos": [
     {
       "id": "y32g58ig4uE",
-      "title": "Tại sao quỹ đạo conjugate gradient đổi biến khác bài toán gốc? (phần 6)",
+      "title": "Thuật toán preconditioning CG",
       "uploadedAt": 1796176327549,
-      "at": [
-        "5.1 The Linear Conjugate Gradient Method",
-        "5.1 Linear Conjugate Gradient",
-        "5.1 Linear Conjugate Gradient"
-      ]
-    },
-    {
-      "id": "jZDWOYUJGK8",
-      "title": "Tại sao dùng ma trận M thay vì C trong conjugate gradient? (phần 5)",
-      "uploadedAt": 1796175148027,
-      "at": [
-        "5.1 The Linear Conjugate Gradient Method",
-        "5.1 Linear Conjugate Gradient",
-        "5.1 Linear Conjugate Gradient"
-      ]
-    },
-    {
-      "id": "MJudXFWpkBM",
-      "title": "Tại sao đổi biến trong conjugate gradient là phép đổi cơ sở? (phần 4)",
-      "uploadedAt": 1796173322616,
-      "at": [
-        "5.1 The Linear Conjugate Gradient Method",
-        "5.1 Linear Conjugate Gradient",
-        "5.1 Linear Conjugate Gradient"
-      ]
-    },
-    {
-      "id": "Wtj-a6RmYeI",
-      "title": "Tại sao ma trận C giúp conjugate gradient hội tụ nhanh hơn? (phần 3)",
-      "uploadedAt": 1796148941451,
       "at": [
         "5.1 The Linear Conjugate Gradient Method",
         "5.1 Linear Conjugate Gradient",
