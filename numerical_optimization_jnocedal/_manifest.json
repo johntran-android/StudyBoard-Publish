@@ -1,6 +1,6 @@
 {
   "title": "Numerical Optimization_J.Nocedal",
-  "publishedAt": 1796152699033,
+  "publishedAt": 1796176096591,
   "sections": [
     {
       "title": "📋 Overview",
@@ -90,7 +90,7 @@
       "title": "5.1 Linear Conjugate Gradient",
       "path": "numerical_optimization_jnocedal/51_linear_conjugate_gradient.md",
       "noteCount": 23,
-      "imageCount": 70
+      "imageCount": 72
     },
     {
       "title": "6.1 The BFGS Method",
@@ -256,8 +256,18 @@
     }
   ],
   "totalNotes": 456,
-  "totalImages": 712,
+  "totalImages": 714,
   "videos": [
+    {
+      "id": "MJudXFWpkBM",
+      "title": "Tại sao đổi biến trong conjugate gradient là phép đổi cơ sở? (phần 4)",
+      "uploadedAt": 1796173322616,
+      "at": [
+        "5.1 The Linear Conjugate Gradient Method",
+        "5.1 Linear Conjugate Gradient",
+        "5.1 Linear Conjugate Gradient"
+      ]
+    },
     {
       "id": "Wtj-a6RmYeI",
       "title": "Tại sao ma trận C giúp conjugate gradient hội tụ nhanh hơn? (phần 3)",
