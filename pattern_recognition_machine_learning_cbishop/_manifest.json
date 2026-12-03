@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1796256022309,
+  "publishedAt": 1796328635370,
   "sections": [
     {
       "title": "📋 Overview",
@@ -612,7 +612,7 @@
       "title": "5.6. Mixture Density Networks",
       "path": "pattern_recognition_machine_learning_cbishop/56_mixture_density_networks.md",
       "noteCount": 5,
-      "imageCount": 14
+      "imageCount": 17
     },
     {
       "title": "5.7 Ex",
@@ -634,8 +634,26 @@
     }
   ],
   "totalNotes": 545,
-  "totalImages": 940,
+  "totalImages": 943,
   "videos": [
+    {
+      "id": "XF-PenyJ0TA",
+      "title": "Làm sao tính đạo hàm hàm lỗi theo $a_k^\\pi$ trong MDN?",
+      "uploadedAt": 1796325593548,
+      "at": [
+        "Section 5.6 Mixture Density Networks",
+        "5.6. Mixture Density Networks"
+      ]
+    },
+    {
+      "id": "aq29nFWtdRM",
+      "title": "Tại sao giả định Gaussian thất bại trong bài toán ngược?",
+      "uploadedAt": 1796307943057,
+      "at": [
+        "Section 5.6 Mixture Density Networks",
+        "5.6. Mixture Density Networks"
+      ]
+    },
     {
       "id": "2aWLf4m1SxY",
       "title": "Soft weight sharing tự động gom cụm trọng số thế nào? (phần 2)",
