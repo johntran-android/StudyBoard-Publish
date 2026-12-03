@@ -1,6 +1,6 @@
 # 5.6. Mixture Density Networks
 
-📊 **Progress:** `5` Notes | `14` Screenshots | `5` AI Reviews
+📊 **Progress:** `5` Notes | `17` Screenshots | `5` AI Reviews
 
 ---
 <a id="node-kbkpaxw"></a>
@@ -11,9 +11,9 @@
 
 ## Section 5.6 Mixture Density Networks
 
-<p align="center"><kbd><img src="assets/4bthy33n3uf.png" width="80%"></kbd></p>
-
 <p align="center"><kbd><img src="assets/q5es2279cdp.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/4bthy33n3uf.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > Đại khái là tác gỉa nói mục tiêu của supervised learning là mô hình hóa một phân phối điều kiện p(𝐭|𝐱), trong đó, với nhiều bài toán hồi quy đơn giản ta chọn phân phối này là Normal. Tuy nhiên nhiều bài toán học máy thực tế thì thương lại có phân phối hoàn toàn không phải là Gaussian.
@@ -37,6 +37,8 @@
 >
 >
 > Nói chung, nếu bài toán thuận là many-to-one, thì bài toán ngược sẽ là one-to-many, khi đó, nó sẽ có nhiều solution chứ không phải một.
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=aq29nFWtdRM)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
@@ -199,6 +201,12 @@
 
 <p align="center"><kbd><img src="assets/t33h7bfy49.png" width="80%"></kbd></p>
 
+<p align="center"><kbd><img src="assets/0ju1hb3acbkh.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/dgkuktntoqf.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/19tim0pvbd5.png" width="80%"></kbd></p>
+
 > [!NOTE]
 > Không có gì khó hiểu, với việc đã hiểu các tham số của mixture distribution sẽ được biểu diễn bởi neural network thì ví dụ với mixture model có K component, 𝐭 là vector L chiều, ta sẽ có output của neural net với số lượng và output function như sau:
 >
@@ -333,7 +341,11 @@
 >
 >
 >
-> i khác k: ∂/∂ai fk = ∂/∂ai \[exp(ak) / Σj exp(aj)\] = exp(ak) ∂/∂ai \[ 1/ Σj exp(aj)\]
+> ∂/∂ai fk, ∂fk/∂ai
+>
+>
+>
+> i khác k: ∂/∂ai fk = ∂/∂ai \[exp(ak) / Σj exp(aj)\] = exp(ak) ∂/∂ai \[1/ Σj exp(aj)\]
 >
 >
 >
@@ -353,11 +365,19 @@
 >
 >
 >
+> = exp(ak) 0 / \[Σj exp(aj)\]² - exp(ak)exp(ai) / \[Σj exp(aj)\]²
+>
+>
+>
 > = \[exp(ak)\[0 - exp(ai)\] / \[Σj exp(aj)\]²
 >
 >
 >
-> i = k: ∂/∂ai fk = ∂/∂ak \[exp(ak) / Σj exp(aj)\] = {∂/∂ak \[exp(ak)\] Σj exp(aj) - exp(ak) ∂/∂ak Σj exp(aj)} / \[Σj exp(aj)\]²
+> i = k: ∂/∂ai fk = ∂/∂ak \[exp(ak) / Σj exp(aj)\]
+>
+>
+>
+> = {∂/∂ak \[exp(ak)\] Σj exp(aj) - exp(ak) ∂/∂ak Σj exp(aj)} / \[Σj exp(aj)\]²
 >
 >
 >
@@ -366,6 +386,14 @@
 >
 >
 > = exp(ak) \[Σj exp(aj) - exp(ak)\] / \[Σj exp(aj)\]²
+>
+>
+>
+> i ≠ k: = exp(ak) \[δki Σj exp(aj) - exp(ai)\] / \[Σj exp(aj)\]²
+>
+>
+>
+> i = k: = exp(ak) \[δki Σj exp(aj) - exp(ai)\] / \[Σj exp(aj)\]²
 >
 >
 >
@@ -402,6 +430,10 @@
 >
 >
 > = - ∂/∂πi (ln {Σk πk 𝒩nk})
+>
+>
+>
+> = - \[∂/∂u ln(u)\] . ∂/∂πi (Σk πk 𝒩nk)
 >
 >
 >
@@ -449,7 +481,11 @@
 >
 >
 >
-> = - {γ1 \[δ1k Σj exp(aπj) - exp(aπk)\] + γ2 \[δ2k Σj exp(aπj) - exp(aπk)\] + ...+ γk \[δkk Σj exp(aπj) - exp(aπk)\] + ...} / Σj exp(aπj)
+> = - {γ1 \[δ1k Σj exp(aπj) - exp(aπk)\] + γ2 \[δ2k Σj exp(aπj) - exp(aπk)\] + ...
+>
+>
+>
+> \+ γk \[δkk Σj exp(aπj) - exp(aπk)\] + ...} / Σj exp(aπj)
 >
 >
 >
@@ -509,7 +545,11 @@
 >
 >
 >
-> Viết lại En: En = - ln {Σk πk(𝐱n, 𝐰) 𝒩(𝐭n| 𝛍k(𝐱n, 𝐰), σk²(𝐱n, 𝐰) 𝐈)} ghi gọn = - ln {Σk πk 𝒩nk}
+> Viết lại En: En = - ln {Σk πk(𝐱n, 𝐰) 𝒩(𝐭n| 𝛍k(𝐱n, 𝐰), σk²(𝐱n, 𝐰) 𝐈)}
+>
+>
+>
+> ghi gọn = - ln {Σk πk 𝒩nk}
 >
 >
 >
@@ -533,11 +573,19 @@
 >
 >
 >
+> = π1 ∂/∂aμ\_kl 𝒩n1 + π2 ∂/∂aμ\_kl 𝒩n2 + .... + πk ∂/∂aμ\_kl 𝒩nk + ....
+>
+>
+>
 > = πk ∂/∂aμ\_kl 𝒩nk
 >
 >
 >
 > = πk ∂/∂aμ\_kl 𝒩(𝐭n| 𝛍k(𝐱n, 𝐰), σk²(𝐱n, 𝐰) 𝐈)
+>
+>
+>
+> Công thức 𝒩(𝐭|𝛍, 𝚺): c |𝚺|^(-1/2) exp\[(-1/2)(𝐭 - 𝛍)ᵀ 𝚺⁻¹(𝐭-𝛍)\]
 >
 >
 >
@@ -549,7 +597,7 @@
 >
 >
 >
-> = πk c exp\[-(1/2)(𝐭n-𝛍k)ᵀ\[σk²𝐈\]⁻¹(𝐭n-𝛍k)\] ∂/∂aμ\_kl {-(1/2)(𝐭n-𝛍k)ᵀ\[σk²𝐈\]⁻¹(𝐭n-𝛍k)}
+> = πk c exp\[-(1/2)(𝐭n-𝛍k)ᵀ\[σk²𝐈\]⁻¹(𝐭n-𝛍k)\] × ∂/∂aμ\_kl {-(1/2)(𝐭n-𝛍k)ᵀ\[σk²𝐈\]⁻¹(𝐭n-𝛍k)}
 >
 >
 >
@@ -665,15 +713,15 @@
 >
 >
 >
-> Xét det \[σk² 𝐈\]: det của diagonal matrix = tích đường chéo entries, nên cái này = \[σk²\]^D
+> Xét det \[σk² 𝐈\]: det của diagonal matrix = tích đường chéo entries, nên cái này = \[σk²\]^L
 >
 >
 >
-> ⇒ 1/√(det \[σk² 𝐈\] = {\[σk²\]^D}^-(1/2) = \[σk²\]^(-D/2)
+> ⇒ 1/√(det \[σk² 𝐈\] = {\[σk²\]^L}^-(1/2) = \[σk²\]^(-L/2)
 >
 >
 >
-> .. = πk c ∂/∂aσ\_k {\[σk²\]^(-D/2) exp\[-(1/2)(𝐭n-𝛍k)ᵀ\[σk²𝐈\]⁻¹(𝐭n-𝛍k)\]}
+> .. = πk c ∂/∂aσ\_k {\[σk²\]^(-L/2) exp\[-(1/2)(𝐭n-𝛍k)ᵀ\[σk²𝐈\]⁻¹(𝐭n-𝛍k)\]}
 >
 >
 >
@@ -781,19 +829,19 @@
 >
 >
 >
-> ⇒ hạng tử 2 = \[σk²\]^(-D/2) × exp\[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]} × (𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)/σk²)
+> ⇒ hạng tử 2 = \[σk²\]^(-L/2) × exp\[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]} × (𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)/σk²)
 >
 >
 >
-> = \[σk²\]^(-D/2) × exp\[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]} × (𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)/σk²)
+> = \[σk²\]^(-L/2) × exp\[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]} × (𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)/σk²)
 >
 >
 >
-> = \[σk^(-D)\] × exp\[-(1/2σk²)||𝐭n-𝛍k||²\] × ||𝐭n-𝛍k||²/σk²
+> = \[σk^(-L)\] × exp\[-(1/2σk²)||𝐭n-𝛍k||²\] × ||𝐭n-𝛍k||²/σk²
 >
 >
 >
-> = \[σk^(-D-2)\] × exp\[-(1/2σk²)||𝐭n-𝛍k||²\] × ||𝐭n-𝛍k||²
+> = \[σk^(-L-2)\] × exp\[-(1/2σk²)||𝐭n-𝛍k||²\] × ||𝐭n-𝛍k||²
 >
 >
 >
@@ -801,23 +849,23 @@
 >
 >
 >
-> \-D σk^(-D) exp\[-(1/2σk²)||𝐭n-𝛍k||²} + \[σk^(-D-2)\] × exp\[-(1/2σk²)||𝐭n-𝛍k||²\] × ||𝐭n-𝛍k||²
+> \-L σk^(-L) exp\[-(1/2σk²)||𝐭n-𝛍k||²} + \[σk^(-L-2)\] × exp\[-(1/2σk²)||𝐭n-𝛍k||²\] × ||𝐭n-𝛍k||²
 >
 >
 >
-> \-D σk^(-D) exp\[-(1/2σk²)||𝐭n-𝛍k||²} + σk^(-D) σk^(-2) × exp\[-(1/2σk²)||𝐭n-𝛍k||²\] × ||𝐭n-𝛍k||²
+> \-L σk^(-L) exp\[-(1/2σk²)||𝐭n-𝛍k||²} + σk^(-L) σk^(-2) × exp\[-(1/2σk²)||𝐭n-𝛍k||²\] × ||𝐭n-𝛍k||²
 >
 >
 >
-> = σk^(-D) exp\[-(1/2σk²)||𝐭n-𝛍k||²} \[-D + σk^(-2) ||𝐭n-𝛍k||²\]
+> = σk^(-L) exp\[-(1/2σk²)||𝐭n-𝛍k||²} \[-L + σk^(-2) ||𝐭n-𝛍k||²\]
 >
 >
 >
-> = 1/√(det \[σk² 𝐈\]) exp\[-(1/2σk²)||𝐭n-𝛍k||²} \[-D + ||𝐭n-𝛍k||²/σk²\]
+> = 1/√(det \[σk² 𝐈\]) exp\[-(1/2σk²)||𝐭n-𝛍k||²} \[-L + ||𝐭n-𝛍k||²/σk²\]
 >
 >
 >
-> (1/√(det \[σk² 𝐈\] = \[σk²\]^(-D/2) = σk^(-D))
+> (1/√(det \[σk² 𝐈\] = \[σk²\]^(-L/2) = σk^(-LD))
 >
 >
 >
@@ -825,11 +873,11 @@
 >
 >
 >
-> πk c 1/√(det \[σk² 𝐈\]) exp\[-(1/2σk²)||𝐭n-𝛍k||²} \[-D + ||𝐭n-𝛍k||²/σk²\]
+> πk c 1/√(det \[σk² 𝐈\]) exp\[-(1/2σk²)||𝐭n-𝛍k||²} \[-L + ||𝐭n-𝛍k||²/σk²\]
 >
 >
 >
-> = πk 𝒩nk \[-D + ||𝐭n-𝛍k||²/σk²\]
+> = πk 𝒩nk \[-L + ||𝐭n-𝛍k||²/σk²\]
 >
 >
 >
@@ -837,27 +885,29 @@
 >
 >
 >
-> \- (1/Σk' πk' 𝒩nk') πk 𝒩nk \[-D + ||𝐭n-𝛍k||²/σk²\]
+> \- (1/Σk' πk' 𝒩nk') πk 𝒩nk \[-L + ||𝐭n-𝛍k||²/σk²\]
 >
 >
 >
-> = - \[πk 𝒩nk / Σk' πk' 𝒩nk'\] \[-D + ||𝐭n-𝛍k||²/σk²\]
+> = - \[πk 𝒩nk / Σk' πk' 𝒩nk'\] \[-L + ||𝐭n-𝛍k||²/σk²\]
 >
 >
 >
-> = - γnk \[||𝐭n-𝛍k||²/σk² - D\]
+> = - γnk \[||𝐭n-𝛍k||²/σk² - L\]
 >
 >
 >
-> = γnk \[D - ||𝐭n-𝛍k||²/σk²\]
+> = γnk \[L - ||𝐭n-𝛍k||²/σk²\]
 >
 >
 >
-> Trong sách in sai, bản errata ghi rõ kết quả là γnk \[D - ||𝐭n-𝛍k||²/σk²\]
+> Trong sách in sai, bản errata ghi rõ kết quả là γnk \[L - ||𝐭n-𝛍k||²/σk²\]
 >
 >
 >
 > (L hay D cũng được, là số chiều vector 𝐭)
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=XF-PenyJ0TA)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
