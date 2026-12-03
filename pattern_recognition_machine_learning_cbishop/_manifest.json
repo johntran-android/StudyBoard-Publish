@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1796082765757,
+  "publishedAt": 1796256022309,
   "sections": [
     {
       "title": "📋 Overview",
@@ -612,7 +612,7 @@
       "title": "5.6. Mixture Density Networks",
       "path": "pattern_recognition_machine_learning_cbishop/56_mixture_density_networks.md",
       "noteCount": 5,
-      "imageCount": 11
+      "imageCount": 14
     },
     {
       "title": "5.7 Ex",
@@ -634,7 +634,7 @@
     }
   ],
   "totalNotes": 545,
-  "totalImages": 937,
+  "totalImages": 940,
   "videos": [
     {
       "id": "2aWLf4m1SxY",
