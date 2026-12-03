@@ -1,6 +1,6 @@
 # 5.6. Mixture Density Networks
 
-📊 **Progress:** `5` Notes | `11` Screenshots | `4` AI Reviews
+📊 **Progress:** `5` Notes | `14` Screenshots | `5` AI Reviews
 
 ---
 <a id="node-kbkpaxw"></a>
@@ -242,7 +242,11 @@
 
 <p align="center"><kbd><img src="assets/u2l9fiaxrk.png" width="80%"></kbd></p>
 
-<p align="center"><kbd><img src="assets/eps9gnsng3q.png" width="80%"></kbd></p>
+<p align="center"><kbd><img src="assets/4exk0anwtjl.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/rugm224otr.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/xqklpeqq13.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > Xây dựng loss (negative log likelihood):
@@ -253,11 +257,11 @@
 >
 >
 >
-> 𝐭1, 𝐭2 là observed values của 𝐓1, 𝐓2,.., độc lập có: 
+> 𝐭1, 𝐭2 là observed values của 𝐓1, 𝐓2,.., độc lập có:
 >
 >
 >
-> 𝐓i \~ p(𝐭i|𝐱i) = Σk πk(𝐱i) 𝒩(𝐭| 𝛍k(𝐱i), σk²(𝐱i) 𝐈)
+> 𝐓i \~ p(𝐭i|𝐱i) = Σk πk 𝒩(𝐭| 𝛍k, σk² 𝐈)
 >
 >
 >
@@ -265,7 +269,7 @@
 >
 >
 >
-> p(𝐭1, 𝐭2,...𝐭n|𝐱1, 𝐱2..) = Πi=1:N {Σk πk(𝐱i) 𝒩(𝐭| 𝛍k(𝐱i), σk²(𝐱i) 𝐈)}
+> p(𝐭1, 𝐭2,...𝐭n|𝐱1, 𝐱2..) = Πi=1:N {Σk πk 𝒩(𝐭i| 𝛍k, σk² 𝐈)}
 >
 >
 >
@@ -277,7 +281,7 @@
 >
 >
 >
-> = Πi=1:N {Σk πk(𝐱i) 𝒩(𝐭| 𝛍k(𝐱i), σk²(𝐱i) 𝐈)}
+> = Πi=1:N {Σk πk 𝒩(𝐭i| 𝛍k, σk² 𝐈)}
 >
 >
 >
@@ -285,11 +289,11 @@
 >
 >
 >
-> ln Πi=1:N {Σk πk(𝐱i) 𝒩(𝐭| 𝛍k(𝐱i), σk²(𝐱i) 𝐈)}
+> ln Πi=1:N {Σk πk 𝒩(𝐭i| 𝛍k, σk² 𝐈)}
 >
 >
 >
-> = Σi ln {Σk πk(𝐱i) 𝒩(𝐭| 𝛍k(𝐱i), σk²(𝐱i) 𝐈)}
+> = Σi ln {Σk πk 𝒩(𝐭i| 𝛍k, σk² 𝐈)}
 >
 >
 >
@@ -297,7 +301,7 @@
 >
 >
 >
-> E = -Σi ln {Σk πk(𝐱i) 𝒩(𝐭| 𝛍k(𝐱i), σk²(𝐱i) 𝐈)}
+> E = -Σi ln {Σk πk 𝒩(𝐭i| 𝛍k, σk² 𝐈)}
 >
 >
 >
@@ -305,7 +309,15 @@
 >
 >
 >
-> E(𝐰) = - Σi ln {Σk πk(𝐱i, 𝐰) 𝒩(𝐭| 𝛍k(𝐱i, 𝐰), σk²(𝐱i, 𝐰) 𝐈)}
+> E(𝐰) = - Σn ln {Σk πk(𝐱n, 𝐰) 𝒩(𝐭n| 𝛍k(𝐱n, 𝐰), σk²(𝐱n, 𝐰) 𝐈)}
+>
+>
+>
+> En = - ln {Σk πk(𝐱n, 𝐰) 𝒩(𝐭n| 𝛍k(𝐱n, 𝐰), σk²(𝐱n, 𝐰) 𝐈)}
+>
+>
+>
+> ghi gọn = - ln {Σk πk 𝒩nk}
 >
 >
 >
@@ -313,7 +325,563 @@
 >
 >
 >
-> ∂E/∂aπk:
+> Chuẩn bị nhanh đaọ hàm hàm softmax:
+>
+>
+>
+> fk = softmax(a1,a2,....) = exp(ak) / Σj exp(aj)
+>
+>
+>
+> i khác k: ∂/∂ai fk = ∂/∂ai \[exp(ak) / Σj exp(aj)\] = exp(ak) ∂/∂ai \[ 1/ Σj exp(aj)\]
+>
+>
+>
+> = exp(ak) ∂/∂\[Σj exp(aj)\] \[1/ Σj exp(aj)\] . ∂/∂ai Σj exp(aj)
+>
+>
+>
+> = exp(ak) \[-1/ \[Σj exp(aj)\]² . ∂/∂ai exp(ai)
+>
+>
+>
+> = exp(ak) \[-1/ \[Σj exp(aj)\]² exp(ai)
+>
+>
+>
+> = -exp(ak)exp(ai) / \[Σj exp(aj)\]²
+>
+>
+>
+> = \[exp(ak)\[0 - exp(ai)\] / \[Σj exp(aj)\]²
+>
+>
+>
+> i = k: ∂/∂ai fk = ∂/∂ak \[exp(ak) / Σj exp(aj)\] = {∂/∂ak \[exp(ak)\] Σj exp(aj) - exp(ak) ∂/∂ak Σj exp(aj)} / \[Σj exp(aj)\]²
+>
+>
+>
+> = {exp(ak) Σj exp(aj) - exp(ak) exp(ak)} / \[Σj exp(aj)\]²
+>
+>
+>
+> = exp(ak) \[Σj exp(aj) - exp(ak)\] / \[Σj exp(aj)\]²
+>
+>
+>
+> Gom hai case lại: ∂fk/∂ai = exp(ak) \[δki Σj exp(aj) - exp(ai)\] / \[Σj exp(aj)\]²
+>
+>
+>
+> Vậy áp dụng cho πk = softmax(aπ1,aπ2,....)
+>
+>
+>
+> ∂πk/∂ai = exp(aπk) \[δki Σj exp(aπj) - exp(aπi)\] / \[Σj exp(aπj)\]²
+>
+>
+>
+> = \[exp(aπk)/Σj exp(aπj)\] × \[δki Σj exp(aπj) - exp(aπi)\] / Σj exp(aπj)
+>
+>
+>
+> = πk × \[δki Σj exp(aπj) - exp(aπi)\] / Σj exp(aπj)
+>
+>
+>
+> Viết lại: ∂πk/∂ai = πk × \[δki Σj exp(aπj) - exp(aπi)\] / Σj exp(aπj)
+>
+>
+>
+> ---
+>
+>
+>
+> Xét ∂En/∂πi = ∂/∂πi (- ln {Σk πk 𝒩nk})
+>
+>
+>
+> = - ∂/∂πi (ln {Σk πk 𝒩nk})
+>
+>
+>
+> = - (1/u) ∂/∂πi {Σk πk 𝒩nk}
+>
+>
+>
+> = - (1/u) ∂/∂πi (πi 𝒩ni)
+>
+>
+>
+> = - 𝒩ni / Σk πk 𝒩nk
+>
+>
+>
+> ---
+>
+>
+>
+> ∂En/∂aπk = Σi {∂En/∂πi . ∂πi/∂aπk}
+>
+>
+>
+> = Σi {(-𝒩ni / Σk πk 𝒩nk) . ∂πi/∂aπk}
+>
+>
+>
+> thay ∂πi/∂aπk = πi × \[δik Σj exp(aπj) - exp(aπk)\] / Σj exp(aπj)
+>
+>
+>
+> .. = Σi {(-𝒩ni / Σk πk 𝒩nk) × πi × \[δik Σj exp(aπj) - exp(aπk)\] / Σj exp(aπj)}
+>
+>
+>
+> = -Σi {(πi 𝒩ni / Σk πk 𝒩nk) × \[δik Σj exp(aπj) - exp(aπk)\] / Σj exp(aπj)}
+>
+>
+>
+> = -Σi {γi × \[δik Σj exp(aπj) - exp(aπk)\] / Σj exp(aπj)}
+>
+>
+>
+> = -Σi {γi × \[δik Σj exp(aπj) - exp(aπk)\]} / Σj exp(aπj)
+>
+>
+>
+> = - {γ1 \[δ1k Σj exp(aπj) - exp(aπk)\] + γ2 \[δ2k Σj exp(aπj) - exp(aπk)\] + ...+ γk \[δkk Σj exp(aπj) - exp(aπk)\] + ...} / Σj exp(aπj)
+>
+>
+>
+> = - {γ1 \[0 Σj exp(aπj) - exp(aπk)\] + γ2 \[0 Σj exp(aπj) - exp(aπk)\] + ...+ γk \[1 Σj exp(aπj) - exp(aπk)\] + ...} / Σj exp(aπj)
+>
+>
+>
+> = - {γ1 \[- exp(aπk)\] + γ2 \[- exp(aπk)\] + ...+ γk \[Σj exp(aπj) - exp(aπk)\] + ...} / Σj exp(aπj)
+>
+>
+>
+> = - {γ1 \[- exp(aπk)\] + γ2 \[- exp(aπk)\] + ...+ γk Σj exp(aπj) + γk \[- exp(aπk)\] + ...} / Σj exp(aπj)
+>
+>
+>
+> = - {Σs γs \[- exp(aπk)\] + γk Σj exp(aπj) } / Σj exp(aπj)
+>
+>
+>
+> = - {- exp(aπk) Σs γs + γk Σj exp(aπj) } / Σj exp(aπj)
+>
+>
+>
+> Dùng Σs γs = 1: Tổng xác suất hậu nhiệm = 1
+>
+>
+>
+> = - {- exp(aπk) + γk Σj exp(aπj) } / Σj exp(aπj)
+>
+>
+>
+> = \[exp(aπk) - γk Σj exp(aπj)\] / Σj exp(aπj)
+>
+>
+>
+> = exp(aπk) / Σj exp(aπj) - γk Σj exp(aπj) / Σj exp(aπj)
+>
+>
+>
+> = πk - γk
+>
+>
+>
+> Vậy đạo hàm ∂En/∂aπk = πk - γk
+>
+>
+>
+> ---
+>
+>
+>
+> ---
+>
+>
+>
+> Tính đạo hàm riêng đối với aμ\_kl:
+>
+>
+>
+> Viết lại En: En = - ln {Σk πk(𝐱n, 𝐰) 𝒩(𝐭n| 𝛍k(𝐱n, 𝐰), σk²(𝐱n, 𝐰) 𝐈)} ghi gọn = - ln {Σk πk 𝒩nk}
+>
+>
+>
+> ∂/∂aμ\_kl En = ∂/∂aμ\_kl \[- ln {Σk' πk' 𝒩nk'}\]
+>
+>
+>
+> = - ∂/∂\[{Σk' πk' 𝒩nk'}\] \[ln {Σk' πk' 𝒩nk'}\] {∂/∂aμ\_kl Σk' πk' 𝒩nk'}
+>
+>
+>
+> = - (1/Σk' πk' 𝒩nk') {∂/∂aμ\_kl Σk' πk' 𝒩nk'} (1)
+>
+>
+>
+> Xét ∂/∂aμ\_kl Σk' πk' 𝒩nk':
+>
+>
+>
+> = Σk' πk' ∂/∂aμ\_kl 𝒩nk'
+>
+>
+>
+> = πk ∂/∂aμ\_kl 𝒩nk
+>
+>
+>
+> = πk ∂/∂aμ\_kl 𝒩(𝐭n| 𝛍k(𝐱n, 𝐰), σk²(𝐱n, 𝐰) 𝐈)
+>
+>
+>
+> = πk ∂/∂aμ\_kl {c exp\[-(1/2)(𝐭n-𝛍k)ᵀ\[σk²𝐈\]⁻¹(𝐭n-𝛍k)\]}
+>
+>
+>
+> = πk c ∂/∂aμ\_kl {exp\[-(1/2)(𝐭n-𝛍k)ᵀ\[σk²𝐈\]⁻¹(𝐭n-𝛍k)\]}
+>
+>
+>
+> = πk c exp\[-(1/2)(𝐭n-𝛍k)ᵀ\[σk²𝐈\]⁻¹(𝐭n-𝛍k)\] ∂/∂aμ\_kl {-(1/2)(𝐭n-𝛍k)ᵀ\[σk²𝐈\]⁻¹(𝐭n-𝛍k)}
+>
+>
+>
+> = πk 𝒩nk ∂/∂aμ\_kl {-(1/2)(𝐭n-𝛍k)ᵀ\[σk²𝐈\]⁻¹(𝐭n-𝛍k)}
+>
+>
+>
+> = πk 𝒩nk ∂/∂aμ\_kl {-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)}
+>
+>
+>
+> = πk 𝒩nk (-1/2σk²) ∂/∂aμ\_kl \[(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]
+>
+>
+>
+> = πk 𝒩nk (-1/2σk²) ∂/∂aμ\_kl \[(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]
+>
+>
+>
+> = πk 𝒩nk (-1/2σk²) ∂/∂aμ\_kl \[Σj (𝐭nj-𝛍kj)²\]
+>
+>
+>
+> = πk 𝒩nk (-1/2σk²) ∂/∂aμ\_kl \[(𝐭n1-𝛍k1)² + (𝐭n2-𝛍k2)² + ...+ (𝐭nl-𝛍kl)² + ...\]
+>
+>
+>
+> = πk 𝒩nk (-1/2σk²) ∂/∂aμ\_kl (𝐭nl-𝛍kl)²
+>
+>
+>
+> = πk 𝒩nk (-1/2σk²) 2(𝐭nl-𝛍kl) ∂/∂aμ\_kl (𝐭nl-𝛍kl)
+>
+>
+>
+> = πk 𝒩nk (-1/2σk²) 2(𝐭nl-𝛍kl) (-1) ∂/∂aμ\_kl (𝛍kl)
+>
+>
+>
+> = πk 𝒩nk (-1/2σk²) 2(𝐭nl-𝛍kl) (-1) (Do μkj(𝐱) = aμ\_kj)
+>
+>
+>
+> = πk 𝒩nk (1/σk²) (𝐭nl-𝛍kl)
+>
+>
+>
+> Vậy lắp vào (1) ta có:
+>
+>
+>
+> ∂/∂aμ\_kl En = - (1/Σk' πk' 𝒩nk') {πk 𝒩nk (1/σk²) (𝐭nl-𝛍kl) }
+>
+>
+>
+> = - ((πk 𝒩nk) / Σk' πk' 𝒩nk') (𝐭nl-𝛍kl)/σk²
+>
+>
+>
+> = - γk (𝐭nl - 𝛍kl) / σk²
+>
+>
+>
+> = γk (𝛍kl - 𝐭nl) / σk² → 5.156
+>
+>
+>
+> ---
+>
+>
+>
+> ---
+>
+>
+>
+> Tính đạo hàm theo aσk:
+>
+>
+>
+> Viết lại En: En = - ln {Σk πk(𝐱n, 𝐰) 𝒩(𝐭n| 𝛍k(𝐱n, 𝐰), σk²(𝐱n, 𝐰) 𝐈)} ghi gọn = - ln {Σk πk 𝒩nk}
+>
+>
+>
+> ∂/∂aσ\_k En = ∂/∂aσ\_k \[- ln {Σk' πk' 𝒩nk'}\]
+>
+>
+>
+> = - ∂/∂\[{Σk' πk' 𝒩nk'}\] \[ln {Σk' πk' 𝒩nk'}\] {∂/∂aσ\_k Σk' πk' 𝒩nk'}
+>
+>
+>
+> = - (1/Σk' πk' 𝒩nk') {∂/∂aσ\_k Σk' πk' 𝒩nk'} (2)
+>
+>
+>
+> Xét ∂/∂aσ\_k Σk' πk' 𝒩nk':
+>
+>
+>
+> = Σk' πk' ∂/∂aσ\_k 𝒩nk'
+>
+>
+>
+> = πk ∂/∂aσ\_k 𝒩nk 
+>
+>
+>
+> = πk ∂/∂aσ\_k \[c/√(det \[σk² 𝐈\]) exp\[-(1/2)(𝐭n-𝛍k)ᵀ\[σk²𝐈\]⁻¹(𝐭n-𝛍k)\]
+>
+>
+>
+> = πk c ∂/∂aσ\_k {\[1/√(det \[σk² 𝐈\]) exp\[-(1/2)(𝐭n-𝛍k)ᵀ\[σk²𝐈\]⁻¹(𝐭n-𝛍k)\]}
+>
+>
+>
+> Xét det \[σk² 𝐈\]: det của diagonal matrix = tích đường chéo entries, nên cái này = \[σk²\]^D
+>
+>
+>
+> ⇒ 1/√(det \[σk² 𝐈\] = {\[σk²\]^D}^-(1/2) = \[σk²\]^(-D/2)
+>
+>
+>
+> .. = πk c ∂/∂aσ\_k {\[σk²\]^(-D/2) exp\[-(1/2)(𝐭n-𝛍k)ᵀ\[σk²𝐈\]⁻¹(𝐭n-𝛍k)\]}
+>
+>
+>
+> = πk c ∂/∂aσ\_k {\[σk²\]^(-D/2) exp\[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]}
+>
+>
+>
+> ---
+>
+>
+>
+> Xét ∂/∂aσ\_k {\[σk²\]^(-D/2) exp\[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]}:
+>
+>
+>
+> Dùng product rule:
+>
+>
+>
+> = ∂/∂aσ\_k {\[σk²\]^(-D/2)} × exp\[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]}
+>
+>
+>
+> \+ \[σk²\]^(-D/2) × ∂/∂aσ\_k exp\[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]}
+>
+>
+>
+> Xét ∂/∂aσ\_k {\[σk²\]^(-D/2)}
+>
+>
+>
+> = ∂/∂aσ\_k {σk^(-D)}
+>
+>
+>
+> = ∂/∂σk {σk^(-D)} . ∂/∂aσ\_k {σk}
+>
+>
+>
+> = (-D) σk^(-D-1) . ∂/∂aσ\_k {exp(aσ\_k)}
+>
+>
+>
+> = -D σk^(-D-1) exp(aσ\_k)
+>
+>
+>
+> ⇒ hạng tử 1: = -D σk^(-D-1) exp(aσ\_k) exp\[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]}
+>
+>
+>
+> = -D σk^(-D-1) exp(aσ\_k) exp\[-(1/2σk²)||𝐭n-𝛍k||²}
+>
+>
+>
+> = -D σk^(-D-1) σk exp\[-(1/2σk²)||𝐭n-𝛍k||²}
+>
+>
+>
+> = -D σk^(-D) exp\[-(1/2σk²)||𝐭n-𝛍k||²}
+>
+>
+>
+> ---
+>
+>
+>
+> Xét ∂/∂aσ\_k exp\[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]} của hạng tử thứ 2:
+>
+>
+>
+> = exp\[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]} ∂/∂aσ\_k \[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]
+>
+>
+>
+> Xét ∂/∂aσ\_k \[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]
+>
+>
+>
+> = -(1/2)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k) ∂/∂aσ\_k (1/σk²)
+>
+>
+>
+> = -(1/2)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k) . ∂/∂σk (1/σk²) . ∂/∂aσ\_k (σk)
+>
+>
+>
+> = -(1/2)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k) (-2/σk³) ∂/∂aσ\_k (exp(aσ\_k))
+>
+>
+>
+> = -(1/2)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k) (-2/σk³) exp(aσ\_k) 
+>
+>
+>
+> = (𝐭n-𝛍k)ᵀ(𝐭n-𝛍k) (1/σk³) exp(aσ\_k) 
+>
+>
+>
+> = (𝐭n-𝛍k)ᵀ(𝐭n-𝛍k) (1/σk³) σk
+>
+>
+>
+> = (𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)/σk²) 
+>
+>
+>
+> ⇒ hạng tử 2 = \[σk²\]^(-D/2) × exp\[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]} × (𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)/σk²)
+>
+>
+>
+> = \[σk²\]^(-D/2) × exp\[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]} × (𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)/σk²)
+>
+>
+>
+> = \[σk^(-D)\] × exp\[-(1/2σk²)||𝐭n-𝛍k||²\] × ||𝐭n-𝛍k||²/σk²
+>
+>
+>
+> = \[σk^(-D-2)\] × exp\[-(1/2σk²)||𝐭n-𝛍k||²\] × ||𝐭n-𝛍k||²
+>
+>
+>
+> Gộp hai hạng tử
+>
+>
+>
+> \-D σk^(-D) exp\[-(1/2σk²)||𝐭n-𝛍k||²} + \[σk^(-D-2)\] × exp\[-(1/2σk²)||𝐭n-𝛍k||²\] × ||𝐭n-𝛍k||²
+>
+>
+>
+> \-D σk^(-D) exp\[-(1/2σk²)||𝐭n-𝛍k||²} + σk^(-D) σk^(-2) × exp\[-(1/2σk²)||𝐭n-𝛍k||²\] × ||𝐭n-𝛍k||²
+>
+>
+>
+> = σk^(-D) exp\[-(1/2σk²)||𝐭n-𝛍k||²} \[-D + σk^(-2) ||𝐭n-𝛍k||²\]
+>
+>
+>
+> = 1/√(det \[σk² 𝐈\]) exp\[-(1/2σk²)||𝐭n-𝛍k||²} \[-D + ||𝐭n-𝛍k||²/σk²\]
+>
+>
+>
+> (1/√(det \[σk² 𝐈\] = \[σk²\]^(-D/2) = σk^(-D))
+>
+>
+>
+> Bổ sung πk c:
+>
+>
+>
+> πk c 1/√(det \[σk² 𝐈\]) exp\[-(1/2σk²)||𝐭n-𝛍k||²} \[-D + ||𝐭n-𝛍k||²/σk²\]
+>
+>
+>
+> = πk 𝒩nk \[-D + ||𝐭n-𝛍k||²/σk²\]
+>
+>
+>
+> Bổ sung - (1/Σk' πk' 𝒩nk')
+>
+>
+>
+> \- (1/Σk' πk' 𝒩nk') πk 𝒩nk \[-D + ||𝐭n-𝛍k||²/σk²\]
+>
+>
+>
+> = - \[πk 𝒩nk / Σk' πk' 𝒩nk'\] \[-D + ||𝐭n-𝛍k||²/σk²\]
+>
+>
+>
+> = - γnk \[||𝐭n-𝛍k||²/σk² - D\]
+>
+>
+>
+> = γnk \[D - ||𝐭n-𝛍k||²/σk²\]
+>
+>
+>
+> Trong sách in sai, bản errata ghi rõ kết quả là γnk \[D - ||𝐭n-𝛍k||²/σk²\]
+>
+>
+>
+> (L hay D cũng được, là số chiều vector 𝐭)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú xuất sắc! Bạn đã tự tay đạo hàm chi tiết, chặt chẽ từng bước cho cả ba nhóm đầu ra (mixing coefficients, means, variances) và nhận diện chính xác lỗi sai trong sách giáo trình cùng bản errata.
+>
+> **✓ Strengths**
+> - Thiết lập bài toán và hàm loss từ nguyên lý Maximum Likelihood / NLL rất rõ ràng, chuẩn xác.
+> - Đạo hàm Softmax và áp dụng quy tắc chuỗi cho hệ số trộn πk được biến đổi từng bước cực kỳ tỉ mỉ và chính xác.
+> - Đạo hàm cho mean và variance được khai triển mạch lạc với giả định kích hoạt đúng (đặc biệt là liên kết σk = exp(a_k^σ)), chỉ ra đúng lỗi in sai của sách PRML ở công thức (5.157).
+>
+> **💡 Deeper notes**
+> - Trong công thức errata, Bishop dùng ký hiệu L là số chiều của vector đích t (tương đương với D trong bài viết của bạn).
+> - Đối với thành phần mean, bạn ngầm định hàm kích hoạt tuyến tính a_μ = μ (identity activation), đây là quy ước chuẩn trong MDN cho vector trung bình.
+
+**🔗 See also:** [PDF Gaussian Đa Biến](./124_the_gaussian_distribution.md#node-40ke7sj)
+
+<br>
+
+<a id="node-v8o17zn"></a>
+
+###### Figure 5.21 Mixture Density Network
+
+<p align="center"><kbd><img src="assets/aoe75xjwyrf.png" width="80%"></kbd></p>
 
 <br>
 
