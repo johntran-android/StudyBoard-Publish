@@ -1,6 +1,6 @@
 # 5.6. Mixture Density Networks
 
-📊 **Progress:** `5` Notes | `17` Screenshots | `5` AI Reviews
+📊 **Progress:** `7` Notes | `21` Screenshots | `7` AI Reviews
 
 ---
 <a id="node-kbkpaxw"></a>
@@ -932,6 +932,194 @@
 ###### Figure 5.21 Mixture Density Network
 
 <p align="center"><kbd><img src="assets/aoe75xjwyrf.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/l6iogvlkyx.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/hq5t8poeez.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/vmbdfdlpo2a.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Minh họa kết quả của việc neural net học cách biểu diễn các hàm tham số πk(x), μk(x), σk²(x).
+>
+>
+>
+> Hiểu đại ý như sau:
+>
+>
+>
+> Hình (a) cho thấy π1(x), π2(x), π3(x) và (b) là μ1(x), μ2(x), μ3(x).
+>
+>
+>
+> còn hình (c) là conditional probability. Hình dung thế này, cắt lát cắt tại x = 0.1. Ta vẽ p(t|x=0,1). Khi đó, đồ thị nếu vẽ thêm 1 trục cho p thì thành quả chuông còn không thì là 1 dải màu xanh hai đầu, chuyển cam thành đỏ khi vào trong. Ghép vô số lắt cắt lại ta sẽ có hình c (với x khác nhau, ví dụ như khi vô giữa, sẽ xuất hiện 3 quả chuông / dải màu)
+>
+>
+>
+> Thế thì hình a cho thấy khi x nhỏ, π1 cao ≈ 1 và π2, 3 ≈ 0 cho ý nghĩa p(t|x nhỏ) chỉ là unimodal - chỉ có 1 chuông, và tâm chuông là tại μ(x), lúc này cũng nhỏ cho thấy cái chuông nằm gần 0
+>
+>
+>
+> Khi x tăng dần, π1 giảm dần hai cái kia cao dần, trước hết là π2 (xanh lá). Điều này mang ý nghĩa là p(t|x) bắt đầu có thể là phân phối 2 đỉnh. Và cho đến x đạt mốc xanh lá π1, π2 xem xem, π3 vẫn nhỏ. Khi đó, tương ứng với p(t|x) là phân phối bimodal (2 quả chuông)
+>
+>
+>
+> Khi x đạt mốc đỏ, cả 3 π đều lớn, p(t|x) trimodal
+>
+>
+>
+> Tương tự, x tới mốc tím, π1 đã nhỏ, π2, π3 lớn, p(t|x) vẫn là bimodal.
+>
+>
+>
+> Đến khi x tới mốc cam, p(t|x) quay lại unimodal
+>
+>
+>
+> Còn 3 đường của hình (b) như đã nói, là chỉ vị trí của tâm đỉnh: Ví dụ tại x nhỏ (ứng với mốc xanh dương), đường màu xanh dương cho thấy tâm chuông của cái đỉnh này gần 0 và khi x tăng thì tâm này nhích xa ra khỏi 0. Đến mốc xanh lá, khi π2 đủ lớn và xuất hiện thêm quả chuông thứ 2, thì đường xanh lá của hình b cho thấy tâm chuông thứ 2 đâu đó khoảng 0.6
+>
+>
+>
+> Cuối cùng là hình d vẽ xấp xỉ vị trí của tâm đỉnh, cơ bản cũng chính là 3 đoạn xanh, xanh lá, đỏ của hình b (lấy đoạn mà tại đó π lớn nhất). Nên khi x từ 0 tăng dần lên, trong giai đoạn trước mốc xanh lá, lúc này π1 lớn nhất, nên dù trong đoạn này khi x gần mốc xanh lá, đã có 2 đỉnh, nhưng ta lấy tâm đỉnh 1 thôi. do đó đoạn đỏ đầu tiên của hình d trùng với đường màu xanh đậm của hình b. 
+>
+>
+>
+> Sau đó, khi x từ mốc xanh lá đến mốc tím, π2 lớn nhất, nên ta thấy đoạn đỏ thứ 2 của hình d trùng với đường xanh lá của hình b.
+>
+>
+>
+> Tương tự với đoạn cuối.
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=r-wInH289Eg)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+>
+> Ghi chú thể hiện sự hiểu bài xuất sắc và trực giác hình học rất sâu sắc về Mixture Density Network (MDN). Bạn đã giải thích cực kỳ chuẩn xác từ cơ chế lát cắt mật độ xác suất đến mối liên hệ giữa các trọng số pha trộn và mode điều kiện xấp xỉ.
+>
+> **✓ Strengths**
+> - Trực quan hóa lát cắt 1D của p(t|x) để giải thích bản đồ đường mức (contour plot) ở hình (c) rất chính xác và dễ hiểu.
+> - Liên kết chính xác sự thay đổi của các hệ số π_k(x) theo x với tính chất unimodal, bimodal và trimodal của hàm mật độ mục tiêu.
+> - Hiểu đúng bản chất của hình (d): mode điều kiện xấp xỉ được lấy bằng cách chọn kỳ vọng μ_k(x) của thành phần Gaussian có hệ số pha trộn π_k(x) lớn nhất tại mỗi dải x, dẫn đến đồ thị nhảy theo từng đoạn.
+>
+> **💡 Deeper notes**
+> - Về mặt lý thuyết, mode thực sự của tổng các Gaussian p(t|x) = ∑ π_k N(t|μ_k, σ_k²) sẽ bị dịch chuyển nhẹ so với tâm μ_k do ảnh hưởng cộng hưởng của các thành phần lân cận và phương sai σ_k²(x); việc gán trực tiếp mode bằng μ_k của thành phần có π_k lớn nhất chỉ là một phép xấp xỉ (approximation) như Bishop đề cập.
+
+<br>
+
+<a id="node-rxlmtq8"></a>
+
+###### Mixture Density Network Conditional Mean
+
+<p align="center"><kbd><img src="assets/90qs7ey2oik.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> E\[𝐓|𝐱\], 𝐓 \~ p(𝐭|𝐱) = Σk πk(𝐱) 𝒩(𝐭| 𝛍k(𝐱), σ²k 𝐈)
+>
+>
+>
+> E\[𝐓|𝐱\] = ∫ 𝐭 p(𝐭|𝐱) d𝐭
+>
+>
+>
+> =∫ Σk 𝐭 πk(𝐱) 𝒩(𝐭| 𝛍k(𝐱), σ²k 𝐈) d𝐭
+>
+>
+>
+> = Σk ∫ 𝐭 πk(𝐱) 𝒩(𝐭| 𝛍k(𝐱), σ²k 𝐈) d𝐭
+>
+>
+>
+> = Σk πk(𝐱) ∫𝐭 𝒩(𝐭| 𝛍k(𝐱), σ²k 𝐈) d𝐭
+>
+>
+>
+> ∫𝐭 𝒩(𝐭| 𝛍k(𝐱), σ²k 𝐈) d𝐭 chính là mean của 𝒩(𝛍k(𝐱), σ²k 𝐈), và dĩ nhiên chính là 𝛍k(𝐱)
+>
+>
+>
+> Nên E\[𝐓|𝐱\] = Σk πk(𝐱) 𝛍k(𝐱) → 5.158
+>
+>
+>
+> ---
+>
+>
+>
+> Hoặc nếu muốn có thể giải thích vì sao ∫𝐭 𝒩(𝐭| 𝛍k(𝐱), σ²k 𝐈) d𝐭 sẽ chính là E\[𝐓|𝐱\] với 𝐓 \~ 𝒩(𝐭| 𝛍k(𝐱), σ²k 𝐈)
+>
+>
+>
+> Đã học nếu có X \~ f(x) thì E\[X\] = ∫xf(x)dx.
+>
+>
+>
+> Nếu có 𝐔 = (X, Y)ᵀ với 𝐔 \~ f(𝐮), cũng chính là f(x,y) thôi thì
+>
+>
+>
+> E\[𝐔\] = (EX, EY)ᵀ 
+>
+>
+>
+> EX = ∫xf(x)dx = ∫x\[∫f(x,y)dy\]dx
+>
+>
+>
+> EY = ∫yf(y)dy = ∫y∫f(x,y)dx\]dy 
+>
+>
+>
+> .. = (∫x\[∫f(x,y)dy\]dx, ∫y∫f(x,y)dx\]dy )ᵀ
+>
+>
+>
+> = (∫x∫f(𝐮)dydx, ∫y∫f(𝐮)dxdy )ᵀ
+>
+>
+>
+> = (∫∫xf(𝐮)dydx, ∫∫yf(𝐮)dxdy)ᵀ
+>
+>
+>
+> = (∫∫xf(𝐮) d𝐮, ∫∫yf(𝐮)𝐮)ᵀ
+>
+>
+>
+> = ∫∫(x,y)ᵀ f(𝐮) d𝐮
+>
+>
+>
+> = ∫∫𝐮 f(𝐮) d𝐮
+>
+>
+>
+> ---
+>
+>
+>
+> s²(𝐱), chính là Var\[𝐓|𝐱\] với 𝐓 \~ p(𝐭|𝐱) ở trên thôi.
+>
+>
+>
+> Với X \~ f(x), Var(X) = E\[(X - EX)²\]
+>
+>
+>
+> Với 𝐔 = (X, Y) thì Var(𝐔) =
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Excellent derivation showing all intermediate steps connecting the mixture density formulation to the conditional mean in equation (5.158).
+>
+> **✓ Strengths**
+> - The student clearly supplied the missing intermediate integration and linearity steps that the textbook condensed.
+> - Correctly recognized that the mixing coefficients depend on x rather than t, allowing them to be pulled out of the integral.
+> - Accurately evaluated the component integral as the expected value of an individual Gaussian component.
+>
+> **💡 Deeper notes**
+> - While the student assumed isotropic covariance (sigma_k^2 I), the derivation holds identically for arbitrary component covariance matrices Sigma_k(x) as long as each component has mean mu_k(x).
 
 <br>
 
