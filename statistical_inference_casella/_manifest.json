@@ -1,6 +1,6 @@
 {
   "title": "Statistical Inference - Casella",
-  "publishedAt": 1796062455824,
+  "publishedAt": 1796407231942,
   "sections": [
     {
       "title": "📋 Overview",
@@ -288,7 +288,7 @@
       "title": "10.1 Point Estimation",
       "path": "statistical_inference_casella/101_point_estimation.md",
       "noteCount": 42,
-      "imageCount": 48
+      "imageCount": 50
     },
     {
       "title": "10.2 Robustness",
@@ -329,13 +329,21 @@
     {
       "title": "12.3 Logistic Regression",
       "path": "statistical_inference_casella/123_logistic_regression.md",
-      "noteCount": 11,
-      "imageCount": 17
+      "noteCount": 12,
+      "imageCount": 19
     }
   ],
-  "totalNotes": 955,
-  "totalImages": 1279,
+  "totalNotes": 956,
+  "totalImages": 1283,
   "videos": [
+    {
+      "id": "0VsNJwvCuyc",
+      "title": "Vì sao trung bình mẫu là ước lượng nhất quán của theta?",
+      "uploadedAt": 1796403429355,
+      "at": [
+        "10.1 POINT ESTIMATION"
+      ]
+    },
     {
       "id": "ep2pXPzn1IQ",
       "title": "Làm sao logistic regression dự đoán thảm họa tàu Challenger ở 31°F?",
