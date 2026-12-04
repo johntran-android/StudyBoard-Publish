@@ -1,6 +1,6 @@
 {
   "title": "MIT 18.06",
-  "publishedAt": 1796358631041,
+  "publishedAt": 1796359809432,
   "sections": [
     {
       "title": "18.03 Lec 25",
@@ -222,6 +222,14 @@
   "totalNotes": 1181,
   "totalImages": 1318,
   "videos": [
+    {
+      "id": "PCZ6P7Jpni4",
+      "title": "Vì sao rút gọn (AᵀA)⁻¹ lại biến ma trận chiếu thành I?",
+      "uploadedAt": 1796357907052,
+      "at": [
+        "LECTURE 15: PROJECTIONS ONTO SUBSPACES"
+      ]
+    },
     {
       "id": "HPil5NH5Xrc",
       "title": "Tại sao chiếu b lên C(A) giải được hệ vô nghiệm?",
