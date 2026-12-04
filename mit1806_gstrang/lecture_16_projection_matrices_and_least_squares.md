@@ -459,7 +459,7 @@
 > A full column rank tức mọi columns đều độc lập thì AᵀA
 > sẽ full rank)
 
-**🔗 See also:** [linked note](#node-taomu1c)
+**🔗 See also:** [Tính chất ma trận AᵀA](#node-taomu1c)
 
 <br>
 
@@ -630,6 +630,8 @@
 
 <a id="node-ld4nqy7"></a>
 
+###### Nghiệm bài toán Least Squares
+
 <p align="center"><kbd><img src="assets/rp80790d7pm.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -639,6 +641,8 @@
 <br>
 
 <a id="node-taomu1c"></a>
+
+###### Tính chất ma trận AᵀA
 
 <p align="center"><kbd><img src="assets/ybdmhzcvyng.png" width="80%"></kbd></p>
 
@@ -655,6 +659,8 @@
 
 <a id="node-lsrpf0x"></a>
 
+###### Tính khả nghịch của AᵀA
+
 <p align="center"><kbd><img src="assets/x49mgkfl1u.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -668,6 +674,8 @@
 <br>
 
 <a id="node-erki4wx"></a>
+
+###### Tính khả nghịch của AᵀA
 
 <p align="center"><kbd><img src="assets/p1jb96c6kk.png" width="80%"></kbd></p>
 
@@ -706,6 +714,8 @@
 
 <a id="node-m61e6dh"></a>
 
+###### Cách chứng minh AᵀAx = 0
+
 <p align="center"><kbd><img src="assets/3dxtkq6og1w.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -743,6 +753,8 @@
 <br>
 
 <a id="node-ho17455"></a>
+
+###### Tính khả nghịch của AᵀA
 
 <p align="center"><kbd><img src="assets/4zh60wgu69s.png" width="80%"></kbd></p>
 
@@ -784,6 +796,8 @@
 
 <a id="node-jpltfxn"></a>
 
+###### Tính khả nghịch của AᵀA
+
 <p align="center"><kbd><img src="assets/koq6qkwi71n.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -820,6 +834,8 @@
 <br>
 
 <a id="node-4cpzh0f"></a>
+
+###### Tính khả nghịch của AtA
 
 <p align="center"><kbd><img src="assets/mdkm1r9km8.png" width="80%"></kbd></p>
 
@@ -897,6 +913,8 @@
 
 <a id="node-5k1xpy3"></a>
 
+###### Vector đơn vị trực giao
+
 <p align="center"><kbd><img src="assets/1yb317e2dmo.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -906,6 +924,8 @@
 <br>
 
 <a id="node-ohso8c3"></a>
+
+###### Cơ sở trực chuẩn
 
 <p align="center"><kbd><img src="assets/c0o8ze9bgsp.png" width="80%"></kbd></p>
 
