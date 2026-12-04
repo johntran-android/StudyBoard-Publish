@@ -1,6 +1,6 @@
 # 10.1 Point Estimation
 
-📊 **Progress:** `42` Notes | `48` Screenshots | `25` AI Reviews
+📊 **Progress:** `42` Notes | `50` Screenshots | `35` AI Reviews
 
 ---
 <a id="node-2ixm3r0"></a>
@@ -20,6 +20,18 @@
 >
 > Ta sẽ đánh giá tính chất này của cả 3 quy trình suy luận chính: point estimation, hypothesis testing và interval estimation. Đặc biệt tập trung vào các phương pháp liên quan đến maximum likelihood
 
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú tóm tắt rất chính xác và đầy đủ nội dung mở đầu của chương: chuyển dịch từ tiêu chuẩn mẫu hữu hạn sang tính chất tiệm cận (khi n tiến tới vô cùng), áp dụng cho ước lượng điểm, kiểm định giả thuyết, ước lượng khoảng và trọng tâm là hợp lý cực đại (maximum likelihood).
+>
+> **✓ Strengths**
+> - Nắm rõ sự phân biệt cốt lõi giữa finite-sample criteria và asymptotic properties.
+> - Bao quát đầy đủ lộ trình nội dung: 3 bài toán suy luận thống kê chính và trọng tâm maximum likelihood.
+>
+> **💡 Deeper notes**
+> - Kích thước mẫu 'tiến tới vô cùng' (n → ∞) trong phân tích tiệm cận thực chất là một công cụ giải tích/xấp xỉ toán học nhằm tìm các phân phối giới hạn (như áp dụng CLT), giúp giải quyết các bài toán khi việc tìm phân phối chính xác với cỡ mẫu hữu hạn là quá phức tạp.
+
 <br>
 
 <a id="node-ozps89j"></a>
@@ -35,6 +47,25 @@
 >
 > Có những cách đánh giá trở nên bất khả thi khi xét trong bối cảnh finite-sample nhưng trở nên khả thi khi xét trong bối cảnh infinte bao gồm các technique nổi tiếng như bootstrap và M-estimation.
 
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
+>
+> Ghi chú đã nắm rất tốt ý chính của đoạn văn về sức mạnh của lý thuyết tiệm cận và lý do áp dụng nó cho bootstrap hay M-estimation. Một điểm nhỏ cần lưu ý là dùng từ 'infinite' (vô hạn) thay vì 'indefinite' (không xác định).
+>
+> **🟡 Minor issues**
+>
+> **1.** *"tăng lên indefinite"*
+>
+> Từ chính xác trong ngữ cảnh này là 'infinite' (vô hạn) hoặc 'increase without bound' (tăng không giới hạn), trong khi 'indefinite' mang nghĩa là không rõ ràng hoặc không xác định trước.
+>
+>
+> **✓ Strengths**
+> - Nắm bắt chính xác vai trò cốt lõi của đánh giá tiệm cận là đơn giản hóa tính toán khi cỡ mẫu tiến tới vô hạn.
+> - Hiểu đúng việc lý thuyết tiệm cận giúp phân tích các phương pháp phức tạp như bootstrap và M-estimation vốn khó/bất khả thi khi phân tích trên mẫu hữu hạn.
+>
+> **💡 Deeper notes**
+> - Văn bản gốc nhấn mạnh việc cho mẫu tiến ra vô hạn không chỉ đơn thuần là bài tập mang tính lý tưởng hóa ('fanciful exercise') mà giúp làm lộ rõ các đặc tính nền tảng nhất (fundamental properties) của một thủ tục thống kê.
+
 <br>
 
 <a id="node-eqqhqsv"></a>
@@ -43,27 +74,22 @@
 
 <p align="center"><kbd><img src="assets/1djij1bol1i.png" width="80%"></kbd></p>
 
+<p align="center"><kbd><img src="assets/kl22bosdbqq.png" width="80%"></kbd></p>
+
 > [!NOTE]
-> Xét vấn đề đánh giá tiệm cận với phương pháp suy luận thuộc loại point 
-> estimation. Đầu tiên nói về tính chất nhất quán (consistency)
+> Xét vấn đề đánh giá tiệm cận với phương pháp suy luận thuộc loại point estimation. Đầu tiên nói về tính chất nhất quán (consistency)
 >
 >
 >
-> Thì đại ý là, cái này nó nền tảng đến nỗi nếu một estimator mà inconstent
-> thì có thể phải đặt câu hỏi là có đáng để dùng không.
+> Thì đại ý là, cái này nó nền tảng đến nỗi nếu một estimator mà inconstent thì có thể phải đặt câu hỏi là có đáng để dùng không.
 >
 >
 >
-> Thế thì đầu tiên, gs nói trong bối cảnh đánh giá tiệm cận, thật ta ta nên
-> hiểu là ta sẽ  **XÉT MỘT CHUỖI CÁC ESTIMATOR**, **CHỨ KHÔNG PHẢI
-> LÀ MỘT CÁI ĐƠN LẺ DÙ CHO KHI NÓI THÌ TA NÓI "CONSISTENT 
-> ESTIMATOR**" trông có vẻ như là tính chất của một estimator đơn lẻ.
+> Thế thì đầu tiên, gs nói trong bối cảnh đánh giá tiệm cận, thật ta ta nên hiểu là ta sẽ **XÉT MỘT DÃY CÁC ESTIMATOR**, **CHỨ KHÔNG PHẢI LÀ MỘT CÁI ĐƠN LẺ DÙ CHO KHI NÓI THÌ TA NÓI "CONSISTENT ESTIMATOR**" trông có vẻ như là tính chất của một estimator đơn lẻ.
 >
 >
 >
-> Tức là hình dung, với sample X1,X2,...Xn thì kiểu như ta dùng cùng một
-> quy trình inference để xây dựng một chuỗi các point estimator với kích
-> thước mẫu tăng dần. W1(X1), W2(X1,X2),....Wn(X1,...Xn)
+> Tức là hình dung, với sample X1,X2,...Xn thì kiểu như ta dùng cùng một quy trình inference để xây dựng một chuỗi các point estimator với kích thước mẫu tăng dần. W1(X1), W2(X1,X2),....Wn(X1,...Xn)
 >
 >
 >
@@ -71,14 +97,33 @@
 >
 >
 >
-> thì ta có X̄1(X1) = X1, X̄2(X1,X2) = (X1+X2)/2, X̄_n(X1,..Xn)
-> = (Σi=1:n Xi) / n
+> thì ta có:
+>
+> X̄\_1(X1) = X1,
+>
+> X̄\_2(X1,X2) = (X1+X2)/2, ...
+>
+> X̄\_n(X1,..Xn) = (Σi=1:n Xi) / n
 >
 >
 >
-> Mình ghi X̄1(X1) là hoàn toàn hợp lệ, vì gs Casella trong mấy chương
-> trước đã nói, X̄, hay S² thật ra chỉ là ghi cho gọn, ghi rõ phải là X̄(𝐗)
-> hay S²(𝐗) để thể hiện nó là function của sample 𝐗
+> Mình ghi X̄1(X1) là hoàn toàn hợp lệ, vì gs Casella trong mấy chương trước đã nói, X̄, hay S² thật ra chỉ là ghi cho gọn, ghi rõ phải là X̄(𝐗) hay S²(𝐗) để thể hiện nó là function của sample 𝐗
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=0VsNJwvCuyc)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú nắm rất chính xác và sâu sắc bản chất của tính vững (consistency) là tính chất tiệm cận thuộc về một dãy các ước lượng thay vì một ước lượng tĩnh đơn lẻ.
+>
+> **✓ Strengths**
+> - Nắm rất vững bản chất: tính vững (consistency) thực chất là tính chất của một dãy ước lượng (sequence of estimators) khi cỡ mẫu n tiến ra vô cùng.
+> - Hiểu đúng cơ chế xây dựng dãy ước lượng bằng việc lặp lại cùng một quy trình ước lượng trên cỡ mẫu tăng dần.
+> - Lấy ví dụ trung bình mẫu X̄_n rất trực quan, kèm lời giải thích chính xác về bản chất ước lượng là một hàm của mẫu dữ liệu.
+>
+> **💡 Deeper notes**
+> - Sự hội tụ về 'giá trị đúng' (tham số θ) trong định nghĩa tính vững thường được hiểu chuẩn hóa là hội tụ theo xác suất (convergence in probability, gọi là weak consistency), phân biệt với hội tụ hầu chắc chắn (almost sure convergence, gọi là strong consistency).
+> - Để dãy ước lượng này xác định chặt chẽ, ta thường giả định mẫu ngẫu nhiên X1, X2, ... là độc lập cùng phân phối (i.i.d) từ họ phân phối f(x|θ).
 
 <br>
 
@@ -89,24 +134,40 @@
 <p align="center"><kbd><img src="assets/0jrw9jv6li8l.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Ta được học định nghĩa của cái gọi là một chuỗi các estimator có tính nhất 
-> quán (consistent) đó là nếu như Wn thỏa: lim n → inf P_θ(|Wn - θ| < ε) = 1.
-> Mang ý nghĩa là khi kích thước mẫu tăng lên vô hạn thì xác suất mà estimator
-> khác với θ sẽ cực kì nhỏ, hay, xác suất estimator sẽ có giá trị chính xác với θ 
-> là cực lớn.
+> Ta được học định nghĩa của cái gọi là một chuỗi các estimator có tính nhất quán (consistent) đó là nếu như Wn thỏa:
 >
 >
 >
-> Dừng lại chút xíu, vì sao P_θ(|Wn - θ| < ε) lại là hàm theo θ?
+> lim n → inf P\_θ(|Wn - θ| &lt; ε) = 1 ∀ε &gt; 0
 >
 >
 >
-> À, đơn giản là vì Wn ở đây là estimator của θ, theo định nghĩa, là một function 
-> của sample 𝐗 = (X1,...Xn), cũng còn gọi là một statistic. Và vì vậy, nó là một
-> random variable, có distribution sẽ phụ thuộc θ luôn. Nên xác suất của |Wn - θ|
-> < ε dĩ nhiên là xác suất của một event liên quan đến rv Wn có distribution
-> phụ thuộc θ nên đương nhiên nó phải phụ thuộc θ. Đó mới là lí do có chữ θ 
-> ở dưới, chứ ko phải là vì θ xuất hiện trong |Wn - θ|
+> Hiểu đại khái là khi kích thước mẫu tăng lên vô hạn thì xác suất mà estimator lệch với θ một khoảng đáng kể (&gt; ε) sẽ tiến về 0 vì cái trên cũng tương đương lim n → inf P\_θ(|Wn - θ| ≥ ε) = 0
+>
+>
+>
+> ---
+>
+>
+>
+> Dừng lại chút xíu, vì sao P\_θ(|Wn - θ| &lt; ε) lại là hàm theo θ?
+>
+>
+>
+> À, đơn giản là vì Wn ở đây là estimator của θ, theo định nghĩa, là một function của sample 𝐗 = (X1,...Xn), cũng còn gọi là một statistic. Và vì vậy, nó là một random variable, có distribution sẽ phụ thuộc θ luôn. Nên xác suất của |Wn - θ| &lt; ε dĩ nhiên là xác suất của một event liên quan đến rv Wn có distribution phụ thuộc θ nên đương nhiên nó phải phụ thuộc θ. Đó mới là lí do có chữ θ ở dưới, chứ ko phải là vì θ xuất hiện trong |Wn - θ|
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú thể hiện sự hiểu biết rất tốt và sâu sắc về khái niệm tính nhất quán (consistency), đặc biệt là phân tích chính xác ý nghĩa của ký hiệu chỉ số dưới θ trong P_θ.
+>
+> **✓ Strengths**
+> - Nắm vững định nghĩa toán học và ý nghĩa trực quan tương đương của tính nhất quán.
+> - Giải thích rất chính xác bản chất của ký hiệu P_θ: chỉ số θ biểu thị không gian xác suất/phân phối của mẫu được tham số hóa bởi θ, chứ không chỉ đơn thuần là hằng số xuất hiện trong biểu thức biến cố.
+>
+> **💡 Deeper notes**
+> - Về thuật ngữ tiếng Việt chuẩn trong toán học: 'sequence' nên dịch là 'dãy' (dãy các ước lượng), còn 'chuỗi' thường dùng để chỉ 'series' (tổng của một dãy).
+> - Thực tế xác suất của biến cố phụ thuộc vào θ từ cả hai nguồn: hàm phân phối tích lũy của W_n (qua P_θ) và tâm đối xứng của khoảng sai số (giá trị θ thực sự cần ước lượng trong |W_n - θ|).
 
 <br>
 
@@ -117,14 +178,11 @@
 <p align="center"><kbd><img src="assets/2e24ssorah.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Nhờ hiểu bản chất chữ θ ở dưới chân chữ P (P_θ(..)) nên ta hiểu đoạn này
-> như vầy:
+> Nhờ hiểu bản chất chữ θ ở dưới chân chữ P (P\_θ(..)) nên ta hiểu đoạn này như vầy:
 >
 >
 >
-> Đại ý là trong định nghĩa 5.5.1, có nói về khái niệm gọi là CONVERGENCE
-> IN PROBABILITY: như vầy: Chuỗi các random variable X1,...Xn được gọi là 
-> converge in probability to X nếu như lim n → inf P(|Xn - X| < ε) = 1.
+> Đại ý là trong định nghĩa 5.5.1, có nói về khái niệm gọi là CONVERGENCE IN PROBABILITY: như vầy: Dãy các random variable X1,...Xn được gọi là converge in probability to X nếu như lim n → inf P(|Xn - X| &lt; ε) = 1, lim n → inf P(|Xn - X| ≥ ε) = 0.
 >
 >
 >
@@ -132,26 +190,31 @@
 >
 >
 >
-> Khi mình nói chuỗi X1,...Xn hội tụ xác suất về X, thì thực ra chúng ta đang
-> xét trong một distribution f(x|θ) với θ mang giá trị nào đó.
+> Khi mình nói dãy X1,...Xn hội tụ xác suất về X, thì thực ra chúng ta đang xét trong một distribution f(x|θ) với θ mang giá trị nào đó.
 >
 >
 >
-> Còn khi nói chuỗi W1, ...Wn hội tụ xác suất về θ, thì ta đang nói trong bất kì
-> một θ nào.
+> Còn khi nói chuỗi W1, ...Wn hội tụ xác suất về θ, thì ta đang nói trong bất kì một θ nào.
 >
 >
 >
-> Có nghĩa là, dù giá trị thực sự của θ là bao nhiêu, thì chuỗi các estimator
-> W1,..Wn (nhắc lại, là các point estimator được xây dựng từ cùng một "công
-> thức", chỉ là với mẫu X có số lượng tăng dần đến infinite) cũng phải hội
-> tụ về đó
+> Có nghĩa là, dù giá trị thực sự của θ là bao nhiêu, thì chuỗi các estimator W1,..Wn (nhắc lại, là các point estimator được xây dựng từ cùng một "công thức", chỉ là với mẫu X có số lượng tăng dần đến infinite) cũng phải hội tụ về đó
 >
 >
 >
-> Thành ra trong bối cảnh của chương 10 này, kiểu như với mỗi θ ta sẽ có
-> một thành viên cụ thể trong một họ các distribution index bởi θ. Và trong
-> họ nào, thì cũng xảy ra hiện tượng W1,...Wn converge về θ hết.
+> Thành ra trong bối cảnh của chương 10 này, kiểu như với mỗi θ ta sẽ có một thành viên cụ thể trong một họ các distribution index bởi θ. Và trong thành viên nào, thì cũng xảy ra hiện tượng W1,...Wn converge về θ hết.
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú thể hiện sự hiểu bài rất xuất sắc và chính xác về sự khác biệt cốt lõi giữa hội tụ trong xác suất thuần túy (một cấu trúc xác suất đơn lẻ) và tính vững trong thống kê (một họ các cấu trúc xác suất được đánh chỉ số bởi tham số theta).
+>
+> **✓ Strengths**
+> - Nắm bắt rất chính xác bản chất ký hiệu P_θ đại diện cho một họ các độ đo xác suất thay vì chỉ một độ đo duy nhất.
+> - Giải thích trực quan và đúng đắn rằng tính vững (consistency) đòi hỏi ước lượng phải hội tụ về đúng giá trị thực θ bất kể giá trị thực đó là gì trong không gian tham số.
+>
+> **💡 Deeper notes**
+> - Trong lý thuyết xác suất thuần túy (như Định nghĩa 5.5.1), một cấu trúc xác suất thường chỉ là một không gian xác suất (Ω, F, P) cố định mà không nhất thiết phải gắn với một họ tham số f(x|θ).
 
 **🔗 See also:** [Hội tụ xác suất](./55_convergence_concepts.md#node-ybskg1i)
 
@@ -163,51 +226,82 @@
 
 <p align="center"><kbd><img src="assets/3cll4olsoft.png" width="80%"></kbd></p>
 
+<p align="center"><kbd><img src="assets/5tm8as7ielp.png" width="80%"></kbd></p>
+
 > [!NOTE]
-> Qua ví dụ này, cho X1,X2,...iid ~ n(θ, 1) và xét chuỗi các sample mean của 
-> random sample size n: X̄_n = (Σi Xi) / n.
+> Qua ví dụ này, cho X1,X2,...iid \~ n(θ, 1) và xét dãy các sample mean của random sample size n: X̄\_n = (Σi Xi) / n.
 >
 >
 >
-> Còn nhớ, ta đã chứng minh, sample mean X̄ của random sample X1,...
-> Xn ~ normal(μ, σ²) sẽ có distribution normal(μ, σ²/n). Nên ở đây X̄_n
-> sẽ là random variable ~ normal(θ, 1/n)
+> Còn nhớ, ta đã chứng minh, sample mean X̄ của random sample X1,... Xn \~ normal(μ, σ²) sẽ có distribution normal(μ, σ²/n). Nên ở đây X̄\_n sẽ là random variable \~ normal(θ, 1/n)
 >
 >
 >
-> Ôn lại mấy bài trước chút xíu: Ta đang bàn về tính consistency của một
-> point estimator. Theo định nghĩa là khi khi kích thước mẫu tăng lên đến vô hạn 
-> thì ta có một chuỗi các estimator (mỗi cái dựa trên mẫu size tương ứng)
-> sẽ converge in probability về θ thể hiện bởi lim n → inf P(|Wn - θ| < ε) = 1
+> Ôn lại mấy bài trước chút xíu: Ta đang bàn về tính consistency của một point estimator. Theo định nghĩa là khi khi kích thước mẫu tăng lên đến vô hạn thì ta có một dãy các estimator (mỗi cái dựa trên mẫu size tương ứng) sẽ converge in probability về θ thể hiện bởi lim n → inf P(|Wn - θ| &lt; ε) = 1
 >
 >
 >
-> Vậy ở đây ta xét xác suất P_θ(|X̄_n - θ| < ε).
+> Vậy ở đây ta xét xác suất P\_θ(|X̄\_n - θ| &lt; ε) ∀ε
 >
 >
 >
-> ⇨ P_θ(|X̄_n - θ| < ε) = P_θ(-ε < X̄_n - θ < ε)
+> ⇨ P\_θ(|X̄\_n - θ| &lt; ε) = P\_θ(-ε &lt; X̄\_n - θ &lt; ε)
 >
 >
 >
-> = P_θ(-ε√n < X̄_n - θ/(1/√n) < ε√n)
+> = P\_θ(-ε√n &lt; (X̄\_n - θ)/(1/√n) &lt; ε√n)
 >
 >
 >
-> Ở trên ta đã nói X̄_n ~ normal(θ, 1/n) thì theo location scale theorem, 
-> (X̄_n - θ)/(1/√n) sẽ là rv ~ normal(0, 1)
+> X̄\_n \~ n(θ, 1/n)
 >
 >
 >
-> ⇨ P_θ(-ε√n < Z < ε√n), với Z = X̄_n - θ/(1/√n), là normal(0,1)
+> Ở trên ta đã nói X̄\_n \~ normal(θ, 1/n) thì theo location scale theorem, (X̄\_n - θ)/(1/√n) sẽ là rv \~ normal(0, 1)
 >
 >
 >
-> Vậy thì tới đây dễ thấy khi n → inf, thì P_θ(-ε√n < Z < ε√n) → P_θ(-inf < Z < inf) = 1
+> location scale family: X \~ f(x|θ, σ) thì Z = (X - θ)/σ , Z \~ f(z|0, 1)
+>
+>
+>
+> n(μ, σ²): mean = location, std = scale
+>
+>
+>
+> X̄\_n \~ normal(θ, 1/n): location θ, scale = 1/√n
+>
+>
+>
+> (X̄\_n - θ)/ (1/√n) có phân phối với location 0, scale = 1 ⇒ n(0,1)
+>
+>
+>
+> ⇨ P\_θ(-ε√n &lt; Z &lt; ε√n), với Z = X̄\_n - θ/(1/√n), là normal(0,1)
+>
+>
+>
+> Vậy thì tới đây dễ thấy khi n → inf, thì P\_θ(-ε√n &lt; Z &lt; ε√n) → P\_θ(-inf &lt; Z &lt; inf) = 1
 >
 >
 >
 > Vậy theo định nghĩa X̄ là consistent estimator của θ
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+>
+> Ghi chú rất tốt, giải thích rõ ràng và trực quan bản chất phép chuẩn hóa để chứng minh tính nhất quán thay vì chỉ biến đổi tích phân cơ học.
+>
+> **✓ Strengths**
+> - Nắm vững định nghĩa hội tụ theo xác suất và tính nhất quán (consistency) của ước lượng điểm.
+> - Sử dụng phép chuẩn hóa trực tiếp (standardization) về biến ngẫu nhiên Z ~ N(0, 1) giúp các bước biến đổi gọn gàng và dễ hiểu hơn tích phân đổi biến trong sách.
+> - Lập luận chặt chẽ khi chỉ ra giới hạn của khoảng đối xứng khi n tiến ra vô cùng.
+>
+> **💡 Deeper notes**
+> - Cần lưu ý điều kiện tiên quyết ε > 0 trong định nghĩa để đảm bảo ε√n → +∞ khi n → ∞.
+> - Ở câu 'với Z = X̄_n - θ/(1/√n)' bị thiếu dấu ngoặc ở tử số, dù ở dòng ngay phía trước bạn đã viết đúng dạng (X̄_n - θ)/(1/√n).
+
+**🔗 See also:** [Tính chất Trung bình & Phương sai mẫu](./53_sampling_from_the_normal_distribution.md#node-aytwme7)
 
 <br>
 
@@ -218,17 +312,15 @@
 <p align="center"><kbd><img src="assets/rpgc3s7hqf.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Thế thì đại ý là gs nói rằng thường thì ta cũng chẳng cần phải chứng minh
-> một estimator là consistency theo kiểu chứng minh cái nó hội tụ xác suất
-> về θ như trong định nghĩa. Mà có cách khác dễ làm hơn như sau.
+> Thế thì đại ý là gs nói rằng thường thì ta cũng chẳng cần phải chứng minh một estimator là consistency theo kiểu chứng minh cái nó hội tụ xác suất về θ như trong định nghĩa. Mà có cách khác dễ làm hơn như sau.
 >
 >
 >
-> Thứ nhất, cần ôn lại cái bất đẳng thức Chebyshev: P(g(X) ≥ r) ≤ Eg(X) / r
+> Thứ nhất, cần ôn lại cái bất đẳng thức Chebyshev: P(g(X) ≥ r) ≤ Eg(X) / r với g(x) ≥ 0, r &gt; 0
 >
 >
 >
-> Chứng minh rất dễ, làm lại luôn cho vui: 
+> Chứng minh rất dễ, làm lại luôn cho vui:
 >
 >
 >
@@ -240,53 +332,51 @@
 >
 >
 >
-> mà tích phân vốn có ý nghĩa là phần diện tích dưới đồ thị hàm số trong 
-> khoảng đang xét.
+> mà tích phân vốn có ý nghĩa là phần diện tích dưới đồ thị hàm số trong khoảng đang xét.
 >
 >
 >
-> nên ∫g(x)f(x)dx ≥ ∫_{x: g(x) > r} g(x)f(x)dx 
+> nên nếu g(x) không âm ∫g(x)f(x)dx ≥ ∫\_{x: g(x) ≥ r} g(x)f(x)dx
 >
 >
 >
-> Và vì đang xét trên miền {x: g(x) > r} nên 
+> Và vì đang xét trên miền {x: g(x) ≥ r} nên
 >
 >
 >
->  ∫_{x: g(x) > r} g(x)f(x)dx ≥ ∫_{x: g(x) > r} rf(x)dx = r ∫_{x: g(x) > r} f(x)dx
+> ∫{x: g(x) ≥ r} g(x)f(x)dx ≥ ∫{x: g(x) ≥ r} rf(x)dx = r ∫\_{x: g(x) ≥ r} f(x)dx
 >
 >
 >
-> và cái này chính là r P(g(X) > r).
+> và cái này chính là r P(g(X) ≥ r).
 >
 >
 >
-> Vậy Eg(X) ≥ r P(g(X) > r) ⇨ P(g(X) > r) < Eg(X) / r.
+> Vậy Eg(X) ≥ r P(g(X) ≥ r) ⇨ P(g(X) ≥ r) ≤ Eg(X) / r.
 >
 >
 >
-> Quay lại đây, áp dụng vào random variable (Wn - θ)², ta cũng có 
+> Quay lại đây, áp dụng vào random variable (Wn - θ)², ta cũng có
 >
 >
 >
-> P_θ((Wn - θ)² ≥ ε²) ≤ E_θ[(Wn - θ)²] / ε².
+> P\_θ((Wn - θ)² ≥ ε²) ≤ E\_θ\[(Wn - θ)²\] / ε².
 >
 >
 >
-> ⇔ P_θ(|Wn - θ| ≥ ε) ≤ E_θ[(Wn - θ)²] / ε².
+> ⇔ P\_θ(|Wn - θ| ≥ ε) ≤ E\_θ\[(Wn - θ)²\] / ε².
 >
 >
 >
-> -----
+> ---
 >
 >
 >
-> Thế thì, tới đây nếu ta chứng minh được Wn thỏa E_θ[(|Wn - θ|)²] / ε² → 0
-> khi n → inf thì dĩ nhiên vế trái cũng → 0.
+> Thế thì, tới đây nếu ta chứng minh được Wn thỏa E\_θ\[(|Wn - θ|)²\] / ε² → 0 khi n → inf thì dĩ nhiên vế trái cũng → 0.
 >
 >
 >
-> Từ đó ta chỉ cần quan tâm vế trái E_θ[(Wn - θ)²]
+> Từ đó ta chỉ cần quan tâm E\_θ\[(Wn - θ)²\]
 >
 >
 >
@@ -294,25 +384,40 @@
 >
 >
 >
-> ⇨ E_θ[(Wn - θ)²] = Var(Wn - θ) + [E_θ(Wn - θ)]²
+> ⇨ E\_θ\[(Wn - θ)²\] = Var(Wn - θ) + \[E\_θ(Wn - θ)\]²
 >
 >
 >
-> = Var(Wn) + [E_θ(Wn - θ)]²   | Var(X + c) = Var(X)
+> = Var(Wn) + \[E\_θ(Wn - θ)\]² | Var(X + c) = Var(X)
 >
 >
 >
-> Và cái E_θ(Wn - θ) = E_θ[Wn] - θ, chính là định nghĩa của Bias(Wn).
+> Và cái E\_θ(Wn - θ) = E\_θ\[Wn\] - θ, chính là định nghĩa của Bias(Wn).
 >
 >
 >
-> ⇨ E_θ[(Wn - θ)²] = Var(Wn - θ) + [Bias(Wn)]²
+> ⇨ E\_θ\[(Wn - θ)²\] = Var(Wn - θ) + \[Bias(Wn)\]²
 >
 >
 >
-> Và như vậy dĩ nhiên chỉ cần chứng minh Var(Wn - θ) → 0 và Bias(Wn) → 0
-> khi n → inf, thì E_θ[(Wn - θ)²] sẽ → 0 → P_θ(|Wn - θ| ≥ ε) → 0, và ta có
-> consistent sequence of estimator Wn của θ
+> Var(Wn) + \[Bias(Wn)\]²
+>
+>
+>
+> Và như vậy dĩ nhiên chỉ cần chứng minh Var(Wn) → 0 và Bias(Wn) → 0 khi n → inf, thì E\_θ\[(Wn - θ)²\] sẽ → 0 → P\_θ(|Wn - θ| ≥ ε) → 0, và ta có consistent sequence of estimator Wn của θ
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+>
+> Ghi chú xuất sắc, diễn giải và chứng minh lại toàn bộ định lý rất mạch lạc, trực quan từ bất đẳng thức Chebyshev (dạng tổng quát/Markov) đến phân rã Mean Squared Error (MSE).
+>
+> **✓ Strengths**
+> - Tự chứng minh lại bất đẳng thức Chebyshev dạng tổng quát thông qua phân tách miền tích phân một cách chính xác và trực quan.
+> - Phân tích đúng liên hệ giữa sai số bình phương trung bình (MSE), phương sai và độ chệch (Bias) để dẫn đến điều kiện đủ của tính vững.
+>
+> **💡 Deeper notes**
+> - Chứng minh bất đẳng thức bằng tích phân với hàm mật độ f(x) là áp dụng cho biến ngẫu nhiên liên tục; với biến ngẫu nhiên rời rạc ta dùng tổng sigma (hoặc tổng quát dùng tích phân Lebesgue), nhưng bản chất ý tưởng chứng minh là hoàn toàn tương đương.
+> - Cần lưu ý điều kiện của Định lý 10.1.3 là điều kiện đủ chứ không phải điều kiện cần: một ước lượng vẫn có thể vững ngay cả khi phương sai hoặc kỳ vọng của nó không hội tụ về 0 (thậm chí không tồn tại hữu hạn).
 
 **🔗 See also:** [Bất đẳng thức Markov và chứng minh](./36_inequalities.md#node-u9zgfoi)
 
@@ -329,38 +434,41 @@
 >
 >
 >
-> Vì X̄_n ~ normal(θ, 1/n) ⇨ dĩ nhiên E_θ[X̄_n] = θ → Bias(X̄_n) = 0
+> Vì X̄\_n \~ normal(θ, 1/n) ⇨ dĩ nhiên E\_θ\[X̄\_n\] = θ → Bias(X̄\_n) = 0
 >
 >
 >
-> Và Var(X̄_n) = 1/n ⇨ khi n → inf dĩ nhiên Var(X̄_n) → 0
+> Và Var(X̄\_n) = 1/n ⇨ khi n → inf dĩ nhiên Var(X̄\_n) → 0
 >
 >
 >
-> Vậy theo theorem vừa rồi X̄_n là consistent.
+> Vậy theo theorem vừa rồi X̄\_n là consistent.
 >
 >
 >
-> HƠn nữa trong ví dụ đó, là cho X1,...Xn ~ normal(θ, 1) thì ta biết X̄_n
->  ~ normal(θ, 1/n)
+> Hơn nữa trong ví dụ đó, là cho X1,...Xn \~ normal(θ, 1) thì ta biết X̄\_n \~ normal(θ, 1/n)
 >
 >
 >
-> Nhưng theorem 5.2.6 ta đã học, nói rằng X1,...Xn ko nhất thiết là normal
-> mà chỉ cần có mean μ và variance hữu hạn σ².
+> Nhưng theorem 5.2.6 ta đã học, nói rằng X1,...Xn ko nhất thiết là normal mà chỉ cần có mean μ và variance hữu hạn σ² thì E\[X̄ \] = μ, Var(X̄) cũng bằng σ²/n, nên Bias(X̄\_n) = 0 và Var(X̄\_n) → 0
+>
+> ⇒ X̄ cũng là consistent estimator của μ
 >
 >
 >
-> Thì khi đó E[X̄] cũng là μ và Var(X̄) cũng bằng σ^/n.
+> Như vậy, mọi X̄\_n của một sample iid có population với variance hữu hạn sẽ đều là consistent estimator của μ
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
 >
+> Ghi chú rất chính xác, giải thích rõ ràng và mạch lạc cách áp dụng định lý để kiểm tra tính nhất quán (consistent) của trung bình mẫu cho cả trường hợp phân phối chuẩn lẫn tổng quát với phương sai hữu hạn.
 >
+> **✓ Strengths**
+> - Giải thích chính xác cơ chế của định lý: ước lượng không chệch (Bias = 0) và phương sai triệt tiêu khi n tiến ra vô cùng suy ra tính nhất quán.
+> - Khái quát hóa đúng từ trường hợp phân phối chuẩn sang mẫu ngẫu nhiên i.i.d bất kỳ có phương sai hữu hạn.
 >
-> Và theo đó, X̄ cũng là consistent estimator của μ 
->
->
->
-> Như vậy, mọi X̄_n của một sample iid có population với variance hữu
-> hạn sẽ đều là consistent estimator của μ
+> **💡 Deeper notes**
+> - Theo Luật số lớn dạng yếu (Khinchin's WLLN), trung bình mẫu thực chất vẫn nhất quán chỉ cần kỳ vọng hữu hạn (không nhất thiết cần phương sai hữu hạn); tuy nhiên điều kiện phương sai hữu hạn trong giáo trình giúp chứng minh nhanh chóng qua bất đẳng thức Chebyshev.
 
 **🔗 See also:** [Tính chất trung bình phương sai mẫu](./52_of_random_variables_from_a_random_sample.md#node-411jdqg)
 
@@ -373,7 +481,20 @@
 <p align="center"><kbd><img src="assets/jv63p5nsi2p.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Đại ý là, gs nói rằng, hồi đầu ta đã đề cập đến việc, có đáng để phải để tâm đến một inconsistent estimator không. Thì ở đây ông nói đại ý là, sở dĩ nói vậy là vì theoerem sau đây ta sẽ thấy là, nếu Wm là một consistent estimator thì với chuỗi a1,a2,...và b1,b2,...thỏa điều kiện chuỗi a hội tụ về 1, chuỗi b hội tụ về 0 thì Un = anWn + bn sẽ cũng là một consistent estimator. Ý nói, có rất nhiều consistent estimator, nên ko việc gì phải xem xét một inconsistent
+> Đại ý là, gs nói rằng, hồi đầu ta đã đề cập đến việc, có đáng để phải để tâm đến một inconsistent estimator không. Thì ở đây ông nói đại ý là, sở dĩ nói vậy là vì theorem sau đây ta sẽ thấy là, nếu Wn là một consistent estimator thì với dãy a1, a2,...và b1, b2,...thỏa điều kiện dãy a hội tụ về 1, dãy b hội tụ về 0 thì Un = anWn + bn sẽ cũng là một consistent estimator. Ý nói, có rất nhiều consistent estimator, nên ko việc gì phải xem xét một inconsistent
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú tóm tắt rất chính xác trực giác và nội dung cốt lõi của định lý 10.1.5 từ tài liệu.
+>
+> **✓ Strengths**
+> - Nắm bắt chính xác thông điệp chính: sự phong phú của các ước lượng vững là lý do khiến ta ít quan tâm đến các ước lượng không vững.
+> - Hiểu đúng điều kiện biến đổi tuyến tính $U_n = a_n W_n + b_n$ với $a_n \to 1$ và $b_n \to 0$ để bảo toàn tính vững.
+>
+> **💡 Deeper notes**
+> - Về mặt thuật ngữ chuẩn xác, 'tính vững' (consistency) là thuộc tính tiệm cận của một dãy các ước lượng $(W_n)$ khi $n \to \infty$, chứ không áp dụng cho một ước lượng đơn lẻ ở cỡ mẫu cố định.
+> - Kết quả của Định lý 10.1.5 là hệ quả trực tiếp từ định lý Slutsky áp dụng cho sự hội tụ theo xác suất.
 
 <br>
 
@@ -390,7 +511,15 @@
 >
 >
 >
-> Theorem 10.1.6 nói rằng, nếu hàm likelihood mà thỏa tính chất gọi là "regularity conditions" thì: τ(θ^) sẽ hội tụ xác suất về τ(θ), thể hiện bởi lim n → inf P\_θ(|τ(θ^) - τ(θ)| ≥ ε) = 0 
+> Theorem 10.1.6 nói rằng, nếu hàm likelihood thỏa tính chất gọi là "regularity conditions" và τ là hàm liên tục theo θ thì: 
+>
+>
+>
+> τ(θ^) → (p) τ(θ) 
+>
+>
+>
+> (lim n → inf P\_θ(|τ(θ^) - τ(θ)| ≥ ε) = 0)
 >
 >
 >
@@ -398,11 +527,23 @@
 >
 >
 >
-> Thì dĩ nhiên ở đâu nếu ta có chuỗi τ(θ^) hội tụ xác suất về τ(θ) thì chuỗi τ(θ^) sẽ là consistent sequence of estimator của τ(θ).
+> Thì dĩ nhiên ở đây, với θ̂ là estiamtor cho θ thì τ(θ̂ ) cũng sẽ là estimator cho τ(θ), và với việc dãy τ(θ̂ ) hội tụ xác suất về τ(θ) thì dãy τ(θ^) sẽ là consistent sequence of estimator của τ(θ).
 >
 >
 >
 > Quay lại xem kĩ hơn phần chứng minh và regularity condition sau.
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú nắm rất chính xác và đầy đủ nội dung của Định lý 10.1.6 cũng như ý nghĩa quan trọng của phương pháp MLE trong việc đảm bảo tính vững (consistency).
+>
+> **✓ Strengths**
+> - Hiểu chính xác phát biểu của Định lý 10.1.6 về tính vững của ước lượng MLE và tính bất biến qua hàm liên tục tau(theta).
+> - Nắm bắt tốt ý nghĩa lý thuyết: đây là phương pháp đầu tiên đưa ra quy trình cụ thể đảm bảo một tính chất tối ưu (tính vững) cho ước lượng.
+>
+> **💡 Deeper notes**
+> - Cần lưu ý ở câu mở đầu 'bất kì một ML estimator... cũng là consistent' chỉ đúng khi các điều kiện chính quy (regularity conditions) được thỏa mãn; nếu vi phạm các điều kiện này (ví dụ như miền giá trị của mẫu phụ thuộc vào tham số theta), MLE có thể không vững hoặc có tốc độ hội tụ khác chuẩn.
 
 **🔗 See also:** [Theorem 10.1.12 (Asymptotic efficiency of MLEs)](#node-n1mqtrr) · [10.1.3 Calculations and Comparisons](#node-iwgmm5t) · [Theorem 10.1.6 on Consistent Estimators](#node-cpdjv2x) · [Asymptotic Efficiency of Estimator p̂](#node-ct81g3i)
 
@@ -415,7 +556,7 @@
 <p align="center"><kbd><img src="assets/f5biezgmq1f.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Đại khái là đánh giá chuỗi estimator theo tiêu chí consistency là nói đến tính chất liên quan đến việc estimator đó chính xác đến mức nào trong việc estimate cái param mà nó đang estimate.
+> Đại khái là đánh giá chuỗi estimator theo tiêu chí consistency (nhất quán) là nói đến tính chất liên quan đến việc estimator đó có hội tụ về tham số thực hay không
 >
 >
 >
@@ -426,9 +567,16 @@
 > Có nghĩa là, hiểu đại khái là consistency nói đến việc: à, chuỗi estimator (với sample size tăng dần) sẽ có thể ngày càng estimate chính xác giá trị của param không. Thì efficiency sẽ đánh giá rằng khi sample size tăng dần thì mức biến động của estimator sẽ thế nào.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **92/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
 >
-> Bài làm thể hiện sự hiểu biết sâu sắc và chính xác về các khái niệm consistency và efficiency như được trình bày. Tuy nhiên, cần sử dụng ngôn ngữ học thuật trang trọng hơn thay vì các cụm từ không chính thức để nâng cao chất lượng trình bày.
+> Ghi chú nắm rất chuẩn và trực quan sự khác biệt cốt lõi giữa consistency (hội tụ về giá trị thực) và efficiency (xem xét phương sai tiệm cận).
+>
+> **✓ Strengths**
+> - Hiểu chính xác bản chất của consistency là sự hội tụ của chuỗi ước lượng về tham số thực khi cỡ mẫu tăng dần.
+> - Nắm bắt đúng trọng tâm của efficiency là xem xét phương sai tiệm cận (mức độ biến động) của ước lượng.
+>
+> **💡 Deeper notes**
+> - Trong thống kê suy diễn, efficiency thường mang tính so sánh: giữa các ước lượng nhất quán (consistent) và chuẩn tiệm cận với nhau, ước lượng nào có phương sai tiệm cận nhỏ hơn (hoặc đạt cận dưới Cramér-Rao) thì được coi là hiệu quả hơn.
 
 <br>
 
@@ -455,11 +603,23 @@
 >
 >
 >
-> Thế thì ta định nghĩa ra một khái niệm khác: giới hạn phương sai (limiting variance) được định nghĩa bởi: Nếu một (sequence of estimator) có phương sai tiệm cận lim n→∞ kn Var(Tn) = τ² < ∞, thì τ² được gọi là **limiting variance**.
+> Thế thì ta định nghĩa ra một khái niệm khác: giới hạn phương sai (limiting variance) được định nghĩa bởi: Nếu một (sequence of estimator) có lim n→∞ kn Var(Tn) = τ² &lt; ∞, thì τ² được gọi là **limiting variance**.
 >
 >
 >
-> Lấy ví dụ, X̄_n, là sample mean của iid normal(μ, σ²) sample size n, như đã biết, nó sẽ một normal(μ, σ²/n). Như vậy Var(X̄_n) = σ²/n ⇨ n Var(X̄_n) = σ². Do đó, với X̄_n thì lim n → ∞ n Var(X̄_n) = σ², là con số hữu hạn (finite), < ∞. Do đó theo định nghĩa trên, σ² chính là limiting variance. (trong trường hợp này, chuỗi {kn} chính là {1,2,....n}.
+> Lấy ví dụ, X̄\_n, là sample mean của iid normal(μ, σ²) sample size n, như đã biết, nó sẽ một normal(μ, σ²/n). Như vậy:
+>
+>
+>
+> Var(X̄\_n) = σ²/n ⇨ n Var(X̄\_n) = σ² ⇒ lim n → ∞ n Var(X̄\_n) = σ²
+>
+>
+>
+> Và σ² là con số hữu hạn (finite), &lt; ∞.
+>
+>
+>
+> Do đó theo định nghĩa trên, σ² là limiting variance của X̄\_n (trong trường hợp này, chuỗi {kn} chính là {1,2,....n}.
 >
 >
 >
@@ -471,19 +631,19 @@
 >
 >
 >
-> Nhưng nếu ta quan tâm đến asymtotic variance của Tn = 1/X̄_n, thì ta sẽ gặp vấn để vì Var(Tn) sẽ = inf, vì sao nhỉ?
+> Nhưng nếu ta quan tâm đến asymtotic variance của Tn = 1/X̄\_n, thì ta sẽ gặp vấn để vì Var(Tn) sẽ = inf, vì sao nhỉ?
 >
 >
 >
-> Chỉ cần hiểu đại khái, theo định nghĩa Var(Tn) = E\[Tn²\] - (ETn)² = E\[(1/X̄_n)²\] - \[E(1/X̄_n)\]²
+> Chỉ cần hiểu đại khái, theo định nghĩa Var(Tn) = E\[Tn²\] - (ETn)² = E\[(1/X̄\_n)²\] - \[E(1/X̄\_n)\]²
 >
 >
 >
-> Với E\[(1/X̄_n)²\], theo LOTUS, = ∫(1/x̄_n)² f(x̄_n) d(x̄_n) với f là pdf của x̄_n. Ta đã biết, X̄_n của sample \~ normal(μ, σ) sẽ có limiting distribution là normal(μ, σ²/n), tức là X̄_n sẽ hội tụ distribution về một rv thuộc phân phối normal(μ, σ²). thế thì với phân phối này, trong tích phân ∫(1/x̄_n)² f(x̄_n) d(x̄_n) đang nói, tồn tại xác suất dương nào đó để x̄_n = 0, khiến tích phân này = inf (explode), vì sao, vì range của normal là từ -inf, inf, nên có nghĩa là tại x̄_n=0, vẫn tồn tại giá trị pdf không âm.
+> Với E\[(1/X̄\_n)²\], theo LOTUS, = ∫(1/x̄\_n)² f(x̄\_n) d(x̄\_n) với f là pdf của X̄\_n. Ta đã biết, X̄\_n có distribution là normal(μ, σ²/n), nên f(x̄\_n) &gt; 0 trong vùng lân cận 0.
 >
 >
 >
-> Không cần xét cái term thứ hai, lập luận trên cũng đủ để nói Var(1/X̄_n) = ∞.
+> Mà ∫(1/x²) f(x) dx với f(x) &gt; 0 thì là gì, có phải là tổng diện tích của hàm số f(x)/x² từ -∞ tới ∞ hay sao. Ta có thể tách thành phần quanh 0: \[-ε, +ε\] và phần còn lại. Xét phần quanh 0: thì với việc f(x) &gt; 0 nên khi x tiến tới 0 thì 1 / x² sẽ vọt nhanh lên +∞, khiến diện tích phần này nổ ra inf. Kéo theo ∫(1/x²) f(x) dx vọt lên +∞
 >
 >
 >
@@ -491,11 +651,13 @@
 >
 >
 >
-> Vấn đề là, trong ví dụ 5.5.23, mình đã học về Delta method giúp ta có công thức tính xấp xỉ mean và variance của 1/X̄_n, có thể ôn lại chút xíu như sau:
+> Vấn đề là, trong ví dụ 5.5.23, mình đã học về Delta method giúp ta có công thức tính xấp xỉ mean và variance của 1/X̄\_n, có thể ôn lại chút xíu như sau:
 >
 >
 >
 > Delta method rất đơn giản thôi: Giả sử ta đang muốn xem xét random variable g(T) (T là random variable nào đó \~ f(t|μ). Thì lập luận như vầy: Theo giải tích, nếu xét phạm vi t \~ μ, thì ta có xấp xỉ bậc một: g(t) ≈ g(μ) + g'(μ)(t-μ)
+>
+>
 >
 > Áp dụng hai cái hàm số xấp xỉ nhau này lên random variable T, ta sẽ có hai random variable xấp xỉ:\
 > \
@@ -555,7 +717,7 @@
 >
 >
 >
-> Áp dụng với T = X̄_n là có mean E(X̄_n) = μ và variance Var(X̄_n) và g(X̄_n) = 1/X̄_n:
+> Áp dụng với T = X̄\_n là có mean E(X̄\_n) = μ và variance Var(X̄\_n) và g(X̄\_n) = 1/X̄\_n:
 >
 >
 >
@@ -563,15 +725,15 @@
 >
 >
 >
-> E\[1/X̄_n\] = 1/E\[X̄_n\] = 1/μ 
+> E\[1/X̄\_n\] = 1/E\[X̄\_n\] ≈ 1/μ 
 >
 >
 >
-> Var\[1/X̄_n\] = (-1/μ²)²Var\_μ\[X̄\] = **(1/μ⁴) Var\_μ\[X̄\]**
+> Var\[1/X̄\_n\] = (-1/μ²)²Var\_μ\[X̄\] ≈ (1/μ⁴) Var\_μ\[X̄\]
 >
 >
 >
-> Và như vậy, ý chính muốn nói, với Tn = 1/X̄_n, thì khi ta t**ính chính xác variance của nó, được ∞**. Nhưng tính xấp xỉ, thì lại là **(1/μ⁴) Var\_μ\[X̄\]**
+> Và như vậy, ý chính muốn nói, với Tn = 1/X̄\_n, thì khi ta tính chính xác variance của nó, được ∞. Nhưng tính xấp xỉ, thì lại là (1/μ⁴) Var\_μ\[X̄\]
 >
 >
 >
@@ -583,16 +745,36 @@
 >
 >
 >
-> đó là, cho chuỗi estimator (dựa trên sample size n) Tn: sao cho kn (Tn - τ(θ)) hội tụ phân phối về n(0, σ²), khi đó σ² gọi là asymptotic variance của Tn. Có nghĩa là, thì **thay vì dùng Var(Tn) tại limit, ta dùng variance của cái phân phối normal là limit distribution của** kn (Tn - τ(θ)) **làm asymptotic variance**. Như vậy, với Tn = 1/X̄, thay vì dùng Var(1/X̄) tại limit (=inf), ta dùng (1/μ⁴) Var\_μ\[X̄\]
+> đó là, cho chuỗi estimator (dựa trên sample size n) Tn: sao cho kn (Tn - τ(θ)) hội tụ phân phối về n(0, σ²), khi đó σ² gọi là asymptotic variance của Tn. Có nghĩa là, thì **thay vì dùng Var(Tn) tại limit, ta dùng variance của cái phân phối normal là limit distribution của** kn (Tn - τ(θ)) **làm asymptotic variance**. Như vậy, với Tn = 1/X̄, thay vì dùng Var(1/X̄) tại limit (=inf), ta đi tìm limit distribution của  1/X̄ và lấy phương sai của nó (chú ý, cái này ko phải là (1/μ⁴) Var\_μ\[X̄\] nhé, vì (1/μ⁴) Var\_μ\[X̄\] chỉ là xấp xỉ của phương sai chính xác Var\_μ\[X̄\], khác với khái niệm phương sai tiệm cận - là phương sai của limiting distribution)
 >
 >
 >
 > Và một điểm thú vị nữa, đó là asymptotic variance thì luôn nhỏ hơn limiting variance.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
 >
-> Ghi chú của bạn rất chính xác và có chiều sâu đáng kinh ngạc. Bạn không chỉ tóm tắt nội dung mà còn giải thích chi tiết lý do tại sao Var(1/Xbar_n) lại là vô cùng và tự mình chứng minh lại phương pháp Delta, thể hiện sự hiểu biết sâu sắc và khả năng suy luận tốt.
+> Ghi chú rất xuất sắc, nắm bắt bản chất khác biệt giữa limiting variance (giới hạn phương sai hữu hạn) và asymptotic variance (phương sai của phân phối tiệm cận), đồng thời tự chứng minh trực giác rất tốt.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"trong trường hợp này, chuỗi {kn} chính là {1,2,....n}"*
+>
+> Ký hiệu chưa chuẩn xác về mặt toán học. {k_n} là một dãy số vô hạn (sequence) với số hạng tổng quát k_n = n (tức là dãy 1, 2, 3, ...), chứ không phải là một tập hợp hữu hạn các số từ 1 đến n.
+>
+> **2.** *"asymptotic variance thì luôn nhỏ hơn limiting variance"*
+>
+> Dù sách Casella & Berger dùng chữ 'smaller than', thực tế theo kết quả gốc của Lehmann & Casella (1998), bất đẳng thức là 'nhỏ hơn hoặc bằng' (≤). Điển hình là với trung bình mẫu X̄_n ở trên, hai giá trị này bằng nhau (đều bằng σ²).
+>
+>
+> **✓ Strengths**
+> - Tự suy luận và giải thích trực giác rất chính xác lý do vì sao tích phân LOTUS của 1/X̄_n bị phân kỳ về vô cùng quanh lân cận điểm 0.
+> - Trình bày mạch lạc phương pháp Delta (khai triển Taylor bậc 1) để tìm kỳ vọng và phương sai xấp xỉ.
+> - Hiểu đúng và phân biệt rõ bản chất: Asymptotic variance là phương sai của phân phối chuẩn tiệm cận (sau khi đã chuẩn hóa bởi k_n), không bị phụ thuộc vào sự phân kỳ của phương sai mẫu hữu hạn.
+>
+> **💡 Deeper notes**
+> - Hệ số chuẩn hóa k_n ở Định nghĩa 10.1.7 (tính limiting variance) và Định nghĩa 10.1.9 (hội tụ phân phối) có bậc khác nhau: ở 10.1.7 ta nhân trực tiếp vào Var(T_n) nên k_n thường có bậc n, còn ở 10.1.9 ta nhân vào (T_n - τ(θ)) trước khi xét phân phối nên hệ số thường là √n.
+> - Bất đẳng thức giữa Asymptotic Variance và Limiting Variance thực chất là hệ quả của Bổ đề Fatou: liminf Var(k_n(T_n - τ)) ≥ Var của biến ngẫu nhiên tiệm cận.
 
 **🔗 See also:** [Phương sai Tỷ lệ Odd](./55_convergence_concepts.md#node-44z7xj9) · [Definition 10.1.11 Asymptotic Efficiency](#node-bgijdqy) · [Asymptotic Normality of the Median](./102_robustness.md#node-zvthtrd)
 
