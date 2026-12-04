@@ -1041,7 +1041,9 @@
 >
 > Và **cái rule ở (AᵀA)⁻¹ = A⁻¹(Aᵀ)⁻¹ chỉ đúng khi A square & invertible matrix** mà thôi
 
-📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=3s4YZJ4YzhU)
+📹 Video 1: [Sai lầm rút gọn (AᵀA)⁻¹ — MIT 18.06](https://www.youtube.com/watch?v=3s4YZJ4YzhU)
+
+📹 Video 2: [Vì sao rút gọn (AᵀA)⁻¹ lại biến ma trận chiếu thành I?](https://www.youtube.com/watch?v=PCZ6P7Jpni4)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
