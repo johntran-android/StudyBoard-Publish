@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1796358638983,
+  "publishedAt": 1796427621406,
   "sections": [
     {
       "title": "📋 Overview",
@@ -611,8 +611,8 @@
     {
       "title": "5.6. Mixture Density Networks",
       "path": "pattern_recognition_machine_learning_cbishop/56_mixture_density_networks.md",
-      "noteCount": 5,
-      "imageCount": 17
+      "noteCount": 7,
+      "imageCount": 21
     },
     {
       "title": "5.7 Ex",
@@ -633,12 +633,21 @@
       "imageCount": 7
     }
   ],
-  "totalNotes": 545,
-  "totalImages": 943,
+  "totalNotes": 547,
+  "totalImages": 947,
   "videos": [
     {
+      "id": "r-wInH289Eg",
+      "title": "How Do MDN Mixing Coefficients and Means Fit Multimodal Data? (part 2)",
+      "uploadedAt": 1796425385872,
+      "at": [
+        "Section 5.6 Mixture Density Networks",
+        "5.6. Mixture Density Networks"
+      ]
+    },
+    {
       "id": "XF-PenyJ0TA",
-      "title": "Làm sao tính đạo hàm hàm lỗi trong MDN?",
+      "title": "Làm sao tính đạo hàm hàm lỗi trong MDN? (part 1)",
       "uploadedAt": 1796325593548,
       "at": [
         "Section 5.6 Mixture Density Networks",
