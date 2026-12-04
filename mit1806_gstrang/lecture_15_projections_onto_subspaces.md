@@ -1041,9 +1041,7 @@
 >
 > Và **cái rule ở (AᵀA)⁻¹ = A⁻¹(Aᵀ)⁻¹ chỉ đúng khi A square & invertible matrix** mà thôi
 
-📹 Video 1: [Sai lầm rút gọn (AᵀA)⁻¹ — MIT 18.06](https://www.youtube.com/watch?v=3s4YZJ4YzhU)
-
-📹 Video 2: [Vì sao rút gọn (AᵀA)⁻¹ lại biến ma trận chiếu thành I?](https://www.youtube.com/watch?v=PCZ6P7Jpni4)
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=PCZ6P7Jpni4)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
@@ -1161,8 +1159,6 @@
 >
 >
 > Điều này dễ thấy vì (AᵀA)⁻¹ sẽ symmetric vì AᵀA symmetric. Nên \[A(AᵀA)⁻¹Aᵀ\]ᵀ sẽ vẫn bằng A(AᵀA)⁻¹Aᵀ thôi
-
-📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=HPil5NH5Xrc)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **90/100** · ✓ Move on
