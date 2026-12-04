@@ -1,6 +1,6 @@
 # Lecture 15: Projections Onto Subspaces
 
-📊 **Progress:** `45` Notes | `51` Screenshots | `39` AI Reviews
+📊 **Progress:** `45` Notes | `56` Screenshots | `45` AI Reviews
 
 ---
 <a id="node-l9qi36h"></a>
@@ -992,7 +992,7 @@
 
 <p align="center"><kbd><img src="assets/qkwz0z7286l.png" width="80%"></kbd></p>
 
-<p align="center"><kbd><img src="assets/9xj0tj.png" width="80%"></kbd></p>
+<p align="center"><kbd><img src="assets/hvjcb1miql.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > và projection matrix P
@@ -1018,12 +1018,12 @@
 
 <p align="center"><kbd><img src="assets/w5ikmp5fdzr.png" width="80%"></kbd></p>
 
+<p align="center"><kbd><img src="assets/pn7b97l9d6.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/7ktg6094za3.png" width="80%"></kbd></p>
+
 > [!NOTE]
 > tiếp, gs **GIẢ BỘ RẰNG ta tuân theo rule**:
->
->
->
-> (AᵀA)⁻¹ = A⁻¹(Aᵀ)⁻¹
 >
 >
 >
@@ -1031,9 +1031,7 @@
 >
 >
 >
-> Rõ ràng là **sai**. Và gs cho rằng, ta sai là bởi **A không
-> phải là square invertible matrix**, vì như đã nói ban đầu **A
-> là LONG & THIN MATRIX** có vài cols nhưng nhiều row.
+> Rõ ràng là **sai**. Và gs cho rằng, ta sai là bởi **A không phải là square invertible matrix**, vì như đã nói ban đầu **A là LONG & THIN MATRIX** có vài cols nhưng nhiều row.
 >
 >
 >
@@ -1041,8 +1039,9 @@
 >
 >
 >
-> Và **cái rule ở (AᵀA)⁻¹ = A⁻¹(Aᵀ)⁻¹ chỉ đúng khi A square
-> & invertible matrix** mà thôi
+> Và **cái rule ở (AᵀA)⁻¹ = A⁻¹(Aᵀ)⁻¹ chỉ đúng khi A square & invertible matrix** mà thôi
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=3s4YZJ4YzhU)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
@@ -1095,35 +1094,27 @@
 
 <p align="center"><kbd><img src="assets/smo3sa07r4k.png" width="80%"></kbd></p>
 
+<p align="center"><kbd><img src="assets/gyvtlpm0kkw.png" width="80%"></kbd></p>
+
 > [!NOTE]
-> Gs: correct. Thế thì **khi đó**, **Projection** **matrix** (tức là cái
-> matrix **giúp làm cái việc projection**) sẽ là gì khi ta
-> project b LÊN COLS SPACE CỦA A, MÀ LÚC NÀY LÀ
-> THE WHOLE SPACE R^N
+> Gs: correct. Thế thì **khi đó**, **Projection** **matrix** (tức là cái matrix **giúp làm cái việc projection**) sẽ là gì khi ta project b lên cols space của a, mà lúc này là the whole space Rᴹ
 >
 >
 >
-> Thử trả lời: Đương nhiên **b đã nằm trong Rn** rồi mà **giờ project
-> nó "lên" Rn** thì đương nhiên **chả cần làm gì**, tức là 
-> chỉ cần nhân với Identity matrix → **P = I**
+> Thử trả lời: Đương nhiên **b đã nằm trong** Rᴹ rồi mà **giờ project nó "lên"** Rᴹ thì đương nhiên **chả cần làm gì**, tức là chỉ cần nhân với Identity matrix → **P = I**
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **95/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
 >
-> Ghi chú thể hiện trực giác hình học rất chính xác: hình chiếu của một vector lên toàn bộ không gian chứa nó chính là chính nó, do đó ma trận hình chiếu là ma trận đơn vị I.
->
-> **🟡 Minor issues**
->
-> **1.** *"THE WHOLE SPACE R^N"*
->
-> Với ma trận A kích thước m x n, không gian cột (Column Space) nằm trong R^m chứ không phải R^n (trừ khi ma trận vuông n x n). Khi không gian cột phủ toàn bộ không gian thì đó là R^m.
->
+> Ghi chú nắm rất chắc và chính xác trực giác hình học: khi không gian cột là toàn bộ không gian thì hình chiếu của mọi vector lên đó chính là nó, do đó ma trận hình chiếu là ma trận đơn vị I.
 >
 > **✓ Strengths**
-> - Hiểu đúng bản chất hình học: nếu vector b đã nằm sẵn trong không gian đích thì phép chiếu giữ nguyên b (P*b = b), suy ra P = I.
+> - Trực giác hình học chuẩn xác: hiểu rằng nếu b đã thuộc không gian đích thì phép chiếu giữ nguyên b (Pb = b với mọi b), kéo theo P = I.
+> - Kết nối tốt câu hỏi của giảng viên Gilbert Strang trên bảng ('onto the whole space?') với bản chất của phép chiếu.
 >
 > **💡 Deeper notes**
-> - Về mặt đại số, khi các cột của A sinh ra toàn bộ R^m thì A là ma trận vuông khả nghịch (m = n). Khi đó (A^T * A)^(-1) tách thành A^(-1) * (A^T)^(-1), triệt tiêu với A và A^T ở hai bên để cho ra đúng P = I.
+> - Về mặt ký hiệu, nên viết hoa ma trận A thay vì chữ thường 'a' để tránh nhầm lẫn ma trận với vector cột.
+> - Về mặt đại số (như hình vẽ tay 2): khi A là ma trận vuông khả nghịch (n × n), ta có thể tách nghịch đảo (A^T A)^(-1) = A^(-1) (A^T)^(-1), khi đó P = A A^(-1) (A^T)^(-1) A^T = I * I = I, hoàn toàn khớp với trực giác hình học.
 
 <br>
 
@@ -1134,14 +1125,23 @@
 <p align="center"><kbd><img src="assets/ef1m9lqjrr.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Gs: Đúng vậy, khi A invertible, và **C(A) CHÍNH LÀ TOÀN
-> BỘ Rn** thì ta **được phép triển khai như vừa rồi** và **sẽ
-> thấy rằng P chính là I**
+> Gs: Đúng vậy, khi A invertible, và C(A) CHÍNH LÀ TOÀN BỘ Rᵐ thì ta được phép triển khai như vừa rồi và sẽ thấy rằng P chính là I
 >
 >
 >
-> Nhưng khi C(A) không phải là Rⁿ mà chỉ là một subspace
-> của Rⁿ thì ta không được làm vậy
+> Nhưng khi C(A) không phải là Rᵐ mà chỉ là một subspace của Rᵐ thì ta không được làm vậy
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú nắm rất chính xác bản chất hình học lẫn đại số của việc tại sao không được tùy tiện tách nghịch đảo (A^T A)^(-1) khi A không khả nghịch.
+>
+> **✓ Strengths**
+> - Nắm vững bản chất: ma trận chiếu P = I khi không gian cột bao phủ toàn bộ không gian R^m (tức A khả nghịch, ma trận vuông có hạng đầy đủ).
+> - Hiểu rõ cảnh báo cốt lõi của bài giảng: khi C(A) chỉ là một không gian con thực sự của R^m thì A không khả nghịch, không được phép tách (A^T A)^(-1) thành A^(-1)(A^T)^(-1).
+>
+> **💡 Deeper notes**
+> - Để A khả nghịch (invertible) theo nghĩa thông thường thì A bắt buộc phải là ma trận vuông (m = n) và có hạng đầy đủ (full rank).
 
 <br>
 
@@ -1151,32 +1151,29 @@
 
 <p align="center"><kbd><img src="assets/g7pm6yp6ys.png" width="80%"></kbd></p>
 
+<p align="center"><kbd><img src="assets/c7r8oaxqg0w.png" width="80%"></kbd></p>
+
 > [!NOTE]
-> Tiếp, gs cho rằng ta vẫn sẽ có 2 tính chất của projection matrix P đó là symmetric.
+> Tiếp, gs cho rằng ta vẫn sẽ có 2 tính chất của projection matrix P đó là symmetric và PP = P
 >
 >
 >
 > Điều này dễ thấy vì (AᵀA)⁻¹ sẽ symmetric vì AᵀA symmetric. Nên \[A(AᵀA)⁻¹Aᵀ\]ᵀ sẽ vẫn bằng A(AᵀA)⁻¹Aᵀ thôi
 
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=HPil5NH5Xrc)
+
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ⚠️ **85/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **90/100** · ✓ Move on
 >
-> Ghi chú giải thích rất chính xác tính đối xứng (Pᵀ = P) của ma trận chiếu P dựa trên tính đối xứng của AᵀA. Tuy nhiên, bạn nhắc đến '2 tính chất' nhưng mới chỉ nêu và kiểm tra 1 tính chất (đối xứng) mà chưa đề cập tính chất thứ hai (P² = P).
->
-> **🟡 Minor issues**
->
-> **1.** *"vẫn sẽ có 2 tính chất của projection matrix P đó là symmetric"*
->
-> Câu nói đề cập đến '2 tính chất' nhưng đoạn sau chỉ nêu và chứng minh tính đối xứng (Pᵀ = P), bỏ sót tính chất lũy đẳng (idempotent: P² = P) được ghi trên bảng.
->
+> Ghi chú nắm rất chính xác hai tính chất đặc trưng của ma trận hình chiếu và giải thích đúng lý do P có tính chất đối xứng.
 >
 > **✓ Strengths**
-> - Lập luận tính đối xứng của (AᵀA)⁻¹ từ tính đối xứng của AᵀA là hoàn toàn chính xác.
-> - Hiểu đúng quy tắc lấy chuyển vị của tích ma trận để suy ra Pᵀ = P.
+> - Xác định đúng hai tính chất cốt lõi của ma trận hình chiếu: đối xứng (Pᵀ = P) và lũy đẳng (P² = P).
+> - Lập luận chính xác tính đối xứng của P thông qua tính đối xứng của AᵀA và nghịch đảo của nó.
 >
 > **💡 Deeper notes**
-> - Để (AᵀA)⁻¹ tồn tại, ma trận A cần có các cột độc lập tuyến tính (full column rank).
-> - Tính chất còn lại trên bảng là P² = P (chiếu hai lần liên tiếp không làm thay đổi kết quả, [A(AᵀA)⁻¹Aᵀ][A(AᵀA)⁻¹Aᵀ] = A(AᵀA)⁻¹Aᵀ).
+> - Bạn có thể kiểm tra thêm tính chất lũy đẳng P² = P rất nhanh: P² = [A(AᵀA)⁻¹Aᵀ][A(AᵀA)⁻¹Aᵀ] = A(AᵀA)⁻¹[(AᵀA)(AᵀA)⁻¹]Aᵀ = A(AᵀA)⁻¹Aᵀ = P.
+> - Công thức P = A(AᵀA)⁻¹Aᵀ ngầm giả định ma trận AᵀA khả nghịch, điều này tương đương với việc các cột của ma trận A phải độc lập tuyến tính.
 
 <br>
 
@@ -1243,6 +1240,17 @@
 > Và bài toán là ta cần vẽ, **tìm một đường thẳng** sao cho
 > nó **fit được với 3 điểm này**
 
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú đã nắm bắt chính xác và súc tích đề bài cũng như mục tiêu của bài toán bình phương tối thiểu: tìm đường thẳng khớp tốt nhất với 3 điểm dữ liệu.
+>
+> **✓ Strengths**
+> - Xác định đúng mục tiêu cốt lõi của bài toán là tìm đường thẳng khớp (fit) với 3 điểm dữ liệu cho trước.
+>
+> **💡 Deeper notes**
+> - Vì 3 điểm (1,1), (2,2), (3,2) không thẳng hàng nên không có đường thẳng nào đi qua cả 3 điểm; 'fit' ở đây mang nghĩa bình phương tối thiểu (Least Squares) nhằm tối thiểu hóa tổng bình phương các sai số.
+
 <br>
 
 <a id="node-fxsorpf"></a>
@@ -1254,6 +1262,17 @@
 > [!NOTE]
 > sao cho các
 > error nhỏ nhất
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **90/100** · ✓ Move on
+>
+> Ghi chú nắm đúng ý tưởng cốt lõi của phương pháp bình phương tối thiểu (least squares) từ bài giảng là tìm đường thẳng sao cho sai số là nhỏ nhất có thể.
+>
+> **✓ Strengths**
+> - Nắm bắt chính xác trực giác hình học và mục tiêu tối ưu sai số được trình bày trên bảng.
+>
+> **💡 Deeper notes**
+> - Về mặt toán học chặt chẽ, 'sai số nhỏ nhất' ở đây cụ thể là cực tiểu hóa tổng bình phương các sai số (hoặc chuẩn Euclidean ||e||^2 của vector sai số e = b - Ax), chứ không phải cực tiểu từng sai số riêng lẻ vì không thể làm mọi sai số triệt tiêu cùng lúc.
 
 <br>
 
@@ -1293,6 +1312,25 @@
 > ta đã có solution (C, D) tức là xác định được đường
 > thẳng đi qua 3 điểm rồi.
 
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ⚠️ **85/100** · ✓ Move on
+>
+> Ghi chú đã hiểu chính xác cách thiết lập hệ phương trình từ các điểm dữ liệu và mô hình đường thẳng b = C + Dt. Tuy nhiên, ghi chú mới dừng lại ở hệ phương trình đại số mà chưa viết ra dạng ma trận Ax = b như mục tiêu ban đầu đặt ra.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"gs đề nghị đầu tiên hãy tìm matrix thể hiện bài toán này."*
+>
+> Ghi chú nêu mục tiêu là tìm ma trận biểu diễn bài toán, nhưng phần nội dung sau đó mới chỉ dừng lại ở hệ 3 phương trình bậc nhất mà chưa viết tường minh dưới dạng phương trình ma trận Ax = b.
+>
+>
+> **✓ Strengths**
+> - Nhận diện chính xác tọa độ các điểm (1, 1), (2, 2), (3, 2) từ hình vẽ để thay vào phương trình b = C + Dt.
+> - Hiểu đúng bản chất: nếu hệ có nghiệm thì đường thẳng sẽ đi qua cả 3 điểm.
+>
+> **💡 Deeper notes**
+> - Hệ phương trình này là hệ thừa số phương trình (overdetermined, 3 phương trình nhưng chỉ có 2 ẩn C và D) và không có nghiệm chính xác vì 3 điểm không thẳng hàng, đây chính là động lực dẫn đến phương pháp bình phương tối thiểu (least squares) trong đại số tuyến tính.
+
 <br>
 
 <a id="node-0qt5wk4"></a>
@@ -1312,6 +1350,18 @@
 >
 >
 > và vector b là [1, 2, 2]ᵀ
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú hoàn toàn chính xác và trực quan, nhận diện đúng cấu trúc kích thước 3x2 của ma trận A cũng như các thành phần của hệ phương trình Ax = b.
+>
+> **✓ Strengths**
+> - Xác định chính xác kích thước 3x2 (tall matrix) và hai vector cột của ma trận A.
+> - Trích xuất chuẩn xác vector ẩn số chứa hai biến C, D và vector vế phải b.
+>
+> **💡 Deeper notes**
+> - Vì ma trận A có số hàng (3 phương trình) nhiều hơn số cột (2 ẩn), đây là một hệ phương trình thừa định (overdetermined system), thường không có nghiệm chính xác mà cần giải xấp xỉ bằng phương pháp bình phương tối thiểu (least squares).
 
 <br>
 
@@ -1359,9 +1409,22 @@
 
 <p align="center"><kbd><img src="assets/e4s0ym8heg7.png" width="80%"></kbd></p>
 
+<p align="center"><kbd><img src="assets/nbj3zbh1h9h.png" width="80%"></kbd></p>
+
 > [!NOTE]
-> Khi đó ta sẽ có được **x̂**, và từ đó ta có **best projection** 
-> Nội dung này sẽ tiếp tục ở lecture 16
+> Khi đó ta sẽ có được **x̂**, và từ đó ta có **best projection** Nội dung này sẽ tiếp tục ở lecture 16
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú tóm tắt rất trực quan và chính xác cách tìm nghiệm x̂ và hình chiếu tốt nhất p qua ma trận chiếu P, thể hiện tốt cả đại số lẫn hình học.
+>
+> **✓ Strengths**
+> - Minh họa hình học trực quan rõ ràng: chỉ ra b không thuộc không gian cột C(A) và hình chiếu p thuộc C(A).
+> - Ghi chép chính xác các công thức cốt lõi của phép chiếu: công thức tính x̂, hình chiếu p và ma trận chiếu P.
+>
+> **💡 Deeper notes**
+> - Công thức nghịch đảo (A^T A)^(-1) chỉ khả dụng khi ma trận A có các cột độc lập tuyến tính (full column rank).
 
 <br>
 
