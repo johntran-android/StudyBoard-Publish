@@ -1,6 +1,6 @@
 # 12.3 Logistic Regression
 
-📊 **Progress:** `11` Notes | `17` Screenshots | `11` AI Reviews
+📊 **Progress:** `12` Notes | `19` Screenshots | `11` AI Reviews
 
 ---
 <a id="node-holzhx7"></a>
@@ -1476,7 +1476,7 @@
 >
 >
 >
-> y\*1, y\*2,... là là số success trong nj oservation. Khi đó, nó sẽ là  observed values của các random variable Y\*j độc lập, \~ binomial(nj, π(xj))
+> y\*1, y\*2,... là là số success trong nj oservation. Khi đó, nó sẽ là observed values của các random variable Y\*j độc lập, \~ binomial(nj, π(xj))
 >
 >
 >
@@ -1521,6 +1521,23 @@
 >
 > **💡 Deeper notes**
 > - Hàm likelihood trong tài liệu bỏ qua hệ số tổ hợp C(n_j, y_j*) vì nó không phụ thuộc vào tham số (α, β), do đó các phương trình likelihood cực đại hóa (score equations) không bị ảnh hưởng.
+
+<br>
+
+<a id="node-80qqvj8"></a>
+
+###### Information Matrix for Logistic Regression
+
+<p align="center"><kbd><img src="assets/80ito8o4ypf.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/hq0vg6zkrw.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Tiếp theo là tính ước lượng xấp xỉ phương sai của MLE estimator của α̂ và β̂.
+>
+>
+>
+> Để làm vậy, ta cần dùng lại kiến thức của 10.1.3: dùng information number. Active recall chút xíu:
 
 <br>
 
