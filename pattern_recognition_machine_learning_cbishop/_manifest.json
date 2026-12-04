@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1796328635370,
+  "publishedAt": 1796358638983,
   "sections": [
     {
       "title": "📋 Overview",
@@ -638,7 +638,7 @@
   "videos": [
     {
       "id": "XF-PenyJ0TA",
-      "title": "Làm sao tính đạo hàm hàm lỗi theo $a_k^\\pi$ trong MDN?",
+      "title": "Làm sao tính đạo hàm hàm lỗi trong MDN?",
       "uploadedAt": 1796325593548,
       "at": [
         "Section 5.6 Mixture Density Networks",
