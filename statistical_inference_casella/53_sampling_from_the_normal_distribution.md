@@ -93,7 +93,7 @@
 > **💡 Deeper notes**
 > - Cụm từ 'in general' ở phần đầu bài học có ý nghĩa quan trọng: các kết quả trước đó về kỳ vọng và phương sai (E[X̄]=μ, Var(X̄)=σ²/n, E[S²]=σ²) đúng với mọi phân phối có kỳ vọng và phương sai hữu hạn, không cần giả định chuẩn. Giả định chuẩn ('normality') chỉ cần thiết khi muốn suy ra trọn vẹn dạng phân phối (exact distributions) và tính độc lập giữa X̄ và S².
 
-**🔗 See also:** [Chứng minh S² Chi-square](#node-nh8m52t) · [Suy diễn phân phối t](#node-iwzyu9l) · [Khoảng tin cậy từ đại lượng pivot](./92_methods_of_finding_interval_estimators.md#node-g9mg0da) · [Pooled Estimator and Student t Distribution](./111_2_introduction_one_way_anova.md#node-680r0w1)
+**🔗 See also:** [Chứng minh S² Chi-square](#node-nh8m52t) · [Suy diễn phân phối t](#node-iwzyu9l) · [Khoảng tin cậy từ đại lượng pivot](./92_methods_of_finding_interval_estimators.md#node-g9mg0da) · [Pooled Estimator and Student t Distribution](./111_2_introduction_one_way_anova.md#node-680r0w1) · [Tính nhất quán của X̄](./101_point_estimation.md#node-yx0vqu9)
 
 <br>
 
