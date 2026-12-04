@@ -1163,7 +1163,7 @@
 > **💡 Deeper notes**
 > - Chứng minh xᵀAᵀAx = ||Ax||² = 0 suy ra Ax = 0 mặc định ma trận A có các phần tử thuộc trường số thực ℝ; đối với số phức ℂ, cần dùng ma trận liên hợp chuyển vị (Hermitian transpose Aᴴ) thay vì Aᵀ.
 
-**🔗 See also:** [Normal Equations for Least Squares](#node-30t8kt0) · [linked note](./lecture_16_projection_matrices_and_least_squares.md#node-ho17455)
+**🔗 See also:** [Normal Equations for Least Squares](#node-30t8kt0) · [Tính khả nghịch của AᵀA](./lecture_16_projection_matrices_and_least_squares.md#node-ho17455)
 
 <br>
 
