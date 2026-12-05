@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1796433626306,
+  "publishedAt": 1796502880095,
   "sections": [
     {
       "title": "📋 Overview",
@@ -636,6 +636,15 @@
   "totalNotes": 547,
   "totalImages": 948,
   "videos": [
+    {
+      "id": "kpRtOrq1TBo",
+      "title": "Làm sao tính phương sai có điều kiện s²(x) trong MDN? (phần 3)",
+      "uploadedAt": 1796501019973,
+      "at": [
+        "Section 5.6 Mixture Density Networks",
+        "5.6. Mixture Density Networks"
+      ]
+    },
     {
       "id": "r-wInH289Eg",
       "title": "How Do MDN Mixing Coefficients and Means Fit Multimodal Data?",
