@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1796502880095,
+  "publishedAt": 1796503000110,
   "sections": [
     {
       "title": "📋 Overview",
@@ -638,7 +638,7 @@
   "videos": [
     {
       "id": "kpRtOrq1TBo",
-      "title": "Làm sao tính phương sai có điều kiện s²(x) trong MDN? (phần 3)",
+      "title": "Làm sao tính phương sai có điều kiện s²(x) trong MDN?",
       "uploadedAt": 1796501019973,
       "at": [
         "Section 5.6 Mixture Density Networks",
