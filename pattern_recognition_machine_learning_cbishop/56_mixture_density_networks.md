@@ -1013,7 +1013,7 @@
 
 <p align="center"><kbd><img src="assets/90qs7ey2oik.png" width="80%"></kbd></p>
 
-<p align="center"><kbd><img src="assets/l6ub58vbe1.png" width="80%"></kbd></p>
+<p align="center"><kbd><img src="assets/dbyatvfvz3u.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > E\[𝐓|𝐱\], 𝐓 \~ p(𝐭|𝐱) = Σk πk(𝐱) 𝒩(𝐭| 𝛍k(𝐱), σ²k 𝐈)
@@ -1084,7 +1084,7 @@
 >
 >
 >
-> = (∫∫xf(𝐮) d𝐮, ∫∫yf(𝐮)𝐮)ᵀ
+> = (∫∫xf(𝐮) d𝐮, ∫∫yf(𝐮)d𝐮)ᵀ
 >
 >
 >
@@ -1132,7 +1132,7 @@
 >
 >
 >
->  = (𝐓ᵀ - E\[𝐓|𝐱\]ᵀ)(𝐓 - E\[𝐓|𝐱\])
+> = (𝐓ᵀ - E\[𝐓|𝐱\]ᵀ)(𝐓 - E\[𝐓|𝐱\])
 >
 >
 >
@@ -1168,11 +1168,11 @@
 >
 >
 >
-> = E\[𝐓ᵀ𝐓|𝐱\] - E\[𝐓|𝐱\]ᵀE\[𝐓|𝐱\] 
+> = E\[𝐓ᵀ𝐓|𝐱\] - E\[𝐓|𝐱\]ᵀE\[𝐓|𝐱\]
 >
 >
 >
->  E\[𝐓|𝐱\] = Σk πk(𝐱) 𝛍k(𝐱)
+> Viết lại: E\[||𝐓 - E\[𝐓|𝐱\]||²|𝐱\] = E\[𝐓ᵀ𝐓|𝐱\] - E\[𝐓|𝐱\]ᵀE\[𝐓|𝐱\], 𝐓 \~ p(𝐭|𝐱)
 >
 >
 >
@@ -1180,7 +1180,7 @@
 >
 >
 >
-> E\[𝐓ᵀ𝐓|𝐱\]
+> E\[𝐓ᵀ𝐓|𝐱\], 𝐓 \~ p(𝐭|𝐱)
 >
 >
 >
@@ -1192,24 +1192,155 @@
 >
 >
 >
-> E\[V|𝐱\] = ∫𝐭ᵀ𝐭p(𝐭|𝐱)d𝐭
+> E\[V|𝐱\] = ∫𝐭ᵀ𝐭 p(𝐭|𝐱)d𝐭
 >
 >
 >
 > = ∫𝐭ᵀ𝐭 Σk πk(𝐱) 𝒩(𝐭| 𝛍k(𝐱), σ²k 𝐈) d𝐭
+>
+>
+>
+> = ∫𝐭ᵀ𝐭 Σk πk 𝒩(𝐭| 𝛍k, σ²k 𝐈) d𝐭
+>
+>
+>
+> = ∫ Σk {𝐭ᵀ𝐭 πk 𝒩(𝐭| 𝛍k, σ²k 𝐈)} d𝐭
+>
+>
+>
+> = Σk ∫ {𝐭ᵀ𝐭 πk 𝒩(𝐭| 𝛍k, σ²k 𝐈)} d𝐭
+>
+>
+>
+> = Σk πk ∫ 𝐭ᵀ𝐭  𝒩(𝐭| 𝛍k, σ²k 𝐈) d𝐭
+>
+>
+>
+> Xét ∫ 𝐭ᵀ𝐭  𝒩(𝐭| 𝛍k, σ²k 𝐈) d𝐭, đổi sang biến 𝐥: ∫ 𝐥ᵀ𝐥  𝒩(𝐥| 𝛍k, σ²k 𝐈) d𝐥 chính E\[𝐋ᵀ𝐋|𝐱\] với 𝐋 \~ 𝒩(𝛍k, σ²k 𝐈)
+>
+>
+>
+> E\[𝐋ᵀ𝐋|𝐱\] với 𝐋 \~ 𝒩(𝛍k, σ²k 𝐈)
+>
+>
+>
+> Áp dụng kết quả: E\[||𝐓 - E\[𝐓|𝐱\]||²|𝐱\] = E\[𝐓ᵀ𝐓|𝐱\] - E\[𝐓|𝐱\]ᵀE\[𝐓|𝐱\]
+>
+>
+>
+> ⇔ E\[𝐓ᵀ𝐓|𝐱\] = E\[||𝐓 - E\[𝐓|𝐱\]||²|𝐱\] + E\[𝐓|𝐱\]ᵀE\[𝐓|𝐱\]
+>
+>
+>
+> ⇒ E\[𝐋ᵀ𝐋|𝐱\] = E\[||𝐋 - E\[𝐋|𝐱\]||²|𝐱\] + 𝛍kᵀ𝛍k, với 𝐋 \~ 𝒩(𝛍k, σ²k 𝐈)
+>
+>
+>
+> Xét E\[||𝐋 - 𝛍k||²|𝐱\] = E\[Σi (Li - μki)² |𝐱\], 𝐋 \~ 𝒩(𝛍k, σ²k 𝐈)
+>
+>
+>
+> = Σi E\[(Li - μki)²|𝐱\], 𝐋 \~ 𝒩(𝛍k, σ²k 𝐈) ⇒ Li \~ 𝒩(μki, σk²)
+>
+>
+>
+> Li, Var(Li|𝐱) = E\[(Li - μki)²|𝐱\]
+>
+>
+>
+> .. = Σi Var(Li|𝐱) = Σi σk² = D σk²
+>
+>
+>
+> Viết lại ∫ 𝐭ᵀ𝐭  𝒩(𝐭| 𝛍k, σ²k 𝐈) d𝐭 = E\[𝐋ᵀ𝐋|𝐱\] = D σk² + 𝛍kᵀ𝛍k
+>
+>
+>
+> Lắp vào lại ở trên:
+>
+>
+>
+> E\[𝐓ᵀ𝐓|𝐱\], 𝐓 \~ p(𝐭|𝐱) = Σk πk (D σk² + 𝛍kᵀ𝛍k)
+>
+>
+>
+>  Vậy s²(𝐱) = E\[||𝐓 - E\[𝐓|𝐱\]||²|𝐱\] = E\[𝐓ᵀ𝐓|𝐱\] - E\[𝐓|𝐱\]ᵀE\[𝐓|𝐱\]
+>
+>
+>
+> = Σk πk (D σk² + 𝛍kᵀ𝛍k) - E\[𝐓|𝐱\]ᵀE\[𝐓|𝐱\] 
+>
+>
+>
+> E\[𝐓|𝐱\] = Σk πk(𝐱) 𝛍k(𝐱),  đặt là 𝛍
+>
+>
+>
+> .. = Σk πk (D σk² + 𝛍kᵀ𝛍k) - 𝛍ᵀ𝛍
+>
+>
+>
+> = Σk πk D σk² + Σk πk 𝛍kᵀ𝛍k - 𝛍ᵀ𝛍
+>
+>
+>
+> Xét 5.160:
+>
+>
+>
+> Σk πk (D σk² + ||𝛍k - 𝛍||²) 
+>
+>
+>
+> = Σk πk D σk² + Σk πk ||𝛍k - 𝛍||² 
+>
+>
+>
+> Xét Σk πk ||𝛍k - 𝛍||²  = Σk πk (𝛍k - 𝛍)ᵀ(𝛍k - 𝛍)
+>
+>
+>
+> =  Σk πk (𝛍kᵀ𝛍k - 𝛍ᵀ𝛍k - 𝛍kᵀ𝛍 + 𝛍ᵀ𝛍)
+>
+>
+>
+> =  Σk πk (𝛍kᵀ𝛍k - 2𝛍kᵀ𝛍 + 𝛍ᵀ𝛍)
+>
+>
+>
+> =   Σk πk 𝛍kᵀ𝛍k - 2 Σk πk 𝛍kᵀ𝛍 + Σk πk 𝛍ᵀ𝛍
+>
+>
+>
+> =  Σk πk 𝛍kᵀ𝛍k - 2 Σk (πk 𝛍kᵀ𝛍) + 𝛍ᵀ𝛍
+>
+>
+>
+> =  Σk πk 𝛍kᵀ𝛍k - 2 𝛍ᵀ𝛍 + 𝛍ᵀ𝛍
+>
+>
+>
+> =  Σk πk 𝛍kᵀ𝛍k - 𝛍ᵀ𝛍
+>
+>
+>
+> Vây Σk πk (D σk² + ||𝛍k - 𝛍||²) = Σk πk D σk² + Σk πk 𝛍kᵀ𝛍k - 𝛍ᵀ𝛍 = Σk πk (D σk² + 𝛍kᵀ𝛍k) - 𝛍ᵀ𝛍
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=kpRtOrq1TBo)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
 >
-> Excellent derivation showing all intermediate steps connecting the mixture density formulation to the conditional mean in equation (5.158).
+> Ghi chú xuất sắc! Bạn đã tự chứng minh chi tiết và chính xác cả hai công thức kỳ vọng (5.158) và phương sai (5.160), đồng thời làm rõ nguồn gốc của hệ số chiều không gian $D$ mà sách in lần đầu từng bỏ sót.
 >
 > **✓ Strengths**
-> - The student clearly supplied the missing intermediate integration and linearity steps that the textbook condensed.
-> - Correctly recognized that the mixing coefficients depend on x rather than t, allowing them to be pulled out of the integral.
-> - Accurately evaluated the component integral as the expected value of an individual Gaussian component.
+> - Tự triển khai đầy đủ các bước biến đổi tích phân và kỳ vọng có điều kiện mà sách giáo trình lược bớt.
+> - Chứng minh chặt chẽ khai triển chuẩn bậc hai $\mathbb{E}[\|\mathbf{t} - \mathbb{E}[\mathbf{t}|\mathbf{x}]\|^2|\mathbf{x}]$ thành $\mathbb{E}[\mathbf{t}^T\mathbf{t}|\mathbf{x}] - \|\mathbb{E}[\mathbf{t}|\mathbf{x}]\|^2$.
+> - Chỉ ra chính xác nguồn gốc xuất hiện của hệ số chiều $D$ trong $D\sigma_k^2$ thông qua vết của ma trận hiệp phương sai $\text{Tr}(\sigma_k^2\mathbf{I}) = D\sigma_k^2$.
 >
 > **💡 Deeper notes**
-> - While the student assumed isotropic covariance (sigma_k^2 I), the derivation holds identically for arbitrary component covariance matrices Sigma_k(x) as long as each component has mean mu_k(x).
+> - Trong công thức gốc của cuốn Bishop (PRML, ấn bản đầu), công thức (5.160) bị thiếu hệ số $D$ trước $\sigma_k^2(\mathbf{x})$ khi $\mathbf{t}$ là vector $D$ chiều; việc bạn nhận ra và chứng minh được $D\sigma_k^2$ là hoàn toàn chuẩn xác theo danh sách đính chính (errata) của tác giả.
+> - Ký hiệu tích phân $\iint \mathbf{u} f(\mathbf{u}) d\mathbf{u}$ ở phần giải thích phụ có thể viết gọn thành một dấu tích phân bội trên $\mathbb{R}^D$ là $\int \mathbf{u} f(\mathbf{u}) d\mathbf{u}$ để tránh nhầm lẫn giữa tích phân từng biến $dxdy$ và vi phân thể tích vector $d\mathbf{u}$.
 
 <br>
 
