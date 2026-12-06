@@ -1,6 +1,6 @@
 # 5.2 Σ Of Random Variables From A Random Sample
 
-📊 **Progress:** `18` Notes | `26` Screenshots | `3` AI Reviews
+📊 **Progress:** `18` Notes | `26` Screenshots | `7` AI Reviews
 
 ---
 <a id="node-ii9obi5"></a>
@@ -297,6 +297,29 @@
 >
 > ⇔ **(n - 1) s² = Σi xi² - Σi x_bar²**
 
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
+>
+> Ghi chú nắm rất chắc bản chất định lý và tự chứng minh chi tiết cả hai phần. Có một vài lỗi gõ phím nhỏ (thiếu dấu ngoặc và lặp dòng) ở phần cuối biến đổi của câu b nhưng không ảnh hưởng đến hiểu biết cốt lõi.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"⇔ [1/(n-1)] Σi (xi - x_bar)² = [1/(n-1)] Σi xi² - Σi x_bar²"*
+>
+> Lỗi viết thiếu ngoặc: nếu nhân cả hai vế với 1/(n-1) thì vế phải phải là [1/(n-1)] * [Σxi² - Σx_bar²]. Ngoài ra bước chia này không cần thiết vì theo định nghĩa s² = 1/(n-1) Σ(xi - x_bar)², ta có thể suy ra ngay (n-1)s² = Σ(xi - x_bar)².
+>
+> **2.** *"(n - 1) s² = Σi xi² - Σi x_bar²"*
+>
+> Nên rút gọn bước cuối cùng: vì x_bar không phụ thuộc vào i nên Σ_{i=1}^n (x_bar)² = n * x_bar², đưa về dạng chuẩn như định lý: Σ xi² - n * x_bar².
+>
+>
+> **✓ Strengths**
+> - Tự triển khai phép chứng minh cross-term triệt tiêu về 0 rất rõ ràng và mạch lạc.
+> - Hiểu đúng bản chất vì sao a = x_bar làm cực tiểu hóa tổng bình phương sai số.
+>
+> **💡 Deeper notes**
+> - Biểu thức Σ(x_bar - a)² thực chất là n(x_bar - a)², việc biểu diễn thành n(x_bar - a)² giúp thấy ngay giá trị nhỏ nhất bằng 0 đạt được duy nhất tại a = x_bar.
+
 **🔗 See also:** [Tìm MLE không đạo hàm](./72_method_of_finding_estimators.md#node-276or8r) · [Bootstrap Variance Formula](./101_point_estimation.md#node-uvh5j60)
 
 <br>
@@ -346,6 +369,26 @@
 > theo lối sampling without replacement, thì dù các random variable X1,..Xn
 > KHÔNG MUTUAL INDEPENDENT, nhưng CHÚNG VẪN CÓ CÙNG MARGINAL
 > DISTRIBUTION (IDENTICALLY DISTRIBUTED)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú nắm rất chắc bản chất của bổ đề, giải thích cặn kẽ tính chất tuyến tính của kỳ vọng và điều kiện phân phối đồng nhất (kể cả liên hệ với lấy mẫu không hoàn lại). Có một lỗi gõ nhỏ ở chỉ số trong công thức phương sai.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"Var[Σ g(X1)] = n Var[g(X1)]"*
+>
+> Lỗi gõ ký hiệu: bên trong dấu tổng phải là chỉ số $X_i$ (tổng $\sum_{i=1}^n g(X_i)$) chứ không phải $X_1$.
+>
+>
+> **✓ Strengths**
+> - Hiểu sâu sắc việc kỳ vọng có tính tuyến tính (linearity of expectation) mà không đòi hỏi tính độc lập.
+> - Liên hệ rất hay và chính xác với ví dụ thực tế về lấy mẫu không hoàn lại (sampling without replacement) để minh họa cho tính chất identically distributed nhưng dependent.
+> - Giải thích cặn kẽ lý do các $E[g(X_i)]$ bằng nhau thông qua định lý LOTUS và marginal distribution.
+>
+> **💡 Deeper notes**
+> - Đối với phần (b) tính phương sai $\text{Var}(\sum g(X_i))$, tính độc lập của các biến $X_i$ là bắt buộc để các số hạng hiệp phương sai (covariance) triệt tiêu bằng 0.
 
 <br>
 
@@ -578,6 +621,30 @@
 >
 > Do đó chứng minh xong **Var[Σi g(Xi)] = n Var[g(X1)]**
 
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
+>
+> Ghi chú rất chi tiết, thể hiện sự hiểu sâu sắc từ trực giác variance, khai triển bình phương của tổng n số hạng, đến việc triệt tiêu các cross-term covariance. Có một vài điểm thiếu chính xác nhỏ về thuật ngữ và dấu của công thức covariance mở rộng.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"công thức thứ 2 của Cov(X,Y) = EXEY - E(XY)"*
+>
+> Công thức chuẩn của hiệp phương sai là Cov(X, Y) = E(XY) - E(X)E(Y), bạn đang bị ngược dấu. Dù trong trường hợp này cả hai số hạng bằng nhau dẫn tới hiệu bằng 0, nhưng nếu áp dụng cho biến có tương quan thì sẽ bị sai dấu.
+>
+> **2.** *"hay khái quát lên ta có cái gọi là công thức Nhị thức Newton (a1 + a2 + ...an)²"*
+>
+> Khai triển của tổng nhiều hơn 2 số hạng được gọi là khai triển Đa thức (Multinomial expansion), 'Nhị thức' (Binomial) chỉ áp dụng riêng cho tổng của 2 số hạng (n = 2).
+>
+>
+> **✓ Strengths**
+> - Giải thích bản chất trực giác của định nghĩa Variance và lý do phải bình phương độ lệch rất rõ ràng.
+> - Tự diễn giải tường minh cách khai triển bình phương của tổng n số hạng thành n số hạng bình phương và n(n-1) số hạng tích chéo (cross-terms).
+> - Chứng minh lại tính độc lập dẫn đến Covariance bằng 0 qua 2D LOTUS một cách mạch lạc.
+>
+> **💡 Deeper notes**
+> - Từ giả thiết X1, ..., Xn độc lập suy ra g(Xi) và g(Xj) cũng độc lập dựa trên định lý về hàm của các biến ngẫu nhiên độc lập (Theorem 4.5.5 trong sách: nếu X, Y độc lập thì g(X) và h(Y) cũng độc lập).
+
 <br>
 
 <a id="node-411jdqg"></a>
@@ -589,32 +656,23 @@
 <p align="center"><kbd><img src="assets/epzt1s70z1u.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Ta qua theorem 5.2.6, cho X1, ...Xn là một random sample size n từ một
-> population có mean μ và variance σ² < inf
+> Ta qua theorem 5.2.6, cho X1, ...Xn là một random sample size n từ một population có mean μ và variance σ² &lt; inf
 >
 >
 >
-> Ôn lại một chút về random sample. THeo định nghĩa, đại khái là random sample
-> size n từ population f(x) là một bộ các random variable. Ta quan tâm một biến số
-> ngẫu nhiên nào đó, và tiến hành quan sát giá trị của nó n lần. Và dùng X1 để đại
-> diện / thể hiện cho kết quả của lần quan sát thứ 1, X2,....lần quan sát thứ 2...
+> Ôn lại một chút về random sample. Theo định nghĩa, đại khái là random sample size n từ population f(x) là một bộ các random variable. Ta quan tâm một biến số ngẫu nhiên nào đó, và tiến hành quan sát giá trị của nó n lần. Và dùng X1 để đại diện / thể hiện cho kết quả của lần quan sát thứ 1, X2,....lần quan sát thứ 2...
 >
 >
 >
-> Và dĩ nhiên là vì đây là ta đang quan sát một biến số ngẫu nhiên nào đó, nên giá
-> trị của lần quan sát thứ 1 có thể có những giá trị khác nhau. Do đó X1 là random
-> variable. Và các Xi kia cũng vậy.
+> Và dĩ nhiên là vì đây là ta đang quan sát một biến số ngẫu nhiên nào đó, nên giá trị của lần quan sát thứ 1 có thể có những giá trị khác nhau. Do đó X1 là random variable. Và các Xi kia cũng vậy.
 >
 >
 >
-> Tuy nhiên theo định nghĩa, các observation phải được tíến hành theo cách sao
-> cho đảm bảo các random variable MUTUALLY INDEPENDENT và chúng đều có
-> cùng MARGINAL DISTRIBUTION (tuân theo pdf/pmf) f(x)
+> Tuy nhiên theo định nghĩa, các observation phải được tíến hành theo cách sao cho đảm bảo các random variable MUTUALLY INDEPENDENT và chúng đều có cùng MARGINAL DISTRIBUTION (tuân theo pdf/pmf) f(x)
 >
 >
 >
-> Thế thì ở đây, ta biết / gọi population distribution (cũng là marginal distribution)
-> của mỗi r.v Xi có mean μ và variance σ²
+> Thế thì ở đây, ta biết / gọi population distribution (cũng là marginal distribution) của mỗi r.v Xi có mean μ và variance σ²
 >
 >
 >
@@ -622,13 +680,15 @@
 >
 >
 >
-> Chứng minh đơn giản là dùng bổ đề 5.2.5. Trong đó nói rằng E[Σi g(Xi)] = n
-> Eg(X1)
+> EX̄ = E\[(1/n) Σi Xi\] = E\[Σi Xi/n\]
 >
 >
 >
-> Vậy EX̄ = E[(1/n) ΣXi] = E[Σi Xi/n], gọi g(Xi) = Xi/n ta sẽ có cái cần tính
-> chính là E[Σi g(Xi)], theo bổ đề, = n Eg(X1) (thay g(X1) = X1/n vào lại)
+> Chứng minh đơn giản là dùng bổ đề 5.2.5. Trong đó nói rằng E\[Σi g(Xi)\] = n Eg(X1)
+>
+>
+>
+> , gọi g(Xi) = Xi/n ta sẽ có cái cần tính chính là E\[Σi g(Xi)\], theo bổ đề, = n Eg(X1) (thay g(X1) = X1/n vào lại)
 >
 >
 >
@@ -636,17 +696,15 @@
 >
 >
 >
-> = n (1/n) EX1 = EX1. Và như đã nói X1, X2...Xn đều có marginal distribution là
-> population distribution nên EXi = μ ∀ i
+> = n (1/n) EX1 = EX1. Và như đã nói X1, X2...Xn đều có marginal distribution là population distribution nên EXi = μ ∀ i
 >
 >
 >
-> ⇨ ...EX̄ = μ . Ý nghĩa của nó là mean / expected value / expectation của
-> SAMPLE MEAN bằng POPULATION MEAN
+> ⇨ ...EX̄ = μ . Ý nghĩa của nó là mean / expected value / expectation của SAMPLE MEAN bằng POPULATION MEAN
 >
 >
 >
-> ====
+> ---
 >
 >
 >
@@ -654,8 +712,7 @@
 >
 >
 >
-> Vế trái Var(X̄) = Var[(1/n) Σi Xi)] , dùng tính chất Var(cX) = c² Var(X) đưa
-> 1/n ra
+> Vế trái Var(X̄) = Var\[(1/n) Σi Xi)\] , dùng tính chất Var(cX) = c² Var(X) đưa 1/n ra
 >
 >
 >
@@ -663,7 +720,7 @@
 >
 >
 >
-> Tới đây dùng bổ đề 5.2.5 (phần 5.2.2) Var [Σi g(Xi)] = n Var[g(X1)]
+> Tới đây dùng bổ đề 5.2.5 (phần 5.2.2) Var \[Σi g(Xi)\] = n Var\[g(X1)\]
 >
 >
 >
@@ -699,42 +756,35 @@
 >
 >
 >
-> **S² = [1/(n-1)] Σi (Xi - X̄)²**
+> **S² = \[1/(n-1)\] Σi (Xi - X̄)²**
 >
 >
 >
-> Thế thì mình phải hiểu thế này: S², chỉ là kí hiệu của SAMPLE VARIANCE,
-> và nó như những bài trước đã biết, là một STATISTIC, có bản chất là việc ta
-> apply một function lên các random variable X1,...XnVà vì giống như khi apply function g lên random variable X, g(X), thì với các
-> possible value khác nhau của X, thì g(X) sẽ có các possible value khác nhau.
-> Nên g(X) cũng là một random variable.
+> Thế thì mình phải hiểu thế này: S², chỉ là kí hiệu của SAMPLE VARIANCE, và nó như những bài trước đã biết, là một STATISTIC, có bản chất là việc ta apply một function lên các random variable X1,...XnVà vì giống như khi apply function g lên random variable X, g(X), thì với các possible value khác nhau của X, thì g(X) sẽ có các possible value khác nhau. Nên g(X) cũng là một random variable.
 >
 >
 >
-> **Nên S² cũng là một random variable.
+> \*\*Nên S² cũng là một random variable.
 >
 >
 >
-> Và trong những phần trước giáo sư Casella cũng có nói rằng, ĐÁNG LẼ
-> TA PHẢI / HOẶC LÀ TA PHẢI TỰ HIỂU SAMPLE MEAN, SAMPLE VARIANCE,
-> ....LÀ CÁC FUNCTION CỦA X1,X2....Xn**
+> Và trong những phần trước giáo sư Casella cũng có nói rằng, ĐÁNG LẼ TA PHẢI / HOẶC LÀ TA PHẢI TỰ HIỂU SAMPLE MEAN, SAMPLE VARIANCE, ....LÀ CÁC FUNCTION CỦA X1,X2....Xn\*\*
 >
 >
 >
-> Ví dụ, đáng lẽ phải ghi là S²(X1,X2...Xn) hay X̄(X1,X2...Xn) để thể hiện
-> điều đó. Nhưng by convention, người ta sẽ tự hiểu chuyện này.
+> Ví dụ, đáng lẽ phải ghi là S²(X1,X2...Xn) hay X̄(X1,X2...Xn) để thể hiện điều đó. Nhưng by convention, người ta sẽ tự hiểu chuyện này.
 >
 >
 >
-> Cho nên  điều muốn nói ở đây, LÀ S² LÀ MỘT FUNCTION CỦA CÁC RVS X1,..Xn
+> Cho nên điều muốn nói ở đây, LÀ S² LÀ MỘT FUNCTION CỦA CÁC RVS X1,..Xn
 >
 >
 >
-> Và function đó là function nào: Đó là g(x1, x2,..xn) = [1/(n-1)] Σi (xi - x_bar)²Để rồi khi apply nó (g) lên các random variable X1, X2...Xn thì ta có:g(X1, X2,..Xn) = [1/(n-1)] Σi (Xi - X̄)², và = S²
+> Và function đó là function nào: Đó là g(x1, x2,..xn) = \[1/(n-1)\] Σi (xi - x_bar)²Để rồi khi apply nó (g) lên các random variable X1, X2...Xn thì ta có:g(X1, X2,..Xn) = \[1/(n-1)\] Σi (Xi - X̄)², và = S²
 >
 >
 >
-> Thế thì tới đây ta mới nói về Theorem 5.2.4 cho ta: 
+> Thế thì tới đây ta mới nói về Theorem 5.2.4 cho ta:
 >
 >
 >
@@ -742,7 +792,7 @@
 >
 >
 >
-> ⇨ [1/(n-1)] Σi (xi - x_bar)² = [1/(n-1)] [ Σi xi² - n x_bar² ]
+> ⇨ \[1/(n-1)\] Σi (xi - x_bar)² = \[1/(n-1)\] \[ Σi xi² - n x_bar² \]
 >
 >
 >
@@ -750,20 +800,19 @@
 >
 >
 >
-> Vậy apply hàm g (vế trái) cũng y như apply hàm [1/(n-1)] [ Σi xi² - n x_bar² ] 
-> lên X1,X2...Xn
+> Vậy apply hàm g (vế trái) cũng y như apply hàm \[1/(n-1)\] \[ Σi xi² - n x_bar² \] lên X1,X2...Xn
 >
 >
 >
-> Từ đó ta có:S² = [1/(n-1)] [ Σi Xi² - n X̄² ]  (dĩ nhiên khi Xi đóng vai xi thì X̄ đóng vai x_bar)
+> Từ đó ta có:S² = \[1/(n-1)\] \[ Σi Xi² - n X̄² \] (dĩ nhiên khi Xi đóng vai xi thì X̄ đóng vai x_bar)
 >
 >
 >
-> (sách nói dùng bổ đề là ở chỗ này) 
+> (sách nói dùng bổ đề là ở chỗ này)
 >
 >
 >
-> Như vậy ta có ES² = E { [1/(n-1)] [ Σi Xi² - n X̄² ] }
+> Như vậy ta có ES² = E { \[1/(n-1)\] \[ Σi Xi² - n X̄² \] }
 >
 >
 >
@@ -771,20 +820,19 @@
 >
 >
 >
-> → .. = [1/(n-1)] E [ Σi Xi² - n X̄² ] 
+> → .. = \[1/(n-1)\] E \[ Σi Xi² - n X̄² \]
 >
 >
 >
-> = [1/(n-1)]  { E [Σi Xi²] -  E [ n X̄² ] }
+> = \[1/(n-1)\] { E \[Σi Xi²\] - E \[ n X̄² \] }
 >
 >
 >
-> = [1/(n-1)]  { Σi E(Xi²) -  n E[X̄²] }
+> = \[1/(n-1)\] { Σi E(Xi²) - n E\[X̄²\] }
 >
 >
 >
-> Tới đây vì X1, X2...Xn ĐỀU IDENTICALLY DISTRIBUTED, tức là ta đã nói ở trên, chúng
-> đều có chung marginal distribution. Do đó EX1 = EX2 = ...EXn. 
+> Tới đây vì X1, X2...Xn ĐỀU IDENTICALLY DISTRIBUTED, tức là ta đã nói ở trên, chúng đều có chung marginal distribution. Do đó EX1 = EX2 = ...EXn.
 >
 >
 >
@@ -792,17 +840,15 @@
 >
 >
 >
-> Vì sao? Vì ta nhớ công thức của kì vọng = Σ {mọi possible values x của X} xfX(x) (với
-> biến rời rạc) hoặc ∫-inf:inf xfX(x)dx với biến liên tục
+> Vì sao? Vì ta nhớ công thức của kì vọng = Σ {mọi possible values x của X} xfX(x) (với biến rời rạc) hoặc ∫-inf:inf xfX(x)dx với biến liên tục
 >
 >
 >
-> Mà X1,X2..Xn đều có chung pdf/pmf (thì đồng nghĩa cũng có chung set các possible
-> value) ⇨ kì vọng của chúng bằng nhau
+> Mà X1,X2..Xn đều có chung pdf/pmf (thì đồng nghĩa cũng có chung set các possible value) ⇨ kì vọng của chúng bằng nhau
 >
 >
 >
-> Vậy tới đây ta có **[1/(n-1)]  { n E(X1²) -  n E[X̄²] }**
+> Vậy tới đây ta có **\[1/(n-1)\] { n E(X1²) - n E\[X̄²\] }**
 >
 >
 >
@@ -810,22 +856,19 @@
 >
 >
 >
-> Ta nhớ công thức variance (công thức thứ 2 của Var(X)): Var(X) = EX² - (EX)² (nhớ
-> lại trong STAT110, thầy Blizstein có nói by convention khi khi EX² thì hiểu là kì vọng
-> của X², còn khi ghi bình phương của kì vọng của X thì là (EX)²
+> Ta nhớ công thức variance (công thức thứ 2 của Var(X)): Var(X) = EX² - (EX)² (nhớ lại trong STAT110, thầy Blizstein có nói by convention khi khi EX² thì hiểu là kì vọng của X², còn khi ghi bình phương của kì vọng của X thì là (EX)²
 >
 >
 >
-> Vậy EX² = Var(X) + (EX)² 
+> Vậy EX² = Var(X) + (EX)²
 >
 >
 >
-> Áp dụng vào đây E(X1²) = Var(X1) - (EX1)². Mà Var(X1) là population variance σ²,
-> EX1 = population mean μ 
+> Áp dụng vào đây E(X1²) = Var(X1) + (EX1)². Mà Var(X1) là population variance σ², EX1 = population mean μ
 >
 >
 >
-> ⇨ EX1² = σ² + μ² 
+> ⇨ EX1² = σ² + μ²
 >
 >
 >
@@ -837,33 +880,47 @@
 >
 >
 >
-> DÙng kết quả a), b)  ⇨ E(X̄²) = σ² / n + μ²
+> DÙng kết quả a), b) ⇨ E(X̄²) = σ² / n + μ²
 >
 >
 >
-> ⇨ [1/(n-1)]  { n E(X1²) -  n E[X̄²] }
+> ⇨ \[1/(n-1)\] { n E(X1²) - n E\[X̄²\] }
 >
 >
 >
-> = [1/(n-1)]  { n (σ² + μ² ) -  n (σ² / n + μ²) }
+> = \[1/(n-1)\] { n (σ² + μ² ) - n (σ² / n + μ²) }
 >
 >
 >
-> = [1/(n-1)]  ( n σ² + n μ²  -  n σ² / n - n μ² )
+> = \[1/(n-1)\] ( n σ² + n μ² - n σ² / n - n μ² )
 >
 >
 >
-> = [1/(n-1)]  ( n σ² -  σ² )
+> = \[1/(n-1)\] ( n σ² - σ² )
 >
 >
 >
-> = [1/(n-1)]  (n -1)  σ² 
+> = \[1/(n-1)\] (n -1) σ²
 >
 >
 >
-> = **σ²  Chứng minh xong**
+> = **σ² Chứng minh xong**
 
-**🔗 See also:** [Luật số lớn yếu WLLN](./55_convergence_concepts.md#node-j5m3pa1) · [Tính không chệch X̄ S²](./73_methods_of_evaluating_estimators.md#node-dgdrvpi) · [Ước lượng không chệch Poisson](./73_methods_of_evaluating_estimators.md#node-0ecqsqo) · [Tính nhất quán của X̄](./101_point_estimation.md#node-47kutgs) · [Point Estimation: Variance Estimation](./101_point_estimation.md#node-3dm7cfv)
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú xuất sắc, hiểu rất sâu sắc bản chất thống kê, các tính chất i.i.d. và chứng minh tường minh từng bước của định lý 5.2.6.
+>
+> **✓ Strengths**
+> - Hiểu rõ bản chất ngẫu nhiên của mẫu: mỗi quan sát là một biến ngẫu nhiên độc lập và có cùng phân phối lề (marginal distribution).
+> - Nhận thức chính xác rằng các thống kê như mẫu trung bình và phương sai mẫu thực chất là các hàm của mẫu ngẫu nhiên (statistics), do đó bản thân chúng cũng là biến ngẫu nhiên.
+> - Chứng minh tường tận và chuẩn xác từng biến đổi đại số cho cả 3 phần (a), (b), và (c) dựa trên tính chất tuyến tính của kỳ vọng và công thức tính phương sai.
+>
+> **💡 Deeper notes**
+> - Ở phần (b), bước Var(∑ Xi) = ∑ Var(Xi) = n Var(X1) đòi hỏi tính độc lập (hoặc ít nhất là uncorrelated) giữa các Xi, trong khi ở phần (a) tính tuyến tính của kỳ vọng E(∑ Xi) = ∑ E(Xi) luôn đúng ngay cả khi các Xi không độc lập.
+> - Khi giải thích E(Xi²) bằng nhau giữa các biến, cơ sở chặt chẽ là do hàm biến đổi g(t) = t² được áp dụng trên các biến có cùng phân phối (Law of the Unconscious Statistician - LOTUS).
+
+**🔗 See also:** [Luật số lớn yếu WLLN](./55_convergence_concepts.md#node-j5m3pa1) · [Tính không chệch X̄ S²](./73_methods_of_evaluating_estimators.md#node-dgdrvpi) · [Ước lượng không chệch Poisson](./73_methods_of_evaluating_estimators.md#node-0ecqsqo) · [Tính nhất quán của X̄](./101_point_estimation.md#node-47kutgs) · [Point Estimation: Variance Estimation](./101_point_estimation.md#node-3dm7cfv) · [Phương sai tiệm cận và giới hạn](./101_point_estimation.md#node-62aug4x)
 
 <br>
 
