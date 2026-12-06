@@ -1,6 +1,6 @@
 {
   "title": "Numerical Optimization_J.Nocedal",
-  "publishedAt": 1796187017244,
+  "publishedAt": 1796523886796,
   "sections": [
     {
       "title": "📋 Overview",
@@ -233,8 +233,8 @@
     {
       "title": "16.3 Iterative method solve KKT system",
       "path": "numerical_optimization_jnocedal/163_iterative_method_solve_kkt_system.md",
-      "noteCount": 3,
-      "imageCount": 6
+      "noteCount": 2,
+      "imageCount": 5
     },
     {
       "title": "Appendix A",
@@ -255,9 +255,18 @@
       "imageCount": 11
     }
   ],
-  "totalNotes": 456,
-  "totalImages": 714,
+  "totalNotes": 455,
+  "totalImages": 713,
   "videos": [
+    {
+      "id": "tsJJKkj2SoU",
+      "title": "Làm sao dùng thuật toán CG giải hệ thu gọn của QP?",
+      "uploadedAt": 1796522179697,
+      "at": [
+        "Section 16.3 Iterative Solution of the KKT System",
+        "16.3 Iterative method solve KKT system"
+      ]
+    },
     {
       "id": "y32g58ig4uE",
       "title": "Thuật toán Preconditioned CG",
