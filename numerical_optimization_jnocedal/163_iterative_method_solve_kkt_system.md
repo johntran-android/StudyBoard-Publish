@@ -1,6 +1,6 @@
 # 16.3 Iterative method solve KKT system
 
-📊 **Progress:** `3` Notes | `6` Screenshots | `3` AI Reviews
+📊 **Progress:** `2` Notes | `5` Screenshots | `2` AI Reviews
 
 ---
 <a id="node-6st1h4j"></a>
@@ -13,6 +13,30 @@
 
 <p align="center"><kbd><img src="assets/wosfmfrflbc.png" width="80%"></kbd></p>
 
+> [!NOTE]
+> Phần này đại ý là ta sẽ nói về việc dùng thuật toán tối ưu để giải hệ KKT.
+>
+>
+>
+> Tác giả cho biết thuật toán CG đã học ở 5.1 không phù hợp để giải hệ KKT, lí do là vì hệ này có thể không xác định dương (như đã biết CG giải hệ Ax = b quy mô lớn với A xác định dương)
+>
+>
+>
+> Các giải pháp tốt hơn (nếu muốn giải hệ KKT theo iterative solution) là Krylov methods. Còn ở đây ta sẽ nói về việc dùng CG để giải hệ reduced KKT
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú tóm tắt rất chính xác ý chính của đoạn văn: CG tiêu chuẩn không dùng trực tiếp cho toàn bộ hệ KKT vì tính không xác định dương, và giải pháp là dùng Krylov methods hoặc áp dụng CG cho hệ rút gọn (reduced system).
+>
+> **✓ Strengths**
+> - Hiểu chính xác lý do CG tiêu chuẩn không áp dụng trực tiếp được cho toàn bộ hệ KKT (hệ có tính không xác định dương).
+> - Nắm đúng định hướng giải quyết: sử dụng các phương pháp Krylov cho hệ tổng quát hoặc áp dụng CG lên hệ rút gọn từ không gian null (reduced system).
+>
+> **💡 Deeper notes**
+> - Về mặt thuật ngữ, iterative methods ở đây là các phương pháp lặp giải hệ phương trình tuyến tính (như Krylov subspaces, GMRES, QMR, LSQR), dù CG có thể diễn giải dưới dạng tối ưu hàm bậc hai.
+> - Điều kiện tiên quyết để áp dụng CG lên hệ rút gọn là ma trận rút gọn Hessian $Z^T G Z$ phải xác định dương (positive definite).
+
 <br>
 
 <a id="node-3dvcjcc"></a>
@@ -23,100 +47,218 @@
 
 <p align="center"><kbd><img src="assets/tlpfc7qym5.png" width="80%"></kbd></p>
 
-<br>
+<p align="center"><kbd><img src="assets/iar5zl7tkl.png" width="80%"></kbd></p>
 
-<a id="node-mrhv5qs"></a>
-
-#### Điều kiện dừng, tính toán ma trận và preconditioning cho Reduced CG
-
-<p align="center"><kbd><img src="assets/p3n3ef8k9dppr.png" width="80%"></kbd></p>
+<p align="center"><kbd><img src="assets/az257uzapdf.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Đoạn này nói ba ý về thuật toán 16.1:
-> 1. Dừng khi r_Zᵀ W_ZZ⁻¹ r_Z đủ nhỏ.
-> 2. không cần tạo ma trận ZᵀGZ, CG: v ↦ Zᵀ(G(Zv)).
-> 3. lý tưởng là W_ZZ = ZᵀGZ, nhưng tốn kém nên chọn W_ZZ = ZᵀHZ, ZᵀHZ ≻ 0.
+> Hiểu phần này thế nào?
+>
+>
+>
+> Đại khái là vầy: Từ phần trước ta đã biết rằng, nếu tìm được matrix Y sao cho các cột của nó cùng với các cột của Z, (cũng là nullspace vector của A) tạo ra một basis của Rⁿ. khi đó, mọi Rⁿ vector (gồm cả x\*) sẽ đều có thể được thể hiện bởi linear combination các basis vector này: thể hiện bởi: x\* = \[Y|Z\] \[x_y; x_z\] = Y x\*\_y + Z x\*\_z
+>
+>
+>
+> x = Y x_y + Z x_z
+>
+>
+>
+> Từ đó, áp điều kiện của x\* (thỏa Ax = b) vào, ta có một quan hệ ràng buộc của x_y và x_z:
+>
+>
+>
+> A(Y x_y + Z x_z) = b ⇔ AY x_y + AZ x_z = b ⇔ AY x_y = b ⇔ x_y = (AY)⁻¹ b
+>
+>
+>
+> (do rank (A) = rank (A\[Y|Z\]) = rank(\[AY|AZ\]) = rank(\[AY|0\]) = rank(AY))
+>
+>
+>
+> Thay x = Y x_y + Z x_z, bài toán QP: minimize_x (1/2)xᵀGx + xᵀc s.t Ax = b trở thành:
+>
+>
+>
+> minimize_x_z (1/2)(Y x_y + Z x_z)ᵀG(Y x_y + Z x_z) + (Y x_y + Z x_z)ᵀc
+>
+>
+>
+> Biển đổi tí xíu: (1/2)(x_yᵀYᵀ + x_zᵀZᵀ)G(Y x_y + Z x_z) + (x_yᵀYᵀ + x_zᵀZᵀ)c
+>
+>
+>
+> = (1/2)(x_yᵀYᵀG + x_zᵀZᵀG)(Y x_y + Z x_z) + x_yᵀYᵀc + x_zᵀZᵀc
+>
+>
+>
+> = (1/2)(x_yᵀYᵀGY x_y + x_zᵀZᵀGY x_y + x_yᵀYᵀGZ x_z + x_zᵀZᵀGZ x_z) + x_yᵀYᵀc + x_zᵀZᵀc
+>
+>
+>
+> = (1/2)(x_yᵀYᵀGY x_y + 2x_yᵀYᵀGZ x_z + x_zᵀZᵀGZ x_z) + x_yᵀYᵀc + x_zᵀZᵀc
+>
+>
+>
+> = (1/2)(x_yᵀYᵀGY x_y) + x_yᵀYᵀGZ x_z + (1/2)x_zᵀZᵀGZ x_z + x_yᵀYᵀc + x_zᵀZᵀc
+>
+>
+>
+> = (1/2)x_zᵀZᵀGZ x_z + x_yᵀYᵀGZ x_z + cᵀZx_z + (1/2)(x_yᵀYᵀGY x_y) + x_yᵀYᵀc
+>
+>
+>
+> = (1/2)x_zᵀZᵀGZ x_z + (x_yᵀYᵀGZ + cᵀZ)x_z + const
+>
+>
+>
+> = (1/2)x_zᵀZᵀGZ x_z + (ZᵀGYx_y + Zᵀc)ᵀx_z + const
+>
+>
+>
+> Đặt cz = ZᵀGYx_y + Zᵀc
+>
+>
+>
+> = (1/2)x_zᵀZᵀGZ x_z + (cz)ᵀx_z + const
+>
+>
+>
+> và bỏ hằng số, ta có bài toán tương đương:
+>
+>
+>
+> minimize (theo x_z) (1/2)x_zᵀZᵀGZ x_z + czᵀx_z
+>
+>
+>
+> ---
+>
+>
+>
+> Với ZᵀGZ xác định dương thì hàm mục tiêu là hàm bậc hai lồi ngặt, điểm dừng cũng là minimizer.
+>
+>
+>
+> Gradient = 0 ⇔ (ZᵀGZ) x_z = -cz 
+>
+>
+>
+> ⇔ x_z = -(ZᵀGZ)⁻¹ cz do ZᵀGZ xác định dương nên cũng non-singular
+>
+>
+>
+> tuy nhiên vì hệ lớn nên ta dùng CG để giải.
+>
+>
+>
+> ---
+>
+>
+>
+> Ôn nhanh thuật toán Preconditioned CG: (Trong mấy ý thôi)
+>
+>
+>
+> a) Đổi biến, cũng là đổi tọa độ từ e's sang cơ sở là các cột của C⁻¹ của một matrix C. với CᵀC = M, là matrix gọi là preconditioner. Ở đây M chính là W_zz
+>
+>
+>
+> b) Cơ bản vẫn là thuật toán practical CG (không phải CG sơ bộ), chỉ là trong không gian basis mới, và trong đó, bài toán minimize hàm bậc hai có Hessian là C⁻ᵀAC⁻¹ là matrix có phân bố trị riêng tốt hơn giúp CG converge nhanh hơn.
+>
+>
+>
+> c) Tuy nhiên trong quá trình thuật toán tuy đi con đường nhanh, nhưng vẫn tính ra thẳng tọa độ basis e's.
+>
+>
+>
+> Trên cơ sở đó có thể hiểu 16.1 như sau:
+>
+>
+>
+> Bắt đầu từ xz_0:
+>
+>
+>
+> Tính rz, gz, dz:
+>
+>
+>
+> Trong vòng lặp:
+>
+>
+>
+> Tính α: đây là sải bước theo hướng conjugate, theo công thức này cơ bản là ta đi xuống thấp nhất theo hướng đang đi (minimize hàm bậc hai đơn biến - là hàm mục tiêu như giới hạn trong hướng đang có)
+>
+>
+>
+> Cập nhật xz: đi theo hướng liên hợp hiện tại, với sải bước α để tới điểm tiếp theo.
+>
+>
+>
+> Tính rz: rz chính là residual, đây chỉ là bước cần thiết để dùng trong việc tính conjugate direction tiếp theo.
+>
+>
+>
+> Tính gz (này tương đương với giải tìm y_k+1 trong thuật toán 5.3)
+>
+>
+>
+> tính β và dz chính là tính ra hướng liên hợp tiếp theo
+>
+>
+>
+> ---
+>
+>
+>
+> Đoạn cuối ý là: như đã nói ở trên, mục đích của preconditioning là đổi biến để chuyển sang hệ trục cơ sở là cột của C⁻¹ (là matrix mà CᵀC = M, với M là preconditioner matrix, được chọn sao cho trong cơ sở đó matrix Hessian C⁻ᵀAC⁻¹ (A ở đây là, ko phải A của hệ Ax=b trong ràng buộc của QP) = ZᵀGZ) có phân bố trị riêng tốt, ví dụ như co thành các cụm, hoặc khoảng cách giữa λmin và λmax nhỏ lại, cũng chính là khiến condition number nhỏ lại)
+>
+>
+>
+> Nếu lí tưởng thì C⁻ᵀAC⁻¹ = I, cũng chính là chọn C sao cho: C⁻ᵀA = C ⇔ A = CᵀC = M. ⇒ Lí tưởng là chọn preconditioner là A luôn
+>
+>
+>
+> Thế thì nếu chọn M xác định dương, thì tồn tại \[M^(1/2)\] nên M = \[M^(1/2)\] \[M^(1/2)\], đồng nghĩa C chính là M^(1/2)
+>
+>
+>
+> Từ đó ở đây, ta hiểu vì sao nói chọn Wzz (tức MO) sao cho Hessian (Wzz^(-1/2))⁻ᵀ(ZᵀGZ)Wzz^(-1/2) có trị riêng phân bố tốt.
+>
+>
+>
+> Và dĩ nhiên tốt nhất thì là Wzz (tức M) = ZᵀGZ (tức A)
+>
+>
+>
+> Nhưng dĩ nhiên chọn M = A thì nói làm gì, vì khi đó trong thuật toán, cái bước giải y0: My0 = r0, và với M = A thì hệ này là Ay0 = r0, có khác nào giải hệ Ax = b (vì bản chất là giải hệ này quá lớn nên mới dùng thuật toán CG)
+>
+>
+>
+> Do đó người ta mới chọn Wz sao cho nó có dạng ZᵀHZ
+>
+>
+>
+> (quay lại đọc phần cưới của 5.1 sẽ hiểu)
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=tsJJKkj2SoU)
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **96/100** · ✓ Move on
 >
-> Ghi chú tóm tắt rất chính xác, súc tích và nắm trọn vẹn 3 ý cốt lõi từ đoạn sách về điều kiện dừng, cách tính ma trận-vector trong CG và dạng tiền điều kiện.
->
-> **✓ Strengths**
-> - Hiểu đúng điều kiện dừng của CG có tiền điều kiện dựa trên chuẩn W_ZZ^{-1}.
-> - Nhận diện chính xác bản chất tích vô hướng với ma trận rút gọn không cần thành lập tường minh ma trận Z^T G Z hay Z.
-> - Tóm tắt đúng dạng tiền điều kiện xấp xỉ Z^T H Z và điều kiện xác định dương.
->
-> **💡 Deeper notes**
-> - Về mặt điều kiện chặt chẽ, H cần là ma trận đối xứng (symmetric) để đảm bảo W_ZZ đối xứng xác định dương.
-> - Đoạn văn còn nhấn mạnh thêm một ưu điểm quan trọng của dạng W_ZZ = Z^T H Z: nó cho phép triển khai CG trên không gian n chiều thay vì trực tiếp trên không gian (n - m) chiều.
-
-<br>
-
-<a id="node-rip1z7h"></a>
-
-##### Ý tưởng và ma trận chiếu của Projected CG Method
-
-<p align="center"><kbd><img src="assets/6zgstm2qs3q01.png" width="80%"></kbd></p>
-
-> [!NOTE]
-> ý tưởng là viết lại thuật toán 16.1 để làm việc thẳng với x = Zx_Z + Yx_Y, không cần tính ma trận Z. 
-> chỉ cần ma trận chiếu P = Z(ZᵀHZ)⁻¹Zᵀ.
-
-> [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ⚠️ **85/100** · ✓ Move on
->
-> Ghi chú nắm rất đúng tư tưởng cốt lõi của phương pháp Projected CG: chuyển sang làm việc trực tiếp với biến gốc x thay vì biến rút gọn và tránh thao tác trực tiếp với Z. Tuy nhiên, cần lưu ý công thức của ma trận chiếu P chỉ mang tính định nghĩa lý thuyết chứ không dùng để tính toán trực tiếp.
->
-> **🟡 Minor issues**
->
-> **1.** *"chỉ cần ma trận chiếu P = Z(ZᵀHZ)⁻¹Zᵀ"*
->
-> Công thức này là định nghĩa giải tích của ma trận chiếu P. Trong tính toán thực tế, ta không dùng trực tiếp công thức chứa Z này để lập ma trận P (vì như vậy vẫn phải tính Z), mà tích P·v sẽ được tính gián tiếp thông qua việc giải một hệ phương trình bổ trợ (liên quan đến ma trận tiền điều kiện 16.26).
->
+> Ghi chú rất xuất sắc: tự biến đổi đại số tường minh từng bước ra bài toán rút gọn và diễn giải trực giác thuật toán Preconditioned CG cực kỳ rõ ràng, chính xác.
 >
 > **✓ Strengths**
-> - Hiểu đúng mục tiêu chính của phương pháp: làm việc trực tiếp trên không gian gốc x = Zx_Z + Yx_Y và tránh làm việc tường minh với cơ sở không gian nghiệm Z.
-> - Trích xuất chính xác công thức định nghĩa của ma trận chiếu có tỉ lệ P.
+> - Tự khai triển chi tiết biểu thức mục tiêu của QP để dẫn xuất chính xác hệ số cz và ma trận Hessian rút gọn Z^T G Z.
+> - Nắm vững bản chất đại số tuyến tính của việc phân rã không gian nghiệm qua ma trận cơ sở [Y | Z].
+> - Tóm tắt ngắn gọn nhưng rất bản chất về cơ chế đổi biến và vai trò của preconditioner trong Preconditioned CG.
 >
 > **💡 Deeper notes**
-> - Ma trận Z trong phương pháp này được giả định ngầm là ma trận trực giao (orthogonal matrix), giúp thuật toán không bị ảnh hưởng bởi độ điều hòa xấu của ma trận ràng buộc A.
-> - Thành phần Yx_Y được cố định ngay từ điểm khởi đầu thỏa mãn ràng buộc Ax = b, và các bước lặp CG sau đó chỉ cập nhật ngầm trên thành phần không gian nghiệm Zx_Z.
+> - Bước gộp hai số hạng chéo x_z^T Z^T G Y x_y + x_y^T Y^T G Z x_z = 2 x_y^T Y^T G Z x_z ngầm sử dụng tính đối xứng của G (G = G^T) và tính chất vô hướng của tích ma trận.
+> - Về mặt tính toán thực tế, ta không tìm ma trận nghịch đảo (AY)^(-1) mà giải hệ phương trình AY x_y = b thông qua các phép phân rã (như QR hoặc LU của Y) để tiết kiệm chi phí và ổn định số học như sách đã nhắc ở chương 15.
 
-<br>
-
-<a id="node-urrm6om"></a>
-
-###### Algorithm 16.2 Projected CG Method
-
-<p align="center"><kbd><img src="assets/lbvv42d49q.png" width="80%"></kbd></p>
-
-> [!NOTE]
-> Thuật toán 16.2 là CG chạy thẳng trên x, không cần tạo Z.
->
-> Chọn x₀ thoả Ax = b. Mỗi bước, P chiếu phần dư về null(A) = {d : Ad = 0}, nên mọi hướng d đều có Ad = 0 và x luôn thoả Ax = b.
->
-> P = Z(ZᵀHZ)⁻¹Zᵀ, với H là ma trận tiền điều kiện ở (16.26). Các bước giống hệt CG, chỉ thêm g⁺ = Pr⁺.
-
-> [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
->
-> Ghi chú nắm rất chính xác tư tưởng cốt lõi của Projected CG: làm việc trực tiếp trên x, duy trì tính khả thi Ax = b bằng cách chiếu hướng tìm kiếm vào null(A).
->
-> **🟡 Minor issues**
->
-> **1.** *"Các bước giống hệt CG, chỉ thêm g⁺ = Pr⁺."*
->
-> Có sự khác biệt nhỏ về mặt công thức: CG tiêu chuẩn dùng tích vô hướng rᵀr để tính α và β, còn Projected CG dùng rᵀg (tương đương gᵀHg); ngoài ra hướng d được tạo từ -g thay vì -r.
->
->
-> **✓ Strengths**
-> - Hiểu chính xác cơ chế bảo toàn điều kiện ràng buộc Ax = b nhờ việc P chiếu các hướng d vào không gian null(A).
-> - Nắm đúng mục tiêu chính của thuật toán là tối ưu trực tiếp trên x mà không cần tạo tường minh ma trận cơ sở Z.
->
-> **💡 Deeper notes**
-> - Công thức P = Z(ZᵀHZ)⁻¹Zᵀ chỉ là biểu diễn giải tích phục vụ chứng minh lý thuyết; trong thực hành, phép tính g = Pr được thực hiện bằng cách giải hệ phương trình tuyến tính kiểu KKT (saddle-point system) để tránh việc phải tìm Z.
-> - Thuật toán yêu cầu ma trận G phải xác định dương trên không gian null(A) (tức ZᵀGZ > 0) để mẫu số dᵀGd luôn dương.
+**🔗 See also:** [Equality-Constrained Quadratic Programs](./161_equality_constrained_quadratic_programs.md#node-twtaw8f) · [Thuật toán PCG](./51_linear_conjugate_gradient.md#node-f79h1dw)
 
 <br>
 
