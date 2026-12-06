@@ -1,6 +1,6 @@
 # 1.6 PDF & Pmf
 
-📊 **Progress:** `4` Notes | `5` Screenshots | `1` AI Reviews
+📊 **Progress:** `4` Notes | `5` Screenshots | `2` AI Reviews
 
 ---
 <a id="node-05uz3pr"></a>
@@ -158,6 +158,29 @@
 >
 > Chứng minh với continuous random
 > variable thì PMF P(X = x) = 0
+
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ⚠️ **85/100** · ✓ Move on
+>
+> Ghi chú nắm rất tốt ý tưởng dùng tính liên tục của hàm CDF để chứng minh P(X=x)=0 đối với biến ngẫu nhiên liên tục. Tuy nhiên, bạn đã nhầm lẫn về dấu mút của khoảng khi tính qua CDF so với chứng minh gốc trong tài liệu.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"Xét event (X = x), nó dĩ nhiên là subset của (x ≤ X ≤ x + ϵ)... Và P(x ≤ X ≤ x + ϵ) thì bằng F_X(x + ϵ) - F_X(x)"*
+>
+> Theo định nghĩa CDF, $F_X(b) - F_X(a) = P(a < X \le b)$. Do đó $F_X(x + \epsilon) - F_X(x) = P(x < X \le x + \epsilon)$, khoảng này là nửa mở bên trái và không chứa điểm $X = x$. Nếu dùng khoảng đóng $[x, x + \epsilon]$ thì $P(x \le X \le x + \epsilon) = P(X = x) + P(x < X \le x + \epsilon)$, khiến lập luận bị vòng tròn. Trong giáo trình, tác giả chọn khoảng $(x - \epsilon, x]$ để mút $x$ có dấu '$\le$' (chứa điểm $x$) và $P(x - \epsilon < X \le x) = F_X(x) - F_X(x - \epsilon)$.
+>
+> **2.** *"Theo một theorem đã học trong set theory: A ⊂ B => P(A) ≤ P(B)"*
+>
+> Tính chất này là tính đơn điệu (monotonicity) của độ đo xác suất (probability theory), không phải một định lý đơn thuần của lý thuyết tập hợp (set theory).
+>
+>
+> **✓ Strengths**
+> - Nắm vững bản chất việc chặn xác suất $P(X = x)$ bởi một biến thiên của hàm CDF $F_X$ và cho giới hạn $\epsilon \to 0$.
+> - Hiểu đúng hệ quả quan trọng của $P(X = x) = 0$: trong biến ngẫu nhiên liên tục, việc lấy dấu khoảng mở hay đoạn đóng không làm thay đổi xác suất tích phân.
+>
+> **💡 Deeper notes**
+> - Chứng minh này dựa trực tiếp vào giả thiết $F_X$ liên tục tại $x$. Với biến ngẫu nhiên rời rạc hoặc hỗn hợp, $F_X$ có bước nhảy tại điểm có xác suất dương, do đó $\lim_{\epsilon \to 0^+} [F_X(x) - F_X(x - \epsilon)] = P(X = x) > 0$.
 
 **🔗 See also:** [Thuật toán Accept/Reject](./56_generating_random_sample.md#node-aebauln) · [Asymptotics of Poisson LRT Statistic](./103_hypothesis_testing.md#node-goitpzx)
 
