@@ -1,6 +1,6 @@
 # 7.3 Methods Of Evaluating Estimators
 
-📊 **Progress:** `63` Notes | `74` Screenshots | `9` AI Reviews
+📊 **Progress:** `63` Notes | `74` Screenshots | `11` AI Reviews
 
 ---
 <a id="node-l0tjfjp"></a>
@@ -82,6 +82,26 @@
 >
 > Cuối cùng, thì nó là hàm theo θ đơn giản là vì tính cái kì vọng này ra sẽ chỉ còn phụ thuộc θ, ko phụ thuộc W nữa.
 
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, đào sâu bản chất toán học từ góc nhìn xác suất (random variable, statistic, LOTUS) để giải thích cặn kẽ tại sao MSE là một hàm số theo θ.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"= Σ{mọi possible value, hay estimate wi) (wi - θ)² fW(wi)"*
+>
+> Ký hiệu hàm khối xác suất fW(wi) nên viết rõ phụ thuộc vào θ là f_W(w_i | θ) hoặc f_W(w_i; θ) để thấy rõ θ xuất hiện ở cả hai nơi: trong sai số (wi - θ)² và trong chính phân phối xác suất của W (lý do ký hiệu kỳ vọng có chỉ số E_θ).
+>
+>
+> **✓ Strengths**
+> - Liên hệ rất chính xác bản chất của estimator là một thống kê (statistic) và là một biến ngẫu nhiên (function of random sample).
+> - Áp dụng chuẩn xác định lý LOTUS để giải thích trực giác bản chất kỳ vọng là trung bình có trọng số (weighted average).
+> - Hiểu rõ tại sao MSE là một hàm theo θ (biến ngẫu nhiên W được lấy tích phân/tổng triệt tiêu, chỉ còn lại tham số θ).
+>
+> **💡 Deeper notes**
+> - Về mặt tính toán thực tế, người ta thường dùng LOTUS trực tiếp trên mẫu (X1, ..., Xn) với hàm mật độ đồng thời f(x1,...,xn | θ) thay vì phải tìm phân phối lấy mẫu f_W(w) của W trước, hoặc khai triển MSE thành Var_θ(W) + [Bias_θ(W)]².
+
 <br>
 
 <a id="node-55e9imf"></a>
@@ -147,6 +167,18 @@
 >
 >
 > ⇔ MSE(W) = Var_θ(W) + [BIAS_θ(W)]²
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, không chỉ nắm đúng ý chính từ giáo trình mà còn tự diễn giải và chứng minh chi tiết công thức phân rã Bias-Variance của MSE một cách mạch lạc, chính xác.
+>
+> **✓ Strengths**
+> - Tự triển khai phép chứng minh công thức phân rã MSE thành tổng của Phương sai (Variance) và bình phương Độ chệch (Bias squared) rất chuẩn xác thông qua tính chất của phương sai.
+> - Nắm trọn vẹn hai ưu điểm cốt lõi của MSE so với các hàm khoảng cách khác (dễ giải tích và có cách diễn giải phân rã Bias-Variance rõ ràng).
+>
+> **💡 Deeper notes**
+> - Trong thống kê tần suất (frequentist), tham số θ được xem là một hằng số cố định (chưa biết), do đó Var(W - θ) = Var(W) và E(θ) = θ là hoàn toàn chính xác.
 
 **🔗 See also:** [Kiểm định, ước lượng và MSE](./83_methods_of_evaluating_test.md#node-2p2a5ur)
 
