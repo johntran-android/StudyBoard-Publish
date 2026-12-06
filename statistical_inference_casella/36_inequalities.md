@@ -1,6 +1,6 @@
 # 3.6 Inequalities
 
-📊 **Progress:** `9` Notes | `12` Screenshots
+📊 **Progress:** `9` Notes | `12` Screenshots | `1` AI Reviews
 
 ---
 <a id="node-je90bvn"></a>
@@ -67,6 +67,30 @@
 >
 >
 > (Trong stat110 thì hình như gs Blizstein gọi đây là Markov inequality)**
+
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
+>
+> Ghi chú rất tốt, thể hiện sự hiểu sâu sắc từng bước chứng minh từ bản chất hình học của tích phân đến định nghĩa xác suất, đồng thời có liên hệ mở rộng rất chuẩn xác về tên gọi.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"Vậy ta có  ∫-inf:inf g(x)fX(x)dx ≥ P({x: g(x) ≥ r})"*
+>
+> Lỗi gõ thiếu hệ số r ở vế phải (đúng ra phải là r * P({x: g(x) ≥ r})). Tuy nhiên ngay dòng tiếp theo bạn đã viết lại đúng là Eg(X) ≥ rP(g(X) ≥ r) nên đây chỉ là sơ suất khi chép/gõ công thức.
+>
+> **2.** *"khi xét trong một phạm vi nhỏ hơn là {x: g(x) > r}"*
+>
+> Dấu bất đẳng thức trong tập hợp xét tích phân là {x: g(x) ≥ r} thay vì g(x) > r.
+>
+>
+> **✓ Strengths**
+> - Giải thích trực quan và chính xác lý do bất đẳng thức tích phân đầu tiên đúng nhờ tính không âm của g(x) và pdf f_X(x).
+> - Hiểu rõ việc thay g(x) bằng hằng số r trên miền tích phân tương ứng để đưa r ra ngoài dấu tích phân.
+> - Nhận xét chuẩn xác về mặt thuật ngữ: trong hầu hết giáo trình hiện đại (như Stat 110 của GS. Blitzstein), dạng tổng quát này thường được gọi là bất đẳng thức Markov, còn Casella & Berger lại gọi nó là bất đẳng thức Chebychev.
+>
+> **💡 Deeper notes**
+> - Chứng minh trong giáo trình đang dùng tích phân cho biến ngẫu nhiên liên tục; đối với biến ngẫu nhiên rời rạc, các bước tương tự được thực hiện bằng tổng sigma thay vì tích phân.
 
 **🔗 See also:** [Luật số lớn yếu WLLN](./55_convergence_concepts.md#node-j5m3pa1) · [Điều kiện vững ước lượng](./101_point_estimation.md#node-u07qsmw)
 
