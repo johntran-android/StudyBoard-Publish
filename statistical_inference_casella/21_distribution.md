@@ -1,6 +1,6 @@
 # 2.1 Distribution
 
-📊 **Progress:** `15` Notes | `21` Screenshots | `5` AI Reviews
+📊 **Progress:** `15` Notes | `21` Screenshots | `6` AI Reviews
 
 ---
 <a id="node-0qrdxlz"></a>
@@ -188,6 +188,29 @@
 >
 >
 > = **∑x** ∈ **g⁻¹(A) fX(x)**
+
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
+>
+> Ghi chú giải thích rất rõ ràng bản chất tập hợp của biến cố nghịch ảnh và cách áp dụng tiên đề Kolmogorov để tính xác suất cho biến ngẫu nhiên rời rạc. Chỉ có một chút nhầm lẫn nhỏ về thuật ngữ khi gọi pmf của biến ngẫu nhiên rời rạc là pdf.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"Và đến lượt P(X ∈ g⁻¹(A)) thì ta có thể dùng axiom 3 và pdf của X"*
+>
+> Với biến ngẫu nhiên rời rạc thì hàm này chuẩn xác là hàm khối xác suất (pmf - probability mass function) chứ không phải hàm mật độ xác suất (pdf - probability density function).
+>
+> **2.** *"(Y ∈ A) = (g(X) ∈ A) = {x ∈ ΩX: g(x) ∈ A}"*
+>
+> Về mặt ký hiệu hình thức, (Y ∈ A) là một biến cố (tập con của không gian mẫu Ω gốc), trong khi {x ∈ ΩX: g(x) ∈ A} là tập con trong không gian giá trị (support) của X. Sự đồng nhất hóa này phổ biến và dễ hiểu khi làm việc trực tiếp trên không gian giá trị của X, nhưng về mặt đo lường học là hai tập trên hai không gian khác nhau.
+>
+>
+> **✓ Strengths**
+> - Diễn giải chi tiết từng bước logic từ biến cố (Y ∈ A) sang nghịch ảnh g⁻¹(A) rất trực quan và chính xác.
+> - Nhận diện đúng việc sử dụng tiên đề cộng thứ 3 của Kolmogorov (tính cộng đếm được) để chuyển từ xác suất tập hợp sang tổng xác suất các điểm rời rạc.
+>
+> **💡 Deeper notes**
+> - Trong sách giáo khoa, công thức cuối cùng được áp dụng cụ thể cho biến cố đơn vị A = {y} để suy ra hàm pmf f_Y(y) = ∑_{x ∈ g⁻¹(y)} f_X(x), việc bạn viết tổng quát cho tập A bất kỳ cũng hoàn toàn chính xác.
 
 <br>
 
