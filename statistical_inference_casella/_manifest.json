@@ -1,6 +1,6 @@
 {
   "title": "Statistical Inference - Casella",
-  "publishedAt": 1796578473825,
+  "publishedAt": 1796579677509,
   "sections": [
     {
       "title": "📋 Overview",
@@ -338,7 +338,7 @@
   "videos": [
     {
       "id": "poSnFMbZrPE",
-      "title": "Làm sao chứng minh ước lượng vững qua phương sai và bias?",
+      "title": "Làm sao chứng minh ước lượng nhất quán thông qua phương sai và bias?",
       "uploadedAt": 1796577349935,
       "at": [
         "10.1 POINT ESTIMATION"
