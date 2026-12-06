@@ -5473,6 +5473,8 @@
 > - Trong thực tế triển khai, hệ My = r thường được giải bằng phép phân rã Cholesky không đầy đủ (Incomplete Cholesky) hoặc các phương pháp lặp/đa lưới (multigrid) thay vì tính nghịch đảo ma trận M, đảm bảo chi phí mỗi vòng lặp xấp xỉ O(n).
 > - Có một lỗi gõ nhỏ ở đoạn biểu diễn tọa độ: bạn viết '[x̂*]_c = C [x̂*]_e' (đúng ra là '[x*]_c = C [x*]_e' hoặc x̂* = C x*), tuy nhiên ngữ cảnh giải thích vẫn hoàn toàn chính xác.
 
+**🔗 See also:** [CG Applied to Reduced System](./163_iterative_method_solve_kkt_system.md#node-3dvcjcc)
+
 <br>
 
 <a id="node-hu6jp00"></a>
