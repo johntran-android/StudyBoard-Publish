@@ -58,6 +58,8 @@
 > **💡 Deeper notes**
 > - Trong bài toán QP tiêu chuẩn, ma trận G thường được giả định là đối xứng (vì nếu không đối xứng ta luôn có thể thay bằng (G + Gᵀ)/2 mà không đổi giá trị hàm mục tiêu).
 
+**🔗 See also:** [CG Applied to Reduced System](./163_iterative_method_solve_kkt_system.md#node-3dvcjcc)
+
 <br>
 
 <a id="node-feah6f9"></a>
