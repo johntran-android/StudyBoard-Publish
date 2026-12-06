@@ -1,6 +1,6 @@
 # 16.2 Direct solution of KKT system
 
-📊 **Progress:** `6` Notes | `16` Screenshots | `5` AI Reviews
+📊 **Progress:** `6` Notes | `16` Screenshots | `6` AI Reviews
 
 ---
 <a id="node-bstsx53"></a>
@@ -151,11 +151,11 @@
 <p align="center"><kbd><img src="assets/vhx7zodxyy.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Một cách làm để giả hệ KKT là: factor matrix thành tích matrix tam giác rồi backsub.
+> Một cách làm để giải hệ KKT là: factor matrix thành tích matrix tam giác rồi backsub.
 >
 >
 >
-> Mà một cách điển hình chính là khử Gauss: Đưa matrix K về dạng U: khi đó hệ KKT sẽ trở thành giải hệ LUx=y: Giải Lu=y rồi giải Ux = u là hai hệ phương trình mà matrix hệ số là tam giác, việc giải chỉ là thế: forwar-substitution và backward-substitution.
+> Mà một cách điển hình chính là khử Gauss: Đưa matrix K về dạng U: khi đó hệ KKT sẽ trở thành giải hệ LUx=y: Giải Lu=y rồi giải Ux = u là hai hệ phương trình mà matrix hệ số là tam giác, việc giải chỉ là thế: forward-substitution và backward-substitution.
 >
 >
 >
@@ -210,7 +210,7 @@
 >
 >
 >
->  K\[-p; λ\*\] = \[g; h\] hay Kz = \[g; h\] (1)
+>  K[-p; λ*] = [g; h] hay Kz = [g; h] (1)
 >
 >
 >
@@ -222,19 +222,19 @@
 >
 >
 >
-> (1) ⇔ (P L B Lᵀ Pᵀ) x = \[g; h\]
+> (1) ⇔ (P L B Lᵀ Pᵀ) z = [g; h]
 >
 >
 >
-> ⇔ L B Lᵀ Pᵀ z = Pᵀ\[g; h\]
+> ⇔ L B Lᵀ Pᵀ z = Pᵀ[g; h]
 >
 >
 >
-> Giải: Lz = Pᵀ\[g; h\]
+> Giải: Ly = Pᵀ[g; h]
 >
 >
 >
-> Giải: B ẑ = z
+> Giải: B ẑ = y
 >
 >
 >
@@ -246,7 +246,7 @@
 >
 >
 >
-> Trong quá trình trên nhân với P (trong bước Pᵀ\[g; h\], hay P z̄) chỉ là đổi chỗ phần tử vector, nên không tốn gì.
+> Trong quá trình trên nhân với P (trong bước Pᵀ[g; h], hay P z̄) chỉ là đổi chỗ phần tử vector, nên không tốn gì.
 >
 >
 >
@@ -254,34 +254,34 @@
 >
 >
 >
-> Chỉ có bước Lz = Pᵀ\[g; h\], Lᵀ z̄ = ẑ, giải hệ với matrix tam giác dưới, chính là quá trình forward-substitution là tốn kém hơn.
+> Chỉ có bước Lz = Pᵀ[g; h], Lᵀ z̄ = ẑ, giải hệ với matrix tam giác trên, chính là quá trình forward-substitution là tốn kém hơn.
 >
 >
 >
 > Nói chung , cách làm này tương đối là hiệu quả với nhiều bài toán.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ⚠️ **85/100** · ✓ Move on
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
 >
-> Ghi chú nắm rất tốt bản chất của phương pháp phân rã đối xứng không xác định (symmetric indefinite factorization) và các bước giải hệ phương trình. Cần lưu ý tránh trùng lặp ký hiệu biến trung gian và phân biệt rõ giữa thế xuôi (forward) và thế ngược (backward substitution).
+> Ghi chú rất tốt, tự diễn giải mạch lạc lý do có các bước giải hệ thông qua phân tích $K = P L B L^T P^T$. Cần chỉnh lại một chút về thuật ngữ phép thế tam giác dưới (forward substitution) và tam giác trên (back substitution).
 >
 > **🟡 Minor issues**
 >
-> **1.** *"K[-p; λ*] = [g; h] hay Kz = [g; h] (1)"*
+> **1.** *"Chỉ có bước Lz = Pᵀ[g; h], Lᵀ z̄ = ẑ, giải hệ với matrix tam giác trên, chính là quá trình back-substitution là tốn kém hơn."*
 >
-> Có sự xung đột ký hiệu biến: bạn đặt vector nghiệm cần tìm là z, nhưng ở các bước giải sau lại dùng z làm vector trung gian trong Lz = Pᵀ[g; h] và cuối cùng viết z = P z̄. Nên giữ vector nghiệm ban đầu là x hoặc giữ nguyên [-p; λ*] để tránh nhầm lẫn.
+> Ma trận $L$ là ma trận tam giác dưới đơn vị (unit lower triangular), do đó giải hệ với $L$ là phép thế tiến (forward substitution), còn giải với $L^T$ (ma trận tam giác trên) mới là phép thế lùi (back substitution).
 >
-> **2.** *"Chỉ có bước Lz = Pᵀ[g; h], Lᵀ z̄ = ẑ, giải hệ với matrix tam giác dưới, chính là quá trình forward-substitution là tốn kém hơn."*
+> **2.** *"B ẑ = z với B là block diagonal matrix các block 1 × 1, 2 × 2 nên cũng ko tốn kém lắm."*
 >
-> L là ma trận tam giác dưới nên bước Lz = ... dùng forward substitution (thế xuôi), nhưng Lᵀ là ma trận tam giác trên nên bước Lᵀ z̄ = ẑ phải dùng back substitution (thế ngược).
+> Có sự không nhất quán nhỏ về ký hiệu: ở các bước phía trên bạn đặt biến trung gian là $y$ ($B \hat{z} = y$), nhưng ở đây lại viết nhầm theo ký hiệu của tài liệu ($B \hat{z} = z$).
 >
 >
 > **✓ Strengths**
-> - Hiểu rõ bản chất biến đổi đại số từ PᵀKP = LBLᵀ sang hệ phương trình từng bước.
-> - Nắm bắt chính xác chi phí tính toán tương đối của phép nhân ma trận hoán vị P, hệ khối B, và phép thế tam giác.
+> - Diễn giải xuất sắc nguồn gốc của các bước giải bằng cách biến đổi tương đương từ phân tích ma trận K.
+> - Nắm rõ chi phí tính toán tương đối của từng thao tác (hoán vị miễn phí, giải hệ khối $1 \times 1$ và $2 \times 2$ có chi phí tuyến tính).
 >
 > **💡 Deeper notes**
-> - Chi phí của các phép thế tam giác phụ thuộc rất lớn vào độ thưa (sparsity) của ma trận L; nếu ma trận P không kiểm soát tốt hiện tượng fill-in (L bị dày lên), chi phí giải sẽ tăng đáng kể.
+> - Ma trận hoán vị $P$ ngoài việc đảm bảo tính ổn định số học còn đóng vai trò then chốt trong việc duy trì độ thưa (sparsity) của $L$; nếu thuật toán heuristic chọn $P$ kém, hiện tượng fill-in sẽ làm $L$ bị dày đặc và tăng mạnh chi phí giải.
 
 **🔗 See also:** [Karush-Kuhn-Tucker Matrix Formulation](./161_equality_constrained_quadratic_programs.md#node-feah6f9)
 
@@ -643,6 +643,18 @@
 >
 >
 > Nhưng nhìn chung khi G xác định dương và việc tính A G⁻¹ Aᵀ không quá tốn thì prefer Schur Complement, còn lại thì prefer nullspace method.
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú tóm tắt rất chuẩn xác các ý cốt lõi từ sách về việc so sánh ưu nhược điểm giữa phương pháp null-space và Schur-complement.
+>
+> **✓ Strengths**
+> - Nắm rất đúng điều kiện phương pháp null-space hiệu quả khi số bậc tự do n - m nhỏ.
+> - Tóm tắt chuẩn xác tiêu chí ưu tiên Schur-complement khi G xác định dương và A G⁻¹ Aᵀ tính toán khả thi/rẻ.
+>
+> **💡 Deeper notes**
+> - Một nhược điểm quan trọng khác của phương pháp null-space được nhắc trong giáo trình là ma trận Z không duy nhất; nếu không chọn Z có các cột trực chuẩn (orthonormal) thì bài toán rút gọn Z^T G Z có thể rơi vào tình trạng xấu điều kiện (ill-conditioned).
 
 <br>
 
