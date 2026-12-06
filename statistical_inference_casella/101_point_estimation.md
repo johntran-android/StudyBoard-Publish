@@ -1,6 +1,6 @@
 # 10.1 Point Estimation
 
-📊 **Progress:** `42` Notes | `50` Screenshots | `35` AI Reviews
+📊 **Progress:** `42` Notes | `50` Screenshots | `36` AI Reviews
 
 ---
 <a id="node-2ixm3r0"></a>
@@ -344,7 +344,11 @@
 >
 >
 >
-> ∫{x: g(x) ≥ r} g(x)f(x)dx ≥ ∫{x: g(x) ≥ r} rf(x)dx = r ∫\_{x: g(x) ≥ r} f(x)dx
+> ∫{x: g(x) ≥ r} g(x)f(x)dx ≥ ∫{x: g(x) ≥ r} rf(x)dx
+>
+>
+>
+> = r ∫\_{x: g(x) ≥ r} f(x)dx
 >
 >
 >
@@ -400,11 +404,13 @@
 >
 >
 >
-> Var(Wn) + \[Bias(Wn)\]²
+> = Var(Wn) + \[Bias(Wn)\]²
 >
 >
 >
 > Và như vậy dĩ nhiên chỉ cần chứng minh Var(Wn) → 0 và Bias(Wn) → 0 khi n → inf, thì E\_θ\[(Wn - θ)²\] sẽ → 0 → P\_θ(|Wn - θ| ≥ ε) → 0, và ta có consistent sequence of estimator Wn của θ
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=poSnFMbZrPE)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
@@ -619,7 +625,7 @@
 >
 >
 >
-> Do đó theo định nghĩa trên, σ² là limiting variance của X̄\_n (trong trường hợp này, chuỗi {kn} chính là {1,2,....n}.
+> Do đó theo định nghĩa trên, σ² là limiting variance của X̄\_n (trong trường hợp này, chuỗi {kn} chính là dãy k1=1, k2=2,....kn=n
 >
 >
 >
@@ -659,7 +665,7 @@
 >
 >
 >
-> Áp dụng hai cái hàm số xấp xỉ nhau này lên random variable T, ta sẽ có hai random variable xấp xỉ:\
+> **Áp dụng hai cái hàm số xấp xỉ nhau này lên random variable T, ta sẽ có hai random variable xấp xỉ**:\
 > \
 > g(T) ≈ g(μ) + g'(μ)(T-μ)
 >
@@ -673,7 +679,7 @@
 >
 >
 >
-> = g(μ) + g'(μ) E\_μ\[T-μ\]
+> = g(μ) + g'(μ) E\_μ(T-μ)
 >
 >
 >
@@ -717,19 +723,23 @@
 >
 >
 >
-> Áp dụng với T = X̄\_n là có mean E(X̄\_n) = μ và variance Var(X̄\_n) và g(X̄\_n) = 1/X̄\_n:
+> Viết lại: Var\_μ\[g(T)\] ≈ (g'(μ))² Var\_μ\[T\]. nói bằng lời:
 >
 >
 >
-> ⇨ g'(t) = -1/t²
+> "phương sai của g(T) có thể xấp xỉ bởi bình phương hàm số g'(t) tính tại μ, nhân với phương sai của T"
 >
 >
 >
-> E\[1/X̄\_n\] = 1/E\[X̄\_n\] ≈ 1/μ 
+> Áp dụng với T = X̄\_n, g(t) = 1/t ⇨ g'(t) = -1/t² ⇒ g'(μ) = -1/μ²
 >
 >
 >
-> Var\[1/X̄\_n\] = (-1/μ²)²Var\_μ\[X̄\] ≈ (1/μ⁴) Var\_μ\[X̄\]
+> Var\[1/X̄\_n\] = (-1/μ²)² Var\_μ\[X̄\] ≈ (1/μ⁴) Var\_μ\[X̄\]
+>
+>
+>
+> = (1/μ⁴) (σ²/n) (VarX̄ như đã biết = σ²/n, xem link tới theorem 5.2.6)
 >
 >
 >
@@ -745,38 +755,28 @@
 >
 >
 >
-> đó là, cho chuỗi estimator (dựa trên sample size n) Tn: sao cho kn (Tn - τ(θ)) hội tụ phân phối về n(0, σ²), khi đó σ² gọi là asymptotic variance của Tn. Có nghĩa là, thì **thay vì dùng Var(Tn) tại limit, ta dùng variance của cái phân phối normal là limit distribution của** kn (Tn - τ(θ)) **làm asymptotic variance**. Như vậy, với Tn = 1/X̄, thay vì dùng Var(1/X̄) tại limit (=inf), ta đi tìm limit distribution của  1/X̄ và lấy phương sai của nó (chú ý, cái này ko phải là (1/μ⁴) Var\_μ\[X̄\] nhé, vì (1/μ⁴) Var\_μ\[X̄\] chỉ là xấp xỉ của phương sai chính xác Var\_μ\[X̄\], khác với khái niệm phương sai tiệm cận - là phương sai của limiting distribution)
+> đó là, cho chuỗi estimator (dựa trên sample size n) Tn: sao cho kn (Tn - τ(θ)) hội tụ phân phối về n(0, σ²), khi đó σ² gọi là asymptotic variance của Tn. Có nghĩa là, thì **thay vì dùng Var(Tn) tại limit, ta dùng variance của cái phân phối normal là limit distribution của** kn (Tn - τ(θ)) **làm asymptotic variance**. Như vậy, với Tn = 1/X̄, thay vì dùng Var(1/X̄) tại limit (=inf), ta đi tìm limit distribution của kn(1/X̄ - 1/θ) và lấy phương sai của nó (chú ý, cái này ko phải là (1/μ⁴) Var\_μ\[X̄\] nhé, vì (1/μ⁴) Var\_μ\[X̄\] chỉ là xấp xỉ của phương sai chính xác Var\_μ\[X̄\], khác với khái niệm phương sai tiệm cận - là phương sai của limiting distribution)
 >
 >
 >
-> Và một điểm thú vị nữa, đó là asymptotic variance thì luôn nhỏ hơn limiting variance.
+> Và một điểm thú vị nữa, đó là asymptotic variance thì luôn ≤ hơn limiting variance.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
 >
-> Ghi chú rất xuất sắc, nắm bắt bản chất khác biệt giữa limiting variance (giới hạn phương sai hữu hạn) và asymptotic variance (phương sai của phân phối tiệm cận), đồng thời tự chứng minh trực giác rất tốt.
->
-> **🟡 Minor issues**
->
-> **1.** *"trong trường hợp này, chuỗi {kn} chính là {1,2,....n}"*
->
-> Ký hiệu chưa chuẩn xác về mặt toán học. {k_n} là một dãy số vô hạn (sequence) với số hạng tổng quát k_n = n (tức là dãy 1, 2, 3, ...), chứ không phải là một tập hợp hữu hạn các số từ 1 đến n.
->
-> **2.** *"asymptotic variance thì luôn nhỏ hơn limiting variance"*
->
-> Dù sách Casella & Berger dùng chữ 'smaller than', thực tế theo kết quả gốc của Lehmann & Casella (1998), bất đẳng thức là 'nhỏ hơn hoặc bằng' (≤). Điển hình là với trung bình mẫu X̄_n ở trên, hai giá trị này bằng nhau (đều bằng σ²).
->
+> Ghi chú rất xuất sắc, nắm bắt trọn vẹn bản chất sự khác biệt giữa limiting variance và asymptotic variance, đồng thời tự chứng minh lại trực giác phân kỳ của phương sai và công thức Delta method một cách rõ ràng.
 >
 > **✓ Strengths**
-> - Tự suy luận và giải thích trực giác rất chính xác lý do vì sao tích phân LOTUS của 1/X̄_n bị phân kỳ về vô cùng quanh lân cận điểm 0.
-> - Trình bày mạch lạc phương pháp Delta (khai triển Taylor bậc 1) để tìm kỳ vọng và phương sai xấp xỉ.
-> - Hiểu đúng và phân biệt rõ bản chất: Asymptotic variance là phương sai của phân phối chuẩn tiệm cận (sau khi đã chuẩn hóa bởi k_n), không bị phụ thuộc vào sự phân kỳ của phương sai mẫu hữu hạn.
+> - Phân biệt chính xác giữa limiting variance (giới hạn của phương sai mẫu hữu hạn) và asymptotic variance (phương sai của phân phối tiệm cận/chuẩn hóa).
+> - Tự giải thích rất trực quan và toán học lý do vì sao Var(1/X̄_n) = ∞ bằng cách phân tích tích phân LOTUS tại lân cận điểm 0.
+> - Tự tái lập dẫn xuất phương pháp Delta bậc 1 để tìm xấp xỉ mean và variance của g(T) rất mạch lạc và đúng đắn.
+> - Nhận diện chuẩn xác hằng số chuẩn hóa k_n = n cho trường hợp sample mean khi tính limiting variance (tránh được lỗi in ấn trong một số bản sách ghi √n).
 >
 > **💡 Deeper notes**
-> - Hệ số chuẩn hóa k_n ở Định nghĩa 10.1.7 (tính limiting variance) và Định nghĩa 10.1.9 (hội tụ phân phối) có bậc khác nhau: ở 10.1.7 ta nhân trực tiếp vào Var(T_n) nên k_n thường có bậc n, còn ở 10.1.9 ta nhân vào (T_n - τ(θ)) trước khi xét phân phối nên hệ số thường là √n.
-> - Bất đẳng thức giữa Asymptotic Variance và Limiting Variance thực chất là hệ quả của Bổ đề Fatou: liminf Var(k_n(T_n - τ)) ≥ Var của biến ngẫu nhiên tiệm cận.
+> - Lưu ý ký hiệu k_n trong sách giáo khoa được dùng ở 2 định nghĩa với quy ước khác nhau: Ở Định nghĩa 10.1.7 (Limiting variance), k_n thường là bậc n vì nhân trực tiếp với Var(T_n) ~ O(1/n). Ở Định nghĩa 10.1.9 (Asymptotic variance), k_n thường là bậc √n vì nhân trực tiếp với biến ngẫu nhiên [T_n - τ(θ)], do đó khi tính phương sai của biến chuẩn hóa này thì hệ số phương sai thực chất được nhân bởi k_n^2 = n.
+> - Phát biểu 'asymptotic variance luôn nhỏ hơn hoặc bằng limiting variance' xuất phát từ Bất đẳng thức Fatou áp dụng cho dãy kỳ vọng bình phương của biến tiệm cận.
 
-**🔗 See also:** [Phương sai Tỷ lệ Odd](./55_convergence_concepts.md#node-44z7xj9) · [Definition 10.1.11 Asymptotic Efficiency](#node-bgijdqy) · [Asymptotic Normality of the Median](./102_robustness.md#node-zvthtrd)
+**🔗 See also:** [Phương sai Tỷ lệ Odd](./55_convergence_concepts.md#node-44z7xj9) · [Definition 10.1.11 Asymptotic Efficiency](#node-bgijdqy) · [Asymptotic Normality of the Median](./102_robustness.md#node-zvthtrd) · [Tính chất trung bình phương sai mẫu](./52_of_random_variables_from_a_random_sample.md#node-411jdqg)
 
 <br>
 
@@ -921,6 +921,30 @@
 >
 > Cho pn → 1, tức là cho xác suất chọn được n(0,1) là rất rất lớn, đồng nghĩa rất rất hiếm xảy ra việc chọn được n(0, σn²). Nhưng đồng thời cho σn → ∞ tức là cho nó rất rất lớn. Thì cái limiting variance ngu ngốc ở chỗ, nó vẫn cho rằng có xác suất dương nào đó (dù vô cùng nhỏ) xảy ra việc chọn cái normal có variance khổng lồ, nên nó cho rằng variance tổng (ý là limiting variance) là khổng lồ. Trong khi đó, thực tế thì, thật ra với xác suất cực lớn của việc chọn được n(0,1) thì variance = 1 sẽ hợp lí hơn, cũng là nói asymptotic variance sẽ thực tế hơn.
 
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, hiểu cặn kẽ bản chất của mô hình mixture, tự diễn giải chi tiết từng bước tính CDF và phân biệt rành mạch giữa limiting variance và asymptotic variance. Chỉ có một hạt sạn nhỏ về ký hiệu gõ nhầm (Wn=1 thay vì Wn=0) và cách diễn giải giới hạn của số hạng thứ hai.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"và nếu Wn = 0, là sự kiện có xác suất xảy ra là 1-pn, thì Yn|Wn=1 sẽ là rv ~ normal(0, σn²)"*
+>
+> Lỗi gõ nhầm điều kiện: viết 'Yn|Wn=1' thay vì 'Yn|Wn=0'.
+>
+> **2.** *"P(Yn < a) = pn P(Z < a) + (1-pn) P(Z < a/σn) sẽ → 1 × P(Z < a) + 0 × P(Z < 0) = P(Z < a)"*
+>
+> Khi σn → ∞, a/σn → 0 nên P(Z < a/σn) → P(Z < 0) = 1/2. Khi nhân với (1 - pn) → 0 thì cả số hạng này triệt tiêu về 0. Viết trực tiếp '0 × P(Z < 0)' dễ làm người đọc hiểu nhầm là P(Z < a/σn) → P(Z < 0), điều này đúng, nhưng cần lưu ý P(Z < 0) = 0.5 là một số hữu hạn bị triệt tiêu bởi hệ số 0.
+>
+>
+> **✓ Strengths**
+> - Liên kết xuất sắc giữa khái niệm hierarchical model trong sách với Gaussian mixture model trong PRML.
+> - Tự triển khai đầy đủ và chính xác derivation từ phân phối hỗn hợp (mixture) ra biểu thức CDF qua tích phân.
+> - Nắm rất vững và phân biệt chuẩn xác giữa limiting variance (giới hạn của phương sai) và asymptotic variance (phương sai của phân phối giới hạn).
+>
+> **💡 Deeper notes**
+> - Dù nhận xét thực tế về mặt ứng dụng rất tốt, cần lưu ý về mặt toán học limiting variance không hẳn là 'ngu ngốc' mà nó phản ánh đúng tính chất nhạy cảm của moment bậc hai trước các đuôi phân phối rất nặng (outliers/heavy tails) phát sinh khi σn tăng quá nhanh so với tốc độ pn tiến về 1.
+
 **🔗 See also:** [Định lý phương sai toàn phần](./44_hierarchical_model_mixture_distribution.md#node-ivmktz5)
 
 <br>
@@ -1052,9 +1076,29 @@
 > Đó là, nếu estimator Wn của τ(θ) thỏa Avar(Wn) = \[τ'(θ)\]² / I1(θ) thì Wn sẽ được gọi là estimator hiệu quả tiệm cận. **KHI ĐÓ, AVAR CỦA NÓ ĐẠT ĐÚNG BẰNG CRLB CỦA MỘT ESTIMATOR Un NÀO ĐÓ CÓ TÍNH CHẤT ASYMPTOTICALLY UNBIASED**.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
 >
-> Bài giải thích rất sâu sắc và chi tiết, làm rõ định nghĩa về ước lượng hiệu quả tiệm cận (asymptotically efficient) bằng cách liên hệ chặt chẽ với Cramér-Rao Lower Bound, bao gồm cả bối cảnh và công thức. Độ chính xác và chiều sâu của kiến thức được trình bày rất ấn tượng.
+> Ghi chú thể hiện tư duy phản biện xuất sắc và hiểu rất sâu bản chất của khái niệm Asymptotically Efficient cũng như mối liên hệ với CRLB.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"Avar(Wn) = σ² thì tương đương kn(Wn - τ(θ)) → n(0, σ²), để rồi khi n lớn Var(kn(Wn - τ(θ)) ≈ σ²"*
+>
+> Về mặt toán học khắt khe, phương sai tiệm cận (asymptotic variance) là phương sai của 'phân phối giới hạn' (limiting distribution), không nhất thiết bằng giới hạn của dãy phương sai hữu hạn mẫu (limit of finite-sample variance), vì có trường hợp phân phối hội tụ nhưng moment hữu hạn mẫu không hội tụ hoặc không tồn tại (thiếu tính khả tích đều - uniform integrability). Tuy nhiên, về mặt trực giác ứng dụng thì xấp xỉ này được chấp nhận rộng rãi.
+>
+> **2.** *"vì có khi E[Wn] khác τ(θ) và khi n lớn E[Wn] cũng không hội tụ về τ[θ]"*
+>
+> Điều kiện hội tụ phân phối căn bậc hai n nhân (Wn - tau(theta)) về phân phối chuẩn chuẩn tắc đã đảm bảo tính vững (consistency) Wn hội tụ theo xác suất về tau(theta). Dù về lý thuyết kỳ vọng mẫu có thể không hội tụ nếu đuôi phân phối quá nặng, về mặt phân phối thì Wn đã được định tâm tiệm cận tại tau(theta).
+>
+>
+> **✓ Strengths**
+> - Liên kết chính xác và mạch lạc giữa CRLB ở Chương 7 (mẫu hữu hạn) với hiệu quả tiệm cận ở Chương 10.
+> - Phát hiện rất sắc bén và chính xác về việc sách giáo trình Casella & Berger mặc định ngầm CRLB được so sánh là CRLB dành cho ước lượng không chệch (unbiased) của hàm tham số tau(theta).
+> - Phân biệt rành mạch giữa việc một estimator hội tụ phân phối với việc chính bản thân phương sai hữu hạn của nó giảm theo tốc độ 1/n.
+>
+> **💡 Deeper notes**
+> - Khi nói một ước lượng đạt CRLB tiệm cận, trong lý thuyết thống kê cổ điển, người ta thường ngầm quy ước so sánh với CRLB của các ước lượng không chệch (hoặc regular estimators) cho tham số tau(theta), tức là lấy cận dưới là [tau'(theta)]^2 / In(theta).
+> - Hiện tượng Superefficiency (như ước lượng Hodges) cho thấy tại một số điểm tham số đặc biệt, phương sai tiệm cận có thể còn nhỏ hơn cả CRLB này, dẫn đến các lý thuyết sâu hơn về Local Asymptotic Minimax của Hájek–Le Cam.
 
 **🔗 See also:** [Bất đẳng thức Cramer-Rao](./73_methods_of_evaluating_estimators.md#node-1qs416c) · [10.1.3 Calculations and Comparisons](#node-iwgmm5t) · [Phương sai tiệm cận và giới hạn](#node-62aug4x) · [Asymptotic Normality of MLE](./103_hypothesis_testing.md#node-l86tt7u) · [The Wald Test Statistic](./103_hypothesis_testing.md#node-2zkyopq) · [Approximate Maximum Likelihood Intervals](./104_interval_estimation.md#node-tsuffya)
 
