@@ -1,6 +1,6 @@
 {
   "title": "Statistical Inference - Casella",
-  "publishedAt": 1796407231942,
+  "publishedAt": 1796578473825,
   "sections": [
     {
       "title": "📋 Overview",
@@ -336,6 +336,14 @@
   "totalNotes": 956,
   "totalImages": 1283,
   "videos": [
+    {
+      "id": "poSnFMbZrPE",
+      "title": "Làm sao chứng minh ước lượng vững qua phương sai và bias?",
+      "uploadedAt": 1796577349935,
+      "at": [
+        "10.1 POINT ESTIMATION"
+      ]
+    },
     {
       "id": "0VsNJwvCuyc",
       "title": "Vì sao trung bình mẫu là ước lượng nhất quán của theta?",
