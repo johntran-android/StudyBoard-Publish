@@ -12,12 +12,16 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Quy tắc đếm và ứng dụng](#node-0i2gesa) |
-| 2 | [Xổ số: Tổ hợp và Hoán vị](#node-z5kn46i) |
-| 3 | [Hoán vị không hoàn lại, có thứ tự](#node-c8kvxlc) |
-| 4 | [Tổ hợp chập k của n](#node-ogb2173) |
-| 5 | [Hoán vị lặp có thứ tự](#node-aja8015) |
-| 6 | [Tổ hợp lặp: Bóng và Hộp](#node-2vmccxy) |
+| | **Theorem 1.2.14 — Fundamental theorem of counting** · Định lý 1.2.14 — Định lý cơ bản của phép đếm |
+| 1 | [Theorem 1.2.14 — motivation and step rule statement](#node-0i2gesa)<br><sub>Định lý 1.2.14 — động lực và phát biểu quy tắc nhân</sub> |
+| | **Four sampling schemes** · Bốn phương án chọn mẫu |
+| 2 | [Sampling schemes — order and replacement criteria](#node-z5kn46i)<br><sub>Phương án chọn mẫu — tiêu chí thứ tự và hoàn lại</sub> |
+| | **Sampling without replacement** · Chọn mẫu không hoàn lại |
+| 3 | [Without replacement — ordered: permutations](#node-c8kvxlc)<br><sub>Không hoàn lại — có thứ tự: chỉnh hợp</sub> |
+| 4 | [Without replacement — unordered: combinations](#node-ogb2173)<br><sub>Không hoàn lại — không thứ tự: tổ hợp</sub> |
+| | **Sampling with replacement** · Chọn mẫu có hoàn lại |
+| 5 | [With replacement — ordered: power formula](#node-aja8015)<br><sub>Có hoàn lại — có thứ tự: công thức lũy thừa</sub> |
+| 6 | [With replacement — unordered: representation by frequencies](#node-2vmccxy)<br><sub>Có hoàn lại — không thứ tự: biểu diễn theo tần số</sub> |
 
 ---
 
@@ -27,7 +31,8 @@
 
 <a id="node-0i2gesa"></a>
 
-## Quy tắc đếm và ứng dụng
+## Theorem 1.2.14 — motivation and step rule statement
+<sub>Định lý 1.2.14 — động lực và phát biểu quy tắc nhân</sub>
 
 <p align="center"><kbd><img src="assets/a9rclrdld1l.png" width="80%"></kbd></p>
 
@@ -54,7 +59,8 @@
 
 <a id="node-z5kn46i"></a>
 
-### Xổ số: Tổ hợp và Hoán vị
+### Sampling schemes — order and replacement criteria
+<sub>Phương án chọn mẫu — tiêu chí thứ tự và hoàn lại</sub>
 
 <p align="center"><kbd><img src="assets/4vi713c1v6f.png" width="80%"></kbd></p>
 
@@ -91,7 +97,8 @@
 
 <a id="node-c8kvxlc"></a>
 
-#### Hoán vị không hoàn lại, có thứ tự
+#### Without replacement — ordered: permutations
+<sub>Không hoàn lại — có thứ tự: chỉnh hợp</sub>
 
 <p align="center"><kbd><img src="assets/7zpvdpnmaur.png" width="80%"></kbd></p>
 
@@ -143,7 +150,8 @@
 
 <a id="node-ogb2173"></a>
 
-##### Tổ hợp chập k của n
+##### Without replacement — unordered: combinations
+<sub>Không hoàn lại — không thứ tự: tổ hợp</sub>
 
 <p align="center"><kbd><img src="assets/vociiaol3x8.png" width="80%"></kbd></p>
 
@@ -175,7 +183,8 @@
 
 <a id="node-aja8015"></a>
 
-###### Hoán vị lặp có thứ tự
+###### With replacement — ordered: power formula
+<sub>Có hoàn lại — có thứ tự: công thức lũy thừa</sub>
 
 <p align="center"><kbd><img src="assets/gxf79wy45s.png" width="80%"></kbd></p>
 
@@ -197,7 +206,8 @@
 
 <a id="node-2vmccxy"></a>
 
-###### Tổ hợp lặp: Bóng và Hộp
+###### With replacement — unordered: representation by frequencies
+<sub>Có hoàn lại — không thứ tự: biểu diễn theo tần số</sub>
 
 <p align="center"><kbd><img src="assets/vhqehhlw3q.png" width="80%"></kbd></p>
 
