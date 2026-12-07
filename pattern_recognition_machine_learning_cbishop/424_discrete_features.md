@@ -163,7 +163,7 @@
 > - Khi nhóm các số hạng của ak(x) theo x_i, ta được ak(x) = Σ_i x_i ln(μ_ki / (1 - μ_ki)) + Σ_i ln(1 - μ_ki) + ln p(𝒞k). Hệ số của x_i chính là log-odds ln(μ_ki / (1 - μ_ki)), thể hiện đóng góp tuyến tính của từng feature vào logit.
 > - Với trường hợp biến rời rạc có M trạng thái (M > 2), ta dùng biểu diễn 1-of-M (one-hot encoding) kết hợp phân phối Categorical (Multinoulli), hàm phân biệt ak(x) vẫn giữ nguyên tính chất tuyến tính.
 
-**🔗 See also:** [Logistic Sigmoid and Logit Function](./42_probabilistic_generative_model.md#node-0mccuff)
+**🔗 See also:** [Sigmoid and softmax — definitions and properties](./42_probabilistic_generative_model.md#node-0mccuff)
 
 <br>
 
