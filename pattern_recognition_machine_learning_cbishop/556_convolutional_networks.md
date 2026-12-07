@@ -3,6 +3,19 @@
 📊 **Progress:** `3` Notes | `12` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**3 note · 1 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Section 5.5.6 Convolutional Networks](#node-fzowkbg) · ▶ [Video 1: Convolutional Networks tạo tính bất biến dịch chuyển như thế nào?](https://www.youtube.com/watch?v=YhqXLoQBBv4)
+2. [Figure 5.17 Convolutional Neural Network](#node-gzg90fa)
+3. [Subsampling Layer in CNNs](#node-izejo5f)
+
+---
+
 <a id="node-1xli4qz"></a>
 
 <br>
@@ -10,6 +23,8 @@
 <a id="node-fzowkbg"></a>
 
 ## Section 5.5.6 Convolutional Networks
+
+> ▶ **Video 1/1** bắt đầu ở note này (note 1/3) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/5acmmk723mi.png" width="80%"></kbd></p>
 
