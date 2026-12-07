@@ -3,6 +3,21 @@
 📊 **Progress:** `6` Notes | `10` Screenshots | `5` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**5 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Variance of the Predictive Distribution](#node-w88dcdy)
+2. [Figure 3.8 Predictive Distribution](#node-caeueak)
+3. [Covariance of Predictive Distributions](#node-yslp52z)
+4. [Localized Basis Functions and Gaussian Processes](#node-mj6gazr)
+5. [Suy luận w và beta](#node-z7uy925)
+
+---
+
 <a id="node-wdjepxb"></a>
 
 <p align="center"><kbd><img src="assets/4nf43jhp825.png" width="80%"></kbd></p>
