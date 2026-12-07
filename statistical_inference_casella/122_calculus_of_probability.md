@@ -12,12 +12,17 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Hệ quả từ tiên đề xác suất](#node-ux6vxx8) |
-| 2 | [Các tính chất xác suất](#node-9qioy43) |
-| 3 | [Cận dưới xác suất giao Bonferroni](#node-jgljylb) |
-| 4 | [Hai Định Lý Xác Suất Quan Trọng](#node-bxt3vic) |
-| 5 | [Bất đẳng thức Boole](#node-ouabc44) |
-| 6 | [Điểm tương đồng Bool-Bonferroni](#node-4jj12y1) |
+| | **Theorem 1.2.8 — Elementary properties of probability** · Định lý 1.2.8 — Các tính chất cơ bản của xác suất |
+| 1 | [Theorem 1.2.8 — statement and proof](#node-ux6vxx8)<br><sub>Định lý 1.2.8 — phát biểu và chứng minh</sub> |
+| | **Theorem 1.2.9 — Further properties of probability** · Định lý 1.2.9 — Các tính chất mở rộng của xác suất |
+| 2 | [Theorem 1.2.9 — statement and proof](#node-9qioy43)<br><sub>Định lý 1.2.9 — phát biểu và chứng minh</sub> |
+| | **Theorem 1.2.10 — Bonferroni's inequality** · Định lý 1.2.10 — Bất đẳng thức Bonferroni |
+| 3 | [Theorem 1.2.10 — meaning and example](#node-jgljylb)<br><sub>Định lý 1.2.10 — Ý nghĩa và ví dụ</sub> |
+| | **Theorem 1.2.11 — Law of total probability** · Định lý 1.2.11 — Công thức xác suất toàn phần |
+| 4 | [Theorem 1.2.11 — statement and proof](#node-bxt3vic)<br><sub>Định lý 1.2.11 — phát biểu và chứng minh</sub> |
+| | **Theorem 1.2.12 — Boole's inequality** · Định lý 1.2.12 — Bất đẳng thức Boole |
+| 5 | [Theorem 1.2.12 — statement](#node-ouabc44)<br><sub>Định lý 1.2.12 — phát biểu</sub> |
+| 6 | [Theorem 1.2.12 — connection to Bonferroni's inequality](#node-4jj12y1)<br><sub>Định lý 1.2.12 — mối liên hệ với bất đẳng thức Bonferroni</sub> |
 
 ---
 
@@ -27,7 +32,8 @@
 
 <a id="node-ux6vxx8"></a>
 
-## Hệ quả từ tiên đề xác suất
+## Theorem 1.2.8 — statement and proof
+<sub>Định lý 1.2.8 — phát biểu và chứng minh</sub>
 
 <p align="center"><kbd><img src="assets/lidjxnpp8e8.png" width="80%"></kbd></p>
 
@@ -76,7 +82,8 @@
 
 <a id="node-9qioy43"></a>
 
-### Các tính chất xác suất
+### Theorem 1.2.9 — statement and proof
+<sub>Định lý 1.2.9 — phát biểu và chứng minh</sub>
 
 <p align="center"><kbd><img src="assets/7ewg2jdmk24.png" width="80%"></kbd></p>
 
@@ -178,7 +185,8 @@
 
 <a id="node-jgljylb"></a>
 
-#### Cận dưới xác suất giao Bonferroni
+#### Theorem 1.2.10 — meaning and example
+<sub>Định lý 1.2.10 — Ý nghĩa và ví dụ</sub>
 
 <p align="center"><kbd><img src="assets/e68rty8zwrn.png" width="80%"></kbd></p>
 
@@ -192,7 +200,8 @@
 
 <a id="node-bxt3vic"></a>
 
-##### Hai Định Lý Xác Suất Quan Trọng
+##### Theorem 1.2.11 — statement and proof
+<sub>Định lý 1.2.11 — phát biểu và chứng minh</sub>
 
 <p align="center"><kbd><img src="assets/pxmqfbaj0ek.png" width="80%"></kbd></p>
 
@@ -308,7 +317,8 @@
 
 <a id="node-ouabc44"></a>
 
-###### Bất đẳng thức Boole
+###### Theorem 1.2.12 — statement
+<sub>Định lý 1.2.12 — phát biểu</sub>
 
 <p align="center"><kbd><img src="assets/vzbpemqtduc.png" width="80%"></kbd></p>
 
@@ -316,7 +326,8 @@
 
 <a id="node-4jj12y1"></a>
 
-###### Điểm tương đồng Bool-Bonferroni
+###### Theorem 1.2.12 — connection to Bonferroni's inequality
+<sub>Định lý 1.2.12 — mối liên hệ với bất đẳng thức Bonferroni</sub>
 
 <p align="center"><kbd><img src="assets/rwad1nyg3yf.png" width="80%"></kbd></p>
 
