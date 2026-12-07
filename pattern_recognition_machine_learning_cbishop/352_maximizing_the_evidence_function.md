@@ -12,9 +12,11 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Section 3.5.2 Maximizing the Evidence Function](#node-nc5qxnz) |
-| 2 | [Iterative Estimation of Alpha](#node-vstyyq2) |
-| 3 | [Marginal Likelihood Maximization for Beta](#node-l71837c) |
+| | **Maximization with respect to α** · Tối đa hóa theo α |
+| 1 | [Maximizing for α — eigenvalue decomposition setup](#node-nc5qxnz)<br><sub>Tối đa hóa theo α — thiết lập khai triển trị riêng</sub> |
+| 2 | [Maximizing for α — iterative update formula](#node-vstyyq2)<br><sub>Tối đa hóa theo α — công thức cập nhật lặp</sub> |
+| | **Maximization with respect to β** · Tối đa hóa theo β |
+| 3 | [Maximizing for β — derivative of marginal log-likelihood](#node-l71837c)<br><sub>Tối đa hóa theo β — đạo hàm log-likelihood biên</sub> |
 
 ---
 
@@ -24,7 +26,8 @@
 
 <a id="node-nc5qxnz"></a>
 
-## Section 3.5.2 Maximizing the Evidence Function
+## Maximizing for α — eigenvalue decomposition setup
+<sub>Tối đa hóa theo α — thiết lập khai triển trị riêng</sub>
 
 <p align="center"><kbd><img src="assets/5dbozml4vmg.png" width="80%"></kbd></p>
 
@@ -192,13 +195,14 @@
 > - Về mặt kỹ thuật, 𝐦_N = β 𝐀⁻¹ Φᵀ 𝐭 cũng phụ thuộc vào α. Sở dĩ ta có thể coi như 𝐦_N là hằng số khi đạo hàm E(𝐦_N) theo α là nhờ điều kiện dừng ∇_w E(w)|_{w=𝐦_N} = 0 (theo định lý bao hình / chain rule: dE/dα = ∂E/∂α + (∇_w E)ᵀ (d𝐦_N/dα) = ∂E/∂α + 0).
 > - Công thức (3.92) α = γ / (𝐦_Nᵀ 𝐦_N) không phải là nghiệm dạng đóng (closed-form solution) vì cả γ lẫn 𝐦_N đều phụ thuộc vào α; đây là dạng phương trình điểm bất động dùng cho thuật toán lặp (fixed-point iteration).
 
-**🔗 See also:** [Hessian of Regularized Error Function](./351_evaluation_of_the_evidence_function.md#node-vpu7vqs) · [Lecture 21: Eigenvalues And Eigenvectors *(Mit 18.06)*](../mit1806_gstrang/lecture_21_eigenvalues_and_eigenvectors.md#node-aiwkaf3) · [Log Marginal Likelihood Derivation](./351_evaluation_of_the_evidence_function.md#node-ddcs0pi) · [Marginal Likelihood Maximization for Beta](#node-l71837c) · [Evidence Re-estimation Limit](./353_effective_number_of_parameters.md#node-00gilsq) · [Ex 3.21 Log Determinant Derivative Identity](./37_exercises.md#node-3ldsqi5)
+**🔗 See also:** [Log marginal likelihood — step 1/2: completing square of error function](./351_evaluation_of_the_evidence_function.md#node-vpu7vqs) · [Lecture 21: Eigenvalues And Eigenvectors *(Mit 18.06)*](../mit1806_gstrang/lecture_21_eigenvalues_and_eigenvectors.md#node-aiwkaf3) · [Log marginal likelihood — step 2/2: gaussian integration](./351_evaluation_of_the_evidence_function.md#node-ddcs0pi) · [Maximizing for β — derivative of marginal log-likelihood](#node-l71837c) · [Iterative re-estimation — convergence and Figure 3.16](./353_effective_number_of_parameters.md#node-00gilsq) · [Exercise 3.21 — proof using eigenvalues and eigenvectors](./37_exercises.md#node-3ldsqi5)
 
 <br>
 
 <a id="node-vstyyq2"></a>
 
-### Iterative Estimation of Alpha
+### Maximizing for α — iterative update formula
+<sub>Tối đa hóa theo α — công thức cập nhật lặp</sub>
 
 <p align="center"><kbd><img src="assets/xqrk194gewl.png" width="80%"></kbd></p>
 
@@ -260,13 +264,14 @@
 > - Bishop dùng từ 'mode m_N' thay vì 'mean' vì nghiệm tổng quát của xấp xỉ evidence áp dụng cho posterior mode; trong mô hình tuyến tính Gaussian thì mode trùng với mean, nhưng với các mô hình phi tuyến hoặc phân loại sau này thì mode và mean có thể phân kỳ.
 > - Cơ chế lặp cập nhật alpha và beta thực chất có thể được nhìn nhận dưới góc độ của thuật toán EM (Expectation-Maximization), trong đó w là biến ẩn (latent variable).
 
-**🔗 See also:** [Gaussian Prior and Posterior Parameters](./331_bayesian_linear_regression.md#node-nt82rck) · [3.2.0 The Bias-Variance Decomposition](./320_the_bias_variance_decomposition.md#node-0nolzxg) · [Ước lượng Bayes và MAP](./125_curve_fitting_re_visited.md#node-8z48xwr)
+**🔗 See also:** [Posterior distribution — meaning: mode and point estimation](./331_bayesian_linear_regression.md#node-nt82rck) · [3.2.0 The Bias-Variance Decomposition](./320_the_bias_variance_decomposition.md#node-0nolzxg) · [Bayesian curve fitting — posterior distribution and MAP estimation](./125_curve_fitting_re_visited.md#node-8z48xwr)
 
 <br>
 
 <a id="node-l71837c"></a>
 
-#### Marginal Likelihood Maximization for Beta
+#### Maximizing for β — derivative of marginal log-likelihood
+<sub>Tối đa hóa theo β — đạo hàm log-likelihood biên</sub>
 
 <p align="center"><kbd><img src="assets/l2y2r0uaog.png" width="80%"></kbd></p>
 
@@ -411,7 +416,7 @@
 > **💡 Deeper notes**
 > - Lý do đạo hàm dE(m_N)/dβ chỉ giữ lại phần đạo hàm riêng theo β mà không cần tính qua dm_N/dβ là hệ quả của Envelope Theorem (định lý bao hình): vì m_N làm dừng hàm năng lượng E(w).
 
-**🔗 See also:** [Section 3.5.2 Maximizing the Evidence Function](#node-nc5qxnz) · [Evidence Re-estimation Limit](./353_effective_number_of_parameters.md#node-00gilsq)
+**🔗 See also:** [Maximizing for α — eigenvalue decomposition setup](#node-nc5qxnz) · [Iterative re-estimation — convergence and Figure 3.16](./353_effective_number_of_parameters.md#node-00gilsq)
 
 <br>
 
