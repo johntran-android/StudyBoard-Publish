@@ -3,6 +3,22 @@
 📊 **Progress:** `7` Notes | `8` Screenshots | `7` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**6 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Improper Prior Distributions](#node-hurbkay)
+2. [Probability Density Transformation](#node-h91qyno)
+3. [Noninformative Priors: Translation Invariance](#node-fbz0q2r)
+4. [Density and Translation Invariance](#node-thjiwuy)
+5. [Scale Invariance and Prior Distributions](#node-6t8ihcb)
+6. [Noninformative Prior for Precision](#node-bqzipap)
+
+---
+
 <a id="node-9c40xz5"></a>
 
 <p align="center"><kbd><img src="assets/6wmfqpo2gu.png" width="80%"></kbd></p>
