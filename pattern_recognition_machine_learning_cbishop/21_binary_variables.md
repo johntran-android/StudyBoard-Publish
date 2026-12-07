@@ -3,6 +3,32 @@
 📊 **Progress:** `16` Notes | `24` Screenshots | `15` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**16 note · 5 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Phân phối Bernoulli và tính chất](#node-vj69379) · ▶ [Video 1: Phân phối Bernoulli và tính chất](https://www.youtube.com/watch?v=92V18SjUb00)
+2. [Ước lượng Maximum Likelihood Bayes](#node-6ibllcz) · ▶ [Video 2: Ước lượng Maximum Likelihood Bayes](https://www.youtube.com/watch?v=LyNb3hLs4Rg)
+3. [Thống kê đủ và MLE](#node-75s4i1j)
+4. [Phân phối nhị thức và chứng minh](#node-g9e6klg) · ▶ [Video 3: Làm sao suy ra công thức PMF của phân phối nhị thức Binomial(n, p)?](https://www.youtube.com/watch?v=hY_5sPoMfWE)
+5. [Ưu tiên liên hợp Beta-Nhị thức](#node-ixw17hk) · ▶ [Video 4: Vì sao dùng phân phối Beta liên hợp để ước lượng tham số mu?](https://www.youtube.com/watch?v=3p7bkNSwRJc) · ▶ [Video 5: Tại sao phân phối hậu nghiệm của Bernoulli lại ra Beta?](https://www.youtube.com/watch?v=bbf8qVhzBL8)
+6. [Kỳ vọng phân phối Beta](#node-c0yn0on)
+7. [Các dạng phân phối Beta](#node-e2awcz9)
+8. [Hậu nghiệm Beta](#node-aa12fia)
+9. [Tham số Beta: Quan sát hiệu quả](#node-uifqmjg)
+10. [Học tuần tự Bayesian](#node-8tz9iz5)
+11. [Phân phối dự đoán Bayesian](#node-qdnf5ck)
+12. [Hội tụ Ước lượng Bayes và ML](#node-odl8u2x)
+13. [Giảm phương sai hậu nghiệm](#node-e6oik6z)
+14. [Luật Adam và Bayes](#node-uj4v7gz)
+15. [Định luật Adam](#node-s6dn0fp)
+16. [Mối quan hệ phương sai Bayes](#node-gcen5bo)
+
+---
+
 <a id="node-22kgh3n"></a>
 
 <br>
@@ -10,6 +36,8 @@
 <a id="node-vj69379"></a>
 
 ## Phân phối Bernoulli và tính chất
+
+> ▶ **Video 1/5** bắt đầu ở note này (note 1/16) · [Video 2 ↓](#node-6ibllcz) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/5phyg9jgp38.png" width="80%"></kbd></p>
 
@@ -249,6 +277,8 @@ Deeper notes:
 <a id="node-6ibllcz"></a>
 
 ### Ước lượng Maximum Likelihood Bayes
+
+> ▶ **Video 2/5** bắt đầu ở note này (note 2/16) · [↑ Video 1](#node-vj69379) · [Video 3 ↓](#node-g9e6klg) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/qyaa4fic15b.png" width="80%"></kbd></p>
 
@@ -810,6 +840,8 @@ Deeper notes:
 
 ##### Phân phối nhị thức và chứng minh
 
+> ▶ **Video 3/5** bắt đầu ở note này (note 4/16) · [↑ Video 2](#node-6ibllcz) · [Video 4 ↓](#node-ixw17hk) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/uxf95xtl7n.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/jfde5jfctnm.png" width="80%"></kbd></p>
@@ -1086,6 +1118,8 @@ Deeper notes:
 <a id="node-ixw17hk"></a>
 
 ###### Ưu tiên liên hợp Beta-Nhị thức
+
+> ▶ **Video 4–5/5** bắt đầu ở note này (note 5/16) · [↑ Video 3](#node-g9e6klg) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/d98ha5xoraw.png" width="80%"></kbd></p>
 
