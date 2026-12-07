@@ -14,59 +14,72 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Phương pháp ước lượng khoảng](#node-a31idqf) |  |
-| 2 | [Đảo ngược test statistic](#node-qofmyhz) | [▶ Video 1](https://www.youtube.com/watch?v=nC7WkJULeTs) · [▶ Video 2](https://www.youtube.com/watch?v=OcJDysX87L0)<br><sub>Cách đảo ngược acceptance region thành khoảng tin cậy cho μ?</sub> |
-| 3 | [Mối liên hệ Kiểm định - Khoảng tin cậy](#node-lyfpryv) |  |
-| 4 | [Khoảng tin cậy và Kiểm định](#node-zp0egnh) |  |
-| 5 | [Mối quan hệ C(x) và A(θ)](#node-cebe6p1) |  |
-| 6 | [Liên hệ Kiểm định - Tin cậy](#node-v7ov102) | [▶ Video 3](https://www.youtube.com/watch?v=DwlKo2-RcYc)<br><sub>Làm sao biến acceptance region A(θ0) thành confidence set C(X)?</sub> |
-| 7 | [Mối quan hệ Test Tập tin cậy](#node-4x9sjxz) |  |
-| 8 | [Đảo ngược test ra khoảng tin cậy](#node-56k0gw3) |  |
-| 9 | [H1 và Dạng Tập Tin Cậy](#node-y9cjzgq) |  |
-| 10 | [Khoảng tin cậy đảo ngược LRT](#node-jw4zng6) |  |
-| 11 | [Miền chấp nhận, khoảng tin cậy](#node-ejlee85) |  |
-| 12 | [Xây dựng khoảng tin cậy](#node-9p7bal4) |  |
-| 13 | [LRT và Tập tin cậy](#node-dscz8lz) |  |
-| 14 | [Đảo ngược kiểm định](#node-r96nyc1) |  |
-| 15 | [Giới hạn tin cậy trên](#node-lw30f8x) |  |
-| 16 | [Thiết lập khoảng tin cậy một phía](#node-uohg28e) |  |
-| 17 | [Chặn dưới p nhị thức](#node-xgaovbl) |  |
-| 18 | [Thống kê đủ và kiểm định UMP](#node-lbufvmo) |  |
-| 19 | [Ngưỡng k(p0) kiểm định mức alpha](#node-50n8cdi) |  |
-| 20 | [Khoảng Tin Cậy qua Đảo Kiểm Định](#node-svku8eg) |  |
-| 21 | [Khái niệm xác suất bao phủ](#node-dgml8lx) |  |
-| 22 | [Định nghĩa đại lượng then chốt](#node-hi75sor) |  |
-| 23 | [Đại lượng then chốt và họ phân phối](#node-4msae59) |  |
-| 24 | [Đại lượng chốt phân phối mũ](#node-47nzsh2) |  |
-| 25 | [Pivot từ công thức PDF](#node-ff32hql) |  |
-| 26 | [Xây dựng tập tin cậy](#node-33zn53r) |  |
-| 27 | [Khoảng tin cậy λ phân phối mũ](#node-hmy0ory) |  |
-| 28 | [Khoảng tin cậy từ đại lượng pivot](#node-g9mg0da) |  |
-| 29 | [Khoảng tin cậy cho phương sai](#node-ek0kk9r) |  |
-| 30 | [Pivot CDF và Confidence Set](#node-viuegt2) |  |
-| 31 | [Phương pháp Sterne](#node-imd32vw) |  |
-| 32 | [Biến đổi tích phân xác suất](#node-d806mzg) |  |
-| 33 | [Vùng chấp nhận và khoảng tin cậy](#node-s0xbsjo) |  |
-| 34 | [Khoảng tin cậy xoay CDF](#node-9rq2i5l) |  |
-| 35 | [Phương pháp Khoảng Tin Cậy Pivot](#node-mg4nskf) |  |
-| 36 | [Khoảng tin cậy mũ vị trí](#node-zex540f) |  |
-| 37 | [Khoảng tin cậy số](#node-4qv2i8o) |  |
-| 38 | [Lật CDF thống kê rời rạc](#node-96jhc8n) |  |
-| 39 | [Khoảng tin cậy Poisson](#node-z5eytsr) |  |
-| 40 | [Khoảng tin cậy Poisson Chi-square](#node-s6r23qr) |  |
-| 41 | [Ví dụ của giáo sư](#node-p5oozlt) |  |
-| 42 | [Diễn giải khoảng tin cậy](#node-n5w17cn) |  |
-| 43 | [Lý thuyết và Ước lượng Bayesian](#node-1agxnpl) |  |
-| 44 | [Khoảng tin cậy Poisson Gamma](#node-ahces3c) |  |
-| 45 | [Khác biệt Credible Confidence](#node-fo5vh2r) |  |
-| 46 | [Xác suất đáng tin cậy và độ phủ](#node-kdyn56v) |  |
-| 47 | [Xác suất Credible & Tin cậy](#node-m77g4jo) |  |
-| 48 | [Xác suất đáng tin cậy khoảng](#node-h01qtjd) |  |
-| 49 | [Sai mục đích Credible Set](#node-695tsck) |  |
-| 50 | [Phân phối hậu nghiệm Bayes Normal](#node-s6b012i) |  |
-| 51 | [Khoảng tin cậy 1-α](#node-p26ry6u) |  |
-| 52 | [Độ phủ khoảng đáng tin](#node-7bzqqs2) |  |
-| 53 | [Khoảng Tin Cậy và Đáng Tin Cậy](#node-nyh5c4k) |  |
+| | **Introduction to interval estimation methods** · Mở đầu về các phương pháp ước lượng khoảng | |
+| 1 | [Introduction — overview of interval estimation methods](#node-a31idqf)<br><sub>Mở đầu — tổng quan các phương pháp ước lượng khoảng</sub> |  |
+| | **Theorem 9.2.2 — Inverting a test statistic** · Định lý 9.2.2 — Đảo ngược thống kê kiểm định | |
+| 2 | [Theorem 9.2.2 — duality between testing and interval estimation](#node-qofmyhz)<br><sub>Định lý 9.2.2 — sự đối ngẫu giữa kiểm định và ước lượng khoảng</sub> | [▶ Video 1](https://www.youtube.com/watch?v=nC7WkJULeTs) · [▶ Video 2](https://www.youtube.com/watch?v=OcJDysX87L0)<br><sub>Đảo ngược test statistic — Statistical Inference - Casella</sub><br><sub>Cách đảo ngược acceptance region thành khoảng tin cậy cho μ?</sub> |
+| 3 | [Theorem 9.2.2 — relationship between acceptance region and confidence set](#node-lyfpryv)<br><sub>Định lý 9.2.2 — mối liên hệ giữa miền chấp nhận và tập tin cậy</sub> |  |
+| 4 | [Theorem 9.2.2 — graphical duality between A(θ) and C(x)](#node-zp0egnh)<br><sub>Định lý 9.2.2 — minh họa đồ thị đối ngẫu giữa A(θ) và C(x)</sub> |  |
+| 5 | [Theorem 9.2.2 — geometric mapping between sample and parameter spaces](#node-cebe6p1)<br><sub>Định lý 9.2.2 — ánh xạ hình học giữa không gian mẫu và tham số</sub> |  |
+| 6 | [Theorem 9.2.2 — statement: inverting level α acceptance regions](#node-v7ov102)<br><sub>Định lý 9.2.2 — phát biểu: đảo ngược miền chấp nhận mức α</sub> | [▶ Video 3](https://www.youtube.com/watch?v=DwlKo2-RcYc)<br><sub>Làm sao biến acceptance region A(θ0) thành confidence set C(X)?</sub> |
+| 7 | [Theorem 9.2.2 — proof of confidence coefficient 1 - α](#node-4x9sjxz)<br><sub>Định lý 9.2.2 — chứng minh hệ số tin cậy 1 - α</sub> |  |
+| 8 | [Theorem 9.2.2 — utility of test inversion for interval construction](#node-56k0gw3)<br><sub>Định lý 9.2.2 — tính hữu dụng của phép đảo kiểm định để dựng khoảng</sub> |  |
+| 9 | [Theorem 9.2.2 — alternative hypotheses and shape of confidence sets](#node-y9cjzgq)<br><sub>Định lý 9.2.2 — giả thuyết đối và hình dạng của tập tin cậy</sub> |  |
+| | **Example 9.2.3 — Inverting an LRT for exponential mean** · Ví dụ 9.2.3 — Đảo ngược LRT cho kỳ vọng phân phối mũ | |
+| 10 | [Example 9.2.3 — deriving the LRT statistic for exponential mean](#node-jw4zng6)<br><sub>Ví dụ 9.2.3 — xây dựng thống kê LRT cho kỳ vọng phân phối mũ</sub> |  |
+| 11 | [Example 9.2.3 — visualising acceptance region and confidence set](#node-ejlee85)<br><sub>Ví dụ 9.2.3 — trực quan hóa miền chấp nhận và khoảng tin cậy</sub> |  |
+| 12 | [Example 9.2.3 — formulating the interval endpoints L and U](#node-9p7bal4)<br><sub>Ví dụ 9.2.3 — xác lập các cận khoảng tin cậy L và U</sub> |  |
+| 13 | [Example 9.2.3 — general form of LRT confidence sets](#node-dscz8lz)<br><sub>Ví dụ 9.2.3 — dạng tổng quát của tập tin cậy từ LRT</sub> |  |
+| 14 | [Example 9.2.3 — independence of threshold k' from parameter](#node-r96nyc1)<br><sub>Ví dụ 9.2.3 — sự độc lập của ngưỡng k' đối với tham số</sub> |  |
+| | **Example 9.2.4 — Normal upper confidence bound** · Ví dụ 9.2.4 — Chặn trên tin cậy cho kỳ vọng chuẩn | |
+| 15 | [Example 9.2.4 — motivation: upper bound via one-sided test inversion](#node-lw30f8x)<br><sub>Ví dụ 9.2.4 — động lực: chặn trên qua đảo ngược kiểm định một phía</sub> |  |
+| 16 | [Example 9.2.4 — derivation of upper confidence bound for μ](#node-uohg28e)<br><sub>Ví dụ 9.2.4 — thiết lập chặn trên tin cậy cho μ</sub> |  |
+| | **Example 9.2.5 — Binomial lower confidence bound** · Ví dụ 9.2.5 — Chặn dưới tin cậy cho tham số nhị thức | |
+| 17 | [Example 9.2.5 — problem formulation: lower bound for binomial p](#node-xgaovbl)<br><sub>Ví dụ 9.2.5 — đặt bài toán: chặn dưới cho tham số p nhị thức</sub> |  |
+| 18 | [Example 9.2.5 — UMP test based on sufficient statistic T](#node-lbufvmo)<br><sub>Ví dụ 9.2.5 — kiểm định UMP dựa trên thống kê đủ T</sub> |  |
+| 19 | [Example 9.2.5 — determining threshold k(p0) for discrete distribution](#node-50n8cdi)<br><sub>Ví dụ 9.2.5 — xác định ngưỡng k(p0) cho phân phối rời rạc</sub> |  |
+| 20 | [Example 9.2.5 — inverting the UMP test to obtain lower bound](#node-svku8eg)<br><sub>Ví dụ 9.2.5 — đảo ngược kiểm định UMP để nhận chặn dưới</sub> |  |
+| | **Definition 9.2.6 — Pivotal quantities** · Định nghĩa 9.2.6 — Đại lượng then chốt | |
+| 21 | [Definition 9.2.6 — motivation: coverage probability and interval estimation](#node-dgml8lx)<br><sub>Định nghĩa 9.2.6 — động lực: xác suất bao phủ và ước lượng khoảng</sub> |  |
+| 22 | [Definition 9.2.6 — definition of pivotal quantity](#node-hi75sor)<br><sub>Định nghĩa 9.2.6 — định nghĩa đại lượng then chốt</sub> |  |
+| 23 | [Definition 9.2.6 — pivots in location and scale families](#node-4msae59)<br><sub>Định nghĩa 9.2.6 — pivot trong các họ vị trí và tỉ lệ</sub> |  |
+| 24 | [Definition 9.2.6 — pivot for exponential distribution](#node-47nzsh2)<br><sub>Định nghĩa 9.2.6 — pivot cho phân phối mũ</sub> |  |
+| 25 | [Definition 9.2.6 — identifying pivots from the PDF structure](#node-ff32hql)<br><sub>Định nghĩa 9.2.6 — nhận diện pivot từ cấu trúc hàm mật độ PDF</sub> |  |
+| 26 | [Definition 9.2.6 — general method for confidence sets from pivots](#node-33zn53r)<br><sub>Định nghĩa 9.2.6 — phương pháp tổng quát dựng tập tin cậy từ pivot</sub> |  |
+| | **Examples 9.2.9 & 9.2.10 — Pivotal intervals for exponential and normal** · Ví dụ 9.2.9 & 9.2.10 — Khoảng tin cậy từ pivot cho phân phối mũ và chuẩn | |
+| 27 | [Examples 9.2.9 & 9.2.10 — example 9.2.9: exponential mean CI via χ²](#node-hmy0ory)<br><sub>Ví dụ 9.2.9 & 9.2.10 — ví dụ 9.2.9: CI cho kỳ vọng mũ qua χ²</sub> |  |
+| 28 | [Examples 9.2.9 & 9.2.10 — example 9.2.10: normal mean CI with known variance](#node-g9mg0da)<br><sub>Ví dụ 9.2.9 & 9.2.10 — ví dụ 9.2.10: CI cho kỳ vọng chuẩn khi biết phương sai</sub> |  |
+| 29 | [Examples 9.2.9 & 9.2.10 — example 9.2.10: normal variance CI via χ²](#node-ek0kk9r)<br><sub>Ví dụ 9.2.9 & 9.2.10 — ví dụ 9.2.10: CI cho phương sai chuẩn qua χ²</sub> |  |
+| | **Example 9.2.11 — Non-monotone pivots and Sterne's method** · Ví dụ 9.2.11 — Pivot không đơn điệu và phương pháp Sterne | |
+| 30 | [Example 9.2.11 — monotonicity requirement for connected interval estimators](#node-viuegt2)<br><sub>Ví dụ 9.2.11 — yêu cầu tính đơn điệu để ước lượng khoảng liên tục</sub> |  |
+| 31 | [Example 9.2.11 — sterne's method and non-monotone acceptance regions](#node-imd32vw)<br><sub>Ví dụ 9.2.11 — phương pháp Sterne và miền chấp nhận không đơn điệu</sub> |  |
+| | **Theorem 9.2.12 & Example 9.2.13 — Pivoting a continuous CDF** · Định lý 9.2.12 & Ví dụ 9.2.13 — Đảo ngược CDF liên tục | |
+| 32 | [Theorem 9.2.12 — probability integral transform as a uniform pivot](#node-d806mzg)<br><sub>Định lý 9.2.12 — biến đổi tích phân xác suất thành pivot đều</sub> |  |
+| 33 | [Theorem 9.2.12 — acceptance region and confidence set from CDF pivot](#node-s0xbsjo)<br><sub>Định lý 9.2.12 — miền chấp nhận và tập tin cậy từ pivot CDF</sub> |  |
+| 34 | [Theorem 9.2.12 — statement: inverting continuous CDF to find bounds](#node-9rq2i5l)<br><sub>Định lý 9.2.12 — phát biểu: đảo ngược CDF liên tục tìm các cận</sub> |  |
+| 35 | [Theorem 9.2.12 — monotonicity and interval form derivation](#node-mg4nskf)<br><sub>Định lý 9.2.12 — tính đơn điệu và thiết lập dạng khoảng tin cậy</sub> |  |
+| 36 | [Theorem 9.2.12 — example 9.2.13: location exponential parameter CI](#node-zex540f)<br><sub>Định lý 9.2.12 — ví dụ 9.2.13: CI cho tham số vị trí phân phối mũ</sub> |  |
+| 37 | [Theorem 9.2.12 — numerical inversion of CDF equations](#node-4qv2i8o)<br><sub>Định lý 9.2.12 — giải số các phương trình đảo ngược CDF</sub> |  |
+| | **Theorem 9.2.14 & Example 9.2.15 — Pivoting a discrete CDF** · Định lý 9.2.14 & Ví dụ 9.2.15 — Đảo ngược CDF rời rạc | |
+| 38 | [Theorem 9.2.14 — inverting discrete CDFs via stochastic ordering](#node-96jhc8n)<br><sub>Định lý 9.2.14 — đảo ngược CDF rời rạc qua thứ tự ngẫu nhiên</sub> |  |
+| 39 | [Theorem 9.2.14 — example 9.2.15: setting up Poisson parameter CI](#node-z5eytsr)<br><sub>Định lý 9.2.14 — ví dụ 9.2.15: thiết lập CI cho tham số Poisson</sub> |  |
+| 40 | [Theorem 9.2.14 — example 9.2.15: connecting Poisson CDF to χ²](#node-s6r23qr)<br><sub>Định lý 9.2.14 — ví dụ 9.2.15: liên hệ CDF Poisson với χ²</sub> |  |
+| 41 | [Theorem 9.2.14 — example 9.2.15: numerical calculation of Poisson interval](#node-p5oozlt)<br><sub>Định lý 9.2.14 — ví dụ 9.2.15: tính toán số cho khoảng tin cậy Poisson</sub> |  |
+| | **Bayesian intervals and Example 9.2.16** · Khoảng Bayes và Ví dụ 9.2.16 | |
+| 42 | [Bayesian intervals — frequentist vs Bayesian interpretation of intervals](#node-n5w17cn)<br><sub>Khoảng Bayes — so sánh cách diễn giải khoảng theo cổ điển và Bayes</sub> |  |
+| 43 | [Bayesian intervals — posterior distribution and credible set definition](#node-1agxnpl)<br><sub>Khoảng Bayes — định nghĩa phân phối hậu nghiệm và tập đáng tin</sub> |  |
+| 44 | [Bayesian intervals — example 9.2.16: poisson posterior with Gamma prior](#node-ahces3c)<br><sub>Khoảng Bayes — ví dụ 9.2.16: hậu nghiệm Poisson với tiên nghiệm Gamma</sub> |  |
+| 45 | [Bayesian intervals — example 9.2.16: credible vs confidence interval](#node-fo5vh2r)<br><sub>Khoảng Bayes — ví dụ 9.2.16: so sánh khoảng đáng tin và khoảng tin cậy</sub> |  |
+| | **Evaluating coverage vs credible probability** · Đánh giá xác suất bao phủ so với xác suất đáng tin | |
+| 46 | [Coverage vs credible probability — distinct mathematical definitions](#node-kdyn56v)<br><sub>Bao phủ vs đáng tin — các định nghĩa toán học phân biệt</sub> |  |
+| 47 | [Coverage vs credible probability — credible probability of Poisson confidence interval](#node-m77g4jo)<br><sub>Bao phủ vs đáng tin — xác suất đáng tin của khoảng tin cậy Poisson</sub> |  |
+| 48 | [Coverage vs credible probability — visual comparison of probability curves](#node-h01qtjd)<br><sub>Bao phủ vs đáng tin — so sánh trực quan các đường xác suất</sub> |  |
+| 49 | [Coverage vs credible probability — pitfalls of cross-evaluating interval criteria](#node-695tsck)<br><sub>Bao phủ vs đáng tin — sai lầm khi đánh giá chéo tiêu chí khoảng</sub> |  |
+| | **Example 9.2.17 — Cross-evaluation in normal model** · Ví dụ 9.2.17 — Đánh giá chéo trong mô hình chuẩn | |
+| 50 | [Example 9.2.17 — posterior distribution for normal mean](#node-s6b012i)<br><sub>Ví dụ 9.2.17 — phân phối hậu nghiệm cho kỳ vọng chuẩn</sub> |  |
+| 51 | [Example 9.2.17 — derivation of normal credible interval](#node-p26ry6u)<br><sub>Ví dụ 9.2.17 — thiết lập khoảng đáng tin chuẩn</sub> |  |
+| 52 | [Example 9.2.17 — coverage probability of normal credible interval](#node-7bzqqs2)<br><sub>Ví dụ 9.2.17 — xác suất bao phủ của khoảng đáng tin chuẩn</sub> |  |
+| 53 | [Example 9.2.17 — credible probability of frequentist normal confidence interval](#node-nyh5c4k)<br><sub>Ví dụ 9.2.17 — xác suất đáng tin của khoảng tin cậy chuẩn cổ điển</sub> |  |
 
 </details>
 
@@ -78,7 +91,8 @@
 
 <a id="node-a31idqf"></a>
 
-## Phương pháp ước lượng khoảng
+## Introduction — overview of interval estimation methods
+<sub>Mở đầu — tổng quan các phương pháp ước lượng khoảng</sub>
 
 <p align="center"><kbd><img src="assets/v7wrdgaobe.png" width="80%"></kbd></p>
 
@@ -111,7 +125,8 @@
 
 <a id="node-qofmyhz"></a>
 
-### Đảo ngược test statistic
+### Theorem 9.2.2 — duality between testing and interval estimation
+<sub>Định lý 9.2.2 — sự đối ngẫu giữa kiểm định và ước lượng khoảng</sub>
 
 > ▶ **Video 1–2/3** bắt đầu ở note này (note 2/53) · [Video 3 ↓](#node-v7ov102) · [🗺️ Bản đồ](#ban-do)
 
@@ -258,13 +273,14 @@
 > - Nhận xét P_θ(W(X) = θ) = 0 chủ yếu đúng với các phân phối liên tục; với các phân phối rời rạc thì xác suất ước lượng điểm trùng chính xác giá trị tham số vẫn có thể dương.
 > - Trong ví dụ này, giả định phương sai σ² đã biết trước đóng vai trò then chốt để test statistic tuân theo phân phối chuẩn tắc Z thay vì phân phối Student's t.
 
-**🔗 See also:** [Đặc điểm kiểm định giả thuyết](./83_methods_of_evaluating_test.md#node-21ae20z)
+**🔗 See also:** [Definition 8.3.7 — definition of an unbiased test](./83_methods_of_evaluating_test.md#node-21ae20z)
 
 <br>
 
 <a id="node-lyfpryv"></a>
 
-#### Mối liên hệ Kiểm định - Khoảng tin cậy
+#### Theorem 9.2.2 — relationship between acceptance region and confidence set
+<sub>Định lý 9.2.2 — mối liên hệ giữa miền chấp nhận và tập tin cậy</sub>
 
 <p align="center"><kbd><img src="assets/mp26tuq106.png" width="80%"></kbd></p>
 
@@ -365,7 +381,8 @@
 
 <a id="node-zp0egnh"></a>
 
-##### Khoảng tin cậy và Kiểm định
+##### Theorem 9.2.2 — graphical duality between A(θ) and C(x)
+<sub>Định lý 9.2.2 — minh họa đồ thị đối ngẫu giữa A(θ) và C(x)</sub>
 
 <p align="center"><kbd><img src="assets/kxzwt8c3qxq.png" width="80%"></kbd></p>
 
@@ -407,7 +424,8 @@
 
 <a id="node-cebe6p1"></a>
 
-###### Mối quan hệ C(x) và A(θ)
+###### Theorem 9.2.2 — geometric mapping between sample and parameter spaces
+<sub>Định lý 9.2.2 — ánh xạ hình học giữa không gian mẫu và tham số</sub>
 
 <p align="center"><kbd><img src="assets/amz16d0vxro.png" width="80%"></kbd></p>
 
@@ -430,13 +448,14 @@
 > **💡 Deeper notes**
 > - Trên hình viết tay có chỗ ghi nhầm ký hiệu thuộc $\in$ ngược chiều (như $A(\theta_0) \in x$ hoặc $C(x) \in \theta_0$), chuẩn ký hiệu tập hợp nên là $x \in A(\theta_0)$ (hoặc $A(\theta_0) \ni x$) và $\theta_0 \in C(x)$.
 
-**🔗 See also:** [Score Statistic Confidence Intervals](./104_interval_estimation.md#node-k8b5j5h)
+**🔗 See also:** [Score intervals — definition and asymptotic normality](./104_interval_estimation.md#node-k8b5j5h)
 
 <br>
 
 <a id="node-v7ov102"></a>
 
-###### Liên hệ Kiểm định - Tin cậy
+###### Theorem 9.2.2 — statement: inverting level α acceptance regions
+<sub>Định lý 9.2.2 — phát biểu: đảo ngược miền chấp nhận mức α</sub>
 
 > ▶ **Video 3/3** bắt đầu ở note này (note 6/53) · [↑ Video 1](#node-qofmyhz) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -484,13 +503,14 @@
 > **💡 Deeper notes**
 > - Về mặt thuật ngữ chặt chẽ trong giáo trình (Casella & Berger): test có 'level α' (nghĩa là xác suất bác bỏ sai ≤ α) sẽ tạo ra '1 - α confidence set' (xác suất bao phủ ≥ 1 - α). Nếu test có đúng 'size α' thì confidence coefficient mới đạt chính xác bằng 1 - α.
 
-**🔗 See also:** [Inference for Slope Parameter Beta](./113_simple_linear_regression.md#node-ph4z8v7)
+**🔗 See also:** [Inference for β — confidence interval construction for slope](./113_simple_linear_regression.md#node-ph4z8v7)
 
 <br>
 
 <a id="node-4x9sjxz"></a>
 
-###### Mối quan hệ Test Tập tin cậy
+###### Theorem 9.2.2 — proof of confidence coefficient 1 - α
+<sub>Định lý 9.2.2 — chứng minh hệ số tin cậy 1 - α</sub>
 
 <p align="center"><kbd><img src="assets/ete1jab3xe5.png" width="80%"></kbd></p>
 
@@ -673,7 +693,8 @@
 
 <a id="node-56k0gw3"></a>
 
-###### Đảo ngược test ra khoảng tin cậy
+###### Theorem 9.2.2 — utility of test inversion for interval construction
+<sub>Định lý 9.2.2 — tính hữu dụng của phép đảo kiểm định để dựng khoảng</sub>
 
 <p align="center"><kbd><img src="assets/aklem5idw1e.png" width="80%"></kbd></p>
 
@@ -708,7 +729,8 @@
 
 <a id="node-y9cjzgq"></a>
 
-###### H1 và Dạng Tập Tin Cậy
+###### Theorem 9.2.2 — alternative hypotheses and shape of confidence sets
+<sub>Định lý 9.2.2 — giả thuyết đối và hình dạng của tập tin cậy</sub>
 
 <p align="center"><kbd><img src="assets/xz8i47fwtf.png" width="80%"></kbd></p>
 
@@ -771,13 +793,14 @@
 > **💡 Deeper notes**
 > - Tính chất của kiểm định khi chuyển dịch sang tập tin cậy đôi khi cần được điều chỉnh đôi chút về mặt định nghĩa hình thức (như sách có mở ngoặc 'sometimes suitably modified') trước khi áp dụng cho tập tin cậy.
 
-**🔗 See also:** [UMA từ kiểm định UMP](./93_methods_of_evaluating_interval_estimators.md#node-6ofz752)
+**🔗 See also:** [Theorem 9.3.5 — proof](./93_methods_of_evaluating_interval_estimators.md#node-6ofz752)
 
 <br>
 
 <a id="node-jw4zng6"></a>
 
-###### Khoảng tin cậy đảo ngược LRT
+###### Example 9.2.3 — deriving the LRT statistic for exponential mean
+<sub>Ví dụ 9.2.3 — xây dựng thống kê LRT cho kỳ vọng phân phối mũ</sub>
 
 <p align="center"><kbd><img src="assets/9b0pxf7xz8q.png" width="80%"></kbd></p>
 
@@ -1054,13 +1077,14 @@
 > **💡 Deeper notes**
 > - Hàm số $g(t) = t^n e^{-t}$ với $t = \sum x_i / \lambda$ là hàm unimodal (đơn đỉnh), do đó tập nghiệm thỏa mãn $g(t) \ge k^*$ thực sự là một khoảng liên tục $(a, b)$, đảm bảo $C(\mathbf{x})$ là một confidence interval chứ không bị rời rạc.
 
-**🔗 See also:** [Khoảng tin cậy tối ưu](./93_methods_of_evaluating_interval_estimators.md#node-uj1aylo)
+**🔗 See also:** [Pivotal intervals — inverting likelihood ratio tests](./93_methods_of_evaluating_interval_estimators.md#node-uj1aylo)
 
 <br>
 
 <a id="node-ejlee85"></a>
 
-###### Miền chấp nhận, khoảng tin cậy
+###### Example 9.2.3 — visualising acceptance region and confidence set
+<sub>Ví dụ 9.2.3 — trực quan hóa miền chấp nhận và khoảng tin cậy</sub>
 
 <p align="center"><kbd><img src="assets/pbhe351lb0o.png" width="80%"></kbd></p>
 
@@ -1098,7 +1122,8 @@
 
 <a id="node-9p7bal4"></a>
 
-###### Xây dựng khoảng tin cậy
+###### Example 9.2.3 — formulating the interval endpoints L and U
+<sub>Ví dụ 9.2.3 — xác lập các cận khoảng tin cậy L và U</sub>
 
 <p align="center"><kbd><img src="assets/hf0hm1pd2r.png" width="80%"></kbd></p>
 
@@ -1267,13 +1292,14 @@
 > Chọn α = 0.1, có cách để giải ra a, b như vậy từ đó ta có một [L(𝐗),
 > U(𝐗)] là một  1-α confidence set (cái này gs không nói)
 
-**🔗 See also:** [Tổng biến ngẫu nhiên Gamma](./46_multi_variate_distribution.md#node-08ciur5)
+**🔗 See also:** [MGFs of sums — sum of independent Gamma variables](./46_multi_variate_distribution.md#node-08ciur5)
 
 <br>
 
 <a id="node-dscz8lz"></a>
 
-###### LRT và Tập tin cậy
+###### Example 9.2.3 — general form of LRT confidence sets
+<sub>Ví dụ 9.2.3 — dạng tổng quát của tập tin cậy từ LRT</sub>
 
 <p align="center"><kbd><img src="assets/4pk4zylzs13.png" width="80%"></kbd></p>
 
@@ -1341,13 +1367,14 @@
 > **💡 Deeper notes**
 > - Lỗi in ấn này có trong danh sách đính chính chính thức (official errata) của sách Casella & Berger (trang 422, dòng 4 sửa từ <= thành >=).
 
-**🔗 See also:** [Likelihood Ratio Confidence Interval](./104_interval_estimation.md#node-025zirs)
+**🔗 See also:** [LRT intervals — construction by inverting the likelihood ratio test](./104_interval_estimation.md#node-025zirs)
 
 <br>
 
 <a id="node-r96nyc1"></a>
 
-###### Đảo ngược kiểm định
+###### Example 9.2.3 — independence of threshold k' from parameter
+<sub>Ví dụ 9.2.3 — sự độc lập của ngưỡng k' đối với tham số</sub>
 
 <p align="center"><kbd><img src="assets/6ejqxb73u2w.png" width="80%"></kbd></p>
 
@@ -1378,7 +1405,8 @@
 
 <a id="node-lw30f8x"></a>
 
-###### Giới hạn tin cậy trên
+###### Example 9.2.4 — motivation: upper bound via one-sided test inversion
+<sub>Ví dụ 9.2.4 — động lực: chặn trên qua đảo ngược kiểm định một phía</sub>
 
 <p align="center"><kbd><img src="assets/s4vqxpf0m5i.png" width="80%"></kbd></p>
 
@@ -1482,7 +1510,8 @@
 
 <a id="node-uohg28e"></a>
 
-###### Thiết lập khoảng tin cậy một phía
+###### Example 9.2.4 — derivation of upper confidence bound for μ
+<sub>Ví dụ 9.2.4 — thiết lập chặn trên tin cậy cho μ</sub>
 
 <p align="center"><kbd><img src="assets/lzv9isona2m.png" width="80%"></kbd></p>
 
@@ -1546,7 +1575,8 @@
 
 <a id="node-xgaovbl"></a>
 
-###### Chặn dưới p nhị thức
+###### Example 9.2.5 — problem formulation: lower bound for binomial p
+<sub>Ví dụ 9.2.5 — đặt bài toán: chặn dưới cho tham số p nhị thức</sub>
 
 <p align="center"><kbd><img src="assets/2dbzixbnu6x.png" width="80%"></kbd></p>
 
@@ -1590,7 +1620,8 @@
 
 <a id="node-lbufvmo"></a>
 
-###### Thống kê đủ và kiểm định UMP
+###### Example 9.2.5 — UMP test based on sufficient statistic T
+<sub>Ví dụ 9.2.5 — kiểm định UMP dựa trên thống kê đủ T</sub>
 
 <p align="center"><kbd><img src="assets/37bq2nq6lbu.png" width="80%"></kbd></p>
 
@@ -1745,13 +1776,14 @@
 > test of its size (t0 ở đây có thể hiểu là k(p0), nó là cái threshold nào đó giúp
 > test T có size mong muốn thôi)
 
-**🔗 See also:** [Kiểm định UMP bằng MLR](./83_methods_of_evaluating_test.md#node-r9it3lg)
+**🔗 See also:** [Theorem 8.3.17 — proof sketch via Neyman-Pearson lemma](./83_methods_of_evaluating_test.md#node-r9it3lg)
 
 <br>
 
 <a id="node-50n8cdi"></a>
 
-###### Ngưỡng k(p0) kiểm định mức alpha
+###### Example 9.2.5 — determining threshold k(p0) for discrete distribution
+<sub>Ví dụ 9.2.5 — xác định ngưỡng k(p0) cho phân phối rời rạc</sub>
 
 <p align="center"><kbd><img src="assets/wcqz3ie59en.png" width="80%"></kbd></p>
 
@@ -1861,7 +1893,8 @@
 
 <a id="node-svku8eg"></a>
 
-###### Khoảng Tin Cậy qua Đảo Kiểm Định
+###### Example 9.2.5 — inverting the UMP test to obtain lower bound
+<sub>Ví dụ 9.2.5 — đảo ngược kiểm định UMP để nhận chặn dưới</sub>
 
 <p align="center"><kbd><img src="assets/cz1fjx2jyt.png" width="80%"></kbd></p>
 
@@ -2195,7 +2228,8 @@
 
 <a id="node-dgml8lx"></a>
 
-###### Khái niệm xác suất bao phủ
+###### Definition 9.2.6 — motivation: coverage probability and interval estimation
+<sub>Định nghĩa 9.2.6 — động lực: xác suất bao phủ và ước lượng khoảng</sub>
 
 <p align="center"><kbd><img src="assets/8mfkd0ktbng.png" width="80%"></kbd></p>
 
@@ -2266,13 +2300,14 @@
 > nhánh đi xây dựng một confidence set dùng pivotal quantity được gọi là
 > **PIVOTAL INFERENCE**
 
-**🔗 See also:** [Ước lượng khoảng Uniform](./91_introduction.md#node-bmbbuwh)
+**🔗 See also:** [Example 9.1.5 — coverage probability for scale interval estimator [aY, bY]](./91_introduction.md#node-bmbbuwh)
 
 <br>
 
 <a id="node-hi75sor"></a>
 
-###### Định nghĩa đại lượng then chốt
+###### Definition 9.2.6 — definition of pivotal quantity
+<sub>Định nghĩa 9.2.6 — định nghĩa đại lượng then chốt</sub>
 
 <p align="center"><kbd><img src="assets/rpav5q3czha.png" width="80%"></kbd></p>
 
@@ -2345,7 +2380,8 @@
 
 <a id="node-4msae59"></a>
 
-###### Đại lượng then chốt và họ phân phối
+###### Definition 9.2.6 — pivots in location and scale families
+<sub>Định nghĩa 9.2.6 — pivot trong các họ vị trí và tỉ lệ</sub>
 
 <p align="center"><kbd><img src="assets/lxw4esehy7b.png" width="80%"></kbd></p>
 
@@ -2420,7 +2456,8 @@
 
 <a id="node-47nzsh2"></a>
 
-###### Đại lượng chốt phân phối mũ
+###### Definition 9.2.6 — pivot for exponential distribution
+<sub>Định nghĩa 9.2.6 — pivot cho phân phối mũ</sub>
 
 <p align="center"><kbd><img src="assets/7iay7dn2rrv.png" width="80%"></kbd></p>
 
@@ -2447,7 +2484,8 @@
 
 <a id="node-ff32hql"></a>
 
-###### Pivot từ công thức PDF
+###### Definition 9.2.6 — identifying pivots from the PDF structure
+<sub>Định nghĩa 9.2.6 — nhận diện pivot từ cấu trúc hàm mật độ PDF</sub>
 
 <p align="center"><kbd><img src="assets/xvj81ymbzge.png" width="80%"></kbd></p>
 
@@ -2591,7 +2629,8 @@
 
 <a id="node-33zn53r"></a>
 
-###### Xây dựng tập tin cậy
+###### Definition 9.2.6 — general method for confidence sets from pivots
+<sub>Định nghĩa 9.2.6 — phương pháp tổng quát dựng tập tin cậy từ pivot</sub>
 
 <p align="center"><kbd><img src="assets/kcup2h8a4he.png" width="80%"></kbd></p>
 
@@ -2702,7 +2741,8 @@
 
 <a id="node-hmy0ory"></a>
 
-###### Khoảng tin cậy λ phân phối mũ
+###### Examples 9.2.9 & 9.2.10 — example 9.2.9: exponential mean CI via χ²
+<sub>Ví dụ 9.2.9 & 9.2.10 — ví dụ 9.2.9: CI cho kỳ vọng mũ qua χ²</sub>
 
 <p align="center"><kbd><img src="assets/bewu7ffbqkb.png" width="80%"></kbd></p>
 
@@ -2761,7 +2801,8 @@
 
 <a id="node-g9mg0da"></a>
 
-###### Khoảng tin cậy từ đại lượng pivot
+###### Examples 9.2.9 & 9.2.10 — example 9.2.10: normal mean CI with known variance
+<sub>Ví dụ 9.2.9 & 9.2.10 — ví dụ 9.2.10: CI cho kỳ vọng chuẩn khi biết phương sai</sub>
 
 <p align="center"><kbd><img src="assets/daf5of8hoc5.png" width="80%"></kbd></p>
 
@@ -2908,13 +2949,14 @@
 >
 > ⇨ confidence interval: {μ: x̄ - tn-1_α/2 s/√n ≤ μ ≤ x̄ + tn-1_α/2 s/√n}
 
-**🔗 See also:** [Tính chất Trung bình & Phương sai mẫu](./53_sampling_from_the_normal_distribution.md#node-aytwme7)
+**🔗 See also:** [Theorem 5.3.1 — statement and properties of sample mean and variance](./53_sampling_from_the_normal_distribution.md#node-aytwme7)
 
 <br>
 
 <a id="node-ek0kk9r"></a>
 
-###### Khoảng tin cậy cho phương sai
+###### Examples 9.2.9 & 9.2.10 — example 9.2.10: normal variance CI via χ²
+<sub>Ví dụ 9.2.9 & 9.2.10 — ví dụ 9.2.10: CI cho phương sai chuẩn qua χ²</sub>
 
 <p align="center"><kbd><img src="assets/pez8aisxnn.png" width="80%"></kbd></p>
 
@@ -3055,7 +3097,8 @@
 
 <a id="node-viuegt2"></a>
 
-###### Pivot CDF và Confidence Set
+###### Example 9.2.11 — monotonicity requirement for connected interval estimators
+<sub>Ví dụ 9.2.11 — yêu cầu tính đơn điệu để ước lượng khoảng liên tục</sub>
 
 <p align="center"><kbd><img src="assets/obms40rweo.png" width="80%"></kbd></p>
 
@@ -3125,7 +3168,8 @@
 
 <a id="node-imd32vw"></a>
 
-###### Phương pháp Sterne
+###### Example 9.2.11 — sterne's method and non-monotone acceptance regions
+<sub>Ví dụ 9.2.11 — phương pháp Sterne và miền chấp nhận không đơn điệu</sub>
 
 <p align="center"><kbd><img src="assets/43ipg4v3m08.png" width="80%"></kbd></p>
 
@@ -3202,7 +3246,8 @@
 
 <a id="node-d806mzg"></a>
 
-###### Biến đổi tích phân xác suất
+###### Theorem 9.2.12 — probability integral transform as a uniform pivot
+<sub>Định lý 9.2.12 — biến đổi tích phân xác suất thành pivot đều</sub>
 
 <p align="center"><kbd><img src="assets/c0bkvmfzjw.png" width="80%"></kbd></p>
 
@@ -3341,13 +3386,14 @@
 >
 > Vậy FX(x) = F(x) → chứng minh xong.
 
-**🔗 See also:** [Biến đổi tích phân xác suất](./56_generating_random_sample.md#node-ezy1q8o)
+**🔗 See also:** [Inverse CDF method — theorem 2.1.10 and probability integral transform](./56_generating_random_sample.md#node-ezy1q8o)
 
 <br>
 
 <a id="node-s0xbsjo"></a>
 
-###### Vùng chấp nhận và khoảng tin cậy
+###### Theorem 9.2.12 — acceptance region and confidence set from CDF pivot
+<sub>Định lý 9.2.12 — miền chấp nhận và tập tin cậy từ pivot CDF</sub>
 
 <p align="center"><kbd><img src="assets/qylsy11yyv.png" width="80%"></kbd></p>
 
@@ -3436,7 +3482,8 @@
 
 <a id="node-9rq2i5l"></a>
 
-###### Khoảng tin cậy xoay CDF
+###### Theorem 9.2.12 — statement: inverting continuous CDF to find bounds
+<sub>Định lý 9.2.12 — phát biểu: đảo ngược CDF liên tục tìm các cận</sub>
 
 <p align="center"><kbd><img src="assets/0ms3dydf2e2r.png" width="80%"></kbd></p>
 
@@ -3485,7 +3532,8 @@
 
 <a id="node-mg4nskf"></a>
 
-###### Phương pháp Khoảng Tin Cậy Pivot
+###### Theorem 9.2.12 — monotonicity and interval form derivation
+<sub>Định lý 9.2.12 — tính đơn điệu và thiết lập dạng khoảng tin cậy</sub>
 
 <p align="center"><kbd><img src="assets/4uxq65odbqt.png" width="80%"></kbd></p>
 
@@ -3685,7 +3733,8 @@
 
 <a id="node-zex540f"></a>
 
-###### Khoảng tin cậy mũ vị trí
+###### Theorem 9.2.12 — example 9.2.13: location exponential parameter CI
+<sub>Định lý 9.2.12 — ví dụ 9.2.13: CI cho tham số vị trí phân phối mũ</sub>
 
 <p align="center"><kbd><img src="assets/lig7r5t8p6p.png" width="80%"></kbd></p>
 
@@ -3955,7 +4004,8 @@
 
 <a id="node-4qv2i8o"></a>
 
-###### Khoảng tin cậy số
+###### Theorem 9.2.12 — numerical inversion of CDF equations
+<sub>Định lý 9.2.12 — giải số các phương trình đảo ngược CDF</sub>
 
 <p align="center"><kbd><img src="assets/hnznuqgyggc.png" width="80%"></kbd></p>
 
@@ -3980,7 +4030,8 @@
 
 <a id="node-96jhc8n"></a>
 
-###### Lật CDF thống kê rời rạc
+###### Theorem 9.2.14 — inverting discrete CDFs via stochastic ordering
+<sub>Định lý 9.2.14 — đảo ngược CDF rời rạc qua thứ tự ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/by0jss48xqv.png" width="80%"></kbd></p>
 
@@ -4292,7 +4343,8 @@
 
 <a id="node-z5eytsr"></a>
 
-###### Khoảng tin cậy Poisson
+###### Theorem 9.2.14 — example 9.2.15: setting up Poisson parameter CI
+<sub>Định lý 9.2.14 — ví dụ 9.2.15: thiết lập CI cho tham số Poisson</sub>
 
 <p align="center"><kbd><img src="assets/0g17267vo2sv.png" width="80%"></kbd></p>
 
@@ -4492,13 +4544,14 @@
 >
 > Đây chính là hai phương trình 9.2.16 trong sách.
 
-**🔗 See also:** [Vùng HPD Poisson](./93_methods_of_evaluating_interval_estimators.md#node-yh9h8wy)
+**🔗 See also:** [HPD regions — poisson HPD versus equal-tailed credible set](./93_methods_of_evaluating_interval_estimators.md#node-yh9h8wy)
 
 <br>
 
 <a id="node-s6r23qr"></a>
 
-###### Khoảng tin cậy Poisson Chi-square
+###### Theorem 9.2.14 — example 9.2.15: connecting Poisson CDF to χ²
+<sub>Định lý 9.2.14 — ví dụ 9.2.15: liên hệ CDF Poisson với χ²</sub>
 
 <p align="center"><kbd><img src="assets/5quhpos80r3.png" width="80%"></kbd></p>
 
@@ -4614,13 +4667,14 @@
 > decreasing đối với λ. Do đó λ mà ta có được ở phương trình đầu chính là chặn
 > trên λU(y0) và cái kia là λL(y0)
 
-**🔗 See also:** [Tích phân từng phần CDF Gamma](./33_continuous_distribution.md#node-ip8ufue)
+**🔗 See also:** [Gamma distribution — cdf derivation and Poisson relation](./33_continuous_distribution.md#node-ip8ufue)
 
 <br>
 
 <a id="node-p5oozlt"></a>
 
-###### Ví dụ của giáo sư
+###### Theorem 9.2.14 — example 9.2.15: numerical calculation of Poisson interval
+<sub>Định lý 9.2.14 — ví dụ 9.2.15: tính toán số cho khoảng tin cậy Poisson</sub>
 
 <p align="center"><kbd><img src="assets/kgul9dprrdi.png" width="80%"></kbd></p>
 
@@ -4632,7 +4686,8 @@
 
 <a id="node-n5w17cn"></a>
 
-###### Diễn giải khoảng tin cậy
+###### Bayesian intervals — frequentist vs Bayesian interpretation of intervals
+<sub>Khoảng Bayes — so sánh cách diễn giải khoảng theo cổ điển và Bayes</sub>
 
 <p align="center"><kbd><img src="assets/517nau9ga2s.png" width="80%"></kbd></p>
 
@@ -4690,7 +4745,8 @@
 
 <a id="node-1agxnpl"></a>
 
-###### Lý thuyết và Ước lượng Bayesian
+###### Bayesian intervals — posterior distribution and credible set definition
+<sub>Khoảng Bayes — định nghĩa phân phối hậu nghiệm và tập đáng tin</sub>
 
 <p align="center"><kbd><img src="assets/jj4bmpky0m.png" width="80%"></kbd></p>
 
@@ -4746,7 +4802,8 @@
 
 <a id="node-ahces3c"></a>
 
-###### Khoảng tin cậy Poisson Gamma
+###### Bayesian intervals — example 9.2.16: poisson posterior with Gamma prior
+<sub>Khoảng Bayes — ví dụ 9.2.16: hậu nghiệm Poisson với tiên nghiệm Gamma</sub>
 
 <p align="center"><kbd><img src="assets/fm0s6ccmsp6.png" width="80%"></kbd></p>
 
@@ -5057,13 +5114,14 @@
 > **💡 Deeper notes**
 > - Sách gốc có giả định kèm theo: 'assuming that a is an integer' để bậc tự do 2(Σx_i + a) của phân phối Chi-square là một số nguyên dương chuẩn mực, vì bảng tra Chi-square truyền thống thường chỉ lập cho bậc tự do nguyên.
 
-**🔗 See also:** [Xác suất Credible & Tin cậy](#node-m77g4jo) · [Vùng HPD Poisson](./93_methods_of_evaluating_interval_estimators.md#node-yh9h8wy)
+**🔗 See also:** [Coverage vs credible probability — credible probability of Poisson confidence interval](#node-m77g4jo) · [HPD regions — poisson HPD versus equal-tailed credible set](./93_methods_of_evaluating_interval_estimators.md#node-yh9h8wy)
 
 <br>
 
 <a id="node-fo5vh2r"></a>
 
-###### Khác biệt Credible Confidence
+###### Bayesian intervals — example 9.2.16: credible vs confidence interval
+<sub>Khoảng Bayes — ví dụ 9.2.16: so sánh khoảng đáng tin và khoảng tin cậy</sub>
 
 <p align="center"><kbd><img src="assets/l5tdsmc51.png" width="80%"></kbd></p>
 
@@ -5089,7 +5147,8 @@
 
 <a id="node-kdyn56v"></a>
 
-###### Xác suất đáng tin cậy và độ phủ
+###### Coverage vs credible probability — distinct mathematical definitions
+<sub>Bao phủ vs đáng tin — các định nghĩa toán học phân biệt</sub>
 
 <p align="center"><kbd><img src="assets/swyp3fc3e4m.png" width="80%"></kbd></p>
 
@@ -5175,7 +5234,8 @@
 
 <a id="node-m77g4jo"></a>
 
-###### Xác suất Credible & Tin cậy
+###### Coverage vs credible probability — credible probability of Poisson confidence interval
+<sub>Bao phủ vs đáng tin — xác suất đáng tin của khoảng tin cậy Poisson</sub>
 
 <p align="center"><kbd><img src="assets/gongd3cb5nd.png" width="80%"></kbd></p>
 
@@ -5295,13 +5355,14 @@
 > **💡 Deeper notes**
 > - Trong bài toán Poisson rời rạc, khoảng tin cậy frequentist (9.2.21) thực chất là khoảng bảo thủ (conservative) với cận trên dùng bậc tự do 2(Σx + 1) để đảm bảo độ bao phủ coverage ≥ 1-α cho mọi λ. Khi Σx → ∞, độ lệch tích lũy giữa các phân vị chi bình phương của khoảng này so với phân phối hậu nghiệm Gamma thực sự khiến credible probability tiến về 0 (như kết quả của Bài tập 9.30).
 
-**🔗 See also:** [Khoảng tin cậy Poisson Gamma](#node-ahces3c)
+**🔗 See also:** [Bayesian intervals — example 9.2.16: poisson posterior with Gamma prior](#node-ahces3c)
 
 <br>
 
 <a id="node-h01qtjd"></a>
 
-###### Xác suất đáng tin cậy khoảng
+###### Coverage vs credible probability — visual comparison of probability curves
+<sub>Bao phủ vs đáng tin — so sánh trực quan các đường xác suất</sub>
 
 <p align="center"><kbd><img src="assets/af9uxeqdhj.png" width="80%"></kbd></p>
 
@@ -5309,7 +5370,8 @@
 
 <a id="node-695tsck"></a>
 
-###### Sai mục đích Credible Set
+###### Coverage vs credible probability — pitfalls of cross-evaluating interval criteria
+<sub>Bao phủ vs đáng tin — sai lầm khi đánh giá chéo tiêu chí khoảng</sub>
 
 <p align="center"><kbd><img src="assets/q3s1hfomu9l.png" width="80%"></kbd></p>
 
@@ -5331,7 +5393,8 @@
 
 <a id="node-s6b012i"></a>
 
-###### Phân phối hậu nghiệm Bayes Normal
+###### Example 9.2.17 — posterior distribution for normal mean
+<sub>Ví dụ 9.2.17 — phân phối hậu nghiệm cho kỳ vọng chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/r7z7e9ekcpk.png" width="80%"></kbd></p>
 
@@ -5420,13 +5483,14 @@
 >
 > [θ - δB(x̄)] / √Var(θ|x̄) ~ normal(0,1)
 
-**🔗 See also:** [Ước lượng Bayes phân phối chuẩn](./72_method_of_finding_estimators.md#node-5ldrh78)
+**🔗 See also:** [Example 7.2.16 — normal model with Normal prior setup](./72_method_of_finding_estimators.md#node-5ldrh78)
 
 <br>
 
 <a id="node-p26ry6u"></a>
 
-###### Khoảng tin cậy 1-α
+###### Example 9.2.17 — derivation of normal credible interval
+<sub>Ví dụ 9.2.17 — thiết lập khoảng đáng tin chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/1iee3qmtoq8.png" width="80%"></kbd></p>
 
@@ -5563,7 +5627,8 @@
 
 <a id="node-7bzqqs2"></a>
 
-###### Độ phủ khoảng đáng tin
+###### Example 9.2.17 — coverage probability of normal credible interval
+<sub>Ví dụ 9.2.17 — xác suất bao phủ của khoảng đáng tin chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/ncbn101k89.png" width="80%"></kbd></p>
 
@@ -5855,7 +5920,8 @@
 
 <a id="node-nyh5c4k"></a>
 
-###### Khoảng Tin Cậy và Đáng Tin Cậy
+###### Example 9.2.17 — credible probability of frequentist normal confidence interval
+<sub>Ví dụ 9.2.17 — xác suất đáng tin của khoảng tin cậy chuẩn cổ điển</sub>
 
 <p align="center"><kbd><img src="assets/0ribs6du7u1.png" width="80%"></kbd></p>
 
