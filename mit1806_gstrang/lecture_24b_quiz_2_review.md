@@ -3,6 +3,24 @@
 📊 **Progress:** `29` Notes | `34` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**6 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Projection Matrix onto a Line](#node-ge3wmw6) |
+| 2 | [Projection Matrix onto a Line](#node-gmnip5m) |
+| 3 | [Matrix Powers and Eigenvectors](#node-3ifjnod) |
+| 4 | [Invertibility and Matrix Eigenvalues](#node-wyk6l73) |
+| 5 | [Determinant Recurrence Relation Matrix](#node-99gi8o9) |
+| 6 | [Projection Matrix onto Column Space](#node-36lm40b) |
+
+---
+
 <a id="node-oah9gxk"></a>
 
 <br>
