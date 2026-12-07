@@ -12,21 +12,31 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Xác suất của hàm biến ngẫu nhiên](#node-v2c2n9j) |  |
-| 2 | [Xác suất của biến đổi ngẫu nhiên](#node-0tf8zjy) |  |
-| 3 | [Chứng minh PMF Binomial](#node-0a96xaz) |  |
-| 4 | [Khó khăn tính phân phối Y=g(X)](#node-yfzgx1w) |  |
-| 5 | [CDF của sin²(X) phức tạp](#node-zdtg5p1) |  |
-| 6 | [Phân phối Y=g(X) đơn điệu](#node-sjshzi1) |  |
-| 7 | [Chứng minh Định lý 2.1.3](#node-8ixo1nj) |  |
-| 8 | [Phân phối của -log(X)](#node-ag2rjy2) |  |
-| 9 | [Định lý biến đổi hàm mật độ](#node-m779doj) |  |
-| 10 | [Phân bố Gamma ngược](#node-rpp5mf7) |  |
-| 11 | [PDF của Y=X²](#node-6yi0r3h) | [▶ Video 1](https://www.youtube.com/watch?v=KRX39ibcBlE) |
-| 12 | [Chuyển đổi PDF biến ngẫu nhiên](#node-hbxp4xf) |  |
-| 13 | [Phân phối Chi-squared từ Y=X²](#node-f14tr9i) |  |
-| 14 | [Tính phổ quát của Uniform(0,1)](#node-pxfeoev) |  |
-| 15 | [Biến đổi CDF sang Unif(0,1)](#node-gk21cay) |  |
+| | **Functions of a random variable** · Hàm của biến ngẫu nhiên | |
+| 1 | [Functions of RVs — concept and sample space mapping](#node-v2c2n9j)<br><sub>Hàm của BNN — khái niệm và ánh xạ không gian mẫu</sub> |  |
+| 2 | [Functions of RVs — induced probability and discrete PMF](#node-0tf8zjy)<br><sub>Hàm của BNN — xác suất cảm sinh và PMF rời rạc</sub> |  |
+| | **Example — Binomial distribution PMF** · Ví dụ — PMF của phân phối nhị thức | |
+| 3 | [Binomial PMF — derivation from Bernoulli trials](#node-0a96xaz)<br><sub>PMF nhị thức — dẫn xuất từ chuỗi phép thử Bernoulli</sub> |  |
+| | **CDF technique and complications** · Phương pháp CDF và các trở ngại | |
+| 4 | [CDF technique — general formulation and computational obstacles](#node-yfzgx1w)<br><sub>Phương pháp CDF — công thức tổng quát và trở ngại tính toán</sub> |  |
+| 5 | [CDF technique — example with sin²(X)](#node-zdtg5p1)<br><sub>Phương pháp CDF — ví dụ với sin²(X)</sub> |  |
+| | **Theorem 2.1.3 — CDF of monotone transformation** · Định lý 2.1.3 — CDF của hàm biến đổi đơn điệu | |
+| 6 | [Theorem 2.1.3 — proof (1/2): increasing and decreasing cases](#node-sjshzi1)<br><sub>Định lý 2.1.3 — chứng minh (1/2): trường hợp đồng biến và nghịch biến</sub> |  |
+| 7 | [Theorem 2.1.3 — proof (2/2): conclusion](#node-8ixo1nj)<br><sub>Định lý 2.1.3 — chứng minh (2/2): kết luận</sub> |  |
+| | **Example — Distribution of -log(X)** · Ví dụ — Phân phối của -log(X) | |
+| 8 | [Distribution of -log(X) — derivation using monotone CDF method](#node-ag2rjy2)<br><sub>Phân phối của -log(X) — dẫn xuất bằng phương pháp CDF đơn điệu</sub> |  |
+| | **Theorem 2.1.5 — Transformation theorem for PDF** · Định lý 2.1.5 — Định lý biến đổi hàm mật độ | |
+| 9 | [Theorem 2.1.5 — proof by differentiation of CDF](#node-m779doj)<br><sub>Định lý 2.1.5 — chứng minh qua đạo hàm của CDF</sub> |  |
+| | **Example — Inverted gamma distribution** · Ví dụ — Phân phối gamma nghịch đảo | |
+| 10 | [Inverted gamma — deriving PDF of 1/X](#node-rpp5mf7)<br><sub>Gamma nghịch đảo — tìm PDF của 1/X</sub> |  |
+| | **Transformation Y = X²** · Biến đổi Y = X² | |
+| 11 | [Transformation Y = X² — non-monotone analysis via CDF](#node-6yi0r3h)<br><sub>Biến đổi Y = X² — phân tích hàm không đơn điệu qua CDF</sub> | [▶ Video 1](https://www.youtube.com/watch?v=KRX39ibcBlE)<br><sub>PDF của Y=X² — Statistical Inference - Casella</sub> |
+| | **Theorem 2.1.8 — Partition theorem for transformations** · Định lý 2.1.8 — Định lý phân hoạch cho phép biến đổi | |
+| 12 | [Theorem 2.1.8 — statement and proof outline](#node-hbxp4xf)<br><sub>Định lý 2.1.8 — phát biểu và phác thảo chứng minh</sub> |  |
+| 13 | [Theorem 2.1.8 — application to standard normal squared giving χ²₁](#node-f14tr9i)<br><sub>Định lý 2.1.8 — ứng dụng cho bình phương chuẩn tắc ra χ²₁</sub> |  |
+| | **Theorem 2.1.10 — Probability integral transform** · Định lý 2.1.10 — Biến đổi tích phân xác suất | |
+| 14 | [Theorem 2.1.10 — statement and quantile function intuition](#node-pxfeoev)<br><sub>Định lý 2.1.10 — phát biểu và trực giác về hàm phân vị</sub> |  |
+| 15 | [Theorem 2.1.10 — proof of transformation to Uniform(0,1)](#node-gk21cay)<br><sub>Định lý 2.1.10 — chứng minh phép biến đổi sang Uniform(0,1)</sub> |  |
 
 ---
 
@@ -36,7 +46,8 @@
 
 <a id="node-v2c2n9j"></a>
 
-## Xác suất của hàm biến ngẫu nhiên
+## Functions of RVs — concept and sample space mapping
+<sub>Hàm của BNN — khái niệm và ánh xạ không gian mẫu</sub>
 
 <p align="center"><kbd><img src="assets/l0hvyik43jj.png" width="80%"></kbd></p>
 
@@ -161,7 +172,8 @@
 
 <a id="node-0tf8zjy"></a>
 
-### Xác suất của biến đổi ngẫu nhiên
+### Functions of RVs — induced probability and discrete PMF
+<sub>Hàm của BNN — xác suất cảm sinh và PMF rời rạc</sub>
 
 <p align="center"><kbd><img src="assets/gnzyvimvaz8.png" width="80%"></kbd></p>
 
@@ -243,7 +255,8 @@
 
 <a id="node-0a96xaz"></a>
 
-#### Chứng minh PMF Binomial
+#### Binomial PMF — derivation from Bernoulli trials
+<sub>PMF nhị thức — dẫn xuất từ chuỗi phép thử Bernoulli</sub>
 
 <p align="center"><kbd><img src="assets/kp930g3x3mk.png" width="80%"></kbd></p>
 
@@ -425,7 +438,8 @@
 
 <a id="node-yfzgx1w"></a>
 
-##### Khó khăn tính phân phối Y=g(X)
+##### CDF technique — general formulation and computational obstacles
+<sub>Phương pháp CDF — công thức tổng quát và trở ngại tính toán</sub>
 
 <p align="center"><kbd><img src="assets/qrwoberysun.png" width="80%"></kbd></p>
 
@@ -486,7 +500,8 @@
 
 <a id="node-zdtg5p1"></a>
 
-###### CDF của sin²(X) phức tạp
+###### CDF technique — example with sin²(X)
+<sub>Phương pháp CDF — ví dụ với sin²(X)</sub>
 
 <p align="center"><kbd><img src="assets/3hj49jpwh8d.png" width="80%"></kbd></p>
 
@@ -546,7 +561,8 @@
 
 <a id="node-sjshzi1"></a>
 
-###### Phân phối Y=g(X) đơn điệu
+###### Theorem 2.1.3 — proof (1/2): increasing and decreasing cases
+<sub>Định lý 2.1.3 — chứng minh (1/2): trường hợp đồng biến và nghịch biến</sub>
 
 <p align="center"><kbd><img src="assets/a6yr4qz346i.png" width="80%"></kbd></p>
 
@@ -607,7 +623,8 @@
 
 <a id="node-8ixo1nj"></a>
 
-###### Chứng minh Định lý 2.1.3
+###### Theorem 2.1.3 — proof (2/2): conclusion
+<sub>Định lý 2.1.3 — chứng minh (2/2): kết luận</sub>
 
 <p align="center"><kbd><img src="assets/08i7dc2ok1ov.png" width="80%"></kbd></p>
 
@@ -619,7 +636,8 @@
 
 <a id="node-ag2rjy2"></a>
 
-###### Phân phối của -log(X)
+###### Distribution of -log(X) — derivation using monotone CDF method
+<sub>Phân phối của -log(X) — dẫn xuất bằng phương pháp CDF đơn điệu</sub>
 
 <p align="center"><kbd><img src="assets/a33cnbcn6el.png" width="80%"></kbd></p>
 
@@ -659,7 +677,8 @@
 
 <a id="node-m779doj"></a>
 
-###### Định lý biến đổi hàm mật độ
+###### Theorem 2.1.5 — proof by differentiation of CDF
+<sub>Định lý 2.1.5 — chứng minh qua đạo hàm của CDF</sub>
 
 <p align="center"><kbd><img src="assets/znmc5ok4r7.png" width="80%"></kbd></p>
 
@@ -743,7 +762,8 @@
 
 <a id="node-rpp5mf7"></a>
 
-###### Phân bố Gamma ngược
+###### Inverted gamma — deriving PDF of 1/X
+<sub>Gamma nghịch đảo — tìm PDF của 1/X</sub>
 
 <p align="center"><kbd><img src="assets/2snoj045qar.png" width="80%"></kbd></p>
 
@@ -814,7 +834,8 @@
 
 <a id="node-6yi0r3h"></a>
 
-###### PDF của Y=X²
+###### Transformation Y = X² — non-monotone analysis via CDF
+<sub>Biến đổi Y = X² — phân tích hàm không đơn điệu qua CDF</sub>
 
 > ▶ **Video 1/1** bắt đầu ở note này (note 11/15) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -1006,13 +1027,14 @@
 > **💡 Deeper notes**
 > - Để biểu thức của hàm mật độ f_Y(y) hoàn chỉnh trên toàn bộ trục số thực R, nên viết kết quả dưới dạng hàm từng khúc (piecewise) kèm điều kiện f_Y(y) = 0 khi y <= 0.
 
-**🔗 See also:** [Bổ đề Chi-square](./53_sampling_from_the_normal_distribution.md#node-udtt0nq)
+**🔗 See also:** [Theorem 5.3.1 — lemma 5.3.2: properties of chi-squared distribution](./53_sampling_from_the_normal_distribution.md#node-udtt0nq)
 
 <br>
 
 <a id="node-hbxp4xf"></a>
 
-###### Chuyển đổi PDF biến ngẫu nhiên
+###### Theorem 2.1.8 — statement and proof outline
+<sub>Định lý 2.1.8 — phát biểu và phác thảo chứng minh</sub>
 
 <p align="center"><kbd><img src="assets/rvd4h4583u.png" width="80%"></kbd></p>
 
@@ -1271,7 +1293,8 @@
 
 <a id="node-f14tr9i"></a>
 
-###### Phân phối Chi-squared từ Y=X²
+###### Theorem 2.1.8 — application to standard normal squared giving χ²₁
+<sub>Định lý 2.1.8 — ứng dụng cho bình phương chuẩn tắc ra χ²₁</sub>
 
 <p align="center"><kbd><img src="assets/3fc22t50ro3.png" width="80%"></kbd></p>
 
@@ -1294,13 +1317,14 @@
 > **💡 Deeper notes**
 > - Cần lưu ý thêm về số bậc tự do: $Y = X^2$ với $X \sim \mathcal{N}(0, 1)$ là phân phối Chi bình phương với đúng 1 bậc tự do ($\\chi^2_1$), dạng tổng quát $\\chi^2_k$ sẽ là tổng bình phương của $k$ biến chuẩn tắc độc lập.
 
-**🔗 See also:** [Bổ đề Chi-square](./53_sampling_from_the_normal_distribution.md#node-udtt0nq)
+**🔗 See also:** [Theorem 5.3.1 — lemma 5.3.2: properties of chi-squared distribution](./53_sampling_from_the_normal_distribution.md#node-udtt0nq)
 
 <br>
 
 <a id="node-pxfeoev"></a>
 
-###### Tính phổ quát của Uniform(0,1)
+###### Theorem 2.1.10 — statement and quantile function intuition
+<sub>Định lý 2.1.10 — phát biểu và trực giác về hàm phân vị</sub>
 
 <p align="center"><kbd><img src="assets/k409q48d68h.png" width="80%"></kbd></p>
 
@@ -1428,13 +1452,14 @@
 > y, vốn dĩ tất cả các x từ x1 tới x2 đều thỏa)  hay range sẽ là -inf, x1 thay vì
 > mọi range -inf x với x từ x1 đến x2 đều có F là y.
 
-**🔗 See also:** [Biến đổi tích phân xác suất](./56_generating_random_sample.md#node-ezy1q8o)
+**🔗 See also:** [Inverse CDF method — theorem 2.1.10 and probability integral transform](./56_generating_random_sample.md#node-ezy1q8o)
 
 <br>
 
 <a id="node-gk21cay"></a>
 
-###### Biến đổi CDF sang Unif(0,1)
+###### Theorem 2.1.10 — proof of transformation to Uniform(0,1)
+<sub>Định lý 2.1.10 — chứng minh phép biến đổi sang Uniform(0,1)</sub>
 
 <p align="center"><kbd><img src="assets/llgcdlkoo9.png" width="80%"></kbd></p>
 
