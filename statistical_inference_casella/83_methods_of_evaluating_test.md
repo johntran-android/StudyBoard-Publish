@@ -3,6 +3,76 @@
 📊 **Progress:** `53` Notes | `64` Screenshots | `7` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**54 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 54 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Đánh giá chất lượng kiểm định giả thuyết](#node-htj9wfs) |
+| 2 | [Sai lầm và vùng bác bỏ](#node-qbi9ma9) |
+| 3 | [Khái niệm hàm công suất kiểm định](#node-bksfmes) |
+| 4 | [Kiểm định giả thuyết nhị thức](#node-qxpdaeg) |
+| 5 | [Kiểm định LRT Phân phối Chuẩn](#node-23bm9zy) |
+| 6 | [Hàm lực β(θ) phân phối chuẩn](#node-55xkcix) |
+| 7 | [Xác định cỡ mẫu bằng hàm lực](#node-xi0y2b7) |
+| 8 | [Kiểm soát sai lầm kiểm định giả thuyết](#node-twddvnv) |
+| 9 | [Quy tắc tra bảng Z](#node-rbze5n3) |
+| 10 | [Size và Level α test](#node-zxo9ogt) |
+| 11 | [Ưu tiên tránh lỗi loại I](#node-njf27mc) |
+| 12 | [Kiểm định tỉ số khả dĩ cỡ α](#node-8t9g9rt) |
+| 13 | [Ảnh hưởng Θ0 trong kiểm định](#node-csqvj7r) |
+| 14 | [Điểm cắt phân phối xác suất](#node-ib3olsc) |
+| 15 | [Kiểm định hợp-giao cỡ α](#node-aruspge) |
+| 16 | [Đặc điểm kiểm định giả thuyết](#node-21ae20z) |
+| 17 | [Kiểm định LRT không chệch](#node-gca38ub) |
+| 18 | [Kiểm định giả thuyết tối ưu](#node-i8kwc7p) |
+| 19 | [Định lý Neyman-Pearson](#node-00oute9) |
+| 20 | [Chứng minh định lý Neyman-Pearson](#node-jagupr6) |
+| 21 | [Độc nhất UMP level α test](#node-lw0vn5b) |
+| 22 | [Kiểm định UMP với thống kê đủ](#node-qawk1aq) |
+| 23 | [Chứng minh kiểm định UMP α](#node-de2hwk8) |
+| 24 | [Kiểm định UMP nhị thức](#node-u1a707d) |
+| 25 | [Kiểm định UMP tham số trung bình](#node-kd3nfb2) |
+| 26 | [Kiểm định UMP giả thuyết phức hợp](#node-ibjxbz4) |
+| 27 | [Định nghĩa Tỉ số Khả năng Đơn điệu](#node-czw18og) |
+| 28 | [Kiểm định UMP bằng MLR](#node-r9it3lg) |
+| 29 | [Kiểm định UMP theo Karlin-Rubin](#node-5yjxrsb) |
+| 30 | [Kiểm định, ước lượng và MSE](#node-2p2a5ur) |
+| 31 | [Test mức alpha và kích thước](#node-2k0efzk) |
+| 32 | [Không tồn tại UMP test](#node-66jeahy) |
+| 33 | [Kiểm định Hợp-Giao và Giao-Hợp](#node-ajkikjr) |
+| 34 | [Quan hệ T(x) và λ(x)](#node-oaiy187) |
+| 35 | [Quan hệ UIT-LRT hai phía](#node-27dn67w) |
+| 36 | [Lợi ích kiểm định giao liên hiệp](#node-ie7qjx1) |
+| 37 | [Định lý cỡ của IUT](#node-ao26tgd) |
+| 38 | [Cấp độ kiểm định UIT, IUT](#node-h45l6rn) |
+| 39 | [Kích thước kiểm định IUT](#node-1te0ejj) |
+| 40 | [Kiểm định giao-hợp](#node-9tj4tij) |
+| 41 | [Kích thước test và p-value](#node-mlq6voe) |
+| 42 | [Định nghĩa và tính chất p-value](#node-ymx7htu) |
+| 43 | [Định nghĩa p-value hợp lệ](#node-hqaq0hw) |
+| 44 | [P-value và phân phối Uniform](#node-aax4fpl) |
+| 45 | [P-value kiểm định hai phía](#node-yn1ggv1) |
+| 46 | [P-value một phía của LRT](#node-678mezi) |
+| 47 | [P-value qua thống kê đủ](#node-e7v2aj1) |
+| 48 | [Kiểm định chính xác Fisher](#node-29b2q27) |
+| 49 | [Loss Function Optimality](#node-7n5m9pk) |
+| 50 | [Hàm loss 0-1 tổng quát](#node-wm8y6m7) |
+| 51 | [Cách tính hàm rủi ro](#node-zzb4ycu) |
+| 52 | [Rủi ro kiểm định UMP](#node-o7dx7qm) |
+| 53 | [Hàm rủi ro của kiểm định](#node-n8tzfeq) |
+| 54 | [Hàm tổn thất kiểm định](#node-9giw7k8) |
+
+</details>
+
+---
+
 <a id="node-nxql2js"></a>
 
 <br>
