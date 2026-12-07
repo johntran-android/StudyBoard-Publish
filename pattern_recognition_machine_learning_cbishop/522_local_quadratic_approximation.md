@@ -8,12 +8,14 @@
 
 ### 🗺️ Bản đồ mục này
 
-**4 note · 2 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**4 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [5.2.2 Local Quadratic Approximation](#node-tn8apr4)
-2. [Local Quadratic Approximation](#node-m4ct289) · ▶ [Video 1: Vì sao ma trận chuyển cơ sở lại có dạng U^-1 V?](https://www.youtube.com/watch?v=Rzqf70LRGXU) · ▶ [Video 2: Vì sao trị riêng Hessian H quyết định trục elip hàm lỗi E(w)?](https://www.youtube.com/watch?v=Vb8O7m3jSBQ)
-3. [Positive Definite Hessian Matrix](#node-b0ew8l7)
-4. [Exercise 5.12 Local Minimum Condition](#node-ukztrdt)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [5.2.2 Local Quadratic Approximation](#node-tn8apr4) |  |
+| 2 | [Local Quadratic Approximation](#node-m4ct289) | [▶ Video 1](https://www.youtube.com/watch?v=Rzqf70LRGXU) · [▶ Video 2](https://www.youtube.com/watch?v=Vb8O7m3jSBQ)<br><sub>Vì sao ma trận chuyển cơ sở lại có dạng U^-1 V?</sub><br><sub>Vì sao trị riêng Hessian H quyết định trục elip hàm lỗi E(w)?</sub> |
+| 3 | [Positive Definite Hessian Matrix](#node-b0ew8l7) |  |
+| 4 | [Exercise 5.12 Local Minimum Condition](#node-ukztrdt) |  |
 
 ---
 
