@@ -12,17 +12,24 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Section 3.4 Bayesian Model Comparison](#node-4d86aho) |  |
-| 2 | [Bayesian Model Comparison](#node-mg5ehv8) | [▶ Video 1](https://www.youtube.com/watch?v=tycNSi6cf2E) |
-| 3 | [Model Evidence and Bayes Factor](#node-5ef8t75) |  |
-| 4 | [Predictive Distribution as Mixture](#node-n24grkd) |  |
-| 5 | [Model Selection and Model Evidence](#node-tmo40n6) |  |
-| 6 | [Model Evidence and Marginal Likelihood](#node-dmy6nc7) |  |
-| 7 | [Model Evidence Approximation](#node-qzhn5db) |  |
-| 8 | [Marginal Likelihood Approximation](#node-3bm8r68) |  |
-| 9 | [Model Evidence and Complexity](#node-l55vqkg) |  |
-| 10 | [Bayesian Model Comparison](#node-7rkr8xy) |  |
-| 11 | [Độ nhạy của model evidence](#node-w40fj3i) |  |
+| | **Section 3.4 — Introduction** · Mục 3.4 — Mở đầu | |
+| 1 | [Introduction — motivation and advantages of the Bayesian approach](#node-4d86aho)<br><sub>Mở đầu — động lực và ưu điểm của cách tiếp cận Bayes</sub> |  |
+| | **Bayesian model comparison framework** · Khuôn khổ so sánh mô hình theo Bayes | |
+| 2 | [Framework — definition of models and comparison goals](#node-mg5ehv8)<br><sub>Khuôn khổ — định nghĩa mô hình và mục tiêu so sánh</sub> | [▶ Video 1](https://www.youtube.com/watch?v=tycNSi6cf2E)<br><sub>Bayesian Model Comparison — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 3 | [Framework — model evidence, priors, and Bayes factor](#node-5ef8t75)<br><sub>Khuôn khổ — bằng chứng mô hình, tiên nghiệm và thừa số Bayes</sub> |  |
+| | **Model averaging and model selection** · Trung bình hóa và lựa chọn mô hình | |
+| 4 | [Averaging and selection — predictive distribution as mixture](#node-n24grkd)<br><sub>Trung bình và lựa chọn — phân phối dự đoán dạng hỗn hợp</sub> |  |
+| 5 | [Averaging and selection — point selection versus full averaging](#node-tmo40n6)<br><sub>Trung bình và lựa chọn — lựa chọn điểm so với trung bình hóa đầy đủ</sub> |  |
+| | **Marginal likelihood and Occam factor** · Hợp lý biên và thừa số Occam | |
+| 6 | [Occam factor — marginal likelihood via parameter integration](#node-dmy6nc7)<br><sub>Thừa số Occam — hợp lý biên qua tích phân loại bỏ tham số</sub> |  |
+| 7 | [Occam factor — evidence approximation (1/2): one-parameter derivation](#node-qzhn5db)<br><sub>Thừa số Occam — xấp xỉ bằng chứng (1/2): dẫn xuất với một tham số</sub> |  |
+| 8 | [Occam factor — evidence approximation (2/2): complexity penalty interpretation](#node-3bm8r68)<br><sub>Thừa số Occam — xấp xỉ bằng chứng (2/2): Ý nghĩa phạt độ phức tạp</sub> |  |
+| | **Occam's razor and model complexity** · Lưỡi dao Occam và độ phức tạp mô hình | |
+| 9 | [Occam's razor — evidence distribution over datasets](#node-l55vqkg)<br><sub>Lưỡi dao Occam — phân phối bằng chứng trên không gian tập dữ liệu</sub> |  |
+| | **Average Bayes factor and KL divergence** · Thừa số Bayes trung bình và khoảng cách KL | |
+| 10 | [KL divergence — expectation of log Bayes factor favoring true model](#node-7rkr8xy)<br><sub>Khoảng cách KL — kỳ vọng log thừa số Bayes ưu tiên mô hình thực</sub> |  |
+| | **Limitations of Bayesian model comparison** · Hạn chế của so sánh mô hình theo Bayes | |
+| 11 | [Limitations — sensitivity to prior distributions](#node-w40fj3i)<br><sub>Hạn chế — độ nhạy cảm với phân phối tiên nghiệm</sub> |  |
 
 ---
 
@@ -32,7 +39,8 @@
 
 <a id="node-4d86aho"></a>
 
-## Section 3.4 Bayesian Model Comparison
+## Introduction — motivation and advantages of the Bayesian approach
+<sub>Mở đầu — động lực và ưu điểm của cách tiếp cận Bayes</sub>
 
 <p align="center"><kbd><img src="assets/0ze59meze2vk.png" width="80%"></kbd></p>
 
@@ -71,7 +79,8 @@
 
 <a id="node-mg5ehv8"></a>
 
-### Bayesian Model Comparison
+### Framework — definition of models and comparison goals
+<sub>Khuôn khổ — định nghĩa mô hình và mục tiêu so sánh</sub>
 
 > ▶ **Video 1/1** bắt đầu ở note này (note 2/11) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -196,13 +205,14 @@
 > - Trong công thức Bayes cho mô hình, thành phần p(D|M_i) được gọi là model evidence (hoặc marginal likelihood). Đây không phải là hàm likelihood thông thường mà là tích phân triệt tiêu tham số bên trong mô hình: p(D|M_i) = ∫ p(D|w, M_i) p(w|M_i) dw.
 > - Ở mẫu số f(D), theo luật xác suất tổng (sum rule), nó là tổng rời rạc qua tất cả L mô hình: p(D) = ∑_{j=1}^L p(D|M_j) p(M_j).
 
-**🔗 See also:** [Model Evidence and Complexity](#node-l55vqkg)
+**🔗 See also:** [Occam's razor — evidence distribution over datasets](#node-l55vqkg)
 
 <br>
 
 <a id="node-5ef8t75"></a>
 
-#### Model Evidence and Bayes Factor
+#### Framework — model evidence, priors, and Bayes factor
+<sub>Khuôn khổ — bằng chứng mô hình, tiên nghiệm và thừa số Bayes</sub>
 
 <p align="center"><kbd><img src="assets/k9q5rh88uuj.png" width="80%"></kbd></p>
 
@@ -274,13 +284,14 @@
 > **💡 Deeper notes**
 > - Khi nói 'lấy trung bình mọi giá trị khả dĩ của parameter', về mặt toán học chính xác là lấy tích phân kỳ vọng có trọng số theo phân phối tiên nghiệm của tham số: p(D|M) = ∫ p(D|w, M) p(w|M) dw.
 
-**🔗 See also:** [Marginal Likelihood Approximation](#node-3bm8r68) · [Bayesian Model Comparison](#node-7rkr8xy)
+**🔗 See also:** [Occam factor — evidence approximation (2/2): complexity penalty interpretation](#node-3bm8r68) · [KL divergence — expectation of log Bayes factor favoring true model](#node-7rkr8xy)
 
 <br>
 
 <a id="node-n24grkd"></a>
 
-##### Predictive Distribution as Mixture
+##### Averaging and selection — predictive distribution as mixture
+<sub>Trung bình và lựa chọn — phân phối dự đoán dạng hỗn hợp</sub>
 
 <p align="center"><kbd><img src="assets/kwccpvuo3k.png" width="80%"></kbd></p>
 
@@ -383,7 +394,8 @@
 
 <a id="node-tmo40n6"></a>
 
-###### Model Selection and Model Evidence
+###### Averaging and selection — point selection versus full averaging
+<sub>Trung bình và lựa chọn — lựa chọn điểm so với trung bình hóa đầy đủ</sub>
 
 <p align="center"><kbd><img src="assets/xn0guxtuv2e.png" width="80%"></kbd></p>
 
@@ -411,7 +423,8 @@
 
 <a id="node-dmy6nc7"></a>
 
-###### Model Evidence and Marginal Likelihood
+###### Occam factor — marginal likelihood via parameter integration
+<sub>Thừa số Occam — hợp lý biên qua tích phân loại bỏ tham số</sub>
 
 <p align="center"><kbd><img src="assets/oq6sviqwik.png" width="80%"></kbd></p>
 
@@ -552,7 +565,8 @@
 
 <a id="node-qzhn5db"></a>
 
-###### Model Evidence Approximation
+###### Occam factor — evidence approximation (1/2): one-parameter derivation
+<sub>Thừa số Occam — xấp xỉ bằng chứng (1/2): dẫn xuất với một tham số</sub>
 
 <p align="center"><kbd><img src="assets/ocexek5e5ra.png" width="80%"></kbd></p>
 
@@ -706,7 +720,8 @@
 
 <a id="node-3bm8r68"></a>
 
-###### Marginal Likelihood Approximation
+###### Occam factor — evidence approximation (2/2): complexity penalty interpretation
+<sub>Thừa số Occam — xấp xỉ bằng chứng (2/2): Ý nghĩa phạt độ phức tạp</sub>
 
 <p align="center"><kbd><img src="assets/sjbxv70235f.png" width="80%"></kbd></p>
 
@@ -875,13 +890,14 @@
 > **💡 Deeper notes**
 > - Xấp xỉ (3.71) và (3.72) dựa trên giả định rất đơn giản hóa (prior phân phối đều trên bề rộng Δw_prior, posterior khu trú trong bề rộng Δw_posterior, và các chiều tham số độc lập nhau). Ở phần sau của giáo trình, xấp xỉ Laplace dựa trên phân phối Gaussian quanh mode MAP sẽ cung cấp công thức tổng quát và chặt chẽ hơn (thông qua định thức của ma trận Hessian).
 
-**🔗 See also:** [Model Evidence and Bayes Factor](#node-5ef8t75) · [Model Evidence and Occam Factor](./441_model_comparison_and_bic.md#node-vwb8lk4)
+**🔗 See also:** [Framework — model evidence, priors, and Bayes factor](#node-5ef8t75) · [Model evidence — likelihood formulation and notation](./441_model_comparison_and_bic.md#node-vwb8lk4)
 
 <br>
 
 <a id="node-l55vqkg"></a>
 
-###### Model Evidence and Complexity
+###### Occam's razor — evidence distribution over datasets
+<sub>Lưỡi dao Occam — phân phối bằng chứng trên không gian tập dữ liệu</sub>
 
 <p align="center"><kbd><img src="assets/our06oh0z0k.png" width="80%"></kbd></p>
 
@@ -960,13 +976,14 @@
 > **💡 Deeper notes**
 > - Cần lưu ý thêm rằng giả định các đường cong dạng hộp phẳng (như trong hình vẽ minh họa 3.13) chỉ là sơ đồ khái niệm trực quan; trong thực tế, phân phối biên p(D|M) thường có dạng phức tạp với các đỉnh tập trung ở các vùng dữ liệu mà mô hình có prior mass lớn.
 
-**🔗 See also:** [Bayesian Model Comparison](#node-mg5ehv8) · [Model Evidence and Occam Factor](./441_model_comparison_and_bic.md#node-vwb8lk4)
+**🔗 See also:** [Framework — definition of models and comparison goals](#node-mg5ehv8) · [Model evidence — likelihood formulation and notation](./441_model_comparison_and_bic.md#node-vwb8lk4)
 
 <br>
 
 <a id="node-7rkr8xy"></a>
 
-###### Bayesian Model Comparison
+###### KL divergence — expectation of log Bayes factor favoring true model
+<sub>Khoảng cách KL — kỳ vọng log thừa số Bayes ưu tiên mô hình thực</sub>
 
 <p align="center"><kbd><img src="assets/7vb67j3w6bn.png" width="80%"></kbd></p>
 
@@ -1048,13 +1065,14 @@
 > **💡 Deeper notes**
 > - Trong sách, Bishop viết 'expected Bayes factor' nhưng công thức (3.73) thực chất là 'expected log Bayes factor'. Ghi chú của bạn đã nhận diện và xử lý trực tiếp trên ln, điều này hoàn toàn chuẩn xác về mặt toán học.
 
-**🔗 See also:** [Model Evidence and Bayes Factor](#node-5ef8t75) · [KL-divergence và tính chất](./16_information_theory.md#node-hh2wohi)
+**🔗 See also:** [Framework — model evidence, priors, and Bayes factor](#node-5ef8t75) · [Relative entropy — proof: non-negativity of KL divergence](./16_information_theory.md#node-hh2wohi)
 
 <br>
 
 <a id="node-w40fj3i"></a>
 
-###### Độ nhạy của model evidence
+###### Limitations — sensitivity to prior distributions
+<sub>Hạn chế — độ nhạy cảm với phân phối tiên nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/xub7au8bux.png" width="80%"></kbd></p>
 
