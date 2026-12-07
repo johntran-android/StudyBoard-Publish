@@ -3,6 +3,27 @@
 📊 **Progress:** `9` Notes | `11` Screenshots | `7` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**9 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Phân tách ma trận và hoán vị](#node-849jazn) |
+| 2 | [Khử Gauss và phân tích PA=LU](#node-urjdyzl) |
+| 3 | [Khử Gauss: Hoán vị và Khử](#node-jystblw) |
+| 4 | [Ưu điểm xoay cột ma trận thưa](#node-bjwjvof) |
+| 5 | [Phân tích LU matrix chữ nhật](#node-6eq73rc) |
+| 6 | [Phân tích Cholesky và công thức](#node-xbi82tp) |
+| 7 | [Hoán vị ma trận trong Cholesky](#node-dqryyvr) |
+| 8 | [Ứng dụng phân tách Cholesky](#node-3z2h35t) |
+| 9 | [Phân tích QR và Gram-Schmidt](#node-1eq3gxk) |
+
+---
+
 <a id="node-ct1hqwj"></a>
 
 <br>
