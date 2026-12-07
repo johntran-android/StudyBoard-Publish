@@ -12,20 +12,26 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Tập linearized feasible direction](#node-169mbi2) |  |
-| 2 | [Điều kiện tối ưu bậc hai](#node-g3ykkko) |  |
-| 3 | [Definition of the Critical Cone](#node-jebihq1) |  |
-| 4 | [Điều kiện bậc hai (bản sao) (bản sao)](#node-yaiknjh) |  |
-| 5 | [The Critical Cone in Constrained Optimization](#node-d7g2kxg) |  |
-| 6 | [Second-Order Necessary Conditions](#node-65rewas) |  |
-| 7 | [Second-Order Sufficient Conditions](#node-dxoyw3c) |  |
-| 8 | [Second-Order Sufficient Condition Proof](#node-o77d3vi) |  |
-| 9 | [Quadratic Growth Proof by Contradiction](#node-tn1n933) |  |
-| 10 | [Lagrangian Function and Taylor Approximation](#node-g5d51xq) |  |
-| 11 | [Điều kiện tối ưu KKT](#node-hl4nx39) |  |
-| 12 | [Example 12.9 Nonconvex Constrained Optimization](#node-em6wh1p) |  |
-| 13 | [Second-Order Conditions and Projected Hessians](#node-fe62xya) | [▶ Video 1](https://youtu.be/oS8uhtEOI9w) |
-| 14 | [Bản chất phân rã QR](#node-cok7zlx) |  |
+| | **Critical cone** · Nón tới hạn | |
+| 1 | [Critical cone — linearized feasible direction set](#node-169mbi2)<br><sub>Nón tới hạn — tập các hướng chấp nhận được tuyến tính hóa</sub> |  |
+| 2 | [Critical cone — motivation from first-order conditions](#node-g3ykkko)<br><sub>Nón tới hạn — động lực từ điều kiện bậc nhất</sub> |  |
+| 3 | [Critical cone — definition](#node-jebihq1)<br><sub>Nón tới hạn — định nghĩa</sub> |  |
+| 4 | [Critical cone — orthogonality to objective gradient](#node-yaiknjh)<br><sub>Nón tới hạn — tính trực giao với gradient hàm mục tiêu</sub> |  |
+| 5 | [Critical cone — geometric illustration](#node-d7g2kxg)<br><sub>Nón tới hạn — minh họa hình học</sub> |  |
+| | **Theorem 12.5 — Second-order necessary conditions** · Định lý 12.5 — Điều kiện cần bậc hai | |
+| 6 | [Theorem 12.5 — statement and intuition](#node-65rewas)<br><sub>Định lý 12.5 — phát biểu và trực giác</sub> |  |
+| | **Theorem 12.6 — Second-order sufficient conditions** · Định lý 12.6 — Điều kiện đủ bậc hai | |
+| 7 | [Theorem 12.6 — statement and motivation](#node-dxoyw3c)<br><sub>Định lý 12.6 — phát biểu và động lực</sub> |  |
+| 8 | [Theorem 12.6 — proof (1/3): normalized critical cone](#node-o77d3vi)<br><sub>Định lý 12.6 — chứng minh (1/3): nón tới hạn chuẩn hóa</sub> |  |
+| 9 | [Theorem 12.6 — proof (2/3): contradiction setup and limiting direction](#node-tn1n933)<br><sub>Định lý 12.6 — chứng minh (2/3): thiết lập phản chứng và hướng giới hạn</sub> |  |
+| 10 | [Theorem 12.6 — proof (3/3): taylor expansion and contradiction](#node-g5d51xq)<br><sub>Định lý 12.6 — chứng minh (3/3): khai triển Taylor và mâu thuẫn</sub> |  |
+| | **Example 12.8 — Second-order conditions for Example 12.2** · Ví dụ 12.8 — Điều kiện bậc hai cho Ví dụ 12.2 | |
+| 11 | [Example 12.8 — verification of KKT and sufficiency](#node-hl4nx39)<br><sub>Ví dụ 12.8 — kiểm tra KKT và tính đủ</sub> |  |
+| | **Example 12.9 — Nonconvex constrained optimization** · Ví dụ 12.9 — Tối ưu có ràng buộc không lồi | |
+| 12 | [Example 12.9 — analysis of stationary points and sufficiency](#node-em6wh1p)<br><sub>Ví dụ 12.9 — phân tích điểm dừng và tính đủ</sub> |  |
+| | **Second-order conditions and projected Hessians** · Điều kiện bậc hai và Hessian chiếu | |
+| 13 | [Projected Hessians — practical verification via null space](#node-fe62xya)<br><sub>Hessian chiếu — kiểm tra thực tế qua không gian không</sub> | [▶ Video 1](https://youtu.be/oS8uhtEOI9w)<br><sub>Second-Order Conditions and Projected Hessians — Numerical Optimization_J.Nocedal</sub> |
+| 14 | [Projected Hessians — null-space basis via QR factorization](#node-cok7zlx)<br><sub>Hessian chiếu — cơ sở không gian không qua phân rã QR</sub> |  |
 
 ---
 
@@ -35,7 +41,8 @@
 
 <a id="node-169mbi2"></a>
 
-## Tập linearized feasible direction
+## Critical cone — linearized feasible direction set
+<sub>Nón tới hạn — tập các hướng chấp nhận được tuyến tính hóa</sub>
 
 <p align="center"><kbd><img src="assets/3ngeh3a6oni.png" width="80%"></kbd></p>
 
@@ -103,13 +110,14 @@
 >
 > Ghi chú xuất sắc, giải thích rất rõ ràng và chính xác bản chất của việc tuyến tính hóa ràng buộc bằng khai triển Taylor bậc nhất. Bạn chỉ cần lưu ý một vài lỗi chính tả nhỏ ở phần công thức (như ghi thiếu dấu * ở x-x* và viết nhầm chỉ số c1, c2) để ghi chú hoàn hảo hơn.
 
-**🔗 See also:** [Definition of the Critical Cone](#node-jebihq1)
+**🔗 See also:** [Critical cone — definition](#node-jebihq1)
 
 <br>
 
 <a id="node-g3ykkko"></a>
 
-### Điều kiện tối ưu bậc hai
+### Critical cone — motivation from first-order conditions
+<sub>Nón tới hạn — động lực từ điều kiện bậc nhất</sub>
 
 <p align="center"><kbd><img src="assets/wsu2vl7s5s8.png" width="80%"></kbd></p>
 
@@ -249,7 +257,8 @@
 
 <a id="node-jebihq1"></a>
 
-#### Definition of the Critical Cone
+#### Critical cone — definition
+<sub>Nón tới hạn — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/7gm57itms5m.png" width="80%"></kbd></p>
 
@@ -389,13 +398,14 @@
 >
 > Ghi chú giải thích rất chính xác và trực quan về Critical Cone thông qua ví dụ cụ thể, đặc biệt là phần minh họa hình học và ý nghĩa vật lý của nhân tử Lagrange $\lambda^*$. Bài viết xuất sắc, không có điểm yếu nào đáng kể về mặt lý thuyết toán học tối ưu.
 
-**🔗 See also:** [Tập linearized feasible direction](#node-169mbi2)
+**🔗 See also:** [Critical cone — linearized feasible direction set](#node-169mbi2)
 
 <br>
 
 <a id="node-yaiknjh"></a>
 
-##### Điều kiện bậc hai (bản sao) (bản sao)
+##### Critical cone — orthogonality to objective gradient
+<sub>Nón tới hạn — tính trực giao với gradient hàm mục tiêu</sub>
 
 <p align="center"><kbd><img src="assets/fg8rk4kkrxb.png" width="80%"></kbd></p>
 
@@ -471,7 +481,8 @@
 
 <a id="node-d7g2kxg"></a>
 
-###### The Critical Cone in Constrained Optimization
+###### Critical cone — geometric illustration
+<sub>Nón tới hạn — minh họa hình học</sub>
 
 <p align="center"><kbd><img src="assets/lsxgj6zehga.png" width="80%"></kbd></p>
 
@@ -577,7 +588,8 @@
 
 <a id="node-65rewas"></a>
 
-###### Second-Order Necessary Conditions
+###### Theorem 12.5 — statement and intuition
+<sub>Định lý 12.5 — phát biểu và trực giác</sub>
 
 <p align="center"><kbd><img src="assets/iqq18q0oh89.png" width="80%"></kbd></p>
 
@@ -810,7 +822,8 @@ abla c_i(x^*)^T w$ và nó chỉ triệt tiêu khi nhân với $\lambda_i^*$ tro
 
 <a id="node-dxoyw3c"></a>
 
-###### Second-Order Sufficient Conditions
+###### Theorem 12.6 — statement and motivation
+<sub>Định lý 12.6 — phát biểu và động lực</sub>
 
 <p align="center"><kbd><img src="assets/r7obdfsv2yg.png" width="80%"></kbd></p>
 
@@ -898,13 +911,14 @@ abla c_i(x^*)^T w$ và nó chỉ triệt tiêu khi nhân với $\lambda_i^*$ tro
 >
 > Ghi chú rất xuất sắc, thể hiện sự hiểu biết sâu sắc và trực giác tốt về điều kiện tối ưu (KKT, nón tới hạn và điều kiện đủ bậc hai). Bạn nên lưu ý thêm ký hiệu chính xác của các ràng buộc đẳng thức và bất đẳng thức khi viết biểu thức Lagrangian để hoàn thiện hơn.
 
-**🔗 See also:** [Example 16.2 Quadratic Programming Problem](./161_equality_constrained_quadratic_programs.md#node-uskk83z)
+**🔗 See also:** [Example 16.2 — first-order conditions and gradient derivation](./161_equality_constrained_quadratic_programs.md#node-uskk83z)
 
 <br>
 
 <a id="node-o77d3vi"></a>
 
-###### Second-Order Sufficient Condition Proof
+###### Theorem 12.6 — proof (1/3): normalized critical cone
+<sub>Định lý 12.6 — chứng minh (1/3): nón tới hạn chuẩn hóa</sub>
 
 <p align="center"><kbd><img src="assets/p0jeqmiss89.png" width="80%"></kbd></p>
 
@@ -984,7 +998,8 @@ abla c_i(x^*)^T w$ và nó chỉ triệt tiêu khi nhân với $\lambda_i^*$ tro
 
 <a id="node-tn1n933"></a>
 
-###### Quadratic Growth Proof by Contradiction
+###### Theorem 12.6 — proof (2/3): contradiction setup and limiting direction
+<sub>Định lý 12.6 — chứng minh (2/3): thiết lập phản chứng và hướng giới hạn</sub>
 
 <p align="center"><kbd><img src="assets/prg79jzms3.png" width="80%"></kbd></p>
 
@@ -1080,7 +1095,8 @@ abla c_i(x^*)^T w$ và nó chỉ triệt tiêu khi nhân với $\lambda_i^*$ tro
 
 <a id="node-g5d51xq"></a>
 
-###### Lagrangian Function and Taylor Approximation
+###### Theorem 12.6 — proof (3/3): taylor expansion and contradiction
+<sub>Định lý 12.6 — chứng minh (3/3): khai triển Taylor và mâu thuẫn</sub>
 
 <p align="center"><kbd><img src="assets/67j4yr21tto.png" width="80%"></kbd></p>
 
@@ -1654,7 +1670,8 @@ abla c_i(x^*)^T w$ và nó chỉ triệt tiêu khi nhân với $\lambda_i^*$ tro
 
 <a id="node-hl4nx39"></a>
 
-###### Điều kiện tối ưu KKT
+###### Example 12.8 — verification of KKT and sufficiency
+<sub>Ví dụ 12.8 — kiểm tra KKT và tính đủ</sub>
 
 <p align="center"><kbd><img src="assets/06b5hgqvciy3.png" width="80%"></kbd></p>
 
@@ -1721,7 +1738,8 @@ abla c_i(x^*)^T w$ và nó chỉ triệt tiêu khi nhân với $\lambda_i^*$ tro
 
 <a id="node-em6wh1p"></a>
 
-###### Example 12.9 Nonconvex Constrained Optimization
+###### Example 12.9 — analysis of stationary points and sufficiency
+<sub>Ví dụ 12.9 — phân tích điểm dừng và tính đủ</sub>
 
 <p align="center"><kbd><img src="assets/3nlzzw6u7e4.png" width="80%"></kbd></p>
 
@@ -1851,7 +1869,8 @@ abla c_i(x^*)^T w$ và nó chỉ triệt tiêu khi nhân với $\lambda_i^*$ tro
 
 <a id="node-fe62xya"></a>
 
-###### Second-Order Conditions and Projected Hessians
+###### Projected Hessians — practical verification via null space
+<sub>Hessian chiếu — kiểm tra thực tế qua không gian không</sub>
 
 > ▶ **Video 1/1** bắt đầu ở note này (note 13/14) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -2064,7 +2083,8 @@ abla c_i(x^*)^T w$ và nó chỉ triệt tiêu khi nhân với $\lambda_i^*$ tro
 
 <a id="node-cok7zlx"></a>
 
-###### Bản chất phân rã QR
+###### Projected Hessians — null-space basis via QR factorization
+<sub>Hessian chiếu — cơ sở không gian không qua phân rã QR</sub>
 
 <p align="center"><kbd><img src="assets/rtak1pjye2.png" width="80%"></kbd></p>
 
@@ -2257,7 +2277,7 @@ abla c_i(x^*)^T w$ và nó chỉ triệt tiêu khi nhân với $\lambda_i^*$ tro
 > - Trong tính toán số thực tế (numerical linear algebra), phép phân tích QR thường dùng phản xạ Householder hoặc phép quay Givens thay vì Gram-Schmidt cổ điển để đảm bảo tính trực giao số học (loss of orthogonality).
 > - Khi R bị suy biến (rank-deficient), thuật toán phân tích QR có hoán vị cột (column pivoting: A^T P = Q R) giúp dồn các cột độc lập tuyến tính lên trước, tách R thành dạng khối tam giác trên khả nghịch và khối bằng 0, từ đó vẫn xác định được ma trận Z cho nullspace.
 
-**🔗 See also:** [QR Factorization for Y and Z](./153_elimination_of_variables.md#node-nlqpdrl)
+**🔗 See also:** [General reduction — QR factorization for well-conditioned bases](./153_elimination_of_variables.md#node-nlqpdrl)
 
 <br>
 
