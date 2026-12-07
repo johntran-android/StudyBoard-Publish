@@ -3,6 +3,41 @@
 📊 **Progress:** `24` Notes | `29` Screenshots | `19` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**23 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Phương pháp Newton sửa đổi Hessian](#node-att76s3) |
+| 2 | [Newton với sửa đổi Hessian](#node-ij80zd8) |
+| 3 | [Điều kiện hội tụ thuật toán 3.2](#node-xamqjj9) |
+| 4 | [Theorem 3.8](#node-f4zdhnw) |
+| 5 | [Hội tụ bậc hai Thuật toán 3.2](#node-dxmqa2m) |
+| 6 | [Hội tụ tuyến tính Hessian đơn trị](#node-ul5s5qx) |
+| 7 | [Sửa đổi giá trị riêng](#node-8iaysmh) |
+| 8 | [Các chiến lược sửa đổi Hessian](#node-a9edmoj) |
+| 9 | [Matrix delta a có Fnorm nhỏ nhất](#node-915bw72) |
+| 10 | [Delta A có cấu trúc diagonal và có spectral norm (L2 norm) nhỏ nhất](#node-o2shqb0) |
+| 11 | [Chiến lược chỉnh sửa ma trận](#node-7f8x060) |
+| 12 | [Cholesky với cộng ma trận đơn vị](#node-vo3sl8p) |
+| 13 | [Modified Cholesky factorization](#node-pwaeza0) |
+| 14 | [Giải thích cách tính L, D](#node-ijshp9n) |
+| 15 | [Thuật toán Cholesky LDLᵀ](#node-bapd4vr) |
+| 16 | [Phân tích Cholesky tiêu chuẩn](#node-m1ru7a4) |
+| 17 | [Cholesky Factorization chuẩn](#node-f1zouok) |
+| 18 | [Modified Cholesky Factorization](#node-nxpccgq) |
+| 19 | [Quay lại nói về ý nghĩa của thuật toán Modified Cholesky Factorization](#node-50cg30c) |
+| 20 | [Thuật toán Cholesky sửa đổi](#node-pcqci56) |
+| 21 | [Phân tích đối xứng bất định sửa đổi](#node-2ltif9d) |
+| 22 | [Ví dụ của P A Pᵀ = L B Lᵀ](#node-g9xdq5g) |
+| 23 | [Modified indefinite symmetric factorization](#node-qlg6w8b) |
+
+---
+
 <a id="node-t0gw9wr"></a>
 
 > [!NOTE]
