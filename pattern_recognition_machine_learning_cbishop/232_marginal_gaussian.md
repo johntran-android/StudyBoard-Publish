@@ -12,9 +12,11 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Phân phối Gaussian biên](#node-h2xysxl) |
-| 2 | [Hiệp phương sai phân phối biên Σaa](#node-tmn4pn3) |
-| 3 | [Phân phối Gaussian phân tách có điều kiện](#node-qwpga8o) |
+| | **Marginal Gaussian distribution** · Phân phối Gaussian biên |
+| 1 | [Marginal Gaussian — derivation (1/2): integration over kernel](#node-h2xysxl)<br><sub>Gaussian biên — chứng minh (1/2): tích phân qua kernel</sub> |
+| 2 | [Marginal Gaussian — derivation (2/2): simplifying covariance to Σaa](#node-tmn4pn3)<br><sub>Gaussian biên — chứng minh (2/2): rút gọn hiệp phương sai về Σaa</sub> |
+| | **Summary of partitioned Gaussians** · Tóm tắt phân phối Gaussian phân tách |
+| 3 | [Partitioned Gaussians — summary of conditional and marginal distributions](#node-qwpga8o)<br><sub>Gaussian phân tách — tóm tắt phân phối có điều kiện và phân phối biên</sub> |
 
 ---
 
@@ -24,7 +26,8 @@
 
 <a id="node-h2xysxl"></a>
 
-## Phân phối Gaussian biên
+## Marginal Gaussian — derivation (1/2): integration over kernel
+<sub>Gaussian biên — chứng minh (1/2): tích phân qua kernel</sub>
 
 <p align="center"><kbd><img src="assets/wz2qrszb0sd.png" width="80%"></kbd></p>
 
@@ -392,7 +395,8 @@
 
 <a id="node-tmn4pn3"></a>
 
-### Hiệp phương sai phân phối biên Σaa
+### Marginal Gaussian — derivation (2/2): simplifying covariance to Σaa
+<sub>Gaussian biên — chứng minh (2/2): rút gọn hiệp phương sai về Σaa</sub>
 
 <p align="center"><kbd><img src="assets/5u9tjlqhrew.png" width="80%"></kbd></p>
 
@@ -412,13 +416,14 @@
 >
 > Bài phân tích rất chính xác, nắm bắt được cả các công thức biến đổi và kết luận quan trọng về sự đơn giản hóa trong biểu diễn cho phân phối biên và có điều kiện. Để bài phân tích súc tích hơn, bạn có thể cân nhắc rút gọn một số phần diễn đạt.
 
-**🔗 See also:** [Tính chất phân phối biên Gaussian](./233_bayess_theorem_for_gaussian_variables.md#node-77d52im)
+**🔗 See also:** [Marginal distribution p(y) — mean and covariance](./233_bayess_theorem_for_gaussian_variables.md#node-77d52im)
 
 <br>
 
 <a id="node-qwpga8o"></a>
 
-#### Phân phối Gaussian phân tách có điều kiện
+#### Partitioned Gaussians — summary of conditional and marginal distributions
+<sub>Gaussian phân tách — tóm tắt phân phối có điều kiện và phân phối biên</sub>
 
 <p align="center"><kbd><img src="assets/qpdgwlytrwr.png" width="80%"></kbd></p>
 
@@ -470,7 +475,7 @@
 >
 > Bài tóm tắt rất đầy đủ và chính xác các kết quả về phân phối Gaussian phân hoạch, từ định nghĩa đến các công thức và minh họa hình ảnh. Phần giải thích về ý nghĩa của "Partitioned Gaussians" rất trực quan, giúp người đọc dễ hiểu hơn.
 
-**🔗 See also:** [Mô hình Gaussian tuyến tính](./231_conditional_gaussian.md#node-usyapsm)
+**🔗 See also:** [Conditional Gaussian (covariance) — final parameters and linear properties](./231_conditional_gaussian.md#node-usyapsm)
 
 <br>
 
