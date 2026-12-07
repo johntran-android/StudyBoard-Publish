@@ -12,13 +12,20 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Giá trị kỳ vọng và LOTUS](#node-p3585vu) |
-| 2 | [Giá trị kỳ vọng phân phối mũ](#node-1098w9n) |
-| 3 | [Phương pháp tính kỳ vọng Binomial](#node-didrq3g) |
-| 4 | [Đặc điểm phân phối Cauchy](#node-d6kf31i) |
-| 5 | [Nguồn gốc tính chất kỳ vọng](#node-qcu1zka) |
-| 6 | [EX: Giá trị dự đoán tốt nhất](#node-0loinmk) |
-| 7 | [LOTUS và tích phân từng phần](#node-4yspyxx) |
+| | **Definition 2.2.1 — Expected value and LOTUS** · Định nghĩa 2.2.1 — Giá trị kỳ vọng và LOTUS |
+| 1 | [Definition 2.2.1 — definition and LOTUS formula](#node-p3585vu)<br><sub>Định nghĩa 2.2.1 — định nghĩa và công thức LOTUS</sub> |
+| | **Example 2.2.2 — Expected value of exponential distribution** · Ví dụ 2.2.2 — Kỳ vọng của phân phối mũ |
+| 2 | [Example 2.2.2 — calculation using integration by parts](#node-1098w9n)<br><sub>Ví dụ 2.2.2 — tính toán bằng tích phân từng phần</sub> |
+| | **Example 2.2.3 — Expected value of binomial distribution** · Ví dụ 2.2.3 — Kỳ vọng của phân phối nhị thức |
+| 3 | [Example 2.2.3 — derivations using indicator variables and PMF](#node-didrq3g)<br><sub>Ví dụ 2.2.3 — các cách tính dùng biến chỉ thị và PMF</sub> |
+| | **Example 2.2.4 — Nonexistence of Cauchy mean** · Ví dụ 2.2.4 — Phân phối Cauchy không tồn tại kỳ vọng |
+| 4 | [Example 2.2.4 — undefined mean and divergence of E\|X\|](#node-d6kf31i)<br><sub>Ví dụ 2.2.4 — kỳ vọng không tồn tại và E\|X\| phân kỳ</sub> |
+| | **Theorem 2.2.5 — Properties of expected values** · Định lý 2.2.5 — Các tính chất của kỳ vọng |
+| 5 | [Theorem 2.2.5 — linearity and origin from integral properties](#node-qcu1zka)<br><sub>Định lý 2.2.5 — tính tuyến tính và nguồn gốc từ tích phân</sub> |
+| | **Best predictor — Minimizing mean squared error** · Giá trị dự đoán tốt nhất — Cực tiểu hóa sai số toàn phương trung bình |
+| 6 | [Best predictor — minimizing E(X - b)² via calculus](#node-0loinmk)<br><sub>Giá trị dự đoán tốt nhất — cực tiểu hóa E(X - b)² bằng giải tích</sub> |
+| | **LOTUS example — Expected value of -log(X)** · Ví dụ LOTUS — Kỳ vọng của -log(X) |
+| 7 | [LOTUS example — calculating E-log(X) via integration by parts](#node-4yspyxx)<br><sub>Ví dụ LOTUS — tính E-log(X) bằng tích phân từng phần</sub> |
 
 ---
 
@@ -28,7 +35,8 @@
 
 <a id="node-p3585vu"></a>
 
-## Giá trị kỳ vọng và LOTUS
+## Definition 2.2.1 — definition and LOTUS formula
+<sub>Định nghĩa 2.2.1 — định nghĩa và công thức LOTUS</sub>
 
 <p align="center"><kbd><img src="assets/vfpho733uxj.png" width="80%"></kbd></p>
 
@@ -64,13 +72,14 @@
 >
 > Eg(X) = Σi g(x)P(X=x) hoặc ∫-inf:inf g(x)fX(x)dx
 
-**🔗 See also:** [Asymptotic Variance of M-Estimators](./102_robustness.md#node-wzfdc2h) · [Kỳ vọng của Score Statistic](./103_hypothesis_testing.md#node-wzyceag)
+**🔗 See also:** [Asymptotics of M-estimators — efficiency tradeoff: ARE vs MLE](./102_robustness.md#node-wzfdc2h) · [Score test — definition and zero mean of score statistic](./103_hypothesis_testing.md#node-wzyceag)
 
 <br>
 
 <a id="node-1098w9n"></a>
 
-### Giá trị kỳ vọng phân phối mũ
+### Example 2.2.2 — calculation using integration by parts
+<sub>Ví dụ 2.2.2 — tính toán bằng tích phân từng phần</sub>
 
 <p align="center"><kbd><img src="assets/kxtm25lbr5t.png" width="80%"></kbd></p>
 
@@ -330,13 +339,14 @@
 >
 > Và cdf khi đó là F(x) = 1 - e^-x/λ
 
-**🔗 See also:** [Định nghĩa và ý nghĩa Phương sai](./23_mgf.md#node-xx7gpce)
+**🔗 See also:** [Moments and variance — definition and interpretation of variance](./23_mgf.md#node-xx7gpce)
 
 <br>
 
 <a id="node-didrq3g"></a>
 
-#### Phương pháp tính kỳ vọng Binomial
+#### Example 2.2.3 — derivations using indicator variables and PMF
+<sub>Ví dụ 2.2.3 — các cách tính dùng biến chỉ thị và PMF</sub>
 
 <p align="center"><kbd><img src="assets/rxf81mxbmx9.png" width="80%"></kbd></p>
 
@@ -449,7 +459,8 @@
 
 <a id="node-d6kf31i"></a>
 
-##### Đặc điểm phân phối Cauchy
+##### Example 2.2.4 — undefined mean and divergence of E|X|
+<sub>Ví dụ 2.2.4 — kỳ vọng không tồn tại và E|X| phân kỳ</sub>
 
 <p align="center"><kbd><img src="assets/ycx04e6kda.png" width="80%"></kbd></p>
 
@@ -476,13 +487,14 @@
 >
 > QUAY LẠI SAU
 
-**🔗 See also:** [Xấp xỉ Mean Variance Tỉ số](./55_convergence_concepts.md#node-oj905vr)
+**🔗 See also:** [Moments of a ratio — mean and variance formulas](./55_convergence_concepts.md#node-oj905vr)
 
 <br>
 
 <a id="node-qcu1zka"></a>
 
-###### Nguồn gốc tính chất kỳ vọng
+###### Theorem 2.2.5 — linearity and origin from integral properties
+<sub>Định lý 2.2.5 — tính tuyến tính và nguồn gốc từ tích phân</sub>
 
 <p align="center"><kbd><img src="assets/kvwh17hdwyc.png" width="80%"></kbd></p>
 
@@ -501,7 +513,8 @@
 
 <a id="node-0loinmk"></a>
 
-###### EX: Giá trị dự đoán tốt nhất
+###### Best predictor — minimizing E[(X - b)²] via calculus
+<sub>Giá trị dự đoán tốt nhất — cực tiểu hóa E[(X - b)²] bằng giải tích</sub>
 
 <p align="center"><kbd><img src="assets/ek114duh5aw.png" width="80%"></kbd></p>
 
@@ -639,13 +652,14 @@
 >
 > QUAY LẠI SAU VỚI MEDIAN
 
-**🔗 See also:** [Xây dựng Quy tắc Bayes](./73_methods_of_evaluating_estimators.md#node-xatzdyv)
+**🔗 See also:** [Theorem 7.3.31 — statement & recipe: minimizing posterior expected loss](./73_methods_of_evaluating_estimators.md#node-xatzdyv)
 
 <br>
 
 <a id="node-4yspyxx"></a>
 
-###### LOTUS và tích phân từng phần
+###### LOTUS example — calculating E[-log(X)] via integration by parts
+<sub>Ví dụ LOTUS — tính E[-log(X)] bằng tích phân từng phần</sub>
 
 <p align="center"><kbd><img src="assets/ldszi320ge7.png" width="80%"></kbd></p>
 
