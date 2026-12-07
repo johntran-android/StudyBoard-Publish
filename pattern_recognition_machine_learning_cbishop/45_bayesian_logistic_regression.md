@@ -3,6 +3,19 @@
 📊 **Progress:** `3` Notes | `4` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**3 note · 4 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Bayesian Logistic Regression](#node-1plrjxe) · ▶ [Video 1: Bayesian Logistic Regression](https://www.youtube.com/watch?v=qsnFuqhhQhI)
+2. [4.5.1 Laplace Approximation](#node-gnv598k) · ▶ [Video 2: 4.5.1 Laplace Approximation](https://www.youtube.com/watch?v=BOlKZldjLic)
+3. [Gaussian Approximation to Posterior Distribution](#node-tf9n2kb) · ▶ [Video 3: Gaussian Approximation to Posterior Distribution](https://www.youtube.com/watch?v=g7UVXPc31tw) · ▶ [Video 4: Derive công thức Sn, covariance của Gaussian xấp xỉ Laplace cho phân phối posterior của w (p2)](https://www.youtube.com/watch?v=BulxSUVG87E)
+
+---
+
 <a id="node-9n6kt5p"></a>
 
 <br>
@@ -10,6 +23,8 @@
 <a id="node-1plrjxe"></a>
 
 ## Bayesian Logistic Regression
+
+> ▶ **Video 1/4** bắt đầu ở note này (note 1/3) · [Video 2 ↓](#node-gnv598k) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/wya54giw9pa.png" width="80%"></kbd></p>
 
@@ -155,6 +170,8 @@
 
 ### 4.5.1 Laplace Approximation
 
+> ▶ **Video 2/4** bắt đầu ở note này (note 2/3) · [↑ Video 1](#node-1plrjxe) · [Video 3 ↓](#node-tf9n2kb) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/zra0ummmbhb.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/zfqlr64pfgo.png" width="80%"></kbd></p>
@@ -281,6 +298,8 @@
 <a id="node-tf9n2kb"></a>
 
 #### Gaussian Approximation to Posterior Distribution
+
+> ▶ **Video 3–4/4** bắt đầu ở note này (note 3/3) · [↑ Video 2](#node-gnv598k) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/do5ku15sz1g.png" width="80%"></kbd></p>
 
