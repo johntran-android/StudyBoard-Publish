@@ -3,6 +3,61 @@
 📊 **Progress:** `37` Notes | `40` Screenshots | `1` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**39 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 39 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Đồ thị và mạng lưới](#node-49th4cz) |
+| 2 | [Đồ thị và ma trận](#node-korjxys) |
+| 3 | [Ma trận của đồ thị](#node-hq1hsst) |
+| 4 | [Định hướng cạnh đồ thị](#node-q03skft) |
+| 5 | [Đánh số các cạnh](#node-9clftfv) |
+| 6 | [Ma trận liên thuộc](#node-mz1t07c) |
+| 7 | [Tính phụ thuộc của loop](#node-8pbirt7) |
+| 8 | [Đặc điểm ma trận liên thuộc](#node-3tldtoo) |
+| 9 | [Nullspace của ma trận A](#node-5bc80oe) |
+| 10 | [Nullspace khi cột độc lập](#node-kuon7b5) |
+| 11 | [Graph Incidence Matrix](#node-52mke2b) |
+| 12 | [Ý nghĩa của vector Ax](#node-q7hkwqh) |
+| 13 | [Điện thế tại các nút](#node-7smqhde) |
+| 14 | [Nghiệm zero của Ax = 0](#node-6g1t13h) |
+| 15 | [Nullspace of Incidence Matrix](#node-q6kc865) |
+| 16 | [Ma trận liên thuộc đồ thị](#node-yx1tald) |
+| 17 | [Cố định giá trị nút](#node-z9lau5h) |
+| 18 | [Incidence Matrix of a Graph](#node-6w3cdka) |
+| 19 | [Dimension of Left Nullspace](#node-xk4c9wi) |
+| 20 | [Finding the Left Nullspace](#node-jo7yn12) |
+| 21 | [Định luật Ohm](#node-skprjaa) |
+| 22 | [Kirchhoff's Current Law in Networks](#node-azy49wh) |
+| 23 | [Kirchhoff's Current Law and Networks](#node-3nqiskq) |
+| 24 | [Cân bằng dòng nút 2](#node-azq8qzg) |
+| 25 | [Cân bằng dòng tại nút](#node-9e4d3nr) |
+| 26 | [Sự lưu thông điện tích](#node-monsp9x) |
+| 27 | [Kirchhoff's Current Law on Graphs](#node-gw5p6wb) |
+| 28 | [Left Nullspace of Incidence Matrix](#node-5qjh8qt) |
+| 29 | [Cơ sở của N(Aᵀ)](#node-378kryy) |
+| 30 | [Cơ sở không gian N(Aᵀ)](#node-4497kkv) |
+| 31 | [Tổ hợp vòng lặp đồ thị](#node-0xqk45g) |
+| 32 | [Số chiều không gian dòng](#node-e7n8l7p) |
+| 33 | [Cơ sở không gian cột Aᵀ](#node-porsnqg) |
+| 34 | [Độc lập tuyến tính trong đồ thị](#node-e4mbogb) |
+| 35 | [Cây trong Lý thuyết Đồ thị](#node-71c4eui) |
+| 36 | [Công thức tính số loop](#node-s7plvzp) |
+| 37 | [Euler's Formula for Graphs](#node-ujucby7) |
+| 38 | [Đồ thị minh họa công thức](#node-vhcp7rr) |
+| 39 | [Mô hình ma trận mạch điện](#node-djxq3zt) |
+
+</details>
+
+---
+
 <a id="node-26mdg03"></a>
 
 <br>
