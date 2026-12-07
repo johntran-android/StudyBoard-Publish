@@ -8,13 +8,15 @@
 
 ### 🗺️ Bản đồ mục này
 
-**5 note · 8 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**5 note · 8 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [Section 4.5.2 Predictive Distribution](#node-qcs0gvs) · ▶ [Video 1: Section 4.5.2 Predictive Distribution](https://www.youtube.com/watch?v=pYfey6Xqi14) · ▶ [Video 2: Làm sao rút tích phân M chiều σ(wᵀΦ) về một biến a?](https://www.youtube.com/watch?v=Zo8OaL3lIDI)
-2. [Chứng minh khi linear transform một normal thì cũng được normal](#node-7if4x5p) · ▶ [Video 3: Untitled — Pattern Recognition Machine Learning_C.Bishop](https://www.youtube.com/watch?v=8da1j43ayzk) · ▶ [Video 4: Vì sao X là normal thì Y = AX cũng vậy?](https://www.youtube.com/watch?v=8K6GOCshz9Q)
-3. [Probit Approximation to Logistic Sigmoid](#node-t0795j6) · ▶ [Video 5: Probit Approximation to Logistic Sigmoid](https://www.youtube.com/watch?v=pqzGU1xMTGo)
-4. [Convolution of Probit and Gaussian](#node-dtpl38s) · ▶ [Video 6: Convolution of Probit and Gaussian](https://www.youtube.com/watch?v=uX4Oofuqo1Y) · ▶ [Video 7: Làm sao tính tích chập hàm Probit Φ(λa) và Gaussian bằng P(Z ≤ λA)?](https://www.youtube.com/watch?v=qOrOKM71YhI)
-5. [Approximate Predictive Distribution](#node-ucwxk6n) · ▶ [Video 8: Approximate Predictive Distribution](https://www.youtube.com/watch?v=E2W9KwyCmy8)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Section 4.5.2 Predictive Distribution](#node-qcs0gvs) | [▶ Video 1](https://www.youtube.com/watch?v=pYfey6Xqi14) · [▶ Video 2](https://www.youtube.com/watch?v=Zo8OaL3lIDI)<br><sub>Làm sao rút tích phân M chiều σ(wᵀΦ) về một biến a?</sub> |
+| 2 | [Chứng minh khi linear transform một normal thì cũng được normal](#node-7if4x5p) | [▶ Video 3](https://www.youtube.com/watch?v=8da1j43ayzk) · [▶ Video 4](https://www.youtube.com/watch?v=8K6GOCshz9Q)<br><sub>Untitled — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Vì sao X là normal thì Y = AX cũng vậy?</sub> |
+| 3 | [Probit Approximation to Logistic Sigmoid](#node-t0795j6) | [▶ Video 5](https://www.youtube.com/watch?v=pqzGU1xMTGo) |
+| 4 | [Convolution of Probit and Gaussian](#node-dtpl38s) | [▶ Video 6](https://www.youtube.com/watch?v=uX4Oofuqo1Y) · [▶ Video 7](https://www.youtube.com/watch?v=qOrOKM71YhI)<br><sub>Làm sao tính tích chập hàm Probit Φ(λa) và Gaussian bằng P(Z ≤ λA)?</sub> |
+| 5 | [Approximate Predictive Distribution](#node-ucwxk6n) | [▶ Video 8](https://www.youtube.com/watch?v=E2W9KwyCmy8) |
 
 ---
 
