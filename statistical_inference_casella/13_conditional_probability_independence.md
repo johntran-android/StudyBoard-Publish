@@ -12,19 +12,26 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Xác suất rút 4 lá Ách](#node-z4ilf15) |
-| 2 | [Phân biệt P(A) và P(A\|B)](#node-nwwsfsu) |
-| 3 | [Xác suất có điều kiện bốc Ách](#node-7phbwrb) |
-| 4 | [Tiên đề xác suất có điều kiện](#node-6wnefij) |
-| 5 | [Bài toán ba tù nhân](#node-abmq336) |
-| 6 | [Biểu đồ nhánh xác suất W](#node-gl0y438) |
-| 7 | [Biểu đồ nhánh và xác suất](#node-egr4n0e) |
-| 8 | [Định lý Bayes: Các phiên bản](#node-pzsb0sd) |
-| 9 | [Độ tin cậy tín hiệu Morse](#node-vvilvcv) |
-| 10 | [Sự kiện độc lập thống kê](#node-5x8paui) |
-| 11 | [Xác suất ít nhất một 6](#node-4lk3khh) |
-| 12 | [Độc lập biến cố và phần bù](#node-13euzuz) |
-| 13 | [Còn hai ví dụ đại khái là minh họa rằng điều kiện \\*INDEPENDENT\\* phải là \\*MUTUAL INDEPENDENT\\*](#node-oval3u7) |
+| | **Definition 1.3.1 — Conditional probability** · Định nghĩa 1.3.1 — Xác suất có điều kiện |
+| 1 | [Definition 1.3.1 — motivation: four aces example (unconditional)](#node-z4ilf15)<br><sub>Định nghĩa 1.3.1 — động lực: ví dụ bốn lá Ách (không điều kiện)</sub> |
+| 2 | [Definition 1.3.1 — meaning: sample space reduction for P(A\|B)](#node-nwwsfsu)<br><sub>Định nghĩa 1.3.1 — Ý nghĩa: thu hẹp không gian mẫu cho P(A\|B)</sub> |
+| 3 | [Definition 1.3.1 — example: conditional probability of four aces](#node-7phbwrb)<br><sub>Định nghĩa 1.3.1 — ví dụ: xác suất có điều kiện rút bốn lá Ách</sub> |
+| | **Axioms of conditional probability** · Các tiên đề của xác suất có điều kiện |
+| 4 | [Probability axioms — proof: verification of Kolmogorov axioms](#node-6wnefij)<br><sub>Tiên đề xác suất — chứng minh: kiểm tra các tiên đề Kolmogorov</sub> |
+| | **Example 1.3.4 — Three prisoners problem** · Ví dụ 1.3.4 — Bài toán ba tù nhân |
+| 5 | [Example 1.3.4 — problem statement and formulation](#node-abmq336)<br><sub>Ví dụ 1.3.4 — đặt bài toán và thiết lập công thức</sub> |
+| 6 | [Example 1.3.4 — tree diagram: joint probabilities for event W](#node-gl0y438)<br><sub>Ví dụ 1.3.4 — biểu đồ nhánh: xác suất đồng thời của biến cố W</sub> |
+| 7 | [Example 1.3.4 — tree diagram: probability of A and complement Bᶜ](#node-egr4n0e)<br><sub>Ví dụ 1.3.4 — biểu đồ nhánh: xác suất của A và biến cố bù Bᶜ</sub> |
+| | **Theorem 1.3.5 — Bayes' rule** · Định lý 1.3.5 — Định lý Bayes |
+| 8 | [Theorem 1.3.5 — statement and derivation with partition](#node-pzsb0sd)<br><sub>Định lý 1.3.5 — phát biểu và dẫn xuất với phân hoạch</sub> |
+| 9 | [Theorem 1.3.5 — example: morse code transmission reliability](#node-vvilvcv)<br><sub>Định lý 1.3.5 — ví dụ: độ tin cậy khi truyền tín hiệu Morse</sub> |
+| | **Definition 1.3.7 — Statistical independence** · Định nghĩa 1.3.7 — Độc lập thống kê |
+| 10 | [Definition 1.3.7 — definition and equivalent conditions](#node-5x8paui)<br><sub>Định nghĩa 1.3.7 — định nghĩa và các điều kiện tương đương</sub> |
+| 11 | [Definition 1.3.7 — example: at least one six in four dice rolls](#node-4lk3khh)<br><sub>Định nghĩa 1.3.7 — ví dụ: ít nhất một mặt 6 trong 4 lần gieo</sub> |
+| | **Theorem 1.3.9 — Independence of complement events** · Định lý 1.3.9 — Tính độc lập của các biến cố bù |
+| 12 | [Theorem 1.3.9 — statement and proof for A and Bᶜ](#node-13euzuz)<br><sub>Định lý 1.3.9 — phát biểu và chứng minh cho A và Bᶜ</sub> |
+| | **Mutual independence** · Độc lập hỗ tương |
+| 13 | [Mutual independence — pairwise vs mutual independence examples](#node-oval3u7)<br><sub>Độc lập hỗ tương — các ví dụ về độc lập từng đôi và hỗ tương</sub> |
 
 ---
 
@@ -34,7 +41,8 @@
 
 <a id="node-z4ilf15"></a>
 
-## Xác suất rút 4 lá Ách
+## Definition 1.3.1 — motivation: four aces example (unconditional)
+<sub>Định nghĩa 1.3.1 — động lực: ví dụ bốn lá Ách (không điều kiện)</sub>
 
 <p align="center"><kbd><img src="assets/2in0sdsql62.png" width="80%"></kbd></p>
 
@@ -260,13 +268,14 @@
 >
 > Xét P(A|B) = P(A,B) / P(B)
 
-**🔗 See also:** [Sự kiện rời rạc, Phân hoạch](./11_set_theory.md#node-c55r2gt)
+**🔗 See also:** [Definition 1.1.5 — disjoint events and partition](./11_set_theory.md#node-c55r2gt)
 
 <br>
 
 <a id="node-nwwsfsu"></a>
 
-### Phân biệt P(A) và P(A|B)
+### Definition 1.3.1 — meaning: sample space reduction for P(A|B)
+<sub>Định nghĩa 1.3.1 — Ý nghĩa: thu hẹp không gian mẫu cho P(A|B)</sub>
 
 <p align="center"><kbd><img src="assets/0brkddxy1rhl.png" width="80%"></kbd></p>
 
@@ -296,7 +305,8 @@
 
 <a id="node-7phbwrb"></a>
 
-#### Xác suất có điều kiện bốc Ách
+#### Definition 1.3.1 — example: conditional probability of four aces
+<sub>Định nghĩa 1.3.1 — ví dụ: xác suất có điều kiện rút bốn lá Ách</sub>
 
 <p align="center"><kbd><img src="assets/kfpxm1ve.png" width="80%"></kbd></p>
 
@@ -535,7 +545,8 @@
 
 <a id="node-6wnefij"></a>
 
-##### Tiên đề xác suất có điều kiện
+##### Probability axioms — proof: verification of Kolmogorov axioms
+<sub>Tiên đề xác suất — chứng minh: kiểm tra các tiên đề Kolmogorov</sub>
 
 <p align="center"><kbd><img src="assets/d7nnaea3nq.png" width="80%"></kbd></p>
 
@@ -651,7 +662,8 @@
 
 <a id="node-abmq336"></a>
 
-###### Bài toán ba tù nhân
+###### Example 1.3.4 — problem statement and formulation
+<sub>Ví dụ 1.3.4 — đặt bài toán và thiết lập công thức</sub>
 
 <p align="center"><kbd><img src="assets/dbewuiqyss5.png" width="80%"></kbd></p>
 
@@ -830,7 +842,8 @@
 
 <a id="node-gl0y438"></a>
 
-###### Biểu đồ nhánh xác suất W
+###### Example 1.3.4 — tree diagram: joint probabilities for event W
+<sub>Ví dụ 1.3.4 — biểu đồ nhánh: xác suất đồng thời của biến cố W</sub>
 
 <p align="center"><kbd><img src="assets/wbb35aqqzw.png" width="80%"></kbd></p>
 
@@ -846,7 +859,8 @@
 
 <a id="node-egr4n0e"></a>
 
-###### Biểu đồ nhánh và xác suất
+###### Example 1.3.4 — tree diagram: probability of A and complement Bᶜ
+<sub>Ví dụ 1.3.4 — biểu đồ nhánh: xác suất của A và biến cố bù Bᶜ</sub>
 
 <p align="center"><kbd><img src="assets/57dz1jqiuso.png" width="80%"></kbd></p>
 
@@ -858,7 +872,8 @@
 
 <a id="node-pzsb0sd"></a>
 
-###### Định lý Bayes: Các phiên bản
+###### Theorem 1.3.5 — statement and derivation with partition
+<sub>Định lý 1.3.5 — phát biểu và dẫn xuất với phân hoạch</sub>
 
 <p align="center"><kbd><img src="assets/pj0n3lfniaq.png" width="80%"></kbd></p>
 
@@ -938,7 +953,8 @@
 
 <a id="node-vvilvcv"></a>
 
-###### Độ tin cậy tín hiệu Morse
+###### Theorem 1.3.5 — example: morse code transmission reliability
+<sub>Định lý 1.3.5 — ví dụ: độ tin cậy khi truyền tín hiệu Morse</sub>
 
 <p align="center"><kbd><img src="assets/25motcav7qa.png" width="80%"></kbd></p>
 
@@ -1042,7 +1058,8 @@
 
 <a id="node-5x8paui"></a>
 
-###### Sự kiện độc lập thống kê
+###### Definition 1.3.7 — definition and equivalent conditions
+<sub>Định nghĩa 1.3.7 — định nghĩa và các điều kiện tương đương</sub>
 
 <p align="center"><kbd><img src="assets/kf7f72amhif.png" width="80%"></kbd></p>
 
@@ -1068,7 +1085,8 @@
 
 <a id="node-4lk3khh"></a>
 
-###### Xác suất ít nhất một 6
+###### Definition 1.3.7 — example: at least one six in four dice rolls
+<sub>Định nghĩa 1.3.7 — ví dụ: ít nhất một mặt 6 trong 4 lần gieo</sub>
 
 <p align="center"><kbd><img src="assets/cq6pcwddfzv.png" width="80%"></kbd></p>
 
@@ -1166,7 +1184,8 @@
 
 <a id="node-13euzuz"></a>
 
-###### Độc lập biến cố và phần bù
+###### Theorem 1.3.9 — statement and proof for A and Bᶜ
+<sub>Định lý 1.3.9 — phát biểu và chứng minh cho A và Bᶜ</sub>
 
 <p align="center"><kbd><img src="assets/4rxfs6s4eq9.png" width="80%"></kbd></p>
 
@@ -1210,7 +1229,8 @@
 
 <a id="node-oval3u7"></a>
 
-###### Còn hai ví dụ đại khái là minh họa rằng điều kiện \\*INDEPENDENT\\* phải là \\*MUTUAL INDEPENDENT\\*
+###### Mutual independence — pairwise vs mutual independence examples
+<sub>Độc lập hỗ tương — các ví dụ về độc lập từng đôi và hỗ tương</sub>
 
 <br>
 
