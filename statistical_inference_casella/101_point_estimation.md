@@ -14,48 +14,66 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Đánh giá tiệm cận](#node-wapn3q2) |  |
-| 2 | [Giá trị tiệm cận](#node-ozps89j) |  |
-| 3 | [Tính nhất quán chuỗi ước lượng](#node-eqqhqsv) | [▶ Video 1](https://www.youtube.com/watch?v=0VsNJwvCuyc)<br><sub>Vì sao trung bình mẫu là ước lượng nhất quán của theta?</sub> |
-| 4 | [Chuỗi Estimator Nhất Quán](#node-tpmiims) |  |
-| 5 | [Hội tụ xác suất thống kê](#node-4pzd0to) |  |
-| 6 | [Tính nhất quán của X̄](#node-yx0vqu9) |  |
-| 7 | [Điều kiện vững ước lượng](#node-u07qsmw) | [▶ Video 2](https://www.youtube.com/watch?v=poSnFMbZrPE)<br><sub>Làm sao chứng minh ước lượng nhất quán thông qua phương sai và bias?</sub> |
-| 8 | [Tính nhất quán của X̄](#node-47kutgs) |  |
-| 9 | [Định lý ước lượng nhất quán](#node-itwfbr1) |  |
-| 10 | [Tính nhất quán của MLE](#node-d19dn75) |  |
-| 11 | [Tính nhất quán và hiệu quả](#node-e2xtw8s) |  |
-| 12 | [Phương sai tiệm cận và giới hạn](#node-62aug4x) |  |
-| 13 | [Example 10.1.10 Large-sample Mixture Variances](#node-slkl4m8) |  |
-| 14 | [Definition 10.1.11 Asymptotic Efficiency](#node-bgijdqy) |  |
-| 15 | [Theorem 10.1.12 (Asymptotic efficiency of MLEs)](#node-n1mqtrr) |  |
-| 16 | [Chứng minh Hiệu quả Ước lượng MLE](#node-ucl78tu) |  |
-| 17 | [Chuẩn tiệm cận, nhất quán, hiệu quả](#node-v1s5jks) |  |
-| 18 | [10.1.3 Calculations and Comparisons](#node-iwgmm5t) |  |
-| 19 | [Delta Method Variance Approximation](#node-2mwxabg) |  |
-| 20 | [Theorem 10.1.6 on Consistent Estimators](#node-cpdjv2x) |  |
-| 21 | [Approximate binomial variance](#node-ytulpwg) |  |
-| 22 | [Asymptotic Efficiency of Estimator p̂](#node-ct81g3i) |  |
-| 23 | [Asymptotic Efficiency of Estimator p̂ (bản sao)](#node-suvnj6h) |  |
-| 24 | [Section 10.1 Point Estimation](#node-13p5sy2) |  |
-| 25 | [MLE Variance Approximation Limitations](#node-0d20ljz) |  |
-| 26 | [Example 10.1.15 Bernoulli Variance](#node-irc30cd) |  |
-| 27 | [Asymptotic Relative Efficiency](#node-2y7vyqf) |  |
-| 28 | [Example 10.1.17 Poisson Estimators](#node-eej3duv) |  |
-| 29 | [MLE of e-lambda with Delta Method](#node-jiyzyog) |  |
-| 30 | [Asymptotic Relative Efficiency Analysis](#node-wgjpxiz) |  |
-| 31 | [Estimating a Gamma Mean](#node-dv9sls8) |  |
-| 32 | [Bootstrap Standard Errors](#node-gumecun) |  |
-| 33 | [Bootstrapping a variance](#node-f5aaasl) |  |
-| 34 | [Point Estimation: Variance Estimation](#node-3dm7cfv) |  |
-| 35 | [Bootstrap Mean and Variance](#node-6duo97a) |  |
-| 36 | [Bootstrap Variance Formula](#node-uvh5j60) |  |
-| 37 | [Bootstrapping a Binomial Variance](#node-1gfsb6x) |  |
-| 38 | [Bootstrap Variance Estimation](#node-z5s820i) |  |
-| 39 | [Bootstrap and Delta Method Variances](#node-fu6c70x) |  |
-| 40 | [Introduction to Parametric Bootstrap](#node-gy8w62g) |  |
-| 41 | [Example 10.1.22 Parametric Bootstrap](#node-s9n2ly7) |  |
-| 42 | [Consistency of the Bootstrap](#node-lrc4e54) |  |
+| | **Introduction to asymptotic evaluations** · Mở đầu về đánh giá tiệm cận | |
+| 1 | [Introduction — motivation and scope of asymptotic evaluations](#node-wapn3q2)<br><sub>Mở đầu — động lực và phạm vi của đánh giá tiệm cận</sub> |  |
+| 2 | [Introduction — value and simplification in large-sample inference](#node-ozps89j)<br><sub>Mở đầu — giá trị và sự đơn giản hóa trong suy luận mẫu lớn</sub> |  |
+| | **Definition 10.1.1 — Consistent sequence of estimators** · Định nghĩa 10.1.1 — Dãy ước lượng nhất quán | |
+| 3 | [Definition 10.1.1 — concept of a sequence of estimators](#node-eqqhqsv)<br><sub>Định nghĩa 10.1.1 — khái niệm dãy các ước lượng</sub> | [▶ Video 1](https://www.youtube.com/watch?v=0VsNJwvCuyc)<br><sub>Vì sao trung bình mẫu là ước lượng nhất quán của theta?</sub> |
+| 4 | [Definition 10.1.1 — mathematical definition of consistency](#node-tpmiims)<br><sub>Định nghĩa 10.1.1 — định nghĩa toán học của tính nhất quán</sub> |  |
+| 5 | [Definition 10.1.1 — meaning of convergence in probability across parameters](#node-4pzd0to)<br><sub>Định nghĩa 10.1.1 — Ý nghĩa hội tụ xác suất trên không gian tham số</sub> |  |
+| | **Example 10.1.2 — Consistency of the sample mean** · Ví dụ 10.1.2 — Tính nhất quán của trung bình mẫu | |
+| 6 | [Example 10.1.2 — direct proof for normal sample mean](#node-yx0vqu9)<br><sub>Ví dụ 10.1.2 — chứng minh trực tiếp cho trung bình mẫu chuẩn</sub> |  |
+| | **Theorem 10.1.3 — Consistency via mean squared error** · Định lý 10.1.3 — Tính nhất quán qua sai số bình phương trung bình | |
+| 7 | [Theorem 10.1.3 — statement and Chebyshev inequality proof](#node-u07qsmw)<br><sub>Định lý 10.1.3 — phát biểu và chứng minh bằng bất đẳng thức Chebyshev</sub> | [▶ Video 2](https://www.youtube.com/watch?v=poSnFMbZrPE)<br><sub>Làm sao chứng minh ước lượng nhất quán thông qua phương sai và bias?</sub> |
+| 8 | [Theorem 10.1.3 — application to sample mean with finite variance](#node-47kutgs)<br><sub>Định lý 10.1.3 — ứng dụng cho trung bình mẫu có phương sai hữu hạn</sub> |  |
+| | **Theorem 10.1.5 — Linear combinations of consistent estimators** · Định lý 10.1.5 — Tổ hợp tuyến tính của các ước lượng nhất quán | |
+| 9 | [Theorem 10.1.5 — preserving consistency under linear transformations](#node-itwfbr1)<br><sub>Định lý 10.1.5 — bảo toàn tính nhất quán qua phép biến đổi tuyến tính</sub> |  |
+| | **Theorem 10.1.6 — Consistency of maximum likelihood estimators** · Định lý 10.1.6 — Tính nhất quán của ước lượng hợp lý cực đại | |
+| 10 | [Theorem 10.1.6 — statement and properties of consistent MLEs](#node-d19dn75)<br><sub>Định lý 10.1.6 — phát biểu và tính chất nhất quán của MLE</sub> |  |
+| | **Limiting variance and Example 10.1.10** · Giới hạn phương sai và Ví dụ 10.1.10 | |
+| 11 | [Limiting variance — motivation from consistency to efficiency](#node-e2xtw8s)<br><sub>Giới hạn phương sai — động lực từ tính nhất quán sang hiệu quả</sub> |  |
+| 12 | [Limiting variance — definition and comparison with variance](#node-62aug4x)<br><sub>Giới hạn phương sai — định nghĩa và so sánh với phương sai</sub> |  |
+| 13 | [Example 10.1.10 — large-sample mixture variances](#node-slkl4m8)<br><sub>Ví dụ 10.1.10 — phương sai trong mô hình hỗn hợp mẫu lớn</sub> |  |
+| | **Definition 10.1.11 — Asymptotic efficiency** · Định nghĩa 10.1.11 — Tính hiệu quả tiệm cận | |
+| 14 | [Definition 10.1.11 — attaining the Cramér-Rao lower bound](#node-bgijdqy)<br><sub>Định nghĩa 10.1.11 — đạt được chặn dưới Cramér-Rao</sub> |  |
+| | **Theorem 10.1.12 — Asymptotic efficiency of MLEs** · Định lý 10.1.12 — Tính hiệu quả tiệm cận của MLE | |
+| 15 | [Theorem 10.1.12 — statement and asymptotic normality](#node-n1mqtrr)<br><sub>Định lý 10.1.12 — phát biểu và tính chuẩn tiệm cận</sub> |  |
+| 16 | [Theorem 10.1.12 — proof via Taylor expansion of score](#node-ucl78tu)<br><sub>Định lý 10.1.12 — chứng minh bằng khai triển Taylor hàm điểm</sub> |  |
+| 17 | [Theorem 10.1.12 — summary of asymptotic normality and efficiency](#node-v1s5jks)<br><sub>Định lý 10.1.12 — tổng kết về chuẩn tiệm cận và tính hiệu quả</sub> |  |
+| | **Approximating the variance of MLEs** · Xấp xỉ phương sai của MLE | |
+| 18 | [Variance of MLEs — overview of estimation via Fisher information](#node-iwgmm5t)<br><sub>Phương sai của MLE — tổng quan ước lượng qua thông tin Fisher</sub> |  |
+| 19 | [Variance of MLEs — delta method variance approximation](#node-2mwxabg)<br><sub>Phương sai của MLE — xấp xỉ phương sai qua Delta method</sub> |  |
+| 20 | [Variance of MLEs — consistency of observed Fisher information](#node-cpdjv2x)<br><sub>Phương sai của MLE — tính nhất quán của thông tin Fisher quan sát</sub> |  |
+| 21 | [Variance of MLEs — review of CRLB and Delta method formulation](#node-ytulpwg)<br><sub>Phương sai của MLE — ôn lại công thức CRLB và Delta method</sub> |  |
+| 22 | [Variance of MLEs — application to binomial sample proportion](#node-ct81g3i)<br><sub>Phương sai của MLE — áp dụng cho tỷ lệ mẫu nhị thức</sub> |  |
+| 23 | [Variance of MLEs — asymptotic normality of p̂ using Slutsky](#node-suvnj6h)<br><sub>Phương sai của MLE — chuẩn tiệm cận của p̂ dùng bổ đề Slutsky</sub> |  |
+| 24 | [Variance of MLEs — synthesis of asymptotic variance framework](#node-13p5sy2)<br><sub>Phương sai của MLE — tổng hợp khung lý thuyết phương sai tiệm cận</sub> |  |
+| | **Example 10.1.15 — Limitations of variance approximations** · Ví dụ 10.1.15 — Hạn chế của xấp xỉ phương sai | |
+| 25 | [Example 10.1.15 — failure of approximation under non-monotone transformations](#node-0d20ljz)<br><sub>Ví dụ 10.1.15 — sự sai lệch của xấp xỉ khi biến đổi không đơn điệu</sub> |  |
+| 26 | [Example 10.1.15 — underestimation in Bernoulli variance](#node-irc30cd)<br><sub>Ví dụ 10.1.15 — đánh giá thấp phương sai trong phân phối Bernoulli</sub> |  |
+| | **Definition 10.1.16 — Asymptotic relative efficiency** · Định nghĩa 10.1.16 — Hiệu quả tiệm cận tương đối | |
+| 27 | [Definition 10.1.16 — definition and role in comparing estimators](#node-2y7vyqf)<br><sub>Định nghĩa 10.1.16 — định nghĩa và vai trò so sánh các ước lượng</sub> |  |
+| | **Example 10.1.17 — Poisson zero-probability estimation** · Ví dụ 10.1.17 — Ước lượng xác suất nhận giá trị 0 của Poisson | |
+| 28 | [Example 10.1.17 — problem setup and naive frequency estimator](#node-eej3duv)<br><sub>Ví dụ 10.1.17 — đặt bài toán và ước lượng tần suất đơn giản</sub> |  |
+| 29 | [Example 10.1.17 — MLE of e^(-λ) and Delta method variance](#node-jiyzyog)<br><sub>Ví dụ 10.1.17 — MLE của e^(-λ) và phương sai qua Delta method</sub> |  |
+| 30 | [Example 10.1.17 — ARE comparison between naive estimator and MLE](#node-wgjpxiz)<br><sub>Ví dụ 10.1.17 — so sánh ARE giữa ước lượng đơn giản và MLE</sub> |  |
+| | **Example 10.1.19 — Estimating a gamma mean** · Ví dụ 10.1.19 — Ước lượng kỳ vọng của phân phối Gamma | |
+| 31 | [Example 10.1.19 — comparing method of moments and MLE via ARE](#node-dv9sls8)<br><sub>Ví dụ 10.1.19 — so sánh phương pháp mômen và MLE qua ARE</sub> |  |
+| | **Nonparametric bootstrap and Example 10.1.20** · Bootstrap phi tham số và Ví dụ 10.1.20 | |
+| 32 | [Bootstrap — core idea of resampling with replacement](#node-gumecun)<br><sub>Bootstrap — Ý tưởng cốt lõi của việc lấy lại mẫu có hoàn lại</sub> |  |
+| 33 | [Example 10.1.20 — counting resample outcomes for {2, 4, 9, 12}](#node-f5aaasl)<br><sub>Ví dụ 10.1.20 — đếm số mẫu tái chọn cho tập {2, 4, 9, 12}</sub> |  |
+| 34 | [Example 10.1.20 — defining bootstrap sample variance](#node-3dm7cfv)<br><sub>Ví dụ 10.1.20 — định nghĩa phương sai mẫu bootstrap</sub> |  |
+| 35 | [Example 10.1.20 — comparing sample variance S² and bootstrap variance](#node-6duo97a)<br><sub>Ví dụ 10.1.20 — so sánh phương sai mẫu S² và phương sai bootstrap</sub> |  |
+| 36 | [Example 10.1.20 — clarifying the goal of bootstrap variance](#node-uvh5j60)<br><sub>Ví dụ 10.1.20 — làm rõ mục tiêu của phương sai bootstrap</sub> |  |
+| 37 | [Example 10.1.20 — active recall of the bootstrap framework](#node-1gfsb6x)<br><sub>Ví dụ 10.1.20 — ôn tập chủ động khung phương pháp bootstrap</sub> |  |
+| 38 | [Bootstrap variance — monte Carlo approximation with B resamples](#node-z5s820i)<br><sub>Phương sai bootstrap — xấp xỉ Monte Carlo với B lần tái lấy mẫu</sub> |  |
+| | **Example 10.1.21 — Bootstrap vs Delta method for binomial variance** · Ví dụ 10.1.21 — So sánh Bootstrap và Delta method cho phương sai nhị thức | |
+| 39 | [Example 10.1.21 — comparing performance on binomial variance p̂(1 - p̂)](#node-fu6c70x)<br><sub>Ví dụ 10.1.21 — so sánh hiệu quả ước lượng phương sai nhị thức p̂(1 - p̂)</sub> |  |
+| | **Parametric bootstrap** · Bootstrap có tham số | |
+| 40 | [Parametric bootstrap — methodology using plug-in distribution f(x\|θ̂)](#node-gy8w62g)<br><sub>Bootstrap có tham số — phương pháp dùng phân phối thay thế f(x\|θ̂)</sub> |  |
+| 41 | [Example 10.1.22 — parametric bootstrap calculation from sample](#node-s9n2ly7)<br><sub>Ví dụ 10.1.22 — tính toán bootstrap có tham số từ mẫu quan sát</sub> |  |
+| | **Consistency of the bootstrap** · Tính nhất quán của bootstrap | |
+| 42 | [Bootstrap consistency — limits as B → ∞ and n → ∞](#node-lrc4e54)<br><sub>Tính nhất quán bootstrap — giới hạn khi B → ∞ và n → ∞</sub> |  |
 
 </details>
 
@@ -67,7 +85,8 @@
 
 <a id="node-wapn3q2"></a>
 
-## Đánh giá tiệm cận
+## Introduction — motivation and scope of asymptotic evaluations
+<sub>Mở đầu — động lực và phạm vi của đánh giá tiệm cận</sub>
 
 <p align="center"><kbd><img src="assets/xsbujc3lv3.png" width="80%"></kbd></p>
 
@@ -94,7 +113,8 @@
 
 <a id="node-ozps89j"></a>
 
-### Giá trị tiệm cận
+### Introduction — value and simplification in large-sample inference
+<sub>Mở đầu — giá trị và sự đơn giản hóa trong suy luận mẫu lớn</sub>
 
 <p align="center"><kbd><img src="assets/pgt1cb77ef.png" width="80%"></kbd></p>
 
@@ -128,7 +148,8 @@
 
 <a id="node-eqqhqsv"></a>
 
-#### Tính nhất quán chuỗi ước lượng
+#### Definition 10.1.1 — concept of a sequence of estimators
+<sub>Định nghĩa 10.1.1 — khái niệm dãy các ước lượng</sub>
 
 > ▶ **Video 1/2** bắt đầu ở note này (note 3/42) · [Video 2 ↓](#node-u07qsmw) · [🗺️ Bản đồ](#ban-do)
 
@@ -189,7 +210,8 @@
 
 <a id="node-tpmiims"></a>
 
-##### Chuỗi Estimator Nhất Quán
+##### Definition 10.1.1 — mathematical definition of consistency
+<sub>Định nghĩa 10.1.1 — định nghĩa toán học của tính nhất quán</sub>
 
 <p align="center"><kbd><img src="assets/0jrw9jv6li8l.png" width="80%"></kbd></p>
 
@@ -233,7 +255,8 @@
 
 <a id="node-4pzd0to"></a>
 
-###### Hội tụ xác suất thống kê
+###### Definition 10.1.1 — meaning of convergence in probability across parameters
+<sub>Định nghĩa 10.1.1 — Ý nghĩa hội tụ xác suất trên không gian tham số</sub>
 
 <p align="center"><kbd><img src="assets/2e24ssorah.png" width="80%"></kbd></p>
 
@@ -276,13 +299,14 @@
 > **💡 Deeper notes**
 > - Trong lý thuyết xác suất thuần túy (như Định nghĩa 5.5.1), một cấu trúc xác suất thường chỉ là một không gian xác suất (Ω, F, P) cố định mà không nhất thiết phải gắn với một họ tham số f(x|θ).
 
-**🔗 See also:** [Hội tụ xác suất](./55_convergence_concepts.md#node-ybskg1i)
+**🔗 See also:** [Definition 5.5.1 — definition](./55_convergence_concepts.md#node-ybskg1i)
 
 <br>
 
 <a id="node-yx0vqu9"></a>
 
-###### Tính nhất quán của X̄
+###### Example 10.1.2 — direct proof for normal sample mean
+<sub>Ví dụ 10.1.2 — chứng minh trực tiếp cho trung bình mẫu chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/3cll4olsoft.png" width="80%"></kbd></p>
 
@@ -361,13 +385,14 @@
 > - Cần lưu ý điều kiện tiên quyết ε > 0 trong định nghĩa để đảm bảo ε√n → +∞ khi n → ∞.
 > - Ở câu 'với Z = X̄_n - θ/(1/√n)' bị thiếu dấu ngoặc ở tử số, dù ở dòng ngay phía trước bạn đã viết đúng dạng (X̄_n - θ)/(1/√n).
 
-**🔗 See also:** [Tính chất Trung bình & Phương sai mẫu](./53_sampling_from_the_normal_distribution.md#node-aytwme7)
+**🔗 See also:** [Theorem 5.3.1 — statement and properties of sample mean and variance](./53_sampling_from_the_normal_distribution.md#node-aytwme7)
 
 <br>
 
 <a id="node-u07qsmw"></a>
 
-###### Điều kiện vững ước lượng
+###### Theorem 10.1.3 — statement and Chebyshev inequality proof
+<sub>Định lý 10.1.3 — phát biểu và chứng minh bằng bất đẳng thức Chebyshev</sub>
 
 > ▶ **Video 2/2** bắt đầu ở note này (note 7/42) · [↑ Video 1](#node-eqqhqsv) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -487,13 +512,14 @@
 > - Chứng minh bất đẳng thức bằng tích phân với hàm mật độ f(x) là áp dụng cho biến ngẫu nhiên liên tục; với biến ngẫu nhiên rời rạc ta dùng tổng sigma (hoặc tổng quát dùng tích phân Lebesgue), nhưng bản chất ý tưởng chứng minh là hoàn toàn tương đương.
 > - Cần lưu ý điều kiện của Định lý 10.1.3 là điều kiện đủ chứ không phải điều kiện cần: một ước lượng vẫn có thể vững ngay cả khi phương sai hoặc kỳ vọng của nó không hội tụ về 0 (thậm chí không tồn tại hữu hạn).
 
-**🔗 See also:** [Bất đẳng thức Markov và chứng minh](./36_inequalities.md#node-u9zgfoi)
+**🔗 See also:** [Theorem 3.6.1 — statement and proof](./36_inequalities.md#node-u9zgfoi)
 
 <br>
 
 <a id="node-47kutgs"></a>
 
-###### Tính nhất quán của X̄
+###### Theorem 10.1.3 — application to sample mean with finite variance
+<sub>Định lý 10.1.3 — ứng dụng cho trung bình mẫu có phương sai hữu hạn</sub>
 
 <p align="center"><kbd><img src="assets/zrgxsperwp.png" width="80%"></kbd></p>
 
@@ -538,13 +564,14 @@
 > **💡 Deeper notes**
 > - Theo Luật số lớn dạng yếu (Khinchin's WLLN), trung bình mẫu thực chất vẫn nhất quán chỉ cần kỳ vọng hữu hạn (không nhất thiết cần phương sai hữu hạn); tuy nhiên điều kiện phương sai hữu hạn trong giáo trình giúp chứng minh nhanh chóng qua bất đẳng thức Chebyshev.
 
-**🔗 See also:** [Tính chất trung bình phương sai mẫu](./52_of_random_variables_from_a_random_sample.md#node-411jdqg)
+**🔗 See also:** [Theorem 5.2.6 — statement: mean and variance of X̄ and S²](./52_of_random_variables_from_a_random_sample.md#node-411jdqg)
 
 <br>
 
 <a id="node-itwfbr1"></a>
 
-###### Định lý ước lượng nhất quán
+###### Theorem 10.1.5 — preserving consistency under linear transformations
+<sub>Định lý 10.1.5 — bảo toàn tính nhất quán qua phép biến đổi tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/jv63p5nsi2p.png" width="80%"></kbd></p>
 
@@ -568,7 +595,8 @@
 
 <a id="node-d19dn75"></a>
 
-###### Tính nhất quán của MLE
+###### Theorem 10.1.6 — statement and properties of consistent MLEs
+<sub>Định lý 10.1.6 — phát biểu và tính chất nhất quán của MLE</sub>
 
 <p align="center"><kbd><img src="assets/5qh7s62fw0s.png" width="80%"></kbd></p>
 
@@ -613,13 +641,14 @@
 > **💡 Deeper notes**
 > - Cần lưu ý ở câu mở đầu 'bất kì một ML estimator... cũng là consistent' chỉ đúng khi các điều kiện chính quy (regularity conditions) được thỏa mãn; nếu vi phạm các điều kiện này (ví dụ như miền giá trị của mẫu phụ thuộc vào tham số theta), MLE có thể không vững hoặc có tốc độ hội tụ khác chuẩn.
 
-**🔗 See also:** [Theorem 10.1.12 (Asymptotic efficiency of MLEs)](#node-n1mqtrr) · [10.1.3 Calculations and Comparisons](#node-iwgmm5t) · [Theorem 10.1.6 on Consistent Estimators](#node-cpdjv2x) · [Asymptotic Efficiency of Estimator p̂](#node-ct81g3i)
+**🔗 See also:** [Theorem 10.1.12 — statement and asymptotic normality](#node-n1mqtrr) · [Variance of MLEs — overview of estimation via Fisher information](#node-iwgmm5t) · [Variance of MLEs — consistency of observed Fisher information](#node-cpdjv2x) · [Variance of MLEs — application to binomial sample proportion](#node-ct81g3i)
 
 <br>
 
 <a id="node-e2xtw8s"></a>
 
-###### Tính nhất quán và hiệu quả
+###### Limiting variance — motivation from consistency to efficiency
+<sub>Giới hạn phương sai — động lực từ tính nhất quán sang hiệu quả</sub>
 
 <p align="center"><kbd><img src="assets/f5biezgmq1f.png" width="80%"></kbd></p>
 
@@ -650,7 +679,8 @@
 
 <a id="node-62aug4x"></a>
 
-###### Phương sai tiệm cận và giới hạn
+###### Limiting variance — definition and comparison with variance
+<sub>Giới hạn phương sai — định nghĩa và so sánh với phương sai</sub>
 
 <p align="center"><kbd><img src="assets/u9uk00unw4.png" width="80%"></kbd></p>
 
@@ -838,13 +868,14 @@
 > - Lưu ý ký hiệu k_n trong sách giáo khoa được dùng ở 2 định nghĩa với quy ước khác nhau: Ở Định nghĩa 10.1.7 (Limiting variance), k_n thường là bậc n vì nhân trực tiếp với Var(T_n) ~ O(1/n). Ở Định nghĩa 10.1.9 (Asymptotic variance), k_n thường là bậc √n vì nhân trực tiếp với biến ngẫu nhiên [T_n - τ(θ)], do đó khi tính phương sai của biến chuẩn hóa này thì hệ số phương sai thực chất được nhân bởi k_n^2 = n.
 > - Phát biểu 'asymptotic variance luôn nhỏ hơn hoặc bằng limiting variance' xuất phát từ Bất đẳng thức Fatou áp dụng cho dãy kỳ vọng bình phương của biến tiệm cận.
 
-**🔗 See also:** [Phương sai Tỷ lệ Odd](./55_convergence_concepts.md#node-44z7xj9) · [Definition 10.1.11 Asymptotic Efficiency](#node-bgijdqy) · [Asymptotic Normality of the Median](./102_robustness.md#node-zvthtrd) · [Tính chất trung bình phương sai mẫu](./52_of_random_variables_from_a_random_sample.md#node-411jdqg)
+**🔗 See also:** [Taylor approximations — variance of the odds estimator](./55_convergence_concepts.md#node-44z7xj9) · [Definition 10.1.11 — attaining the Cramér-Rao lower bound](#node-bgijdqy) · [ARE of median to mean — asymptotic normality of the median](./102_robustness.md#node-zvthtrd) · [Theorem 5.2.6 — statement: mean and variance of X̄ and S²](./52_of_random_variables_from_a_random_sample.md#node-411jdqg)
 
 <br>
 
 <a id="node-slkl4m8"></a>
 
-###### Example 10.1.10 Large-sample Mixture Variances
+###### Example 10.1.10 — large-sample mixture variances
+<sub>Ví dụ 10.1.10 — phương sai trong mô hình hỗn hợp mẫu lớn</sub>
 
 <p align="center"><kbd><img src="assets/h6lw6s2q3q.png" width="80%"></kbd></p>
 
@@ -1015,13 +1046,14 @@
 > **💡 Deeper notes**
 > - Dù nhận xét thực tế về mặt ứng dụng rất tốt, cần lưu ý về mặt toán học limiting variance không hẳn là 'ngu ngốc' mà nó phản ánh đúng tính chất nhạy cảm của moment bậc hai trước các đuôi phân phối rất nặng (outliers/heavy tails) phát sinh khi σn tăng quá nhanh so với tốc độ pn tiến về 1.
 
-**🔗 See also:** [Định lý phương sai toàn phần](./44_hierarchical_model_mixture_distribution.md#node-ivmktz5)
+**🔗 See also:** [Theorem 4.4.7 — statement and proof](./44_hierarchical_model_mixture_distribution.md#node-ivmktz5)
 
 <br>
 
 <a id="node-bgijdqy"></a>
 
-###### Definition 10.1.11 Asymptotic Efficiency
+###### Definition 10.1.11 — attaining the Cramér-Rao lower bound
+<sub>Định nghĩa 10.1.11 — đạt được chặn dưới Cramér-Rao</sub>
 
 <p align="center"><kbd><img src="assets/5d0rs02tpvy.png" width="80%"></kbd></p>
 
@@ -1170,13 +1202,14 @@
 > - Khi nói một ước lượng đạt CRLB tiệm cận, trong lý thuyết thống kê cổ điển, người ta thường ngầm quy ước so sánh với CRLB của các ước lượng không chệch (hoặc regular estimators) cho tham số tau(theta), tức là lấy cận dưới là [tau'(theta)]^2 / In(theta).
 > - Hiện tượng Superefficiency (như ước lượng Hodges) cho thấy tại một số điểm tham số đặc biệt, phương sai tiệm cận có thể còn nhỏ hơn cả CRLB này, dẫn đến các lý thuyết sâu hơn về Local Asymptotic Minimax của Hájek–Le Cam.
 
-**🔗 See also:** [Bất đẳng thức Cramer-Rao](./73_methods_of_evaluating_estimators.md#node-1qs416c) · [10.1.3 Calculations and Comparisons](#node-iwgmm5t) · [Phương sai tiệm cận và giới hạn](#node-62aug4x) · [Asymptotic Normality of MLE](./103_hypothesis_testing.md#node-l86tt7u) · [The Wald Test Statistic](./103_hypothesis_testing.md#node-2zkyopq) · [Approximate Maximum Likelihood Intervals](./104_interval_estimation.md#node-tsuffya)
+**🔗 See also:** [Theorem 7.3.9 — statement: cramér-Rao lower bound inequality](./73_methods_of_evaluating_estimators.md#node-1qs416c) · [Variance of MLEs — overview of estimation via Fisher information](#node-iwgmm5t) · [Limiting variance — definition and comparison with variance](#node-62aug4x) · [Section 10.3.2 — role of asymptotic normality of MLE](./103_hypothesis_testing.md#node-l86tt7u) · [Wald test — definition of the Wald test statistic](./103_hypothesis_testing.md#node-2zkyopq) · [Approximate MLE intervals — asymptotic distribution of MLE and variance](./104_interval_estimation.md#node-tsuffya)
 
 <br>
 
 <a id="node-n1mqtrr"></a>
 
-###### Theorem 10.1.12 (Asymptotic efficiency of MLEs)
+###### Theorem 10.1.12 — statement and asymptotic normality
+<sub>Định lý 10.1.12 — phát biểu và tính chuẩn tiệm cận</sub>
 
 <p align="center"><kbd><img src="assets/yel24x532d9.png" width="80%"></kbd></p>
 
@@ -1255,13 +1288,14 @@
 > - Dù định lý trong sách ghi τ(θ) là 'continuous function', trên thực tế để tính toán CRLB cho τ(θ) (thông qua Delta method [τ'(θ)]² / I(θ)), hàm τ(θ) thường đòi hỏi phải khả vi và có đạo hàm liên tục khác 0.
 > - Thuật ngữ 'asymptotic variance' trong ngữ cảnh chuẩn tiệm cận là phương sai của phân phối giới hạn ν(θ), không nhất thiết bằng lim Var(√n τ(θ^)) nếu các đuôi phân phối không khả tích đồng đều.
 
-**🔗 See also:** [Tính nhất quán của MLE](#node-d19dn75) · [Định lý Slutsky](./55_convergence_concepts.md#node-uwbmbt7) · [Hội tụ xác suất và phân phối](./55_convergence_concepts.md#node-wqcasc6) · [Giới hạn dưới Cramer-Rao](./73_methods_of_evaluating_estimators.md#node-ihoar4m) · [CLT - Định lý giới hạn trung tâm](./55_convergence_concepts.md#node-32vkewg) · [Chuẩn tiệm cận, nhất quán, hiệu quả](#node-v1s5jks) · [Taylor Expansion for M-Estimators](./102_robustness.md#node-qm1tb5s) · [Asymptotic Distribution of the LRT](./103_hypothesis_testing.md#node-d1so0li) · [Asymptotic Normality of MLE](./103_hypothesis_testing.md#node-l86tt7u) · [The Wald Test Statistic](./103_hypothesis_testing.md#node-2zkyopq) · [The Score Test Statistic](./103_hypothesis_testing.md#node-xudioev) · [Approximate Maximum Likelihood Intervals](./104_interval_estimation.md#node-tsuffya)
+**🔗 See also:** [Theorem 10.1.6 — statement and properties of consistent MLEs](#node-d19dn75) · [Theorem 5.5.17 — statement](./55_convergence_concepts.md#node-uwbmbt7) · [Theorem 5.5.12 — equivalence for constant limit](./55_convergence_concepts.md#node-wqcasc6) · [CRLB calculation — meaning: fisher information and information inequality](./73_methods_of_evaluating_estimators.md#node-ihoar4m) · [Theorem 5.5.14 — statement](./55_convergence_concepts.md#node-32vkewg) · [Theorem 10.1.12 — summary of asymptotic normality and efficiency](#node-v1s5jks) · [Asymptotics of M-estimators — derivation via Taylor expansion](./102_robustness.md#node-qm1tb5s) · [Theorem 10.3.1 — statement and Taylor expansion proof](./103_hypothesis_testing.md#node-d1so0li) · [Section 10.3.2 — role of asymptotic normality of MLE](./103_hypothesis_testing.md#node-l86tt7u) · [Wald test — definition of the Wald test statistic](./103_hypothesis_testing.md#node-2zkyopq) · [Score test — variance and asymptotic normality of score statistic](./103_hypothesis_testing.md#node-xudioev) · [Approximate MLE intervals — asymptotic distribution of MLE and variance](./104_interval_estimation.md#node-tsuffya)
 
 <br>
 
 <a id="node-ucl78tu"></a>
 
-###### Chứng minh Hiệu quả Ước lượng MLE
+###### Theorem 10.1.12 — proof via Taylor expansion of score
+<sub>Định lý 10.1.12 — chứng minh bằng khai triển Taylor hàm điểm</sub>
 
 <p align="center"><kbd><img src="assets/tb0uu0e48t9.png" width="80%"></kbd></p>
 
@@ -1695,26 +1729,28 @@
 > - Về câu hỏi tự đặt ra 'liệu θ^ có ≈ θ0 không': Điều này được đảm bảo bởi tính vững (consistency) của MLE, tức θ^ hội tụ theo xác suất về θ0 khi n → ∞, cho phép khai triển Taylor quanh θ0 và bỏ qua phần dư bậc cao.
 > - Trong sách Casella & Berger, dòng (10.1.6) có một lỗi in ấn cố hữu khi viết (1/n) l''(θ0|X) → I(θ0) thay vì -I(θ0); bạn đã xử lý rất chuẩn xác dấu âm này nhờ bổ đề E[l''] = -E[(l')²] = -I(θ0).
 
-**🔗 See also:** [Giới hạn dưới Cramer-Rao](./73_methods_of_evaluating_estimators.md#node-ihoar4m) · [Stronger Central Limit Theorem](./55_convergence_concepts.md#node-yngnkwh) · [Luật số lớn yếu WLLN](./55_convergence_concepts.md#node-j5m3pa1) · [Bổ đề Tính toán Hàm mũ](./73_methods_of_evaluating_estimators.md#node-sttybm4)
+**🔗 See also:** [CRLB calculation — meaning: fisher information and information inequality](./73_methods_of_evaluating_estimators.md#node-ihoar4m) · [Theorem 5.5.15 — statement and comparison](./55_convergence_concepts.md#node-yngnkwh) · [Theorem 5.5.2 — statement and Chebyshev proof](./55_convergence_concepts.md#node-j5m3pa1) · [CRLB calculation — lemma 7.3.11: second derivative form of Fisher information](./73_methods_of_evaluating_estimators.md#node-sttybm4)
 
 <br>
 
 <a id="node-v1s5jks"></a>
 
-###### Chuẩn tiệm cận, nhất quán, hiệu quả
+###### Theorem 10.1.12 — summary of asymptotic normality and efficiency
+<sub>Định lý 10.1.12 — tổng kết về chuẩn tiệm cận và tính hiệu quả</sub>
 
 <p align="center"><kbd><img src="assets/hplvktj6ciw.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > Phần này như trong note trước đã hiểu rồi
 
-**🔗 See also:** [Theorem 10.1.12 (Asymptotic efficiency of MLEs)](#node-n1mqtrr)
+**🔗 See also:** [Theorem 10.1.12 — statement and asymptotic normality](#node-n1mqtrr)
 
 <br>
 
 <a id="node-iwgmm5t"></a>
 
-###### 10.1.3 Calculations and Comparisons
+###### Variance of MLEs — overview of estimation via Fisher information
+<sub>Phương sai của MLE — tổng quan ước lượng qua thông tin Fisher</sub>
 
 <p align="center"><kbd><img src="assets/9pfq0mb66la.png" width="80%"></kbd></p>
 
@@ -1937,13 +1973,14 @@
 > - Điều kiện chính quy về miền giá trị (support): Đoạn trích nhấn mạnh miền xác định của hàm mật độ không được phụ thuộc vào tham số $\theta$ (như phân phối Uniform(0, $\theta$)), nếu không MLE sẽ không đạt được các tính chất tiệm cận này.
 > - Thông tin quan sát (Observed Information) vs Thông tin kỳ vọng (Expected Information): Sách lưu ý thêm kết quả của Efron & Hinkley (1978) cho thấy việc thay thế mẫu số bằng đạo hàm bậc 2 thực tế tại $\hat{\theta}$ (observed information $\hat{I}_n(\hat{\theta})$) mang lại xấp xỉ tốt hơn và dễ tính hơn việc lấy kỳ vọng giải tích.
 
-**🔗 See also:** [Phương pháp Delta](./55_convergence_concepts.md#node-lo99k23) · [Tính nhất quán của MLE](#node-d19dn75) · [Definition 10.1.11 Asymptotic Efficiency](#node-bgijdqy) · [Bất đẳng thức Cramer-Rao](./73_methods_of_evaluating_estimators.md#node-1qs416c) · [The Wald Test Statistic](./103_hypothesis_testing.md#node-2zkyopq) · [Approximate Maximum Likelihood Intervals](./104_interval_estimation.md#node-tsuffya)
+**🔗 See also:** [Theorem 5.5.24 — statement and proof](./55_convergence_concepts.md#node-lo99k23) · [Theorem 10.1.6 — statement and properties of consistent MLEs](#node-d19dn75) · [Definition 10.1.11 — attaining the Cramér-Rao lower bound](#node-bgijdqy) · [Theorem 7.3.9 — statement: cramér-Rao lower bound inequality](./73_methods_of_evaluating_estimators.md#node-1qs416c) · [Wald test — definition of the Wald test statistic](./103_hypothesis_testing.md#node-2zkyopq) · [Approximate MLE intervals — asymptotic distribution of MLE and variance](./104_interval_estimation.md#node-tsuffya)
 
 <br>
 
 <a id="node-2mwxabg"></a>
 
-###### Delta Method Variance Approximation
+###### Variance of MLEs — delta method variance approximation
+<sub>Phương sai của MLE — xấp xỉ phương sai qua Delta method</sub>
 
 <p align="center"><kbd><img src="assets/01kuzyikwazi.png" width="80%"></kbd></p>
 
@@ -2099,13 +2136,14 @@
 >
 > Bài giải thích rất chi tiết và sâu sắc các lập luận để ước lượng phương sai của h(θ̂) bằng CRLB, liên kết chặt chẽ các khái niệm về định lý Delta Method, hiệu quả tiệm cận của MLE và CRLB, hoàn toàn khớp với nội dung trong ảnh. Em đã nắm vững cách áp dụng các công thức và ý nghĩa của chúng.
 
-**🔗 See also:** [Giới hạn dưới Cramer-Rao](./73_methods_of_evaluating_estimators.md#node-ihoar4m) · [Bổ đề Tính toán Hàm mũ](./73_methods_of_evaluating_estimators.md#node-sttybm4) · [Asymptotic Distribution of the LRT](./103_hypothesis_testing.md#node-d1so0li) · [The Wald Test Statistic](./103_hypothesis_testing.md#node-2zkyopq)
+**🔗 See also:** [CRLB calculation — meaning: fisher information and information inequality](./73_methods_of_evaluating_estimators.md#node-ihoar4m) · [CRLB calculation — lemma 7.3.11: second derivative form of Fisher information](./73_methods_of_evaluating_estimators.md#node-sttybm4) · [Theorem 10.3.1 — statement and Taylor expansion proof](./103_hypothesis_testing.md#node-d1so0li) · [Wald test — definition of the Wald test statistic](./103_hypothesis_testing.md#node-2zkyopq)
 
 <br>
 
 <a id="node-cpdjv2x"></a>
 
-###### Theorem 10.1.6 on Consistent Estimators
+###### Variance of MLEs — consistency of observed Fisher information
+<sub>Phương sai của MLE — tính nhất quán của thông tin Fisher quan sát</sub>
 
 <p align="center"><kbd><img src="assets/p70gp9yp7qr.png" width="80%"></kbd></p>
 
@@ -2180,13 +2218,14 @@
 >
 > Tóm lại, ý nói, cái việc ta dùng θ^ thay cho θ, và dùng observed information number thay cho expected information number In(θ). thì ta vẫn đang có một consistent estimator: Var^(h(θ^)), hay Var\_θ^(h(θ^)) là consistent estimator của Var\_θ(h(θ^))
 
-**🔗 See also:** [Tính nhất quán của MLE](#node-d19dn75) · [The Wald Test Statistic](./103_hypothesis_testing.md#node-2zkyopq)
+**🔗 See also:** [Theorem 10.1.6 — statement and properties of consistent MLEs](#node-d19dn75) · [Wald test — definition of the Wald test statistic](./103_hypothesis_testing.md#node-2zkyopq)
 
 <br>
 
 <a id="node-ytulpwg"></a>
 
-###### Approximate binomial variance
+###### Variance of MLEs — review of CRLB and Delta method formulation
+<sub>Phương sai của MLE — ôn lại công thức CRLB và Delta method</sub>
 
 <p align="center"><kbd><img src="assets/vbhae5v8tcq.png" width="80%"></kbd></p>
 
@@ -2273,7 +2312,8 @@
 
 <a id="node-ct81g3i"></a>
 
-###### Asymptotic Efficiency of Estimator p̂
+###### Variance of MLEs — application to binomial sample proportion
+<sub>Phương sai của MLE — áp dụng cho tỷ lệ mẫu nhị thức</sub>
 
 <p align="center"><kbd><img src="assets/i4lgaqfthyn.png" width="80%"></kbd></p>
 
@@ -2473,13 +2513,14 @@
 > - Đại lượng -∂^2/∂p^2 log L(p|x) evaluated tại p^ được gọi là Thông tin Fisher quan sát (Observed Fisher Information, ký hiệu I_obs(p^)), và nghịch đảo của nó xấp xỉ phương sai tiệm cận của MLE.
 > - Công thức tổng quát Var^(h(θ^)) chính là sự kết hợp giữa phân phối tiệm cận chuẩn của MLE và phương pháp Delta (Delta method) bậc nhất.
 
-**🔗 See also:** [Tính nhất quán của MLE](#node-d19dn75) · [Giới hạn dưới Cramer-Rao](./73_methods_of_evaluating_estimators.md#node-ihoar4m)
+**🔗 See also:** [Theorem 10.1.6 — statement and properties of consistent MLEs](#node-d19dn75) · [CRLB calculation — meaning: fisher information and information inequality](./73_methods_of_evaluating_estimators.md#node-ihoar4m)
 
 <br>
 
 <a id="node-suvnj6h"></a>
 
-###### Asymptotic Efficiency of Estimator p̂ (bản sao)
+###### Variance of MLEs — asymptotic normality of p̂ using Slutsky
+<sub>Phương sai của MLE — chuẩn tiệm cận của p̂ dùng bổ đề Slutsky</sub>
 
 <p align="center"><kbd><img src="assets/rp734ayvn4.png" width="80%"></kbd></p>
 
@@ -2605,7 +2646,8 @@
 
 <a id="node-13p5sy2"></a>
 
-###### Section 10.1 Point Estimation
+###### Variance of MLEs — synthesis of asymptotic variance framework
+<sub>Phương sai của MLE — tổng hợp khung lý thuyết phương sai tiệm cận</sub>
 
 <p align="center"><kbd><img src="assets/f2f54o58ynm.png" width="80%"></kbd></p>
 
@@ -2899,13 +2941,14 @@
 > **💡 Deeper notes**
 > - Trong một số tài liệu (như Casella & Berger), 'asymptotic variance' đôi khi được định nghĩa trực tiếp là σ^2/n hoặc v(n) thay vì chỉ là hằng số σ^2 của phân phối giới hạn; tuy nhiên cách bạn đặt Avar và chia cho n là hoàn toàn nhất quán về mặt tính toán xấp xỉ phương sai hữu hạn.
 
-**🔗 See also:** [Example 10.4.1 Odds Ratio CI](./104_interval_estimation.md#node-0r0xeb1)
+**🔗 See also:** [Example 10.4.1 — approximate confidence interval for the odds ratio](./104_interval_estimation.md#node-0r0xeb1)
 
 <br>
 
 <a id="node-0d20ljz"></a>
 
-###### MLE Variance Approximation Limitations
+###### Example 10.1.15 — failure of approximation under non-monotone transformations
+<sub>Ví dụ 10.1.15 — sự sai lệch của xấp xỉ khi biến đổi không đơn điệu</sub>
 
 <p align="center"><kbd><img src="assets/depno1k7k9o.png" width="80%"></kbd></p>
 
@@ -2920,7 +2963,8 @@
 
 <a id="node-irc30cd"></a>
 
-###### Example 10.1.15 Bernoulli Variance
+###### Example 10.1.15 — underestimation in Bernoulli variance
+<sub>Ví dụ 10.1.15 — đánh giá thấp phương sai trong phân phối Bernoulli</sub>
 
 <p align="center"><kbd><img src="assets/q9l4csikf6.png" width="80%"></kbd></p>
 
@@ -2950,7 +2994,8 @@
 
 <a id="node-2y7vyqf"></a>
 
-###### Asymptotic Relative Efficiency
+###### Definition 10.1.16 — definition and role in comparing estimators
+<sub>Định nghĩa 10.1.16 — định nghĩa và vai trò so sánh các ước lượng</sub>
 
 <p align="center"><kbd><img src="assets/qf9p6fgkwop.png" width="80%"></kbd></p>
 
@@ -3006,13 +3051,14 @@
 >
 > Bài giải thích rất rõ ràng, bám sát nội dung gốc và còn mở rộng thêm chiều sâu bằng cách liên hệ với Cramer-Rao Lower Bound và định nghĩa phương sai tiệm cận (Avar), giúp người đọc dễ hiểu hơn về bản chất của Hiệu quả tiệm cận tương đối (ARE). Không có điểm yếu đáng kể, đây là một ghi chú xuất sắc.
 
-**🔗 See also:** [Estimating a Gamma Mean](#node-dv9sls8) · [Asymptotic Relative Efficiency](./102_robustness.md#node-kysvqun) · [AREs of the Median to the Mean](./102_robustness.md#node-8ww4qv1)
+**🔗 See also:** [Example 10.1.19 — comparing method of moments and MLE via ARE](#node-dv9sls8) · [ARE of median to mean — motivation: trading optimality for robustness](./102_robustness.md#node-kysvqun) · [ARE of median to mean — ARE across different distributions](./102_robustness.md#node-8ww4qv1)
 
 <br>
 
 <a id="node-eej3duv"></a>
 
-###### Example 10.1.17 Poisson Estimators
+###### Example 10.1.17 — problem setup and naive frequency estimator
+<sub>Ví dụ 10.1.17 — đặt bài toán và ước lượng tần suất đơn giản</sub>
 
 <p align="center"><kbd><img src="assets/ontzebnie1s.png" width="80%"></kbd></p>
 
@@ -3076,7 +3122,8 @@
 
 <a id="node-jiyzyog"></a>
 
-###### MLE of e-lambda with Delta Method
+###### Example 10.1.17 — MLE of e^(-λ) and Delta method variance
+<sub>Ví dụ 10.1.17 — MLE của e^(-λ) và phương sai qua Delta method</sub>
 
 <p align="center"><kbd><img src="assets/5w17dcipotv.png" width="80%"></kbd></p>
 
@@ -3260,13 +3307,14 @@
 >
 > Bài giải này cực kỳ chính xác và chi tiết, không chỉ nhắc lại các công thức mà còn chứng minh từng bước một. Độ sâu phân tích vượt xa thông tin được cung cấp trong hình ảnh, thể hiện sự hiểu biết vững chắc về các khái niệm.
 
-**🔗 See also:** [Chứng minh tính bất biến MLE](./72_method_of_finding_estimators.md#node-6d46egj) · [Stronger Central Limit Theorem](./55_convergence_concepts.md#node-yngnkwh) · [3.1.0 Linear Regression and Basis Functions *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/310_linear_regression_and_basis_functions.md#node-djmqx0o)
+**🔗 See also:** [Invariance property — one-to-one reparameterization](./72_method_of_finding_estimators.md#node-6d46egj) · [Theorem 5.5.15 — statement and comparison](./55_convergence_concepts.md#node-yngnkwh) · [3.1.0 Linear Regression and Basis Functions *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/310_linear_regression_and_basis_functions.md#node-djmqx0o)
 
 <br>
 
 <a id="node-wgjpxiz"></a>
 
-###### Asymptotic Relative Efficiency Analysis
+###### Example 10.1.17 — ARE comparison between naive estimator and MLE
+<sub>Ví dụ 10.1.17 — so sánh ARE giữa ước lượng đơn giản và MLE</sub>
 
 <p align="center"><kbd><img src="assets/2q7cynwhz6u.png" width="80%"></kbd></p>
 
@@ -3342,7 +3390,8 @@
 
 <a id="node-dv9sls8"></a>
 
-###### Estimating a Gamma Mean
+###### Example 10.1.19 — comparing method of moments and MLE via ARE
+<sub>Ví dụ 10.1.19 — so sánh phương pháp mômen và MLE qua ARE</sub>
 
 <p align="center"><kbd><img src="assets/qv079363zf8.png" width="80%"></kbd></p>
 
@@ -3355,13 +3404,14 @@
 >
 >  Nhớ lại ARE(Vn, Wn) = Avar(Wn) / Avar(Vn) là tỉ số của Avar của estimator này với estimator kia. Với MLE, là cái có tính chất hiểu quả tiệm cận, có Avar đạt CRLB, thì tỉ số AVar của estimatorkhac1 so với Avar của MLE estimator  luôn ≥ 1. Và đồ thị cho thấy điều này.
 
-**🔗 See also:** [Asymptotic Relative Efficiency](#node-2y7vyqf)
+**🔗 See also:** [Definition 10.1.16 — definition and role in comparing estimators](#node-2y7vyqf)
 
 <br>
 
 <a id="node-gumecun"></a>
 
-###### Bootstrap Standard Errors
+###### Bootstrap — core idea of resampling with replacement
+<sub>Bootstrap — Ý tưởng cốt lõi của việc lấy lại mẫu có hoàn lại</sub>
 
 <p align="center"><kbd><img src="assets/pjzm3ffj69.png" width="80%"></kbd></p>
 
@@ -3385,13 +3435,14 @@
 >
 > Ghi chú đã nắm bắt rất tốt ý tưởng cốt lõi của Bootstrap, từ việc sử dụng mẫu để hiểu quần thể cho đến quá trình resample với việc bổ sung chi tiết 'sampling with replacement' rất giá trị. Tuy nhiên, ghi chú có thể hoàn thiện hơn nếu đề cập rõ ràng hơn về mục đích chính của Bootstrap là một phương pháp thay thế để tính toán sai số chuẩn.
 
-**🔗 See also:** [Example 1.2.20 Calculating Average](./124_enumerating_outcome.md#node-pl75v3r)
+**🔗 See also:** [Example 1.2.20 — problem setup and possible sample averages](./124_enumerating_outcome.md#node-pl75v3r)
 
 <br>
 
 <a id="node-f5aaasl"></a>
 
-###### Bootstrapping a variance
+###### Example 10.1.20 — counting resample outcomes for {2, 4, 9, 12}
+<sub>Ví dụ 10.1.20 — đếm số mẫu tái chọn cho tập {2, 4, 9, 12}</sub>
 
 <p align="center"><kbd><img src="assets/0tths2o6fcvl.png" width="80%"></kbd></p>
 
@@ -3471,13 +3522,14 @@
 >
 > Bạn đã tóm tắt và phân tích rất tốt bối cảnh bài toán, sự khác biệt giữa 35 giá trị trung bình phân biệt và 256 mẫu con có thứ tự, cũng như vai trò của tính đồng xác suất. Tuy nhiên, phần diễn giải về "có thể coi như một random sample" cho 256 mẫu con có thể đơn giản hơn, tập trung vào việc mỗi mẫu con có thứ tự đều có xác suất xuất hiện như nhau (1/256), tạo nên một không gian mẫu đồng xác suất.
 
-**🔗 See also:** [Đếm mẫu tính xác suất](./124_enumerating_outcome.md#node-q02rbqh)
+**🔗 See also:** [Example 1.2.20 — probability calculation via ordered outcomes](./124_enumerating_outcome.md#node-q02rbqh)
 
 <br>
 
 <a id="node-3dm7cfv"></a>
 
-###### Point Estimation: Variance Estimation
+###### Example 10.1.20 — defining bootstrap sample variance
+<sub>Ví dụ 10.1.20 — định nghĩa phương sai mẫu bootstrap</sub>
 
 <p align="center"><kbd><img src="assets/rozddooqopg.png" width="80%"></kbd></p>
 
@@ -3611,13 +3663,14 @@
 >
 > Bài giải thích rất sâu sắc và chi tiết về bản chất của công thức ước lượng phương sai bootstrap, đặc biệt là việc làm rõ vì sao tập hợp các giá trị trung bình từ không gian mẫu có thứ tự (n^n resamples) có thể được coi là một mẫu ngẫu nhiên để tính phương sai. Bạn đã đi sâu vào lý thuyết và giải thích rõ ràng các khái niệm phức tạp.
 
-**🔗 See also:** [Tính chất trung bình phương sai mẫu](./52_of_random_variables_from_a_random_sample.md#node-411jdqg) · [Thống kê mẫu cơ bản](./52_of_random_variables_from_a_random_sample.md#node-8bhfv8j)
+**🔗 See also:** [Theorem 5.2.6 — statement: mean and variance of X̄ and S²](./52_of_random_variables_from_a_random_sample.md#node-411jdqg) · [Definition 5.2.3 — sample mean, variance, and standard deviation](./52_of_random_variables_from_a_random_sample.md#node-8bhfv8j)
 
 <br>
 
 <a id="node-6duo97a"></a>
 
-###### Bootstrap Mean and Variance
+###### Example 10.1.20 — comparing sample variance S² and bootstrap variance
+<sub>Ví dụ 10.1.20 — so sánh phương sai mẫu S² và phương sai bootstrap</sub>
 
 <p align="center"><kbd><img src="assets/h8pcm17myto.png" width="80%"></kbd></p>
 
@@ -3801,7 +3854,8 @@
 
 <a id="node-uvh5j60"></a>
 
-###### Bootstrap Variance Formula
+###### Example 10.1.20 — clarifying the goal of bootstrap variance
+<sub>Ví dụ 10.1.20 — làm rõ mục tiêu của phương sai bootstrap</sub>
 
 <p align="center"><kbd><img src="assets/84vigtv9ler.png" width="80%"></kbd></p>
 
@@ -3919,13 +3973,14 @@
 >
 > Bạn đã giải thích rất chi tiết và dễ hiểu về phương pháp bootstrap, đặc biệt là việc làm rõ ưu điểm thực sự của nó khi áp dụng cho các ước lượng tổng quát. Việc sử dụng ví dụ số học cụ thể giúp minh họa các khái niệm một cách xuất sắc, và công thức bootstrap variance được trình bày rất chính xác.
 
-**🔗 See also:** [Tính chất trung bình phương sai mẫu](./52_of_random_variables_from_a_random_sample.md#node-jhe69j5)
+**🔗 See also:** [Theorem 5.2.4 — proof: sample mean minimizes squared deviations](./52_of_random_variables_from_a_random_sample.md#node-jhe69j5)
 
 <br>
 
 <a id="node-1gfsb6x"></a>
 
-###### Bootstrapping a Binomial Variance
+###### Example 10.1.20 — active recall of the bootstrap framework
+<sub>Ví dụ 10.1.20 — ôn tập chủ động khung phương pháp bootstrap</sub>
 
 <p align="center"><kbd><img src="assets/jlmeoqita8.png" width="80%"></kbd></p>
 
@@ -4234,7 +4289,8 @@
 
 <a id="node-z5s820i"></a>
 
-###### Bootstrap Variance Estimation
+###### Bootstrap variance — monte Carlo approximation with B resamples
+<sub>Phương sai bootstrap — xấp xỉ Monte Carlo với B lần tái lấy mẫu</sub>
 
 <p align="center"><kbd><img src="assets/2qw9scvza7a.png" width="80%"></kbd></p>
 
@@ -4302,7 +4358,8 @@
 
 <a id="node-fu6c70x"></a>
 
-###### Bootstrap and Delta Method Variances
+###### Example 10.1.21 — comparing performance on binomial variance p̂(1 - p̂)
+<sub>Ví dụ 10.1.21 — so sánh hiệu quả ước lượng phương sai nhị thức p̂(1 - p̂)</sub>
 
 <p align="center"><kbd><img src="assets/32zq1q91v81.png" width="80%"></kbd></p>
 
@@ -4319,7 +4376,8 @@
 
 <a id="node-gy8w62g"></a>
 
-###### Introduction to Parametric Bootstrap
+###### Parametric bootstrap — methodology using plug-in distribution f(x|θ̂)
+<sub>Bootstrap có tham số — phương pháp dùng phân phối thay thế f(x|θ̂)</sub>
 
 <p align="center"><kbd><img src="assets/x0f4ebkkrms.png" width="80%"></kbd></p>
 
@@ -4371,7 +4429,8 @@
 
 <a id="node-s9n2ly7"></a>
 
-###### Example 10.1.22 Parametric Bootstrap
+###### Example 10.1.22 — parametric bootstrap calculation from sample
+<sub>Ví dụ 10.1.22 — tính toán bootstrap có tham số từ mẫu quan sát</sub>
 
 <p align="center"><kbd><img src="assets/eatzp1p4q1.png" width="80%"></kbd></p>
 
@@ -4501,13 +4560,14 @@
 >
 > Ghi chú cực kỳ chi tiết, chính xác và thể hiện sự hiểu biết sâu sắc về bản chất của parametric bootstrap, đặc biệt là việc phân biệt tính ngẫu nhiên của mô phỏng bootstrap so với công thức lý thuyết định tính. Không có điểm gì cần cải thiện thêm vì bài viết đã giải thích xuất sắc mọi khía cạnh của ví dụ.
 
-**🔗 See also:** [Tính không chệch X̄ S²](./73_methods_of_evaluating_estimators.md#node-dgdrvpi)
+**🔗 See also:** [MSE & bias — example: unbiasedness of X̄ and S² for normal sample](./73_methods_of_evaluating_estimators.md#node-dgdrvpi)
 
 <br>
 
 <a id="node-lrc4e54"></a>
 
-###### Consistency of the Bootstrap
+###### Bootstrap consistency — limits as B → ∞ and n → ∞
+<sub>Tính nhất quán bootstrap — giới hạn khi B → ∞ và n → ∞</sub>
 
 <p align="center"><kbd><img src="assets/viy5ghhxg8.png" width="80%"></kbd></p>
 
