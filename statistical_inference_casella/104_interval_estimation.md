@@ -12,21 +12,31 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [10.4 Interval Estimation](#node-nojdikt) |  |
-| 2 | [Approximate Maximum Likelihood Intervals](#node-tsuffya) | [▶ Video 1](https://www.youtube.com/watch?v=beyWo5KCi6c) |
-| 3 | [Approximate Confidence Interval](#node-wgk17b3) |  |
-| 4 | [Example 10.4.1 Odds Ratio CI](#node-0r0xeb1) |  |
-| 5 | [Score Statistic Confidence Intervals](#node-k8b5j5h) |  |
-| 6 | [Asymptotic Optimality of Confidence Intervals](#node-ggsgt5l) |  |
-| 7 | [Example 10.4.2 Binomial Score Interval](#node-xi6jvh6) | [▶ Video 2](https://www.youtube.com/watch?v=t5L8jQeG_nU) |
-| 8 | [Inverting the Score Statistic](#node-9xoyatw) | [▶ Video 3](https://www.youtube.com/watch?v=UO_2KJVR6fY) |
-| 9 | [Likelihood Ratio Confidence Interval](#node-025zirs) |  |
-| 10 | [Khoảng tin cậy mẫu lớn](#node-9u86a8k) |  |
-| 11 | [Example 10.4.4 Approximate Interval](#node-jyt3fl4) |  |
-| 12 | [Slutsky's Theorem and Confidence Intervals](#node-ou7niep) |  |
-| 13 | [Example 10.4.5 Approximate Poisson Interval](#node-entp6bp) | [▶ Video 4](https://www.youtube.com/watch?v=qi2c2LvaefU) |
-| 14 | [Khoảng Score nhị thức](#node-67eu3ou) |  |
-| 15 | [Comparison of Binomial Intervals](#node-kjfkeh5) |  |
+| | **Introduction to Section 10.4** · Mở đầu mục 10.4 | |
+| 1 | [Section 10.4 intro — motivation for large-sample interval estimation](#node-nojdikt)<br><sub>Mở đầu mục 10.4 — động lực cho ước lượng khoảng mẫu lớn</sub> |  |
+| | **Approximate maximum likelihood intervals** · Khoảng tin cậy hợp lý cực đại xấp xỉ | |
+| 2 | [Approximate MLE intervals — asymptotic distribution of MLE and variance](#node-tsuffya)<br><sub>Khoảng MLE xấp xỉ — phân phối tiệm cận của MLE và phương sai</sub> | [▶ Video 1](https://www.youtube.com/watch?v=beyWo5KCi6c)<br><sub>Approximate Maximum Likelihood Intervals — Statistical Inference - Casella</sub> |
+| 3 | [Approximate MLE intervals — recall of confidence interval concepts](#node-wgk17b3)<br><sub>Khoảng MLE xấp xỉ — nhắc lại khái niệm khoảng tin cậy</sub> |  |
+| | **Example 10.4.1 — Odds ratio interval** · Ví dụ 10.4.1 — Khoảng cho tỉ số chênh | |
+| 4 | [Example 10.4.1 — approximate confidence interval for the odds ratio](#node-0r0xeb1)<br><sub>Ví dụ 10.4.1 — khoảng tin cậy xấp xỉ cho tỉ số chênh</sub> |  |
+| | **Score statistic confidence intervals** · Khoảng tin cậy dựa trên thống kê score | |
+| 5 | [Score intervals — definition and asymptotic normality](#node-k8b5j5h)<br><sub>Khoảng score — định nghĩa và tính chuẩn tiệm cận</sub> |  |
+| 6 | [Score intervals — asymptotic optimality property](#node-ggsgt5l)<br><sub>Khoảng score — tính tối ưu tiệm cận</sub> |  |
+| | **Example 10.4.2 — Binomial score interval** · Ví dụ 10.4.2 — Khoảng score nhị thức | |
+| 7 | [Example 10.4.2 — score statistic derivation for binomial](#node-xi6jvh6)<br><sub>Ví dụ 10.4.2 — đạo hàm thống kê score cho phân phối nhị thức</sub> | [▶ Video 2](https://www.youtube.com/watch?v=t5L8jQeG_nU)<br><sub>Example 10.4.2 Binomial Score Interval — Statistical Inference - Casella</sub> |
+| 8 | [Example 10.4.2 — inverting the score test to obtain the interval](#node-9xoyatw)<br><sub>Ví dụ 10.4.2 — nghịch đảo kiểm định score để tìm khoảng tin cậy</sub> | [▶ Video 3](https://www.youtube.com/watch?v=UO_2KJVR6fY)<br><sub>Inverting the Score Statistic — Statistical Inference - Casella</sub> |
+| | **Likelihood ratio confidence intervals** · Khoảng tin cậy dựa trên tỉ số hợp lý | |
+| 9 | [LRT intervals — construction by inverting the likelihood ratio test](#node-025zirs)<br><sub>Khoảng LRT — cách xây dựng bằng nghịch đảo kiểm định tỉ số hợp lý</sub> |  |
+| | **Subsection 10.4.2 — Other large-sample intervals** · Mục 10.4.2 — Các khoảng tin cậy mẫu lớn khác | |
+| 10 | [Subsection 10.4.2 — approximate pivot method using asymptotic normality](#node-9u86a8k)<br><sub>Mục 10.4.2 — phương pháp pivot xấp xỉ dùng tính chuẩn tiệm cận</sub> |  |
+| | **Example 10.4.4 — Approximate interval for the mean** · Ví dụ 10.4.4 — Khoảng xấp xỉ cho kỳ vọng | |
+| 11 | [Example 10.4.4 — derivation using CLT and Slutsky's theorem](#node-jyt3fl4)<br><sub>Ví dụ 10.4.4 — dẫn xuất dùng CLT và định lý Slutsky</sub> |  |
+| 12 | [Example 10.4.4 — coverage probability and finite-sample performance](#node-ou7niep)<br><sub>Ví dụ 10.4.4 — xác suất bao phủ và hiệu năng cỡ mẫu hữu hạn</sub> |  |
+| | **Example 10.4.5 — Approximate Poisson interval** · Ví dụ 10.4.5 — Khoảng xấp xỉ cho phân phối Poisson | |
+| 13 | [Example 10.4.5 — comparing general method with model-specific interval](#node-entp6bp)<br><sub>Ví dụ 10.4.5 — so sánh phương pháp tổng quát với khoảng đặc thù</sub> | [▶ Video 4](https://www.youtube.com/watch?v=qi2c2LvaefU)<br><sub>Example 10.4.5 Approximate Poisson Interval — Statistical Inference - Casella</sub> |
+| | **Comparison of binomial intervals** · So sánh các khoảng tin cậy nhị thức | |
+| 14 | [Binomial comparison — wald interval versus score interval](#node-67eu3ou)<br><sub>So sánh khoảng nhị thức — khoảng Wald so với khoảng score</sub> |  |
+| 15 | [Binomial comparison — performance comparison of Wald, score, and LRT](#node-kjfkeh5)<br><sub>So sánh khoảng nhị thức — so sánh hiệu năng giữa Wald, score và LRT</sub> |  |
 
 ---
 
@@ -36,7 +46,8 @@
 
 <a id="node-nojdikt"></a>
 
-## 10.4 Interval Estimation
+## Section 10.4 intro — motivation for large-sample interval estimation
+<sub>Mở đầu mục 10.4 — động lực cho ước lượng khoảng mẫu lớn</sub>
 
 <p align="center"><kbd><img src="assets/hdw76pugwup.png" width="80%"></kbd></p>
 
@@ -76,7 +87,8 @@
 
 <a id="node-tsuffya"></a>
 
-### Approximate Maximum Likelihood Intervals
+### Approximate MLE intervals — asymptotic distribution of MLE and variance
+<sub>Khoảng MLE xấp xỉ — phân phối tiệm cận của MLE và phương sai</sub>
 
 > ▶ **Video 1/4** bắt đầu ở note này (note 2/15) · [Video 2 ↓](#node-xi6jvh6) · [🗺️ Bản đồ](#ban-do)
 
@@ -284,13 +296,14 @@
 > **💡 Deeper notes**
 > - Để tỷ số hội tụ theo xác suất về 1 và áp dụng được Slutsky, các điều kiện chính quy (regularity conditions) cần đảm bảo đạo hàm cấp hai liên tục tại lân cận của θ và luật số lớn áp dụng được cho observed information.
 
-**🔗 See also:** [Theorem 10.1.12 (Asymptotic efficiency of MLEs)](./101_point_estimation.md#node-n1mqtrr) · [10.1.3 Calculations and Comparisons](./101_point_estimation.md#node-iwgmm5t) · [Definition 10.1.11 Asymptotic Efficiency](./101_point_estimation.md#node-bgijdqy) · [Bổ đề Tính toán Hàm mũ](./73_methods_of_evaluating_estimators.md#node-sttybm4) · [Chứng minh Cramer-Rao từ Cauchy-Schwarz](./73_methods_of_evaluating_estimators.md#node-bevjtm7)
+**🔗 See also:** [Theorem 10.1.12 — statement and asymptotic normality](./101_point_estimation.md#node-n1mqtrr) · [Variance of MLEs — overview of estimation via Fisher information](./101_point_estimation.md#node-iwgmm5t) · [Definition 10.1.11 — attaining the Cramér-Rao lower bound](./101_point_estimation.md#node-bgijdqy) · [CRLB calculation — lemma 7.3.11: second derivative form of Fisher information](./73_methods_of_evaluating_estimators.md#node-sttybm4) · [Theorem 7.3.9 — proof (2/2): deriving Cramér-Rao bound using Cauchy-Schwarz](./73_methods_of_evaluating_estimators.md#node-bevjtm7)
 
 <br>
 
 <a id="node-wgk17b3"></a>
 
-#### Approximate Confidence Interval
+#### Approximate MLE intervals — recall of confidence interval concepts
+<sub>Khoảng MLE xấp xỉ — nhắc lại khái niệm khoảng tin cậy</sub>
 
 <p align="center"><kbd><img src="assets/tfz87rmb7bh.png" width="80%"></kbd></p>
 
@@ -405,7 +418,8 @@
 
 <a id="node-0r0xeb1"></a>
 
-##### Example 10.4.1 Odds Ratio CI
+##### Example 10.4.1 — approximate confidence interval for the odds ratio
+<sub>Ví dụ 10.4.1 — khoảng tin cậy xấp xỉ cho tỉ số chênh</sub>
 
 <p align="center"><kbd><img src="assets/ksosx16co1.png" width="80%"></kbd></p>
 
@@ -622,13 +636,14 @@
 > - Về mặt thuật ngữ, việc suy ra Var tiệm cận qua tau'(p)^2 / In(p) thực chất chính là Delta Method áp dụng cho phân phối tiệm cận của p_hat ~ N(p, p(1-p)/n).
 > - Khoảng tin cậy này là khoảng tin cậy tiệm cận (approximate / asymptotic CI), độ tin cậy xấp xỉ 1 - alpha khi n đủ lớn và p không quá gần 0 hoặc 1.
 
-**🔗 See also:** [Section 10.1 Point Estimation](./101_point_estimation.md#node-13p5sy2)
+**🔗 See also:** [Variance of MLEs — synthesis of asymptotic variance framework](./101_point_estimation.md#node-13p5sy2)
 
 <br>
 
 <a id="node-k8b5j5h"></a>
 
-###### Score Statistic Confidence Intervals
+###### Score intervals — definition and asymptotic normality
+<sub>Khoảng score — định nghĩa và tính chuẩn tiệm cận</sub>
 
 <p align="center"><kbd><img src="assets/nm97oekcd8a.png" width="80%"></kbd></p>
 
@@ -900,13 +915,14 @@
 > - Việc hoán đổi đạo hàm và tích phân (hoặc tổng) đòi hỏi các điều kiện chính quy (regularity conditions), cụ thể là miền giá trị của X (support) không được phụ thuộc vào tham số θ (ví dụ: không áp dụng được trực tiếp cho Uniform(0, θ)).
 > - Tập hợp C(x) = {θ: |Q(x|θ)| ≤ z_{α/2}} là một confidence set; để nó trở thành một 'interval' liên tục [L(x), U(x)], hàm Q(x|θ) thường cần đơn điệu theo θ trên không gian tham số.
 
-**🔗 See also:** [Kỳ vọng của Score Statistic](./103_hypothesis_testing.md#node-wzyceag) · [Lec 14: Location, Scale, Lotus *(STAT110_Havard)*](../stat110_havard/lec_14_location_scale_lotus.md#node-2oglyyh) · [linked note *(STAT110_Havard)*](../stat110_havard/lec_12_discrete_vs_continuous_the_uniform.md#node-cmnrs7p) · [Giới hạn dưới Cramer-Rao](./73_methods_of_evaluating_estimators.md#node-ihoar4m) · [Bổ đề Tính toán Hàm mũ](./73_methods_of_evaluating_estimators.md#node-sttybm4) · [Mối quan hệ C(x) và A(θ)](./92_methods_of_finding_interval_estimators.md#node-cebe6p1)
+**🔗 See also:** [Score test — definition and zero mean of score statistic](./103_hypothesis_testing.md#node-wzyceag) · [Lec 14: Location, Scale, Lotus *(STAT110_Havard)*](../stat110_havard/lec_14_location_scale_lotus.md#node-2oglyyh) · [linked note *(STAT110_Havard)*](../stat110_havard/lec_12_discrete_vs_continuous_the_uniform.md#node-cmnrs7p) · [CRLB calculation — meaning: fisher information and information inequality](./73_methods_of_evaluating_estimators.md#node-ihoar4m) · [CRLB calculation — lemma 7.3.11: second derivative form of Fisher information](./73_methods_of_evaluating_estimators.md#node-sttybm4) · [Theorem 9.2.2 — geometric mapping between sample and parameter spaces](./92_methods_of_finding_interval_estimators.md#node-cebe6p1)
 
 <br>
 
 <a id="node-ggsgt5l"></a>
 
-###### Asymptotic Optimality of Confidence Intervals
+###### Score intervals — asymptotic optimality property
+<sub>Khoảng score — tính tối ưu tiệm cận</sub>
 
 <p align="center"><kbd><img src="assets/7fsm59kr82d.png" width="80%"></kbd></p>
 
@@ -933,7 +949,8 @@
 
 <a id="node-xi6jvh6"></a>
 
-###### Example 10.4.2 Binomial Score Interval
+###### Example 10.4.2 — score statistic derivation for binomial
+<sub>Ví dụ 10.4.2 — đạo hàm thống kê score cho phân phối nhị thức</sub>
 
 > ▶ **Video 2/4** bắt đầu ở note này (note 7/15) · [↑ Video 1](#node-tsuffya) · [Video 3 ↓](#node-9xoyatw) · [🗺️ Bản đồ](#ban-do)
 
@@ -1192,7 +1209,8 @@
 
 <a id="node-9xoyatw"></a>
 
-###### Inverting the Score Statistic
+###### Example 10.4.2 — inverting the score test to obtain the interval
+<sub>Ví dụ 10.4.2 — nghịch đảo kiểm định score để tìm khoảng tin cậy</sub>
 
 > ▶ **Video 3/4** bắt đầu ở note này (note 8/15) · [↑ Video 2](#node-xi6jvh6) · [Video 4 ↓](#node-entp6bp) · [🗺️ Bản đồ](#ban-do)
 
@@ -1479,13 +1497,14 @@
 > **💡 Deeper notes**
 > - Khoảng tin cậy thu được từ việc đảo ngược Score statistic ở đây chính là Wilson Score Interval, thường có độ phủ thực tế tốt hơn nhiều so với Wald Interval (khoảng tin cậy thông thường dùng p̂ ± z*SE) khi cỡ mẫu nhỏ hoặc p gần 0 và 1.
 
-**🔗 See also:** [Binomial Score Test](./103_hypothesis_testing.md#node-3qjyz3i) · [Coverage Probability và Confidence Coefficient](./91_introduction.md#node-hs10f26)
+**🔗 See also:** [Score test — application to binomial proportion](./103_hypothesis_testing.md#node-3qjyz3i) · [Definition 9.1.4 — definitions of coverage probability and confidence coefficient](./91_introduction.md#node-hs10f26)
 
 <br>
 
 <a id="node-025zirs"></a>
 
-###### Likelihood Ratio Confidence Interval
+###### LRT intervals — construction by inverting the likelihood ratio test
+<sub>Khoảng LRT — cách xây dựng bằng nghịch đảo kiểm định tỉ số hợp lý</sub>
 
 <p align="center"><kbd><img src="assets/m1mn5e2lpap.png" width="80%"></kbd></p>
 
@@ -1625,13 +1644,14 @@
 > - Định lý tiệm cận chi-bình phương (Wilks' theorem) đòi hỏi các điều kiện chính quy (regularity conditions), chẳng hạn giá trị tham số thực θ_0 nằm trong phần trong (interior) của không gian tham số và tồn tại đạo hàm cấp cao của log-likelihood.
 > - Bậc tự do ở đây là 1 tương ứng với trường hợp θ là tham số vô hướng 1 chiều; nếu θ là vector p chiều thì bậc tự do sẽ là p và vùng tin cậy là miền nhiều chiều.
 
-**🔗 See also:** [Asymptotic Distribution of the LRT](./103_hypothesis_testing.md#node-d1so0li) · [LRT và Tập tin cậy](./92_methods_of_finding_interval_estimators.md#node-dscz8lz)
+**🔗 See also:** [Theorem 10.3.1 — statement and Taylor expansion proof](./103_hypothesis_testing.md#node-d1so0li) · [Example 9.2.3 — general form of LRT confidence sets](./92_methods_of_finding_interval_estimators.md#node-dscz8lz)
 
 <br>
 
 <a id="node-9u86a8k"></a>
 
-###### Khoảng tin cậy mẫu lớn
+###### Subsection 10.4.2 — approximate pivot method using asymptotic normality
+<sub>Mục 10.4.2 — phương pháp pivot xấp xỉ dùng tính chuẩn tiệm cận</sub>
 
 <p align="center"><kbd><img src="assets/s3wk6liit9r.png" width="80%"></kbd></p>
 
@@ -1717,13 +1737,14 @@
 > **💡 Deeper notes**
 > - Về mặt lý thuyết tiệm cận chặt chẽ, việc lấy $\inf_\theta$ xấp xỉ $1-\alpha$ đòi hỏi tính hội tụ đều (uniform convergence) theo $\theta$, thay vì chỉ hội tụ theo từng điểm (pointwise convergence).
 
-**🔗 See also:** [Coverage Probability và Confidence Coefficient](./91_introduction.md#node-hs10f26)
+**🔗 See also:** [Definition 9.1.4 — definitions of coverage probability and confidence coefficient](./91_introduction.md#node-hs10f26)
 
 <br>
 
 <a id="node-jyt3fl4"></a>
 
-###### Example 10.4.4 Approximate Interval
+###### Example 10.4.4 — derivation using CLT and Slutsky's theorem
+<sub>Ví dụ 10.4.4 — dẫn xuất dùng CLT và định lý Slutsky</sub>
 
 <p align="center"><kbd><img src="assets/duz0xbr179d.png" width="80%"></kbd></p>
 
@@ -1795,7 +1816,8 @@
 
 <a id="node-ou7niep"></a>
 
-###### Slutsky's Theorem and Confidence Intervals
+###### Example 10.4.4 — coverage probability and finite-sample performance
+<sub>Ví dụ 10.4.4 — xác suất bao phủ và hiệu năng cỡ mẫu hữu hạn</sub>
 
 <p align="center"><kbd><img src="assets/hs7x4yk7q4u.png" width="80%"></kbd></p>
 
@@ -1834,7 +1856,8 @@
 
 <a id="node-entp6bp"></a>
 
-###### Example 10.4.5 Approximate Poisson Interval
+###### Example 10.4.5 — comparing general method with model-specific interval
+<sub>Ví dụ 10.4.5 — so sánh phương pháp tổng quát với khoảng đặc thù</sub>
 
 > ▶ **Video 4/4** bắt đầu ở note này (note 13/15) · [↑ Video 3](#node-9xoyatw) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -2028,13 +2051,14 @@
 > - Bất phương trình bậc hai n*lambda^2 - (2n*X_bar + z^2)*lambda + n*X_bar^2 <= 0 có biệt thức Delta = 4n*z^2*X_bar + z^4 >= 0, dẫn tới hai nghiệm tường minh rất đẹp: X_bar + z^2/(2n) +- (z/sqrt(n)) * sqrt(X_bar + z^2/(4n)). Tâm của khoảng tin cậy này hơi lệch sang phải so với X_bar một lượng z^2/(2n) (tương tự như hiệu chỉnh Wilson score interval cho tỷ lệ nhị thức p).
 > - Ở bước dùng CLT √n(X̄ - λ)/√λ → n(0,1), về mặt bản chất đây là thống kê Score (hoặc Rao score statistic), đánh giá độ dốc hàm log-likelihood tại giá trị null lambda.
 
-**🔗 See also:** [linked note *(STAT110_Havard)*](../stat110_havard/lec_11_poisson_distribution.md#node-wed0u02) · [Second Moment of Poisson Distribution *(STAT110_Havard)*](../stat110_havard/lec_14_location_scale_lotus.md#node-bjcdm0n) · [CLT - Định lý giới hạn trung tâm](./55_convergence_concepts.md#node-32vkewg) · [Định lý Slutsky](./55_convergence_concepts.md#node-uwbmbt7)
+**🔗 See also:** [linked note *(STAT110_Havard)*](../stat110_havard/lec_11_poisson_distribution.md#node-wed0u02) · [Second Moment of Poisson Distribution *(STAT110_Havard)*](../stat110_havard/lec_14_location_scale_lotus.md#node-bjcdm0n) · [Theorem 5.5.14 — statement](./55_convergence_concepts.md#node-32vkewg) · [Theorem 5.5.17 — statement](./55_convergence_concepts.md#node-uwbmbt7)
 
 <br>
 
 <a id="node-67eu3ou"></a>
 
-###### Khoảng Score nhị thức
+###### Binomial comparison — wald interval versus score interval
+<sub>So sánh khoảng nhị thức — khoảng Wald so với khoảng score</sub>
 
 <p align="center"><kbd><img src="assets/vnv9bdkavu.png" width="80%"></kbd></p>
 
@@ -2334,13 +2358,14 @@
 > - Continuity correction (hiệu chỉnh tính liên tục ± 1/(2n)) xuất phát từ việc xấp xỉ biến ngẫu nhiên rời rạc (Binomial) bằng biến ngẫu nhiên liên tục (Normal), giúp diện tích tích phân xấp xỉ khớp hơn với tổng xác suất rời rạc tại các điểm biên.
 > - Ở các trường hợp biên đặc biệt như ∑xi = 0 hoặc ∑xi = n, khoảng Wald sẽ bị suy biến (độ rộng bằng 0 do p̂(1-p̂) = 0), trong khi score interval vẫn cho ra khoảng tin cậy hợp lệ.
 
-**🔗 See also:** [Large-Sample Binomial Tests](./103_hypothesis_testing.md#node-8xsav7v)
+**🔗 See also:** [Binomial tests — one-sided Wald test for proportion](./103_hypothesis_testing.md#node-8xsav7v)
 
 <br>
 
 <a id="node-kjfkeh5"></a>
 
-###### Comparison of Binomial Intervals
+###### Binomial comparison — performance comparison of Wald, score, and LRT
+<sub>So sánh khoảng nhị thức — so sánh hiệu năng giữa Wald, score và LRT</sub>
 
 <p align="center"><kbd><img src="assets/uwzgv052fpn.png" width="80%"></kbd></p>
 
