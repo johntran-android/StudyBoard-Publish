@@ -12,20 +12,28 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Biến đổi vector biến ngẫu nhiên](#node-ldjkf78) |
-| 2 | [Xác định PMF biến đổi rời rạc](#node-6ewp2ii) |
-| 3 | [Chứng minh tính dương PDF đồng thời](#node-71dmw5o) |
-| 4 | [Phân phối chung và biến đổi Poisson](#node-o1p0j7v) |
-| 5 | [Đạo hàm PMF biên fU(u)](#node-502p4lv) |
-| 6 | [Jacobian trong hàm mật độ](#node-6g2gxiv) |
-| 7 | [Miền hỗ trợ biến đổi Beta](#node-12qoex9) |
-| 8 | [Tích phân biên và phân phối Beta](#node-lg6irvg) |
-| 9 | [Xác định tập support B](#node-bytw46k) |
-| 10 | [Phân phối tổng hiệu biến chuẩn](#node-0lxzfim) |
-| 11 | [Tính độc lập của biến đổi hàm](#node-0p93ngi) |
-| 12 | [Phân phối biến mới qua ánh xạ](#node-xubp2m2) |
-| 13 | [Xử lý ánh xạ không 1-1](#node-tjwlk6s) |
-| 14 | [Biến đổi U=X/Y, V=\|Y\|](#node-993gkil) |
+| | **Bivariate transformations and support sets** · Biến đổi hai chiều và tập hỗ trợ |
+| 1 | [Bivariate transformations — motivation and inverse image definition](#node-ldjkf78)<br><sub>Biến đổi hai chiều — động lực và định nghĩa tập tiền ảnh</sub> |
+| 2 | [Bivariate transformations — determining joint PMF in discrete case](#node-6ewp2ii)<br><sub>Biến đổi hai chiều — xác định PMF đồng thời trong trường hợp rời rạc</sub> |
+| 3 | [Bivariate transformations — continuous support sets and positivity of PDF](#node-71dmw5o)<br><sub>Biến đổi hai chiều — tập hỗ trợ liên tục và tính dương của PDF</sub> |
+| | **Example 4.3.1 — Sum of Poisson variables** · Ví dụ 4.3.1 — Tổng các biến ngẫu nhiên Poisson |
+| 4 | [Example 4.3.1 — support and joint PMF of U = X + Y, V = Y](#node-o1p0j7v)<br><sub>Ví dụ 4.3.1 — tập hỗ trợ và PMF đồng thời của U = X + Y, V = Y</sub> |
+| 5 | [Example 4.3.1 — marginalising to obtain PMF of U = X + Y](#node-502p4lv)<br><sub>Ví dụ 4.3.1 — lấy tổng biên để tìm PMF của U = X + Y</sub> |
+| | **Theorem 4.3.2 — Bivariate transformation with Jacobian** · Định lý 4.3.2 — Biến đổi hai chiều với định thức Jacobian |
+| 6 | [Theorem 4.3.2 — one-to-one condition and Jacobian transformation formula](#node-6g2gxiv)<br><sub>Định lý 4.3.2 — điều kiện một-một và công thức biến đổi Jacobian</sub> |
+| | **Example 4.3.3 — Product of Beta variables** · Ví dụ 4.3.3 — Tích của các biến ngẫu nhiên Beta |
+| 7 | [Example 4.3.3 — support set and joint PDF for U = XY, V = X](#node-12qoex9)<br><sub>Ví dụ 4.3.3 — tập hỗ trợ và PDF đồng thời cho U = XY, V = X</sub> |
+| 8 | [Example 4.3.3 — marginalising to show U follows a Beta distribution](#node-lg6irvg)<br><sub>Ví dụ 4.3.3 — lấy tích phân biên chứng minh U có phân phối Beta</sub> |
+| | **Example 4.3.4 — Sum and difference of normal variables** · Ví dụ 4.3.4 — Tổng và hiệu của các biến ngẫu nhiên chuẩn |
+| 9 | [Example 4.3.4 — support set and setup for U = X + Y, V = X - Y](#node-bytw46k)<br><sub>Ví dụ 4.3.4 — tập hỗ trợ và thiết lập cho U = X + Y, V = X - Y</sub> |
+| 10 | [Example 4.3.4 — independence of U and V and alternative methods](#node-0lxzfim)<br><sub>Ví dụ 4.3.4 — tính độc lập của U và V và các phương pháp khác</sub> |
+| | **Theorem 4.3.5 — Independence of transformed variables** · Định lý 4.3.5 — Tính độc lập của các biến ngẫu nhiên qua biến đổi |
+| 11 | [Theorem 4.3.5 — proof using joint cumulative distribution function](#node-0p93ngi)<br><sub>Định lý 4.3.5 — chứng minh bằng hàm phân phối tích lũy đồng thời</sub> |
+| | **Auxiliary variable technique** · Kỹ thuật biến phụ trợ |
+| 12 | [Auxiliary variable — defining a dummy variable to find marginal distribution](#node-xubp2m2)<br><sub>Biến phụ trợ — chọn biến phụ để tìm phân phối biên</sub> |
+| | **Non-one-to-one bivariate transformations** · Biến đổi hai chiều không một-một |
+| 13 | [Non-1-to-1 transformations — partition method for non-injective mappings](#node-tjwlk6s)<br><sub>Biến đổi không 1-1 — phương pháp phân hoạch cho ánh xạ không đơn ánh</sub> |
+| 14 | [Non-1-to-1 transformations — example 4.3.6: ratio of normals U = X/Y](#node-993gkil)<br><sub>Biến đổi không 1-1 — ví dụ 4.3.6: tỷ số biến chuẩn U = X/Y</sub> |
 
 ---
 
@@ -35,7 +43,8 @@
 
 <a id="node-ldjkf78"></a>
 
-## Biến đổi vector biến ngẫu nhiên
+## Bivariate transformations — motivation and inverse image definition
+<sub>Biến đổi hai chiều — động lực và định nghĩa tập tiền ảnh</sub>
 
 <p align="center"><kbd><img src="assets/415ju6vp63f.png" width="80%"></kbd></p>
 
@@ -214,7 +223,8 @@
 
 <a id="node-6ewp2ii"></a>
 
-### Xác định PMF biến đổi rời rạc
+### Bivariate transformations — determining joint PMF in discrete case
+<sub>Biến đổi hai chiều — xác định PMF đồng thời trong trường hợp rời rạc</sub>
 
 <p align="center"><kbd><img src="assets/sp5j3to1cwb.png" width="80%"></kbd></p>
 
@@ -413,7 +423,8 @@
 
 <a id="node-71dmw5o"></a>
 
-#### Chứng minh tính dương PDF đồng thời
+#### Bivariate transformations — continuous support sets and positivity of PDF
+<sub>Biến đổi hai chiều — tập hỗ trợ liên tục và tính dương của PDF</sub>
 
 <p align="center"><kbd><img src="assets/ahorfcr5lmp.png" width="80%"></kbd></p>
 
@@ -519,7 +530,8 @@
 
 <a id="node-o1p0j7v"></a>
 
-##### Phân phối chung và biến đổi Poisson
+##### Example 4.3.1 — support and joint PMF of U = X + Y, V = Y
+<sub>Ví dụ 4.3.1 — tập hỗ trợ và PMF đồng thời của U = X + Y, V = Y</sub>
 
 <p align="center"><kbd><img src="assets/t7u9d7stx9f.png" width="80%"></kbd></p>
 
@@ -621,7 +633,8 @@
 
 <a id="node-502p4lv"></a>
 
-###### Đạo hàm PMF biên fU(u)
+###### Example 4.3.1 — marginalising to obtain PMF of U = X + Y
+<sub>Ví dụ 4.3.1 — lấy tổng biên để tìm PMF của U = X + Y</sub>
 
 <p align="center"><kbd><img src="assets/e0bbqciunm4.png" width="80%"></kbd></p>
 
@@ -717,7 +730,8 @@
 
 <a id="node-6g2gxiv"></a>
 
-###### Jacobian trong hàm mật độ
+###### Theorem 4.3.2 — one-to-one condition and Jacobian transformation formula
+<sub>Định lý 4.3.2 — điều kiện một-một và công thức biến đổi Jacobian</sub>
 
 <p align="center"><kbd><img src="assets/kv14skniabc.png" width="80%"></kbd></p>
 
@@ -1012,7 +1026,8 @@
 
 <a id="node-12qoex9"></a>
 
-###### Miền hỗ trợ biến đổi Beta
+###### Example 4.3.3 — support set and joint PDF for U = XY, V = X
+<sub>Ví dụ 4.3.3 — tập hỗ trợ và PDF đồng thời cho U = XY, V = X</sub>
 
 <p align="center"><kbd><img src="assets/ea9z82ss7vk.png" width="80%"></kbd></p>
 
@@ -1149,7 +1164,8 @@
 
 <a id="node-lg6irvg"></a>
 
-###### Tích phân biên và phân phối Beta
+###### Example 4.3.3 — marginalising to show U follows a Beta distribution
+<sub>Ví dụ 4.3.3 — lấy tích phân biên chứng minh U có phân phối Beta</sub>
 
 <p align="center"><kbd><img src="assets/jy83p1mfy0i.png" width="80%"></kbd></p>
 
@@ -1167,7 +1183,8 @@
 
 <a id="node-bytw46k"></a>
 
-###### Xác định tập support B
+###### Example 4.3.4 — support set and setup for U = X + Y, V = X - Y
+<sub>Ví dụ 4.3.4 — tập hỗ trợ và thiết lập cho U = X + Y, V = X - Y</sub>
 
 <p align="center"><kbd><img src="assets/yn4cjc1bb7.png" width="80%"></kbd></p>
 
@@ -1368,7 +1385,8 @@
 
 <a id="node-0lxzfim"></a>
 
-###### Phân phối tổng hiệu biến chuẩn
+###### Example 4.3.4 — independence of U and V and alternative methods
+<sub>Ví dụ 4.3.4 — tính độc lập của U và V và các phương pháp khác</sub>
 
 <p align="center"><kbd><img src="assets/eyp5rlq3g66.png" width="80%"></kbd></p>
 
@@ -1459,7 +1477,8 @@
 
 <a id="node-0p93ngi"></a>
 
-###### Tính độc lập của biến đổi hàm
+###### Theorem 4.3.5 — proof using joint cumulative distribution function
+<sub>Định lý 4.3.5 — chứng minh bằng hàm phân phối tích lũy đồng thời</sub>
 
 <p align="center"><kbd><img src="assets/2lk6qau7oab.png" width="80%"></kbd></p>
 
@@ -1629,7 +1648,8 @@
 
 <a id="node-xubp2m2"></a>
 
-###### Phân phối biến mới qua ánh xạ
+###### Auxiliary variable — defining a dummy variable to find marginal distribution
+<sub>Biến phụ trợ — chọn biến phụ để tìm phân phối biên</sub>
 
 <p align="center"><kbd><img src="assets/toxu6a4vomm.png" width="80%"></kbd></p>
 
@@ -1646,7 +1666,8 @@
 
 <a id="node-tjwlk6s"></a>
 
-###### Xử lý ánh xạ không 1-1
+###### Non-1-to-1 transformations — partition method for non-injective mappings
+<sub>Biến đổi không 1-1 — phương pháp phân hoạch cho ánh xạ không đơn ánh</sub>
 
 <p align="center"><kbd><img src="assets/9etfyrfywtf.png" width="80%"></kbd></p>
 
@@ -1763,7 +1784,8 @@
 
 <a id="node-993gkil"></a>
 
-###### Biến đổi U=X/Y, V=|Y|
+###### Non-1-to-1 transformations — example 4.3.6: ratio of normals U = X/Y
+<sub>Biến đổi không 1-1 — ví dụ 4.3.6: tỷ số biến chuẩn U = X/Y</sub>
 
 <p align="center"><kbd><img src="assets/sy58q0ujlg.png" width="80%"></kbd></p>
 
