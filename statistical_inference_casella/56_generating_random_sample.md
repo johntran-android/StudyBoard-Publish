@@ -14,38 +14,45 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Tạo mẫu ngẫu nhiên](#node-j0pok5k) |
-| 2 | [Xác suất tuổi thọ mũ](#node-pgtqow0) |
-| 3 | [Phương pháp mô phỏng WLLN](#node-jeizj20) |
-| 4 | [Ước lượng p2 bằng mô phỏng](#node-cfrpm93) |
-| 5 | [Biến đổi Uniform thành phân phối](#node-dwnh42s) |
-| 6 | [Biến đổi tích phân xác suất](#node-ezy1q8o) |
-| 7 | [Biến đổi Tích phân Xác suất](#node-lmb6x1x) |
-| 8 | [Tạo biến ngẫu nhiên mũ](#node-bxd38ye) |
-| 9 | [Hạn chế phương pháp tạo mẫu](#node-9siyt0k) |
-| 10 | [Giới hạn Biến đổi Tích phân](#node-bzrfuij) |
-| 11 | [Chuyển đổi Box-Muller](#node-c43optz) |
-| 12 | [Thuật toán Box-Muller](#node-14eg29f) |
-| 13 | [Thuật toán Biến đổi Ngược Rời rạc](#node-jndtn8k) |
-| 14 | [Tạo biến nhị thức](#node-rrpw9m9) |
-| 15 | [Phương pháp bootstrap tham số](#node-wyh1gue) |
-| 16 | [Phân phối trung bình mẫu Poisson](#node-qmu12n8) |
-| 17 | [Phân phối trung bình mẫu](#node-p6egxsa) |
-| 18 | [Mô phỏng Poisson ước lượng S²](#node-ezxhixg) |
-| 19 | [Thuật toán Accept/Reject](#node-aebauln) |
-| 20 | [Chọn c tối ưu](#node-kg24ph1) |
-| 21 | [Thuật toán Chấp nhận/Bác bỏ khái quát](#node-vntq710) |
-| 22 | [Lấy mẫu chấp nhận-loại bỏ](#node-7252yk6) |
-| 23 | [Thuật toán chấp nhận-loại bỏ](#node-h4i98x5) |
-| 24 | [M và xác suất dừng](#node-77vxakc) |
-| 25 | [Tạo biến Beta Accept/Reject](#node-6wwbqn3) |
-| 26 | [Accept/Reject: Điều kiện M](#node-d508j5b) |
-| 27 | [Thuật toán Metropolis](#node-igf6ddy) |
-| 28 | [Định lý Giới hạn Trung tâm](#node-1hwqtrw) |
-| 29 | [Độ lệch của S²](#node-m2r8vrl) |
-| 30 | [Bất đẳng thức Chebychev](#node-1evcnis) |
-| 31 | [Luật số lớn mạnh](#node-voy01dh) |
-| 32 | [Chuỗi Markov Monte Carlo](#node-kshuy97) |
+| | **Introduction to simulation** · Mở đầu về mô phỏng |
+| 1 | [Simulation introduction — problem of generating random samples](#node-j0pok5k)<br><sub>Mở đầu mô phỏng — bài toán tạo mẫu ngẫu nhiên</sub> |
+| 2 | [Simulation introduction — example: system reliability and component lifetime](#node-pgtqow0)<br><sub>Mở đầu mô phỏng — ví dụ: độ tin cậy hệ thống và tuổi thọ linh kiện</sub> |
+| 3 | [Simulation introduction — WLLN foundation for Monte Carlo estimation](#node-jeizj20)<br><sub>Mở đầu mô phỏng — cơ sở WLLN cho ước lượng Monte Carlo</sub> |
+| 4 | [Simulation introduction — estimating survival probability via Bernoulli indicator](#node-cfrpm93)<br><sub>Mở đầu mô phỏng — ước lượng xác suất qua biến chỉ thị Bernoulli</sub> |
+| 5 | [Simulation introduction — reducing random sample generation to Uniform(0,1)](#node-dwnh42s)<br><sub>Mở đầu mô phỏng — quy bài toán về tạo biến Uniform(0,1)</sub> |
+| | **Probability integral transform method** · Phương pháp biến đổi tích phân xác suất |
+| 6 | [Inverse CDF method — theorem 2.1.10 and probability integral transform](#node-ezy1q8o)<br><sub>Phương pháp nghịch đảo CDF — định lý 2.1.10 và biến đổi tích phân xác suất</sub> |
+| 7 | [Inverse CDF method — example: generating exponential random variables](#node-lmb6x1x)<br><sub>Phương pháp nghịch đảo CDF — ví dụ: tạo biến ngẫu nhiên mũ</sub> |
+| 8 | [Inverse CDF method — verifying simulated sample using sample moments](#node-bxd38ye)<br><sub>Phương pháp nghịch đảo CDF — kiểm chứng mẫu mô phỏng qua mômen mẫu</sub> |
+| 9 | [Inverse CDF method — limitations with non-invertible CDFs](#node-9siyt0k)<br><sub>Phương pháp nghịch đảo CDF — hạn chế khi không khả nghịch CDF</sub> |
+| 10 | [Inverse CDF method — difficulty when inverse CDF lacks closed form](#node-bzrfuij)<br><sub>Phương pháp nghịch đảo CDF — khó khăn khi hàm nghịch đảo thiếu dạng đóng</sub> |
+| | **Box-Muller transformation** · Biến đổi Box-Muller |
+| 11 | [Box-Muller — derivation via bivariate transformation theorem](#node-c43optz)<br><sub>Box-Muller — thiết lập chứng minh qua định lý biến đổi hai chiều</sub> |
+| 12 | [Box-Muller — algorithm for generating standard normal variables](#node-14eg29f)<br><sub>Box-Muller — thuật toán tạo biến ngẫu nhiên chuẩn tắc</sub> |
+| | **Discrete inverse transform method** · Phương pháp nghịch đảo hàm phân phối rời rạc |
+| 13 | [Discrete inverse transform — algorithm for discrete random variables](#node-jndtn8k)<br><sub>Nghịch đảo rời rạc — thuật toán cho biến ngẫu nhiên rời rạc</sub> |
+| 14 | [Discrete inverse transform — example: generating Binomial(4, 5/8) variables](#node-rrpw9m9)<br><sub>Nghịch đảo rời rạc — ví dụ: tạo biến ngẫu nhiên Binomial(4, 5/8)</sub> |
+| | **Simulation applications and bootstrap** · Ứng dụng mô phỏng và bootstrap |
+| 15 | [Simulation and bootstrap — introduction to parametric bootstrap](#node-wyh1gue)<br><sub>Mô phỏng và bootstrap — giới thiệu phương pháp bootstrap tham số</sub> |
+| 16 | [Simulation and bootstrap — sampling distribution of Poisson sample mean](#node-qmu12n8)<br><sub>Mô phỏng và bootstrap — phân phối mẫu của trung bình mẫu Poisson</sub> |
+| 17 | [Simulation and bootstrap — distributional properties of sample mean](#node-p6egxsa)<br><sub>Mô phỏng và bootstrap — tính chất phân phối của trung bình mẫu</sub> |
+| 18 | [Simulation and bootstrap — simulating Poisson sample to evaluate S²](#node-ezxhixg)<br><sub>Mô phỏng và bootstrap — mô phỏng mẫu Poisson để đánh giá S²</sub> |
+| | **Accept/Reject algorithm** · Thuật toán chấp nhận-bác bỏ |
+| 19 | [Accept/Reject algorithm — motivation via bounding box for Beta distribution](#node-aebauln)<br><sub>Thuật toán Accept/Reject — động lực qua hộp bao cho phân phối Beta</sub> |
+| 20 | [Accept/Reject algorithm — choosing the optimal bounding constant c](#node-kg24ph1)<br><sub>Thuật toán Accept/Reject — chọn hằng số chặn c tối ưu</sub> |
+| 21 | [Accept/Reject algorithm — generalizing to arbitrary candidate distribution](#node-vntq710)<br><sub>Thuật toán Accept/Reject — khái quát hóa sang phân phối đề xuất tùy ý</sub> |
+| 22 | [Accept/Reject algorithm — envelope function and acceptance mechanism](#node-7252yk6)<br><sub>Thuật toán Accept/Reject — cơ chế hàm bao và xác suất chấp nhận</sub> |
+| 23 | [Accept/Reject algorithm — theorem statement and validity proof](#node-h4i98x5)<br><sub>Thuật toán Accept/Reject — phát biểu định lý và chứng minh tính đúng đắn</sub> |
+| 24 | [Accept/Reject algorithm — stopping probability and expected iterations](#node-77vxakc)<br><sub>Thuật toán Accept/Reject — xác suất dừng và số lần lặp kỳ vọng</sub> |
+| 25 | [Accept/Reject algorithm — example: simulating Beta using Beta candidate](#node-6wwbqn3)<br><sub>Thuật toán Accept/Reject — ví dụ: tạo biến Beta dùng đề xuất Beta</sub> |
+| 26 | [Accept/Reject algorithm — bounded ratio condition and heavy tails](#node-d508j5b)<br><sub>Thuật toán Accept/Reject — điều kiện M hữu hạn và đuôi nặng</sub> |
+| | **Markov Chain Monte Carlo and limit theorems** · Chuỗi Markov Monte Carlo và các định lý giới hạn |
+| 27 | [MCMC and limits — introduction to Metropolis algorithm](#node-igf6ddy)<br><sub>MCMC và giới hạn — giới thiệu thuật toán Metropolis</sub> |
+| 28 | [MCMC and limits — central limit theorem for simulated estimators](#node-1hwqtrw)<br><sub>MCMC và giới hạn — định lý giới hạn trung tâm cho ước lượng mô phỏng</sub> |
+| 29 | [MCMC and limits — bias and variance analysis of S²](#node-m2r8vrl)<br><sub>MCMC và giới hạn — phân tích độ chệch và phương sai của S²</sub> |
+| 30 | [MCMC and limits — chebyshev inequality bounds for simulations](#node-1evcnis)<br><sub>MCMC và giới hạn — chặn bất đẳng thức Chebyshev cho mô phỏng</sub> |
+| 31 | [MCMC and limits — strong law of large numbers for convergence](#node-voy01dh)<br><sub>MCMC và giới hạn — luật số lớn mạnh cho sự hội tụ</sub> |
+| 32 | [MCMC and limits — overview of Markov Chain Monte Carlo](#node-kshuy97)<br><sub>MCMC và giới hạn — tổng quan về chuỗi Markov Monte Carlo</sub> |
 
 </details>
 
@@ -57,7 +64,8 @@
 
 <a id="node-j0pok5k"></a>
 
-## Tạo mẫu ngẫu nhiên
+## Simulation introduction — problem of generating random samples
+<sub>Mở đầu mô phỏng — bài toán tạo mẫu ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/d0rwj1f0o5g.png" width="80%"></kbd></p>
 
@@ -85,7 +93,8 @@
 
 <a id="node-pgtqow0"></a>
 
-### Xác suất tuổi thọ mũ
+### Simulation introduction — example: system reliability and component lifetime
+<sub>Mở đầu mô phỏng — ví dụ: độ tin cậy hệ thống và tuổi thọ linh kiện</sub>
 
 <p align="center"><kbd><img src="assets/hcofz88mgh.png" width="80%"></kbd></p>
 
@@ -197,7 +206,8 @@
 
 <a id="node-jeizj20"></a>
 
-#### Phương pháp mô phỏng WLLN
+#### Simulation introduction — WLLN foundation for Monte Carlo estimation
+<sub>Mở đầu mô phỏng — cơ sở WLLN cho ước lượng Monte Carlo</sub>
 
 <p align="center"><kbd><img src="assets/ov89hltxcah.png" width="80%"></kbd></p>
 
@@ -249,13 +259,14 @@
 >
 > (1/h) Σi h(Yi) → Eh(Y) in probability.
 
-**🔗 See also:** [Luật số lớn mạnh](./55_convergence_concepts.md#node-0yeml4r)
+**🔗 See also:** [Theorem 5.5.9 — statement](./55_convergence_concepts.md#node-0yeml4r)
 
 <br>
 
 <a id="node-cfrpm93"></a>
 
-##### Ước lượng p2 bằng mô phỏng
+##### Simulation introduction — estimating survival probability via Bernoulli indicator
+<sub>Mở đầu mô phỏng — ước lượng xác suất qua biến chỉ thị Bernoulli</sub>
 
 <p align="center"><kbd><img src="assets/cw1l9o1h6zh.png" width="80%"></kbd></p>
 
@@ -348,7 +359,8 @@
 
 <a id="node-dwnh42s"></a>
 
-###### Biến đổi Uniform thành phân phối
+###### Simulation introduction — reducing random sample generation to Uniform(0,1)
+<sub>Mở đầu mô phỏng — quy bài toán về tạo biến Uniform(0,1)</sub>
 
 <p align="center"><kbd><img src="assets/u5n47fyiq6.png" width="80%"></kbd></p>
 
@@ -383,7 +395,8 @@
 
 <a id="node-ezy1q8o"></a>
 
-###### Biến đổi tích phân xác suất
+###### Inverse CDF method — theorem 2.1.10 and probability integral transform
+<sub>Phương pháp nghịch đảo CDF — định lý 2.1.10 và biến đổi tích phân xác suất</sub>
 
 <p align="center"><kbd><img src="assets/p7w2v57w1rk.png" width="80%"></kbd></p>
 
@@ -535,13 +548,14 @@
 >
 > đã đủ kết luận rằng X chính là random variable ~ cdf F. Chứng minh xong
 
-**🔗 See also:** [Tính phổ quát của Uniform(0,1)](./21_distribution.md#node-pxfeoev) · [Biến đổi tích phân xác suất](./92_methods_of_finding_interval_estimators.md#node-d806mzg)
+**🔗 See also:** [Theorem 2.1.10 — statement and quantile function intuition](./21_distribution.md#node-pxfeoev) · [Theorem 9.2.12 — probability integral transform as a uniform pivot](./92_methods_of_finding_interval_estimators.md#node-d806mzg)
 
 <br>
 
 <a id="node-lmb6x1x"></a>
 
-###### Biến đổi Tích phân Xác suất
+###### Inverse CDF method — example: generating exponential random variables
+<sub>Phương pháp nghịch đảo CDF — ví dụ: tạo biến ngẫu nhiên mũ</sub>
 
 <p align="center"><kbd><img src="assets/zg2goj3ry1f.png" width="80%"></kbd></p>
 
@@ -574,7 +588,8 @@
 
 <a id="node-bxd38ye"></a>
 
-###### Tạo biến ngẫu nhiên mũ
+###### Inverse CDF method — verifying simulated sample using sample moments
+<sub>Phương pháp nghịch đảo CDF — kiểm chứng mẫu mô phỏng qua mômen mẫu</sub>
 
 <p align="center"><kbd><img src="assets/9j8mbjghoze.png" width="80%"></kbd></p>
 
@@ -652,13 +667,14 @@
 > Tương tự với sample mean của Yi, và sample variance của Yi. Đây là minh
 > họa cho thấy rằng, à đúng là  thực tế cho thấy thật sự Yi là ~ expo(λ)
 
-**🔗 See also:** [Tính nhất quán của phương sai mẫu](./55_convergence_concepts.md#node-0qd6k83)
+**🔗 See also:** [Example 5.5.3 — consistency of sample variance](./55_convergence_concepts.md#node-0qd6k83)
 
 <br>
 
 <a id="node-9siyt0k"></a>
 
-###### Hạn chế phương pháp tạo mẫu
+###### Inverse CDF method — limitations with non-invertible CDFs
+<sub>Phương pháp nghịch đảo CDF — hạn chế khi không khả nghịch CDF</sub>
 
 <p align="center"><kbd><img src="assets/zkda0twj8ee.png" width="80%"></kbd></p>
 
@@ -682,7 +698,8 @@
 
 <a id="node-bzrfuij"></a>
 
-###### Giới hạn Biến đổi Tích phân
+###### Inverse CDF method — difficulty when inverse CDF lacks closed form
+<sub>Phương pháp nghịch đảo CDF — khó khăn khi hàm nghịch đảo thiếu dạng đóng</sub>
 
 <p align="center"><kbd><img src="assets/fqnjl0uc4xg.png" width="80%"></kbd></p>
 
@@ -756,7 +773,8 @@
 
 <a id="node-c43optz"></a>
 
-###### Chuyển đổi Box-Muller
+###### Box-Muller — derivation via bivariate transformation theorem
+<sub>Box-Muller — thiết lập chứng minh qua định lý biến đổi hai chiều</sub>
 
 <p align="center"><kbd><img src="assets/wj790kl3sr.png" width="80%"></kbd></p>
 
@@ -978,7 +996,8 @@
 
 <a id="node-14eg29f"></a>
 
-###### Thuật toán Box-Muller
+###### Box-Muller — algorithm for generating standard normal variables
+<sub>Box-Muller — thuật toán tạo biến ngẫu nhiên chuẩn tắc</sub>
 
 <p align="center"><kbd><img src="assets/mqtywf89oxl.png" width="80%"></kbd></p>
 
@@ -992,7 +1011,8 @@
 
 <a id="node-jndtn8k"></a>
 
-###### Thuật toán Biến đổi Ngược Rời rạc
+###### Discrete inverse transform — algorithm for discrete random variables
+<sub>Nghịch đảo rời rạc — thuật toán cho biến ngẫu nhiên rời rạc</sub>
 
 <p align="center"><kbd><img src="assets/ajs51jaogrt.png" width="80%"></kbd></p>
 
@@ -1143,7 +1163,8 @@
 
 <a id="node-rrpw9m9"></a>
 
-###### Tạo biến nhị thức
+###### Discrete inverse transform — example: generating Binomial(4, 5/8) variables
+<sub>Nghịch đảo rời rạc — ví dụ: tạo biến ngẫu nhiên Binomial(4, 5/8)</sub>
 
 <p align="center"><kbd><img src="assets/t2spehm8x1m.png" width="80%"></kbd></p>
 
@@ -1166,7 +1187,8 @@
 
 <a id="node-wyh1gue"></a>
 
-###### Phương pháp bootstrap tham số
+###### Simulation and bootstrap — introduction to parametric bootstrap
+<sub>Mô phỏng và bootstrap — giới thiệu phương pháp bootstrap tham số</sub>
 
 <p align="center"><kbd><img src="assets/4x3znnzcnfp.png" width="80%"></kbd></p>
 
@@ -1174,7 +1196,8 @@
 
 <a id="node-qmu12n8"></a>
 
-###### Phân phối trung bình mẫu Poisson
+###### Simulation and bootstrap — sampling distribution of Poisson sample mean
+<sub>Mô phỏng và bootstrap — phân phối mẫu của trung bình mẫu Poisson</sub>
 
 <p align="center"><kbd><img src="assets/nex7squ13ji.png" width="80%"></kbd></p>
 
@@ -1519,13 +1542,14 @@
 > nói trên, là distribution của X̄ sẽ xấp xỉ distribution của W, hay X̄ hành xử
 > gần giống W, là một n(λ, √(λ/n))
 
-**🔗 See also:** [Phân phối trung bình mẫu](./52_of_random_variables_from_a_random_sample.md#node-c034x4w) · [Phân phối thống kê hàm mũ](./52_of_random_variables_from_a_random_sample.md#node-h84h2nr)
+**🔗 See also:** [Theorem 5.2.7 — statement: MGF formula for sample mean](./52_of_random_variables_from_a_random_sample.md#node-c034x4w) · [Exponential families — sampling distribution of sums in exponential families](./52_of_random_variables_from_a_random_sample.md#node-h84h2nr)
 
 <br>
 
 <a id="node-p6egxsa"></a>
 
-###### Phân phối trung bình mẫu
+###### Simulation and bootstrap — distributional properties of sample mean
+<sub>Mô phỏng và bootstrap — tính chất phân phối của trung bình mẫu</sub>
 
 <p align="center"><kbd><img src="assets/h0hhgj9pg28.png" width="80%"></kbd></p>
 
@@ -1536,7 +1560,8 @@
 
 <a id="node-ezxhixg"></a>
 
-###### Mô phỏng Poisson ước lượng S²
+###### Simulation and bootstrap — simulating Poisson sample to evaluate S²
+<sub>Mô phỏng và bootstrap — mô phỏng mẫu Poisson để đánh giá S²</sub>
 
 <p align="center"><kbd><img src="assets/8w394o9sjz5.png" width="80%"></kbd></p>
 
@@ -1549,7 +1574,8 @@
 
 <a id="node-aebauln"></a>
 
-###### Thuật toán Accept/Reject
+###### Accept/Reject algorithm — motivation via bounding box for Beta distribution
+<sub>Thuật toán Accept/Reject — động lực qua hộp bao cho phân phối Beta</sub>
 
 <p align="center"><kbd><img src="assets/24iup3cst5r.png" width="80%"></kbd></p>
 
@@ -2032,13 +2058,14 @@
 >
 > P((X,Y) ∈ A) = ∫∫A fX,Y(x,y)dxdy
 
-**🔗 See also:** [Giải thích PDF biến liên tục](./41_joint_marginal_distribution.md#node-jprf5jo) · [Chứng minh P(X=x)=0](./16_pdf_pmf.md#node-29g5dq1)
+**🔗 See also:** [Definition 4.1.10 — definition and intuition](./41_joint_marginal_distribution.md#node-jprf5jo) · [Continuous random variables — proof that P(X = x) = 0](./16_pdf_pmf.md#node-29g5dq1)
 
 <br>
 
 <a id="node-kg24ph1"></a>
 
-###### Chọn c tối ưu
+###### Accept/Reject algorithm — choosing the optimal bounding constant c
+<sub>Thuật toán Accept/Reject — chọn hằng số chặn c tối ưu</sub>
 
 <p align="center"><kbd><img src="assets/ebg3futfshi.png" width="80%"></kbd></p>
 
@@ -2164,7 +2191,8 @@
 
 <a id="node-vntq710"></a>
 
-###### Thuật toán Chấp nhận/Bác bỏ khái quát
+###### Accept/Reject algorithm — generalizing to arbitrary candidate distribution
+<sub>Thuật toán Accept/Reject — khái quát hóa sang phân phối đề xuất tùy ý</sub>
 
 <p align="center"><kbd><img src="assets/twiavgte16o.png" width="80%"></kbd></p>
 
@@ -2256,7 +2284,8 @@
 
 <a id="node-7252yk6"></a>
 
-###### Lấy mẫu chấp nhận-loại bỏ
+###### Accept/Reject algorithm — envelope function and acceptance mechanism
+<sub>Thuật toán Accept/Reject — cơ chế hàm bao và xác suất chấp nhận</sub>
 
 <p align="center"><kbd><img src="assets/mdosyo3nj5.png" width="80%"></kbd></p>
 
@@ -2296,7 +2325,8 @@
 
 <a id="node-h4i98x5"></a>
 
-###### Thuật toán chấp nhận-loại bỏ
+###### Accept/Reject algorithm — theorem statement and validity proof
+<sub>Thuật toán Accept/Reject — phát biểu định lý và chứng minh tính đúng đắn</sub>
 
 <p align="center"><kbd><img src="assets/e7hoe5om6v.png" width="80%"></kbd></p>
 
@@ -2433,7 +2463,8 @@
 
 <a id="node-77vxakc"></a>
 
-###### M và xác suất dừng
+###### Accept/Reject algorithm — stopping probability and expected iterations
+<sub>Thuật toán Accept/Reject — xác suất dừng và số lần lặp kỳ vọng</sub>
 
 <p align="center"><kbd><img src="assets/zow0rvdojh.png" width="80%"></kbd></p>
 
@@ -2449,7 +2480,8 @@
 
 <a id="node-6wwbqn3"></a>
 
-###### Tạo biến Beta Accept/Reject
+###### Accept/Reject algorithm — example: simulating Beta using Beta candidate
+<sub>Thuật toán Accept/Reject — ví dụ: tạo biến Beta dùng đề xuất Beta</sub>
 
 <p align="center"><kbd><img src="assets/3gjmyxsvie4.png" width="80%"></kbd></p>
 
@@ -2474,7 +2506,8 @@
 
 <a id="node-d508j5b"></a>
 
-###### Accept/Reject: Điều kiện M
+###### Accept/Reject algorithm — bounded ratio condition and heavy tails
+<sub>Thuật toán Accept/Reject — điều kiện M hữu hạn và đuôi nặng</sub>
 
 <p align="center"><kbd><img src="assets/vzxdueegoue.png" width="80%"></kbd></p>
 
@@ -2508,7 +2541,8 @@
 
 <a id="node-igf6ddy"></a>
 
-###### Thuật toán Metropolis
+###### MCMC and limits — introduction to Metropolis algorithm
+<sub>MCMC và giới hạn — giới thiệu thuật toán Metropolis</sub>
 
 <p align="center"><kbd><img src="assets/qnctgg3ycxf.png" width="80%"></kbd></p>
 
@@ -2524,7 +2558,8 @@
 
 <a id="node-1hwqtrw"></a>
 
-###### Định lý Giới hạn Trung tâm
+###### MCMC and limits — central limit theorem for simulated estimators
+<sub>MCMC và giới hạn — định lý giới hạn trung tâm cho ước lượng mô phỏng</sub>
 
 <p align="center"><kbd><img src="assets/zamoeq0j5b.png" width="80%"></kbd></p>
 
@@ -2535,7 +2570,8 @@
 
 <a id="node-m2r8vrl"></a>
 
-###### Độ lệch của S²
+###### MCMC and limits — bias and variance analysis of S²
+<sub>MCMC và giới hạn — phân tích độ chệch và phương sai của S²</sub>
 
 <p align="center"><kbd><img src="assets/mendkwwr7bb.png" width="80%"></kbd></p>
 
@@ -2548,7 +2584,8 @@
 
 <a id="node-1evcnis"></a>
 
-###### Bất đẳng thức Chebychev
+###### MCMC and limits — chebyshev inequality bounds for simulations
+<sub>MCMC và giới hạn — chặn bất đẳng thức Chebyshev cho mô phỏng</sub>
 
 <p align="center"><kbd><img src="assets/8honx00l7er.png" width="80%"></kbd></p>
 
@@ -2559,7 +2596,8 @@
 
 <a id="node-voy01dh"></a>
 
-###### Luật số lớn mạnh
+###### MCMC and limits — strong law of large numbers for convergence
+<sub>MCMC và giới hạn — luật số lớn mạnh cho sự hội tụ</sub>
 
 <p align="center"><kbd><img src="assets/170tzir90hoi.png" width="80%"></kbd></p>
 
@@ -2572,7 +2610,8 @@
 
 <a id="node-kshuy97"></a>
 
-###### Chuỗi Markov Monte Carlo
+###### MCMC and limits — overview of Markov Chain Monte Carlo
+<sub>MCMC và giới hạn — tổng quan về chuỗi Markov Monte Carlo</sub>
 
 <p align="center"><kbd><img src="assets/rkp7x3e40ed.png" width="80%"></kbd></p>
 
