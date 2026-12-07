@@ -12,27 +12,38 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Kiểm định tỉ số khả dĩ](#node-sec6vtb) |
-| 2 | [Kiểm định Tỷ số Hợp lý](#node-b3cjkf1) |
-| 3 | [Nguyên lý Kiểm định tỉ số hợp lý](#node-eg90igs) |
-| 4 | [Kiểm định LRT Phân phối Chuẩn](#node-kbapjux) |
-| 5 | [Ngưỡng bác bỏ LRT](#node-326k3hu) |
-| 6 | [Hàm hợp lí Exponential](#node-nl8sk1y) |
-| 7 | [Tỷ số Hợp lý λ(x)](#node-hdo1xts) |
-| 8 | [Miền bác bỏ kiểm định tỉ số khả dĩ](#node-efq5sem) |
-| 9 | [Thống kê đủ và kiểm định LRT](#node-decrd99) |
-| 10 | [Định lý LRT Thống kê đủ](#node-gfm4olm) |
-| 11 | [Thống kê đủ và LRT](#node-8hiqyvn) |
-| 12 | [LRT với tham số gây nhiễu](#node-elajwsz) |
-| 13 | [Kiểm định giả thuyết Bayesian](#node-zi3rdod) |
-| 14 | [Xác suất H0/H1 trong Bayesian](#node-y2elxyy) |
-| 15 | [Kiểm định giả thuyết Bayesian](#node-40sn9pl) |
-| 16 | [Luật quyết định kiểm định Bayesian](#node-zk8yeue) |
-| 17 | [Kiểm định giả thuyết thống kê](#node-hyypk0c) |
-| 18 | [Kiểm định LRT cho trung bình](#node-ouhenhy) |
-| 19 | [Kiểm định t hai phía](#node-qo5rly2) |
-| 20 | [Phương pháp hợp-giao và giao-hợp](#node-3ebhe5o) |
-| 21 | [Example 8.2.9 Acceptance Sampling](#node-x3ah7f9) |
+| | **Definition 8.2.1 — Likelihood ratio test** · Định nghĩa 8.2.1 — Kiểm định tỉ số hợp lý |
+| 1 | [Definition 8.2.1 — motivation](#node-sec6vtb)<br><sub>Định nghĩa 8.2.1 — động lực</sub> |
+| 2 | [Definition 8.2.1 — definition](#node-b3cjkf1)<br><sub>Định nghĩa 8.2.1 — định nghĩa</sub> |
+| 3 | [Definition 8.2.1 — intuition](#node-eg90igs)<br><sub>Định nghĩa 8.2.1 — ý nghĩa</sub> |
+| | **Example 8.2.2 — Normal LRT** · Ví dụ 8.2.2 — LRT phân phối chuẩn |
+| 4 | [Example 8.2.2 — setup](#node-kbapjux)<br><sub>Ví dụ 8.2.2 — thiết lập</sub> |
+| 5 | [Example 8.2.2 — test statistic and rejection region](#node-326k3hu)<br><sub>Ví dụ 8.2.2 — thống kê kiểm định và miền bác bỏ</sub> |
+| | **Example 8.2.3 — Exponential LRT** · Ví dụ 8.2.3 — LRT phân phối mũ |
+| 6 | [Example 8.2.3 — likelihood function](#node-nl8sk1y)<br><sub>Ví dụ 8.2.3 — hàm hợp lý</sub> |
+| 7 | [Example 8.2.3 — LRT statistic](#node-hdo1xts)<br><sub>Ví dụ 8.2.3 — thống kê LRT</sub> |
+| 8 | [Example 8.2.3 — rejection region](#node-efq5sem)<br><sub>Ví dụ 8.2.3 — miền bác bỏ</sub> |
+| | **Theorem 8.2.4 — LRT and sufficiency** · Định lý 8.2.4 — LRT và tính đủ |
+| 9 | [Theorem 8.2.4 — motivation](#node-decrd99)<br><sub>Định lý 8.2.4 — động lực</sub> |
+| 10 | [Theorem 8.2.4 — statement](#node-gfm4olm)<br><sub>Định lý 8.2.4 — phát biểu</sub> |
+| 11 | [Theorem 8.2.4 — role of sufficient statistics](#node-8hiqyvn)<br><sub>Định lý 8.2.4 — vai trò của thống kê đủ</sub> |
+| | **Example 8.2.6 — Normal LRT with nuisance parameter** · Ví dụ 8.2.6 — LRT phân phối chuẩn có tham số gây nhiễu |
+| 12 | [Example 8.2.6 — derivation with nuisance parameter](#node-elajwsz)<br><sub>Ví dụ 8.2.6 — biến đổi với tham số gây nhiễu</sub> |
+| | **Bayesian tests** · Kiểm định Bayes |
+| 13 | [Bayesian tests — motivation and posterior distribution](#node-zi3rdod)<br><sub>Kiểm định Bayes — động lực và phân phối hậu phương</sub> |
+| 14 | [Bayesian tests — comparison with classical testing](#node-y2elxyy)<br><sub>Kiểm định Bayes — so sánh với kiểm định cổ điển</sub> |
+| 15 | [Bayesian tests — decision rule](#node-40sn9pl)<br><sub>Kiểm định Bayes — quy tắc quyết định</sub> |
+| | **Example 8.2.7 — Normal Bayesian test** · Ví dụ 8.2.7 — Kiểm định Bayes phân phối chuẩn |
+| 16 | [Example 8.2.7 — derivation of decision rule](#node-zk8yeue)<br><sub>Ví dụ 8.2.7 — biến đổi quy tắc quyết định</sub> |
+| | **Union-intersection tests** · Kiểm định hợp-giao |
+| 17 | [Union-intersection tests — motivation](#node-hyypk0c)<br><sub>Kiểm định hợp-giao — động lực</sub> |
+| | **Example 8.2.8 — Two-sided normal test** · Ví dụ 8.2.8 — Kiểm định hai phía phân phối chuẩn |
+| 18 | [Example 8.2.8 — one-sided component test](#node-ouhenhy)<br><sub>Ví dụ 8.2.8 — kiểm định thành phần một phía</sub> |
+| 19 | [Example 8.2.8 — combining tests and LRT equivalence](#node-qo5rly2)<br><sub>Ví dụ 8.2.8 — kết hợp kiểm định và tương đương LRT</sub> |
+| | **Intersection-union tests** · Kiểm định giao-hợp |
+| 20 | [Intersection-union tests — definition and rejection region](#node-3ebhe5o)<br><sub>Kiểm định giao-hợp — định nghĩa và miền bác bỏ</sub> |
+| | **Example 8.2.9 — Acceptance sampling** · Ví dụ 8.2.9 — Lấy mẫu nghiệm thu |
+| 21 | [Example 8.2.9 — problem statement](#node-x3ah7f9)<br><sub>Ví dụ 8.2.9 — phát biểu bài toán</sub> |
 
 ---
 
@@ -42,7 +53,8 @@
 
 <a id="node-sec6vtb"></a>
 
-## Kiểm định tỉ số khả dĩ
+## Definition 8.2.1 — motivation
+<sub>Định nghĩa 8.2.1 — động lực</sub>
 
 <p align="center"><kbd><img src="assets/jsmvbsh25b.png" width="80%"></kbd></p>
 
@@ -115,7 +127,8 @@
 
 <a id="node-b3cjkf1"></a>
 
-### Kiểm định Tỷ số Hợp lý
+### Definition 8.2.1 — definition
+<sub>Định nghĩa 8.2.1 — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/44298woaltr.png" width="80%"></kbd></p>
 
@@ -169,13 +182,14 @@
 > LIKELIHOOD RATIO TEST STATISTIC VỚI MỘT NGƯỠNG c NÀO ĐÓ
 > TRONG [0,1]**, để rồi nếu λ(𝐱) ≤ c → reject H0 và ngược lại.
 
-**🔗 See also:** [Quan hệ T(x) và λ(x)](./83_methods_of_evaluating_test.md#node-oaiy187)
+**🔗 See also:** [Theorem 8.3.21 — rejection region of UIT based on LRTs](./83_methods_of_evaluating_test.md#node-oaiy187)
 
 <br>
 
 <a id="node-eg90igs"></a>
 
-#### Nguyên lý Kiểm định tỉ số hợp lý
+#### Definition 8.2.1 — intuition
+<sub>Định nghĩa 8.2.1 — ý nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/88z1hb2741d.png" width="80%"></kbd></p>
 
@@ -263,7 +277,8 @@
 
 <a id="node-kbapjux"></a>
 
-##### Kiểm định LRT Phân phối Chuẩn
+##### Example 8.2.2 — setup
+<sub>Ví dụ 8.2.2 — thiết lập</sub>
 
 <p align="center"><kbd><img src="assets/tit771g2yde.png" width="80%"></kbd></p>
 
@@ -353,13 +368,14 @@
 > ví dụ 7.2.5 ta đã biết θ^_mle(𝐗) chính là X̄ ⇨ mẫu số là L(θ^_mle|𝐱)
 > = L(X̄|𝐱)
 
-**🔗 See also:** [Kiểm định tỉ số khả dĩ cỡ α](./83_methods_of_evaluating_test.md#node-8t9g9rt)
+**🔗 See also:** [Example 8.3.6 — constructing a size α LRT](./83_methods_of_evaluating_test.md#node-8t9g9rt)
 
 <br>
 
 <a id="node-326k3hu"></a>
 
-###### Ngưỡng bác bỏ LRT
+###### Example 8.2.2 — test statistic and rejection region
+<sub>Ví dụ 8.2.2 — thống kê kiểm định và miền bác bỏ</sub>
 
 <p align="center"><kbd><img src="assets/zw69ffa0vn.png" width="80%"></kbd></p>
 
@@ -524,13 +540,14 @@
 > rất dễ, rất nhiều x khiến x̄ lệch khỏi θ0 tí xíu, nên vùng rejection mở rộng
 > rất lớn.
 
-**🔗 See also:** [Thống kê đủ và LRT](#node-8hiqyvn)
+**🔗 See also:** [Theorem 8.2.4 — role of sufficient statistics](#node-8hiqyvn)
 
 <br>
 
 <a id="node-nl8sk1y"></a>
 
-###### Hàm hợp lí Exponential
+###### Example 8.2.3 — likelihood function
+<sub>Ví dụ 8.2.3 — hàm hợp lý</sub>
 
 <p align="center"><kbd><img src="assets/65d3wrj50tl.png" width="80%"></kbd></p>
 
@@ -598,13 +615,14 @@
 > Do đó sách ghi là L(θ|𝐱) = e^(-Σixi+nθ) khi x(1) ≥ θ và = 0 khi x(1) < θ 
 > là vậy.
 
-**🔗 See also:** [Ảnh hưởng Θ0 trong kiểm định](./83_methods_of_evaluating_test.md#node-csqvj7r)
+**🔗 See also:** [Example 8.3.6 — simplification when null space is a singleton](./83_methods_of_evaluating_test.md#node-csqvj7r)
 
 <br>
 
 <a id="node-hdo1xts"></a>
 
-###### Tỷ số Hợp lý λ(x)
+###### Example 8.2.3 — LRT statistic
+<sub>Ví dụ 8.2.3 — thống kê LRT</sub>
 
 <p align="center"><kbd><img src="assets/mjkc3341z7g.png" width="80%"></kbd></p>
 
@@ -682,7 +700,8 @@
 
 <a id="node-efq5sem"></a>
 
-###### Miền bác bỏ kiểm định tỉ số khả dĩ
+###### Example 8.2.3 — rejection region
+<sub>Ví dụ 8.2.3 — miền bác bỏ</sub>
 
 <p align="center"><kbd><img src="assets/ayadqwtnq5.png" width="80%"></kbd></p>
 
@@ -753,13 +772,14 @@
 > tức min_i Xi và những bài trước (xem link) ta đã biết các order statistic đều là 
 > sufficient statistic.
 
-**🔗 See also:** [Thống kê đủ: Giảm chiều dữ liệu](./62_the_sufficient_principle.md#node-n7hexnk)
+**🔗 See also:** [Example 6.2.5 — order statistics and data reduction](./62_the_sufficient_principle.md#node-n7hexnk)
 
 <br>
 
 <a id="node-decrd99"></a>
 
-###### Thống kê đủ và kiểm định LRT
+###### Theorem 8.2.4 — motivation
+<sub>Định lý 8.2.4 — động lực</sub>
 
 <p align="center"><kbd><img src="assets/urvjlknkles.png" width="80%"></kbd></p>
 
@@ -787,7 +807,8 @@
 
 <a id="node-gfm4olm"></a>
 
-###### Định lý LRT Thống kê đủ
+###### Theorem 8.2.4 — statement
+<sub>Định lý 8.2.4 — phát biểu</sub>
 
 <p align="center"><kbd><img src="assets/3kypz51oz1j.png" width="80%"></kbd></p>
 
@@ -1031,13 +1052,14 @@
 >
 > Chứng minh xong.
 
-**🔗 See also:** [Định lý Factorization](./62_the_sufficient_principle.md#node-dyi91g8)
+**🔗 See also:** [Theorem 6.2.6 — statement and necessary condition proof](./62_the_sufficient_principle.md#node-dyi91g8)
 
 <br>
 
 <a id="node-8hiqyvn"></a>
 
-###### Thống kê đủ và LRT
+###### Theorem 8.2.4 — role of sufficient statistics
+<sub>Định lý 8.2.4 — vai trò của thống kê đủ</sub>
 
 <p align="center"><kbd><img src="assets/vk48edoisn.png" width="80%"></kbd></p>
 
@@ -1068,13 +1090,14 @@
 > statistic, nên cũng có thể dùng likelihood gắn với X(1) để cho ra kết quả như
 > vậy
 
-**🔗 See also:** [Ngưỡng bác bỏ LRT](#node-326k3hu)
+**🔗 See also:** [Example 8.2.2 — test statistic and rejection region](#node-326k3hu)
 
 <br>
 
 <a id="node-elajwsz"></a>
 
-###### LRT với tham số gây nhiễu
+###### Example 8.2.6 — derivation with nuisance parameter
+<sub>Ví dụ 8.2.6 — biến đổi với tham số gây nhiễu</sub>
 
 <p align="center"><kbd><img src="assets/mgc0us04m2.png" width="80%"></kbd></p>
 
@@ -1215,13 +1238,14 @@
 > **💡 Deeper notes**
 > - Từ biểu thức tỷ số $\lambda(\mathbf{x})$, khi thay các dạng phân phối chuẩn vào và rút gọn, tỷ số likelihood sẽ là một hàm nghịch biến theo thống kê kiểm định $t = \frac{\bar{X} - \mu_0}{S / \sqrt{n}}$, từ đó kiểm định LRT tương đương với One-sample Student's t-test quen thuộc.
 
-**🔗 See also:** [Kiểm định LRT cho trung bình](#node-ouhenhy) · [Testing Linear Combinations of Means](./111_2_introduction_one_way_anova.md#node-gjyj05b)
+**🔗 See also:** [Example 8.2.8 — one-sided component test](#node-ouhenhy) · [Theorem 11.2.6 — deriving the t-test via likelihood ratio test](./111_2_introduction_one_way_anova.md#node-gjyj05b)
 
 <br>
 
 <a id="node-zi3rdod"></a>
 
-###### Kiểm định giả thuyết Bayesian
+###### Bayesian tests — motivation and posterior distribution
+<sub>Kiểm định Bayes — động lực và phân phối hậu phương</sub>
 
 <p align="center"><kbd><img src="assets/ynvdxlp9zr.png" width="80%"></kbd></p>
 
@@ -1298,7 +1322,8 @@
 
 <a id="node-y2elxyy"></a>
 
-###### Xác suất H0/H1 trong Bayesian
+###### Bayesian tests — comparison with classical testing
+<sub>Kiểm định Bayes — so sánh với kiểm định cổ điển</sub>
 
 <p align="center"><kbd><img src="assets/wz3h721o8m.png" width="80%"></kbd></p>
 
@@ -1332,7 +1357,8 @@
 
 <a id="node-40sn9pl"></a>
 
-###### Kiểm định giả thuyết Bayesian
+###### Bayesian tests — decision rule
+<sub>Kiểm định Bayes — quy tắc quyết định</sub>
 
 <p align="center"><kbd><img src="assets/d2vo48u62k4.png" width="80%"></kbd></p>
 
@@ -1377,7 +1403,8 @@
 
 <a id="node-zk8yeue"></a>
 
-###### Luật quyết định kiểm định Bayesian
+###### Example 8.2.7 — derivation of decision rule
+<sub>Ví dụ 8.2.7 — biến đổi quy tắc quyết định</sub>
 
 <p align="center"><kbd><img src="assets/i7atw3pulbk.png" width="80%"></kbd></p>
 
@@ -1462,13 +1489,14 @@
 >
 > Nếu μ = θ0 thì cái rule trở thành: accept H0 khi x̄ ≤ θ0 và ngược lại.
 
-**🔗 See also:** [Ước lượng Bayes phân phối chuẩn](./72_method_of_finding_estimators.md#node-5ldrh78) · [Ước lượng Bayes chuẩn](./73_methods_of_evaluating_estimators.md#node-vscj9eh)
+**🔗 See also:** [Example 7.2.16 — normal model with Normal prior setup](./72_method_of_finding_estimators.md#node-5ldrh78) · [Example 7.3.32 — calculation: normal posterior distribution and Bayes estimator](./73_methods_of_evaluating_estimators.md#node-vscj9eh)
 
 <br>
 
 <a id="node-hyypk0c"></a>
 
-###### Kiểm định giả thuyết thống kê
+###### Union-intersection tests — motivation
+<sub>Kiểm định hợp-giao — động lực</sub>
 
 <p align="center"><kbd><img src="assets/3dkm0wfh45w.png" width="80%"></kbd></p>
 
@@ -1609,7 +1637,8 @@
 
 <a id="node-ouhenhy"></a>
 
-###### Kiểm định LRT cho trung bình
+###### Example 8.2.8 — one-sided component test
+<sub>Ví dụ 8.2.8 — kiểm định thành phần một phía</sub>
 
 <p align="center"><kbd><img src="assets/mv8z0txlax.png" width="80%"></kbd></p>
 
@@ -1999,13 +2028,14 @@
 > **💡 Deeper notes**
 > - Cần lưu ý thêm rằng ngưỡng tL được xác định theo mức ý nghĩa α dựa vào phân phối t của Student với n-1 bậc tự do dưới giả thuyết null tại biên μ = μ0.
 
-**🔗 See also:** [LRT với tham số gây nhiễu](#node-elajwsz) · [Phân phối và biến động trung bình mẫu](./53_sampling_from_the_normal_distribution.md#node-153vzn2) · [Kiểm định hợp-giao cỡ α](./83_methods_of_evaluating_test.md#node-aruspge) · [Quan hệ UIT-LRT hai phía](./83_methods_of_evaluating_test.md#node-27dn67w) · [Testing Linear Combinations of Means](./111_2_introduction_one_way_anova.md#node-gjyj05b)
+**🔗 See also:** [Example 8.2.6 — derivation with nuisance parameter](#node-elajwsz) · [t distribution — motivation: estimating variance of the sample mean](./53_sampling_from_the_normal_distribution.md#node-153vzn2) · [Example 8.3.8 — evaluating size for union-intersection test](./83_methods_of_evaluating_test.md#node-aruspge) · [Example 8.3.22 — equivalence of two one-sided t-tests to LRT](./83_methods_of_evaluating_test.md#node-27dn67w) · [Theorem 11.2.6 — deriving the t-test via likelihood ratio test](./111_2_introduction_one_way_anova.md#node-gjyj05b)
 
 <br>
 
 <a id="node-qo5rly2"></a>
 
-###### Kiểm định t hai phía
+###### Example 8.2.8 — combining tests and LRT equivalence
+<sub>Ví dụ 8.2.8 — kết hợp kiểm định và tương đương LRT</sub>
 
 <p align="center"><kbd><img src="assets/iun2mtnwwf.png" width="80%"></kbd></p>
 
@@ -2122,13 +2152,14 @@
 > **💡 Deeper notes**
 > - Trong thực tế với kiểm định hai phía đối xứng ở mức ý nghĩa α, người ta thường chọn t_L = -t_U = t_{n-1, α/2} để xác suất sai lầm loại I được chia đều cho hai đuôi.
 
-**🔗 See also:** [Kiểm định hợp-giao cỡ α](./83_methods_of_evaluating_test.md#node-aruspge) · [P-value kiểm định hai phía](./83_methods_of_evaluating_test.md#node-yn1ggv1)
+**🔗 See also:** [Example 8.3.8 — evaluating size for union-intersection test](./83_methods_of_evaluating_test.md#node-aruspge) · [Example 8.3.28 — computing two-sided p-value for normal mean](./83_methods_of_evaluating_test.md#node-yn1ggv1)
 
 <br>
 
 <a id="node-3ebhe5o"></a>
 
-###### Phương pháp hợp-giao và giao-hợp
+###### Intersection-union tests — definition and rejection region
+<sub>Kiểm định giao-hợp — định nghĩa và miền bác bỏ</sub>
 
 <p align="center"><kbd><img src="assets/mg005tnwby.png" width="80%"></kbd></p>
 
@@ -2207,7 +2238,8 @@
 
 <a id="node-x3ah7f9"></a>
 
-###### Example 8.2.9 Acceptance Sampling
+###### Example 8.2.9 — problem statement
+<sub>Ví dụ 8.2.9 — phát biểu bài toán</sub>
 
 <p align="center"><kbd><img src="assets/96oh1s4y0r.png" width="80%"></kbd></p>
 
