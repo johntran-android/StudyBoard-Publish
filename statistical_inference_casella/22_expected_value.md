@@ -3,6 +3,25 @@
 📊 **Progress:** `7` Notes | `10` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**7 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Giá trị kỳ vọng và LOTUS](#node-p3585vu) |
+| 2 | [Giá trị kỳ vọng phân phối mũ](#node-1098w9n) |
+| 3 | [Phương pháp tính kỳ vọng Binomial](#node-didrq3g) |
+| 4 | [Đặc điểm phân phối Cauchy](#node-d6kf31i) |
+| 5 | [Nguồn gốc tính chất kỳ vọng](#node-qcu1zka) |
+| 6 | [EX: Giá trị dự đoán tốt nhất](#node-0loinmk) |
+| 7 | [LOTUS và tích phân từng phần](#node-4yspyxx) |
+
+---
+
 <a id="node-5atvgfg"></a>
 
 <br>
