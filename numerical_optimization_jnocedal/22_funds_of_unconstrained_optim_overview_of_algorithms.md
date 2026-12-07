@@ -12,29 +12,37 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Tổng quan thuật toán tối ưu](#node-7y0mp72) |
-| 2 | [Chiến lược Line Search](#node-91pamkz) |
-| 3 | [Chiến lược Trust Region](#node-5xc69wg) |
-| 4 | [Vùng tin cậy: Bước và hướng](#node-jed1zsj) |
-| 5 | [Line Search và Trust Region](#node-ixn27an) |
-| 6 | [Hướng dốc nhất và Taylor](#node-6xvbag7) |
-| 7 | [Steepest descent và bước nhảy](#node-k9sqzy0) |
-| 8 | [Hướng Newton qua xấp xỉ Taylor](#node-wqcshqx) |
-| 9 | [Độ tin cậy phương pháp Newton](#node-u8epw6t) |
-| 10 | [Hướng Newton là hướng giảm](#node-yw2hzjc) |
-| 11 | [Sải bước tự nhiên của Newton](#node-vwfz9t9) |
-| 12 | [Newton: Điều kiện và chi phí](#node-nv3sbgy) |
-| 13 | [Nguyên lý phương pháp Quasi-Newton](#node-p3pvsbu) |
-| 14 | [Hessian xác định dương gần x*](#node-cp5fa4k) |
-| 15 | [Xấp xỉ Hessian và Secant](#node-j9epg7b) |
-| 16 | [Công thức xấp xỉ Hessian SR1, BFGS](#node-bduulna) |
-| 17 | [Cập nhật nghịch đảo Quasi-Newton](#node-q82d1ll) |
-| 18 | [Tổng quan Conjugate Gradient phi tuyến](#node-p2dwwvl) |
-| 19 | [Steepest Descent trong Trust Region](#node-fzsjy59) |
-| 20 | [Thuật toán vùng tin cậy Hessian](#node-rlyd3im) |
-| 21 | [Vấn đề Scaling trong tối ưu](#node-00nhamu) |
-| 22 | [Scaling, Steepest Descent, Newton](#node-bcna8vy) |
-| 23 | [Thiết kế thuật toán bất biến tỉ lệ](#node-2myt2fm) |
+| | **Introduction — Iterative framework of unconstrained optimization** · Mở đầu — Khung thuật toán lặp của tối ưu không ràng buộc |
+| 1 | [Iterative framework — general iteration scheme and termination](#node-7y0mp72)<br><sub>Khung thuật toán lặp — lược đồ lặp tổng quát và điều kiện dừng</sub> |
+| | **Two strategies: line search and trust region** · Hai chiến lược: line search và trust region |
+| 2 | [Line search and trust region — line search strategy](#node-91pamkz)<br><sub>Line search và trust region — chiến lược line search</sub> |
+| 3 | [Line search and trust region — trust-region strategy](#node-5xc69wg)<br><sub>Line search và trust region — chiến lược trust region</sub> |
+| 4 | [Line search and trust region — step and direction in trust region](#node-jed1zsj)<br><sub>Line search và trust region — bước và hướng trong trust region</sub> |
+| 5 | [Line search and trust region — comparison and transition to search directions](#node-ixn27an)<br><sub>Line search và trust region — so sánh và bước chuyển sang hướng tìm kiếm</sub> |
+| | **Steepest descent direction** · Hướng dốc nhất |
+| 6 | [Steepest descent — derivation via Taylor's theorem](#node-6xvbag7)<br><sub>Hướng dốc nhất — dẫn xuất qua định lý Taylor</sub> |
+| 7 | [Steepest descent — descent directions and step-length requirement](#node-k9sqzy0)<br><sub>Hướng dốc nhất — các hướng giảm và yêu cầu độ dài bước</sub> |
+| | **Newton direction** · Hướng Newton |
+| 8 | [Newton direction — derivation from quadratic approximation](#node-wqcshqx)<br><sub>Hướng Newton — dẫn xuất từ xấp xỉ bậc hai</sub> |
+| 9 | [Newton direction — accuracy of the quadratic model](#node-u8epw6t)<br><sub>Hướng Newton — độ chính xác của mô hình bậc hai</sub> |
+| 10 | [Newton direction — descent property under positive definiteness](#node-yw2hzjc)<br><sub>Hướng Newton — tính chất giảm khi Hessian xác định dương</sub> |
+| 11 | [Newton direction — natural unit step length](#node-vwfz9t9)<br><sub>Hướng Newton — độ dài bước tự nhiên bằng một</sub> |
+| 12 | [Newton direction — non-positive definiteness and convergence trade-offs](#node-nv3sbgy)<br><sub>Hướng Newton — hessian không xác định dương và đánh đổi hội tụ</sub> |
+| | **Quasi-Newton search directions** · Hướng tìm kiếm quasi-Newton |
+| 13 | [Quasi-Newton — gradient change and curvature information](#node-p3pvsbu)<br><sub>Quasi-Newton — biến thiên gradient và thông tin độ cong</sub> |
+| 14 | [Quasi-Newton — dominance of Hessian term near the minimizer](#node-cp5fa4k)<br><sub>Quasi-Newton — ưu thế của số hạng Hessian khi gần điểm cực tiểu</sub> |
+| 15 | [Quasi-Newton — derivation of the secant equation](#node-j9epg7b)<br><sub>Quasi-Newton — dẫn xuất phương trình secant</sub> |
+| 16 | [Quasi-Newton — SR1 and BFGS updating formulas](#node-bduulna)<br><sub>Quasi-Newton — các công thức cập nhật SR1 và BFGS</sub> |
+| 17 | [Quasi-Newton — inverse Hessian approximation and factorization avoidance](#node-q82d1ll)<br><sub>Quasi-Newton — cập nhật nghịch đảo Hessian để tránh phân tích ma trận</sub> |
+| | **Nonlinear conjugate gradient method** · Phương pháp conjugate gradient phi tuyến |
+| 18 | [Conjugate gradient — motivation, properties, and matrix-free advantage](#node-p2dwwvl)<br><sub>Conjugate gradient — động lực, tính chất và ưu điểm không lưu ma trận</sub> |
+| | **Models for trust-region methods** · Mô hình cho phương pháp trust region |
+| 19 | [Trust-region models — quadratic model and steepest descent special case](#node-fzsjy59)<br><sub>Mô hình trust region — mô hình bậc hai và trường hợp đặc biệt dốc nhất</sub> |
+| 20 | [Trust-region models — subproblem formulation and algorithm overview](#node-rlyd3im)<br><sub>Mô hình trust region — thiết lập bài toán con và tổng quan thuật toán</sub> |
+| | **Scaling and scale invariance** · Tỉ lệ và tính bất biến tỉ lệ |
+| 21 | [Scaling — poorly scaled problems and diagonal transformation](#node-00nhamu)<br><sub>Tỉ lệ hóa — bài toán poorly scaled và phép biến đổi đường chéo</sub> |
+| 22 | [Scaling — sensitivity of steepest descent versus Newton's method](#node-bcna8vy)<br><sub>Tỉ lệ hóa — độ nhạy cảm của hướng dốc nhất so với phương pháp Newton</sub> |
+| 23 | [Scaling — designing scale-invariant optimization algorithms](#node-2myt2fm)<br><sub>Tỉ lệ hóa — thiết kế thuật toán tối ưu bất biến theo tỉ lệ</sub> |
 
 ---
 
@@ -47,7 +55,8 @@
 
 <a id="node-7y0mp72"></a>
 
-## Tổng quan thuật toán tối ưu
+## Iterative framework — general iteration scheme and termination
+<sub>Khung thuật toán lặp — lược đồ lặp tổng quát và điều kiện dừng</sub>
 
 <p align="center"><kbd><img src="assets/oe7wa6utkb.png" width="80%"></kbd></p>
 
@@ -71,7 +80,8 @@
 
 <a id="node-91pamkz"></a>
 
-### Chiến lược Line Search
+### Line search and trust region — line search strategy
+<sub>Line search và trust region — chiến lược line search</sub>
 
 <p align="center"><kbd><img src="assets/ilwtkiatson.png" width="80%"></kbd></p>
 
@@ -99,7 +109,8 @@
 
 <a id="node-5xc69wg"></a>
 
-#### Chiến lược Trust Region
+#### Line search and trust region — trust-region strategy
+<sub>Line search và trust region — chiến lược trust region</sub>
 
 <p align="center"><kbd><img src="assets/ioyfavq4qsm.png" width="80%"></kbd></p>
 
@@ -139,13 +150,14 @@
 >
 > Bài ghi chép này cực kỳ chính xác và chi tiết, giải thích sâu sắc về phương pháp trust region, từ việc xây dựng mô hình m_k đến cách điều chỉnh vùng tin cậy. Cách diễn giải bằng ví dụ "m_k như kẻ đóng thế của f" cùng với việc giải thích lý do ẩn sau các bước cho thấy sự nắm bắt vấn đề vượt trội.
 
-**🔗 See also:** [Steepest Descent trong Trust Region](#node-fzsjy59)
+**🔗 See also:** [Trust-region models — quadratic model and steepest descent special case](#node-fzsjy59)
 
 <br>
 
 <a id="node-jed1zsj"></a>
 
-##### Vùng tin cậy: Bước và hướng
+##### Line search and trust region — step and direction in trust region
+<sub>Line search và trust region — bước và hướng trong trust region</sub>
 
 <p align="center"><kbd><img src="assets/km50utx0rxs.png" width="80%"></kbd></p>
 
@@ -169,7 +181,8 @@
 
 <a id="node-ixn27an"></a>
 
-###### Line Search và Trust Region
+###### Line search and trust region — comparison and transition to search directions
+<sub>Line search và trust region — so sánh và bước chuyển sang hướng tìm kiếm</sub>
 
 <p align="center"><kbd><img src="assets/wf5i5aliu7h.png" width="80%"></kbd></p>
 
@@ -193,7 +206,8 @@
 
 <a id="node-6xvbag7"></a>
 
-###### Hướng dốc nhất và Taylor
+###### Steepest descent — derivation via Taylor's theorem
+<sub>Hướng dốc nhất — dẫn xuất qua định lý Taylor</sub>
 
 <p align="center"><kbd><img src="assets/1wb6nke517z.png" width="80%"></kbd></p>
 
@@ -259,13 +273,14 @@
 >
 > Bản phân tích rất sâu sắc và chính xác, giải thích chi tiết việc sử dụng Định lý Taylor để chứng minh tốc độ thay đổi và lý do hướng dốc nhất vuông góc với đường đồng mức, làm rõ những điểm mà hình ảnh chỉ đề cập vắn tắt.
 
-**🔗 See also:** [Hướng Newton qua xấp xỉ Taylor](#node-wqcshqx)
+**🔗 See also:** [Newton direction — derivation from quadratic approximation](#node-wqcshqx)
 
 <br>
 
 <a id="node-k9sqzy0"></a>
 
-###### Steepest descent và bước nhảy
+###### Steepest descent — descent directions and step-length requirement
+<sub>Hướng dốc nhất — các hướng giảm và yêu cầu độ dài bước</sub>
 
 <p align="center"><kbd><img src="assets/eufyfsba2ue.png" width="80%"></kbd></p>
 
@@ -353,7 +368,8 @@
 
 <a id="node-wqcshqx"></a>
 
-###### Hướng Newton qua xấp xỉ Taylor
+###### Newton direction — derivation from quadratic approximation
+<sub>Hướng Newton — dẫn xuất từ xấp xỉ bậc hai</sub>
 
 <p align="center"><kbd><img src="assets/oja5n3mw5cr.png" width="80%"></kbd></p>
 
@@ -420,13 +436,14 @@
 > - Cung cấp công thức tổng quát và đạo hàm chi tiết gradient của hàm bậc hai để giải thích đạo hàm gradient của `m_k(p)`.
 > - Giải thích chính xác rằng giả định `Hessian positive definite` là để đảm bảo ma trận `∇²f_k` khả nghịch.
 
-**🔗 See also:** [Hướng dốc nhất và Taylor](#node-6xvbag7)
+**🔗 See also:** [Steepest descent — derivation via Taylor's theorem](#node-6xvbag7)
 
 <br>
 
 <a id="node-u8epw6t"></a>
 
-###### Độ tin cậy phương pháp Newton
+###### Newton direction — accuracy of the quadratic model
+<sub>Hướng Newton — độ chính xác của mô hình bậc hai</sub>
 
 <p align="center"><kbd><img src="assets/13rdtelonyl.png" width="80%"></kbd></p>
 
@@ -474,7 +491,8 @@
 
 <a id="node-yw2hzjc"></a>
 
-###### Hướng Newton là hướng giảm
+###### Newton direction — descent property under positive definiteness
+<sub>Hướng Newton — tính chất giảm khi Hessian xác định dương</sub>
 
 <p align="center"><kbd><img src="assets/j0oy9mtoev9.png" width="80%"></kbd></p>
 
@@ -590,7 +608,8 @@
 
 <a id="node-vwfz9t9"></a>
 
-###### Sải bước tự nhiên của Newton
+###### Newton direction — natural unit step length
+<sub>Hướng Newton — độ dài bước tự nhiên bằng một</sub>
 
 <p align="center"><kbd><img src="assets/y8ddnr97jr.png" width="80%"></kbd></p>
 
@@ -616,7 +635,8 @@
 
 <a id="node-nv3sbgy"></a>
 
-###### Newton: Điều kiện và chi phí
+###### Newton direction — non-positive definiteness and convergence trade-offs
+<sub>Hướng Newton — hessian không xác định dương và đánh đổi hội tụ</sub>
 
 <p align="center"><kbd><img src="assets/3wxxrokaq2z.png" width="80%"></kbd></p>
 
@@ -646,7 +666,8 @@
 
 <a id="node-p3pvsbu"></a>
 
-###### Nguyên lý phương pháp Quasi-Newton
+###### Quasi-Newton — gradient change and curvature information
+<sub>Quasi-Newton — biến thiên gradient và thông tin độ cong</sub>
 
 <p align="center"><kbd><img src="assets/clijsg2jfhu.png" width="80%"></kbd></p>
 
@@ -736,13 +757,14 @@
 > - Giải thích chi tiết và chính xác về ký hiệu o(||p||) bằng cách dùng giới hạn và tính liên tục của hàm Hessian, vượt ngoài mô tả ngắn gọn trong tài liệu tham khảo.
 > - Đã hiểu và tự chứng minh từ Định lý cơ bản của Giải tích (FTC) cho định lý Taylor 2.5.
 
-**🔗 See also:** [Theorem 2.1 Taylor's theorem, Taylor theorem](./21_funds_of_unconstrained_optim_whats_solution.md#node-zekxi9u)
+**🔗 See also:** [Theorem 2.1 — multivariate mean value theorem derivation](./21_funds_of_unconstrained_optim_whats_solution.md#node-zekxi9u)
 
 <br>
 
 <a id="node-cp5fa4k"></a>
 
-###### Hessian xác định dương gần x*
+###### Quasi-Newton — dominance of Hessian term near the minimizer
+<sub>Quasi-Newton — ưu thế của số hạng Hessian khi gần điểm cực tiểu</sub>
 
 <p align="center"><kbd><img src="assets/4e5awe68afl.png" width="80%"></kbd></p>
 
@@ -816,7 +838,8 @@
 
 <a id="node-j9epg7b"></a>
 
-###### Xấp xỉ Hessian và Secant
+###### Quasi-Newton — derivation of the secant equation
+<sub>Quasi-Newton — dẫn xuất phương trình secant</sub>
 
 <p align="center"><kbd><img src="assets/keicvoj2pg.png" width="80%"></kbd></p>
 
@@ -848,7 +871,8 @@
 
 <a id="node-bduulna"></a>
 
-###### Công thức xấp xỉ Hessian SR1, BFGS
+###### Quasi-Newton — SR1 and BFGS updating formulas
+<sub>Quasi-Newton — các công thức cập nhật SR1 và BFGS</sub>
 
 <p align="center"><kbd><img src="assets/ss3uan6yt3.png" width="80%"></kbd></p>
 
@@ -861,7 +885,8 @@
 
 <a id="node-q82d1ll"></a>
 
-###### Cập nhật nghịch đảo Quasi-Newton
+###### Quasi-Newton — inverse Hessian approximation and factorization avoidance
+<sub>Quasi-Newton — cập nhật nghịch đảo Hessian để tránh phân tích ma trận</sub>
 
 <p align="center"><kbd><img src="assets/aq38q7i3pmu.png" width="80%"></kbd></p>
 
@@ -897,7 +922,8 @@
 
 <a id="node-p2dwwvl"></a>
 
-###### Tổng quan Conjugate Gradient phi tuyến
+###### Conjugate gradient — motivation, properties, and matrix-free advantage
+<sub>Conjugate gradient — động lực, tính chất và ưu điểm không lưu ma trận</sub>
 
 <p align="center"><kbd><img src="assets/7i8x4gynped.png" width="80%"></kbd></p>
 
@@ -925,7 +951,8 @@
 
 <a id="node-fzsjy59"></a>
 
-###### Steepest Descent trong Trust Region
+###### Trust-region models — quadratic model and steepest descent special case
+<sub>Mô hình trust region — mô hình bậc hai và trường hợp đặc biệt dốc nhất</sub>
 
 <p align="center"><kbd><img src="assets/mi5sprqufj.png" width="80%"></kbd></p>
 
@@ -1021,13 +1048,14 @@
 > - Trình bày chi tiết cơ chế cập nhật bán kính vùng tin cậy Δk dựa trên tỷ lệ giữa mức giảm thực tế và mức giảm dự đoán.
 > - Suy luận và chứng minh chính xác dạng đóng của lời giải cho bài toán con Trust Region khi ma trận xấp xỉ Hessian B_k bằng 0, chỉ ra rằng đó chính là hướng steepest descent.
 
-**🔗 See also:** [Chiến lược Trust Region](#node-5xc69wg)
+**🔗 See also:** [Line search and trust region — trust-region strategy](#node-5xc69wg)
 
 <br>
 
 <a id="node-rlyd3im"></a>
 
-###### Thuật toán vùng tin cậy Hessian
+###### Trust-region models — subproblem formulation and algorithm overview
+<sub>Mô hình trust region — thiết lập bài toán con và tổng quan thuật toán</sub>
 
 <p align="center"><kbd><img src="assets/noattz1gejc.png" width="80%"></kbd></p>
 
@@ -1038,7 +1066,8 @@
 
 <a id="node-00nhamu"></a>
 
-###### Vấn đề Scaling trong tối ưu
+###### Scaling — poorly scaled problems and diagonal transformation
+<sub>Tỉ lệ hóa — bài toán poorly scaled và phép biến đổi đường chéo</sub>
 
 <p align="center"><kbd><img src="assets/bf0vnej0ryo.png" width="80%"></kbd></p>
 
@@ -1070,7 +1099,8 @@
 
 <a id="node-bcna8vy"></a>
 
-###### Scaling, Steepest Descent, Newton
+###### Scaling — sensitivity of steepest descent versus Newton's method
+<sub>Tỉ lệ hóa — độ nhạy cảm của hướng dốc nhất so với phương pháp Newton</sub>
 
 <p align="center"><kbd><img src="assets/bibs5qahge8.png" width="80%"></kbd></p>
 
@@ -1114,7 +1144,8 @@
 
 <a id="node-2myt2fm"></a>
 
-###### Thiết kế thuật toán bất biến tỉ lệ
+###### Scaling — designing scale-invariant optimization algorithms
+<sub>Tỉ lệ hóa — thiết kế thuật toán tối ưu bất biến theo tỉ lệ</sub>
 
 <p align="center"><kbd><img src="assets/ccmt8o3g9rg.png" width="80%"></kbd></p>
 
