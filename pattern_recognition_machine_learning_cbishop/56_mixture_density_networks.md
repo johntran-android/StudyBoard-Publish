@@ -3,6 +3,23 @@
 📊 **Progress:** `7` Notes | `22` Screenshots | `7` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**7 note · 4 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Section 5.6 Mixture Density Networks](#node-tcyi0xm) · ▶ [Video 1: Mixture Density Network](https://www.youtube.com/watch?v=aq29nFWtdRM)
+2. [Multimodality Toy Problem Setup](#node-10j4wrm)
+3. [Mixture Density Networks](#node-nyelv0g)
+4. [Mixture Model Parameter Functions](#node-pcjdr1s)
+5. [Mixture Density Network Error Function](#node-zbmbv9s) · ▶ [Video 2: Làm sao tính đạo hàm hàm lỗi trong MDN? (part 1)](https://www.youtube.com/watch?v=XF-PenyJ0TA)
+6. [Figure 5.21 Mixture Density Network](#node-v8o17zn) · ▶ [Video 3: How Do MDN Mixing Coefficients and Means Fit Multimodal Data?](https://www.youtube.com/watch?v=r-wInH289Eg)
+7. [Mixture Density Network Conditional Mean](#node-rxlmtq8) · ▶ [Video 4: Làm sao tính phương sai có điều kiện s²(x) trong MDN?](https://www.youtube.com/watch?v=kpRtOrq1TBo)
+
+---
+
 <a id="node-kbkpaxw"></a>
 
 <br>
@@ -10,6 +27,8 @@
 <a id="node-tcyi0xm"></a>
 
 ## Section 5.6 Mixture Density Networks
+
+> ▶ **Video 1/4** bắt đầu ở note này (note 1/7) · [Video 2 ↓](#node-zbmbv9s) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/q5es2279cdp.png" width="80%"></kbd></p>
 
@@ -247,6 +266,8 @@
 <a id="node-zbmbv9s"></a>
 
 ###### Mixture Density Network Error Function
+
+> ▶ **Video 2/4** bắt đầu ở note này (note 5/7) · [↑ Video 1](#node-tcyi0xm) · [Video 3 ↓](#node-v8o17zn) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/u2l9fiaxrk.png" width="80%"></kbd></p>
 
@@ -931,6 +952,8 @@
 
 ###### Figure 5.21 Mixture Density Network
 
+> ▶ **Video 3/4** bắt đầu ở note này (note 6/7) · [↑ Video 2](#node-zbmbv9s) · [Video 4 ↓](#node-rxlmtq8) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/aoe75xjwyrf.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/l6iogvlkyx.png" width="80%"></kbd></p>
@@ -1010,6 +1033,8 @@
 <a id="node-rxlmtq8"></a>
 
 ###### Mixture Density Network Conditional Mean
+
+> ▶ **Video 4/4** bắt đầu ở note này (note 7/7) · [↑ Video 3](#node-v8o17zn) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/90qs7ey2oik.png" width="80%"></kbd></p>
 
