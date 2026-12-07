@@ -8,10 +8,12 @@
 
 ### 🗺️ Bản đồ mục này
 
-**2 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**2 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Fisher's Discriminant for Multiple Classes](#node-1sx9maq)
-2. [Rank of Between-Class Scatter Matrix](#node-uxfgl6e)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Fisher's Discriminant for Multiple Classes](#node-1sx9maq) |
+| 2 | [Rank of Between-Class Scatter Matrix](#node-uxfgl6e) |
 
 ---
 
