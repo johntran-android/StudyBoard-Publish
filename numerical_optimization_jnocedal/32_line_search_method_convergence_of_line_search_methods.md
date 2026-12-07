@@ -12,15 +12,20 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [3.2 Convergence Of Line Search Method](#node-mki4e3t) |
-| 2 | [Theorem 3.2 về tính hội tụ toàn cục (global convergence)](#node-lo220yk) |
-| 3 | [Chứng minh theorem 3.2](#node-hyrj1r6) |
-| 4 | [Chứng minh theorem 3.2 (tt)](#node-v1jjzmd) |
-| 5 | [Chứng minh theorem 3.2 (tt)](#node-aepjpf5) |
-| 6 | [Ý nghĩa của theorem này: Nếu pk là descent direction thì chắc chắn sẽ hội tụ toàn cục](#node-uvhjcp1) |
-| 7 | [Hội tụ toàn cục và cực tiểu](#node-cihen3y) |
-| 8 | [Chứng minh Theorem 3.2 với Newton / quasi Newton direct](#node-6goo9bw) |
-| 9 | [Chứng minh global convergence với các algo khác](#node-4g13lre) |
+| | **Introduction — convergence of line search methods** · Mở đầu — tính hội tụ của các phương pháp tìm kiếm theo đường |
+| 1 | [Introduction — role of search direction and Zoutendijk theorem](#node-mki4e3t)<br><sub>Mở đầu — vai trò của hướng tìm kiếm và định lý Zoutendijk</sub> |
+| | **Theorem 3.2 — Zoutendijk's theorem** · Định lý 3.2 — định lý Zoutendijk |
+| 2 | [Theorem 3.2 — statement](#node-lo220yk)<br><sub>Định lý 3.2 — phát biểu</sub> |
+| 3 | [Theorem 3.2 — proof (1/2): curvature and Lipschitz bounds](#node-hyrj1r6)<br><sub>Định lý 3.2 — chứng minh (1/2): chặn từ độ cong và tính Lipschitz</sub> |
+| 4 | [Theorem 3.2 — proof (2/2): telescoping sum and convergence](#node-v1jjzmd)<br><sub>Định lý 3.2 — chứng minh (2/2): tổng lồng nhau và hội tụ</sub> |
+| 5 | [Theorem 3.2 — remarks on conditions and assumptions](#node-aepjpf5)<br><sub>Định lý 3.2 — nhận xét về các điều kiện và giả thiết</sub> |
+| | **Zoutendijk condition — implications for global convergence** · Điều kiện Zoutendijk — hệ quả đối với tính hội tụ toàn cục |
+| 6 | [Zoutendijk condition — vanishing gradient under non-orthogonal directions](#node-uvhjcp1)<br><sub>Điều kiện Zoutendijk — gradient triệt tiêu khi hướng không trực giao</sub> |
+| 7 | [Zoutendijk condition — stationary points versus local minimizers](#node-cihen3y)<br><sub>Điều kiện Zoutendijk — điểm dừng so với điểm cực tiểu địa phương</sub> |
+| | **Newton-like methods — global convergence** · Phương pháp dạng Newton — tính hội tụ toàn cục |
+| 8 | [Newton-like methods — bounded condition number implies convergence](#node-6goo9bw)<br><sub>Phương pháp dạng Newton — số điều kiện bị chặn suy ra hội tụ</sub> |
+| | **Other methods — convergence of conjugate gradient** · Các phương pháp khác — tính hội tụ của gradient liên hợp |
+| 9 | [Other methods — weaker limit for nonlinear conjugate gradient](#node-4g13lre)<br><sub>Các phương pháp khác — giới hạn yếu hơn cho gradient liên hợp phi tuyến</sub> |
 
 ---
 
@@ -33,7 +38,8 @@
 
 <a id="node-mki4e3t"></a>
 
-## 3.2 Convergence Of Line Search Method
+## Introduction — role of search direction and Zoutendijk theorem
+<sub>Mở đầu — vai trò của hướng tìm kiếm và định lý Zoutendijk</sub>
 
 <p align="center"><kbd><img src="assets/5mbdgkxuojh.png" width="80%"></kbd></p>
 
@@ -58,7 +64,8 @@
 
 <a id="node-lo220yk"></a>
 
-### Theorem 3.2 về tính hội tụ toàn cục (global convergence)
+### Theorem 3.2 — statement
+<sub>Định lý 3.2 — phát biểu</sub>
 
 <p align="center"><kbd><img src="assets/hcwbdd8rt8n.png" width="80%"></kbd></p>
 
@@ -83,7 +90,8 @@
 
 <a id="node-hyrj1r6"></a>
 
-#### Chứng minh theorem 3.2
+#### Theorem 3.2 — proof (1/2): curvature and Lipschitz bounds
+<sub>Định lý 3.2 — chứng minh (1/2): chặn từ độ cong và tính Lipschitz</sub>
 
 <p align="center"><kbd><img src="assets/1lad5905tvi.png" width="80%"></kbd></p>
 
@@ -175,13 +183,14 @@
 >
 > Bài giải thích cực kỳ chi tiết và chính xác từng bước trong chứng minh, bao gồm cả các lý do và bước biến đổi trung gian không có trong hình ảnh gốc. Độ sâu của phân tích vượt trội, giúp người đọc hiểu rõ bản chất của từng bất đẳng thức.
 
-**🔗 See also:** [Điều kiện giảm đủ Armijo](./31_line_search_method_step_length.md#node-c14ii57)
+**🔗 See also:** [Sufficient decrease — armijo condition definition and meaning](./31_line_search_method_step_length.md#node-c14ii57)
 
 <br>
 
 <a id="node-v1jjzmd"></a>
 
-##### Chứng minh theorem 3.2 (tt)
+##### Theorem 3.2 — proof (2/2): telescoping sum and convergence
+<sub>Định lý 3.2 — chứng minh (2/2): tổng lồng nhau và hội tụ</sub>
 
 <p align="center"><kbd><img src="assets/66489g52uay.png" width="80%"></kbd></p>
 
@@ -225,7 +234,8 @@
 
 <a id="node-aepjpf5"></a>
 
-###### Chứng minh theorem 3.2 (tt)
+###### Theorem 3.2 — remarks on conditions and assumptions
+<sub>Định lý 3.2 — nhận xét về các điều kiện và giả thiết</sub>
 
 <p align="center"><kbd><img src="assets/xslgjrolnr.png" width="80%"></kbd></p>
 
@@ -245,7 +255,8 @@
 
 <a id="node-uvhjcp1"></a>
 
-###### Ý nghĩa của theorem này: Nếu pk là descent direction thì chắc chắn sẽ hội tụ toàn cục
+###### Zoutendijk condition — vanishing gradient under non-orthogonal directions
+<sub>Điều kiện Zoutendijk — gradient triệt tiêu khi hướng không trực giao</sub>
 
 <p align="center"><kbd><img src="assets/8v4oxdjquc9.png" width="80%"></kbd></p>
 
@@ -277,7 +288,8 @@
 
 <a id="node-cihen3y"></a>
 
-###### Hội tụ toàn cục và cực tiểu
+###### Zoutendijk condition — stationary points versus local minimizers
+<sub>Điều kiện Zoutendijk — điểm dừng so với điểm cực tiểu địa phương</sub>
 
 <p align="center"><kbd><img src="assets/dmd1g7zqqp7.png" width="80%"></kbd></p>
 
@@ -301,7 +313,8 @@
 
 <a id="node-6goo9bw"></a>
 
-###### Chứng minh Theorem 3.2 với Newton / quasi Newton direct
+###### Newton-like methods — bounded condition number implies convergence
+<sub>Phương pháp dạng Newton — số điều kiện bị chặn suy ra hội tụ</sub>
 
 <p align="center"><kbd><img src="assets/41rm5hj32on.png" width="80%"></kbd></p>
 
@@ -501,7 +514,8 @@
 
 <a id="node-4g13lre"></a>
 
-###### Chứng minh global convergence với các algo khác
+###### Other methods — weaker limit for nonlinear conjugate gradient
+<sub>Các phương pháp khác — giới hạn yếu hơn cho gradient liên hợp phi tuyến</sub>
 
 <p align="center"><kbd><img src="assets/eev06qqtqro.png" width="80%"></kbd></p>
 
