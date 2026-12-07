@@ -3,6 +3,23 @@
 📊 **Progress:** `8` Notes | `12` Screenshots | `8` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**7 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Section 3.3.1 Parameter Distribution](#node-59lqws3)
+2. [Bayesian Linear Regression Posterior Update](#node-fv65lte)
+3. [Gaussian Prior and Posterior Parameters](#node-nt82rck)
+4. [Maximum A Posteriori Estimation](#node-fs2bcmg)
+5. [Bayesian Linear Regression Example](#node-ek7ydwk)
+6. [Bayesian Linear Regression](#node-cpf6sek)
+7. [Generalized Gaussian Prior Distribution](#node-s30ywpk)
+
+---
+
 <a id="node-2o000zc"></a>
 
 <p align="center"><kbd><img src="assets/lfdkvgqkwyh.png" width="80%"></kbd></p>
