@@ -12,20 +12,26 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Định nghĩa PDF](#node-ainsl7e) |
-| 2 | [Tính chất PDF](#node-ixxtyu8) |
-| 3 | [Định lý biến đổi hàm mật độ](#node-rprfk66) |
-| 4 | [Cực đại PDF và biến đổi](#node-t04pitw) |
-| 5 | [Hàm phân phối tích lũy](#node-vgduzcj) |
-| 6 | [Hàm mật độ đồng thời](#node-lzkvzf2) |
-| 7 | [Quy tắc tổng tích PDF](#node-1z352km) |
-| 8 | [Kì vọng hàm số](#node-nto2go4) |
-| 9 | [Xấp xỉ kì vọng](#node-z150bh8) |
-| 10 | [Kì vọng theo một biến](#node-tkufstj) |
-| 11 | [Kỳ vọng có điều kiện: Ước lượng Bayes](#node-hcodu2l) |
-| 12 | [Định nghĩa Variance](#node-n9nlkxk) |
-| 13 | [Covariance và biến độc lập](#node-umwxc6g) |
-| 14 | [Ma trận Hiệp Phương Sai](#node-jrsj465) |
+| | **Section 1.2.1 — Probability density functions** · Mục 1.2.1 — Hàm mật độ xác suất |
+| 1 | [Probability densities — definition and relation to CDF](#node-ainsl7e)<br><sub>Mật độ xác suất — định nghĩa và liên hệ với CDF</sub> |
+| 2 | [Probability densities — fundamental properties](#node-ixxtyu8)<br><sub>Mật độ xác suất — các tính chất cơ bản</sub> |
+| | **Section 1.2.1 — Transformation of densities** · Mục 1.2.1 — Biến đổi hàm mật độ xác suất |
+| 3 | [Transformation of densities — change of variables formula](#node-rprfk66)<br><sub>Biến đổi hàm mật độ — công thức đổi biến</sub> |
+| 4 | [Transformation of densities — mode dependence on choice of variable](#node-t04pitw)<br><sub>Biến đổi hàm mật độ — cực đại phụ thuộc vào cách chọn biến</sub> |
+| | **Section 1.2.1 — Cumulative distribution and joint densities** · Mục 1.2.1 — Hàm phân phối tích lũy và mật độ đồng thời |
+| 5 | [Joint densities — cumulative distribution function](#node-vgduzcj)<br><sub>Mật độ đồng thời — hàm phân phối tích lũy</sub> |
+| 6 | [Joint densities — multivariate continuous random variables](#node-lzkvzf2)<br><sub>Mật độ đồng thời — biến ngẫu nhiên liên tục nhiều chiều</sub> |
+| 7 | [Joint densities — sum and product rules](#node-1z352km)<br><sub>Mật độ đồng thời — quy tắc tổng và tích</sub> |
+| | **Section 1.2.2 — Expectations and approximations** · Mục 1.2.2 — Kỳ vọng và xấp xỉ kỳ vọng |
+| 8 | [Expectations — definition and LOTUS](#node-nto2go4)<br><sub>Kỳ vọng — định nghĩa và luật thống kê vô thức (LOTUS)</sub> |
+| 9 | [Expectations — finite sample approximation and LLN](#node-z150bh8)<br><sub>Kỳ vọng — xấp xỉ mẫu hữu hạn và luật số lớn</sub> |
+| | **Section 1.2.2 — Multivariable and conditional expectations** · Mục 1.2.2 — Kỳ vọng nhiều biến và có điều kiện |
+| 10 | [Conditional expectations — expectation with respect to one variable](#node-tkufstj)<br><sub>Kỳ vọng có điều kiện — kỳ vọng theo một biến</sub> |
+| 11 | [Conditional expectations — conditional expectation and Bayes estimation](#node-hcodu2l)<br><sub>Kỳ vọng có điều kiện — kỳ vọng có điều kiện và ước lượng Bayes</sub> |
+| | **Section 1.2.2 — Variance and covariance** · Mục 1.2.2 — Phương sai và hiệp phương sai |
+| 12 | [Variance and covariance — definition and expansion of variance](#node-n9nlkxk)<br><sub>Phương sai và hiệp phương sai — định nghĩa và khai triển phương sai</sub> |
+| 13 | [Variance and covariance — covariance and independence](#node-umwxc6g)<br><sub>Phương sai và hiệp phương sai — hiệp phương sai và tính độc lập</sub> |
+| 14 | [Variance and covariance — covariance matrix for random vectors](#node-jrsj465)<br><sub>Phương sai và hiệp phương sai — ma trận hiệp phương sai cho vector ngẫu nhiên</sub> |
 
 ---
 
@@ -35,7 +41,8 @@
 
 <a id="node-ainsl7e"></a>
 
-## Định nghĩa PDF
+## Probability densities — definition and relation to CDF
+<sub>Mật độ xác suất — định nghĩa và liên hệ với CDF</sub>
 
 <p align="center"><kbd><img src="assets/xlxpe0csqbi.png" width="80%"></kbd></p>
 
@@ -84,13 +91,14 @@
 > again, ở đây gs Bishop ko tuân theo convention của toán nên ghi x (viết
 > thường là rv. p viết thường nốt, hic)
 
-**🔗 See also:** [Hàm phân phối tích lũy](#node-vgduzcj)
+**🔗 See also:** [Joint densities — cumulative distribution function](#node-vgduzcj)
 
 <br>
 
 <a id="node-ixxtyu8"></a>
 
-### Tính chất PDF
+### Probability densities — fundamental properties
+<sub>Mật độ xác suất — các tính chất cơ bản</sub>
 
 <p align="center"><kbd><img src="assets/tmvvojgm1u.png" width="80%"></kbd></p>
 
@@ -105,7 +113,8 @@
 
 <a id="node-rprfk66"></a>
 
-#### Định lý biến đổi hàm mật độ
+#### Transformation of densities — change of variables formula
+<sub>Biến đổi hàm mật độ — công thức đổi biến</sub>
 
 <p align="center"><kbd><img src="assets/6tq7o8ybimd.png" width="80%"></kbd></p>
 
@@ -132,7 +141,8 @@
 
 <a id="node-t04pitw"></a>
 
-##### Cực đại PDF và biến đổi
+##### Transformation of densities — mode dependence on choice of variable
+<sub>Biến đổi hàm mật độ — cực đại phụ thuộc vào cách chọn biến</sub>
 
 <p align="center"><kbd><img src="assets/0bebb1bnqt4t.png" width="80%"></kbd></p>
 
@@ -241,7 +251,8 @@
 
 <a id="node-vgduzcj"></a>
 
-###### Hàm phân phối tích lũy
+###### Joint densities — cumulative distribution function
+<sub>Mật độ đồng thời — hàm phân phối tích lũy</sub>
 
 <p align="center"><kbd><img src="assets/g6ijk00qxt5.png" width="80%"></kbd></p>
 
@@ -250,13 +261,14 @@
 > và là hàm định nghĩa bởi FX(x) = P(X ≤ x). Và vì định nghĩa của pdf nên dùng
 > FTC ta có F là nguyên hàm của f như lúc nãy đã nói
 
-**🔗 See also:** [Định nghĩa PDF](#node-ainsl7e)
+**🔗 See also:** [Probability densities — definition and relation to CDF](#node-ainsl7e)
 
 <br>
 
 <a id="node-lzkvzf2"></a>
 
-###### Hàm mật độ đồng thời
+###### Joint densities — multivariate continuous random variables
+<sub>Mật độ đồng thời — biến ngẫu nhiên liên tục nhiều chiều</sub>
 
 <p align="center"><kbd><img src="assets/nwm3zge5bs.png" width="80%"></kbd></p>
 
@@ -288,7 +300,8 @@
 
 <a id="node-1z352km"></a>
 
-###### Quy tắc tổng tích PDF
+###### Joint densities — sum and product rules
+<sub>Mật độ đồng thời — quy tắc tổng và tích</sub>
 
 <p align="center"><kbd><img src="assets/npehfafhlwb.png" width="80%"></kbd></p>
 
@@ -300,7 +313,8 @@
 
 <a id="node-nto2go4"></a>
 
-###### Kì vọng hàm số
+###### Expectations — definition and LOTUS
+<sub>Kỳ vọng — định nghĩa và luật thống kê vô thức (LOTUS)</sub>
 
 <p align="center"><kbd><img src="assets/xc8h96ijrff.png" width="80%"></kbd></p>
 
@@ -387,7 +401,8 @@
 
 <a id="node-z150bh8"></a>
 
-###### Xấp xỉ kì vọng
+###### Expectations — finite sample approximation and LLN
+<sub>Kỳ vọng — xấp xỉ mẫu hữu hạn và luật số lớn</sub>
 
 <p align="center"><kbd><img src="assets/fkzbmtkzhbu.png" width="80%"></kbd></p>
 
@@ -476,7 +491,8 @@
 
 <a id="node-tkufstj"></a>
 
-###### Kì vọng theo một biến
+###### Conditional expectations — expectation with respect to one variable
+<sub>Kỳ vọng có điều kiện — kỳ vọng theo một biến</sub>
 
 <p align="center"><kbd><img src="assets/vnysqsirboq.png" width="80%"></kbd></p>
 
@@ -592,7 +608,8 @@
 
 <a id="node-hcodu2l"></a>
 
-###### Kỳ vọng có điều kiện: Ước lượng Bayes
+###### Conditional expectations — conditional expectation and Bayes estimation
+<sub>Kỳ vọng có điều kiện — kỳ vọng có điều kiện và ước lượng Bayes</sub>
 
 <p align="center"><kbd><img src="assets/xw96xwotrd.png" width="80%"></kbd></p>
 
@@ -674,7 +691,8 @@
 
 <a id="node-n9nlkxk"></a>
 
-###### Định nghĩa Variance
+###### Variance and covariance — definition and expansion of variance
+<sub>Phương sai và hiệp phương sai — định nghĩa và khai triển phương sai</sub>
 
 <p align="center"><kbd><img src="assets/wkzdbu1adsc.png" width="80%"></kbd></p>
 
@@ -724,7 +742,8 @@
 
 <a id="node-umwxc6g"></a>
 
-###### Covariance và biến độc lập
+###### Variance and covariance — covariance and independence
+<sub>Phương sai và hiệp phương sai — hiệp phương sai và tính độc lập</sub>
 
 <p align="center"><kbd><img src="assets/wiqfx5jzlsl.png" width="80%"></kbd></p>
 
@@ -827,7 +846,8 @@
 
 <a id="node-jrsj465"></a>
 
-###### Ma trận Hiệp Phương Sai
+###### Variance and covariance — covariance matrix for random vectors
+<sub>Phương sai và hiệp phương sai — ma trận hiệp phương sai cho vector ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/swdd6klfenh.png" width="80%"></kbd></p>
 
@@ -927,7 +947,7 @@
 >
 > = E[**XY**ᵀ] - (E𝐗)E(𝐘ᵀ), chính là công thức 1.42
 
-**🔗 See also:** [Covariance of Predictive Distributions](./332_predictive_distribution.md#node-yslp52z)
+**🔗 See also:** [Sinusoidal example — covariance across inputs and function samples](./332_predictive_distribution.md#node-yslp52z)
 
 <br>
 
