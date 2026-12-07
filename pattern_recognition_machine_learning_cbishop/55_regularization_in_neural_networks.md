@@ -8,10 +8,12 @@
 
 ### 🗺️ Bản đồ mục này
 
-**2 note · 2 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**2 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [Regularization in Neural Networks](#node-ernkfj7) · ▶ [Video 1: Vì sao số node ẩn M chưa đủ quyết định test error?](https://youtu.be/vsLY94KCVew)
-2. [Regularization in Neural Networks](#node-isdhxmf) · ▶ [Video 2: Vì sao regularization bậc hai tương đương với tiên nghiệm Gaussian?](https://www.youtube.com/watch?v=cpsMJoxEAms)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Regularization in Neural Networks](#node-ernkfj7) | [▶ Video 1](https://youtu.be/vsLY94KCVew)<br><sub>Vì sao số node ẩn M chưa đủ quyết định test error?</sub> |
+| 2 | [Regularization in Neural Networks](#node-isdhxmf) | [▶ Video 2](https://www.youtube.com/watch?v=cpsMJoxEAms)<br><sub>Vì sao regularization bậc hai tương đương với tiên nghiệm Gaussian?</sub> |
 
 ---
 
