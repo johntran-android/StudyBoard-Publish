@@ -3,6 +3,22 @@
 📊 **Progress:** `4` Notes | `5` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**4 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Lí do định nghĩa biến ngẫu nhiên](#node-qy3wuvk) |
+| 2 | [Hàm xác suất cảm sinh](#node-iqhzkcd) |
+| 3 | [Xác suất cảm sinh biến ngẫu nhiên](#node-f5xy91l) |
+| 4 | [Tính xác suất biến ngẫu nhiên](#node-73athml) |
+
+---
+
 <a id="node-kycgm4v"></a>
 
 <br>
