@@ -8,13 +8,15 @@
 
 ### 🗺️ Bản đồ mục này
 
-**5 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**5 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Lựa chọn mô hình](#node-st9hta3)
-2. [Bộ Dữ Liệu Chống Overfit](#node-c99v773)
-3. [Cross-validation với dữ liệu ít](#node-2c6450e)
-4. [Tiêu chí đánh giá mô hình](#node-a29h1hn)
-5. [Tiêu chí thông tin và Bayes](#node-6wc179u)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Lựa chọn mô hình](#node-st9hta3) |
+| 2 | [Bộ Dữ Liệu Chống Overfit](#node-c99v773) |
+| 3 | [Cross-validation với dữ liệu ít](#node-2c6450e) |
+| 4 | [Tiêu chí đánh giá mô hình](#node-a29h1hn) |
+| 5 | [Tiêu chí thông tin và Bayes](#node-6wc179u) |
 
 ---
 
