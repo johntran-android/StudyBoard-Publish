@@ -12,12 +12,15 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Iterative Reweighted Least Squares](#node-q3zyd3g) | [▶ Video 1](https://www.youtube.com/watch?v=yOm1k_DQ3K0) |
-| 2 | [Newton-Raphson for Linear Regression](#node-m7p2qhb) | [▶ Video 2](https://www.youtube.com/watch?v=kI2yukn25aQ) · [▶ Video 3](https://www.youtube.com/watch?v=KQozp2d2dy8)<br><sub>Vì sao Newton-Raphson giải Linear Regression chỉ trong đúng 1 bước?</sub> |
-| 3 | [Hessian for Logistic Regression](#node-7nipjyu) | [▶ Video 4](https://www.youtube.com/watch?v=FZ8WIyEcWwk) |
-| 4 | [Newton-Raphson for Logistic Regression](#node-4xxpqnw) | [▶ Video 5](https://www.youtube.com/watch?v=OefUwDAl93Q) |
-| 5 | [Iterative Reweighted Least Squares](#node-2ut4slh) | [▶ Video 6](https://www.youtube.com/watch?v=uW9swHIgaPw) |
-| 6 | [Iterative Reweighted Least Squares (IRLS)](#node-1255gjk) | [▶ Video 7](https://www.youtube.com/watch?v=qAxY0gbf8rM) |
+| | **Newton-Raphson for linear regression** · Phương pháp Newton-Raphson cho hồi quy tuyến tính | |
+| 1 | [Newton-Raphson for linear regression — motivation: quadratic log-likelihood](#node-q3zyd3g)<br><sub>Newton-Raphson cho hồi quy tuyến tính — động lực: hàm log-likelihood bậc hai</sub> | [▶ Video 1](https://www.youtube.com/watch?v=yOm1k_DQ3K0)<br><sub>Iterative Reweighted Least Squares — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 2 | [Newton-Raphson for linear regression — derivation: gradient, Hessian, and exact solution](#node-m7p2qhb)<br><sub>Newton-Raphson cho hồi quy tuyến tính — biến đổi: gradient, Hessian và nghiệm chính xác</sub> | [▶ Video 2](https://www.youtube.com/watch?v=kI2yukn25aQ) · [▶ Video 3](https://www.youtube.com/watch?v=KQozp2d2dy8)<br><sub>Newton-Raphson for Linear Regression — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Vì sao Newton-Raphson giải Linear Regression chỉ trong đúng 1 bước?</sub> |
+| | **IRLS for logistic regression** · Phương pháp IRLS cho hồi quy logistic | |
+| 3 | [IRLS for logistic regression — derivation (1/2): gradient and Hessian](#node-7nipjyu)<br><sub>IRLS cho hồi quy logistic — biến đổi (1/2): gradient và ma trận Hessian</sub> | [▶ Video 4](https://www.youtube.com/watch?v=FZ8WIyEcWwk)<br><sub>Hessian for Logistic Regression — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 4 | [IRLS for logistic regression — derivation (2/2): update formula and weighted least squares](#node-4xxpqnw)<br><sub>IRLS cho hồi quy logistic — biến đổi (2/2): công thức cập nhật và bình phương tối thiểu có trọng số</sub> | [▶ Video 5](https://www.youtube.com/watch?v=OefUwDAl93Q)<br><sub>Newton-Raphson for Logistic Regression — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Interpretation of IRLS** · Bản chất và ý nghĩa của IRLS | |
+| 5 | [Interpretation of IRLS — meaning: connection to weighted least squares with unequal variances](#node-2ut4slh)<br><sub>Ý nghĩa của IRLS — ý nghĩa: mối liên hệ với bình phương tối thiểu có phương sai khác nhau</sub> | [▶ Video 6](https://www.youtube.com/watch?v=uW9swHIgaPw)<br><sub>Iterative Reweighted Least Squares — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 6 | [Interpretation of IRLS — meaning: effective target variable and local linear approximation](#node-1255gjk)<br><sub>Ý nghĩa của IRLS — ý nghĩa: biến mục tiêu hiệu dụng và xấp xỉ tuyến tính cục bộ</sub> | [▶ Video 7](https://www.youtube.com/watch?v=qAxY0gbf8rM)<br><sub>Iterative Reweighted Least Squares (IRLS) — Pattern Recognition Machine Learning_C.Bishop</sub> |
 
 ---
 
@@ -27,7 +30,8 @@
 
 <a id="node-q3zyd3g"></a>
 
-## Iterative Reweighted Least Squares
+## Newton-Raphson for linear regression — motivation: quadratic log-likelihood
+<sub>Newton-Raphson cho hồi quy tuyến tính — động lực: hàm log-likelihood bậc hai</sub>
 
 > ▶ **Video 1/7** bắt đầu ở note này (note 1/6) · [Video 2 ↓](#node-m7p2qhb) · [🗺️ Bản đồ](#ban-do)
 
@@ -195,13 +199,14 @@
 > **💡 Deeper notes**
 > - Khi giải bước Newton d = -[∇²f(x0)]⁻¹ ∇f(x0), nghiệm này đảm bảo là điểm cực tiểu cục bộ duy nhất của hàm xấp xỉ g(d) với điều kiện ma trận Hessian ∇²f(x0) là xác định dương (positive definite). May mắn là với hàm cross-entropy trong logistic regression, Hessian luôn bán xác định dương/xác định dương (nếu ma trận dữ liệu full rank).
 
-**🔗 See also:** [Hessian for Multiclass Logistic Regression](./434_multiclass_logistic_regression.md#node-y3mt2hk)
+**🔗 See also:** [Newton-Raphson & Hessian — second-order parameter update](./434_multiclass_logistic_regression.md#node-y3mt2hk)
 
 <br>
 
 <a id="node-m7p2qhb"></a>
 
-### Newton-Raphson for Linear Regression
+### Newton-Raphson for linear regression — derivation: gradient, Hessian, and exact solution
+<sub>Newton-Raphson cho hồi quy tuyến tính — biến đổi: gradient, Hessian và nghiệm chính xác</sub>
 
 > ▶ **Video 2–3/7** bắt đầu ở note này (note 2/6) · [↑ Video 1](#node-q3zyd3g) · [Video 4 ↓](#node-7nipjyu) · [🗺️ Bản đồ](#ban-do)
 
@@ -438,13 +443,14 @@
 > **💡 Deeper notes**
 > - Về mặt ký hiệu vi phân chặt chẽ, lượng f(x + dx) - f(x) là số gia Delta f; vi phân df thực chất là phần tuyến tính chính của số gia đó khi dx tiến về 0. Tuy nhiên, cách bạn tự lược bỏ số hạng bậc 2 ddx^T P dx để lấy toán tử tuyến tính đã thể hiện đúng bản chất toán học.
 
-**🔗 See also:** [Likelihood and Error Functions](./311_maximum_likelihood_and_least_squares.md#node-urnjdcs)
+**🔗 See also:** [MLE for w — (1/2): log-likelihood and sum-of-squares error](./311_maximum_likelihood_and_least_squares.md#node-urnjdcs)
 
 <br>
 
 <a id="node-7nipjyu"></a>
 
-#### Hessian for Logistic Regression
+#### IRLS for logistic regression — derivation (1/2): gradient and Hessian
+<sub>IRLS cho hồi quy logistic — biến đổi (1/2): gradient và ma trận Hessian</sub>
 
 > ▶ **Video 4/7** bắt đầu ở note này (note 3/6) · [↑ Video 2](#node-m7p2qhb) · [Video 5 ↓](#node-4xxpqnw) · [🗺️ Bản đồ](#ban-do)
 
@@ -670,13 +676,14 @@
 > **💡 Deeper notes**
 > - Nếu dữ liệu tách biệt tuyến tính (linearly separable), ||w|| sẽ tiến tới vô cùng, dẫn tới y_n tiến tới 0 hoặc 1 khiến R_nn → 0 và Hessian suy biến (singular). Khi đó cực tiểu không đạt được tại w hữu hạn trừ khi có điều chuẩn (regularization).
 
-**🔗 See also:** [Cross-Entropy Error Function Gradient](./432_logistic_regression.md#node-gvw6cdv) · [linked note *(Mit 18.06)*](../mit1806_gstrang/lecture_27_positive_definite_matrices_and_minima.md#node-au3l6fa) · [Gradient of Logistic Error Function](./432_logistic_regression.md#node-to86xxj) · [Iterative Reweighted Least Squares](#node-2ut4slh)
+**🔗 See also:** [Error function gradient — motivation and setup (1/2)](./432_logistic_regression.md#node-gvw6cdv) · [linked note *(Mit 18.06)*](../mit1806_gstrang/lecture_27_positive_definite_matrices_and_minima.md#node-au3l6fa) · [Error function gradient — derivation (2/2)](./432_logistic_regression.md#node-to86xxj) · [Interpretation of IRLS — meaning: connection to weighted least squares with unequal variances](#node-2ut4slh)
 
 <br>
 
 <a id="node-4xxpqnw"></a>
 
-##### Newton-Raphson for Logistic Regression
+##### IRLS for logistic regression — derivation (2/2): update formula and weighted least squares
+<sub>IRLS cho hồi quy logistic — biến đổi (2/2): công thức cập nhật và bình phương tối thiểu có trọng số</sub>
 
 > ▶ **Video 5/7** bắt đầu ở note này (note 4/6) · [↑ Video 4](#node-7nipjyu) · [Video 6 ↓](#node-2ut4slh) · [🗺️ Bản đồ](#ban-do)
 
@@ -815,7 +822,8 @@
 
 <a id="node-2ut4slh"></a>
 
-###### Iterative Reweighted Least Squares
+###### Interpretation of IRLS — meaning: connection to weighted least squares with unequal variances
+<sub>Ý nghĩa của IRLS — ý nghĩa: mối liên hệ với bình phương tối thiểu có phương sai khác nhau</sub>
 
 > ▶ **Video 6/7** bắt đầu ở note này (note 5/6) · [↑ Video 5](#node-4xxpqnw) · [Video 7 ↓](#node-1255gjk) · [🗺️ Bản đồ](#ban-do)
 
@@ -922,13 +930,14 @@
 > **💡 Deeper notes**
 > - Trong Bishop, ma trận trọng số R có các phần tử trên đường chéo là R_nn = y_n(1 - y_n) = var[t_n] (chính là phương sai của biến mục tiêu t_n, chứ không phải nghịch đảo phương sai). Sở dĩ R đóng vai trò ma trận trọng số (precision) trong bài toán WLS của z là vì biến mục tiêu hiệu chỉnh z_n có var[z_n] ≈ 1 / var[t_n] = 1 / R_nn. Do đó, precision của z_n chính là 1 / var[z_n] = R_nn.
 
-**🔗 See also:** [Optimal Prediction with Gaussian Noise](./311_maximum_likelihood_and_least_squares.md#node-wsglxqn) · [Hessian for Logistic Regression](#node-7nipjyu)
+**🔗 See also:** [Gaussian noise — optimal prediction under squared loss](./311_maximum_likelihood_and_least_squares.md#node-wsglxqn) · [IRLS for logistic regression — derivation (1/2): gradient and Hessian](#node-7nipjyu)
 
 <br>
 
 <a id="node-1255gjk"></a>
 
-###### Iterative Reweighted Least Squares (IRLS)
+###### Interpretation of IRLS — meaning: effective target variable and local linear approximation
+<sub>Ý nghĩa của IRLS — ý nghĩa: biến mục tiêu hiệu dụng và xấp xỉ tuyến tính cục bộ</sub>
 
 > ▶ **Video 7/7** bắt đầu ở note này (note 6/6) · [↑ Video 6](#node-2ut4slh) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
