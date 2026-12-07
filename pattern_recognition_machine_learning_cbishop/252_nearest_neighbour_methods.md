@@ -12,11 +12,14 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [2.5.2 Nearest-neighbour methods](#node-hr4ynja) |
-| 2 | [Local Density Estimation Method](#node-qpzx5xr) |
-| 3 | [K-nearest-neighbour Classification using Bayes' Theorem](#node-n40ednw) |
-| 4 | [K-Nearest Neighbor Classification](#node-mtmr0qc) |
-| 5 | [Figure 2.28 K-nearest-neighbour Algorithm](#node-2ctjqyp) |
+| | **Nearest-neighbour density estimation** · Ước lượng mật độ láng giềng gần nhất |
+| 1 | [KNN density estimation — motivation: limitations of fixed kernel parameters](#node-hr4ynja)<br><sub>Ước lượng mật độ KNN — động lực: hạn chế của tham số kernel cố định</sub> |
+| 2 | [KNN density estimation — formulation: fixing K and varying volume](#node-qpzx5xr)<br><sub>Ước lượng mật độ KNN — công thức: cố định K và thay đổi thể tích</sub> |
+| | **K-nearest-neighbour classification** · Phân loại k láng giềng gần nhất |
+| 3 | [KNN classification — derivation: posterior class probabilities via Bayes' theorem](#node-n40ednw)<br><sub>Phân loại KNN — biến đổi: xác suất hậu nghiệm qua định lý Bayes</sub> |
+| 4 | [KNN classification — decision rule: minimizing Bayes risk](#node-mtmr0qc)<br><sub>Phân loại KNN — quy tắc quyết định: tối thiểu hóa rủi ro Bayes</sub> |
+| | **Properties and limitations of nearest-neighbour methods** · Đặc điểm và hạn chế của phương pháp láng giềng gần nhất |
+| 5 | [Properties and limitations — effect of K and computational complexity](#node-2ctjqyp)<br><sub>Đặc điểm và hạn chế — ảnh hưởng của K và độ phức tạp tính toán</sub> |
 
 ---
 
@@ -26,7 +29,8 @@
 
 <a id="node-hr4ynja"></a>
 
-## 2.5.2 Nearest-neighbour methods
+## KNN density estimation — motivation: limitations of fixed kernel parameters
+<sub>Ước lượng mật độ KNN — động lực: hạn chế của tham số kernel cố định</sub>
 
 <p align="center"><kbd><img src="assets/20113f3hyyw.png" width="80%"></kbd></p>
 
@@ -50,7 +54,8 @@
 
 <a id="node-qpzx5xr"></a>
 
-### Local Density Estimation Method
+### KNN density estimation — formulation: fixing K and varying volume
+<sub>Ước lượng mật độ KNN — công thức: cố định K và thay đổi thể tích</sub>
 
 <p align="center"><kbd><img src="assets/hmhkyjju1zt.png" width="80%"></kbd></p>
 
@@ -116,13 +121,14 @@
 > **⭐ Bonus points**
 > - Bạn đã nhận diện chính xác phương pháp "fixed V" là kernel approach, thể hiện kiến thức liên quan vượt ra ngoài phần chính của đoạn văn bản được highlight.
 
-**🔗 See also:** [Density Estimate Formula](./251_kernel_density_estimators.md#node-a23maxi)
+**🔗 See also:** [Local approximation — derivation of p(x) ≈ K/(NV) and trade-off](./251_kernel_density_estimators.md#node-a23maxi)
 
 <br>
 
 <a id="node-n40ednw"></a>
 
-#### K-nearest-neighbour Classification using Bayes' Theorem
+#### KNN classification — derivation: posterior class probabilities via Bayes' theorem
+<sub>Phân loại KNN — biến đổi: xác suất hậu nghiệm qua định lý Bayes</sub>
 
 <p align="center"><kbd><img src="assets/52vntfda72y.png" width="80%"></kbd></p>
 
@@ -250,7 +256,8 @@
 
 <a id="node-mtmr0qc"></a>
 
-##### K-Nearest Neighbor Classification
+##### KNN classification — decision rule: minimizing Bayes risk
+<sub>Phân loại KNN — quy tắc quyết định: tối thiểu hóa rủi ro Bayes</sub>
 
 <p align="center"><kbd><img src="assets/mwwztw97q7.png" width="80%"></kbd></p>
 
@@ -284,13 +291,14 @@
 >
 > Ghi chú thể hiện sự hiểu biết sâu sắc về mối liên hệ giữa KNN, xác suất hậu nghiệm và rủi ro Bayes, đặc biệt là trong trường hợp lỗi phân loại đồng đều. Tuy nhiên, việc trình bày công thức rủi ro Bayes có thể được làm rõ hơn để tránh sự nhầm lẫn về ký hiệu.
 
-**🔗 See also:** [Luật quyết định Bayes tối ưu](./15_decision_theory.md#node-ym5yp89)
+**🔗 See also:** [Section 1.5.2 — optimal decision rule minimizing expected loss](./15_decision_theory.md#node-ym5yp89)
 
 <br>
 
 <a id="node-2ctjqyp"></a>
 
-###### Figure 2.28 K-nearest-neighbour Algorithm
+###### Properties and limitations — effect of K and computational complexity
+<sub>Đặc điểm và hạn chế — ảnh hưởng của K và độ phức tạp tính toán</sub>
 
 <p align="center"><kbd><img src="assets/2b9kzbbe9ua.png" width="80%"></kbd></p>
 
