@@ -8,11 +8,13 @@
 
 ### 🗺️ Bản đồ mục này
 
-**3 note · 1 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**3 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [5.4 The Hessian Matrix](#node-ncnn80q)
-2. [5.4.1 Diagonal Approximation](#node-oap5h48)
-3. [5.4.1 Diagonal Approximation (bản sao)](#node-3pv5vv4) · ▶ [Video 1: Làm sao tính xấp xỉ đường chéo ma trận Hessian bằng backprop?](https://www.youtube.com/watch?v=0ZCEjdG0CXs)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [5.4 The Hessian Matrix](#node-ncnn80q) |  |
+| 2 | [5.4.1 Diagonal Approximation](#node-oap5h48) |  |
+| 3 | [5.4.1 Diagonal Approximation (bản sao)](#node-3pv5vv4) | [▶ Video 1](https://www.youtube.com/watch?v=0ZCEjdG0CXs)<br><sub>Làm sao tính xấp xỉ đường chéo ma trận Hessian bằng backprop?</sub> |
 
 ---
 
