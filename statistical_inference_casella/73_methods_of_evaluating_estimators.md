@@ -3,6 +3,85 @@
 📊 **Progress:** `63` Notes | `74` Screenshots | `11` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**63 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 63 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Phương pháp đánh giá Estimator](#node-e9bf7u1) |
+| 2 | [Sai số bình phương trung bình](#node-duqd3ml) |
+| 3 | [Ưu điểm của MSE](#node-55e9imf) |
+| 4 | [Độ lệch và MSE ước lượng](#node-851tuq2) |
+| 5 | [Tính không chệch X̄ S²](#node-dgdrvpi) |
+| 6 | [Ước lượng chệch MSE](#node-iyvngjt) |
+| 7 | [Hạn chế của MSE](#node-3ym8o9h) |
+| 8 | [MSE của p^_mle](#node-evr547s) |
+| 9 | [MSE của ước lượng Bayes](#node-91iu9k3) |
+| 10 | [MSE Bayes hằng số](#node-7ow3v45) |
+| 11 | [Chọn ước lượng Bayes MLE](#node-cm8s96a) |
+| 12 | [Nguyên lý ước lượng tương biến](#node-hp56gbv) |
+| 13 | [MSE ước lượng bất biến](#node-6tq0d74) |
+| 14 | [Ước lượng viên không chệch tốt nhất](#node-z12msux) |
+| 15 | [Ước lượng không chệch tốt nhất](#node-8ya7lh1) |
+| 16 | [Ước lượng không chệch phương sai nhỏ nhất](#node-oexdyyk) |
+| 17 | [Ước lượng không chệch Poisson](#node-0ecqsqo) |
+| 18 | [Ước lượng không chệch tối ưu](#node-m43gtj6) |
+| 19 | [Bất đẳng thức Cramer-Rao](#node-1qs416c) |
+| 20 | [Bất đẳng thức Cauchy-Schwarz](#node-puo4qgq) |
+| 21 | [Chứng minh Cramer-Rao từ Cauchy-Schwarz](#node-bevjtm7) |
+| 22 | [Bất đẳng thức Cramer-Rao iid](#node-6hjlvs1) |
+| 23 | [Giới hạn dưới Cramer-Rao](#node-ihoar4m) |
+| 24 | [Bổ đề Tính toán Hàm mũ](#node-sttybm4) |
+| 25 | [Cramer-Rao ước lượng Poisson](#node-ter8ib4) |
+| 26 | [Cramer-Rao: Vi phạm giả định](#node-i0n08jh) |
+| 27 | [Giới hạn Định lý Cramer-Rao](#node-6bzkk7p) |
+| 28 | [Hạn chế Cramer-Rao Bound](#node-xr3p7cn) |
+| 29 | [Giới hạn Cramer-Rao phương sai chuẩn](#node-87ia248) |
+| 30 | [Dấu bằng Cramer-Rao](#node-7lcj64c) |
+| 31 | [Ước lượng σ² tốt nhất](#node-6cu0ju6) |
+| 32 | [Tiêu chí Sufficiency](#node-msu36fl) |
+| 33 | [Đủ và không chệch](#node-yc3l550) |
+| 34 | [Định lý Rao-Blackwell](#node-aixo4xg) |
+| 35 | [Định lý Rao-Blackwell](#node-batro2q) |
+| 36 | [Rao-Blackwell và thống kê đủ](#node-cst7ebf) |
+| 37 | [Điều kiện hóa thống kê không đủ](#node-bmys9rc) |
+| 38 | [Ước lượng không chệch duy nhất](#node-093ai45) |
+| 39 | [Ước lượng không chệch tốt nhất duy nhất](#node-01on741) |
+| 40 | [Đánh giá Ước lượng Không Chệch Tốt nhất](#node-3xk2w90) |
+| 41 | [Ước lượng không chệch tốt nhất](#node-xsdsv1d) |
+| 42 | [Đặc điểm ước lượng không chệch tốt nhất](#node-c2oqhq4) |
+| 43 | [Ước lượng không chệch của 0](#node-dvlz38u) |
+| 44 | [Tính đầy đủ và ước lượng](#node-8bbly0i) |
+| 45 | [Thống kê đủ & Ước lượng tốt nhất](#node-7mgmpeq) |
+| 46 | [Ước lượng không chệch tốt nhất](#node-0igldl9) |
+| 47 | [Tìm ước lượng không chệch tốt nhất](#node-kj1uy1d) |
+| 48 | [Ước lượng không chệch tốt nhất Binomial](#node-brmf2r9) |
+| 49 | [Thống kê đủ loại bỏ θ](#node-ap81sh3) |
+| 50 | [Tối ưu hàm mất mát](#node-k2onxtg) |
+| 51 | [Hàm rủi ro ước lượng](#node-qschovu) |
+| 52 | [Risk function: MSE](#node-m0ppuk5) |
+| 53 | [Ước lượng Tốt: Phương sai, Độ chệch](#node-behoipa) |
+| 54 | [So sánh Risk Function Estimator](#node-0afaavz) |
+| 55 | [Rủi ro phương sai chuẩn](#node-49hnht1) |
+| 56 | [Ước lượng phương sai tối ưu](#node-wfnyjqz) |
+| 57 | [Ước lượng phương sai: Stein Loss](#node-66qvgc7) |
+| 58 | [Rủi ro Bayes và Quy tắc Bayes](#node-v9yu5x2) |
+| 59 | [Tìm quy tắc quyết định Bayes](#node-h9jb5t8) |
+| 60 | [Xây dựng Quy tắc Bayes](#node-xatzdyv) |
+| 61 | [Ước lượng Bayes và Hàm mất mát](#node-ingp49m) |
+| 62 | [Ước lượng Bayes chuẩn](#node-vscj9eh) |
+| 63 | [Ước lượng Bayes Loss Tuyệt đối](#node-w61d148) |
+
+</details>
+
+---
+
 <a id="node-l0tjfjp"></a>
 
 <br>
