@@ -14,41 +14,49 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Đánh giá ước lượng khoảng](#node-f8q4lwy) |
-| 2 | [Tối ưu độ dài khoảng tin cậy](#node-axekpmc) |
-| 3 | [Khoảng tin cậy ngắn nhất](#node-wmx5181) |
-| 4 | [Đoạn ngắn nhất PDF đơn đỉnh](#node-ah69d2y) |
-| 5 | [Chứng minh xác suất đoạn ngắn nhất](#node-smdxtqa) |
-| 6 | [Khoảng tin cậy tối ưu](#node-uj1aylo) |
-| 7 | [Tối ưu hóa kỳ vọng độ dài](#node-cu30bvl) |
-| 8 | [Khoảng tin cậy ngắn nhất β](#node-p0wtclz) |
-| 9 | [Điều kiện khoảng tin cậy tối ưu](#node-g482p67) |
-| 10 | [Khoảng ngắn nhất: Trục và Tổng thể](#node-fiappqb) |
-| 11 | [Tính tối ưu liên quan kiểm định](#node-x4e1c5a) |
-| 12 | [Xác suất phủ sai](#node-fulf1oe) |
-| 13 | [Tập tin cậy UMA và UMP](#node-z5fk0x6) |
-| 14 | [Định lý 9.3.5: UMA Confidence Set](#node-3nnpc36) |
-| 15 | [UMA từ kiểm định UMP](#node-6ofz752) |
-| 16 | [UMA từ Test UMP](#node-xumc7wb) |
-| 17 | [Tính không chệch kiểm định ước lượng](#node-ve55c6x) |
-| 18 | [Tập tin cậy không chệch](#node-h64j2oo) |
-| 19 | [Khoảng tin cậy không chệch](#node-d8pc9jk) |
-| 20 | [Neyman-shortest: Chiều dài khoảng tin cậy](#node-fvhd1du) |
-| 21 | [Chứng minh kỳ vọng độ dài C(X)](#node-5q122qr) |
-| 22 | [Tối ưu chiều dài khoảng tin cậy](#node-n3etvsm) |
-| 23 | [Tối ưu khoảng tin cậy Bayesian](#node-qthljbf) |
-| 24 | [Vùng HPD và Likelihood](#node-1e5nbsx) |
-| 25 | [Vùng HPD Poisson](#node-yh9h8wy) |
-| 26 | [Vùng HPD bất đối xứng](#node-xyjk0o1) |
-| 27 | [Tối ưu hàm mất mát](#node-um19bvy) |
-| 28 | [Hàm quyết định C(x)](#node-9e0albh) |
-| 29 | [Hàm mất mát ước lượng khoảng](#node-3nhar2c) |
-| 30 | [Hàm mất mát và rủi ro](#node-9qgprpf) |
-| 31 | [Hàm rủi ro: Kiểm soát Trade-off](#node-phc7we9) |
-| 32 | [Rủi ro ước lượng khoảng chuẩn](#node-9p4wibq) |
-| 33 | [Ước lượng khoảng tối ưu](#node-q5o5180) |
-| 34 | [Lý thuyết quyết định ước lượng khoảng](#node-kwm81pf) |
-| 35 | [Vấn đề hình dạng tập hợp](#node-nwk4rki) |
+| | **Size and coverage probability** · Kích thước và xác suất phủ |
+| 1 | [Size and coverage — evaluation criteria for interval estimators](#node-f8q4lwy)<br><sub>Kích thước và độ phủ — tiêu chí đánh giá ước lượng khoảng</sub> |
+| 2 | [Size and coverage — minimizing length under coverage constraint](#node-axekpmc)<br><sub>Kích thước và độ phủ — tối thiểu độ dài dưới ràng buộc độ phủ</sub> |
+| 3 | [Size and coverage — shortest confidence interval for normal mean](#node-wmx5181)<br><sub>Kích thước và độ phủ — khoảng tin cậy ngắn nhất cho trung bình chuẩn</sub> |
+| | **Theorem 9.3.2 — Shortest intervals for unimodal distributions** · Định lý 9.3.2 — Khoảng ngắn nhất cho phân phối đơn đỉnh |
+| 4 | [Theorem 9.3.2 — statement](#node-ah69d2y)<br><sub>Định lý 9.3.2 — phát biểu</sub> |
+| 5 | [Theorem 9.3.2 — proof](#node-smdxtqa)<br><sub>Định lý 9.3.2 — chứng minh</sub> |
+| | **Expected length and shortest pivotal intervals** · Kỳ vọng độ dài và khoảng trục ngắn nhất |
+| 6 | [Pivotal intervals — inverting likelihood ratio tests](#node-uj1aylo)<br><sub>Khoảng trục — đảo kiểm định tỷ số hợp lý</sub> |
+| 7 | [Pivotal intervals — minimizing expected length with t pivot](#node-cu30bvl)<br><sub>Khoảng trục — tối ưu kỳ vọng độ dài với trục t</sub> |
+| 8 | [Pivotal intervals — gamma scale parameter pivot setup](#node-p0wtclz)<br><sub>Khoảng trục — thiết lập trục cho tham số thang gamma</sub> |
+| 9 | [Pivotal intervals — condition for shortest interval of beta](#node-g482p67)<br><sub>Khoảng trục — điều kiện cho khoảng ngắn nhất của beta</sub> |
+| 10 | [Pivotal intervals — shortest pivotal versus overall shortest interval](#node-fiappqb)<br><sub>Khoảng trục — khoảng trục ngắn nhất so với ngắn nhất tổng thể</sub> |
+| | **Theorem 9.3.5 — UMA confidence sets** · Định lý 9.3.5 — Tập tin cậy UMA |
+| 11 | [Theorem 9.3.5 — test optimality and false coverage probability](#node-x4e1c5a)<br><sub>Định lý 9.3.5 — tính tối ưu kiểm định và xác suất phủ sai</sub> |
+| 12 | [Theorem 9.3.5 — definition of false coverage probability](#node-fulf1oe)<br><sub>Định lý 9.3.5 — định nghĩa xác suất phủ sai</sub> |
+| 13 | [Theorem 9.3.5 — definition of UMA confidence set](#node-z5fk0x6)<br><sub>Định lý 9.3.5 — định nghĩa tập tin cậy UMA</sub> |
+| 14 | [Theorem 9.3.5 — statement](#node-3nnpc36)<br><sub>Định lý 9.3.5 — phát biểu</sub> |
+| 15 | [Theorem 9.3.5 — proof](#node-6ofz752)<br><sub>Định lý 9.3.5 — chứng minh</sub> |
+| 16 | [Theorem 9.3.5 — example: UMA lower bound for normal mean](#node-xumc7wb)<br><sub>Định lý 9.3.5 — ví dụ: chặn dưới UMA cho trung bình chuẩn</sub> |
+| | **Unbiased confidence sets** · Tập tin cậy không chệch |
+| 17 | [Unbiased confidence sets — motivation from unbiased tests](#node-ve55c6x)<br><sub>Tập tin cậy không chệch — động lực từ kiểm định không chệch</sub> |
+| 18 | [Unbiased confidence sets — definition](#node-h64j2oo)<br><sub>Tập tin cậy không chệch — định nghĩa</sub> |
+| 19 | [Unbiased confidence sets — example for normal mean](#node-d8pc9jk)<br><sub>Tập tin cậy không chệch — ví dụ cho trung bình chuẩn</sub> |
+| | **Theorem 9.3.9 — Expected length and false coverage** · Định lý 9.3.9 — Kỳ vọng độ dài và độ phủ sai |
+| 20 | [Theorem 9.3.9 — statement](#node-fvhd1du)<br><sub>Định lý 9.3.9 — phát biểu</sub> |
+| 21 | [Theorem 9.3.9 — proof](#node-5q122qr)<br><sub>Định lý 9.3.9 — chứng minh</sub> |
+| 22 | [Theorem 9.3.9 — meaning and length optimality](#node-n3etvsm)<br><sub>Định lý 9.3.9 — Ý nghĩa và tối ưu chiều dài</sub> |
+| | **Bayesian optimality and HPD regions** · Tính tối ưu Bayes và vùng HPD |
+| 23 | [HPD regions — bayesian framework for set estimation](#node-qthljbf)<br><sub>Vùng HPD — khung Bayes cho ước lượng tập</sub> |
+| 24 | [HPD regions — definition and link to likelihood](#node-1e5nbsx)<br><sub>Vùng HPD — định nghĩa và liên hệ với hợp lý</sub> |
+| 25 | [HPD regions — poisson HPD versus equal-tailed credible set](#node-yh9h8wy)<br><sub>Vùng HPD — vùng HPD Poisson so với khoảng đối xứng đuôi</sub> |
+| 26 | [HPD regions — graphical illustration of asymmetric HPD region](#node-xyjk0o1)<br><sub>Vùng HPD — minh họa đồ thị vùng HPD bất đối xứng</sub> |
+| | **Loss function optimality** · Tối ưu hóa hàm mất mát |
+| 27 | [Loss function optimality — decision theory formulation for set estimation](#node-um19bvy)<br><sub>Tối ưu hàm mất mát — tiếp cận lý thuyết quyết định cho ước lượng tập</sub> |
+| 28 | [Loss function optimality — decision function and notation](#node-9e0albh)<br><sub>Tối ưu hàm mất mát — hàm quyết định và ký hiệu</sub> |
+| 29 | [Loss function optimality — loss function components](#node-3nhar2c)<br><sub>Tối ưu hàm mất mát — các thành phần của hàm mất mát</sub> |
+| 30 | [Loss function optimality — risk function derivation](#node-9qgprpf)<br><sub>Tối ưu hàm mất mát — thiết lập hàm rủi ro</sub> |
+| 31 | [Loss function optimality — controlling trade-off via parameter b](#node-phc7we9)<br><sub>Tối ưu hàm mất mát — kiểm soát đánh đổi qua tham số b</sub> |
+| 32 | [Loss function optimality — normal mean example setup](#node-9p4wibq)<br><sub>Tối ưu hàm mất mát — thiết lập ví dụ trung bình chuẩn</sub> |
+| 33 | [Loss function optimality — minimizing risk over cutoff c](#node-q5o5180)<br><sub>Tối ưu hàm mất mát — tối thiểu hóa rủi ro theo ngưỡng c</sub> |
+| 34 | [Loss function optimality — limitations of decision-theoretic approach](#node-kwm81pf)<br><sub>Tối ưu hàm mất mát — hạn chế của tiếp cận lý thuyết quyết định</sub> |
+| 35 | [Loss function optimality — set shape issues and pathological cases](#node-nwk4rki)<br><sub>Tối ưu hàm mất mát — vấn đề hình dạng tập và trường hợp bệnh lý</sub> |
 
 </details>
 
@@ -60,7 +68,8 @@
 
 <a id="node-f8q4lwy"></a>
 
-## Đánh giá ước lượng khoảng
+## Size and coverage — evaluation criteria for interval estimators
+<sub>Kích thước và độ phủ — tiêu chí đánh giá ước lượng khoảng</sub>
 
 <p align="center"><kbd><img src="assets/q6i38vs0jmj.png" width="80%"></kbd></p>
 
@@ -116,7 +125,8 @@
 
 <a id="node-axekpmc"></a>
 
-### Tối ưu độ dài khoảng tin cậy
+### Size and coverage — minimizing length under coverage constraint
+<sub>Kích thước và độ phủ — tối thiểu độ dài dưới ràng buộc độ phủ</sub>
 
 <p align="center"><kbd><img src="assets/fh9zjmn8hho.png" width="80%"></kbd></p>
 
@@ -222,7 +232,8 @@
 
 <a id="node-wmx5181"></a>
 
-#### Khoảng tin cậy ngắn nhất
+#### Size and coverage — shortest confidence interval for normal mean
+<sub>Kích thước và độ phủ — khoảng tin cậy ngắn nhất cho trung bình chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/kjlcophpt9.png" width="80%"></kbd></p>
 
@@ -308,7 +319,8 @@
 
 <a id="node-ah69d2y"></a>
 
-##### Đoạn ngắn nhất PDF đơn đỉnh
+##### Theorem 9.3.2 — statement
+<sub>Định lý 9.3.2 — phát biểu</sub>
 
 <p align="center"><kbd><img src="assets/bmrcxbvq83.png" width="80%"></kbd></p>
 
@@ -324,7 +336,8 @@
 
 <a id="node-smdxtqa"></a>
 
-###### Chứng minh xác suất đoạn ngắn nhất
+###### Theorem 9.3.2 — proof
+<sub>Định lý 9.3.2 — chứng minh</sub>
 
 <p align="center"><kbd><img src="assets/f2cxobabnkd.png" width="80%"></kbd></p>
 
@@ -423,7 +436,8 @@
 
 <a id="node-uj1aylo"></a>
 
-###### Khoảng tin cậy tối ưu
+###### Pivotal intervals — inverting likelihood ratio tests
+<sub>Khoảng trục — đảo kiểm định tỷ số hợp lý</sub>
 
 <p align="center"><kbd><img src="assets/fl4phkbquzd.png" width="80%"></kbd></p>
 
@@ -486,13 +500,14 @@
 > cách làm equal α split (tức là chặt bỏ khúc đầu và khúc sau nơi có diện
 > tích = α/2)  sẽ đều cho ra đoạn optimal length.
 
-**🔗 See also:** [Khoảng tin cậy đảo ngược LRT](./92_methods_of_finding_interval_estimators.md#node-jw4zng6)
+**🔗 See also:** [Example 9.2.3 — deriving the LRT statistic for exponential mean](./92_methods_of_finding_interval_estimators.md#node-jw4zng6)
 
 <br>
 
 <a id="node-cu30bvl"></a>
 
-###### Tối ưu hóa kỳ vọng độ dài
+###### Pivotal intervals — minimizing expected length with t pivot
+<sub>Khoảng trục — tối ưu kỳ vọng độ dài với trục t</sub>
 
 <p align="center"><kbd><img src="assets/ewia8xat91.png" width="80%"></kbd></p>
 
@@ -760,13 +775,14 @@
 > Vậy, mục đích của gs là kết nối theorem đó với việc quả thật nó khiến ta có kì
 > vọng của interval length nhỏ nhất trong bài toán cụ thể này.
 
-**🔗 See also:** [Phân phối t của Student](./53_sampling_from_the_normal_distribution.md#node-isdevob) · [Biến đổi PDF Location-Scale](./35_location_and_scale_families.md#node-cs2rm3i)
+**🔗 See also:** [t distribution — definition and PDF of Student's t distribution](./53_sampling_from_the_normal_distribution.md#node-isdevob) · [Theorem 3.5.6 — statement and proof via variable transformation](./35_location_and_scale_families.md#node-cs2rm3i)
 
 <br>
 
 <a id="node-p0wtclz"></a>
 
-###### Khoảng tin cậy ngắn nhất β
+###### Pivotal intervals — gamma scale parameter pivot setup
+<sub>Khoảng trục — thiết lập trục cho tham số thang gamma</sub>
 
 <p align="center"><kbd><img src="assets/l0p6hbxoyik.png" width="80%"></kbd></p>
 
@@ -839,7 +855,8 @@
 
 <a id="node-g482p67"></a>
 
-###### Điều kiện khoảng tin cậy tối ưu
+###### Pivotal intervals — condition for shortest interval of beta
+<sub>Khoảng trục — điều kiện cho khoảng ngắn nhất của beta</sub>
 
 <p align="center"><kbd><img src="assets/5vfwtx3t7kq.png" width="80%"></kbd></p>
 
@@ -1041,7 +1058,8 @@
 
 <a id="node-fiappqb"></a>
 
-###### Khoảng ngắn nhất: Trục và Tổng thể
+###### Pivotal intervals — shortest pivotal versus overall shortest interval
+<sub>Khoảng trục — khoảng trục ngắn nhất so với ngắn nhất tổng thể</sub>
 
 <p align="center"><kbd><img src="assets/skawuo6o7n.png" width="80%"></kbd></p>
 
@@ -1060,7 +1078,8 @@
 
 <a id="node-x4e1c5a"></a>
 
-###### Tính tối ưu liên quan kiểm định
+###### Theorem 9.3.5 — test optimality and false coverage probability
+<sub>Định lý 9.3.5 — tính tối ưu kiểm định và xác suất phủ sai</sub>
 
 <p align="center"><kbd><img src="assets/ig8u0jftrvm.png" width="80%"></kbd></p>
 
@@ -1091,7 +1110,8 @@
 
 <a id="node-fulf1oe"></a>
 
-###### Xác suất phủ sai
+###### Theorem 9.3.5 — definition of false coverage probability
+<sub>Định lý 9.3.5 — định nghĩa xác suất phủ sai</sub>
 
 <p align="center"><kbd><img src="assets/q1q61z3kdc.png" width="80%"></kbd></p>
 
@@ -1180,7 +1200,8 @@
 
 <a id="node-z5fk0x6"></a>
 
-###### Tập tin cậy UMA và UMP
+###### Theorem 9.3.5 — definition of UMA confidence set
+<sub>Định lý 9.3.5 — định nghĩa tập tin cậy UMA</sub>
 
 <p align="center"><kbd><img src="assets/g3xa5y8jm6p.png" width="80%"></kbd></p>
 
@@ -1219,7 +1240,8 @@
 
 <a id="node-3nnpc36"></a>
 
-###### Định lý 9.3.5: UMA Confidence Set
+###### Theorem 9.3.5 — statement
+<sub>Định lý 9.3.5 — phát biểu</sub>
 
 <p align="center"><kbd><img src="assets/y4hzsr56uge.png" width="80%"></kbd></p>
 
@@ -1274,7 +1296,8 @@
 
 <a id="node-6ofz752"></a>
 
-###### UMA từ kiểm định UMP
+###### Theorem 9.3.5 — proof
+<sub>Định lý 9.3.5 — chứng minh</sub>
 
 <p align="center"><kbd><img src="assets/kyec4f89pv.png" width="80%"></kbd></p>
 
@@ -1435,13 +1458,14 @@
 >
 > P_θ(θ' ∈ C*(𝐗)) ≤ P_θ(θ' ∈ C(𝐗)) ∀θ' < θ.
 
-**🔗 See also:** [H1 và Dạng Tập Tin Cậy](./92_methods_of_finding_interval_estimators.md#node-y9cjzgq)
+**🔗 See also:** [Theorem 9.2.2 — alternative hypotheses and shape of confidence sets](./92_methods_of_finding_interval_estimators.md#node-y9cjzgq)
 
 <br>
 
 <a id="node-xumc7wb"></a>
 
-###### UMA từ Test UMP
+###### Theorem 9.3.5 — example: UMA lower bound for normal mean
+<sub>Định lý 9.3.5 — ví dụ: chặn dưới UMA cho trung bình chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/h3e9v9go6zl.png" width="80%"></kbd></p>
 
@@ -1775,13 +1799,14 @@
 > cách invert một cái 2-sided acceptance region của bài toán testing H0: μ = μ0
 > vs H1: μ khác μ0, mà bài toán toán này KHÔNG TỒN TẠI UMP.
 
-**🔗 See also:** [Kiểm định UMP tham số trung bình](./83_methods_of_evaluating_test.md#node-kd3nfb2)
+**🔗 See also:** [Example 8.3.15 — finding the UMP test for normal means](./83_methods_of_evaluating_test.md#node-kd3nfb2)
 
 <br>
 
 <a id="node-ve55c6x"></a>
 
-###### Tính không chệch kiểm định ước lượng
+###### Unbiased confidence sets — motivation from unbiased tests
+<sub>Tập tin cậy không chệch — động lực từ kiểm định không chệch</sub>
 
 <p align="center"><kbd><img src="assets/x3i47gssrh.png" width="80%"></kbd></p>
 
@@ -1832,7 +1857,8 @@
 
 <a id="node-h64j2oo"></a>
 
-###### Tập tin cậy không chệch
+###### Unbiased confidence sets — definition
+<sub>Tập tin cậy không chệch — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/uvih05qlr4.png" width="80%"></kbd></p>
 
@@ -1960,7 +1986,8 @@
 
 <a id="node-d8pc9jk"></a>
 
-###### Khoảng tin cậy không chệch
+###### Unbiased confidence sets — example for normal mean
+<sub>Tập tin cậy không chệch — ví dụ cho trung bình chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/wr22ix3liek.png" width="80%"></kbd></p>
 
@@ -2022,13 +2049,14 @@
 > **💡 Deeper notes**
 > - Tính không chệch của khoảng tin cậy (unbiased confidence set) ở đây có nghĩa là xác suất phủ giá trị tham số sai $\theta' \neq \theta$ luôn nhỏ hơn hoặc bằng độ tin cậy $1 - \alpha$ (tương đương với việc xác suất bác bỏ dưới $H_1$ luôn $\ge \alpha$ của kiểm định không chệch).
 
-**🔗 See also:** [Không tồn tại UMP test](./83_methods_of_evaluating_test.md#node-66jeahy)
+**🔗 See also:** [Example 8.3.19 — proving no UMP level α test exists](./83_methods_of_evaluating_test.md#node-66jeahy)
 
 <br>
 
 <a id="node-fvhd1du"></a>
 
-###### Neyman-shortest: Chiều dài khoảng tin cậy
+###### Theorem 9.3.9 — statement
+<sub>Định lý 9.3.9 — phát biểu</sub>
 
 <p align="center"><kbd><img src="assets/eozv21wlr3j.png" width="80%"></kbd></p>
 
@@ -2097,7 +2125,8 @@
 
 <a id="node-5q122qr"></a>
 
-###### Chứng minh kỳ vọng độ dài C(X)
+###### Theorem 9.3.9 — proof
+<sub>Định lý 9.3.9 — chứng minh</sub>
 
 <p align="center"><kbd><img src="assets/c1ghn7pctcj.png" width="80%"></kbd></p>
 
@@ -2195,7 +2224,8 @@
 
 <a id="node-n3etvsm"></a>
 
-###### Tối ưu chiều dài khoảng tin cậy
+###### Theorem 9.3.9 — meaning and length optimality
+<sub>Định lý 9.3.9 — Ý nghĩa và tối ưu chiều dài</sub>
 
 <p align="center"><kbd><img src="assets/hr9t65xclm.png" width="80%"></kbd></p>
 
@@ -2213,7 +2243,8 @@
 
 <a id="node-qthljbf"></a>
 
-###### Tối ưu khoảng tin cậy Bayesian
+###### HPD regions — bayesian framework for set estimation
+<sub>Vùng HPD — khung Bayes cho ước lượng tập</sub>
 
 <p align="center"><kbd><img src="assets/fkf9p10jk3b.png" width="80%"></kbd></p>
 
@@ -2295,7 +2326,8 @@
 
 <a id="node-1e5nbsx"></a>
 
-###### Vùng HPD và Likelihood
+###### HPD regions — definition and link to likelihood
+<sub>Vùng HPD — định nghĩa và liên hệ với hợp lý</sub>
 
 <p align="center"><kbd><img src="assets/7zk4bbp7vsd.png" width="80%"></kbd></p>
 
@@ -2356,7 +2388,8 @@
 
 <a id="node-yh9h8wy"></a>
 
-###### Vùng HPD Poisson
+###### HPD regions — poisson HPD versus equal-tailed credible set
+<sub>Vùng HPD — vùng HPD Poisson so với khoảng đối xứng đuôi</sub>
 
 <p align="center"><kbd><img src="assets/xvw6ef6xsy.png" width="80%"></kbd></p>
 
@@ -2402,13 +2435,14 @@
 > ko cói λ như biến ngẫu nhiên mà chỉ là uknonw fixed value (xem link tới 
 > ví dụ 9.2.15
 
-**🔗 See also:** [Khoảng tin cậy Poisson Gamma](./92_methods_of_finding_interval_estimators.md#node-ahces3c) · [Khoảng tin cậy Poisson](./92_methods_of_finding_interval_estimators.md#node-z5eytsr)
+**🔗 See also:** [Bayesian intervals — example 9.2.16: poisson posterior with Gamma prior](./92_methods_of_finding_interval_estimators.md#node-ahces3c) · [Theorem 9.2.14 — example 9.2.15: setting up Poisson parameter CI](./92_methods_of_finding_interval_estimators.md#node-z5eytsr)
 
 <br>
 
 <a id="node-xyjk0o1"></a>
 
-###### Vùng HPD bất đối xứng
+###### HPD regions — graphical illustration of asymmetric HPD region
+<sub>Vùng HPD — minh họa đồ thị vùng HPD bất đối xứng</sub>
 
 <p align="center"><kbd><img src="assets/kn1ue7t4z8n.png" width="80%"></kbd></p>
 
@@ -2416,7 +2450,8 @@
 
 <a id="node-um19bvy"></a>
 
-###### Tối ưu hàm mất mát
+###### Loss function optimality — decision theory formulation for set estimation
+<sub>Tối ưu hàm mất mát — tiếp cận lý thuyết quyết định cho ước lượng tập</sub>
 
 <p align="center"><kbd><img src="assets/bxxuid2e4b5.png" width="80%"></kbd></p>
 
@@ -2452,7 +2487,8 @@
 
 <a id="node-9e0albh"></a>
 
-###### Hàm quyết định C(x)
+###### Loss function optimality — decision function and notation
+<sub>Tối ưu hàm mất mát — hàm quyết định và ký hiệu</sub>
 
 <p align="center"><kbd><img src="assets/mgpzh4snrs.png" width="80%"></kbd></p>
 
@@ -2486,7 +2522,8 @@
 
 <a id="node-3nhar2c"></a>
 
-###### Hàm mất mát ước lượng khoảng
+###### Loss function optimality — loss function components
+<sub>Tối ưu hàm mất mát — các thành phần của hàm mất mát</sub>
 
 <p align="center"><kbd><img src="assets/tngr55049w.png" width="80%"></kbd></p>
 
@@ -2533,7 +2570,8 @@
 
 <a id="node-9qgprpf"></a>
 
-###### Hàm mất mát và rủi ro
+###### Loss function optimality — risk function derivation
+<sub>Tối ưu hàm mất mát — thiết lập hàm rủi ro</sub>
 
 <p align="center"><kbd><img src="assets/k1rjq8bvqej.png" width="80%"></kbd></p>
 
@@ -2602,13 +2640,14 @@
 >
 > Vậy R(θ, C(𝐗)) = b E_θ[Length(C(𝐗))] - P_θ(θ ∈ C(𝐗))
 
-**🔗 See also:** [Hàm rủi ro ước lượng](./73_methods_of_evaluating_estimators.md#node-qschovu)
+**🔗 See also:** [Risk & loss — definition: risk function as expected loss](./73_methods_of_evaluating_estimators.md#node-qschovu)
 
 <br>
 
 <a id="node-phc7we9"></a>
 
-###### Hàm rủi ro: Kiểm soát Trade-off
+###### Loss function optimality — controlling trade-off via parameter b
+<sub>Tối ưu hàm mất mát — kiểm soát đánh đổi qua tham số b</sub>
 
 <p align="center"><kbd><img src="assets/gy7b7mcm8qw.png" width="80%"></kbd></p>
 
@@ -2634,7 +2673,8 @@
 
 <a id="node-9p4wibq"></a>
 
-###### Rủi ro ước lượng khoảng chuẩn
+###### Loss function optimality — normal mean example setup
+<sub>Tối ưu hàm mất mát — thiết lập ví dụ trung bình chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/kpnw6ov4j1.png" width="80%"></kbd></p>
 
@@ -2800,7 +2840,8 @@
 
 <a id="node-q5o5180"></a>
 
-###### Ước lượng khoảng tối ưu
+###### Loss function optimality — minimizing risk over cutoff c
+<sub>Tối ưu hàm mất mát — tối thiểu hóa rủi ro theo ngưỡng c</sub>
 
 <p align="center"><kbd><img src="assets/he4j8u7yerw.png" width="80%"></kbd></p>
 
@@ -2981,7 +3022,8 @@
 
 <a id="node-kwm81pf"></a>
 
-###### Lý thuyết quyết định ước lượng khoảng
+###### Loss function optimality — limitations of decision-theoretic approach
+<sub>Tối ưu hàm mất mát — hạn chế của tiếp cận lý thuyết quyết định</sub>
 
 <p align="center"><kbd><img src="assets/jwitblcjnns.png" width="80%"></kbd></p>
 
@@ -3001,7 +3043,8 @@
 
 <a id="node-nwk4rki"></a>
 
-###### Vấn đề hình dạng tập hợp
+###### Loss function optimality — set shape issues and pathological cases
+<sub>Tối ưu hàm mất mát — vấn đề hình dạng tập và trường hợp bệnh lý</sub>
 
 <p align="center"><kbd><img src="assets/cuhb112jkdf.png" width="80%"></kbd></p>
 
