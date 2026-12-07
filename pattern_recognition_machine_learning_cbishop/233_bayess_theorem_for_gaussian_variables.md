@@ -12,12 +12,16 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Mô hình Gaussian Tuyến tính](#node-x44e412) |
-| 2 | [Phân phối kết hợp Gaussian](#node-axpsoob) |
-| 3 | [Tính chất phân phối biên Gaussian](#node-77d52im) |
-| 4 | [Convolution hai Gaussian](#node-15ryxvq) |
-| 5 | [Phân phối Gaussian có điều kiện](#node-2d1tmn5) |
-| 6 | [Phân bố tiên nghiệm và hậu nghiệm](#node-zswmsts) |
+| | **Linear Gaussian model** · Mô hình Gaussian tuyến tính |
+| 1 | [Linear Gaussian model — motivation and definition](#node-x44e412)<br><sub>Mô hình Gaussian tuyến tính — động lực và định nghĩa</sub> |
+| 2 | [Linear Gaussian model — joint distribution formulation](#node-axpsoob)<br><sub>Mô hình Gaussian tuyến tính — dạng phân phối đồng thời</sub> |
+| | **Marginal distribution p(y)** · Phân phối biên p(y) |
+| 3 | [Marginal distribution p(y) — mean and covariance](#node-77d52im)<br><sub>Phân phối biên p(y) — kỳ vọng và hiệp phương sai</sub> |
+| 4 | [Marginal distribution p(y) — convolution interpretation when A = I](#node-15ryxvq)<br><sub>Phân phối biên p(y) — diễn giải tích chập khi A = I</sub> |
+| | **Conditional distribution p(x\|y)** · Phân phối có điều kiện p(x\|y) |
+| 5 | [Conditional distribution p(x\|y) — derivation of posterior parameters](#node-2d1tmn5)<br><sub>Phân phối có điều kiện p(x\|y) — tìm tham số phân phối hậu nghiệm</sub> |
+| | **Bayes' theorem for Gaussian variables** · Định lý Bayes cho biến Gaussian |
+| 6 | [Bayes' theorem — prior to posterior summary](#node-zswmsts)<br><sub>Định lý Bayes — tóm tắt từ tiên nghiệm đến hậu nghiệm</sub> |
 
 ---
 
@@ -27,7 +31,8 @@
 
 <a id="node-x44e412"></a>
 
-## Mô hình Gaussian Tuyến tính
+## Linear Gaussian model — motivation and definition
+<sub>Mô hình Gaussian tuyến tính — động lực và định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/jwsklv9mz5t.png" width="80%"></kbd></p>
 
@@ -50,13 +55,14 @@
 >
 > Thế thì, trong bài toán này, cho rằng ta được cho f(𝐱) và f(𝐲|𝐱) đều là Normal trong đó mean của f(𝐲|𝐱) là hàm phụ thuộc 𝐱 và covariance matrix không phụ thuộc 𝐱. Đây là ví dụ của linear Gaussian model, và ta sẽ đi tìm f(𝐲) cũng như f(𝐱|𝐲). Và đại khái là đây là bài toán gặp nhiều trong các chap sau nên ta sẽ phân tích nó ở đây trước.
 
-**🔗 See also:** [Mô hình Gaussian tuyến tính](./231_conditional_gaussian.md#node-usyapsm)
+**🔗 See also:** [Conditional Gaussian (covariance) — final parameters and linear properties](./231_conditional_gaussian.md#node-usyapsm)
 
 <br>
 
 <a id="node-axpsoob"></a>
 
-### Phân phối kết hợp Gaussian
+### Linear Gaussian model — joint distribution formulation
+<sub>Mô hình Gaussian tuyến tính — dạng phân phối đồng thời</sub>
 
 <p align="center"><kbd><img src="assets/kpytdmukkt8.png" width="80%"></kbd></p>
 
@@ -228,13 +234,14 @@
 >
 > Bài viết giải thích rất chi tiết và sâu sắc từng bước một, từ định nghĩa phân phối đến lý do chọn log và cách các hệ số kết hợp thành dạng bậc hai của Z, cho thấy sự hiểu biết vững chắc. Để hoàn thiện hơn, bạn có thể thử tự xây dựng tường minh vector mean và ma trận precision/covariance của Z khi nó đã được chứng minh là phân phối Gaussian.
 
-**🔗 See also:** [Phân phối Gaussian có điều kiện](#node-2d1tmn5)
+**🔗 See also:** [Conditional distribution p(x|y) — derivation of posterior parameters](#node-2d1tmn5)
 
 <br>
 
 <a id="node-77d52im"></a>
 
-#### Tính chất phân phối biên Gaussian
+#### Marginal distribution p(y) — mean and covariance
+<sub>Phân phối biên p(y) — kỳ vọng và hiệp phương sai</sub>
 
 <p align="center"><kbd><img src="assets/flck50han1h.png" width="80%"></kbd></p>
 
@@ -278,13 +285,14 @@
 >
 > Phân tích rất chính xác và sâu sắc, giải thích rõ ràng cách suy ra phân phối biên của y từ phân phối hợp Gaussian, khớp hoàn toàn với các công thức và ý tưởng trong hình ảnh. Việc tổng hợp các kiến thức nền trước đó cũng rất hữu ích và làm tăng độ sâu của ghi chú.
 
-**🔗 See also:** [Hiệp phương sai phân phối biên Σaa](./232_marginal_gaussian.md#node-tmn4pn3)
+**🔗 See also:** [Marginal Gaussian — derivation (2/2): simplifying covariance to Σaa](./232_marginal_gaussian.md#node-tmn4pn3)
 
 <br>
 
 <a id="node-15ryxvq"></a>
 
-##### Convolution hai Gaussian
+##### Marginal distribution p(y) — convolution interpretation when A = I
+<sub>Phân phối biên p(y) — diễn giải tích chập khi A = I</sub>
 
 <p align="center"><kbd><img src="assets/sli7amqwvp.png" width="80%"></kbd></p>
 
@@ -416,13 +424,14 @@
 >
 > Bài viết rất chính xác và có chiều sâu vượt trội. Cách giải thích cặn kẽ về bản chất của phép tích chập (convolution) thông qua đổi biến, cùng với việc áp dụng chi tiết vào trường hợp A=I, giúp người đọc nắm vững kiến thức một cách toàn diện. Đây là một phân tích xuất sắc.
 
-**🔗 See also:** [Variance of the Predictive Distribution](./332_predictive_distribution.md#node-w88dcdy)
+**🔗 See also:** [Predictive variance — noise and parameter uncertainty components](./332_predictive_distribution.md#node-w88dcdy)
 
 <br>
 
 <a id="node-2d1tmn5"></a>
 
-###### Phân phối Gaussian có điều kiện
+###### Conditional distribution p(x|y) — derivation of posterior parameters
+<sub>Phân phối có điều kiện p(x|y) — tìm tham số phân phối hậu nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/gudg6jzgga8.png" width="80%"></kbd></p>
 
@@ -520,13 +529,14 @@
 >
 > Bài giải rất chi tiết, logic và chính xác từng bước một trong việc áp dụng kết quả từ phân phối Gaussian có điều kiện và ma trận độ chính xác, hoàn toàn khớp với hình ảnh gốc. Việc tự sửa lỗi nhỏ về phân phối biên của Y cho thấy sự cẩn trọng và hiểu biết sâu sắc.
 
-**🔗 See also:** [Hiệp phương sai Gaussian điều kiện](./231_conditional_gaussian.md#node-mm664xt) · [Phân phối kết hợp Gaussian](#node-axpsoob)
+**🔗 See also:** [Conditional Gaussian (precision) — proof (2/2): expanding quadratic exponent](./231_conditional_gaussian.md#node-mm664xt) · [Linear Gaussian model — joint distribution formulation](#node-axpsoob)
 
 <br>
 
 <a id="node-zswmsts"></a>
 
-###### Phân bố tiên nghiệm và hậu nghiệm
+###### Bayes' theorem — prior to posterior summary
+<sub>Định lý Bayes — tóm tắt từ tiên nghiệm đến hậu nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/3koe3k5kyqk.png" width="80%"></kbd></p>
 
@@ -539,7 +549,7 @@
 >
 > Và tóm tắt lại các kết quả ta đã tự làm trong bảng sau.
 
-**🔗 See also:** [Bayesian Linear Regression Posterior Update](./331_bayesian_linear_regression.md#node-fv65lte) · [3.3.2 Predictive distribution](./332_predictive_distribution.md#node-wdjepxb) · [Tính toán hàm evidence](./351_evaluation_of_the_evidence_function.md#node-u15ayc8)
+**🔗 See also:** [Posterior distribution — derivation: conjugate Gaussian update](./331_bayesian_linear_regression.md#node-fv65lte) · [3.3.2 Predictive distribution](./332_predictive_distribution.md#node-wdjepxb) · [Marginal likelihood — definition and integral over parameters](./351_evaluation_of_the_evidence_function.md#node-u15ayc8)
 
 <br>
 
