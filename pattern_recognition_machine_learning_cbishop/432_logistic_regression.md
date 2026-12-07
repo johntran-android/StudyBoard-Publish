@@ -12,11 +12,15 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [4.3.2 Logistic Regression](#node-oyj7m7j) | [▶ Video 1](https://www.youtube.com/watch?v=YN8gyl1HEAA) |
-| 2 | [Derivative of Logistic Sigmoid Function](#node-5dukhnc) | [▶ Video 2](https://www.youtube.com/watch?v=W4pQ_271eXE) |
-| 3 | [Cross-Entropy Error Function Gradient](#node-gvw6cdv) | [▶ Video 3](https://www.youtube.com/watch?v=IJMvYy5NB-k) |
-| 4 | [Gradient of Logistic Error Function](#node-to86xxj) |  |
-| 5 | [Maximum Likelihood on Linearly Separable Data](#node-kdbn2hb) | [▶ Video 4](https://www.youtube.com/watch?v=LNW4K9FY_As) · [▶ Video 5](https://www.youtube.com/watch?v=XzhGTA5AeNU)<br><sub>Tại sao MLE làm norm của W tiến ra vô cực?</sub> |
+| | **Section 4.3.2 — Logistic regression model** · Mục 4.3.2 — Mô hình hồi quy logistic | |
+| 1 | [Logistic regression — definition and motivation](#node-oyj7m7j)<br><sub>Hồi quy logistic — định nghĩa và động lực</sub> | [▶ Video 1](https://www.youtube.com/watch?v=YN8gyl1HEAA)<br><sub>4.3.2 Logistic Regression — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Derivative of the logistic sigmoid** · Đạo hàm của hàm sigmoid logistic | |
+| 2 | [Sigmoid derivative — proof](#node-5dukhnc)<br><sub>Đạo hàm sigmoid — chứng minh</sub> | [▶ Video 2](https://www.youtube.com/watch?v=W4pQ_271eXE)<br><sub>Derivative of Logistic Sigmoid Function — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Error function and gradient for logistic regression** · Hàm lỗi và gradient cho hồi quy logistic | |
+| 3 | [Error function gradient — motivation and setup (1/2)](#node-gvw6cdv)<br><sub>Gradient hàm lỗi — động lực và thiết lập (1/2)</sub> | [▶ Video 3](https://www.youtube.com/watch?v=IJMvYy5NB-k)<br><sub>Cross-Entropy Error Function Gradient — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 4 | [Error function gradient — derivation (2/2)](#node-to86xxj)<br><sub>Gradient hàm lỗi — đạo hàm chi tiết (2/2)</sub> |  |
+| | **Linearly separable data in logistic regression** · Dữ liệu phân tách tuyến tính trong hồi quy logistic | |
+| 5 | [Linearly separable data — overfitting under MLE (Exercise 4.14)](#node-kdbn2hb)<br><sub>Dữ liệu phân tách tuyến tính — quá khớp theo MLE (Bài tập 4.14)</sub> | [▶ Video 4](https://www.youtube.com/watch?v=LNW4K9FY_As) · [▶ Video 5](https://www.youtube.com/watch?v=XzhGTA5AeNU)<br><sub>Maximum Likelihood on Linearly Separable Data — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Tại sao MLE làm norm của W tiến ra vô cực?</sub> |
 
 ---
 
@@ -26,7 +30,8 @@
 
 <a id="node-oyj7m7j"></a>
 
-## 4.3.2 Logistic Regression
+## Logistic regression — definition and motivation
+<sub>Hồi quy logistic — định nghĩa và động lực</sub>
 
 > ▶ **Video 1/5** bắt đầu ở note này (note 1/5) · [Video 2 ↓](#node-5dukhnc) · [🗺️ Bản đồ](#ban-do)
 
@@ -105,13 +110,14 @@
 > **💡 Deeper notes**
 > - Dù mô hình discriminative (logistic regression) có ít tham số hơn nhiều và thường tối ưu hơn khi phân loại thuần túy, mô hình generative lại có ưu điểm là xử lý tốt missing data hoặc dễ dàng phát hiện mẫu ngoại lai (outlier detection) do nó mô hình hóa phân phối đầy đủ p(x).
 
-**🔗 See also:** [Section 4.3 Probabilistic Discriminative Models](./43_probabilistic_discriminative_models.md#node-nop86oc) · [Binary Classification and Logistic Sigmoid](./52_training.md#node-esrera4)
+**🔗 See also:** [Section 4.3 Probabilistic Discriminative Models](./43_probabilistic_discriminative_models.md#node-nop86oc) · [Binary classification — logistic sigmoid activation and cross-entropy](./52_training.md#node-esrera4)
 
 <br>
 
 <a id="node-5dukhnc"></a>
 
-### Derivative of Logistic Sigmoid Function
+### Sigmoid derivative — proof
+<sub>Đạo hàm sigmoid — chứng minh</sub>
 
 > ▶ **Video 2/5** bắt đầu ở note này (note 2/5) · [↑ Video 1](#node-oyj7m7j) · [Video 3 ↓](#node-gvw6cdv) · [🗺️ Bản đồ](#ban-do)
 
@@ -194,13 +200,14 @@
 > **💡 Deeper notes**
 > - Từ biểu thức đạo hàm (1), bạn cũng có thể biến đổi trực tiếp thành σ(1 - σ) bằng cách tách tử số: exp(-a)/[1+exp(-a)]² = {1/[1+exp(-a)]} * {[1 + exp(-a) - 1]/[1+exp(-a)]} = σ(a)[1 - σ(a)] mà không cần tính riêng vế phải.
 
-**🔗 See also:** [Gaussian Approximation to Posterior Distribution](./45_bayesian_logistic_regression.md#node-tf9n2kb)
+**🔗 See also:** [Section 4.5.1 — method (2/2): posterior Gaussian approximation via MAP](./45_bayesian_logistic_regression.md#node-tf9n2kb)
 
 <br>
 
 <a id="node-gvw6cdv"></a>
 
-#### Cross-Entropy Error Function Gradient
+#### Error function gradient — motivation and setup (1/2)
+<sub>Gradient hàm lỗi — động lực và thiết lập (1/2)</sub>
 
 > ▶ **Video 3/5** bắt đầu ở note này (note 3/5) · [↑ Video 2](#node-5dukhnc) · [Video 4 ↓](#node-kdbn2hb) · [🗺️ Bản đồ](#ban-do)
 
@@ -379,13 +386,14 @@
 > **💡 Deeper notes**
 > - Về tên gọi 'Cross-entropy': Dưới góc nhìn lý thuyết thông tin, hàm mục tiêu này tương đương với khoảng cách Kullback-Leibler (KL divergence) hoặc cross-entropy giữa phân phối thực tế của nhãn $p(t_n) \in \{0, 1\}$ và phân phối dự đoán của mô hình $q(t_n) = y_n^{t_n}(1-y_n)^{1-t_n}$. Việc tối thiểu hóa cross-entropy chính là đưa phân phối dự đoán tiệm cận phân phối dữ liệu thực tế.
 
-**🔗 See also:** [Section 4.3 Probabilistic Discriminative Models](./43_probabilistic_discriminative_models.md#node-nop86oc) · [Định nghĩa điểm ước lượng *(Statistical Inference - Casella)*](../statistical_inference_casella/71_introduction.md#node-c0xbdri) · [Hessian for Logistic Regression](./433_iterative_reweighted_least_squares.md#node-7nipjyu) · [Probit vs Logistic Regression Outliers](./435_probit_regression.md#node-yeynirm) · [Bayesian Logistic Regression](./45_bayesian_logistic_regression.md#node-1plrjxe) · [Hessian Approximation for Cross-Entropy](./542_outer_product_approximation.md#node-mjkv6do)
+**🔗 See also:** [Section 4.3 Probabilistic Discriminative Models](./43_probabilistic_discriminative_models.md#node-nop86oc) · [Định nghĩa điểm ước lượng *(Statistical Inference - Casella)*](../statistical_inference_casella/71_introduction.md#node-c0xbdri) · [IRLS for logistic regression — derivation (1/2): gradient and Hessian](./433_iterative_reweighted_least_squares.md#node-7nipjyu) · [Outlier sensitivity — comparison between probit and logistic regression](./435_probit_regression.md#node-yeynirm) · [Section 4.5 — motivation: intractability of exact inference](./45_bayesian_logistic_regression.md#node-1plrjxe) · [Exercise 5.19 — derivation of Hessian matrix](./542_outer_product_approximation.md#node-mjkv6do)
 
 <br>
 
 <a id="node-to86xxj"></a>
 
-##### Gradient of Logistic Error Function
+##### Error function gradient — derivation (2/2)
+<sub>Gradient hàm lỗi — đạo hàm chi tiết (2/2)</sub>
 
 <p align="center"><kbd><img src="assets/hshmrkx3x4i.png" width="80%"></kbd></p>
 
@@ -535,13 +543,14 @@
 > **💡 Deeper notes**
 > - Việc gradient của logistic regression có cùng dạng (yi - ti)Φi với hồi quy tuyến tính (sum-of-squares) không phải ngẫu nhiên, mà bắt nguồn từ tính chất tổng quát của mô hình tuyến tính tổng quát (GLM) khi sử dụng hàm liên kết chính tắc (canonical link function).
 
-**🔗 See also:** [Maximum Likelihood and Gradient](./311_maximum_likelihood_and_least_squares.md#node-ogc31vz) · [Hessian for Logistic Regression](./433_iterative_reweighted_least_squares.md#node-7nipjyu) · [Section 4.3.6 Canonical Link Functions](./436_canonical_link_function.md#node-tn8x82z) · [Gaussian Approximation to Posterior Distribution](./45_bayesian_logistic_regression.md#node-tf9n2kb)
+**🔗 See also:** [MLE for w — (2/2): gradient and stationary point](./311_maximum_likelihood_and_least_squares.md#node-ogc31vz) · [IRLS for logistic regression — derivation (1/2): gradient and Hessian](./433_iterative_reweighted_least_squares.md#node-7nipjyu) · [Section 4.3.6 — motivation and error gradient pattern](./436_canonical_link_function.md#node-tn8x82z) · [Section 4.5.1 — method (2/2): posterior Gaussian approximation via MAP](./45_bayesian_logistic_regression.md#node-tf9n2kb)
 
 <br>
 
 <a id="node-kdbn2hb"></a>
 
-###### Maximum Likelihood on Linearly Separable Data
+###### Linearly separable data — overfitting under MLE (Exercise 4.14)
+<sub>Dữ liệu phân tách tuyến tính — quá khớp theo MLE (Bài tập 4.14)</sub>
 
 > ▶ **Video 4–5/5** bắt đầu ở note này (note 5/5) · [↑ Video 3](#node-gvw6cdv) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
