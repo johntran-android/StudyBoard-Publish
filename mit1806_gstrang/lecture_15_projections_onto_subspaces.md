@@ -3,6 +3,68 @@
 📊 **Progress:** `45` Notes | `56` Screenshots | `45` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**46 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 46 note (bấm để mở)</summary>
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Ma trận hình chiếu](#node-wv5up5i) |  |
+| 2 | [Phép chiếu lên Subspace](#node-lzzbmqo) | [▶ Video 1](https://www.youtube.com/watch?v=N3lyFCha--0)<br><sub>Chiếu lên 1D subspace span{a}. Vì sao ma trận chiếu luôn đối xứng và có P² = P?</sub> |
+| 3 | [Hình chiếu vector lên vector](#node-ztclrq9) |  |
+| 4 | [Hình chiếu trực giao](#node-624nhj2) |  |
+| 5 | [Công thức hình chiếu vector](#node-h9vivir) |  |
+| 6 | [Phép chiếu vectơ](#node-95k4jaz) |  |
+| 7 | [Tính chất hình chiếu vector](#node-kvzzr6s) |  |
+| 8 | [Công thức hình chiếu vector](#node-gf35byx) |  |
+| 9 | [Ma trận hình chiếu](#node-a7h11fc) |  |
+| 10 | [Ma trận chiếu P](#node-alp188n) |  |
+| 11 | [Không gian cột của P](#node-u1oddq3) |  |
+| 12 | [Hạng của ma trận chiếu](#node-e87h0ke) |  |
+| 13 | [Projection Matrix Column Space](#node-xra2vuk) |  |
+| 14 | [Projection onto a Line](#node-eo7tabw) |  |
+| 15 | [Properties of Projection Matrices](#node-ltdmtzs) |  |
+| 16 | [Lý do sử dụng Projection](#node-pdkvpdd) | [▶ Video 2](https://www.youtube.com/watch?v=GaugfLdPv3I)<br><sub>Làm sao tìm ma trận chiếu lên không gian cột C(A)?</sub> |
+| 17 | [Phép chiếu lên mặt phẳng](#node-katlkhi) |  |
+| 18 | [Hình chiếu lên mặt phẳng](#node-eb13jz9) |  |
+| 19 | [Mặt phẳng và Column Space](#node-ay9m7hh) |  |
+| 20 | [Phép chiếu vector lên C(A)](#node-tzxgy7w) |  |
+| 21 | [Vectơ sai số trực giao](#node-2m11r3f) |  |
+| 22 | [Projection Vector Formula](#node-lqy8n3u) |  |
+| 23 | [Hình chiếu lên C(A)](#node-w56zol2) |  |
+| 24 | [Bài toán hình chiếu vuông góc](#node-b1uxrli) |  |
+| 25 | [Trực giao của vector e](#node-a8lsbxf) |  |
+| 26 | [Điều kiện trực giao phép chiếu](#node-v78hdi2) |  |
+| 27 | [Dạng ma trận Aᵀ(b-Âx)=0](#node-5su5cq6) |  |
+| 28 | [Projection onto Column Space](#node-jksn63q) |  |
+| 29 | [Trực giao N(Aᵀ) và C(A)](#node-skstct8) |  |
+| 30 | [Phương trình pháp tuyến](#node-zyfgurd) |  |
+| 31 | [Phương trình chuẩn tắc](#node-sa91oui) |  |
+| 32 | [Projection Matrix and Least Squares](#node-73wd1s0) |  |
+| 33 | [Projection Matrix Formula](#node-e4ftlh2) |  |
+| 34 | [Sai lầm rút gọn (AᵀA)⁻¹](#node-n45i2ju) | [▶ Video 3](https://www.youtube.com/watch?v=PCZ6P7Jpni4)<br><sub>Vì sao rút gọn (AᵀA)⁻¹ lại biến ma trận chiếu thành I?</sub> |
+| 35 | [Column space ma trận invertible](#node-qiqdgem) |  |
+| 36 | [Ma trận chiếu toàn không gian](#node-b7ooxnt) |  |
+| 37 | [Ma trận hình chiếu P](#node-v5ijbff) |  |
+| 38 | [Projection Matrix and Properties](#node-ai915ln) |  |
+| 39 | [Properties of Projection Matrix](#node-zgn8vgy) |  |
+| 40 | [Bài toán Least Squares](#node-bol8nlz) |  |
+| 41 | [Bài toán khớp đường thẳng](#node-kbg3it8) |  |
+| 42 | [Phương pháp bình phương tối thiểu](#node-fxsorpf) |  |
+| 43 | [Hệ phương trình tìm đường thẳng](#node-0g08keg) |  |
+| 44 | [Phương trình ma trận Ax = b](#node-0qt5wk4) |  |
+| 45 | [Phương trình chuẩn AᵀAx̂ = Aᵀb](#node-a3x13xo) |  |
+| 46 | [Phép chiếu tối ưu](#node-g1vtz0j) |  |
+
+</details>
+
+---
+
 <a id="node-l9qi36h"></a>
 
 <br>
@@ -18,6 +80,8 @@
 <a id="node-lzzbmqo"></a>
 
 ### Phép chiếu lên Subspace
+
+> ▶ **Video 1/3** bắt đầu ở note này (note 2/46) · [Video 2 ↓](#node-pdkvpdd) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/fzhh8lpvj1.png" width="80%"></kbd></p>
 
@@ -451,6 +515,8 @@
 <a id="node-pdkvpdd"></a>
 
 ###### Lý do sử dụng Projection
+
+> ▶ **Video 2/3** bắt đầu ở note này (note 16/46) · [↑ Video 1](#node-lzzbmqo) · [Video 3 ↓](#node-n45i2ju) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/q15xs3fxkca.png" width="80%"></kbd></p>
 
@@ -1015,6 +1081,8 @@
 <a id="node-n45i2ju"></a>
 
 ###### Sai lầm rút gọn (AᵀA)⁻¹
+
+> ▶ **Video 3/3** bắt đầu ở note này (note 34/46) · [↑ Video 2](#node-pdkvpdd) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/w5ikmp5fdzr.png" width="80%"></kbd></p>
 
