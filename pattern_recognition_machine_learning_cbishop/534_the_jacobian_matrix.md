@@ -8,11 +8,13 @@
 
 ### 🗺️ Bản đồ mục này
 
-**3 note · 3 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**3 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [5.3.4 The Jacobian Matrix](#node-9inziif) · ▶ [Video 1: Tại sao công thức 5.71 chỉ là vi phân toàn phần?](https://www.youtube.com/watch?v=shn4HGB4mrQ)
-2. [Jacobian Matrix Error Propagation](#node-lf81kas) · ▶ [Video 2: Làm Sao Dùng Vi Phân Toàn Phần Tính Ma Trận Jacobian?](https://youtu.be/oc3MeNvCth0)
-3. [Evaluating the Jacobian Matrix](#node-ab9nwmf) · ▶ [Video 3: Làm sao tính từng hàng ma trận Jacobian của y theo x?](https://youtu.be/SamIRKfN5no)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [5.3.4 The Jacobian Matrix](#node-9inziif) | [▶ Video 1](https://www.youtube.com/watch?v=shn4HGB4mrQ)<br><sub>Tại sao công thức 5.71 chỉ là vi phân toàn phần?</sub> |
+| 2 | [Jacobian Matrix Error Propagation](#node-lf81kas) | [▶ Video 2](https://youtu.be/oc3MeNvCth0)<br><sub>Làm Sao Dùng Vi Phân Toàn Phần Tính Ma Trận Jacobian?</sub> |
+| 3 | [Evaluating the Jacobian Matrix](#node-ab9nwmf) | [▶ Video 3](https://youtu.be/SamIRKfN5no)<br><sub>Làm sao tính từng hàng ma trận Jacobian của y theo x?</sub> |
 
 ---
 
