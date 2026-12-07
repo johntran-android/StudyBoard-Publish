@@ -3,6 +3,29 @@
 📊 **Progress:** `11` Notes | `14` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**11 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Các nguyên lý nén dữ liệu](#node-3s5h85u) |
+| 2 | [Nguyên lý bất biến thang đo](#node-qhldzcs) |
+| 3 | [Nguyên lý Bất biến Hình thức](#node-mu8r3fm) |
+| 4 | [Equivariance: Phép đo và Hình thức](#node-iabxfgy) |
+| 5 | [Ước lượng tham số p](#node-67429qw) |
+| 6 | [Lợi ích nguyên lí equivariance](#node-dwegalb) |
+| 7 | [Định Nghĩa Nhóm Biến Đổi](#node-j4z5s9s) |
+| 8 | [Xác minh nhóm biến đổi](#node-3qm392m) |
+| 9 | [Nguyên lý Equivariance và Bất biến](#node-m5cxy5p) |
+| 10 | [Bất biến vị trí chuẩn](#node-ciq8wo3) |
+| 11 | [Nguyên lý Equivariance: Bất biến hình thức](#node-a042o1g) |
+
+---
+
 <a id="node-sykz8kz"></a>
 
 <br>
