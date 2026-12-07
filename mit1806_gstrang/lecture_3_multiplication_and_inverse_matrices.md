@@ -3,6 +3,40 @@
 📊 **Progress:** `22` Notes | `24` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**22 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Tích ma trận hàng cột](#node-xai4kws) |
+| 2 | [Nhân ma trận theo cột](#node-5x4s87n) |
+| 3 | [Tổ hợp cột ma trận](#node-tru07js) |
+| 4 | [Nhân ma trận theo hàng](#node-20avyxm) |
+| 5 | [Phép nhân ma trận cột-hàng](#node-m7yebf5) |
+| 6 | [Tích ma trận cột hàng](#node-3xcuywk) |
+| 7 | [Không gian hàng và cột](#node-k9bu4fd) |
+| 8 | [Tính khả nghịch ma trận](#node-u1faq1i) |
+| 9 | [Ma trận không khả nghịch](#node-ajlmntq) |
+| 10 | [Nghiệm phi tầm thường Ax=0](#node-ui3rjuh) |
+| 11 | [Tổ hợp cột ma trận](#node-wazxltv) |
+| 12 | [Ma trận không khả nghịch](#node-ru11zz5) |
+| 13 | [Ma trận không khả nghịch](#node-lwy3cex) |
+| 14 | [Tiêu chuẩn tính khả nghịch](#node-a4yrkml) |
+| 15 | [Tìm ma trận nghịch đảo](#node-fl2s39h) |
+| 16 | [Cột ma trận nghịch đảo](#node-2b3jgm8) |
+| 17 | [Phương pháp khử Gauss-Jordan](#node-o2kdp8j) |
+| 18 | [Phép biến đổi hàng ma trận](#node-1loce7y) |
+| 19 | [Phương pháp khử Gauss-Jordan](#node-79xa8ph) |
+| 20 | [Xác minh ma trận A⁻¹](#node-k83bwl3) |
+| 21 | [Cơ chế nghịch đảo Gauss](#node-kwi1phe) |
+| 22 | [Phép nghịch đảo ma trận](#node-lznhgl5) |
+
+---
+
 <a id="node-ul7s7ar"></a>
 
 <br>
