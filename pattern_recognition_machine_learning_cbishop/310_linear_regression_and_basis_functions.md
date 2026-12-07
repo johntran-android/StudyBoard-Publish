@@ -3,7 +3,26 @@
 📊 **Progress:** `7` Notes | `9` Screenshots | `7` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**7 note · 3 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [3.1.0 Linear Regression and Basis Functions](#node-djmqx0o) · ▶ [Video 1: 3.1.0 Linear Regression and Basis Functions](https://www.youtube.com/watch?v=N2py3U9LNrY)
+2. [Predicting Values and Linear Models](#node-btnn2z0) · ▶ [Video 2: Predicting Values and Linear Models](https://www.youtube.com/watch?v=_xIqFZNeKYE) · ▶ [Video 3: Tại sao dự đoán tối ưu với Squared Loss lại là Et|x?](https://www.youtube.com/watch?v=jg-WZOiNjuk)
+3. [Linear Basis Function Models](#node-c0z2r6r)
+4. [Bias Parameter and Basis Function](#node-6p1u6u8)
+5. [Gaussian Basis Functions](#node-2e9r7fm)
+6. [Sigmoidal and Tanh Functions](#node-lkqg58h)
+7. [Fourier Basis and Wavelets](#node-4gh1zj2)
+
+---
+
 <a id="node-djmqx0o"></a>
+
+> ▶ **Video 1/3** bắt đầu ở note này (note 1/7) · [Video 2 ↓](#node-btnn2z0) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/faq5gp78m16.png" width="80%"></kbd></p>
 
@@ -49,6 +68,8 @@
 <a id="node-btnn2z0"></a>
 
 ## Predicting Values and Linear Models
+
+> ▶ **Video 2–3/3** bắt đầu ở note này (note 2/7) · [↑ Video 1](#node-djmqx0o) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/d062wn5ryx.png" width="80%"></kbd></p>
 
