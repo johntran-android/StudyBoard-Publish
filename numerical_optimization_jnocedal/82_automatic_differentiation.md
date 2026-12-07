@@ -3,6 +3,59 @@
 📊 **Progress:** `36` Notes | `46` Screenshots | `16` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**37 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 37 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Đạo hàm tự động](#node-szfrhlz) |
+| 2 | [Chain Rule và Auto Diff](#node-6dy29kl) |
+| 3 | [Chế độ tiến phân biệt tự động](#node-owtj0k2) |
+| 4 | [Đồ thị tính toán hàm](#node-8kvl1h0) |
+| 5 | [Mode Forward Đạo hàm theo hướng](#node-m3rfdci) |
+| 6 | [Đạo hàm xuôi tự động](#node-qwdmdov) |
+| 7 | [Tự động hóa vi phân](#node-6izc9q2) |
+| 8 | [Tính đạo hàm song song](#node-4szczss) |
+| 9 | [Chi phí tính toán gradient](#node-2c4zey1) |
+| 10 | [Triển khai Đạo hàm Tự động](#node-3mxd71o) |
+| 11 | [Backpropagation và Đạo hàm ngược](#node-yo2a3su) |
+| 12 | [Biến Adjoint (Backward Mode)](#node-2ip03iv) |
+| 13 | [Quy tắc chuỗi đảo ngược](#node-sg5w9ko) |
+| 14 | [Cộng dồn Gradient Backprop](#node-kn7p3hd) |
+| 15 | [Node Finalized và Backpropagation](#node-ttdwriw) |
+| 16 | [Chế độ đạo hàm tự động](#node-tptlh3w) |
+| 17 | [Minh họa chế độ ngược](#node-eru092w) |
+| 18 | [Độ phức tạp Reverse/Forward](#node-1kebxnc) |
+| 19 | [Kĩ thuật Checkpointing](#node-bbguhtd) |
+| 20 | [Jacobian hàm vector](#node-d2hzq64) |
+| 21 | [Vi phân tự động hàm tách rời](#node-z03hjvl) |
+| 22 | [Gradient Hàm Phân Tách Tô Màu](#node-ooabjdi) |
+| 23 | [Tối ưu hóa đạo hàm](#node-dh6ihgh) |
+| 24 | [Tính Jacobian Forward Mode](#node-2qrqups) |
+| 25 | [Reverse mode tính Jacobian](#node-uamnzcf) |
+| 26 | [AD nghịch đảo Jacobian thưa](#node-s7r8ypk) |
+| 27 | [Forward mode tính J(x)p](#node-yd7auop) |
+| 28 | [Tính Hessian: Forward Mode](#node-f7bn6sb) |
+| 29 | [Quy tắc cộng Dpxi Dpqxi](#node-gbqu4db) |
+| 30 | [Đạo hàm biến đổi đơn vị](#node-nkc0iap) |
+| 31 | [Tính Hessian Forward Mode](#node-yv1lzbb) |
+| 32 | [Chi phí Hessian Forward Mode](#node-b1lwl1i) |
+| 33 | [Tích Hessian-vector Chế độ Tiến](#node-5qh15d0) |
+| 34 | [Hessian Forward Mode Hàm Đơn Biến](#node-jjxagix) |
+| 35 | [Hessian Vector Chế độ ngược](#node-mzm0ovb) |
+| 36 | [Tính toán ma trận Hessian](#node-vr0h89b) |
+| 37 | [Giới hạn vi phân tự động](#node-7vpdp9k) |
+
+</details>
+
+---
+
 <a id="node-w3fcz5c"></a>
 
 > [!NOTE]
