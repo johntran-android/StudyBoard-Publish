@@ -3,6 +3,28 @@
 📊 **Progress:** `9` Notes | `11` Screenshots | `1` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**10 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Cơ sở xác suất của CDF](#node-wj2brgr) |
+| 2 | [Hàm phân bố tích lũy của X](#node-01j9h9z) |
+| 3 | [Hàm phân phối tích lũy](#node-ehjraqn) |
+| 4 | [Điều kiện của hàm phân phối](#node-nsbo9t3) |
+| 5 | [Số lần tung đến Head](#node-fwtocma) |
+| 6 | [Chứng minh tính chất hàm phân bố](#node-9y8jqsc) |
+| 7 | [Hàm phân phối Logistics](#node-b5jxnwe) |
+| 8 | [Định nghĩa biến liên tục, rời rạc](#node-zj12ku5) |
+| 9 | [Borel Field và Hàm phân phối](#node-ecxtok0) |
+| 10 | [Định nghĩa biến phân phối đồng nhất](#node-7lropka) |
+
+---
+
 <a id="node-ytp3lpb"></a>
 
 <br>
