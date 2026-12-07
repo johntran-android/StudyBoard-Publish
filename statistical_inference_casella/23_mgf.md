@@ -3,6 +3,33 @@
 📊 **Progress:** `15` Notes | `25` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**15 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Hàm sinh moment và các moment](#node-263lghw) |
+| 2 | [Định nghĩa và ý nghĩa Phương sai](#node-xx7gpce) |
+| 3 | [Phương sai phân phối mũ](#node-k8u18s5) |
+| 4 | [Phương sai: Tính chất và công thức](#node-6dfp8iz) |
+| 5 | [Phương sai phân phối nhị thức](#node-tq1pv0b) |
+| 6 | [MGF: Định nghĩa và Khai triển](#node-3dwa2d5) |
+| 7 | [Moment từ đạo hàm MGF](#node-efq3pxl) |
+| 8 | [MGF phân phối Gamma](#node-aaflva8) |
+| 9 | [Hàm sinh moment phân phối nhị thức](#node-qerfh1r) |
+| 10 | [Xác định phân phối qua MGF](#node-uyc99nm) |
+| 11 | [Tiêu chí đồng nhất phân phối](#node-5kynqew) |
+| 12 | [Hội tụ MGFs](#node-yzqyu5s) |
+| 13 | [Xấp xỉ Poisson](#node-f7hzylm) |
+| 14 | [Xấp xỉ Poisson-Binomial](#node-dzmxf1c) |
+| 15 | [MGF của aX+b](#node-4ypjp34) |
+
+---
+
 <a id="node-prwuhjm"></a>
 
 <br>
