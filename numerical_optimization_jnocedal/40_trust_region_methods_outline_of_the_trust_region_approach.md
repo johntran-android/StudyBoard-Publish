@@ -3,6 +3,29 @@
 📊 **Progress:** `12` Notes | `11` Screenshots | `8` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**11 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Line search vs Trust Region](#node-4pv6lgc) |
+| 2 | [Điều chỉnh phạm vi tin cậy](#node-d70bo7e) |
+| 3 | [Vấn đề hướng Line Search](#node-8bgm8ab) |
+| 4 | [Ảnh hưởng bán kính vùng tin cậy](#node-cgxjlmd) |
+| 5 | [#4.1, 4.2, 4.3](#node-9ozcgzk) |
+| 6 | [Outline of the trust-region method](#node-464kbau) |
+| 7 | [Algorithm 4.1 (Trust Region)](#node-c4gu30d) |
+| 8 | [Bài toán (4.5) sẽ là minimize mk(p) = fk + gkTp + (1/2)pᵀBkp subject to \|\|pk\|\| ≤ Δk](#node-4oyhvi4) |
+| 9 | [Theorem 4.1](#node-6p1mgzb) |
+| 10 | [Lập luận lại KKT conditions.](#node-do3f7ba) |
+| 11 | [Nói sơ về nội dung sắp tới](#node-4u120q2) |
+
+---
+
 <a id="node-i345wa4"></a>
 
 > [!NOTE]
