@@ -3,6 +3,21 @@
 📊 **Progress:** `3` Notes | `5` Screenshots | `4` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**3 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Lagrange Multipliers and Sensitiviᵀy](#node-egfqvl0) | [▶ Video 1](https://www.youtube.com/watch?v=wy_PaBOEbnY)<br><sub>Lagrange Multipliers and Sensitivity — Numerical Optimization_J.Nocedal</sub> |
+| 2 | [Constraint Perturbation and Lagrange Multipliers](#node-a0a3orp) | [▶ Video 2](https://youtu.be/6g2qIzX9yO0)<br><sub>Vì sao df/dε = -λ*\|\|∇ci\|\| khi thay đổi ràng buộc ci(x)?</sub> |
+| 3 | [Definition 12.8 Active Constraints](#node-yzk9dz0) |  |
+
+---
+
 <a id="node-tmcayiv"></a>
 
 > [!TIP]
@@ -22,6 +37,8 @@
 <a id="node-egfqvl0"></a>
 
 ## Lagrange Multipliers and Sensitiviᵀy
+
+> ▶ **Video 1/2** bắt đầu ở note này (note 1/3) · [Video 2 ↓](#node-a0a3orp) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/vy8y77bovp.png" width="80%"></kbd></p>
 
@@ -57,6 +74,8 @@
 <a id="node-a0a3orp"></a>
 
 ### Constraint Perturbation and Lagrange Multipliers
+
+> ▶ **Video 2/2** bắt đầu ở note này (note 2/3) · [↑ Video 1](#node-egfqvl0) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/3h1g5wlbji6.png" width="80%"></kbd></p>
 
