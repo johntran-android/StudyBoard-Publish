@@ -12,16 +12,21 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Xác suất outcome đồng khả năng](#node-qmb2rou) |
-| 2 | [Xác suất rút 4 Át](#node-9wsbvqw) |
-| 3 | [Xác suất các tay bài Poker](#node-bjn9iaf) |
-| 4 | [Ordered and Unordered Sample Space](#node-512w59h) |
-| 5 | [Example 1.2.19 Sampling with Replacement](#node-c8b8ios) |
-| 6 | [Hiểu sai "equally likely"](#node-pu2z1e2) |
-| 7 | [Example 1.2.20 Calculating Average](#node-pl75v3r) |
-| 8 | [Đếm mẫu tính xác suất](#node-q02rbqh) |
-| 9 | [Histogram of Sample Averages](#node-56gu8sw) |
-| 10 | [The Bootstrap Statistical Technique](#node-h4ac7kx) |
+| | **Equally likely outcomes** · Biến cố đồng khả năng |
+| 1 | [Equally likely outcomes — definition and probability formula](#node-qmb2rou)<br><sub>Biến cố đồng khả năng — định nghĩa và công thức tính xác suất</sub> |
+| | **Example 1.2.18 — Poker probabilities** · Ví dụ 1.2.18 — Xác suất trong bài poker |
+| 2 | [Example 1.2.18 — four aces hand](#node-9wsbvqw)<br><sub>Ví dụ 1.2.18 — xác suất rút được 4 con át</sub> |
+| 3 | [Example 1.2.18 — four of a kind and one pair](#node-bjn9iaf)<br><sub>Ví dụ 1.2.18 — tứ quý và một đôi</sub> |
+| | **Ordered and unordered sample spaces** · Không gian mẫu có thứ tự và không thứ tự |
+| 4 | [Sample space types — equivalence under sampling without replacement](#node-512w59h)<br><sub>Loại không gian mẫu — sự tương đương khi lấy mẫu không hoàn lại</sub> |
+| | **Example 1.2.19 — Sampling with replacement** · Ví dụ 1.2.19 — Lấy mẫu có hoàn lại |
+| 5 | [Example 1.2.19 — breakdown of the r! equivalence rule](#node-c8b8ios)<br><sub>Ví dụ 1.2.19 — sự vi phạm của quy tắc r! hoán vị</sub> |
+| 6 | [Example 1.2.19 — fallacy of equally likely unordered outcomes](#node-pu2z1e2)<br><sub>Ví dụ 1.2.19 — sai lầm xem kết quả không thứ tự là đồng khả năng</sub> |
+| | **Example 1.2.20 — Distribution of sample average** · Ví dụ 1.2.20 — Phân phối của trung bình mẫu |
+| 7 | [Example 1.2.20 — problem setup and possible sample averages](#node-pl75v3r)<br><sub>Ví dụ 1.2.20 — đặt bài toán và các giá trị trung bình khả dĩ</sub> |
+| 8 | [Example 1.2.20 — probability calculation via ordered outcomes](#node-q02rbqh)<br><sub>Ví dụ 1.2.20 — tính xác suất thông qua kết quả có thứ tự</sub> |
+| 9 | [Example 1.2.20 — general multinomial formula and histogram](#node-56gu8sw)<br><sub>Ví dụ 1.2.20 — công thức đa thức tổng quát và biểu đồ histogram</sub> |
+| 10 | [Example 1.2.20 — connection to the bootstrap technique](#node-h4ac7kx)<br><sub>Ví dụ 1.2.20 — mối liên hệ với phương pháp bootstrap</sub> |
 
 ---
 
@@ -31,7 +36,8 @@
 
 <a id="node-qmb2rou"></a>
 
-## Xác suất outcome đồng khả năng
+## Equally likely outcomes — definition and probability formula
+<sub>Biến cố đồng khả năng — định nghĩa và công thức tính xác suất</sub>
 
 <p align="center"><kbd><img src="assets/y848s9cqtv9.png" width="80%"></kbd></p>
 
@@ -100,7 +106,8 @@
 
 <a id="node-9wsbvqw"></a>
 
-### Xác suất rút 4 Át
+### Example 1.2.18 — four aces hand
+<sub>Ví dụ 1.2.18 — xác suất rút được 4 con át</sub>
 
 <p align="center"><kbd><img src="assets/wkag93jhpb.png" width="80%"></kbd></p>
 
@@ -199,13 +206,14 @@
 >
 > = **48/(52 choose 5)**
 
-**🔗 See also:** [Ordered and Unordered Sample Space](#node-512w59h)
+**🔗 See also:** [Sample space types — equivalence under sampling without replacement](#node-512w59h)
 
 <br>
 
 <a id="node-bjn9iaf"></a>
 
-#### Xác suất các tay bài Poker
+#### Example 1.2.18 — four of a kind and one pair
+<sub>Ví dụ 1.2.18 — tứ quý và một đôi</sub>
 
 <p align="center"><kbd><img src="assets/blejsn4sfgb.png" width="80%"></kbd></p>
 
@@ -258,7 +266,8 @@
 
 <a id="node-512w59h"></a>
 
-##### Ordered and Unordered Sample Space
+##### Sample space types — equivalence under sampling without replacement
+<sub>Loại không gian mẫu — sự tương đương khi lấy mẫu không hoàn lại</sub>
 
 <p align="center"><kbd><img src="assets/d1iazqh9akb.png" width="80%"></kbd></p>
 
@@ -317,13 +326,14 @@
 >
 > Tuy nhiên, cái trên chỉ đúng nếu như ta sampling without replacement, và xét xác suất của event mà ta ko care thứ tự. Chứ nếu sampling with replacement, hay event có care thứ tự thì dĩ nhiên không thể tính bằng cả hai cách.
 
-**🔗 See also:** [Xác suất rút 4 Át](#node-9wsbvqw)
+**🔗 See also:** [Example 1.2.18 — four aces hand](#node-9wsbvqw)
 
 <br>
 
 <a id="node-c8b8ios"></a>
 
-###### Example 1.2.19 Sampling with Replacement
+###### Example 1.2.19 — breakdown of the r! equivalence rule
+<sub>Ví dụ 1.2.19 — sự vi phạm của quy tắc r! hoán vị</sub>
 
 <p align="center"><kbd><img src="assets/ttf2j0qqjv.png" width="80%"></kbd></p>
 
@@ -419,7 +429,8 @@
 
 <a id="node-pu2z1e2"></a>
 
-###### Hiểu sai "equally likely"
+###### Example 1.2.19 — fallacy of equally likely unordered outcomes
+<sub>Ví dụ 1.2.19 — sai lầm xem kết quả không thứ tự là đồng khả năng</sub>
 
 <p align="center"><kbd><img src="assets/jzcifoelpz.png" width="80%"></kbd></p>
 
@@ -469,7 +480,8 @@
 
 <a id="node-pl75v3r"></a>
 
-###### Example 1.2.20 Calculating Average
+###### Example 1.2.20 — problem setup and possible sample averages
+<sub>Ví dụ 1.2.20 — đặt bài toán và các giá trị trung bình khả dĩ</sub>
 
 <p align="center"><kbd><img src="assets/1gulxoqfhivi.png" width="80%"></kbd></p>
 
@@ -561,13 +573,14 @@
 >
 > Bài phân tích thể hiện sự hiểu biết sâu sắc về bản chất bài toán, từ việc xác định loại lấy mẫu (có hoàn lại, không thứ tự) đến việc áp dụng công thức tổ hợp. Phần chứng minh công thức (n+r-1 chọn r) rất chi tiết và đúng đắn về mặt ý tưởng, tuy nhiên, có một lỗi nhỏ ở bước cuối cùng khi bạn viết (n+r-1)! / [(n-1)! r!] là (n-1 chọn r) thay vì (n+r-1 chọn r).
 
-**🔗 See also:** [Bootstrap Standard Errors](./101_point_estimation.md#node-gumecun) · [Histogram of Sample Averages](#node-56gu8sw)
+**🔗 See also:** [Bootstrap — core idea of resampling with replacement](./101_point_estimation.md#node-gumecun) · [Example 1.2.20 — general multinomial formula and histogram](#node-56gu8sw)
 
 <br>
 
 <a id="node-q02rbqh"></a>
 
-###### Đếm mẫu tính xác suất
+###### Example 1.2.20 — probability calculation via ordered outcomes
+<sub>Ví dụ 1.2.20 — tính xác suất thông qua kết quả có thứ tự</sub>
 
 <p align="center"><kbd><img src="assets/flt24tbdbf4.png" width="80%"></kbd></p>
 
@@ -613,13 +626,14 @@
 >
 > Ghi chú giải thích rất rõ ràng và chính xác sự khác biệt quan trọng giữa việc đếm số lượng các mẫu phân biệt và việc tính xác suất bằng cách sử dụng không gian mẫu có thứ tự, với các ví dụ minh họa và tính toán chi tiết hoàn toàn trùng khớp với tài liệu. Để cải thiện nhỏ, bạn có thể cân nhắc làm rõ hơn mối liên hệ giữa các công thức tổ hợp ở phần cuối với công thức tổng quát đã đề cập ban đầu.
 
-**🔗 See also:** [Bootstrapping a variance](./101_point_estimation.md#node-f5aaasl)
+**🔗 See also:** [Example 10.1.20 — counting resample outcomes for {2, 4, 9, 12}](./101_point_estimation.md#node-f5aaasl)
 
 <br>
 
 <a id="node-56gu8sw"></a>
 
-###### Histogram of Sample Averages
+###### Example 1.2.20 — general multinomial formula and histogram
+<sub>Ví dụ 1.2.20 — công thức đa thức tổng quát và biểu đồ histogram</sub>
 
 <p align="center"><kbd><img src="assets/vqd94nwmwcc.png" width="80%"></kbd></p>
 
@@ -641,13 +655,14 @@
 >
 > Bài phân tích của bạn rất chính xác và sâu sắc. Bạn đã hiểu rõ cách tính số lượng mẫu có thứ tự và công thức tổng quát của nó liên quan đến phân phối đa thức. Đặc biệt, việc bạn phát hiện ra sự không nhất quán giữa biểu đồ histogram và mô tả nguồn dữ liệu {2,4,4,9} là một điểm mạnh nổi bật, thể hiện khả năng phân tích và tư duy phản biện xuất sắc. Để tăng thêm độ chính xác, bạn có thể cân nhắc gọi biểu đồ này là 'biểu đồ phân phối xác suất' thay vì chỉ 'pmf' nếu các giá trị trung bình có thể không hoàn toàn rời rạc.
 
-**🔗 See also:** [Example 1.2.20 Calculating Average](#node-pl75v3r)
+**🔗 See also:** [Example 1.2.20 — problem setup and possible sample averages](#node-pl75v3r)
 
 <br>
 
 <a id="node-h4ac7kx"></a>
 
-###### The Bootstrap Statistical Technique
+###### Example 1.2.20 — connection to the bootstrap technique
+<sub>Ví dụ 1.2.20 — mối liên hệ với phương pháp bootstrap</sub>
 
 <p align="center"><kbd><img src="assets/tskaisufr0o.png" width="80%"></kbd></p>
 
