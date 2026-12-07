@@ -3,6 +3,18 @@
 📊 **Progress:** `3` Notes | `3` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**2 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Maximum Likelihood Regression Solution](#node-n01dmjr)
+2. [Maximum Likelihood for Gaussian Mean](#node-ecayn6k)
+
+---
+
 <a id="node-5d9hd8j"></a>
 
 <p align="center"><kbd><img src="assets/e50rzm6m55l.png" width="80%"></kbd></p>
