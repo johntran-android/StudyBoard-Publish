@@ -3,6 +3,22 @@
 📊 **Progress:** `5` Notes | `8` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**4 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [4.5 Trust-Region Method: Other Enhancements - Scaling](#node-13h9yi0) |
+| 2 | [Scaling (cont)](#node-nzffto7) |
+| 3 | [Algorithm 4.4 (Generalized Cauchy Point Calculation)](#node-elmxe1e) |
+| 4 | [Trust Region In Other Norms (quay Lại Sau)](#node-zxn8eqb) |
+
+---
+
 <a id="node-dpbrs26"></a>
 
 > [!NOTE]
