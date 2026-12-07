@@ -12,25 +12,31 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Tính chất của ma trận](#node-627u9c0) |
-| 2 | [Tính chất Ma trận](#node-pwfrlu1) |
-| 3 | [Đồng nhất thức tối ưu tính toán](#node-yb6aowo) |
-| 4 | [Độc lập tuyến tính](#node-nfwf4s5) |
-| 5 | [Vết và định thức ma trận](#node-lb95zgn) |
-| 6 | [Các công thức định thức](#node-gy7eo5n) |
-| 7 | [Đạo hàm Vector và Ma trận](#node-wjfa1zt) |
-| 8 | [Đạo hàm vector và ma trận](#node-jvke7s6) |
-| 9 | [Đạo hàm ma trận nghịch đảo](#node-448zh7o) |
-| 10 | [Đạo hàm log det A](#node-hinethk) |
-| 11 | [Đạo hàm Trace Ma trận](#node-0oculhd) |
-| 12 | [Đạo hàm hàm vết ma trận](#node-f8fc5lg) |
-| 13 | [Trị riêng và vector riêng](#node-kmq2pa7) |
-| 14 | [Tính chất ma trận đối xứng](#node-v3m7nu4) |
-| 15 | [Eigenvector vuông góc ma trận đối xứng](#node-yjtwsh3) |
-| 16 | [Điều kiện ma trận trực giao](#node-net3ui9) |
-| 17 | [Phân rã giá trị riêng và ma trận trực giao](#node-vq30f8p) |
-| 18 | [Chéo hóa và nghịch đảo ma trận](#node-pr02nbl) |
-| 19 | [Định nghĩa ma trận xác định](#node-32sy6bh) |
+| | **Matrix operations and identities** · Các phép toán và đồng nhất thức ma trận |
+| 1 | [Matrix identities — introduction and basic conventions](#node-627u9c0)<br><sub>Đồng nhất thức ma trận — mở đầu và quy ước cơ bản</sub> |
+| 2 | [Matrix identities — transpose and inverse of products](#node-pwfrlu1)<br><sub>Đồng nhất thức ma trận — chuyển vị và nghịch đảo của tích</sub> |
+| 3 | [Matrix identities — inversion identity for efficient computation](#node-yb6aowo)<br><sub>Đồng nhất thức ma trận — đồng nhất thức nghịch đảo tối ưu tính toán</sub> |
+| 4 | [Matrix identities — woodbury identity and linear independence](#node-nfwf4s5)<br><sub>Đồng nhất thức ma trận — đồng nhất thức Woodbury và độc lập tuyến tính</sub> |
+| | **Traces and determinants** · Vết và định thức |
+| 5 | [Trace & determinant — trace definition and cyclic property](#node-lb95zgn)<br><sub>Vết & định thức — định nghĩa vết và tính chất xoay vòng</sub> |
+| 6 | [Trace & determinant — determinant identities and eigenvalue relation](#node-gy7eo5n)<br><sub>Vết & định thức — các tính chất định thức và liên hệ trị riêng</sub> |
+| | **Matrix derivatives** · Đạo hàm ma trận |
+| 7 | [Matrix derivatives — definitions of gradient and Jacobian](#node-wjfa1zt)<br><sub>Đạo hàm ma trận — định nghĩa gradient và ma trận Jacobian</sub> |
+| 8 | [Matrix derivatives — derivative of linear forms and product rule](#node-jvke7s6)<br><sub>Đạo hàm ma trận — đạo hàm dạng tuyến tính và quy tắc nhân</sub> |
+| 9 | [Matrix derivatives — derivative of matrix inverse](#node-448zh7o)<br><sub>Đạo hàm ma trận — đạo hàm của ma trận nghịch đảo</sub> |
+| 10 | [Matrix derivatives — derivative of the log determinant](#node-hinethk)<br><sub>Đạo hàm ma trận — đạo hàm của log định thức</sub> |
+| 11 | [Matrix derivatives — derivative of trace of matrix product](#node-0oculhd)<br><sub>Đạo hàm ma trận — đạo hàm của vết tích ma trận</sub> |
+| 12 | [Matrix derivatives — derivative of quadratic trace expressions](#node-f8fc5lg)<br><sub>Đạo hàm ma trận — đạo hàm của vết biểu thức dạng toàn phương</sub> |
+| | **Eigenvectors and symmetric matrices** · Vector riêng và ma trận đối xứng |
+| 13 | [Eigenvectors — characteristic equation and eigenvalues](#node-kmq2pa7)<br><sub>Vector riêng — phương trình đặc trưng và trị riêng</sub> |
+| 14 | [Eigenvectors — real eigenvalues of symmetric matrices](#node-v3m7nu4)<br><sub>Vector riêng — trị riêng thực của ma trận đối xứng</sub> |
+| 15 | [Eigenvectors — orthogonality of eigenvectors for symmetric matrices](#node-yjtwsh3)<br><sub>Vector riêng — tính trực giao của vector riêng ma trận đối xứng</sub> |
+| | **Spectral decomposition and orthogonal matrices** · Phân rã phổ và ma trận trực giao |
+| 16 | [Spectral decomposition — definition and properties of orthogonal matrices](#node-net3ui9)<br><sub>Phân rã phổ — định nghĩa và điều kiện ma trận trực giao</sub> |
+| 17 | [Spectral decomposition — eigenvector factorization and geometric meaning](#node-vq30f8p)<br><sub>Phân rã phổ — phân tích vector riêng và ý nghĩa hình học</sub> |
+| 18 | [Spectral decomposition — matrix diagonalization and spectral expansion](#node-pr02nbl)<br><sub>Phân rã phổ — chéo hóa ma trận và khai triển phổ</sub> |
+| | **Positive definite matrices** · Ma trận xác định dương |
+| 19 | [Positive definite — definitions and eigenvalue characterization](#node-32sy6bh)<br><sub>Xác định dương — định nghĩa và đặc trưng qua trị riêng</sub> |
 
 ---
 
@@ -40,7 +46,8 @@
 
 <a id="node-627u9c0"></a>
 
-## Tính chất của ma trận
+## Matrix identities — introduction and basic conventions
+<sub>Đồng nhất thức ma trận — mở đầu và quy ước cơ bản</sub>
 
 <p align="center"><kbd><img src="assets/tazxmzc91t.png" width="80%"></kbd></p>
 
@@ -53,7 +60,8 @@
 
 <a id="node-pwfrlu1"></a>
 
-### Tính chất Ma trận
+### Matrix identities — transpose and inverse of products
+<sub>Đồng nhất thức ma trận — chuyển vị và nghịch đảo của tích</sub>
 
 <p align="center"><kbd><img src="assets/93n6rvsh2ht.png" width="80%"></kbd></p>
 
@@ -80,7 +88,8 @@
 
 <a id="node-yb6aowo"></a>
 
-#### Đồng nhất thức tối ưu tính toán
+#### Matrix identities — inversion identity for efficient computation
+<sub>Đồng nhất thức ma trận — đồng nhất thức nghịch đảo tối ưu tính toán</sub>
 
 <p align="center"><kbd><img src="assets/ht7ohqbbl7l.png" width="80%"></kbd></p>
 
@@ -124,7 +133,8 @@
 
 <a id="node-nfwf4s5"></a>
 
-##### Độc lập tuyến tính
+##### Matrix identities — woodbury identity and linear independence
+<sub>Đồng nhất thức ma trận — đồng nhất thức Woodbury và độc lập tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/aec6vewmttk.png" width="80%"></kbd></p>
 
@@ -166,7 +176,8 @@
 
 <a id="node-lb95zgn"></a>
 
-###### Vết và định thức ma trận
+###### Trace & determinant — trace definition and cyclic property
+<sub>Vết & định thức — định nghĩa vết và tính chất xoay vòng</sub>
 
 <p align="center"><kbd><img src="assets/b4o0e4ndhj8.png" width="80%"></kbd></p>
 
@@ -190,7 +201,8 @@
 
 <a id="node-gy7eo5n"></a>
 
-###### Các công thức định thức
+###### Trace & determinant — determinant identities and eigenvalue relation
+<sub>Vết & định thức — các tính chất định thức và liên hệ trị riêng</sub>
 
 <p align="center"><kbd><img src="assets/09x6zib36avm.png" width="80%"></kbd></p>
 
@@ -232,7 +244,8 @@
 
 <a id="node-wjfa1zt"></a>
 
-###### Đạo hàm Vector và Ma trận
+###### Matrix derivatives — definitions of gradient and Jacobian
+<sub>Đạo hàm ma trận — định nghĩa gradient và ma trận Jacobian</sub>
 
 <p align="center"><kbd><img src="assets/2dqlxdxws2c.png" width="80%"></kbd></p>
 
@@ -280,7 +293,8 @@
 
 <a id="node-jvke7s6"></a>
 
-###### Đạo hàm vector và ma trận
+###### Matrix derivatives — derivative of linear forms and product rule
+<sub>Đạo hàm ma trận — đạo hàm dạng tuyến tính và quy tắc nhân</sub>
 
 <p align="center"><kbd><img src="assets/zzwzyarm57e.png" width="80%"></kbd></p>
 
@@ -334,7 +348,8 @@
 
 <a id="node-448zh7o"></a>
 
-###### Đạo hàm ma trận nghịch đảo
+###### Matrix derivatives — derivative of matrix inverse
+<sub>Đạo hàm ma trận — đạo hàm của ma trận nghịch đảo</sub>
 
 <p align="center"><kbd><img src="assets/8svxszuh5le.png" width="80%"></kbd></p>
 
@@ -410,7 +425,8 @@
 
 <a id="node-hinethk"></a>
 
-###### Đạo hàm log det A
+###### Matrix derivatives — derivative of the log determinant
+<sub>Đạo hàm ma trận — đạo hàm của log định thức</sub>
 
 <p align="center"><kbd><img src="assets/jze4rhy95e9.png" width="80%"></kbd></p>
 
@@ -676,7 +692,8 @@
 
 <a id="node-0oculhd"></a>
 
-###### Đạo hàm Trace Ma trận
+###### Matrix derivatives — derivative of trace of matrix product
+<sub>Đạo hàm ma trận — đạo hàm của vết tích ma trận</sub>
 
 <p align="center"><kbd><img src="assets/ehjq2oj8m6.png" width="80%"></kbd></p>
 
@@ -763,13 +780,14 @@
 > **💡 Deeper notes**
 > - Quy ước đạo hàm ma trận ở đây theo chuẩn giải tích ma trận (matrix calculus) thông dụng trong Machine Learning (numerator layout / chuẩn gradient tương thích với vi phân df = Tr((∂f/∂A)ᵀ dA)).
 
-**🔗 See also:** [Least Squares Discriminant Function](./413_least_squares_for_classification.md#node-uez5xzu) · [Maximum Likelihood Noise Precision](./52_training.md#node-8uvuv10)
+**🔗 See also:** [Closed-form solution — minimisation via matrix differentiation](./413_least_squares_for_classification.md#node-uez5xzu) · [Regression error — maximum likelihood estimate of noise precision](./52_training.md#node-8uvuv10)
 
 <br>
 
 <a id="node-f8fc5lg"></a>
 
-###### Đạo hàm hàm vết ma trận
+###### Matrix derivatives — derivative of quadratic trace expressions
+<sub>Đạo hàm ma trận — đạo hàm của vết biểu thức dạng toàn phương</sub>
 
 <p align="center"><kbd><img src="assets/l64igtprkfo.png" width="80%"></kbd></p>
 
@@ -882,13 +900,14 @@
 > - Ký hiệu tích vô hướng Frobenius thường được viết là ⟨A, B⟩ hoặc A : B thay vì dấu chấm thông thường để tránh nhầm lẫn với phép nhân ma trận.
 > - Thay vì khai triển d[tr(X)] = tr(X + dX) - tr(X), bạn có thể dùng trực tiếp quy tắc tuyến tính của vi phân d[tr(X)] = tr(dX) và quy tắc tích d(UV) = (dU)V + U(dV) để chứng minh ngắn gọn hơn.
 
-**🔗 See also:** [Least Squares Discriminant Function](./413_least_squares_for_classification.md#node-uez5xzu) · [Maximum Likelihood Noise Precision](./52_training.md#node-8uvuv10)
+**🔗 See also:** [Closed-form solution — minimisation via matrix differentiation](./413_least_squares_for_classification.md#node-uez5xzu) · [Regression error — maximum likelihood estimate of noise precision](./52_training.md#node-8uvuv10)
 
 <br>
 
 <a id="node-kmq2pa7"></a>
 
-###### Trị riêng và vector riêng
+###### Eigenvectors — characteristic equation and eigenvalues
+<sub>Vector riêng — phương trình đặc trưng và trị riêng</sub>
 
 <p align="center"><kbd><img src="assets/dqe9nq3oyl6.png" width="80%"></kbd></p>
 
@@ -944,7 +963,8 @@
 
 <a id="node-v3m7nu4"></a>
 
-###### Tính chất ma trận đối xứng
+###### Eigenvectors — real eigenvalues of symmetric matrices
+<sub>Vector riêng — trị riêng thực của ma trận đối xứng</sub>
 
 <p align="center"><kbd><img src="assets/nuonn28kuvk.png" width="80%"></kbd></p>
 
@@ -1055,7 +1075,8 @@
 
 <a id="node-yjtwsh3"></a>
 
-###### Eigenvector vuông góc ma trận đối xứng
+###### Eigenvectors — orthogonality of eigenvectors for symmetric matrices
+<sub>Vector riêng — tính trực giao của vector riêng ma trận đối xứng</sub>
 
 <p align="center"><kbd><img src="assets/7ie0q9xnne6.png" width="80%"></kbd></p>
 
@@ -1151,7 +1172,8 @@
 
 <a id="node-net3ui9"></a>
 
-###### Điều kiện ma trận trực giao
+###### Spectral decomposition — definition and properties of orthogonal matrices
+<sub>Phân rã phổ — định nghĩa và điều kiện ma trận trực giao</sub>
 
 <p align="center"><kbd><img src="assets/jy4w56uqwk.png" width="80%"></kbd></p>
 
@@ -1183,7 +1205,8 @@
 
 <a id="node-vq30f8p"></a>
 
-###### Phân rã giá trị riêng và ma trận trực giao
+###### Spectral decomposition — eigenvector factorization and geometric meaning
+<sub>Phân rã phổ — phân tích vector riêng và ý nghĩa hình học</sub>
 
 <p align="center"><kbd><img src="assets/2x23obxx46a.png" width="80%"></kbd></p>
 
@@ -1263,7 +1286,8 @@
 
 <a id="node-pr02nbl"></a>
 
-###### Chéo hóa và nghịch đảo ma trận
+###### Spectral decomposition — matrix diagonalization and spectral expansion
+<sub>Phân rã phổ — chéo hóa ma trận và khai triển phổ</sub>
 
 <p align="center"><kbd><img src="assets/ukolm5wkhth.png" width="80%"></kbd></p>
 
@@ -1319,7 +1343,8 @@
 
 <a id="node-32sy6bh"></a>
 
-###### Định nghĩa ma trận xác định
+###### Positive definite — definitions and eigenvalue characterization
+<sub>Xác định dương — định nghĩa và đặc trưng qua trị riêng</sub>
 
 <p align="center"><kbd><img src="assets/ypytjkbufr.png" width="80%"></kbd></p>
 
