@@ -3,6 +3,59 @@
 📊 **Progress:** `37` Notes | `67` Screenshots | `36` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**37 note · 8 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 37 note (bấm để mở)</summary>
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Simple Linear Regression](#node-0xbdf1h) |  |
+| 2 | [Population Regression Function and Variables](#node-jc8c4m4) |  |
+| 3 | [Linear Regression and Conditional Expectation](#node-5swaigg) | [▶ Video 1](https://www.youtube.com/watch?v=26Q9kLHdbkc) |
+| 4 | [Example 11.3.1 Predicting Grape Crops](#node-o9p0cdo) |  |
+| 5 | [Section 11.3 Simple Linear Regression](#node-73smgnz) | [▶ Video 2](https://www.youtube.com/watch?v=V-6BNavEGgU) |
+| 6 | [Two Steps of Regression Analysis](#node-7ilb1oo) |  |
+| 7 | [Figure 11.3.1 Vertical Distances for RSS](#node-g2r7hr9) |  |
+| 8 | [Horizontal Distance Least Squares Line](#node-2hdz214) |  |
+| 9 | [Least Squares Solutions vs Estimates](#node-p6369qb) |  |
+| 10 | [Best Linear Unbiased Estimators](#node-l6jbbvb) |  |
+| 11 | [Linear Unbiased Estimator for Slope](#node-9e061wl) |  |
+| 12 | [Best Linear Unbiased Estimator (BLUE)](#node-xyldl8i) | [▶ Video 3](https://www.youtube.com/watch?v=0QxT5Qi1RfE) |
+| 13 | [BLUE of Linear Estimators](#node-s1vw0l4) |  |
+| 14 | [Lemma 11.2.7 Contrast Maximization](#node-fgu25fe) | [▶ Video 4](https://www.youtube.com/watch?v=BnLldZjJnlc) · [▶ Video 5](https://www.youtube.com/watch?v=gpURGn0c_74)<br><sub>Chứng minh bất đẳng thức Cauchy-Schwarz không cần học thuộc lòng.</sub> |
+| 15 | [Application of Lemma 11.2.7](#node-q19qd3o) |  |
+| 16 | [Geometric Description of BLUE](#node-be2name) |  |
+| 17 | [Optimal Design for Slope Estimator](#node-akqu751) |  |
+| 18 | [Gauss-Markov Theorem and BLUE](#node-8ao1cbi) |  |
+| 19 | [Models and Distribution Assumptions](#node-a17n579) |  |
+| 20 | [Conditional Normal Model](#node-lur3wot) |  |
+| 21 | [Joint PDF for Linear Regression](#node-q4wudzl) |  |
+| 22 | [Bivariate Normal Model](#node-efv27w1) |  |
+| 23 | [Bivariate Normal Regression Model](#node-3wizpa4) |  |
+| 24 | [Estimation with Normal Errors](#node-c6564df) | [▶ Video 6](https://www.youtube.com/watch?v=dQ-blTqxLaM)<br><sub>Cách tìm ước lượng MLE cho α và β từ log-likelihood?</sub> |
+| 25 | [Lemma 11.3.2 Covariance of Linear Combinations](#node-26ktgyo) |  |
+| 26 | [Residuals and Bias in Variance](#node-zj557yy) |  |
+| 27 | [Theorem 11.3.3 Sampling Distributions of Estimators](#node-gytarq0) |  |
+| 28 | [Independence of Regression Estimators and S2](#node-0c21ixk) |  |
+| 29 | [Inference on Linear Regression Parameters](#node-tgodcuh) |  |
+| 30 | [Section 11.3 Simple Linear Regression](#node-0czbau8) |  |
+| 31 | [Regression and Residual Sum of Squares](#node-71s1z11) |  |
+| 32 | [Inference for Slope Parameter Beta](#node-ph4z8v7) | [▶ Video 7](https://www.youtube.com/watch?v=K8f2yncHnxg)<br><sub>Vì sao miền chấp nhận tạo ra khoảng tin cậy cho beta?</sub> |
+| 33 | [Estimation and Prediction at Specified x](#node-y5p4urs) | [▶ Video 8](https://youtu.be/Gyi8uj3s0e4)<br><sub>Làm sao xây dựng khoảng tin cậy cho alpha + beta x0?</sub> |
+| 34 | [Definition 11.3.5 Prediction Interval](#node-bdew5im) |  |
+| 35 | [Prediction Interval for New Observation](#node-en1koyf) |  |
+| 36 | [Simultaneous Estimation and Confidence Bands](#node-r89an6j) |  |
+| 37 | [Theorem 11.3.6 Simultaneous Inference](#node-66m6it1) |  |
+
+</details>
+
+---
+
 <a id="node-m4lr6nj"></a>
 
 <br>
@@ -115,6 +168,8 @@
 
 #### Linear Regression and Conditional Expectation
 
+> ▶ **Video 1/8** bắt đầu ở note này (note 3/37) · [Video 2 ↓](#node-73smgnz) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/b42zcctzlw4.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/580ach0syvx.png" width="80%"></kbd></p>
@@ -200,6 +255,8 @@
 <a id="node-73smgnz"></a>
 
 ###### Section 11.3 Simple Linear Regression
+
+> ▶ **Video 2/8** bắt đầu ở note này (note 5/37) · [↑ Video 1](#node-5swaigg) · [Video 3 ↓](#node-xyldl8i) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/8b6llhokbai.png" width="80%"></kbd></p>
 
@@ -719,6 +776,8 @@
 
 ###### Best Linear Unbiased Estimator (BLUE)
 
+> ▶ **Video 3/8** bắt đầu ở note này (note 12/37) · [↑ Video 2](#node-73smgnz) · [Video 4 ↓](#node-fgu25fe) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/chu05f305s4.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -963,6 +1022,8 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 <a id="node-fgu25fe"></a>
 
 ###### Lemma 11.2.7 Contrast Maximization
+
+> ▶ **Video 4–5/8** bắt đầu ở note này (note 14/37) · [↑ Video 3](#node-xyldl8i) · [Video 6 ↓](#node-c6564df) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/h550a9c9c8m.png" width="80%"></kbd></p>
 
@@ -1812,6 +1873,8 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 <a id="node-c6564df"></a>
 
 ###### Estimation with Normal Errors
+
+> ▶ **Video 6/8** bắt đầu ở note này (note 24/37) · [↑ Video 4](#node-fgu25fe) · [Video 7 ↓](#node-ph4z8v7) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/dw7q6b2eosu.png" width="80%"></kbd></p>
 
@@ -3129,6 +3192,8 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 
 ###### Inference for Slope Parameter Beta
 
+> ▶ **Video 7/8** bắt đầu ở note này (note 32/37) · [↑ Video 6](#node-c6564df) · [Video 8 ↓](#node-y5p4urs) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/iyao39u4uzq.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -3427,6 +3492,8 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 <a id="node-y5p4urs"></a>
 
 ###### Estimation and Prediction at Specified x
+
+> ▶ **Video 8/8** bắt đầu ở note này (note 33/37) · [↑ Video 7](#node-ph4z8v7) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/amgmjco2dkd.png" width="80%"></kbd></p>
 
