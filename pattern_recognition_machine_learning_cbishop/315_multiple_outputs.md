@@ -8,10 +8,12 @@
 
 ### 🗺️ Bản đồ mục này
 
-**2 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**2 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Maximum Likelihood Regression Solution](#node-n01dmjr)
-2. [Maximum Likelihood for Gaussian Mean](#node-ecayn6k)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Maximum Likelihood Regression Solution](#node-n01dmjr) |
+| 2 | [Maximum Likelihood for Gaussian Mean](#node-ecayn6k) |
 
 ---
 
