@@ -3,6 +3,38 @@
 📊 **Progress:** `20` Notes | `32` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**20 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Các phân phối thống kê](#node-sewmhuc) |
+| 2 | [Đặc trưng phân phối đều rời rạc](#node-25ar9ag) |
+| 3 | [Phân biệt Hypergeometric và Binomial](#node-e41wet0) |
+| 4 | [Kỳ vọng phân phối siêu hình học](#node-pttd7ak) |
+| 5 | [Ứng dụng phân phối Hypergeometric](#node-z6auo5b) |
+| 6 | [Biến ngẫu nhiên Bernoulli](#node-njx4cxj) |
+| 7 | [Hai câu chuyện phân phối nhị thức](#node-5opn50d) |
+| 8 | [Định lý và Phân phối Nhị thức](#node-pga23jp) |
+| 9 | [Xác suất ít nhất một mặt 6](#node-ljwkqux) |
+| 10 | [Bài toán Newton-Pepys](#node-fvmyn3c) |
+| 11 | [Liên hệ Poisson-Exponential và ứng dụng](#node-5yfw058) |
+| 12 | [Phân phối Poisson và Kỳ vọng](#node-n5pp9ik) |
+| 13 | [Phân phối Poisson cho cuộc gọi](#node-27srddu) |
+| 14 | [Công thức đệ quy Poisson và Binomial](#node-uvpqigy) |
+| 15 | [Ước lượng Poisson lỗi đánh máy](#node-wxzapdy) |
+| 16 | [Lập luận PMF Nhị thức Âm](#node-sdeb90k) |
+| 17 | [Tính toán Kỳ vọng và Phương sai](#node-zgdxsvo) |
+| 18 | [Xác suất thu thập ruồi thoái hóa](#node-6hbfudo) |
+| 19 | [Phân phối Geometric và thuộc tính](#node-lhccuzi) |
+| 20 | [Phân phối hình học bóng đèn](#node-37wuarb) |
+
+---
+
 <a id="node-26ucm3g"></a>
 
 <br>
