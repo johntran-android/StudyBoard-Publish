@@ -12,14 +12,19 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Nhận dạng mẫu](#node-sdxd7ip) |
-| 2 | [Nhận diện chữ số viết tay](#node-f4i56d9) |
-| 3 | [Nhận dạng mẫu bằng Học máy](#node-0yl19ta) |
-| 4 | [Tiền xử lý dữ liệu](#node-4ehd54r) |
-| 5 | [Trích chọn đặc trưng để tối ưu](#node-5a1qqm1) |
-| 6 | [Các loại bài toán Machine Learning](#node-qebm7e9) |
-| 7 | [Tổng quan Học tăng cường](#node-9bf8uva) |
-| 8 | [Lý thuyết Xác suất, Thông tin, Quyết định](#node-u7mtd5q) |
+| | **Concept of pattern recognition** · Khái niệm nhận dạng mẫu |
+| 1 | [Pattern recognition — definition and historical motivation](#node-sdxd7ip)<br><sub>Nhận dạng mẫu — định nghĩa và động lực lịch sử</sub> |
+| | **Handwritten digit recognition example** · Ví dụ nhận diện chữ số viết tay |
+| 2 | [Digit recognition example — limitations of rule-based approaches](#node-f4i56d9)<br><sub>Ví dụ nhận diện chữ số — hạn chế của phương pháp theo luật</sub> |
+| 3 | [Digit recognition example — machine learning formulation](#node-0yl19ta)<br><sub>Ví dụ nhận diện chữ số — mô hình hóa bằng học máy</sub> |
+| | **Preprocessing and feature extraction** · Tiền xử lý và trích chọn đặc trưng |
+| 4 | [Preprocessing — transformation to reduce variability](#node-4ehd54r)<br><sub>Tiền xử lý — biến đổi để giảm độ biến động</sub> |
+| 5 | [Preprocessing — dimensionality reduction for computational efficiency](#node-5a1qqm1)<br><sub>Tiền xử lý — giảm chiều dữ liệu để tối ưu tính toán</sub> |
+| | **Paradigms of machine learning** · Các dạng bài toán học máy |
+| 6 | [ML paradigms — supervised and unsupervised learning](#node-qebm7e9)<br><sub>Các dạng học máy — học có giám sát và không giám sát</sub> |
+| 7 | [ML paradigms — reinforcement learning overview](#node-9bf8uva)<br><sub>Các dạng học máy — tổng quan học tăng cường</sub> |
+| | **Foundational theories of pattern recognition** · Các lý thuyết nền tảng của nhận dạng mẫu |
+| 8 | [Foundational theories — probability, decision, and information theory](#node-u7mtd5q)<br><sub>Lý thuyết nền tảng — lý thuyết xác suất, quyết định và thông tin</sub> |
 
 ---
 
@@ -29,7 +34,8 @@
 
 <a id="node-sdxd7ip"></a>
 
-## Nhận dạng mẫu
+## Pattern recognition — definition and historical motivation
+<sub>Nhận dạng mẫu — định nghĩa và động lực lịch sử</sub>
 
 <p align="center"><kbd><img src="assets/a70ri6ljfcp.png" width="80%"></kbd></p>
 
@@ -43,7 +49,8 @@
 
 <a id="node-f4i56d9"></a>
 
-### Nhận diện chữ số viết tay
+### Digit recognition example — limitations of rule-based approaches
+<sub>Ví dụ nhận diện chữ số — hạn chế của phương pháp theo luật</sub>
 
 <p align="center"><kbd><img src="assets/fflxze7o1dr.png" width="80%"></kbd></p>
 
@@ -56,7 +63,8 @@
 
 <a id="node-0yl19ta"></a>
 
-#### Nhận dạng mẫu bằng Học máy
+#### Digit recognition example — machine learning formulation
+<sub>Ví dụ nhận diện chữ số — mô hình hóa bằng học máy</sub>
 
 <p align="center"><kbd><img src="assets/3uifld2wude.png" width="80%"></kbd></p>
 
@@ -100,7 +108,8 @@
 
 <a id="node-4ehd54r"></a>
 
-##### Tiền xử lý dữ liệu
+##### Preprocessing — transformation to reduce variability
+<sub>Tiền xử lý — biến đổi để giảm độ biến động</sub>
 
 <p align="center"><kbd><img src="assets/2879t2p42al.png" width="80%"></kbd></p>
 
@@ -138,7 +147,8 @@
 
 <a id="node-5a1qqm1"></a>
 
-###### Trích chọn đặc trưng để tối ưu
+###### Preprocessing — dimensionality reduction for computational efficiency
+<sub>Tiền xử lý — giảm chiều dữ liệu để tối ưu tính toán</sub>
 
 <p align="center"><kbd><img src="assets/58beelcuw78.png" width="80%"></kbd></p>
 
@@ -169,7 +179,8 @@
 
 <a id="node-qebm7e9"></a>
 
-###### Các loại bài toán Machine Learning
+###### ML paradigms — supervised and unsupervised learning
+<sub>Các dạng học máy — học có giám sát và không giám sát</sub>
 
 <p align="center"><kbd><img src="assets/hej0hneokci.png" width="80%"></kbd></p>
 
@@ -181,7 +192,8 @@
 
 <a id="node-9bf8uva"></a>
 
-###### Tổng quan Học tăng cường
+###### ML paradigms — reinforcement learning overview
+<sub>Các dạng học máy — tổng quan học tăng cường</sub>
 
 <p align="center"><kbd><img src="assets/bj7wc65e4gk.png" width="80%"></kbd></p>
 
@@ -193,7 +205,8 @@
 
 <a id="node-u7mtd5q"></a>
 
-###### Lý thuyết Xác suất, Thông tin, Quyết định
+###### Foundational theories — probability, decision, and information theory
+<sub>Lý thuyết nền tảng — lý thuyết xác suất, quyết định và thông tin</sub>
 
 <p align="center"><kbd><img src="assets/xabng89hr4.png" width="80%"></kbd></p>
 
