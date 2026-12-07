@@ -12,8 +12,10 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Fisher's Discriminant for Multiple Classes](#node-1sx9maq) |
-| 2 | [Rank of Between-Class Scatter Matrix](#node-uxfgl6e) |
+| | **Multiclass Fisher discriminant setup** · Thiết lập biệt thức Fisher đa lớp |
+| 1 | [Multiclass Fisher setup — dimensionality reduction via projection matrix](#node-1sx9maq)<br><sub>Thiết lập Fisher đa lớp — giảm chiều dữ liệu qua ma trận chiếu</sub> |
+| | **Between-class scatter matrix** · Ma trận tán xạ giữa các lớp |
+| 2 | [Between-class scatter matrix — rank of outer product components](#node-uxfgl6e)<br><sub>Ma trận tán xạ giữa các lớp — hạng của các thành phần tích ngoài</sub> |
 
 ---
 
@@ -23,7 +25,8 @@
 
 <a id="node-1sx9maq"></a>
 
-## Fisher's Discriminant for Multiple Classes
+## Multiclass Fisher setup — dimensionality reduction via projection matrix
+<sub>Thiết lập Fisher đa lớp — giảm chiều dữ liệu qua ma trận chiếu</sub>
 
 <p align="center"><kbd><img src="assets/2vs3ay99i09.png" width="80%"></kbd></p>
 
@@ -559,7 +562,8 @@ Deeper notes:
 
 <a id="node-uxfgl6e"></a>
 
-### Rank of Between-Class Scatter Matrix
+### Between-class scatter matrix — rank of outer product components
+<sub>Ma trận tán xạ giữa các lớp — hạng của các thành phần tích ngoài</sub>
 
 <p align="center"><kbd><img src="assets/qfjupds917.png" width="80%"></kbd></p>
 
