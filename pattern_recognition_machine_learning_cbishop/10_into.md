@@ -3,6 +3,24 @@
 📊 **Progress:** `8` Notes | `8` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**8 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Nhận dạng mẫu](#node-sdxd7ip)
+2. [Nhận diện chữ số viết tay](#node-f4i56d9)
+3. [Nhận dạng mẫu bằng Học máy](#node-0yl19ta)
+4. [Tiền xử lý dữ liệu](#node-4ehd54r)
+5. [Trích chọn đặc trưng để tối ưu](#node-5a1qqm1)
+6. [Các loại bài toán Machine Learning](#node-qebm7e9)
+7. [Tổng quan Học tăng cường](#node-9bf8uva)
+8. [Lý thuyết Xác suất, Thông tin, Quyết định](#node-u7mtd5q)
+
+---
+
 <a id="node-nt8ghn7"></a>
 
 <br>
