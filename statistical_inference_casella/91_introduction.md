@@ -12,15 +12,20 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Ước lượng khoảng](#node-s53gfpp) |
-| 2 | [Định nghĩa ước lượng khoảng](#node-022z82u) |
-| 3 | [Quy ước ước lượng khoảng](#node-dfd3ikv) |
-| 4 | [Ý nghĩa ước lượng khoảng](#node-7p0tk9f) |
-| 5 | [Ý nghĩa ước lượng khoảng](#node-29tu1ye) |
-| 6 | [Coverage Probability và Confidence Coefficient](#node-hs10f26) |
-| 7 | [Khoảng và tập tin cậy](#node-ts452ay) |
-| 8 | [Ước lượng khoảng Uniform](#node-bmbbuwh) |
-| 9 | [Hệ số tin cậy ước lượng](#node-001wrsz) |
+| | **Introduction to interval estimation** · Mở đầu về ước lượng khoảng |
+| 1 | [Introduction — motivation and comparison with previous chapters](#node-s53gfpp)<br><sub>Mở đầu — động lực và so sánh với các chương trước</sub> |
+| | **Definition 9.1.1 — Interval estimator** · Định nghĩa 9.1.1 — Ước lượng khoảng |
+| 2 | [Definition 9.1.1 — definition of interval estimator and estimate](#node-022z82u)<br><sub>Định nghĩa 9.1.1 — định nghĩa ước lượng khoảng và giá trị ước lượng</sub> |
+| 3 | [Definition 9.1.1 — notation conventions and one-sided intervals](#node-dfd3ikv)<br><sub>Định nghĩa 9.1.1 — quy ước ký hiệu và khoảng một phía</sub> |
+| | **Precision versus confidence trade-off** · Đánh đổi giữa độ chính xác và độ tin cậy |
+| 4 | [Trade-off — gaining confidence by sacrificing precision](#node-7p0tk9f)<br><sub>Sự đánh đổi — tăng độ tin cậy bằng cách hy sinh độ chính xác</sub> |
+| 5 | [Trade-off — zero probability of point estimate versus interval probability](#node-29tu1ye)<br><sub>Sự đánh đổi — xác suất bằng không của ước lượng điểm so với khoảng</sub> |
+| | **Definition 9.1.4 — Coverage probability and confidence coefficient** · Định nghĩa 9.1.4 — Xác suất bao phủ và hệ số tin cậy |
+| 6 | [Definition 9.1.4 — definitions of coverage probability and confidence coefficient](#node-hs10f26)<br><sub>Định nghĩa 9.1.4 — định nghĩa xác suất bao phủ và hệ số tin cậy</sub> |
+| 7 | [Definition 9.1.4 — interpretation and extension to confidence sets](#node-ts452ay)<br><sub>Định nghĩa 9.1.4 — Ý nghĩa xác suất và mở rộng thành tập tin cậy</sub> |
+| | **Example 9.1.5 — Uniform interval estimator** · Ví dụ 9.1.5 — Ước lượng khoảng cho phân phối đều |
+| 8 | [Example 9.1.5 — coverage probability for scale interval estimator aY, bY](#node-bmbbuwh)<br><sub>Ví dụ 9.1.5 — xác suất bao phủ cho ước lượng khoảng tỷ lệ aY, bY</sub> |
+| 9 | [Example 9.1.5 — confidence coefficient for location interval estimator Y+c, Y+d](#node-001wrsz)<br><sub>Ví dụ 9.1.5 — hệ số tin cậy cho ước lượng khoảng tịnh tiến Y+c, Y+d</sub> |
 
 ---
 
@@ -30,7 +35,8 @@
 
 <a id="node-s53gfpp"></a>
 
-## Ước lượng khoảng
+## Introduction — motivation and comparison with previous chapters
+<sub>Mở đầu — động lực và so sánh với các chương trước</sub>
 
 <p align="center"><kbd><img src="assets/8j1krayc92g.png" width="80%"></kbd></p>
 
@@ -64,7 +70,8 @@
 
 <a id="node-022z82u"></a>
 
-### Định nghĩa ước lượng khoảng
+### Definition 9.1.1 — definition of interval estimator and estimate
+<sub>Định nghĩa 9.1.1 — định nghĩa ước lượng khoảng và giá trị ước lượng</sub>
 
 <p align="center"><kbd><img src="assets/gh0yj4sypi.png" width="80%"></kbd></p>
 
@@ -92,7 +99,8 @@
 
 <a id="node-dfd3ikv"></a>
 
-#### Quy ước ước lượng khoảng
+#### Definition 9.1.1 — notation conventions and one-sided intervals
+<sub>Định nghĩa 9.1.1 — quy ước ký hiệu và khoảng một phía</sub>
 
 <p align="center"><kbd><img src="assets/s9kl4pau6k.png" width="80%"></kbd></p>
 
@@ -120,7 +128,8 @@
 
 <a id="node-7p0tk9f"></a>
 
-##### Ý nghĩa ước lượng khoảng
+##### Trade-off — gaining confidence by sacrificing precision
+<sub>Sự đánh đổi — tăng độ tin cậy bằng cách hy sinh độ chính xác</sub>
 
 <p align="center"><kbd><img src="assets/r5g1r6a4vlr.png" width="80%"></kbd></p>
 
@@ -150,7 +159,8 @@
 
 <a id="node-29tu1ye"></a>
 
-###### Ý nghĩa ước lượng khoảng
+###### Trade-off — zero probability of point estimate versus interval probability
+<sub>Sự đánh đổi — xác suất bằng không của ước lượng điểm so với khoảng</sub>
 
 <p align="center"><kbd><img src="assets/13trkyqb1n7.png" width="80%"></kbd></p>
 
@@ -233,7 +243,8 @@
 
 <a id="node-hs10f26"></a>
 
-###### Coverage Probability và Confidence Coefficient
+###### Definition 9.1.4 — definitions of coverage probability and confidence coefficient
+<sub>Định nghĩa 9.1.4 — định nghĩa xác suất bao phủ và hệ số tin cậy</sub>
 
 <p align="center"><kbd><img src="assets/hfuse2oyvhr.png" width="80%"></kbd></p>
 
@@ -268,13 +279,14 @@
 > khi xét mọi θ ∈ Θ. Dĩ nhiên với cái infimum thì cái này ko còn phụ thuộc θ
 > nữa.
 
-**🔗 See also:** [Inverting the Score Statistic](./104_interval_estimation.md#node-9xoyatw) · [Khoảng tin cậy mẫu lớn](./104_interval_estimation.md#node-9u86a8k)
+**🔗 See also:** [Example 10.4.2 — inverting the score test to obtain the interval](./104_interval_estimation.md#node-9xoyatw) · [Subsection 10.4.2 — approximate pivot method using asymptotic normality](./104_interval_estimation.md#node-9u86a8k)
 
 <br>
 
 <a id="node-ts452ay"></a>
 
-###### Khoảng và tập tin cậy
+###### Definition 9.1.4 — interpretation and extension to confidence sets
+<sub>Định nghĩa 9.1.4 — Ý nghĩa xác suất và mở rộng thành tập tin cậy</sub>
 
 <p align="center"><kbd><img src="assets/ogvobnnr5i.png" width="80%"></kbd></p>
 
@@ -306,7 +318,8 @@
 
 <a id="node-bmbbuwh"></a>
 
-###### Ước lượng khoảng Uniform
+###### Example 9.1.5 — coverage probability for scale interval estimator [aY, bY]
+<sub>Ví dụ 9.1.5 — xác suất bao phủ cho ước lượng khoảng tỷ lệ [aY, bY]</sub>
 
 <p align="center"><kbd><img src="assets/9opgno7c0t4.png" width="80%"></kbd></p>
 
@@ -470,13 +483,14 @@
 > nên khi tính **CONFIDENCE COEFFICIENT**, có định nghĩa là inf_θ [confidence
 > coverage] thì nó cũng chính là **coverage probability** = (1/a)^n - (1/b)^n
 
-**🔗 See also:** [Chứng minh PDF thống kê thứ tự](./54_order_statistic.md#node-1zc19ro) · [Khái niệm xác suất bao phủ](./92_methods_of_finding_interval_estimators.md#node-dgml8lx)
+**🔗 See also:** [Theorem 5.4.4 — statement and proof via CDF](./54_order_statistic.md#node-1zc19ro) · [Definition 9.2.6 — motivation: coverage probability and interval estimation](./92_methods_of_finding_interval_estimators.md#node-dgml8lx)
 
 <br>
 
 <a id="node-001wrsz"></a>
 
-###### Hệ số tin cậy ước lượng
+###### Example 9.1.5 — confidence coefficient for location interval estimator [Y+c, Y+d]
+<sub>Ví dụ 9.1.5 — hệ số tin cậy cho ước lượng khoảng tịnh tiến [Y+c, Y+d]</sub>
 
 <p align="center"><kbd><img src="assets/ot73u4bdmt.png" width="80%"></kbd></p>
 
