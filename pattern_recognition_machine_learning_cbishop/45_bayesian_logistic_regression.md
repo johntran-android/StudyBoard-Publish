@@ -12,9 +12,11 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Bayesian Logistic Regression](#node-1plrjxe) | [▶ Video 1](https://www.youtube.com/watch?v=qsnFuqhhQhI) |
-| 2 | [4.5.1 Laplace Approximation](#node-gnv598k) | [▶ Video 2](https://www.youtube.com/watch?v=BOlKZldjLic) |
-| 3 | [Gaussian Approximation to Posterior Distribution](#node-tf9n2kb) | [▶ Video 3](https://www.youtube.com/watch?v=g7UVXPc31tw) · [▶ Video 4](https://www.youtube.com/watch?v=BulxSUVG87E)<br><sub>Derive công thức Sn, covariance của Gaussian xấp xỉ Laplace cho phân phối posterior của w (p2)</sub> |
+| | **Section 4.5 — Bayesian logistic regression** · Mục 4.5 — Hồi quy logistic Bayes | |
+| 1 | [Section 4.5 — motivation: intractability of exact inference](#node-1plrjxe)<br><sub>Mục 4.5 — động lực: tính bất khả thi của suy diễn chính xác</sub> | [▶ Video 1](https://www.youtube.com/watch?v=qsnFuqhhQhI)<br><sub>Bayesian Logistic Regression — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Section 4.5.1 — Laplace approximation for posterior distribution** · Mục 4.5.1 — Xấp xỉ Laplace cho phân phối hậu nghiệm | |
+| 2 | [Section 4.5.1 — method (1/2): laplace framework and prior specification](#node-gnv598k)<br><sub>Mục 4.5.1 — phương pháp (1/2): khuôn khổ Laplace và chọn tiên nghiệm</sub> | [▶ Video 2](https://www.youtube.com/watch?v=BOlKZldjLic)<br><sub>4.5.1 Laplace Approximation — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 3 | [Section 4.5.1 — method (2/2): posterior Gaussian approximation via MAP](#node-tf9n2kb)<br><sub>Mục 4.5.1 — phương pháp (2/2): xấp xỉ Gauss cho hậu nghiệm qua MAP</sub> | [▶ Video 3](https://www.youtube.com/watch?v=g7UVXPc31tw) · [▶ Video 4](https://www.youtube.com/watch?v=BulxSUVG87E)<br><sub>Gaussian Approximation to Posterior Distribution — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Derive công thức Sn, covariance của Gaussian xấp xỉ Laplace cho phân phối posterior của w (p2)</sub> |
 
 ---
 
@@ -24,7 +26,8 @@
 
 <a id="node-1plrjxe"></a>
 
-## Bayesian Logistic Regression
+## Section 4.5 — motivation: intractability of exact inference
+<sub>Mục 4.5 — động lực: tính bất khả thi của suy diễn chính xác</sub>
 
 > ▶ **Video 1/4** bắt đầu ở note này (note 1/3) · [Video 2 ↓](#node-gnv598k) · [🗺️ Bản đồ](#ban-do)
 
@@ -164,13 +167,14 @@
 > **💡 Deeper notes**
 > - Để giải quyết tích phân bất khả thi ở phân phối dự đoán sau khi đã xấp xỉ posterior bằng Laplace (dạng Gauss), người ta thường xấp xỉ hàm sigmoid bằng hàm probit scaling, biến tích phân chập giữa Gauss và sigmoid thành dạng xấp xỉ đóng.
 
-**🔗 See also:** [3.3.2 Predictive distribution](./332_predictive_distribution.md#node-wdjepxb) · [Cross-Entropy Error Function Gradient](./432_logistic_regression.md#node-gvw6cdv)
+**🔗 See also:** [3.3.2 Predictive distribution](./332_predictive_distribution.md#node-wdjepxb) · [Error function gradient — motivation and setup (1/2)](./432_logistic_regression.md#node-gvw6cdv)
 
 <br>
 
 <a id="node-gnv598k"></a>
 
-### 4.5.1 Laplace Approximation
+### Section 4.5.1 — method (1/2): laplace framework and prior specification
+<sub>Mục 4.5.1 — phương pháp (1/2): khuôn khổ Laplace và chọn tiên nghiệm</sub>
 
 > ▶ **Video 2/4** bắt đầu ở note này (note 2/3) · [↑ Video 1](#node-1plrjxe) · [Video 3 ↓](#node-tf9n2kb) · [🗺️ Bản đồ](#ban-do)
 
@@ -299,7 +303,8 @@
 
 <a id="node-tf9n2kb"></a>
 
-#### Gaussian Approximation to Posterior Distribution
+#### Section 4.5.1 — method (2/2): posterior Gaussian approximation via MAP
+<sub>Mục 4.5.1 — phương pháp (2/2): xấp xỉ Gauss cho hậu nghiệm qua MAP</sub>
 
 > ▶ **Video 3–4/4** bắt đầu ở note này (note 3/3) · [↑ Video 2](#node-gnv598k) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -610,7 +615,7 @@
 > - Đoạn văn trong sách viết 'inverse of the matrix of second derivatives of the negative log likelihood' thực chất là một cách viết thiếu chặt chẽ của tác giả (ở đây phải là negative log posterior vì có cả số hạng prior S_0^{-1}).
 > - Ma trận S_N^{-1} được đảm bảo là xác định dương (positive definite) nếu prior precision S_0^{-1} xác định dương, do thành phần tổng sigma là tổng các ma trận rank-1 nửa xác định dương với trọng số y_n(1-y_n) > 0.
 
-**🔗 See also:** [Gradient of Logistic Error Function](./432_logistic_regression.md#node-to86xxj) · [Derivative of Logistic Sigmoid Function](./432_logistic_regression.md#node-5dukhnc)
+**🔗 See also:** [Error function gradient — derivation (2/2)](./432_logistic_regression.md#node-to86xxj) · [Sigmoid derivative — proof](./432_logistic_regression.md#node-5dukhnc)
 
 <br>
 
