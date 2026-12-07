@@ -3,6 +3,19 @@
 📊 **Progress:** `3` Notes | `3` Screenshots | `2` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**3 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Adapting Basis Functions to Data](#node-86zmt42)
+2. [Multilayer Perceptron and Adaptive Basis Functions](#node-1woqg8x)
+3. [Neural Network Models Overview](#node-l5has0a)
+
+---
+
 <a id="node-incoyv9"></a>
 
 <br>
