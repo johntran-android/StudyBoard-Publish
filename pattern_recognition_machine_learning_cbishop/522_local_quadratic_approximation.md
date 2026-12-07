@@ -3,6 +3,20 @@
 📊 **Progress:** `3` Notes | `14` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**4 note · 2 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [5.2.2 Local Quadratic Approximation](#node-tn8apr4)
+2. [Local Quadratic Approximation](#node-m4ct289) · ▶ [Video 1: Vì sao ma trận chuyển cơ sở lại có dạng U^-1 V?](https://www.youtube.com/watch?v=Rzqf70LRGXU) · ▶ [Video 2: Vì sao trị riêng Hessian H quyết định trục elip hàm lỗi E(w)?](https://www.youtube.com/watch?v=Vb8O7m3jSBQ)
+3. [Positive Definite Hessian Matrix](#node-b0ew8l7)
+4. [Exercise 5.12 Local Minimum Condition](#node-ukztrdt)
+
+---
+
 <a id="node-0injcxa"></a>
 
 <br>
@@ -16,6 +30,8 @@
 <a id="node-m4ct289"></a>
 
 ### Local Quadratic Approximation
+
+> ▶ **Video 1–2/2** bắt đầu ở note này (note 2/4) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/c6je1j1rm2t.png" width="80%"></kbd></p>
 
