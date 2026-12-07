@@ -12,17 +12,21 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Line search vs Trust Region](#node-4pv6lgc) |
-| 2 | [Điều chỉnh phạm vi tin cậy](#node-d70bo7e) |
-| 3 | [Vấn đề hướng Line Search](#node-8bgm8ab) |
-| 4 | [Ảnh hưởng bán kính vùng tin cậy](#node-cgxjlmd) |
-| 5 | [#4.1, 4.2, 4.3](#node-9ozcgzk) |
-| 6 | [Outline of the trust-region method](#node-464kbau) |
-| 7 | [Algorithm 4.1 (Trust Region)](#node-c4gu30d) |
-| 8 | [Bài toán (4.5) sẽ là minimize mk(p) = fk + gkTp + (1/2)pᵀBkp subject to \|\|pk\|\| ≤ Δk](#node-4oyhvi4) |
-| 9 | [Theorem 4.1](#node-6p1mgzb) |
-| 10 | [Lập luận lại KKT conditions.](#node-do3f7ba) |
-| 11 | [Nói sơ về nội dung sắp tới](#node-4u120q2) |
+| | **Motivation and intuition of trust-region methods** · Động lực và trực quan của phương pháp vùng tin cậy |
+| 1 | [Trust-region intuition — comparison with line search](#node-4pv6lgc)<br><sub>Trực quan vùng tin cậy — so sánh với tìm kiếm theo tia</sub> |
+| 2 | [Trust-region intuition — strategy for adjusting trust-region radius](#node-d70bo7e)<br><sub>Trực quan vùng tin cậy — chiến lược điều chỉnh bán kính vùng tin cậy</sub> |
+| 3 | [Trust-region intuition — geometric failure mode of line search](#node-8bgm8ab)<br><sub>Trực quan vùng tin cậy — minh họa hình học sự thất bại của tìm kiếm theo tia</sub> |
+| 4 | [Trust-region intuition — effect of radius on step direction](#node-cgxjlmd)<br><sub>Trực quan vùng tin cậy — ảnh hưởng của bán kính lên hướng bước nhảy</sub> |
+| | **Algorithm 4.1 — Trust-region framework** · Thuật toán 4.1 — Khung thuật toán vùng tin cậy |
+| 5 | [Algorithm 4.1 — quadratic model approximation mk(p)](#node-9ozcgzk)<br><sub>Thuật toán 4.1 — xấp xỉ mô hình bậc hai mk(p)</sub> |
+| 6 | [Algorithm 4.1 — general outline and motivation](#node-464kbau)<br><sub>Thuật toán 4.1 — tổng quan quy trình và động lực</sub> |
+| 7 | [Algorithm 4.1 — statement and step-acceptance mechanism](#node-c4gu30d)<br><sub>Thuật toán 4.1 — phát biểu và cơ chế chấp nhận bước nhảy</sub> |
+| | **Theorem 4.1 — Global solution of trust-region subproblem** · Định lý 4.1 — Nghiệm toàn cục của bài toán con vùng tin cậy |
+| 8 | [Theorem 4.1 — subproblem formulation and optimality condition](#node-4oyhvi4)<br><sub>Định lý 4.1 — dạng bài toán con và điều kiện tối ưu</sub> |
+| 9 | [Theorem 4.1 — statement and complementary slackness analysis](#node-6p1mgzb)<br><sub>Định lý 4.1 — phát biểu và phân tích điều kiện bù</sub> |
+| 10 | [Theorem 4.1 — derivation via KKT conditions](#node-do3f7ba)<br><sub>Định lý 4.1 — lập luận thông qua điều kiện KKT</sub> |
+| | **Roadmap of trust-region algorithms** · Lộ trình các thuật toán vùng tin cậy |
+| 11 | [Roadmap — overview of Sections 4.1 to 4.3](#node-4u120q2)<br><sub>Lộ trình — tổng quan các phần 4.1 đến 4.3</sub> |
 
 ---
 
@@ -35,7 +39,8 @@
 
 <a id="node-4pv6lgc"></a>
 
-## Line search vs Trust Region
+## Trust-region intuition — comparison with line search
+<sub>Trực quan vùng tin cậy — so sánh với tìm kiếm theo tia</sub>
 
 <p align="center"><kbd><img src="assets/iukui61j4gd.png" width="80%"></kbd></p>
 
@@ -79,7 +84,8 @@
 
 <a id="node-d70bo7e"></a>
 
-### Điều chỉnh phạm vi tin cậy
+### Trust-region intuition — strategy for adjusting trust-region radius
+<sub>Trực quan vùng tin cậy — chiến lược điều chỉnh bán kính vùng tin cậy</sub>
 
 <p align="center"><kbd><img src="assets/pxfynfhc1.png" width="80%"></kbd></p>
 
@@ -103,7 +109,8 @@
 
 <a id="node-8bgm8ab"></a>
 
-#### Vấn đề hướng Line Search
+#### Trust-region intuition — geometric failure mode of line search
+<sub>Trực quan vùng tin cậy — minh họa hình học sự thất bại của tìm kiếm theo tia</sub>
 
 <p align="center"><kbd><img src="assets/siufrrkkra.png" width="80%"></kbd></p>
 
@@ -147,7 +154,8 @@
 
 <a id="node-cgxjlmd"></a>
 
-##### Ảnh hưởng bán kính vùng tin cậy
+##### Trust-region intuition — effect of radius on step direction
+<sub>Trực quan vùng tin cậy — ảnh hưởng của bán kính lên hướng bước nhảy</sub>
 
 <p align="center"><kbd><img src="assets/5g58fzdwqhr.png" width="80%"></kbd></p>
 
@@ -164,7 +172,8 @@
 
 <a id="node-9ozcgzk"></a>
 
-###### #4.1, 4.2, 4.3
+###### Algorithm 4.1 — quadratic model approximation mk(p)
+<sub>Thuật toán 4.1 — xấp xỉ mô hình bậc hai mk(p)</sub>
 
 <p align="center"><kbd><img src="assets/hw6x333oen5.png" width="80%"></kbd></p>
 
@@ -227,13 +236,14 @@
 >
 > Phân tích của bạn rất sâu sắc và chi tiết, đặc biệt là phần giải thích về 'full step' và điều kiện xác định dương của Bk, cho thấy sự hiểu biết vững chắc về lý thuyết. Tuy nhiên, khi tính sai khác f(xk + p) - mk(p), hãy cẩn trọng hơn về dấu của các thành phần trong biểu thức; và lần tới cần hoàn thiện các phần "Quay lại sau" để đạt điểm tối đa.
 
-**🔗 See also:** [4.3 Iteraᵀive Soluᵀion Of The Subproblem](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-gal0ace)
+**🔗 See also:** [Introduction — motivation and approach](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-gal0ace)
 
 <br>
 
 <a id="node-464kbau"></a>
 
-###### Outline of the trust-region method
+###### Algorithm 4.1 — general outline and motivation
+<sub>Thuật toán 4.1 — tổng quan quy trình và động lực</sub>
 
 <p align="center"><kbd><img src="assets/h292a77ve1h.png" width="80%"></kbd></p>
 
@@ -277,13 +287,14 @@
 >
 > Bản phân tích của bạn cực kỳ kỹ lưỡng và sâu sắc, vượt xa việc tóm tắt nội dung trực tiếp từ văn bản, thể hiện sự hiểu biết vững chắc về các phương pháp tối ưu. Tuy nhiên, bạn có thể đề cập rõ hơn đến tính chất luôn không âm của predicted reduction để đảm bảo độ chính xác tuyệt đối.
 
-**🔗 See also:** [Chứng minh theorem 4.5](./42_trust_region_methods_global_convergence.md#node-oli585n)
+**🔗 See also:** [Theorem 4.5 — proof (1/3): taylor bound on predicted reduction error](./42_trust_region_methods_global_convergence.md#node-oli585n)
 
 <br>
 
 <a id="node-c4gu30d"></a>
 
-###### Algorithm 4.1 (Trust Region)
+###### Algorithm 4.1 — statement and step-acceptance mechanism
+<sub>Thuật toán 4.1 — phát biểu và cơ chế chấp nhận bước nhảy</sub>
 
 <p align="center"><kbd><img src="assets/f8e57f8ux2.png" width="80%"></kbd></p>
 
@@ -306,13 +317,14 @@
 >
 > Chỉ có để ý là, nó chỉ tăng trust region lên nếu như ở bước trước đó, ||pk|| = Δk, có nghĩa nôm na là việc tìm kiếm ra điểm thấp nhất trong phạm vi cho phép cho ra điểm ngay trên biên. Điều này cùng với việc tỉ số ϱk "đạt" thì ta mới mở rộng trust region.
 
-**🔗 See also:** [Hội tụ toàn cục điểm Cauchy](./42_trust_region_methods_global_convergence.md#node-edr7lqw) · [Convergence to Stationary Points](./42_trust_region_methods_global_convergence.md#node-k0era47) · [Thuật toán SR1 Vùng tin cậy](./62_the_sr1_method.md#node-fsif7wv) · [Phương pháp Trust-Region Newton CG](./71_inexact_newton_methods.md#node-8tkd9oh) · [Triển khai Levenberg-Marquardt](./103_algorithms_for_nonlinear_least_squares_problem.md#node-gb1ww4r)
+**🔗 See also:** [Lemma 4.3 — motivation: role of Cauchy point in global convergence](./42_trust_region_methods_global_convergence.md#node-edr7lqw) · [Convergence framework — trust-region algorithm parameter variations](./42_trust_region_methods_global_convergence.md#node-k0era47) · [SR1 trust-region — algorithm framework](./62_the_sr1_method.md#node-fsif7wv) · [Algorithm 7.2 — review of trust-region subproblem](./71_inexact_newton_methods.md#node-8tkd9oh) · [LM implementation — method: root-finding Newton for parameter λ](./103_algorithms_for_nonlinear_least_squares_problem.md#node-gb1ww4r)
 
 <br>
 
 <a id="node-4oyhvi4"></a>
 
-###### Bài toán (4.5) sẽ là minimize mk(p) = fk + gkTp + (1/2)pᵀBkp subject to ||pk|| ≤ Δk
+###### Theorem 4.1 — subproblem formulation and optimality condition
+<sub>Định lý 4.1 — dạng bài toán con và điều kiện tối ưu</sub>
 
 <p align="center"><kbd><img src="assets/3grwxoweoot.png" width="80%"></kbd></p>
 
@@ -351,13 +363,14 @@
 >
 > #4.5, 4.6
 
-**🔗 See also:** [4.3 Iteraᵀive Soluᵀion Of The Subproblem](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-gal0ace) · [Proof of theorem 4.1: Lemma 4.7](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-k08q2ml) · [Convergence of algorithms based on nearly exact solution](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-tr8868m)
+**🔗 See also:** [Introduction — motivation and approach](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-gal0ace) · [Lemma 4.7 — statement and proof of condition (i)](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-k08q2ml) · [Theorem 4.8 — motivation and nearly exact solution criteria](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-tr8868m)
 
 <br>
 
 <a id="node-6p1mgzb"></a>
 
-###### Theorem 4.1
+###### Theorem 4.1 — statement and complementary slackness analysis
+<sub>Định lý 4.1 — phát biểu và phân tích điều kiện bù</sub>
 
 <p align="center"><kbd><img src="assets/pi2ghxbi63c.png" width="80%"></kbd></p>
 
@@ -461,13 +474,14 @@
 > - Tham khảo khóa học MIT 18s096 khi diễn giải gradient.
 > - Phân tích sâu sắc mối quan hệ giữa gradient của mô hình bậc hai và gradient thực của hàm mục tiêu sau khi chuyển đổi tọa độ.
 
-**🔗 See also:** [4.3 Iteraᵀive Soluᵀion Of The Subproblem](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-gal0ace) · [The Hard Case: Khi q1Tg = 0](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-ty435bj) · [Proof of theorem 4.1: Lemma 4.7](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-k08q2ml) · [Proof of theorem 4.1: Chứng minh điều kiện đủ](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-csqy8ix) · [Convergence of algorithms based on nearly exact solution](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-tr8868m) · [Lemma 10.2: Trust-Region Solution](./103_algorithms_for_nonlinear_least_squares_problem.md#node-za3zjv6) · [Solving Least-Squares Subproblem](./103_algorithms_for_nonlinear_least_squares_problem.md#node-1z7vmo9)
+**🔗 See also:** [Introduction — motivation and approach](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-gal0ace) · [The hard case — analysis when q₁ᵀg = 0](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-ty435bj) · [Lemma 4.7 — statement and proof of condition (i)](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-k08q2ml) · [Theorem 4.1 — proof of sufficiency](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-csqy8ix) · [Theorem 4.8 — motivation and nearly exact solution criteria](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-tr8868m) · [Lemma 10.2 — statement: trust-region subproblem optimality conditions](./103_algorithms_for_nonlinear_least_squares_problem.md#node-za3zjv6) · [Lemma 10.2 — proof: application of Theorem 4.1](./103_algorithms_for_nonlinear_least_squares_problem.md#node-1z7vmo9)
 
 <br>
 
 <a id="node-do3f7ba"></a>
 
-###### Lập luận lại KKT conditions.
+###### Theorem 4.1 — derivation via KKT conditions
+<sub>Định lý 4.1 — lập luận thông qua điều kiện KKT</sub>
 
 > [!NOTE]
 > Lập luận lại cái KKT nhé:
@@ -682,7 +696,8 @@
 
 <a id="node-4u120q2"></a>
 
-###### Nói sơ về nội dung sắp tới
+###### Roadmap — overview of Sections 4.1 to 4.3
+<sub>Lộ trình — tổng quan các phần 4.1 đến 4.3</sub>
 
 <p align="center"><kbd><img src="assets/gl2cj321imf.png" width="80%"></kbd></p>
 
@@ -735,7 +750,7 @@
 > - Sinh viên biết rằng điều kiện $(B + \lambda I)p^* = -g$ là một phương trình quan trọng liên quan đến việc tìm $\lambda$ trong bài toán miền tin cậy.
 > - Sinh viên giải thích đúng rằng điều kiện đủ bậc hai tương đương với Hessian tại điểm đó xác định dương.
 
-**🔗 See also:** [Trust Region Newton CG](./71_inexact_newton_methods.md#node-4fbrszp) · [Phương pháp Trust-Region Newton CG](./71_inexact_newton_methods.md#node-8tkd9oh)
+**🔗 See also:** [Algorithm 7.2 — steihaug's modified CG idea](./71_inexact_newton_methods.md#node-4fbrszp) · [Algorithm 7.2 — review of trust-region subproblem](./71_inexact_newton_methods.md#node-8tkd9oh)
 
 <br>
 
