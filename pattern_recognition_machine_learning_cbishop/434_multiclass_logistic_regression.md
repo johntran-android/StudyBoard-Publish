@@ -3,6 +3,21 @@
 📊 **Progress:** `5` Notes | `8` Screenshots | `5` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**5 note · 6 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Multiclass Logistic Regression](#node-fbzfqyw) · ▶ [Video 1: Multiclass Logistic Regression](https://www.youtube.com/watch?v=-9YldVmpmPU)
+2. [Activation Derivative for Maximum Likelihood](#node-bhochq3) · ▶ [Video 2: Activation Derivative for Maximum Likelihood](https://www.youtube.com/watch?v=RfrcgvaQmgU)
+3. [Multiclass Cross-Entropy Error Function](#node-ndts6t4) · ▶ [Video 3: Từ Likelihood suy ra Multiclass Cross-Entropy Loss như thế nào?](https://youtu.be/S4kORpAgTsQ)
+4. [Gradient of Softmax Error Function](#node-8j52rv4) · ▶ [Video 4: Gradient of Softmax Error Function](https://www.youtube.com/watch?v=SNbte9J7NL8)
+5. [Hessian for Multiclass Logistic Regression](#node-y3mt2hk) · ▶ [Video 5: Hessian for Multiclass Logistic Regression](https://www.youtube.com/watch?v=Sz2QRKW9wLA) · ▶ [Video 6: Vì Sao Ma Trận Hessian Của Multiclass Logistic Regression Gồm Các Block M×M (p2) ?](https://www.youtube.com/watch?v=kGoVAIslUsQ)
+
+---
+
 <a id="node-o27ixba"></a>
 
 <br>
@@ -10,6 +25,8 @@
 <a id="node-fbzfqyw"></a>
 
 ## Multiclass Logistic Regression
+
+> ▶ **Video 1/6** bắt đầu ở note này (note 1/5) · [Video 2 ↓](#node-bhochq3) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/iwoiyq6g1yp.png" width="80%"></kbd></p>
 
@@ -154,6 +171,8 @@
 <a id="node-bhochq3"></a>
 
 ### Activation Derivative for Maximum Likelihood
+
+> ▶ **Video 2/6** bắt đầu ở note này (note 2/5) · [↑ Video 1](#node-fbzfqyw) · [Video 3 ↓](#node-ndts6t4) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/bvuyg7ivvi.png" width="80%"></kbd></p>
 
@@ -315,6 +334,8 @@
 <a id="node-ndts6t4"></a>
 
 #### Multiclass Cross-Entropy Error Function
+
+> ▶ **Video 3/6** bắt đầu ở note này (note 3/5) · [↑ Video 2](#node-bhochq3) · [Video 4 ↓](#node-8j52rv4) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/z9v5hlijwwq.png" width="80%"></kbd></p>
 
@@ -479,6 +500,8 @@
 <a id="node-8j52rv4"></a>
 
 ##### Gradient of Softmax Error Function
+
+> ▶ **Video 4/6** bắt đầu ở note này (note 4/5) · [↑ Video 3](#node-ndts6t4) · [Video 5 ↓](#node-y3mt2hk) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/olvlvbam02r.png" width="80%"></kbd></p>
 
@@ -674,6 +697,8 @@
 <a id="node-y3mt2hk"></a>
 
 ###### Hessian for Multiclass Logistic Regression
+
+> ▶ **Video 5–6/6** bắt đầu ở note này (note 5/5) · [↑ Video 4](#node-8j52rv4) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/8ikv508va1.png" width="80%"></kbd></p>
 
