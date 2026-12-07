@@ -3,6 +3,59 @@
 📊 **Progress:** `37` Notes | `48` Screenshots | `35` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**37 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 37 note (bấm để mở)</summary>
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Không gian con trực giao](#node-meitfuf) | [▶ Video 1](https://www.youtube.com/watch?v=GomcsySSQCw)<br><sub>Tại sao row space và null space luôn trực giao với nhau?</sub> |
+| 2 | [Bốn không gian con trực giao](#node-q0ahb9j) |  |
+| 3 | [Hai vector trực giao](#node-hhd9hzt) |  |
+| 4 | [Vector vuông góc và Pythagoras](#node-h3x2z1w) |  |
+| 5 | [Properties of Transpose Matrix A^T](#node-8p6a4lu) |  |
+| 6 | [Biểu diễn chuẩn qua xᵀx](#node-to2gtb3) |  |
+| 7 | [Ví dụ vector trực giao](#node-qso6by9) |  |
+| 8 | [Pythagorean Theorem in Linear Algebra](#node-bre0ecl) |  |
+| 9 | [Pythagoras và tích vô hướng](#node-v5cm2dp) |  |
+| 10 | [Trực giao của vector không](#node-drf45f3) |  |
+| 11 | [Không gian con trực giao](#node-vmuk5yp) |  |
+| 12 | [Không gian con trực giao](#node-pvr3bqz) |  |
+| 13 | [Không gian con trực giao](#node-cp4pwd5) |  |
+| 14 | [Orthogonal subspace trong R2](#node-9jgxsbm) |  |
+| 15 | [Trực giao Rowspace và Nullspace](#node-p3x0mh4) |  |
+| 16 | [Row space trực giao Nullspace](#node-jw7843g) |  |
+| 17 | [Row Space trực giao Nullspace](#node-u3tyh6t) |  |
+| 18 | [Orthogonality of Fundamental Subspaces](#node-h8zlxjg) |  |
+| 19 | [Bốn không gian con cơ bản](#node-sb1dwsz) |  |
+| 20 | [Số chiều Rowspace và Nullspace](#node-pojvq4a) | [▶ Video 2](https://www.youtube.com/watch?v=53VJU032wbM)<br><sub>Row space và null space có thể cùng là đường thẳng không?</sub> |
+| 21 | [Số chiều Rowspace và Nullspace](#node-wm23y80) |  |
+| 22 | [Dimension of Matrix Nullspace](#node-mp2yafb) |  |
+| 23 | [Phần bù trực giao trong R^n](#node-7q5uw9k) |  |
+| 24 | [Solving Ax=b With No Solution](#node-wrqltex) | [▶ Video 3](https://www.youtube.com/watch?v=gkxPk7hBGNE)<br><sub>Khi Ax=b vô nghiệm, điều kiện nào để A^T A khả nghịch?</sub> |
+| 25 | [Ý tưởng loại bỏ phương trình](#node-eyrvns1) |  |
+| 26 | [Matrix Multiplication A Transpose A](#node-kuaxxp9) |  |
+| 27 | [Symmetric Matrix A Transpose A](#node-yqftgl5) |  |
+| 28 | [Tính khả nghịch](#node-gha3tsf) |  |
+| 29 | [Least Squares Normal Equations](#node-0mymuub) |  |
+| 30 | [Least Squares Normal Equation](#node-7al9iez) |  |
+| 31 | [Normal Equations for Least Squares](#node-wmm3bkn) |  |
+| 32 | [Normal Equations for Least Squares](#node-30t8kt0) |  |
+| 33 | [Ma trận không khả nghịch](#node-bvqfsbw) |  |
+| 34 | [Rank of Matrix Product A Transpose A](#node-0jz8zbz) |  |
+| 35 | [Nullspace và Rank của AᵀA](#node-35vs8p7) |  |
+| 36 | [Invertibility of Aᵀ A](#node-3l4hkq3) |  |
+| 37 | [Tính chất ma trận AᵀA](#node-qfmvh45) |  |
+
+</details>
+
+---
+
 <a id="node-cmamy5b"></a>
 
 <br>
@@ -10,6 +63,8 @@
 <a id="node-meitfuf"></a>
 
 ## Không gian con trực giao
+
+> ▶ **Video 1/3** bắt đầu ở note này (note 1/37) · [Video 2 ↓](#node-pojvq4a) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/8z6skcmlnid.png" width="80%"></kbd></p>
 
@@ -593,6 +648,8 @@
 
 ###### Số chiều Rowspace và Nullspace
 
+> ▶ **Video 2/3** bắt đầu ở note này (note 20/37) · [↑ Video 1](#node-meitfuf) · [Video 3 ↓](#node-wrqltex) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/y3qfkevyg4q.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/htrragnid8t.png" width="80%"></kbd></p>
@@ -730,6 +787,8 @@
 <a id="node-wrqltex"></a>
 
 ###### Solving Ax=b With No Solution
+
+> ▶ **Video 3/3** bắt đầu ở note này (note 24/37) · [↑ Video 2](#node-pojvq4a) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/6d8gcpjj12b.png" width="80%"></kbd></p>
 
