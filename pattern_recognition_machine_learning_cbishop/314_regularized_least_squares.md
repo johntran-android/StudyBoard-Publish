@@ -12,8 +12,10 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [General Regularizer and Lasso](#node-1msg8km) |
-| 2 | [Model Complexity and Regularization](#node-3n3lhao) |
+| | **L_q regularization and Lasso** · Điều chuẩn L_q và Lasso |
+| 1 | [L_q regularization — definition and sparsity of Lasso](#node-1msg8km)<br><sub>Điều chuẩn L_q — định nghĩa và tính thưa của Lasso</sub> |
+| | **Model complexity and regularization** · Độ phức tạp mô hình và điều chuẩn |
+| 2 | [Model complexity — role of regularization parameter λ](#node-3n3lhao)<br><sub>Độ phức tạp mô hình — vai trò của tham số điều chuẩn λ</sub> |
 
 ---
 
@@ -107,13 +109,14 @@
 >
 > Bài phân tích rất chính xác và có chiều sâu, đặc biệt là phần dẫn giải chi tiết các bước biến đổi ma trận để tìm ra nghiệm đóng. Bạn đã nắm vững các khái niệm và mối liên hệ giữa chúng.
 
-**🔗 See also:** [Bias-Variance Trade-off Explained](./320_the_bias_variance_decomposition.md#node-mqos0pj) · [Evidence Re-estimation Limit](./353_effective_number_of_parameters.md#node-00gilsq)
+**🔗 See also:** [Example — regularization parameter and model complexity](./320_the_bias_variance_decomposition.md#node-mqos0pj) · [Iterative re-estimation — convergence and Figure 3.16](./353_effective_number_of_parameters.md#node-00gilsq)
 
 <br>
 
 <a id="node-1msg8km"></a>
 
-## General Regularizer and Lasso
+## L_q regularization — definition and sparsity of Lasso
+<sub>Điều chuẩn L_q — định nghĩa và tính thưa của Lasso</sub>
 
 <p align="center"><kbd><img src="assets/e27v48kwui.png" width="80%"></kbd></p>
 
@@ -269,13 +272,14 @@
 > - Tại đỉnh của hình vuông/kim cương (chuẩn L1), pháp tuyến không phải là một vector duy nhất mà là một nón pháp tuyến (normal cone). Do nón pháp tuyến tại đỉnh trải rộng trên một góc phần tư, contour của hàm lỗi có xác suất rất cao tiếp xúc với nón này tại đúng đỉnh, giải thích vì sao nghiệm bị kéo về đúng 0.
 > - Hình tròn màu cam biểu diễn miền ràng buộc L2 là hình lồi trơn (smooth strictly convex), trong khi hình quả trám L1 có các đỉnh nhọn không trơn (corners/kinks) nằm trên các trục tọa độ.
 
-**🔗 See also:** [Ex 3.5 Lagrange Multipliers in Regularization](./37_exercises.md#node-tu3cct2)
+**🔗 See also:** [Exercise 3.5 — equivalence via KKT conditions](./37_exercises.md#node-tu3cct2)
 
 <br>
 
 <a id="node-3n3lhao"></a>
 
-### Model Complexity and Regularization
+### Model complexity — role of regularization parameter λ
+<sub>Độ phức tạp mô hình — vai trò của tham số điều chuẩn λ</sub>
 
 <p align="center"><kbd><img src="assets/jy2wnmlcg2q.png" width="80%"></kbd></p>
 
