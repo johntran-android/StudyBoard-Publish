@@ -12,17 +12,25 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Mô hình phân cấp](#node-lytbbql) |  |
-| 2 | [Phân phối Poisson của X](#node-xtkaa4b) |  |
-| 3 | [Luật Kỳ Vọng Toàn Phần](#node-3aseb34) |  |
-| 4 | [Định nghĩa phân phối hỗn hợp](#node-ux7w713) |  |
-| 5 | [Mô hình phân tầng](#node-d9y0usw) |  |
-| 6 | [Mô hình ba cấp thành hai](#node-coenx9x) |  |
-| 7 | [Hỗn hợp Poisson-Gamma](#node-f2k0dv8) |  |
-| 8 | [Noncentral Chi-squared và mô hình tầng](#node-jaoa4am) |  |
-| 9 | [Mô hình Beta-binomial](#node-5d9xmzc) |  |
-| 10 | [Định lý phương sai toàn phần](#node-ivmktz5) | [▶ Video 1](https://youtu.be/OV40HUr1rCE) · [▶ Video 2](https://www.youtube.com/watch?v=3NWxyJ2ZEG8)<br><sub>Làm sao chứng minh luật Adam EX = EEX\|Y? (phần 1)</sub><br><sub>Làm sao chứng minh luật Eve Var(X) = EVar(X\|Y) + Var(EX\|Y)?</sub> |
-| 11 | [Phương sai Binomial Beta](#node-tvfka2r) |  |
+| | **Example 4.4.1 — Binomial-Poisson hierarchy** · Ví dụ 4.4.1 — Mô hình phân tầng nhị thức-Poisson | |
+| 1 | [Example 4.4.1 — model setup and motivation](#node-lytbbql)<br><sub>Ví dụ 4.4.1 — thiết lập mô hình và động lực</sub> |  |
+| 2 | [Example 4.4.1 — deriving marginal distribution of X](#node-xtkaa4b)<br><sub>Ví dụ 4.4.1 — tìm phân phối biên duyên của X</sub> |  |
+| | **Theorem 4.4.3 — Law of total expectation** · Định lý 4.4.3 — Luật kỳ vọng toàn phần | |
+| 3 | [Theorem 4.4.3 — statement and discrete proof](#node-3aseb34)<br><sub>Định lý 4.4.3 — phát biểu và chứng minh rời rạc</sub> |  |
+| | **Mixture distributions** · Phân phối hỗn hợp | |
+| 4 | [Mixture distributions — definition and multistage concept](#node-ux7w713)<br><sub>Phân phối hỗn hợp — định nghĩa và khái niệm nhiều tầng</sub> |  |
+| | **Example 4.4.2 — Three-stage Poisson hierarchy** · Ví dụ 4.4.2 — Mô hình phân tầng ba cấp Poisson | |
+| 5 | [Example 4.4.2 — three-stage hierarchy setup and mean](#node-d9y0usw)<br><sub>Ví dụ 4.4.2 — thiết lập mô hình ba tầng và kỳ vọng</sub> |  |
+| 6 | [Example 4.4.2 — collapsing three stages to two stages](#node-coenx9x)<br><sub>Ví dụ 4.4.2 — thu gọn mô hình ba tầng về hai tầng</sub> |  |
+| 7 | [Example 4.4.2 — generalization to Poisson-Gamma mixture](#node-f2k0dv8)<br><sub>Ví dụ 4.4.2 — tổng quát hóa thành hỗn hợp Poisson-Gamma</sub> |  |
+| | **Noncentral chi-squared distribution** · Phân phối khi bình phương phi tâm | |
+| 8 | [Noncentral chi-squared — hierarchical representation and mean](#node-jaoa4am)<br><sub>Khi bình phương phi tâm — biểu diễn phân tầng và kỳ vọng</sub> |  |
+| | **Example 4.4.4 — Beta-binomial hierarchy** · Ví dụ 4.4.4 — Mô hình phân tầng Beta-nhị thức | |
+| 9 | [Example 4.4.4 — model setup and mean calculation](#node-5d9xmzc)<br><sub>Ví dụ 4.4.4 — thiết lập mô hình và tính kỳ vọng</sub> |  |
+| | **Theorem 4.4.7 — Law of total variance** · Định lý 4.4.7 — Định lý phương sai toàn phần | |
+| 10 | [Theorem 4.4.7 — statement and proof](#node-ivmktz5)<br><sub>Định lý 4.4.7 — phát biểu và chứng minh</sub> | [▶ Video 1](https://youtu.be/OV40HUr1rCE) · [▶ Video 2](https://www.youtube.com/watch?v=3NWxyJ2ZEG8)<br><sub>Làm sao chứng minh luật Adam EX = EEX\|Y? (phần 1)</sub><br><sub>Làm sao chứng minh luật Eve Var(X) = EVar(X\|Y) + Var(EX\|Y)?</sub> |
+| | **Example 4.4.8 — Beta-binomial variance** · Ví dụ 4.4.8 — Phương sai của phân phối Beta-nhị thức | |
+| 11 | [Example 4.4.8 — variance calculation via total variance](#node-tvfka2r)<br><sub>Ví dụ 4.4.8 — tính phương sai bằng luật phương sai toàn phần</sub> |  |
 
 ---
 
@@ -32,7 +40,8 @@
 
 <a id="node-lytbbql"></a>
 
-## Mô hình phân cấp
+## Example 4.4.1 — model setup and motivation
+<sub>Ví dụ 4.4.1 — thiết lập mô hình và động lực</sub>
 
 <p align="center"><kbd><img src="assets/50cssb1aoan.png" width="80%"></kbd></p>
 
@@ -69,7 +78,8 @@
 
 <a id="node-xtkaa4b"></a>
 
-### Phân phối Poisson của X
+### Example 4.4.1 — deriving marginal distribution of X
+<sub>Ví dụ 4.4.1 — tìm phân phối biên duyên của X</sub>
 
 <p align="center"><kbd><img src="assets/k4x6xpo8ag.png" width="80%"></kbd></p>
 
@@ -136,7 +146,8 @@
 
 <a id="node-3aseb34"></a>
 
-#### Luật Kỳ Vọng Toàn Phần
+#### Theorem 4.4.3 — statement and discrete proof
+<sub>Định lý 4.4.3 — phát biểu và chứng minh rời rạc</sub>
 
 <p align="center"><kbd><img src="assets/k1exmnxr3e.png" width="80%"></kbd></p>
 
@@ -236,7 +247,8 @@
 
 <a id="node-ux7w713"></a>
 
-##### Định nghĩa phân phối hỗn hợp
+##### Mixture distributions — definition and multistage concept
+<sub>Phân phối hỗn hợp — định nghĩa và khái niệm nhiều tầng</sub>
 
 <p align="center"><kbd><img src="assets/yj9qtkrzuho.png" width="80%"></kbd></p>
 
@@ -267,7 +279,8 @@
 
 <a id="node-d9y0usw"></a>
 
-###### Mô hình phân tầng
+###### Example 4.4.2 — three-stage hierarchy setup and mean
+<sub>Ví dụ 4.4.2 — thiết lập mô hình ba tầng và kỳ vọng</sub>
 
 <p align="center"><kbd><img src="assets/z4kvhhjt1k.png" width="80%"></kbd></p>
 
@@ -342,7 +355,8 @@
 
 <a id="node-coenx9x"></a>
 
-###### Mô hình ba cấp thành hai
+###### Example 4.4.2 — collapsing three stages to two stages
+<sub>Ví dụ 4.4.2 — thu gọn mô hình ba tầng về hai tầng</sub>
 
 <p align="center"><kbd><img src="assets/i06wzuozc0e.png" width="80%"></kbd></p>
 
@@ -516,7 +530,8 @@
 
 <a id="node-f2k0dv8"></a>
 
-###### Hỗn hợp Poisson-Gamma
+###### Example 4.4.2 — generalization to Poisson-Gamma mixture
+<sub>Ví dụ 4.4.2 — tổng quát hóa thành hỗn hợp Poisson-Gamma</sub>
 
 <p align="center"><kbd><img src="assets/pcd4od1maq.png" width="80%"></kbd></p>
 
@@ -534,7 +549,8 @@
 
 <a id="node-jaoa4am"></a>
 
-###### Noncentral Chi-squared và mô hình tầng
+###### Noncentral chi-squared — hierarchical representation and mean
+<sub>Khi bình phương phi tâm — biểu diễn phân tầng và kỳ vọng</sub>
 
 <p align="center"><kbd><img src="assets/fcam6jaascw.png" width="80%"></kbd></p>
 
@@ -596,7 +612,8 @@
 
 <a id="node-5d9xmzc"></a>
 
-###### Mô hình Beta-binomial
+###### Example 4.4.4 — model setup and mean calculation
+<sub>Ví dụ 4.4.4 — thiết lập mô hình và tính kỳ vọng</sub>
 
 <p align="center"><kbd><img src="assets/x4ay51rth6.png" width="80%"></kbd></p>
 
@@ -660,7 +677,8 @@
 
 <a id="node-ivmktz5"></a>
 
-###### Định lý phương sai toàn phần
+###### Theorem 4.4.7 — statement and proof
+<sub>Định lý 4.4.7 — phát biểu và chứng minh</sub>
 
 > ▶ **Video 1–2/2** bắt đầu ở note này (note 10/11) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -993,13 +1011,14 @@
 > - Định lý đòi hỏi điều kiện kỳ vọng và phương sai tồn tại hữu hạn (cụ thể là E[X²] < ∞) để các phép tách kỳ vọng và đổi thứ tự tích phân (Fubini) luôn hợp lệ.
 > - Ở phần chứng minh Adam's Law, việc đưa ví dụ phân phối chuẩn n(0,1) xen lẫn vào ký hiệu tích phân tổng quát f(x), f(x|y) chỉ đóng vai trò minh họa trực giác, bản chất phép chứng minh của bạn đã là chứng minh tổng quát cho trường hợp liên tục.
 
-**🔗 See also:** [Định lý Rao-Blackwell](./73_methods_of_evaluating_estimators.md#node-aixo4xg) · [Example 10.1.10 Large-sample Mixture Variances](./101_point_estimation.md#node-slkl4m8) · [Delta-Contamination Model](./102_robustness.md#node-bazw9hn)
+**🔗 See also:** [Theorem 7.3.17 — statement: conditioning on a sufficient statistic](./73_methods_of_evaluating_estimators.md#node-aixo4xg) · [Example 10.1.10 — large-sample mixture variances](./101_point_estimation.md#node-slkl4m8) · [Example 10.2.1 — criterion 2: δ-contamination model](./102_robustness.md#node-bazw9hn)
 
 <br>
 
 <a id="node-tvfka2r"></a>
 
-###### Phương sai Binomial Beta
+###### Example 4.4.8 — variance calculation via total variance
+<sub>Ví dụ 4.4.8 — tính phương sai bằng luật phương sai toàn phần</sub>
 
 <p align="center"><kbd><img src="assets/qirp5x7a0wi.png" width="80%"></kbd></p>
 
