@@ -3,6 +3,40 @@
 📊 **Progress:** `24` Notes | `32` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**24 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Lý thuyết thông tin](#node-v5xo1lp)
+2. [Định nghĩa lượng thông tin](#node-x3trgeb)
+3. [Định nghĩa Entropy](#node-4sycxea)
+4. [Entropy và độ dài mã](#node-q281q0o)
+5. [Entropy: Bits và Nats](#node-elslwki)
+6. [Entropy: Thước đo sự hỗn loạn](#node-kxh9r4e)
+7. [Xấp xỉ Stirling và Entropy](#node-ezq1odt)
+8. [Microstate, Macrostate, Trọng số](#node-lzssfch)
+9. [Đối chiếu Entropy Thông tin Vật lý](#node-nrk591v)
+10. [Entropy và Phân phối Xác suất](#node-4o27gpm)
+11. [Tối ưu Entropy và Hàm Lagrangian](#node-hhyh07u)
+12. [Mở rộng PDF biến liên tục](#node-r4hbo0k)
+13. [Entropy vi phân](#node-1l1fbic)
+14. [Phân phối chuẩn entropy tối đa](#node-71bnwai)
+15. [Entropy phân phối Gauss](#node-veonl24)
+16. [Entropy có điều kiện](#node-3i7z68a)
+17. [KL Divergence](#node-c9tv275)
+18. [Hàm lồi: Đạo hàm bậc hai](#node-2akd8za)
+19. [Bất đẳng thức Jensen](#node-nvpf8to)
+20. [KL-divergence và tính chất](#node-hh2wohi)
+21. [Nén dữ liệu và Entropy thông tin](#node-fl1grsl)
+22. [Ước lượng độ phân kỳ KL](#node-1tako5e)
+23. [Đo lường độc lập bằng KL-divergence](#node-9aycafp)
+24. [Giảm bất định của thông tin tương hỗ](#node-rhe33yu)
+
+---
+
 <a id="node-1s9eyw1"></a>
 
 <br>
