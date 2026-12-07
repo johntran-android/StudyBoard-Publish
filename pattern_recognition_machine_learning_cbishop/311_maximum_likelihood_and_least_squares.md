@@ -12,12 +12,16 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Optimal Prediction with Gaussian Noise](#node-wsglxqn) |
-| 2 | [Gaussian Noise and Multimodal Distributions](#node-1wtfw5p) |
-| 3 | [Likelihood and Error Functions](#node-urnjdcs) |
-| 4 | [Maximum Likelihood and Gradient](#node-ogc31vz) |
-| 5 | [Bias Parameter w0 Derivation](#node-ftju6pw) |
-| 6 | [Maximum Likelihood Noise Precision β_ML](#node-vz4hsaf) |
+| | **Gaussian noise model** · Mô hình nhiễu Gaussian |
+| 1 | [Gaussian noise — optimal prediction under squared loss](#node-wsglxqn)<br><sub>Nhiễu Gaussian — dự đoán tối ưu với tổn thất bình phương</sub> |
+| 2 | [Gaussian noise — unimodal limitation and mixture models](#node-1wtfw5p)<br><sub>Nhiễu Gaussian — hạn chế đơn đỉnh và mô hình hỗn hợp</sub> |
+| | **Maximum likelihood estimation of weight vector w** · Ước lượng hợp lý cực đại cho vector trọng số w |
+| 3 | [MLE for w — (1/2): log-likelihood and sum-of-squares error](#node-urnjdcs)<br><sub>MLE cho w — (1/2): log-hợp lý và sai số tổng bình phương</sub> |
+| 4 | [MLE for w — (2/2): gradient and stationary point](#node-ogc31vz)<br><sub>MLE cho w — (2/2): gradient và điểm dừng</sub> |
+| | **Bias parameter w₀** · Tham số điều chỉnh w₀ |
+| 5 | [Bias parameter w₀ — derivation from gradient](#node-ftju6pw)<br><sub>Tham số điều chỉnh w₀ — biến đổi từ gradient</sub> |
+| | **Maximum likelihood estimation of noise precision β** · Ước lượng hợp lý cực đại cho độ chính xác β |
+| 6 | [MLE for β — derivation of noise precision estimator](#node-vz4hsaf)<br><sub>MLE cho β — biến đổi ước lượng độ chính xác nhiễu</sub> |
 
 ---
 
@@ -135,7 +139,8 @@
 
 <a id="node-wsglxqn"></a>
 
-## Optimal Prediction with Gaussian Noise
+## Gaussian noise — optimal prediction under squared loss
+<sub>Nhiễu Gaussian — dự đoán tối ưu với tổn thất bình phương</sub>
 
 <p align="center"><kbd><img src="assets/2rls6cmh4h4.png" width="80%"></kbd></p>
 
@@ -298,13 +303,14 @@
 > - Trong Bishop mục 1.5.5, kết quả này được chứng minh trực tiếp bằng giải tích biến phân (hoặc hằng đẳng thức thêm bớt E[t|x]): E[(t - y(x))²] = E[(t - E[t|x])²] + E[(E[t|x] - y(x))²], phần sau triệt tiêu khi và chỉ khi y(x) = E[t|x] mà không cần viện dẫn gián tiếp qua Bayes risk.
 > - Khi sang mục 3.3 (Bayesian linear regression), dự đoán tối ưu dưới squared loss vẫn là mean của predictive distribution, nhưng lúc đó predictive distribution p(t|x, D) sẽ tính bằng cách integrate out w qua posterior p(w|D).
 
-**🔗 See also:** [Predicting Values and Linear Models](./310_linear_regression_and_basis_functions.md#node-btnn2z0) · [3.3.2 Predictive distribution](./332_predictive_distribution.md#node-wdjepxb) · [Iterative Reweighted Least Squares](./433_iterative_reweighted_least_squares.md#node-2ut4slh)
+**🔗 See also:** [Introduction — problem setup and predictive distribution](./310_linear_regression_and_basis_functions.md#node-btnn2z0) · [3.3.2 Predictive distribution](./332_predictive_distribution.md#node-wdjepxb) · [Interpretation of IRLS — meaning: connection to weighted least squares with unequal variances](./433_iterative_reweighted_least_squares.md#node-2ut4slh)
 
 <br>
 
 <a id="node-1wtfw5p"></a>
 
-### Gaussian Noise and Multimodal Distributions
+### Gaussian noise — unimodal limitation and mixture models
+<sub>Nhiễu Gaussian — hạn chế đơn đỉnh và mô hình hỗn hợp</sub>
 
 <p align="center"><kbd><img src="assets/59fgkkhkh25.png" width="80%"></kbd></p>
 
@@ -319,7 +325,8 @@
 
 <a id="node-urnjdcs"></a>
 
-#### Likelihood and Error Functions
+#### MLE for w — (1/2): log-likelihood and sum-of-squares error
+<sub>MLE cho w — (1/2): log-hợp lý và sai số tổng bình phương</sub>
 
 <p align="center"><kbd><img src="assets/ynx4k47y1k.png" width="80%"></kbd></p>
 
@@ -475,13 +482,14 @@
 > - Làm rõ giả định về sự phân bố của nhiễu (noise) `εi` dẫn đến phân bố của biến mục tiêu `Ti`.
 > - Nhấn mạnh tính chất 'đơn điệu' của hàm log là lý do để chuyển từ tối đa hóa likelihood sang log-likelihood.
 
-**🔗 See also:** [Bias Parameter and Basis Function](./310_linear_regression_and_basis_functions.md#node-6p1u6u8) · [Maximum Likelihood Noise Precision β_ML](#node-vz4hsaf) · [Section 3.3.1 Parameter Distribution](./331_bayesian_linear_regression.md#node-59lqws3) · [Tính toán hàm evidence](./351_evaluation_of_the_evidence_function.md#node-u15ayc8) · [Ex 3.5 Lagrange Multipliers in Regularization](./37_exercises.md#node-tu3cct2) · [Newton-Raphson for Linear Regression](./433_iterative_reweighted_least_squares.md#node-m7p2qhb)
+**🔗 See also:** [Basis models — bias parameter and vector formulation](./310_linear_regression_and_basis_functions.md#node-6p1u6u8) · [MLE for β — derivation of noise precision estimator](#node-vz4hsaf) · [Section 3.3.1 — motivation: frequentist versus Bayesian approach](./331_bayesian_linear_regression.md#node-59lqws3) · [Marginal likelihood — definition and integral over parameters](./351_evaluation_of_the_evidence_function.md#node-u15ayc8) · [Exercise 3.5 — equivalence via KKT conditions](./37_exercises.md#node-tu3cct2) · [Newton-Raphson for linear regression — derivation: gradient, Hessian, and exact solution](./433_iterative_reweighted_least_squares.md#node-m7p2qhb)
 
 <br>
 
 <a id="node-ogc31vz"></a>
 
-##### Maximum Likelihood and Gradient
+##### MLE for w — (2/2): gradient and stationary point
+<sub>MLE cho w — (2/2): gradient và điểm dừng</sub>
 
 <p align="center"><kbd><img src="assets/8t7yqz68igq.png" width="80%"></kbd></p>
 
@@ -818,13 +826,14 @@
 > **💡 Deeper notes**
 > - Để ma trận ΦᵀΦ khả nghịch (invertible), điều kiện ngầm định là ma trận thiết kế Φ phải có full column rank (nghĩa là số mẫu N ≥ số tham số M và các hàm cơ sở độc lập tuyến tính trên tập dữ liệu). Trong trường hợp M > N hoặc dữ liệu suy biến, cần dùng SVD để tính pseudo-inverse tổng quát.
 
-**🔗 See also:** [Ex 3.2 Orthogonal Projection and Least Squares](./37_exercises.md#node-2dv7p1f) · [Ex 3.6  MLE Hồi quy Đa biến](./37_exercises.md#node-cq8t94f) · [Gradient of Logistic Error Function](./432_logistic_regression.md#node-to86xxj) · [Section 4.3.6 Canonical Link Functions](./436_canonical_link_function.md#node-tn8x82z) · [Số lượng tham số hiệu dụng](./353_effective_number_of_parameters.md#node-jdgevif)
+**🔗 See also:** [Exercise 3.2 — geometric derivation via projection matrix](./37_exercises.md#node-2dv7p1f) · [Exercise 3.6 — MLE derivation for matrix parameter W](./37_exercises.md#node-cq8t94f) · [Error function gradient — derivation (2/2)](./432_logistic_regression.md#node-to86xxj) · [Section 4.3.6 — motivation and error gradient pattern](./436_canonical_link_function.md#node-tn8x82z) · [Effective parameters γ — shrinkage of w_MAP along eigenvectors](./353_effective_number_of_parameters.md#node-jdgevif)
 
 <br>
 
 <a id="node-ftju6pw"></a>
 
-###### Bias Parameter w0 Derivation
+###### Bias parameter w₀ — derivation from gradient
+<sub>Tham số điều chỉnh w₀ — biến đổi từ gradient</sub>
 
 <p align="center"><kbd><img src="assets/56zc94csmfj.png" width="80%"></kbd></p>
 
@@ -927,7 +936,8 @@
 
 <a id="node-vz4hsaf"></a>
 
-###### Maximum Likelihood Noise Precision β_ML
+###### MLE for β — derivation of noise precision estimator
+<sub>MLE cho β — biến đổi ước lượng độ chính xác nhiễu</sub>
 
 <p align="center"><kbd><img src="assets/fpmku0735s.png" width="80%"></kbd></p>
 
@@ -1015,7 +1025,7 @@
 >
 > Phần giải thích của bạn cực kỳ chi tiết, chính xác và đào sâu vấn đề một cách xuất sắc, từ việc trình bày bước đạo hàm đến việc làm rõ ý nghĩa thống kê của 1/β_ML và liên hệ chặt chẽ với câu kết luận trong sách. Để bản ghi chú hoàn hảo hơn, bạn có thể nhắc lại định nghĩa đầy đủ của E_D(w) ngay từ đầu phần đạo hàm để người đọc dễ theo dõi hơn.
 
-**🔗 See also:** [Likelihood and Error Functions](#node-urnjdcs) · [Bayesian and Maximum Likelihood Variance](./353_effective_number_of_parameters.md#node-tdezntx)
+**🔗 See also:** [MLE for w — (1/2): log-likelihood and sum-of-squares error](#node-urnjdcs) · [Degrees of freedom — interpretation of N - γ in variance formula](./353_effective_number_of_parameters.md#node-tdezntx)
 
 <br>
 
