@@ -8,13 +8,15 @@
 
 ### 🗺️ Bản đồ mục này
 
-**5 note · 2 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**5 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [Section 5.5.7 Soft Weight Sharing](#node-qpm55s6) · ▶ [Video 1: Tại sao cần để mạng tự học cách chia sẻ trọng số? — Soft Weight Sharing §5.5.7 (phần 1)](https://www.youtube.com/watch?v=856zuU_VmJg)
-2. [Mixture of Gaussians Regularizer](#node-biftuft)
-3. [Error Function Derivatives with Priors](#node-hyin3tw) · ▶ [Video 2: Soft weight sharing tự động gom cụm trọng số thế nào? (phần 2)](https://www.youtube.com/watch?v=2aWLf4m1SxY)
-4. [Soft Weight Sharing Derivatives](#node-co99q0y)
-5. [Softmax Parameterization of Mixture Weights](#node-ivqbtiv)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Section 5.5.7 Soft Weight Sharing](#node-qpm55s6) | [▶ Video 1](https://www.youtube.com/watch?v=856zuU_VmJg)<br><sub>Tại sao cần để mạng tự học cách chia sẻ trọng số? — Soft Weight Sharing §5.5.7 (phần 1)</sub> |
+| 2 | [Mixture of Gaussians Regularizer](#node-biftuft) |  |
+| 3 | [Error Function Derivatives with Priors](#node-hyin3tw) | [▶ Video 2](https://www.youtube.com/watch?v=2aWLf4m1SxY)<br><sub>Soft weight sharing tự động gom cụm trọng số thế nào? (phần 2)</sub> |
+| 4 | [Soft Weight Sharing Derivatives](#node-co99q0y) |  |
+| 5 | [Softmax Parameterization of Mixture Weights](#node-ivqbtiv) |  |
 
 ---
 
