@@ -14,43 +14,50 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Đạo hàm tự động](#node-szfrhlz) |
-| 2 | [Chain Rule và Auto Diff](#node-6dy29kl) |
-| 3 | [Chế độ tiến phân biệt tự động](#node-owtj0k2) |
-| 4 | [Đồ thị tính toán hàm](#node-8kvl1h0) |
-| 5 | [Mode Forward Đạo hàm theo hướng](#node-m3rfdci) |
-| 6 | [Đạo hàm xuôi tự động](#node-qwdmdov) |
-| 7 | [Tự động hóa vi phân](#node-6izc9q2) |
-| 8 | [Tính đạo hàm song song](#node-4szczss) |
-| 9 | [Chi phí tính toán gradient](#node-2c4zey1) |
-| 10 | [Triển khai Đạo hàm Tự động](#node-3mxd71o) |
-| 11 | [Backpropagation và Đạo hàm ngược](#node-yo2a3su) |
-| 12 | [Biến Adjoint (Backward Mode)](#node-2ip03iv) |
-| 13 | [Quy tắc chuỗi đảo ngược](#node-sg5w9ko) |
-| 14 | [Cộng dồn Gradient Backprop](#node-kn7p3hd) |
-| 15 | [Node Finalized và Backpropagation](#node-ttdwriw) |
-| 16 | [Chế độ đạo hàm tự động](#node-tptlh3w) |
-| 17 | [Minh họa chế độ ngược](#node-eru092w) |
-| 18 | [Độ phức tạp Reverse/Forward](#node-1kebxnc) |
-| 19 | [Kĩ thuật Checkpointing](#node-bbguhtd) |
-| 20 | [Jacobian hàm vector](#node-d2hzq64) |
-| 21 | [Vi phân tự động hàm tách rời](#node-z03hjvl) |
-| 22 | [Gradient Hàm Phân Tách Tô Màu](#node-ooabjdi) |
-| 23 | [Tối ưu hóa đạo hàm](#node-dh6ihgh) |
-| 24 | [Tính Jacobian Forward Mode](#node-2qrqups) |
-| 25 | [Reverse mode tính Jacobian](#node-uamnzcf) |
-| 26 | [AD nghịch đảo Jacobian thưa](#node-s7r8ypk) |
-| 27 | [Forward mode tính J(x)p](#node-yd7auop) |
-| 28 | [Tính Hessian: Forward Mode](#node-f7bn6sb) |
-| 29 | [Quy tắc cộng Dpxi Dpqxi](#node-gbqu4db) |
-| 30 | [Đạo hàm biến đổi đơn vị](#node-nkc0iap) |
-| 31 | [Tính Hessian Forward Mode](#node-yv1lzbb) |
-| 32 | [Chi phí Hessian Forward Mode](#node-b1lwl1i) |
-| 33 | [Tích Hessian-vector Chế độ Tiến](#node-5qh15d0) |
-| 34 | [Hessian Forward Mode Hàm Đơn Biến](#node-jjxagix) |
-| 35 | [Hessian Vector Chế độ ngược](#node-mzm0ovb) |
-| 36 | [Tính toán ma trận Hessian](#node-vr0h89b) |
-| 37 | [Giới hạn vi phân tự động](#node-7vpdp9k) |
+| | **Foundations of automatic differentiation** · Cơ sở của vi phân tự động |
+| 1 | [Foundations of AD — motivation and analytic versus numerical derivatives](#node-szfrhlz)<br><sub>Cơ sở AD — động lực và so sánh đạo hàm giải tích với đạo hàm số</sub> |
+| 2 | [Foundations of AD — elementary operations and the chain rule](#node-6dy29kl)<br><sub>Cơ sở AD — các phép toán cơ bản và quy tắc chuỗi</sub> |
+| | **Forward mode for gradient computation** · Chế độ tiến để tính gradient |
+| 3 | [Forward mode — computational graph and forward sweep definition](#node-owtj0k2)<br><sub>Chế độ tiến — đồ thị tính toán và định nghĩa lượt duyệt tiến</sub> |
+| 4 | [Forward mode — graph representation of elementary evaluations](#node-8kvl1h0)<br><sub>Chế độ tiến — biểu diễn đồ thị các bước tính toán cơ bản</sub> |
+| 5 | [Forward mode — tracking directional derivatives along seed directions](#node-m3rfdci)<br><sub>Chế độ tiến — theo dõi đạo hàm theo hướng với vector mầm</sub> |
+| 6 | [Forward mode — step evaluation using the chain rule](#node-qwdmdov)<br><sub>Chế độ tiến — tính toán từng bước dựa trên quy tắc chuỗi</sub> |
+| 7 | [Forward mode — automatic construction and memory management](#node-6izc9q2)<br><sub>Chế độ tiến — xây dựng tự động và quản lý bộ nhớ</sub> |
+| 8 | [Forward mode — simultaneous evaluation of function and derivative rules](#node-4szczss)<br><sub>Chế độ tiến — quy tắc tính đồng thời giá trị hàm và đạo hàm</sub> |
+| 9 | [Forward mode — computational complexity for full gradient evaluation](#node-2c4zey1)<br><sub>Chế độ tiến — độ phức tạp tính toán cho toàn bộ gradient</sub> |
+| 10 | [Forward mode — algorithmic implementation summary](#node-3mxd71o)<br><sub>Chế độ tiến — tóm tắt triển khai thuật toán</sub> |
+| | **Reverse mode for gradient computation** · Chế độ ngược để tính gradient |
+| 11 | [Reverse mode — motivation and two-sweep workflow](#node-yo2a3su)<br><sub>Chế độ ngược — động lực và quy trình hai lượt duyệt</sub> |
+| 12 | [Reverse mode — adjoint variables definition and initialization](#node-2ip03iv)<br><sub>Chế độ ngược — định nghĩa và khởi tạo các biến adjoint</sub> |
+| 13 | [Reverse mode — adjoint update rule via total differentiation](#node-sg5w9ko)<br><sub>Chế độ ngược — quy tắc cập nhật adjoint qua vi phân toàn phần</sub> |
+| 14 | [Reverse mode — gradient accumulation across multiple child branches](#node-kn7p3hd)<br><sub>Chế độ ngược — cộng dồn gradient qua nhiều nhánh con</sub> |
+| 15 | [Reverse mode — finalized nodes and reverse propagation](#node-ttdwriw)<br><sub>Chế độ ngược — các nút hoàn tất và lan truyền ngược</sub> |
+| 16 | [Reverse mode — structural comparison with forward mode](#node-tptlh3w)<br><sub>Chế độ ngược — so sánh cấu trúc với chế độ tiến</sub> |
+| 17 | [Reverse mode — execution example on a scalar function](#node-eru092w)<br><sub>Chế độ ngược — ví dụ thực thi trên hàm vô hướng</sub> |
+| 18 | [Reverse mode — time complexity advantages for scalar functions](#node-1kebxnc)<br><sub>Chế độ ngược — ưu thế độ phức tạp thời gian cho hàm vô hướng</sub> |
+| 19 | [Reverse mode — checkpointing for memory reduction](#node-bbguhtd)<br><sub>Chế độ ngược — kỹ thuật checkpointing để tiết kiệm bộ nhớ</sub> |
+| | **Computing Jacobians for vector-valued functions** · Tính ma trận Jacobian cho hàm vector |
+| 20 | [Jacobian computation — extension to vector-valued functions](#node-d2hzq64)<br><sub>Tính Jacobian — mở rộng cho các hàm giá trị vector</sub> |
+| 21 | [Jacobian computation — motivation for partially separable functions](#node-z03hjvl)<br><sub>Tính Jacobian — động lực cho các hàm phân tách một phần</sub> |
+| 22 | [Jacobian computation — partially separable structures and column grouping](#node-ooabjdi)<br><sub>Tính Jacobian — cấu trúc phân tách một phần và gom nhóm cột</sub> |
+| 23 | [Jacobian computation — derivative optimization considerations](#node-dh6ihgh)<br><sub>Tính Jacobian — lưu ý về tối ưu hóa đạo hàm</sub> |
+| 24 | [Jacobian computation — forward mode for Jacobian columns](#node-2qrqups)<br><sub>Tính Jacobian — chế độ tiến để tính các cột Jacobian</sub> |
+| 25 | [Jacobian computation — reverse mode for transposed Jacobian products](#node-uamnzcf)<br><sub>Tính Jacobian — chế độ ngược cho tích ma trận Jacobian chuyển vị</sub> |
+| 26 | [Jacobian computation — reverse mode on sparse Jacobians via coloring](#node-s7r8ypk)<br><sub>Tính Jacobian — chế độ ngược cho Jacobian thưa dùng kỹ thuật tô màu</sub> |
+| 27 | [Jacobian computation — jacobian-vector products and hybrid evaluation](#node-yd7auop)<br><sub>Tính Jacobian — tích Jacobian-vector và cách tính kết hợp</sub> |
+| | **Second derivatives via forward mode** · Đạo hàm cấp hai qua chế độ tiến |
+| 28 | [Second derivatives (forward) — directional second derivatives definition](#node-f7bn6sb)<br><sub>Đạo hàm cấp hai (tiến) — định nghĩa đạo hàm cấp hai theo hướng</sub> |
+| 29 | [Second derivatives (forward) — differentiation rule for addition](#node-gbqu4db)<br><sub>Đạo hàm cấp hai (tiến) — quy tắc đạo hàm cho phép cộng</sub> |
+| 30 | [Second derivatives (forward) — differentiation rule for unary operations](#node-nkc0iap)<br><sub>Đạo hàm cấp hai (tiến) — quy tắc đạo hàm cho phép biến đổi đơn ngôi</sub> |
+| 31 | [Second derivatives (forward) — entrywise Hessian evaluation via seed pairs](#node-yv1lzbb)<br><sub>Đạo hàm cấp hai (tiến) — tính từng phần tử Hessian qua cặp vector mầm</sub> |
+| 32 | [Second derivatives (forward) — computational cost and sparsity savings](#node-b1lwl1i)<br><sub>Đạo hàm cấp hai (tiến) — chi phí tính toán và lợi ích từ tính thưa</sub> |
+| 33 | [Second derivatives (forward) — computing Hessian-vector products](#node-5qh15d0)<br><sub>Đạo hàm cấp hai (tiến) — tính tích Hessian-vector</sub> |
+| 34 | [Second derivatives (forward) — univariate formulation along search directions](#node-jjxagix)<br><sub>Đạo hàm cấp hai (tiến) — dạng hàm đơn biến dọc theo hướng tìm kiếm</sub> |
+| | **Second derivatives via reverse mode** · Đạo hàm cấp hai qua chế độ ngược |
+| 35 | [Second derivatives (reverse) — hessian-vector product via gradient of directional derivative](#node-mzm0ovb)<br><sub>Đạo hàm cấp hai (ngược) — tích Hessian-vector qua gradient của đạo hàm theo hướng</sub> |
+| 36 | [Second derivatives (reverse) — full Hessian evaluation and computational complexity](#node-vr0h89b)<br><sub>Đạo hàm cấp hai (ngược) — tính toàn bộ Hessian và độ phức tạp tính toán</sub> |
+| | **Limitations of automatic differentiation** · Hạn chế của vi phân tự động |
+| 37 | [Limitations of AD — practical challenges and constraints](#node-7vpdp9k)<br><sub>Hạn chế của AD — thách thức và hạn chế trong thực tế</sub> |
 
 </details>
 
@@ -83,7 +90,8 @@
 
 <a id="node-szfrhlz"></a>
 
-## Đạo hàm tự động
+## Foundations of AD — motivation and analytic versus numerical derivatives
+<sub>Cơ sở AD — động lực và so sánh đạo hàm giải tích với đạo hàm số</sub>
 
 <p align="center"><kbd><img src="assets/9kjk8ompgk.png" width="80%"></kbd></p>
 
@@ -126,7 +134,8 @@
 
 <a id="node-6dy29kl"></a>
 
-### Chain Rule và Auto Diff
+### Foundations of AD — elementary operations and the chain rule
+<sub>Cơ sở AD — các phép toán cơ bản và quy tắc chuỗi</sub>
 
 <p align="center"><kbd><img src="assets/pke5qydlc3.png" width="80%"></kbd></p>
 
@@ -206,7 +215,8 @@
 
 <a id="node-owtj0k2"></a>
 
-#### Chế độ tiến phân biệt tự động
+#### Forward mode — computational graph and forward sweep definition
+<sub>Chế độ tiến — đồ thị tính toán và định nghĩa lượt duyệt tiến</sub>
 
 <p align="center"><kbd><img src="assets/rertvfr2ogn.png" width="80%"></kbd></p>
 
@@ -253,7 +263,8 @@
 
 <a id="node-8kvl1h0"></a>
 
-##### Đồ thị tính toán hàm
+##### Forward mode — graph representation of elementary evaluations
+<sub>Chế độ tiến — biểu diễn đồ thị các bước tính toán cơ bản</sub>
 
 <p align="center"><kbd><img src="assets/g7dva01sjog.png" width="80%"></kbd></p>
 
@@ -261,7 +272,8 @@
 
 <a id="node-m3rfdci"></a>
 
-###### Mode Forward Đạo hàm theo hướng
+###### Forward mode — tracking directional derivatives along seed directions
+<sub>Chế độ tiến — theo dõi đạo hàm theo hướng với vector mầm</sub>
 
 <p align="center"><kbd><img src="assets/sbrum4l4uys.png" width="80%"></kbd></p>
 
@@ -362,7 +374,8 @@
 
 <a id="node-qwdmdov"></a>
 
-###### Đạo hàm xuôi tự động
+###### Forward mode — step evaluation using the chain rule
+<sub>Chế độ tiến — tính toán từng bước dựa trên quy tắc chuỗi</sub>
 
 <p align="center"><kbd><img src="assets/dbp0nkzxof9.png" width="80%"></kbd></p>
 
@@ -460,7 +473,8 @@
 
 <a id="node-6izc9q2"></a>
 
-###### Tự động hóa vi phân
+###### Forward mode — automatic construction and memory management
+<sub>Chế độ tiến — xây dựng tự động và quản lý bộ nhớ</sub>
 
 <p align="center"><kbd><img src="assets/y1xqij82alc.png" width="80%"></kbd></p>
 
@@ -499,7 +513,8 @@
 
 <a id="node-4szczss"></a>
 
-###### Tính đạo hàm song song
+###### Forward mode — simultaneous evaluation of function and derivative rules
+<sub>Chế độ tiến — quy tắc tính đồng thời giá trị hàm và đạo hàm</sub>
 
 <p align="center"><kbd><img src="assets/6vjyw3wzqgy.png" width="80%"></kbd></p>
 
@@ -546,7 +561,8 @@
 
 <a id="node-2c4zey1"></a>
 
-###### Chi phí tính toán gradient
+###### Forward mode — computational complexity for full gradient evaluation
+<sub>Chế độ tiến — độ phức tạp tính toán cho toàn bộ gradient</sub>
 
 <p align="center"><kbd><img src="assets/9v0no4tbo1k.png" width="80%"></kbd></p>
 
@@ -607,7 +623,8 @@
 
 <a id="node-3mxd71o"></a>
 
-###### Triển khai Đạo hàm Tự động
+###### Forward mode — algorithmic implementation summary
+<sub>Chế độ tiến — tóm tắt triển khai thuật toán</sub>
 
 <p align="center"><kbd><img src="assets/9yi7sdt346w.png" width="80%"></kbd></p>
 
@@ -615,7 +632,8 @@
 
 <a id="node-yo2a3su"></a>
 
-###### Backpropagation và Đạo hàm ngược
+###### Reverse mode — motivation and two-sweep workflow
+<sub>Chế độ ngược — động lực và quy trình hai lượt duyệt</sub>
 
 <p align="center"><kbd><img src="assets/axjhxpy9lst.png" width="80%"></kbd></p>
 
@@ -667,7 +685,8 @@
 
 <a id="node-2ip03iv"></a>
 
-###### Biến Adjoint (Backward Mode)
+###### Reverse mode — adjoint variables definition and initialization
+<sub>Chế độ ngược — định nghĩa và khởi tạo các biến adjoint</sub>
 
 <p align="center"><kbd><img src="assets/nf1t9kvm3e.png" width="80%"></kbd></p>
 
@@ -699,7 +718,8 @@
 
 <a id="node-sg5w9ko"></a>
 
-###### Quy tắc chuỗi đảo ngược
+###### Reverse mode — adjoint update rule via total differentiation
+<sub>Chế độ ngược — quy tắc cập nhật adjoint qua vi phân toàn phần</sub>
 
 <p align="center"><kbd><img src="assets/e4iwuflfqc.png" width="80%"></kbd></p>
 
@@ -782,7 +802,8 @@
 
 <a id="node-kn7p3hd"></a>
 
-###### Cộng dồn Gradient Backprop
+###### Reverse mode — gradient accumulation across multiple child branches
+<sub>Chế độ ngược — cộng dồn gradient qua nhiều nhánh con</sub>
 
 <p align="center"><kbd><img src="assets/jgrochys8li.png" width="80%"></kbd></p>
 
@@ -820,7 +841,8 @@
 
 <a id="node-ttdwriw"></a>
 
-###### Node Finalized và Backpropagation
+###### Reverse mode — finalized nodes and reverse propagation
+<sub>Chế độ ngược — các nút hoàn tất và lan truyền ngược</sub>
 
 <p align="center"><kbd><img src="assets/ua9i6hv1yvd.png" width="80%"></kbd></p>
 
@@ -859,7 +881,8 @@
 
 <a id="node-tptlh3w"></a>
 
-###### Chế độ đạo hàm tự động
+###### Reverse mode — structural comparison with forward mode
+<sub>Chế độ ngược — so sánh cấu trúc với chế độ tiến</sub>
 
 <p align="center"><kbd><img src="assets/cjf9tnz24t.png" width="80%"></kbd></p>
 
@@ -889,7 +912,8 @@
 
 <a id="node-eru092w"></a>
 
-###### Minh họa chế độ ngược
+###### Reverse mode — execution example on a scalar function
+<sub>Chế độ ngược — ví dụ thực thi trên hàm vô hướng</sub>
 
 <p align="center"><kbd><img src="assets/jfzuva7mif.png" width="80%"></kbd></p>
 
@@ -906,7 +930,8 @@
 
 <a id="node-1kebxnc"></a>
 
-###### Độ phức tạp Reverse/Forward
+###### Reverse mode — time complexity advantages for scalar functions
+<sub>Chế độ ngược — ưu thế độ phức tạp thời gian cho hàm vô hướng</sub>
 
 <p align="center"><kbd><img src="assets/41yv5cb901x.png" width="80%"></kbd></p>
 
@@ -925,7 +950,8 @@
 
 <a id="node-bbguhtd"></a>
 
-###### Kĩ thuật Checkpointing
+###### Reverse mode — checkpointing for memory reduction
+<sub>Chế độ ngược — kỹ thuật checkpointing để tiết kiệm bộ nhớ</sub>
 
 <p align="center"><kbd><img src="assets/rulivug9xoc.png" width="80%"></kbd></p>
 
@@ -964,7 +990,8 @@
 
 <a id="node-d2hzq64"></a>
 
-###### Jacobian hàm vector
+###### Jacobian computation — extension to vector-valued functions
+<sub>Tính Jacobian — mở rộng cho các hàm giá trị vector</sub>
 
 <p align="center"><kbd><img src="assets/3e2qgkrq7wv.png" width="80%"></kbd></p>
 
@@ -987,7 +1014,8 @@
 
 <a id="node-z03hjvl"></a>
 
-###### Vi phân tự động hàm tách rời
+###### Jacobian computation — motivation for partially separable functions
+<sub>Tính Jacobian — động lực cho các hàm phân tách một phần</sub>
 
 <p align="center"><kbd><img src="assets/7a0qsrxiaem.png" width="80%"></kbd></p>
 
@@ -999,7 +1027,8 @@
 
 <a id="node-ooabjdi"></a>
 
-###### Gradient Hàm Phân Tách Tô Màu
+###### Jacobian computation — partially separable structures and column grouping
+<sub>Tính Jacobian — cấu trúc phân tách một phần và gom nhóm cột</sub>
 
 <p align="center"><kbd><img src="assets/hmuixhqcdzc.png" width="80%"></kbd></p>
 
@@ -1090,13 +1119,14 @@
 >
 > Đây chính là J(x)ᵀe
 
-**🔗 See also:** [AD nghịch đảo Jacobian thưa](#node-s7r8ypk)
+**🔗 See also:** [Jacobian computation — reverse mode on sparse Jacobians via coloring](#node-s7r8ypk)
 
 <br>
 
 <a id="node-dh6ihgh"></a>
 
-###### Tối ưu hóa đạo hàm
+###### Jacobian computation — derivative optimization considerations
+<sub>Tính Jacobian — lưu ý về tối ưu hóa đạo hàm</sub>
 
 <p align="center"><kbd><img src="assets/88v49iedpg.png" width="80%"></kbd></p>
 
@@ -1107,7 +1137,8 @@
 
 <a id="node-2qrqups"></a>
 
-###### Tính Jacobian Forward Mode
+###### Jacobian computation — forward mode for Jacobian columns
+<sub>Tính Jacobian — chế độ tiến để tính các cột Jacobian</sub>
 
 <p align="center"><kbd><img src="assets/e59d2awkth.png" width="80%"></kbd></p>
 
@@ -1145,7 +1176,8 @@
 
 <a id="node-uamnzcf"></a>
 
-###### Reverse mode tính Jacobian
+###### Jacobian computation — reverse mode for transposed Jacobian products
+<sub>Tính Jacobian — chế độ ngược cho tích ma trận Jacobian chuyển vị</sub>
 
 <p align="center"><kbd><img src="assets/nvdtrobnwd.png" width="80%"></kbd></p>
 
@@ -1215,7 +1247,8 @@
 
 <a id="node-s7r8ypk"></a>
 
-###### AD nghịch đảo Jacobian thưa
+###### Jacobian computation — reverse mode on sparse Jacobians via coloring
+<sub>Tính Jacobian — chế độ ngược cho Jacobian thưa dùng kỹ thuật tô màu</sub>
 
 <p align="center"><kbd><img src="assets/95ohi1ew4so.png" width="80%"></kbd></p>
 
@@ -1245,13 +1278,14 @@
 >
 > Với reverse mode, mỗi lần ta có một hàng của J(x)
 
-**🔗 See also:** [Gradient Hàm Phân Tách Tô Màu](#node-ooabjdi)
+**🔗 See also:** [Jacobian computation — partially separable structures and column grouping](#node-ooabjdi)
 
 <br>
 
 <a id="node-yd7auop"></a>
 
-###### Forward mode tính J(x)p
+###### Jacobian computation — jacobian-vector products and hybrid evaluation
+<sub>Tính Jacobian — tích Jacobian-vector và cách tính kết hợp</sub>
 
 <p align="center"><kbd><img src="assets/yontvxbg5qf.png" width="80%"></kbd></p>
 
@@ -1283,7 +1317,8 @@
 
 <a id="node-f7bn6sb"></a>
 
-###### Tính Hessian: Forward Mode
+###### Second derivatives (forward) — directional second derivatives definition
+<sub>Đạo hàm cấp hai (tiến) — định nghĩa đạo hàm cấp hai theo hướng</sub>
 
 <p align="center"><kbd><img src="assets/6rpqqky9us.png" width="80%"></kbd></p>
 
@@ -1328,7 +1363,8 @@
 
 <a id="node-gbqu4db"></a>
 
-###### Quy tắc cộng Dpxi Dpqxi
+###### Second derivatives (forward) — differentiation rule for addition
+<sub>Đạo hàm cấp hai (tiến) — quy tắc đạo hàm cho phép cộng</sub>
 
 <p align="center"><kbd><img src="assets/wafrgwowdqd.png" width="80%"></kbd></p>
 
@@ -1368,7 +1404,8 @@
 
 <a id="node-nkc0iap"></a>
 
-###### Đạo hàm biến đổi đơn vị
+###### Second derivatives (forward) — differentiation rule for unary operations
+<sub>Đạo hàm cấp hai (tiến) — quy tắc đạo hàm cho phép biến đổi đơn ngôi</sub>
 
 <p align="center"><kbd><img src="assets/l7f0a0q1hcp.png" width="80%"></kbd></p>
 
@@ -1422,7 +1459,8 @@
 
 <a id="node-yv1lzbb"></a>
 
-###### Tính Hessian Forward Mode
+###### Second derivatives (forward) — entrywise Hessian evaluation via seed pairs
+<sub>Đạo hàm cấp hai (tiến) — tính từng phần tử Hessian qua cặp vector mầm</sub>
 
 <p align="center"><kbd><img src="assets/zydy29qrxe.png" width="80%"></kbd></p>
 
@@ -1466,7 +1504,8 @@
 
 <a id="node-b1lwl1i"></a>
 
-###### Chi phí Hessian Forward Mode
+###### Second derivatives (forward) — computational cost and sparsity savings
+<sub>Đạo hàm cấp hai (tiến) — chi phí tính toán và lợi ích từ tính thưa</sub>
 
 <p align="center"><kbd><img src="assets/7xzt5hf2w99.png" width="80%"></kbd></p>
 
@@ -1498,7 +1537,8 @@
 
 <a id="node-5qh15d0"></a>
 
-###### Tích Hessian-vector Chế độ Tiến
+###### Second derivatives (forward) — computing Hessian-vector products
+<sub>Đạo hàm cấp hai (tiến) — tính tích Hessian-vector</sub>
 
 <p align="center"><kbd><img src="assets/hep4jdmn37l.png" width="80%"></kbd></p>
 
@@ -1519,7 +1559,8 @@
 
 <a id="node-jjxagix"></a>
 
-###### Hessian Forward Mode Hàm Đơn Biến
+###### Second derivatives (forward) — univariate formulation along search directions
+<sub>Đạo hàm cấp hai (tiến) — dạng hàm đơn biến dọc theo hướng tìm kiếm</sub>
 
 <p align="center"><kbd><img src="assets/k92ac6sq44p.png" width="80%"></kbd></p>
 
@@ -1549,7 +1590,8 @@
 
 <a id="node-mzm0ovb"></a>
 
-###### Hessian Vector Chế độ ngược
+###### Second derivatives (reverse) — hessian-vector product via gradient of directional derivative
+<sub>Đạo hàm cấp hai (ngược) — tích Hessian-vector qua gradient của đạo hàm theo hướng</sub>
 
 <p align="center"><kbd><img src="assets/2pgtzcq23yz.png" width="80%"></kbd></p>
 
@@ -1630,7 +1672,8 @@
 
 <a id="node-vr0h89b"></a>
 
-###### Tính toán ma trận Hessian
+###### Second derivatives (reverse) — full Hessian evaluation and computational complexity
+<sub>Đạo hàm cấp hai (ngược) — tính toàn bộ Hessian và độ phức tạp tính toán</sub>
 
 <p align="center"><kbd><img src="assets/2z3bqxzn81i.png" width="80%"></kbd></p>
 
@@ -1663,7 +1706,8 @@
 
 <a id="node-7vpdp9k"></a>
 
-###### Giới hạn vi phân tự động
+###### Limitations of AD — practical challenges and constraints
+<sub>Hạn chế của AD — thách thức và hạn chế trong thực tế</sub>
 
 <p align="center"><kbd><img src="assets/5ksoy7bqac3.png" width="80%"></kbd></p>
 
