@@ -8,10 +8,12 @@
 
 ### 🗺️ Bản đồ mục này
 
-**2 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**2 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [K-Class Linear Discriminant Functions](#node-yhoheyw)
-2. [Convexity of Decision Regions](#node-87ovmkb)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [K-Class Linear Discriminant Functions](#node-yhoheyw) |
+| 2 | [Convexity of Decision Regions](#node-87ovmkb) |
 
 ---
 
