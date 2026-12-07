@@ -3,6 +3,20 @@
 📊 **Progress:** `4` Notes | `9` Screenshots | `4` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**4 note · 4 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Consistent Gaussian Priors](#node-v9n8uuf) · ▶ [Video 1: Vì sao weight decay không nhất quán khi co giãn đầu vào?](https://www.youtube.com/watch?v=W_XXQCusF6Q) · ▶ [Video 2: Vì sao cần lambda riêng cho từng layer trong L2 regularization?](https://www.youtube.com/watch?v=fGd-ViSTpuo)
+2. [Section 5.5 Regularization in Neural Networks](#node-coru8dg)
+3. [Improper Priors on Bias Parameters](#node-wbjhok5) · ▶ [Video 3: Vì sao không phạt bias dẫn đến tiên nghiệm không hợp lệ?](https://youtu.be/y3SUVfjJbPc)
+4. [Improper Priors for Bias Parameters](#node-wsg2852) · ▶ [Video 4: Hyperparameter của weight và bias định hình hàm số mạng thế nào?](https://www.youtube.com/watch?v=dgb3RYacT4g)
+
+---
+
 <a id="node-vq3vs93"></a>
 
 <br>
@@ -10,6 +24,8 @@
 <a id="node-v9n8uuf"></a>
 
 ## Consistent Gaussian Priors
+
+> ▶ **Video 1–2/4** bắt đầu ở note này (note 1/4) · [Video 3 ↓](#node-wbjhok5) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/ndokuysk5i.png" width="80%"></kbd></p>
 
@@ -314,6 +330,8 @@
 
 #### Improper Priors on Bias Parameters
 
+> ▶ **Video 3/4** bắt đầu ở note này (note 3/4) · [↑ Video 1](#node-v9n8uuf) · [Video 4 ↓](#node-wsg2852) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/067nls38qb5u.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -462,6 +480,8 @@
 <a id="node-wsg2852"></a>
 
 ##### Improper Priors for Bias Parameters
+
+> ▶ **Video 4/4** bắt đầu ở note này (note 4/4) · [↑ Video 3](#node-wbjhok5) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/067nls38qb5u.png" width="80%"></kbd></p>
 
