@@ -3,6 +3,23 @@
 📊 **Progress:** `7` Notes | `9` Screenshots | `5` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**7 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Kernel density estimators](#node-k0xl2ap)
+2. [Mean and Variance Approximation](#node-6oxyzg3)
+3. [Density Estimate Formula](#node-a23maxi)
+4. [K-nearest-neighbour and Kernel Density](#node-qwd8kis)
+5. [Parzen Window Density Estimation](#node-dubqlij)
+6. [Gaussian Kernel Density Model](#node-4yvjv01)
+7. [Kernel Density and Parzen Estimator](#node-5wbga1e)
+
+---
+
 <a id="node-ztg9jqd"></a>
 
 <br>
