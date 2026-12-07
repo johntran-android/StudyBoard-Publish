@@ -3,6 +3,27 @@
 📊 **Progress:** `11` Notes | `15` Screenshots | `11` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**11 note · 1 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Section 3.4 Bayesian Model Comparison](#node-4d86aho)
+2. [Bayesian Model Comparison](#node-mg5ehv8) · ▶ [Video 1: Bayesian Model Comparison](https://www.youtube.com/watch?v=tycNSi6cf2E)
+3. [Model Evidence and Bayes Factor](#node-5ef8t75)
+4. [Predictive Distribution as Mixture](#node-n24grkd)
+5. [Model Selection and Model Evidence](#node-tmo40n6)
+6. [Model Evidence and Marginal Likelihood](#node-dmy6nc7)
+7. [Model Evidence Approximation](#node-qzhn5db)
+8. [Marginal Likelihood Approximation](#node-3bm8r68)
+9. [Model Evidence and Complexity](#node-l55vqkg)
+10. [Bayesian Model Comparison](#node-7rkr8xy)
+11. [Độ nhạy của model evidence](#node-w40fj3i)
+
+---
+
 <a id="node-8mjaf9g"></a>
 
 <br>
@@ -49,6 +70,8 @@
 <a id="node-mg5ehv8"></a>
 
 ### Bayesian Model Comparison
+
+> ▶ **Video 1/1** bắt đầu ở note này (note 2/11) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/tglphu0ktj.png" width="80%"></kbd></p>
 
