@@ -3,6 +3,37 @@
 📊 **Progress:** `19` Notes | `23` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**19 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Hàm khả năng - Thu gọn dữ liệu](#node-x6wqaks) |
+| 2 | [Định nghĩa Hàm Khả Năng](#node-ttrbtni) |
+| 3 | [Hàm Hợp Lý Vector Rời Rạc](#node-v3l3i2d) |
+| 4 | [Hàm khả năng biến liên tục](#node-rzcdx1x) |
+| 5 | [Lập luận PMF nhị thức âm](#node-14n5hfc) |
+| 6 | [Nguyên lý Hợp lý](#node-kr518ye) |
+| 7 | [Suy luận fiducial](#node-qlgywct) |
+| 8 | [Phân phối fiducial chuẩn](#node-zz9vhcc) |
+| 9 | [Khái niệm Bằng chứng Thử nghiệm](#node-y3ovm38) |
+| 10 | [Nguyên lý thống kê đủ](#node-hr9vr6y) |
+| 11 | [Nguyên lý điều kiện](#node-42ksxxb) |
+| 12 | [Nguyên lý Điều kiện qua Thí nghiệm](#node-awo9vdb) |
+| 13 | [Mở rộng Nguyên lý Hợp lý](#node-m3lnwpx) |
+| 14 | [Chứng minh Định lý Birnbaum](#node-vayutvo) |
+| 15 | [Quy tắc Dừng: Thông tin dư thừa](#node-5cnv1rr) |
+| 16 | [Tương đương thông tin thống kê đủ](#node-ft3sp1e) |
+| 17 | [Hạn chế Nguyên lý Thống kê Đủ](#node-3fske3j) |
+| 18 | [Dư lượng và nguyên lý đủ](#node-bzw6508) |
+| 19 | [Nguyên lý Điều kiện](#node-s0mg8pj) |
+
+---
+
 <a id="node-exsbikw"></a>
 
 <br>
