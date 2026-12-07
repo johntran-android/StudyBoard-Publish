@@ -8,18 +8,20 @@
 
 ### 🗺️ Bản đồ mục này
 
-**10 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**10 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Phân phối Gaussian](#node-7gzn07s)
-2. [Kì vọng Phân phối Chuẩn](#node-4gtwvy6)
-3. [MGF, moment, phương sai Chuẩn](#node-rfebos3)
-4. [PDF Gaussian Đa Biến](#node-40ke7sj)
-5. [Ký hiệu vector và mẫu ngẫu nhiên](#node-yyj622u)
-6. [Hàm hợp lý và phân phối Chuẩn](#node-xm5nidw)
-7. [Ước lượng Tham số Likelihood](#node-0k0d9g2)
-8. [MLE phân phối chuẩn](#node-alwk6lh)
-9. [Sai lệch phương sai MLE](#node-1g51yok)
-10. [Ước lượng không chệch phương sai](#node-wki4nv2)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Phân phối Gaussian](#node-7gzn07s) |
+| 2 | [Kì vọng Phân phối Chuẩn](#node-4gtwvy6) |
+| 3 | [MGF, moment, phương sai Chuẩn](#node-rfebos3) |
+| 4 | [PDF Gaussian Đa Biến](#node-40ke7sj) |
+| 5 | [Ký hiệu vector và mẫu ngẫu nhiên](#node-yyj622u) |
+| 6 | [Hàm hợp lý và phân phối Chuẩn](#node-xm5nidw) |
+| 7 | [Ước lượng Tham số Likelihood](#node-0k0d9g2) |
+| 8 | [MLE phân phối chuẩn](#node-alwk6lh) |
+| 9 | [Sai lệch phương sai MLE](#node-1g51yok) |
+| 10 | [Ước lượng không chệch phương sai](#node-wki4nv2) |
 
 ---
 
