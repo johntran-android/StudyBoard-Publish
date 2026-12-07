@@ -3,6 +3,20 @@
 📊 **Progress:** `4` Notes | `9` Screenshots | `4` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**4 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Tính toán hàm evidence](#node-u15ayc8)
+2. [Hessian of Regularized Error Function](#node-vpu7vqs)
+3. [Log Marginal Likelihood Derivation](#node-ddcs0pi)
+4. [Figure 3.14 Model Evidence Plot](#node-4tg7rkk)
+
+---
+
 <a id="node-xdok45p"></a>
 
 <br>
