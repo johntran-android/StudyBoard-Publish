@@ -3,6 +3,28 @@
 📊 **Progress:** `10` Notes | `15` Screenshots | `1` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**10 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Họ Phân phối Exponential](#node-vx6ku00) |
+| 2 | [Binomial thuộc exponential family](#node-327dwlx) |
+| 3 | [Định lý Họ mũ](#node-zfho9z1) |
+| 4 | [Kì vọng phân phối nhị thức](#node-o1w51w2) |
+| 5 | [Phân Phối Normal Họ Hàm Mũ](#node-7eyobyz) |
+| 6 | [Tập hỗ trợ gia đình mũ](#node-iid8zor) |
+| 7 | [Không gian tham số tự nhiên](#node-rieim5a) |
+| 8 | [Hội tụ tích phân Normal](#node-xlswd6l) |
+| 9 | [Full và Curved Exponent Family](#node-c354uly) |
+| 10 | [Xấp xỉ Chuẩn Poisson](#node-k4w282h) |
+
+---
+
 <a id="node-05anyjt"></a>
 
 <br>
