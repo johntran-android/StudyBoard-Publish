@@ -12,25 +12,25 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| | **Mục 12.3.1 — Mô hình tuyến tính tổng quát (GLM)** | |
-| 1 | [Mô hình GLM — động lực từ mô hình chuẩn có điều kiện](#node-idv2zz5) |  |
-| 2 | [Mô hình GLM — ba thành phần cấu thành](#node-64gqvcq) | [▶ Video 1](https://www.youtube.com/watch?v=Ti80vUWcbrA)<br><sub>Vì sao hồi quy logistic và tuyến tính đều là GLM?</sub> |
-| | **Mô hình hồi quy logistic** | |
-| 3 | [Hồi quy logistic — định nghĩa dưới dạng GLM với liên kết logit](#node-2jk3h1m) |  |
-| 4 | [Hồi quy logistic — đạo hàm và tính đơn điệu của π(x)](#node-yvpngir) |  |
-| 5 | [Hồi quy logistic — ý nghĩa các tham số α và β](#node-yj423vu) | [▶ Video 2](https://www.youtube.com/watch?v=5y9ZCdAOOfo)<br><sub>Tham số alpha và beta trong logistic regression có ý nghĩa gì?</sub> |
-| | **Mô hình Probit và các hàm liên kết khác** | |
-| 6 | [Hàm liên kết khác — mở rộng qua các hàm CDF như Probit](#node-7hcnyrb) |  |
-| | **Mục 12.3.2 — Ước lượng hợp lý cực đại** | |
-| 7 | [Ước lượng MLE — động lực và so sánh với bình phương bé nhất](#node-b0gitdr) |  |
-| 8 | [Ước lượng MLE — thiết lập hàm hợp lý cho dữ liệu Bernoulli](#node-g8x43qt) | [▶ Video 3](https://www.youtube.com/watch?v=c7g727RW818)<br><sub>Xây dựng likelihood của Logistics Regression như thế nào? (phần 1)</sub> |
-| 9 | [Ước lượng MLE — tính duy nhất và hiện tượng không tồn tại nghiệm](#node-k5kkz46) | [▶ Video 4](https://youtu.be/ciIfBvGwo9w)<br><sub>Vì sao MLE của Logistic Regression không tồn tại với extreme data?</sub> |
-| | **Ví dụ 12.3.1 — Dữ liệu tàu Challenger** | |
-| 10 | [Ví dụ 12.3.1 — xây dựng hàm log-likelihood cho dữ liệu Challenger](#node-z2j5ode) | [▶ Video 5](https://www.youtube.com/watch?v=ep2pXPzn1IQ)<br><sub>Làm sao logistic regression dự đoán thảm họa tàu Challenger ở 31°F?</sub> |
-| | **Hàm hợp lý cho dữ liệu gộp** | |
-| 11 | [Dữ liệu gộp — thiết lập hàm hợp lý dạng nhị thức](#node-qjr2c3j) |  |
-| | **Ma trận thông tin Fisher và suy luận tiệm cận** | |
-| 12 | [Ma trận thông tin — xấp xỉ phương sai tiệm cận của ước lượng MLE](#node-80qqvj8) |  |
+| | **Generalized linear models** · Mô hình tuyến tính tổng quát | |
+| 1 | [GLM — motivation from conditional normal model](#node-idv2zz5)<br><sub>GLM — động lực từ mô hình chuẩn có điều kiện</sub> |  |
+| 2 | [GLM — three defining components](#node-64gqvcq)<br><sub>GLM — ba thành phần cấu thành</sub> | [▶ Video 1](https://www.youtube.com/watch?v=Ti80vUWcbrA)<br><sub>Vì sao hồi quy logistic và tuyến tính đều là GLM?</sub> |
+| | **Logistic regression model** · Mô hình hồi quy logistic | |
+| 3 | [Logistic regression — definition via logit link](#node-2jk3h1m)<br><sub>Hồi quy logistic — định nghĩa qua liên kết logit</sub> |  |
+| 4 | [Logistic regression — derivative and monotonicity of π(x)](#node-yvpngir)<br><sub>Hồi quy logistic — đạo hàm và tính đơn điệu của π(x)</sub> |  |
+| 5 | [Logistic regression — interpretation of parameters α and β](#node-yj423vu)<br><sub>Hồi quy logistic — ý nghĩa của tham số α và β</sub> | [▶ Video 2](https://www.youtube.com/watch?v=5y9ZCdAOOfo)<br><sub>Tham số alpha và beta trong logistic regression có ý nghĩa gì?</sub> |
+| | **Alternative link functions** · Các hàm liên kết khác | |
+| 6 | [Alternative links — probit and other CDF links](#node-7hcnyrb)<br><sub>Hàm liên kết khác — probit và các liên kết dạng CDF</sub> |  |
+| | **Maximum likelihood estimation in logistic regression** · Ước lượng hợp lý cực đại trong hồi quy logistic | |
+| 7 | [Logistic MLE — motivation and comparison with least squares](#node-b0gitdr)<br><sub>MLE logistic — động lực và so sánh với bình phương bé nhất</sub> |  |
+| 8 | [Logistic MLE — likelihood for Bernoulli observations](#node-g8x43qt)<br><sub>MLE logistic — hàm hợp lý cho quan sát Bernoulli</sub> | [▶ Video 3](https://www.youtube.com/watch?v=c7g727RW818)<br><sub>Xây dựng likelihood của Logistics Regression như thế nào? (phần 1)</sub> |
+| 9 | [Logistic MLE — uniqueness and non-existence conditions](#node-k5kkz46)<br><sub>MLE logistic — tính duy nhất và điều kiện vô nghiệm</sub> | [▶ Video 4](https://youtu.be/ciIfBvGwo9w)<br><sub>Vì sao MLE của Logistic Regression không tồn tại với extreme data?</sub> |
+| | **Example 12.3.1 — Challenger O-ring data** · Ví dụ 12.3.1 — Dữ liệu vòng đệm Challenger | |
+| 10 | [Example 12.3.1 — log-likelihood and estimation](#node-z2j5ode)<br><sub>Ví dụ 12.3.1 — hàm log-likelihood và ước lượng</sub> | [▶ Video 5](https://www.youtube.com/watch?v=ep2pXPzn1IQ)<br><sub>Làm sao logistic regression dự đoán thảm họa tàu Challenger ở 31°F?</sub> |
+| | **Grouped binomial data** · Dữ liệu nhị thức gộp | |
+| 11 | [Grouped data — binomial likelihood formulation](#node-qjr2c3j)<br><sub>Dữ liệu gộp — thiết lập hàm hợp lý dạng nhị thức</sub> |  |
+| | **Asymptotic inference for logistic regression** · Suy luận tiệm cận cho hồi quy logistic | |
+| 12 | [Asymptotic inference — information matrix and standard errors](#node-80qqvj8)<br><sub>Suy luận tiệm cận — ma trận thông tin và sai số chuẩn</sub> |  |
 
 ---
 
@@ -40,7 +40,8 @@
 
 <a id="node-idv2zz5"></a>
 
-## Mô hình GLM — động lực từ mô hình chuẩn có điều kiện
+## GLM — motivation from conditional normal model
+<sub>GLM — động lực từ mô hình chuẩn có điều kiện</sub>
 
 <p align="center"><kbd><img src="assets/lat8kn7q8o9.png" width="80%"></kbd></p>
 
@@ -87,7 +88,8 @@
 
 <a id="node-64gqvcq"></a>
 
-### Mô hình GLM — ba thành phần cấu thành
+### GLM — three defining components
+<sub>GLM — ba thành phần cấu thành</sub>
 
 > ▶ **Video 1/5** bắt đầu ở note này (note 2/12) · [Video 2 ↓](#node-yj423vu) · [🗺️ Bản đồ](#ban-do)
 
@@ -136,7 +138,8 @@
 
 <a id="node-2jk3h1m"></a>
 
-#### Hồi quy logistic — định nghĩa dưới dạng GLM với liên kết logit
+#### Logistic regression — definition via logit link
+<sub>Hồi quy logistic — định nghĩa qua liên kết logit</sub>
 
 <p align="center"><kbd><img src="assets/h2abxjr6pl8.png" width="80%"></kbd></p>
 
@@ -375,7 +378,8 @@
 
 <a id="node-yvpngir"></a>
 
-##### Hồi quy logistic — đạo hàm và tính đơn điệu của π(x)
+##### Logistic regression — derivative and monotonicity of π(x)
+<sub>Hồi quy logistic — đạo hàm và tính đơn điệu của π(x)</sub>
 
 <p align="center"><kbd><img src="assets/s0ali1c4u1.png" width="80%"></kbd></p>
 
@@ -520,7 +524,8 @@
 
 <a id="node-yj423vu"></a>
 
-###### Hồi quy logistic — ý nghĩa các tham số α và β
+###### Logistic regression — interpretation of parameters α and β
+<sub>Hồi quy logistic — ý nghĩa của tham số α và β</sub>
 
 > ▶ **Video 2/5** bắt đầu ở note này (note 5/12) · [↑ Video 1](#node-64gqvcq) · [Video 3 ↓](#node-g8x43qt) · [🗺️ Bản đồ](#ban-do)
 
@@ -648,7 +653,8 @@
 
 <a id="node-7hcnyrb"></a>
 
-###### Hàm liên kết khác — mở rộng qua các hàm CDF như Probit
+###### Alternative links — probit and other CDF links
+<sub>Hàm liên kết khác — probit và các liên kết dạng CDF</sub>
 
 <p align="center"><kbd><img src="assets/shy5mw2e26.png" width="80%"></kbd></p>
 
@@ -720,13 +726,14 @@
 > **💡 Deeper notes**
 > - Hàm liên kết (link function) g(π) thực chất là hàm nghịch đảo của CDF được chọn, tức g(π) = F^(-1)(π); do đó với CDF Gumbel (loại cực trị), hàm nghịch đảo của nó sẽ cho ra log-log hoặc complementary log-log (cloglog) link.
 
-**🔗 See also:** [Hàm phân phối Logistics](./15_distribution_function.md#node-b5jxnwe)
+**🔗 See also:** [Example 1.5.5 — continuous CDF of logistic distribution](./15_distribution_function.md#node-b5jxnwe)
 
 <br>
 
 <a id="node-b0gitdr"></a>
 
-###### Ước lượng MLE — động lực và so sánh với bình phương bé nhất
+###### Logistic MLE — motivation and comparison with least squares
+<sub>MLE logistic — động lực và so sánh với bình phương bé nhất</sub>
 
 <p align="center"><kbd><img src="assets/mc1ifslbcln.png" width="80%"></kbd></p>
 
@@ -781,7 +788,8 @@
 
 <a id="node-g8x43qt"></a>
 
-###### Ước lượng MLE — thiết lập hàm hợp lý cho dữ liệu Bernoulli
+###### Logistic MLE — likelihood for Bernoulli observations
+<sub>MLE logistic — hàm hợp lý cho quan sát Bernoulli</sub>
 
 > ▶ **Video 3/5** bắt đầu ở note này (note 8/12) · [↑ Video 2](#node-yj423vu) · [Video 4 ↓](#node-k5kkz46) · [🗺️ Bản đồ](#ban-do)
 
@@ -1080,7 +1088,8 @@
 
 <a id="node-k5kkz46"></a>
 
-###### Ước lượng MLE — tính duy nhất và hiện tượng không tồn tại nghiệm
+###### Logistic MLE — uniqueness and non-existence conditions
+<sub>MLE logistic — tính duy nhất và điều kiện vô nghiệm</sub>
 
 > ▶ **Video 4/5** bắt đầu ở note này (note 9/12) · [↑ Video 3](#node-g8x43qt) · [Video 5 ↓](#node-z2j5ode) · [🗺️ Bản đồ](#ban-do)
 
@@ -1333,7 +1342,8 @@
 
 <a id="node-z2j5ode"></a>
 
-###### Ví dụ 12.3.1 — xây dựng hàm log-likelihood cho dữ liệu Challenger
+###### Example 12.3.1 — log-likelihood and estimation
+<sub>Ví dụ 12.3.1 — hàm log-likelihood và ước lượng</sub>
 
 > ▶ **Video 5/5** bắt đầu ở note này (note 10/12) · [↑ Video 4](#node-k5kkz46) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -1490,7 +1500,8 @@
 
 <a id="node-qjr2c3j"></a>
 
-###### Dữ liệu gộp — thiết lập hàm hợp lý dạng nhị thức
+###### Grouped data — binomial likelihood formulation
+<sub>Dữ liệu gộp — thiết lập hàm hợp lý dạng nhị thức</sub>
 
 <p align="center"><kbd><img src="assets/n2guny6xcs.png" width="80%"></kbd></p>
 
@@ -1567,7 +1578,8 @@
 
 <a id="node-80qqvj8"></a>
 
-###### Ma trận thông tin — xấp xỉ phương sai tiệm cận của ước lượng MLE
+###### Asymptotic inference — information matrix and standard errors
+<sub>Suy luận tiệm cận — ma trận thông tin và sai số chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/80ito8o4ypf.png" width="80%"></kbd></p>
 
