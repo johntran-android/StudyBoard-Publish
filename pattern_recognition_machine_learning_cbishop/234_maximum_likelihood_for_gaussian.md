@@ -12,10 +12,13 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Ước lượng MLE Normal đa biến](#node-elojjdn) |
-| 2 | [Ước lượng trung bình Max Likelihood](#node-53j0a1h) |
-| 3 | [Tối ưu ma trận Σ^mle](#node-wr2lmcm) |
-| 4 | [Tính chệch của ước lượng MLE](#node-q7ai715) |
+| | **Maximum likelihood formulation for Gaussian** · Thiết lập bài toán MLE cho phân phối chuẩn |
+| 1 | [MLE formulation — problem setup and review](#node-elojjdn)<br><sub>Thiết lập MLE — đặt bài toán và ôn tập</sub> |
+| | **Maximum likelihood estimators for μ and Σ** · Ước lượng MLE cho μ và Σ |
+| 2 | [Gaussian MLEs — solving for mean vector μ](#node-53j0a1h)<br><sub>MLE cho phân phối chuẩn — giải tìm vector kỳ vọng μ</sub> |
+| 3 | [Gaussian MLEs — covariance matrix result Σ](#node-wr2lmcm)<br><sub>MLE cho phân phối chuẩn — kết quả ma trận hiệp phương sai Σ</sub> |
+| | **Bias of maximum likelihood estimators** · Độ chệch của các ước lượng MLE |
+| 4 | [Bias of MLEs — evaluating expectations of μ_ML and Σ_ML](#node-q7ai715)<br><sub>Độ chệch của MLE — tính kỳ vọng của μ_ML và Σ_ML</sub> |
 
 ---
 
@@ -25,7 +28,8 @@
 
 <a id="node-elojjdn"></a>
 
-## Ước lượng MLE Normal đa biến
+## MLE formulation — problem setup and review
+<sub>Thiết lập MLE — đặt bài toán và ôn tập</sub>
 
 <p align="center"><kbd><img src="assets/gzm9t7txiu5.png" width="80%"></kbd></p>
 
@@ -363,7 +367,8 @@
 
 <a id="node-53j0a1h"></a>
 
-### Ước lượng trung bình Max Likelihood
+### Gaussian MLEs — solving for mean vector μ
+<sub>MLE cho phân phối chuẩn — giải tìm vector kỳ vọng μ</sub>
 
 <p align="center"><kbd><img src="assets/nsj6glcn1tl.png" width="80%"></kbd></p>
 
@@ -471,7 +476,8 @@
 
 <a id="node-wr2lmcm"></a>
 
-#### Tối ưu ma trận Σ^mle
+#### Gaussian MLEs — covariance matrix result Σ
+<sub>MLE cho phân phối chuẩn — kết quả ma trận hiệp phương sai Σ</sub>
 
 <p align="center"><kbd><img src="assets/kmsfj0l13s.png" width="80%"></kbd></p>
 
@@ -482,7 +488,8 @@
 
 <a id="node-q7ai715"></a>
 
-##### Tính chệch của ước lượng MLE
+##### Bias of MLEs — evaluating expectations of μ_ML and Σ_ML
+<sub>Độ chệch của MLE — tính kỳ vọng của μ_ML và Σ_ML</sub>
 
 <p align="center"><kbd><img src="assets/p3qbakh5888.png" width="80%"></kbd></p>
 
