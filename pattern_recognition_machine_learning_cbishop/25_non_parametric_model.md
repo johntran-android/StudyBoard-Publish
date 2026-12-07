@@ -3,6 +3,21 @@
 📊 **Progress:** `5` Notes | `5` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**5 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Nonparametric Methods](#node-eh32du2)
+2. [Histogram Density Estimation](#node-qmfgqko)
+3. [Figure 2.24 Histogram Density Estimation](#node-5hc2uov)
+4. [Histogram and Curse of Dimensionality](#node-s4k3w6a)
+5. [Bài học về bề rộng bin histogram](#node-81wvgz2)
+
+---
+
 <a id="node-1avcivj"></a>
 
 <br>
