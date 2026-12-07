@@ -12,29 +12,38 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Vecto Ngẫu nhiên Đa biến](#node-z3s9u2p) |  |
-| 2 | [PMF cho vector rời rạc](#node-kno8x44) |  |
-| 3 | [Hàm vô hướng của vector ngẫu nhiên](#node-96puc6j) |  |
-| 4 | [Phân phối biên và có điều kiện](#node-rh0qyqi) |  |
-| 5 | [Hàm mật độ xác suất liên hợp](#node-nr41f74) |  |
-| 6 | [Phân phối đồng thời và kỳ vọng](#node-o4skwck) |  |
-| 7 | [Hàm mật độ có điều kiện](#node-6widx3r) |  |
-| 8 | [Phân phối đa thức và nhị thức](#node-ywhue8g) |  |
-| 9 | [Ví dụ phân phối đa thức xí ngầu](#node-gbjb2zx) |  |
-| 10 | [Định lý Đa thức tổng quát](#node-4mnv9w1) |  |
-| 11 | [Liên hệ phân phối Đa thức-Nhị thức](#node-12z2ovs) |  |
-| 12 | [Phân phối đa thức có điều kiện](#node-ffhuho6) |  |
-| 13 | [Hiệp phương sai âm vector đa thức](#node-00f7vz9) |  |
-| 14 | [Độc lập vector biến ngẫu nhiên](#node-ag4s266) |  |
-| 15 | [Sự độc lập tương hỗ và từng cặp](#node-reqi8yp) |  |
-| 16 | [Các định lý độc lập n biến](#node-151qbd1) |  |
-| 17 | [Tổng biến ngẫu nhiên Gamma](#node-08ciur5) |  |
-| 18 | [Hàm sinh momen tổ hợp tuyến tính](#node-wv5kgnt) |  |
-| 19 | [Chứng minh tổng biến chuẩn](#node-uaywczk) | [▶ Video 1](https://www.youtube.com/watch?v=Aq3dsND50OA)<br><sub>Tại sao tổ hợp tuyến tính biến Normal độc lập là Normal?</sub> |
-| 20 | [Khái quát tính độc lập biến ngẫu nhiên](#node-hvcrd7p) |  |
-| 21 | [Biến đổi hàm mật độ không 1-1](#node-mokq7p0) |  |
-| 22 | [Lời nhắc quay lại](#node-cdhes1j) |  |
-| 23 | [Thống kê thứ tự](#node-7d519ii) |  |
+| | **Multivariate random vectors** · Vector ngẫu nhiên đa biến | |
+| 1 | [Multivariate vectors — motivation from bivariate to multivariate](#node-z3s9u2p)<br><sub>Vector đa biến — động lực từ hai biến sang đa biến</sub> |  |
+| 2 | [Multivariate vectors — discrete random vectors and joint PMF](#node-kno8x44)<br><sub>Vector đa biến — vector ngẫu nhiên rời rạc và PMF đồng thời</sub> |  |
+| 3 | [Multivariate vectors — scalar functions of vectors and LOTUS](#node-96puc6j)<br><sub>Vector đa biến — hàm vô hướng của vector và LOTUS</sub> |  |
+| 4 | [Multivariate vectors — marginal and conditional distributions](#node-rh0qyqi)<br><sub>Vector đa biến — phân phối biên và có điều kiện</sub> |  |
+| | **Continuous multivariate distribution example** · Ví dụ phân phối liên tục đa biến | |
+| 5 | [Continuous example — joint PDF normalization and event probability](#node-nr41f74)<br><sub>Ví dụ liên tục — chuẩn hóa PDF đồng thời và xác suất biến cố</sub> |  |
+| 6 | [Continuous example — marginal PDF and joint expectation](#node-o4skwck)<br><sub>Ví dụ liên tục — PDF biên và kỳ vọng tích</sub> |  |
+| 7 | [Continuous example — conditional PDF](#node-6widx3r)<br><sub>Ví dụ liên tục — PDF có điều kiện</sub> |  |
+| | **Multinomial distribution** · Phân phối đa thức | |
+| 8 | [Multinomial distribution — definition and joint PMF](#node-ywhue8g)<br><sub>Phân phối đa thức — định nghĩa và PMF đồng thời</sub> |  |
+| 9 | [Multinomial distribution — example of rolling a biased die](#node-gbjb2zx)<br><sub>Phân phối đa thức — ví dụ tung xí ngầu không đều</sub> |  |
+| 10 | [Multinomial distribution — multinomial Theorem and total probability](#node-4mnv9w1)<br><sub>Phân phối đa thức — định lý Đa thức và tổng xác suất bằng một</sub> |  |
+| 11 | [Multinomial distribution — marginal distribution is Binomial](#node-12z2ovs)<br><sub>Phân phối đa thức — phân phối biên là phân phối Nhị thức</sub> |  |
+| 12 | [Multinomial distribution — conditional distribution of subvectors](#node-ffhuho6)<br><sub>Phân phối đa thức — phân phối có điều kiện của vector con</sub> |  |
+| 13 | [Multinomial distribution — negative covariance between components](#node-00f7vz9)<br><sub>Phân phối đa thức — hiệp phương sai âm giữa các thành phần</sub> |  |
+| | **Mutual independence of random vectors** · Độc lập tương hỗ của vector ngẫu nhiên | |
+| 14 | [Mutual independence — definition for random vectors](#node-ag4s266)<br><sub>Độc lập tương hỗ — định nghĩa cho vector ngẫu nhiên</sub> |  |
+| 15 | [Mutual independence — comparison with pairwise independence](#node-reqi8yp)<br><sub>Độc lập tương hỗ — so sánh với độc lập từng cặp</sub> |  |
+| | **MGFs of sums of independent variables** · MGF của tổng các biến độc lập | |
+| 16 | [MGFs of sums — expectations of products and MGF of sums](#node-151qbd1)<br><sub>MGF của tổng — kỳ vọng tích và MGF của tổng</sub> |  |
+| 17 | [MGFs of sums — sum of independent Gamma variables](#node-08ciur5)<br><sub>MGF của tổng — tổng các biến Gamma độc lập</sub> |  |
+| | **Corollary 4.6.9 — MGF of linear combinations** · Hệ quả 4.6.9 — MGF của tổ hợp tuyến tính | |
+| 18 | [Corollary 4.6.9 — statement and proof](#node-wv5kgnt)<br><sub>Hệ quả 4.6.9 — phát biểu và chứng minh</sub> |  |
+| 19 | [Corollary 4.6.9 — proof that linear combinations of normals are normal](#node-uaywczk)<br><sub>Hệ quả 4.6.9 — chứng minh tổ hợp tuyến tính biến chuẩn là chuẩn</sub> | [▶ Video 1](https://www.youtube.com/watch?v=Aq3dsND50OA)<br><sub>Tại sao tổ hợp tuyến tính biến Normal độc lập là Normal?</sub> |
+| | **Generalizing independence criteria** · Khái quát tiêu chuẩn độc lập | |
+| 20 | [Independence criteria — factorization theorem and transformations](#node-hvcrd7p)<br><sub>Tiêu chuẩn độc lập — định lý tách nhân tử và phép biến đổi</sub> |  |
+| | **Multivariate transformations** · Phép biến đổi đa biến | |
+| 21 | [Multivariate transformations — generalization of non one-to-one transformations](#node-mokq7p0)<br><sub>Phép biến đổi đa biến — khái quát biến đổi không đơn ánh</sub> |  |
+| 22 | [Multivariate transformations — example](#node-cdhes1j)<br><sub>Phép biến đổi đa biến — ví dụ áp dụng</sub> |  |
+| | **Order statistics** · Thống kê thứ tự | |
+| 23 | [Order statistics — introduction](#node-7d519ii)<br><sub>Thống kê thứ tự — giới thiệu</sub> |  |
 
 ---
 
@@ -44,7 +53,8 @@
 
 <a id="node-z3s9u2p"></a>
 
-## Vecto Ngẫu nhiên Đa biến
+## Multivariate vectors — motivation from bivariate to multivariate
+<sub>Vector đa biến — động lực từ hai biến sang đa biến</sub>
 
 <p align="center"><kbd><img src="assets/49m6x5y8wn4.png" width="80%"></kbd></p>
 
@@ -72,7 +82,8 @@
 
 <a id="node-kno8x44"></a>
 
-### PMF cho vector rời rạc
+### Multivariate vectors — discrete random vectors and joint PMF
+<sub>Vector đa biến — vector ngẫu nhiên rời rạc và PMF đồng thời</sub>
 
 <p align="center"><kbd><img src="assets/8ojya0tt9wq.png" width="80%"></kbd></p>
 
@@ -317,7 +328,8 @@
 
 <a id="node-96puc6j"></a>
 
-#### Hàm vô hướng của vector ngẫu nhiên
+#### Multivariate vectors — scalar functions of vectors and LOTUS
+<sub>Vector đa biến — hàm vô hướng của vector và LOTUS</sub>
 
 <p align="center"><kbd><img src="assets/up8w8nk6999.png" width="80%"></kbd></p>
 
@@ -361,7 +373,8 @@
 
 <a id="node-rh0qyqi"></a>
 
-##### Phân phối biên và có điều kiện
+##### Multivariate vectors — marginal and conditional distributions
+<sub>Vector đa biến — phân phối biên và có điều kiện</sub>
 
 <p align="center"><kbd><img src="assets/fhdllr4d1sj.png" width="80%"></kbd></p>
 
@@ -384,7 +397,8 @@
 
 <a id="node-nr41f74"></a>
 
-###### Hàm mật độ xác suất liên hợp
+###### Continuous example — joint PDF normalization and event probability
+<sub>Ví dụ liên tục — chuẩn hóa PDF đồng thời và xác suất biến cố</sub>
 
 <p align="center"><kbd><img src="assets/qch2y9qe2vk.png" width="80%"></kbd></p>
 
@@ -507,7 +521,8 @@
 
 <a id="node-o4skwck"></a>
 
-###### Phân phối đồng thời và kỳ vọng
+###### Continuous example — marginal PDF and joint expectation
+<sub>Ví dụ liên tục — PDF biên và kỳ vọng tích</sub>
 
 <p align="center"><kbd><img src="assets/4ile8f7hdja.png" width="80%"></kbd></p>
 
@@ -588,7 +603,8 @@
 
 <a id="node-6widx3r"></a>
 
-###### Hàm mật độ có điều kiện
+###### Continuous example — conditional PDF
+<sub>Ví dụ liên tục — PDF có điều kiện</sub>
 
 <p align="center"><kbd><img src="assets/8ibflhw5n8o.png" width="80%"></kbd></p>
 
@@ -600,7 +616,8 @@
 
 <a id="node-ywhue8g"></a>
 
-###### Phân phối đa thức và nhị thức
+###### Multinomial distribution — definition and joint PMF
+<sub>Phân phối đa thức — định nghĩa và PMF đồng thời</sub>
 
 <p align="center"><kbd><img src="assets/nar4usdq2a.png" width="80%"></kbd></p>
 
@@ -629,7 +646,8 @@
 
 <a id="node-gbjb2zx"></a>
 
-###### Ví dụ phân phối đa thức xí ngầu
+###### Multinomial distribution — example of rolling a biased die
+<sub>Phân phối đa thức — ví dụ tung xí ngầu không đều</sub>
 
 <p align="center"><kbd><img src="assets/wwkspx257v.png" width="80%"></kbd></p>
 
@@ -682,7 +700,8 @@
 
 <a id="node-4mnv9w1"></a>
 
-###### Định lý Đa thức tổng quát
+###### Multinomial distribution — multinomial Theorem and total probability
+<sub>Phân phối đa thức — định lý Đa thức và tổng xác suất bằng một</sub>
 
 <p align="center"><kbd><img src="assets/v7r2fmvn5dp.png" width="80%"></kbd></p>
 
@@ -716,7 +735,8 @@
 
 <a id="node-12z2ovs"></a>
 
-###### Liên hệ phân phối Đa thức-Nhị thức
+###### Multinomial distribution — marginal distribution is Binomial
+<sub>Phân phối đa thức — phân phối biên là phân phối Nhị thức</sub>
 
 <p align="center"><kbd><img src="assets/rbsu210hd0f.png" width="80%"></kbd></p>
 
@@ -753,7 +773,8 @@
 
 <a id="node-ffhuho6"></a>
 
-###### Phân phối đa thức có điều kiện
+###### Multinomial distribution — conditional distribution of subvectors
+<sub>Phân phối đa thức — phân phối có điều kiện của vector con</sub>
 
 <p align="center"><kbd><img src="assets/yx5bg1bdyp8.png" width="80%"></kbd></p>
 
@@ -826,7 +847,8 @@
 
 <a id="node-00f7vz9"></a>
 
-###### Hiệp phương sai âm vector đa thức
+###### Multinomial distribution — negative covariance between components
+<sub>Phân phối đa thức — hiệp phương sai âm giữa các thành phần</sub>
 
 <p align="center"><kbd><img src="assets/kqk5l0sdcmo.png" width="80%"></kbd></p>
 
@@ -843,7 +865,8 @@
 
 <a id="node-ag4s266"></a>
 
-###### Độc lập vector biến ngẫu nhiên
+###### Mutual independence — definition for random vectors
+<sub>Độc lập tương hỗ — định nghĩa cho vector ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/wftyh82jst9.png" width="80%"></kbd></p>
 
@@ -907,7 +930,8 @@
 
 <a id="node-reqi8yp"></a>
 
-###### Sự độc lập tương hỗ và từng cặp
+###### Mutual independence — comparison with pairwise independence
+<sub>Độc lập tương hỗ — so sánh với độc lập từng cặp</sub>
 
 <p align="center"><kbd><img src="assets/30jpakpef8o.png" width="80%"></kbd></p>
 
@@ -958,7 +982,8 @@
 
 <a id="node-151qbd1"></a>
 
-###### Các định lý độc lập n biến
+###### MGFs of sums — expectations of products and MGF of sums
+<sub>MGF của tổng — kỳ vọng tích và MGF của tổng</sub>
 
 <p align="center"><kbd><img src="assets/um7b73f1mrl.png" width="80%"></kbd></p>
 
@@ -1010,13 +1035,14 @@
 > **💡 Deeper notes**
 > - Các định lý này ngầm giả định các kỳ vọng hữu hạn tồn tại và các hàm sinh mô-men $M_{X_i}(t)$ tồn tại trên một lân cận mở quanh $0$.
 
-**🔗 See also:** [Định lý Giới hạn Trung tâm](./55_convergence_concepts.md#node-efueime)
+**🔗 See also:** [Theorem 5.5.14 — assumptions and significance](./55_convergence_concepts.md#node-efueime)
 
 <br>
 
 <a id="node-08ciur5"></a>
 
-###### Tổng biến ngẫu nhiên Gamma
+###### MGFs of sums — sum of independent Gamma variables
+<sub>MGF của tổng — tổng các biến Gamma độc lập</sub>
 
 <p align="center"><kbd><img src="assets/ts4hjx522kg.png" width="80%"></kbd></p>
 
@@ -1049,13 +1075,14 @@
 > **💡 Deeper notes**
 > - Về mặt chặt chẽ giải tích, hàm mgf của phân phối Gamma chỉ hội tụ và xác định khi t < 1/β (hoặc t < β tùy quy ước đặt tham số scale hay rate).
 
-**🔗 See also:** [Bổ đề Chi-square](./53_sampling_from_the_normal_distribution.md#node-udtt0nq) · [Xây dựng khoảng tin cậy](./92_methods_of_finding_interval_estimators.md#node-9p7bal4) · [Pooled Estimator and Student t Distribution](./111_2_introduction_one_way_anova.md#node-680r0w1)
+**🔗 See also:** [Theorem 5.3.1 — lemma 5.3.2: properties of chi-squared distribution](./53_sampling_from_the_normal_distribution.md#node-udtt0nq) · [Example 9.2.3 — formulating the interval endpoints L and U](./92_methods_of_finding_interval_estimators.md#node-9p7bal4) · [Theorem 11.2.6 — pooled variance estimator and Student t distribution](./111_2_introduction_one_way_anova.md#node-680r0w1)
 
 <br>
 
 <a id="node-wv5kgnt"></a>
 
-###### Hàm sinh momen tổ hợp tuyến tính
+###### Corollary 4.6.9 — statement and proof
+<sub>Hệ quả 4.6.9 — phát biểu và chứng minh</sub>
 
 <p align="center"><kbd><img src="assets/u1bv2ivrh9.png" width="80%"></kbd></p>
 
@@ -1217,7 +1244,8 @@
 
 <a id="node-uaywczk"></a>
 
-###### Chứng minh tổng biến chuẩn
+###### Corollary 4.6.9 — proof that linear combinations of normals are normal
+<sub>Hệ quả 4.6.9 — chứng minh tổ hợp tuyến tính biến chuẩn là chuẩn</sub>
 
 > ▶ **Video 1/1** bắt đầu ở note này (note 19/23) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -1296,13 +1324,14 @@
 > **💡 Deeper notes**
 > - Cơ sở lý thuyết để kết luận Z có phân phối chuẩn từ việc đồng nhất mgf chính là định lý duy nhất (uniqueness theorem) của hàm sinh mô-men.
 
-**🔗 See also:** [Điều kiện độc lập tổ hợp Normal](./53_sampling_from_the_normal_distribution.md#node-91dxhtz) · [Oneway ANOVA Assumptions](./111_2_introduction_one_way_anova.md#node-tp60spi) · [Probit convolution — calculation via joint probabilities *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/452_predictive_distribution.md#node-dtpl38s)
+**🔗 See also:** [Lemma 5.3.3 — proof (1/3): zero covariance condition for independence](./53_sampling_from_the_normal_distribution.md#node-91dxhtz) · [Theorem 11.2.6 — normality of cell means and linear combinations](./111_2_introduction_one_way_anova.md#node-tp60spi) · [Probit convolution — calculation via joint probabilities *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/452_predictive_distribution.md#node-dtpl38s)
 
 <br>
 
 <a id="node-hvcrd7p"></a>
 
-###### Khái quát tính độc lập biến ngẫu nhiên
+###### Independence criteria — factorization theorem and transformations
+<sub>Tiêu chuẩn độc lập — định lý tách nhân tử và phép biến đổi</sub>
 
 <p align="center"><kbd><img src="assets/5yv1sikrvk4.png" width="80%"></kbd></p>
 
@@ -1353,13 +1382,14 @@
 > - Để tích f(x1, ..., xn) = g1(x1)...gn(xn) thỏa mãn, miền hỗ trợ (support) của vector ghép cũng phải tách rời được thành tích Descartes của các miền hỗ trợ thành phần, không bị ràng buộc phụ thuộc chéo.
 > - Các hàm gi(xi) trong định lý phân rã không nhất thiết phải là hàm mật độ xác suất biên (marginal pdf/pmf), chỉ cần là các hàm khả vi/đo được không âm sao cho tích của chúng bằng mật độ đồng thời.
 
-**🔗 See also:** [Độc lập vector qua PDF chung](./53_sampling_from_the_normal_distribution.md#node-25t5b1y)
+**🔗 See also:** [Lemma 5.3.3 — proof (3/3): independence of random vectors via joint PDF](./53_sampling_from_the_normal_distribution.md#node-25t5b1y)
 
 <br>
 
 <a id="node-mokq7p0"></a>
 
-###### Biến đổi hàm mật độ không 1-1
+###### Multivariate transformations — generalization of non one-to-one transformations
+<sub>Phép biến đổi đa biến — khái quát biến đổi không đơn ánh</sub>
 
 <p align="center"><kbd><img src="assets/awrsah50xz4.png" width="80%"></kbd></p>
 
@@ -1451,7 +1481,8 @@
 
 <a id="node-cdhes1j"></a>
 
-###### Lời nhắc quay lại
+###### Multivariate transformations — example
+<sub>Phép biến đổi đa biến — ví dụ áp dụng</sub>
 
 <p align="center"><kbd><img src="assets/4lt0ke5ktul.png" width="80%"></kbd></p>
 
@@ -1466,7 +1497,8 @@
 
 <a id="node-7d519ii"></a>
 
-###### Thống kê thứ tự
+###### Order statistics — introduction
+<sub>Thống kê thứ tự — giới thiệu</sub>
 
 <p align="center"><kbd><img src="assets/wur25a07knn.png" width="80%"></kbd></p>
 
