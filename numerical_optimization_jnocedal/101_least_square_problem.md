@@ -3,6 +3,28 @@
 📊 **Progress:** `11` Notes | `13` Screenshots | `9` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**10 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Bài toán Least-Squares](#node-ot9v1dc) |
+| 2 | [Đạo hàm bình phương tối thiểu](#node-woorrym) |
+| 3 | [Gradient và Hessian của f(x)](#node-rhbo48g) |
+| 4 | [Hessian miễn phí Least-square](#node-4tij0lf) |
+| 5 | [Các thuật toán Least-Square](#node-eia5ld9) |
+| 6 | [Tối ưu tham số mô hình thuốc](#node-j9mpkfv) |
+| 7 | [Bài toán bình phương nhỏ nhất](#node-b2j64k7) |
+| 8 | [Mô hình hồi quy cố định và chuẩn](#node-c4csdge) |
+| 9 | [Cơ sở thống kê Bình phương nhỏ nhất](#node-c5vpak7) |
+| 10 | [MLE và Bình phương tối thiểu](#node-i4dullp) |
+
+---
+
 <a id="node-c51j1cf"></a>
 
 > [!NOTE]
