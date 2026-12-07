@@ -135,7 +135,7 @@
 > **💡 Deeper notes**
 > - Đoạn văn gốc còn lưu ý thêm một chi tiết: định nghĩa không ràng buộc miền giá trị (range) của statistic phải trùng với miền giá trị của tham số (dù về mặt nguyên tắc ta mong muốn chúng trùng nhau, nhưng thực tế có trường hợp không trùng).
 
-**🔗 See also:** [Cross-Entropy Error Function Gradient *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/432_logistic_regression.md#node-gvw6cdv) · [Model Evidence and Occam Factor *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/441_model_comparison_and_bic.md#node-vwb8lk4)
+**🔗 See also:** [Error function gradient — motivation and setup (1/2) *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/432_logistic_regression.md#node-gvw6cdv) · [Model evidence — likelihood formulation and notation *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/441_model_comparison_and_bic.md#node-vwb8lk4)
 
 <br>
 
