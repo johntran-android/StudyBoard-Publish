@@ -12,16 +12,22 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [The Cauchy Points](#node-2vr465x) |
-| 2 | [Close formed solutin pls](#node-e8hacdf) |
-| 3 | [Công thức Cauchy point](#node-06f2kv1) |
-| 4 | [Bước Cauchy và hội tụ](#node-42j2ybl) |
-| 5 | [Improving on the Cauchy Points](#node-ix5cl2z) |
-| 6 | [The Dogleg method](#node-pf675m8) |
-| 7 | [Bổ đề 4.2](#node-68pwgig) |
-| 8 | [Giao điểm quỹ đạo gấp khúc](#node-h1c2dgh) |
-| 9 | [Ma trận B trong Dogleg](#node-6w87m5s) |
-| 10 | [Two-dimensional Subspace Minimizaᵀion](#node-nk72thi) |
+| | **The Cauchy point** · Điểm Cauchy |
+| 1 | [Cauchy point — definition and two-step reduction motivation](#node-2vr465x)<br><sub>Điểm Cauchy — định nghĩa và động lực giảm đủ qua hai bước</sub> |
+| 2 | [Cauchy point — derivation of closed-form solution for p_k^s](#node-e8hacdf)<br><sub>Điểm Cauchy — dẫn giải nghiệm dạng đóng cho p_k^s</sub> |
+| 3 | [Cauchy point — derivation of optimal scalar τ and final formula](#node-06f2kv1)<br><sub>Điểm Cauchy — dẫn giải hệ số vô hướng τ tối ưu và công thức cuối</sub> |
+| 4 | [Cauchy point — computational efficiency and global convergence condition](#node-42j2ybl)<br><sub>Điểm Cauchy — hiệu quả tính toán và điều kiện hội tụ toàn cục</sub> |
+| | **Improving on the Cauchy point** · Cải tiến điểm Cauchy |
+| 5 | [Improving Cauchy point — motivation from steepest descent limitations](#node-ix5cl2z)<br><sub>Cải tiến điểm Cauchy — động lực từ nhược điểm của steepest descent</sub> |
+| | **The dogleg method** · Phương pháp dogleg |
+| 6 | [Dogleg method — definition and construction of the piecewise linear path](#node-pf675m8)<br><sub>Phương pháp dogleg — định nghĩa và cách dựng đường gấp khúc</sub> |
+| | **Lemma 4.2 — Properties of the dogleg path** · Bổ đề 4.2 — Các tính chất của đường dogleg |
+| 7 | [Lemma 4.2 — proof of monotonicity for τ ∈ 0, 1](#node-68pwgig)<br><sub>Bổ đề 4.2 — chứng minh tính đơn điệu khi τ ∈ 0, 1</sub> |
+| 8 | [Lemma 4.2 — unique boundary intersection and trajectory minimizer](#node-h1c2dgh)<br><sub>Bổ đề 4.2 — giao điểm duy nhất với biên và điểm cực tiểu trên quỹ đạo</sub> |
+| | **Hessian choices in the dogleg method** · Lựa chọn Hessian trong phương pháp dogleg |
+| 9 | [Dogleg Hessian — newton-dogleg step and modified Hessian variants](#node-6w87m5s)<br><sub>Hessian trong dogleg — bước Newton-dogleg và các biến thể Hessian hiệu chỉnh</sub> |
+| | **Two-dimensional subspace minimization** · Cực tiểu hóa trên không gian con hai chiều |
+| 10 | [2D subspace minimization — motivation and search space expansion](#node-nk72thi)<br><sub>Cực tiểu hóa không gian con 2D — động lực và mở rộng không gian tìm kiếm</sub> |
 
 ---
 
@@ -34,7 +40,8 @@
 
 <a id="node-2vr465x"></a>
 
-## The Cauchy Points
+## Cauchy point — definition and two-step reduction motivation
+<sub>Điểm Cauchy — định nghĩa và động lực giảm đủ qua hai bước</sub>
 
 <p align="center"><kbd><img src="assets/xblak0o911.png" width="80%"></kbd></p>
 
@@ -91,7 +98,8 @@
 
 <a id="node-e8hacdf"></a>
 
-### Close formed solutin pls
+### Cauchy point — derivation of closed-form solution for p_k^s
+<sub>Điểm Cauchy — dẫn giải nghiệm dạng đóng cho p_k^s</sub>
 
 <p align="center"><kbd><img src="assets/a3i4zghlwsq.png" width="80%"></kbd></p>
 
@@ -125,7 +133,8 @@
 
 <a id="node-06f2kv1"></a>
 
-#### Công thức Cauchy point
+#### Cauchy point — derivation of optimal scalar τ and final formula
+<sub>Điểm Cauchy — dẫn giải hệ số vô hướng τ tối ưu và công thức cuối</sub>
 
 <p align="center"><kbd><img src="assets/rxmw51qcqf.png" width="80%"></kbd></p>
 
@@ -202,13 +211,14 @@
 > *   **Xem xét các trường hợp đặc biệt:** Mặc dù không được yêu cầu cụ thể, việc suy nghĩ về các trường hợp đặc biệt như `gk = 0` cũng giúp củng cố sự hiểu biết.
 >
 
-**🔗 See also:** [Lemma 4.3: Cauchy point thỏa điều kiện giảm đủ](./42_trust_region_methods_global_convergence.md#node-csq4ymh) · [Algorithm 4.4 (Generalized Cauchy Point Calculation)](./45_trust_region_methods_other_enhancements.md#node-elmxe1e) · [Điểm Cauchy và hội tụ](./71_inexact_newton_methods.md#node-lqxn0xz)
+**🔗 See also:** [Lemma 4.3 — statement: cauchy step satisfies sufficient reduction](./42_trust_region_methods_global_convergence.md#node-csq4ymh) · [Algorithm 4.4 — motivation and Cauchy point review](./45_trust_region_methods_other_enhancements.md#node-elmxe1e) · [Algorithm 7.2 — cauchy point reduction and global convergence](./71_inexact_newton_methods.md#node-lqxn0xz)
 
 <br>
 
 <a id="node-42j2ybl"></a>
 
-##### Bước Cauchy và hội tụ
+##### Cauchy point — computational efficiency and global convergence condition
+<sub>Điểm Cauchy — hiệu quả tính toán và điều kiện hội tụ toàn cục</sub>
 
 <p align="center"><kbd><img src="assets/uexw9lr4ib.png" width="80%"></kbd></p>
 
@@ -227,7 +237,8 @@
 
 <a id="node-ix5cl2z"></a>
 
-###### Improving on the Cauchy Points
+###### Improving Cauchy point — motivation from steepest descent limitations
+<sub>Cải tiến điểm Cauchy — động lực từ nhược điểm của steepest descent</sub>
 
 <p align="center"><kbd><img src="assets/42uj8txejzo.png" width="80%"></kbd></p>
 
@@ -266,7 +277,8 @@
 
 <a id="node-pf675m8"></a>
 
-###### The Dogleg method
+###### Dogleg method — definition and construction of the piecewise linear path
+<sub>Phương pháp dogleg — định nghĩa và cách dựng đường gấp khúc</sub>
 
 <p align="center"><kbd><img src="assets/roqb7w1a3lc.png" width="80%"></kbd></p>
 
@@ -368,7 +380,8 @@
 
 <a id="node-68pwgig"></a>
 
-###### Bổ đề 4.2
+###### Lemma 4.2 — proof of monotonicity for τ ∈ [0, 1]
+<sub>Bổ đề 4.2 — chứng minh tính đơn điệu khi τ ∈ [0, 1]</sub>
 
 <p align="center"><kbd><img src="assets/5x6r1q2fx3l.png" width="80%"></kbd></p>
 
@@ -466,7 +479,8 @@
 
 <a id="node-h1c2dgh"></a>
 
-###### Giao điểm quỹ đạo gấp khúc
+###### Lemma 4.2 — unique boundary intersection and trajectory minimizer
+<sub>Bổ đề 4.2 — giao điểm duy nhất với biên và điểm cực tiểu trên quỹ đạo</sub>
 
 <p align="center"><kbd><img src="assets/i25fchdkvml.png" width="80%"></kbd></p>
 
@@ -493,7 +507,8 @@
 
 <a id="node-6w87m5s"></a>
 
-###### Ma trận B trong Dogleg
+###### Dogleg Hessian — newton-dogleg step and modified Hessian variants
+<sub>Hessian trong dogleg — bước Newton-dogleg và các biến thể Hessian hiệu chỉnh</sub>
 
 <p align="center"><kbd><img src="assets/6z177tjr6ee.png" width="80%"></kbd></p>
 
@@ -523,7 +538,8 @@
 
 <a id="node-nk72thi"></a>
 
-###### Two-dimensional Subspace Minimizaᵀion
+###### 2D subspace minimization — motivation and search space expansion
+<sub>Cực tiểu hóa không gian con 2D — động lực và mở rộng không gian tìm kiếm</sub>
 
 <p align="center"><kbd><img src="assets/r01tksxdgp9.png" width="80%"></kbd></p>
 
@@ -602,7 +618,7 @@
 > - Sinh viên đã phân tích lý do tại sao `-B^-1g` có thể không phải là hướng giảm khi `B` là ma trận không xác định, liên quan đến dấu của `g^T B^-1g`.
 > - Sinh viên đã lập luận về việc lựa chọn `α` và tác động của nó đến trị riêng của `B + αI` để đảm bảo tính xác định dương của ma trận.
 
-**🔗 See also:** [Điểm dừng và tối ưu toàn cục](./21_funds_of_unconstrained_optim_whats_solution.md#node-iqziy0r)
+**🔗 See also:** [Theorem 2.5 — proof: stationary point is global minimizer](./21_funds_of_unconstrained_optim_whats_solution.md#node-iqziy0r)
 
 <br>
 
