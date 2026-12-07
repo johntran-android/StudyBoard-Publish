@@ -12,21 +12,28 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Hàm sinh moment và các moment](#node-263lghw) |
-| 2 | [Định nghĩa và ý nghĩa Phương sai](#node-xx7gpce) |
-| 3 | [Phương sai phân phối mũ](#node-k8u18s5) |
-| 4 | [Phương sai: Tính chất và công thức](#node-6dfp8iz) |
-| 5 | [Phương sai phân phối nhị thức](#node-tq1pv0b) |
-| 6 | [MGF: Định nghĩa và Khai triển](#node-3dwa2d5) |
-| 7 | [Moment từ đạo hàm MGF](#node-efq3pxl) |
-| 8 | [MGF phân phối Gamma](#node-aaflva8) |
-| 9 | [Hàm sinh moment phân phối nhị thức](#node-qerfh1r) |
-| 10 | [Xác định phân phối qua MGF](#node-uyc99nm) |
-| 11 | [Tiêu chí đồng nhất phân phối](#node-5kynqew) |
-| 12 | [Hội tụ MGFs](#node-yzqyu5s) |
-| 13 | [Xấp xỉ Poisson](#node-f7hzylm) |
-| 14 | [Xấp xỉ Poisson-Binomial](#node-dzmxf1c) |
-| 15 | [MGF của aX+b](#node-4ypjp34) |
+| | **Moments and variance** · Moment và phương sai |
+| 1 | [Moments and variance — definition of raw and central moments](#node-263lghw)<br><sub>Moment và phương sai — định nghĩa moment gốc và moment trung tâm</sub> |
+| 2 | [Moments and variance — definition and interpretation of variance](#node-xx7gpce)<br><sub>Moment và phương sai — định nghĩa và ý nghĩa của phương sai</sub> |
+| 3 | [Moments and variance — example: variance of exponential distribution](#node-k8u18s5)<br><sub>Moment và phương sai — ví dụ: phương sai phân phối mũ</sub> |
+| 4 | [Moments and variance — properties and alternative formula of variance](#node-6dfp8iz)<br><sub>Moment và phương sai — tính chất và công thức tính phương sai</sub> |
+| 5 | [Moments and variance — example: variance of binomial distribution](#node-tq1pv0b)<br><sub>Moment và phương sai — ví dụ: phương sai phân phối nhị thức</sub> |
+| | **MGF and moment generation** · MGF và sinh moment |
+| 6 | [MGF and moments — definition and existence condition](#node-3dwa2d5)<br><sub>MGF và moment — định nghĩa và điều kiện tồn tại</sub> |
+| 7 | [MGF and moments — generating moments via differentiation](#node-efq3pxl)<br><sub>MGF và moment — sinh moment qua đạo hàm</sub> |
+| | **MGF of common distributions** · MGF của một số phân phối thông dụng |
+| 8 | [Distribution MGFs — example: gamma distribution](#node-aaflva8)<br><sub>MGF của các phân phối — ví dụ: phân phối Gamma</sub> |
+| 9 | [Distribution MGFs — example: binomial distribution](#node-qerfh1r)<br><sub>MGF của các phân phối — ví dụ: phân phối nhị thức</sub> |
+| | **Theorem 2.3.5 — Uniqueness of MGF** · Định lý 2.3.5 — Tính duy nhất của MGF |
+| 10 | [Theorem 2.3.5 — motivation: determining distribution from moments and MGF](#node-uyc99nm)<br><sub>Định lý 2.3.5 — động lực: xác định phân phối từ moment và MGF</sub> |
+| 11 | [Theorem 2.3.5 — statement of uniqueness theorem](#node-5kynqew)<br><sub>Định lý 2.3.5 — phát biểu định lý về tính duy nhất</sub> |
+| | **Theorem 2.3.6 — Convergence of MGFs** · Định lý 2.3.6 — Sự hội tụ của các MGF |
+| 12 | [Theorem 2.3.6 — statement: convergence of MGFs implies convergence of CDFs](#node-yzqyu5s)<br><sub>Định lý 2.3.6 — phát biểu: hội tụ MGF kéo theo hội tụ CDF</sub> |
+| | **Poisson approximation to binomial** · Xấp xỉ Poisson cho nhị thức |
+| 13 | [Poisson approximation — derivation of limit of binomial PMF](#node-f7hzylm)<br><sub>Xấp xỉ Poisson — biến đổi giới hạn của PMF nhị thức</sub> |
+| 14 | [Poisson approximation — key exponential limit and graphical accuracy](#node-dzmxf1c)<br><sub>Xấp xỉ Poisson — công thức giới hạn mũ cốt lõi và độ chính xác</sub> |
+| | **MGF of linear transformations** · MGF của biến đổi tuyến tính |
+| 15 | [Linear transformation MGF — formula and proof for M_{aX+b}(t)](#node-4ypjp34)<br><sub>MGF của biến đổi tuyến tính — công thức và chứng minh cho M_{aX+b}(t)</sub> |
 
 ---
 
@@ -36,7 +43,8 @@
 
 <a id="node-263lghw"></a>
 
-## Hàm sinh moment và các moment
+## Moments and variance — definition of raw and central moments
+<sub>Moment và phương sai — định nghĩa moment gốc và moment trung tâm</sub>
 
 <p align="center"><kbd><img src="assets/903730b46b.png" width="80%"></kbd></p>
 
@@ -72,7 +80,8 @@
 
 <a id="node-xx7gpce"></a>
 
-### Định nghĩa và ý nghĩa Phương sai
+### Moments and variance — definition and interpretation of variance
+<sub>Moment và phương sai — định nghĩa và ý nghĩa của phương sai</sub>
 
 <p align="center"><kbd><img src="assets/5nvy49n7kth.png" width="80%"></kbd></p>
 
@@ -93,13 +102,14 @@
 > và công thức cũng cho thấyd điều này E[(X - EX)²] = 0 ⇔ X = EX, ⇨ giá
 > trị của X là cố định
 
-**🔗 See also:** [Giá trị kỳ vọng phân phối mũ](./22_expected_value.md#node-1098w9n)
+**🔗 See also:** [Example 2.2.2 — calculation using integration by parts](./22_expected_value.md#node-1098w9n)
 
 <br>
 
 <a id="node-k8u18s5"></a>
 
-#### Phương sai phân phối mũ
+#### Moments and variance — example: variance of exponential distribution
+<sub>Moment và phương sai — ví dụ: phương sai phân phối mũ</sub>
 
 <p align="center"><kbd><img src="assets/i0j1w1q082k.png" width="80%"></kbd></p>
 
@@ -275,7 +285,8 @@
 
 <a id="node-6dfp8iz"></a>
 
-##### Phương sai: Tính chất và công thức
+##### Moments and variance — properties and alternative formula of variance
+<sub>Moment và phương sai — tính chất và công thức tính phương sai</sub>
 
 <p align="center"><kbd><img src="assets/9pbb4iba92a.png" width="80%"></kbd></p>
 
@@ -334,7 +345,8 @@
 
 <a id="node-tq1pv0b"></a>
 
-###### Phương sai phân phối nhị thức
+###### Moments and variance — example: variance of binomial distribution
+<sub>Moment và phương sai — ví dụ: phương sai phân phối nhị thức</sub>
 
 <p align="center"><kbd><img src="assets/rfxcqx0d9ar.png" width="80%"></kbd></p>
 
@@ -669,7 +681,8 @@
 
 <a id="node-3dwa2d5"></a>
 
-###### MGF: Định nghĩa và Khai triển
+###### MGF and moments — definition and existence condition
+<sub>MGF và moment — định nghĩa và điều kiện tồn tại</sub>
 
 <p align="center"><kbd><img src="assets/3ahpj42ryc8.png" width="80%"></kbd></p>
 
@@ -686,7 +699,8 @@
 
 <a id="node-efq3pxl"></a>
 
-###### Moment từ đạo hàm MGF
+###### MGF and moments — generating moments via differentiation
+<sub>MGF và moment — sinh moment qua đạo hàm</sub>
 
 <p align="center"><kbd><img src="assets/0c0y77q25mr6.png" width="80%"></kbd></p>
 
@@ -772,7 +786,8 @@
 
 <a id="node-aaflva8"></a>
 
-###### MGF phân phối Gamma
+###### Distribution MGFs — example: gamma distribution
+<sub>MGF của các phân phối — ví dụ: phân phối Gamma</sub>
 
 <p align="center"><kbd><img src="assets/bgojhfdr5oh.png" width="80%"></kbd></p>
 
@@ -930,7 +945,8 @@
 
 <a id="node-qerfh1r"></a>
 
-###### Hàm sinh moment phân phối nhị thức
+###### Distribution MGFs — example: binomial distribution
+<sub>MGF của các phân phối — ví dụ: phân phối nhị thức</sub>
 
 <p align="center"><kbd><img src="assets/zkmc3nzbpkk.png" width="80%"></kbd></p>
 
@@ -1016,7 +1032,8 @@
 
 <a id="node-uyc99nm"></a>
 
-###### Xác định phân phối qua MGF
+###### Theorem 2.3.5 — motivation: determining distribution from moments and MGF
+<sub>Định lý 2.3.5 — động lực: xác định phân phối từ moment và MGF</sub>
 
 <p align="center"><kbd><img src="assets/o7bqzytt7d.png" width="80%"></kbd></p>
 
@@ -1055,7 +1072,8 @@
 
 <a id="node-5kynqew"></a>
 
-###### Tiêu chí đồng nhất phân phối
+###### Theorem 2.3.5 — statement of uniqueness theorem
+<sub>Định lý 2.3.5 — phát biểu định lý về tính duy nhất</sub>
 
 <p align="center"><kbd><img src="assets/gsqy0ur17xf.png" width="80%"></kbd></p>
 
@@ -1074,7 +1092,8 @@
 
 <a id="node-yzqyu5s"></a>
 
-###### Hội tụ MGFs
+###### Theorem 2.3.6 — statement: convergence of MGFs implies convergence of CDFs
+<sub>Định lý 2.3.6 — phát biểu: hội tụ MGF kéo theo hội tụ CDF</sub>
 
 <p align="center"><kbd><img src="assets/ama0ct8hwpg.png" width="80%"></kbd></p>
 
@@ -1117,7 +1136,8 @@
 
 <a id="node-f7hzylm"></a>
 
-###### Xấp xỉ Poisson
+###### Poisson approximation — derivation of limit of binomial PMF
+<sub>Xấp xỉ Poisson — biến đổi giới hạn của PMF nhị thức</sub>
 
 <p align="center"><kbd><img src="assets/kc4tewbi9w.png" width="80%"></kbd></p>
 
@@ -1339,7 +1359,8 @@
 
 <a id="node-dzmxf1c"></a>
 
-###### Xấp xỉ Poisson-Binomial
+###### Poisson approximation — key exponential limit and graphical accuracy
+<sub>Xấp xỉ Poisson — công thức giới hạn mũ cốt lõi và độ chính xác</sub>
 
 <p align="center"><kbd><img src="assets/2kxdf9to5v9.png" width="80%"></kbd></p>
 
@@ -1358,7 +1379,8 @@
 
 <a id="node-4ypjp34"></a>
 
-###### MGF của aX+b
+###### Linear transformation MGF — formula and proof for M_{aX+b}(t)
+<sub>MGF của biến đổi tuyến tính — công thức và chứng minh cho M_{aX+b}(t)</sub>
 
 <p align="center"><kbd><img src="assets/oi4m783pex8.png" width="80%"></kbd></p>
 
@@ -1392,7 +1414,7 @@
 >
 > = (e^tb)M_X(at)
 
-**🔗 See also:** [Định lý Giới hạn Trung tâm](./55_convergence_concepts.md#node-efueime) · [Proof of Theorem 5.5.14](./55_convergence_concepts.md#node-yzn3dv1)
+**🔗 See also:** [Theorem 5.5.14 — assumptions and significance](./55_convergence_concepts.md#node-efueime) · [Theorem 5.5.14 — proof (1/3): standardization setup](./55_convergence_concepts.md#node-yzn3dv1)
 
 <br>
 
