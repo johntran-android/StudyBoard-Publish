@@ -12,12 +12,16 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Direct Solution of KKT System](#node-2efo5ov) | [▶ Video 1](https://www.youtube.com/watch?v=rqNag5i113c)<br><sub>Tại sao Z^T G Z được gọi là Reduced Hessian?</sub> |
-| 2 | [Factoring the Full KKT System](#node-6f6qfnq) |  |
-| 3 | [Symmetric Indefinite Factorization](#node-yspkro0) |  |
-| 4 | [Schur-Complement Method](#node-h3g4pek) | [▶ Video 2](https://www.youtube.com/watch?v=4pAJlcx-stw) |
-| 5 | [Null-Space Method](#node-ph9ro56) | [▶ Video 3](https://youtu.be/otwKnGhj1vE) · [▶ Video 4](https://www.youtube.com/watch?v=pia4HYygkUo)<br><sub>Tại sao rank(AB) = rank(A) khi ma trận B khả nghịch?</sub><br><sub>Làm sao dùng phương pháp null-space để giải hệ KKT?</sub> |
-| 6 | [Example 16.3 Null-Space Method](#node-9ex7ukk) |  |
+| | **Theorem 16.3 — Inertia of the KKT matrix** · Định lý 16.3 — Quán tính của ma trận KKT | |
+| 1 | [Theorem 16.3 — inertia and indefiniteness of the KKT matrix](#node-2efo5ov)<br><sub>Định lý 16.3 — quán tính và tính không xác định của ma trận KKT</sub> | [▶ Video 1](https://www.youtube.com/watch?v=rqNag5i113c)<br><sub>Tại sao Z^T G Z được gọi là Reduced Hessian?</sub> |
+| | **Factoring the full KKT system** · Phân tích toàn bộ hệ KKT | |
+| 2 | [Full KKT factorization — LU factorization and its drawbacks](#node-6f6qfnq)<br><sub>Phân tích hệ KKT đầy đủ — phân tích LU và nhược điểm</sub> |  |
+| 3 | [Full KKT factorization — symmetric indefinite factorization](#node-yspkro0)<br><sub>Phân tích hệ KKT đầy đủ — phân tích ma trận đối xứng không xác định</sub> |  |
+| | **Schur-complement method** · Phương pháp phần bù Schur | |
+| 4 | [Schur-complement method — block elimination and system derivation](#node-h3g4pek)<br><sub>Phương pháp phần bù Schur — phép khử khối và thiết lập hệ phương trình</sub> | [▶ Video 2](https://www.youtube.com/watch?v=4pAJlcx-stw)<br><sub>Schur-Complement Method</sub> |
+| | **Null-space method** · Phương pháp không gian không | |
+| 5 | [Null-space method — step decomposition using null-space basis](#node-ph9ro56)<br><sub>Phương pháp không gian không — phân tích bước tìm kiếm bằng cơ sở null-space</sub> | [▶ Video 3](https://youtu.be/otwKnGhj1vE) · [▶ Video 4](https://www.youtube.com/watch?v=pia4HYygkUo)<br><sub>Tại sao rank(AB) = rank(A) khi ma trận B khả nghịch?</sub><br><sub>Làm sao dùng phương pháp null-space để giải hệ KKT?</sub> |
+| 6 | [Null-space method — example 16.3 and comparison of methods](#node-9ex7ukk)<br><sub>Phương pháp không gian không — ví dụ 16.3 và so sánh các phương pháp</sub> |  |
 
 ---
 
@@ -27,7 +31,8 @@
 
 <a id="node-2efo5ov"></a>
 
-## Direct Solution of KKT System
+## Theorem 16.3 — inertia and indefiniteness of the KKT matrix
+<sub>Định lý 16.3 — quán tính và tính không xác định của ma trận KKT</sub>
 
 > ▶ **Video 1/4** bắt đầu ở note này (note 1/6) · [Video 2 ↓](#node-h3g4pek) · [🗺️ Bản đồ](#ban-do)
 
@@ -166,7 +171,8 @@
 
 <a id="node-6f6qfnq"></a>
 
-### Factoring the Full KKT System
+### Full KKT factorization — LU factorization and its drawbacks
+<sub>Phân tích hệ KKT đầy đủ — phân tích LU và nhược điểm</sub>
 
 <p align="center"><kbd><img src="assets/vhx7zodxyy.png" width="80%"></kbd></p>
 
@@ -213,7 +219,8 @@
 
 <a id="node-yspkro0"></a>
 
-#### Symmetric Indefinite Factorization
+#### Full KKT factorization — symmetric indefinite factorization
+<sub>Phân tích hệ KKT đầy đủ — phân tích ma trận đối xứng không xác định</sub>
 
 <p align="center"><kbd><img src="assets/rf5uxfmonb.png" width="80%"></kbd></p>
 
@@ -303,13 +310,14 @@
 > **💡 Deeper notes**
 > - Ma trận hoán vị $P$ ngoài việc đảm bảo tính ổn định số học còn đóng vai trò then chốt trong việc duy trì độ thưa (sparsity) của $L$; nếu thuật toán heuristic chọn $P$ kém, hiện tượng fill-in sẽ làm $L$ bị dày đặc và tăng mạnh chi phí giải.
 
-**🔗 See also:** [Karush-Kuhn-Tucker Matrix Formulation](./161_equality_constrained_quadratic_programs.md#node-feah6f9)
+**🔗 See also:** [KKT system — matrix formulation](./161_equality_constrained_quadratic_programs.md#node-feah6f9)
 
 <br>
 
 <a id="node-h3g4pek"></a>
 
-##### Schur-Complement Method
+##### Schur-complement method — block elimination and system derivation
+<sub>Phương pháp phần bù Schur — phép khử khối và thiết lập hệ phương trình</sub>
 
 > ▶ **Video 2/4** bắt đầu ở note này (note 4/6) · [↑ Video 1](#node-2efo5ov) · [Video 3 ↓](#node-ph9ro56) · [🗺️ Bản đồ](#ban-do)
 
@@ -452,7 +460,8 @@
 
 <a id="node-ph9ro56"></a>
 
-###### Null-Space Method
+###### Null-space method — step decomposition using null-space basis
+<sub>Phương pháp không gian không — phân tích bước tìm kiếm bằng cơ sở null-space</sub>
 
 > ▶ **Video 3–4/4** bắt đầu ở note này (note 5/6) · [↑ Video 2](#node-h3g4pek) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -637,13 +646,14 @@
 > **💡 Deeper notes**
 > - Từ rank(A[Y | Z]) = rank([AY | 0]) = m, do phần bù là ma trận 0 kích thước m × (n-m), ta suy ra trực tiếp ma trận vuông AY (kích thước m × m) có đúng rank m, chứng minh AY khả nghịch.
 
-**🔗 See also:** [Karush-Kuhn-Tucker Matrix Formulation](./161_equality_constrained_quadratic_programs.md#node-feah6f9) · [Reduction Strategies for Linear Constraints](./153_elimination_of_variables.md#node-oyz2ue4)
+**🔗 See also:** [KKT system — matrix formulation](./161_equality_constrained_quadratic_programs.md#node-feah6f9) · [General reduction — null space decomposition of feasible points](./153_elimination_of_variables.md#node-oyz2ue4)
 
 <br>
 
 <a id="node-9ex7ukk"></a>
 
-###### Example 16.3 Null-Space Method
+###### Null-space method — example 16.3 and comparison of methods
+<sub>Phương pháp không gian không — ví dụ 16.3 và so sánh các phương pháp</sub>
 
 <p align="center"><kbd><img src="assets/e4lhqftz9vo.png" width="80%"></kbd></p>
 
