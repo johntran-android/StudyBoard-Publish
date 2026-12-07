@@ -12,15 +12,21 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Miền xác định hàm xác suất](#node-nhnusyx) |
-| 2 | [Sigma Algebra và Borel Field](#node-7ptao93) |
-| 3 | [Tính chất không gian mẫu đếm được](#node-glfx3pg) |
-| 4 | [Không gian mẫu vô hạn](#node-hl3zdu0) |
-| 5 | [Ba tiên đề xác suất](#node-wovlwib) |
-| 6 | [Lựa chọn hàm xác suất đồng xu](#node-487lgel) |
-| 7 | [Hàm xác suất rời rạc](#node-rjy0v56) |
-| 8 | [Mô hình xác suất ném phi tiêu](#node-6c1v6jg) |
-| 9 | [Quan điểm về Axiom 3](#node-o3vg7q2) |
+| | **Definition 1.2.1 — Sigma algebra** · Định nghĩa 1.2.1 — Đại số sigma |
+| 1 | [Definition 1.2.1 — motivation: domain of probability function](#node-nhnusyx)<br><sub>Định nghĩa 1.2.1 — động lực: miền xác định của hàm xác suất</sub> |
+| 2 | [Definition 1.2.1 — definition: conditions and closure properties](#node-7ptao93)<br><sub>Định nghĩa 1.2.1 — định nghĩa: các điều kiện và tính chất đóng</sub> |
+| 3 | [Definition 1.2.1 — countable sample space: power set size](#node-glfx3pg)<br><sub>Định nghĩa 1.2.1 — không gian mẫu đếm được: số phần tử tập lũy thừa</sub> |
+| 4 | [Definition 1.2.1 — uncountable sample space: need for subcollections](#node-hl3zdu0)<br><sub>Định nghĩa 1.2.1 — không gian mẫu không đếm được: nhu cầu về họ tập con</sub> |
+| | **Definition 1.2.4 — Kolmogorov axioms** · Định nghĩa 1.2.4 — Hệ tiên đề Kolmogorov |
+| 5 | [Definition 1.2.4 — definition: three axioms of probability](#node-wovlwib)<br><sub>Định nghĩa 1.2.4 — định nghĩa: ba tiên đề xác suất</sub> |
+| | **Example 1.2.5 — Coin tossing probability** · Ví dụ 1.2.5 — Xác suất tung đồng xu |
+| 6 | [Example 1.2.5 — intuition versus axiomatic validity](#node-487lgel)<br><sub>Ví dụ 1.2.5 — trực giác so với tính hợp lệ theo tiên đề</sub> |
+| | **Example 1.2.6 — Discrete probability function** · Ví dụ 1.2.6 — Hàm xác suất rời rạc |
+| 7 | [Example 1.2.6 — definition and verification of axioms](#node-rjy0v56)<br><sub>Ví dụ 1.2.6 — định nghĩa và kiểm tra các tiên đề</sub> |
+| | **Example 1.2.7 — Dartboard model** · Ví dụ 1.2.7 — Mô hình ném phi tiêu |
+| 8 | [Example 1.2.7 — continuous probability via area](#node-6c1v6jg)<br><sub>Ví dụ 1.2.7 — xác suất liên tục thông qua diện tích</sub> |
+| | **Axiom 3 — Countable versus finite additivity** · Tiên đề 3 — Tính cộng đếm được và tính cộng hữu hạn |
+| 9 | [Axiom 3 — alternative view of finite additivity](#node-o3vg7q2)<br><sub>Tiên đề 3 — quan điểm thay thế về tính cộng hữu hạn</sub> |
 
 ---
 
@@ -30,7 +36,8 @@
 
 <a id="node-nhnusyx"></a>
 
-## Miền xác định hàm xác suất
+## Definition 1.2.1 — motivation: domain of probability function
+<sub>Định nghĩa 1.2.1 — động lực: miền xác định của hàm xác suất</sub>
 
 <p align="center"><kbd><img src="assets/od498xi1o5.png" width="80%"></kbd></p>
 
@@ -50,7 +57,8 @@
 
 <a id="node-7ptao93"></a>
 
-### Sigma Algebra và Borel Field
+### Definition 1.2.1 — definition: conditions and closure properties
+<sub>Định nghĩa 1.2.1 — định nghĩa: các điều kiện và tính chất đóng</sub>
 
 <p align="center"><kbd><img src="assets/s8ejnh2azz.png" width="80%"></kbd></p>
 
@@ -103,7 +111,8 @@
 
 <a id="node-glfx3pg"></a>
 
-#### Tính chất không gian mẫu đếm được
+#### Definition 1.2.1 — countable sample space: power set size
+<sub>Định nghĩa 1.2.1 — không gian mẫu đếm được: số phần tử tập lũy thừa</sub>
 
 <p align="center"><kbd><img src="assets/hizmbk2f8jj.png" width="80%"></kbd></p>
 
@@ -125,7 +134,8 @@
 
 <a id="node-hl3zdu0"></a>
 
-##### Không gian mẫu vô hạn
+##### Definition 1.2.1 — uncountable sample space: need for subcollections
+<sub>Định nghĩa 1.2.1 — không gian mẫu không đếm được: nhu cầu về họ tập con</sub>
 
 <p align="center"><kbd><img src="assets/4vqxjrzh0qn.png" width="80%"></kbd></p>
 
@@ -137,7 +147,8 @@
 
 <a id="node-wovlwib"></a>
 
-###### Ba tiên đề xác suất
+###### Definition 1.2.4 — definition: three axioms of probability
+<sub>Định nghĩa 1.2.4 — định nghĩa: ba tiên đề xác suất</sub>
 
 <p align="center"><kbd><img src="assets/d4ljhlds6zk.png" width="80%"></kbd></p>
 
@@ -186,7 +197,8 @@
 
 <a id="node-487lgel"></a>
 
-###### Lựa chọn hàm xác suất đồng xu
+###### Example 1.2.5 — intuition versus axiomatic validity
+<sub>Ví dụ 1.2.5 — trực giác so với tính hợp lệ theo tiên đề</sub>
 
 <p align="center"><kbd><img src="assets/7le0f8tt4yj.png" width="80%"></kbd></p>
 
@@ -230,7 +242,8 @@
 
 <a id="node-rjy0v56"></a>
 
-###### Hàm xác suất rời rạc
+###### Example 1.2.6 — definition and verification of axioms
+<sub>Ví dụ 1.2.6 — định nghĩa và kiểm tra các tiên đề</sub>
 
 <p align="center"><kbd><img src="assets/14rk932wev2.png" width="80%"></kbd></p>
 
@@ -320,7 +333,8 @@
 
 <a id="node-6c1v6jg"></a>
 
-###### Mô hình xác suất ném phi tiêu
+###### Example 1.2.7 — continuous probability via area
+<sub>Ví dụ 1.2.7 — xác suất liên tục thông qua diện tích</sub>
 
 <p align="center"><kbd><img src="assets/dbkpzgjqdh7.png" width="80%"></kbd></p>
 
@@ -335,7 +349,8 @@
 
 <a id="node-o3vg7q2"></a>
 
-###### Quan điểm về Axiom 3
+###### Axiom 3 — alternative view of finite additivity
+<sub>Tiên đề 3 — quan điểm thay thế về tính cộng hữu hạn</sub>
 
 <p align="center"><kbd><img src="assets/wfpqjuwbhx.png" width="80%"></kbd></p>
 
