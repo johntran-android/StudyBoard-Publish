@@ -12,14 +12,19 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Bias-Variance Trade-off Overview](#node-897hybe) |
-| 2 | [Optimal Prediction with Squared Loss](#node-a09r921) |
-| 3 | [Expected Squared Loss Decomposition](#node-s3i1j2i) |
-| 4 | [The Bias-Variance Decomposition](#node-biq5b66) |
-| 5 | [Expected Squared Loss Decomposition](#node-w19nneq) |
-| 6 | [Bias-Variance Trade-off Explained](#node-mqos0pj) |
-| 7 | [Hình ảnh](#node-xi208eq) |
-| 8 | [Bias-Variance Trade-Off Formulas](#node-qtn6vrp) |
+| | **Introduction — Frequentist vs. Bayesian view of overfitting** · Mở đầu — Góc nhìn tần suất và Bayes về overfitting |
+| 1 | [Introduction — motivation for bias-variance trade-off](#node-897hybe)<br><sub>Mở đầu — động lực của đánh đổi bias-variance</sub> |
+| | **Equation 3.37 — Expected squared loss decomposition** · Công thức 3.37 — Phân rã tổn thất bình phương kỳ vọng |
+| 2 | [Equation 3.37 — optimal prediction under squared loss](#node-a09r921)<br><sub>Công thức 3.37 — dự đoán tối ưu dưới tổn thất bình phương</sub> |
+| 3 | [Equation 3.37 — derivation of regression and noise terms](#node-s3i1j2i)<br><sub>Công thức 3.37 — khai triển số hạng hồi quy và nhiễu</sub> |
+| | **The bias-variance decomposition** · Phân rã bias-variance |
+| 4 | [Bias-variance decomposition — proof (1/2): pointwise decomposition](#node-biq5b66)<br><sub>Phân rã bias-variance — chứng minh (1/2): phân rã theo từng điểm</sub> |
+| 5 | [Bias-variance decomposition — proof (2/2): integration over data and input](#node-w19nneq)<br><sub>Phân rã bias-variance — chứng minh (2/2): tích phân qua dữ liệu và đầu vào</sub> |
+| | **Example — Bias-variance trade-off with regularization** · Ví dụ — Đánh đổi bias-variance qua điều chuẩn |
+| 6 | [Example — regularization parameter and model complexity](#node-mqos0pj)<br><sub>Ví dụ — tham số điều chuẩn và độ phức tạp mô hình</sub> |
+| 7 | [Example — visualizing bias, variance, and error curves](#node-xi208eq)<br><sub>Ví dụ — minh họa trực quan bias, variance và đường cong sai số</sub> |
+| | **Decomposition components — Bias, variance, and noise** · Các thành phần phân rã — Bias, variance và nhiễu |
+| 8 | [Decomposition components — meaning of bias, variance, and noise](#node-qtn6vrp)<br><sub>Các thành phần phân rã — Ý nghĩa của bias, variance và nhiễu</sub> |
 
 ---
 
@@ -63,13 +68,14 @@
 >
 > Bài ghi chú thể hiện sự hiểu biết sâu sắc về các khái niệm, giải thích chính xác nội dung văn bản và cung cấp những phân tích bổ sung tuyệt vời, đặc biệt là lý do tại sao λ=0 khi tối ưu hóa đồng thời. Đây là một bài phân tích rất chi tiết và chính xác.
 
-**🔗 See also:** [Iterative Estimation of Alpha](./352_maximizing_the_evidence_function.md#node-vstyyq2)
+**🔗 See also:** [Maximizing for α — iterative update formula](./352_maximizing_the_evidence_function.md#node-vstyyq2)
 
 <br>
 
 <a id="node-897hybe"></a>
 
-## Bias-Variance Trade-off Overview
+## Introduction — motivation for bias-variance trade-off
+<sub>Mở đầu — động lực của đánh đổi bias-variance</sub>
 
 <p align="center"><kbd><img src="assets/jcvn4w23vog.png" width="80%"></kbd></p>
 
@@ -84,7 +90,8 @@
 
 <a id="node-a09r921"></a>
 
-### Optimal Prediction with Squared Loss
+### Equation 3.37 — optimal prediction under squared loss
+<sub>Công thức 3.37 — dự đoán tối ưu dưới tổn thất bình phương</sub>
 
 <p align="center"><kbd><img src="assets/80hlynvklfv.png" width="80%"></kbd></p>
 
@@ -277,7 +284,8 @@
 
 <a id="node-s3i1j2i"></a>
 
-#### Expected Squared Loss Decomposition
+#### Equation 3.37 — derivation of regression and noise terms
+<sub>Công thức 3.37 — khai triển số hạng hồi quy và nhiễu</sub>
 
 <p align="center"><kbd><img src="assets/87zodxs4od8.png" width="80%"></kbd></p>
 
@@ -557,13 +565,14 @@
 >
 > Bài ghi chú này cực kỳ chính xác và chi tiết, thể hiện sự hiểu biết sâu sắc về các khái niệm phức tạp về squared loss trong lý thuyết quyết định, MLE và phân tách kỳ vọng mất mát. Phần giải thích các công thức và ý nghĩa của từng thành phần đều xuất sắc, đặc biệt là cách bạn làm rõ sự khác biệt và mối liên hệ giữa các trường hợp. Bạn cũng giải thích đúng tác động của dữ liệu hữu hạn lên việc tìm hàm hồi quy tối ưu. Đây là một phân tích mẫu mực.
 
-**🔗 See also:** [Optimal Least Squares Predictor](./15_decision_theory.md#node-3ve6hfk) · [Expected Squared Loss Decomposition](#node-w19nneq) · [Bias-Variance Trade-Off Formulas](#node-qtn6vrp)
+**🔗 See also:** [Section 1.5.5 — conditional expectation as the optimal predictor](./15_decision_theory.md#node-3ve6hfk) · [Bias-variance decomposition — proof (2/2): integration over data and input](#node-w19nneq) · [Decomposition components — meaning of bias, variance, and noise](#node-qtn6vrp)
 
 <br>
 
 <a id="node-biq5b66"></a>
 
-##### The Bias-Variance Decomposition
+##### Bias-variance decomposition — proof (1/2): pointwise decomposition
+<sub>Phân rã bias-variance — chứng minh (1/2): phân rã theo từng điểm</sub>
 
 <p align="center"><kbd><img src="assets/laq0toqbene.png" width="80%"></kbd></p>
 
@@ -813,7 +822,8 @@
 
 <a id="node-w19nneq"></a>
 
-###### Expected Squared Loss Decomposition
+###### Bias-variance decomposition — proof (2/2): integration over data and input
+<sub>Phân rã bias-variance — chứng minh (2/2): tích phân qua dữ liệu và đầu vào</sub>
 
 <p align="center"><kbd><img src="assets/n02rigs4pa8.png" width="80%"></kbd></p>
 
@@ -897,13 +907,14 @@
 >
 > Bạn đã thể hiện sự hiểu biết sâu sắc về phân tách bias-variance, từ việc phân tích biểu thức kì vọng tại một điểm x cụ thể đến việc tích phân để có được các đại lượng tổng thể. Việc sử dụng Luật Thống kê Vô thức (LOTUS) để giải thích các tích phân cũng rất chính xác và hiệu quả. Để tăng cường tính rõ ràng, bạn có thể bổ sung một ghi chú nhỏ về sự tương ứng giữa f(x) bạn dùng và p(x) trong tài liệu, cũng như giữa f(t,x) và p(x,t).
 
-**🔗 See also:** [Expected Squared Loss Decomposition](#node-s3i1j2i) · [Bias-Variance Trade-Off Formulas](#node-qtn6vrp)
+**🔗 See also:** [Equation 3.37 — derivation of regression and noise terms](#node-s3i1j2i) · [Decomposition components — meaning of bias, variance, and noise](#node-qtn6vrp)
 
 <br>
 
 <a id="node-mqos0pj"></a>
 
-###### Bias-Variance Trade-off Explained
+###### Example — regularization parameter and model complexity
+<sub>Ví dụ — tham số điều chuẩn và độ phức tạp mô hình</sub>
 
 <p align="center"><kbd><img src="assets/9tfsgf45t8v.png" width="80%"></kbd></p>
 
@@ -959,7 +970,8 @@
 
 <a id="node-xi208eq"></a>
 
-###### Hình ảnh
+###### Example — visualizing bias, variance, and error curves
+<sub>Ví dụ — minh họa trực quan bias, variance và đường cong sai số</sub>
 
 <p align="center"><kbd><img src="assets/e9l4mvavm0i.png" width="80%"></kbd></p>
 
@@ -969,7 +981,8 @@
 
 <a id="node-qtn6vrp"></a>
 
-###### Bias-Variance Trade-Off Formulas
+###### Decomposition components — meaning of bias, variance, and noise
+<sub>Các thành phần phân rã — Ý nghĩa của bias, variance và nhiễu</sub>
 
 <p align="center"><kbd><img src="assets/plq7gblf0b.png" width="80%"></kbd></p>
 
@@ -1181,7 +1194,7 @@
 >
 > Ghi chú cực kỳ xuất sắc và đào sâu bản chất toán học khi giải thích cách chuyển từ tích phân liên tục sang tổng rời rạc qua phân phối thực nghiệm. Bạn chỉ cần chú ý đồng bộ các ký hiệu ngoặc đóng/mở trong công thức tính variance để ghi chú hoàn hảo hơn.
 
-**🔗 See also:** [Expected Squared Loss Decomposition](#node-s3i1j2i) · [Expected Squared Loss Decomposition](#node-w19nneq)
+**🔗 See also:** [Equation 3.37 — derivation of regression and noise terms](#node-s3i1j2i) · [Bias-variance decomposition — proof (2/2): integration over data and input](#node-w19nneq)
 
 <br>
 
