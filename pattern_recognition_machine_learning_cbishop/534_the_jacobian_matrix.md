@@ -12,9 +12,11 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [5.3.4 The Jacobian Matrix](#node-9inziif) | [▶ Video 1](https://www.youtube.com/watch?v=shn4HGB4mrQ)<br><sub>Tại sao công thức 5.71 chỉ là vi phân toàn phần?</sub> |
-| 2 | [Jacobian Matrix Error Propagation](#node-lf81kas) | [▶ Video 2](https://youtu.be/oc3MeNvCth0)<br><sub>Làm Sao Dùng Vi Phân Toàn Phần Tính Ma Trận Jacobian?</sub> |
-| 3 | [Evaluating the Jacobian Matrix](#node-ab9nwmf) | [▶ Video 3](https://youtu.be/SamIRKfN5no)<br><sub>Làm sao tính từng hàng ma trận Jacobian của y theo x?</sub> |
+| | **Jacobian matrix and total differential** · Ma trận Jacobian và vi phân toàn phần | |
+| 1 | [Jacobian matrix — motivation: total differential and chain rule](#node-9inziif)<br><sub>Ma trận Jacobian — động lực: vi phân toàn phần và quy tắc chuỗi</sub> | [▶ Video 1](https://www.youtube.com/watch?v=shn4HGB4mrQ)<br><sub>Tại sao công thức 5.71 chỉ là vi phân toàn phần?</sub> |
+| 2 | [Jacobian matrix — derivation: chain rule w.r.t. network inputs](#node-lf81kas)<br><sub>Ma trận Jacobian — biến đổi: quy tắc chuỗi theo các đầu vào mạng</sub> | [▶ Video 2](https://youtu.be/oc3MeNvCth0)<br><sub>Làm Sao Dùng Vi Phân Toàn Phần Tính Ma Trận Jacobian?</sub> |
+| | **Evaluation of the Jacobian matrix** · Tính ma trận Jacobian | |
+| 3 | [Jacobian evaluation — procedure via backpropagation and forward mode](#node-ab9nwmf)<br><sub>Tính ma trận Jacobian — quy trình qua lan truyền ngược và chế độ xuôi</sub> | [▶ Video 3](https://youtu.be/SamIRKfN5no)<br><sub>Làm sao tính từng hàng ma trận Jacobian của y theo x?</sub> |
 
 ---
 
@@ -24,7 +26,8 @@
 
 <a id="node-9inziif"></a>
 
-## 5.3.4 The Jacobian Matrix
+## Jacobian matrix — motivation: total differential and chain rule
+<sub>Ma trận Jacobian — động lực: vi phân toàn phần và quy tắc chuỗi</sub>
 
 > ▶ **Video 1/3** bắt đầu ở note này (note 1/3) · [Video 2 ↓](#node-lf81kas) · [🗺️ Bản đồ](#ban-do)
 
@@ -153,7 +156,8 @@
 
 <a id="node-lf81kas"></a>
 
-### Jacobian Matrix Error Propagation
+### Jacobian matrix — derivation: chain rule w.r.t. network inputs
+<sub>Ma trận Jacobian — biến đổi: quy tắc chuỗi theo các đầu vào mạng</sub>
 
 > ▶ **Video 2/3** bắt đầu ở note này (note 2/3) · [↑ Video 1](#node-9inziif) · [Video 3 ↓](#node-ab9nwmf) · [🗺️ Bản đồ](#ban-do)
 
@@ -448,13 +452,14 @@
 > **💡 Deeper notes**
 > - Ký hiệu chỉ số tầng (1), (2) được áp dụng cho mạng 2 tầng (1 tầng ẩn), nhưng thuật toán đệ quy (5.74) có thể mở rộng tự nhiên cho mạng nhiều tầng ẩn bằng cách lặp lại bước lan truyền ngược này.
 
-**🔗 See also:** [Exercise 5.7 Softmax Derivative](./52_training.md#node-5kuxlzr)
+**🔗 See also:** [Multiclass classification — exercise 5.7: derivative of softmax cross-entropy](./52_training.md#node-5kuxlzr)
 
 <br>
 
 <a id="node-ab9nwmf"></a>
 
-#### Evaluating the Jacobian Matrix
+#### Jacobian evaluation — procedure via backpropagation and forward mode
+<sub>Tính ma trận Jacobian — quy trình qua lan truyền ngược và chế độ xuôi</sub>
 
 > ▶ **Video 3/3** bắt đầu ở note này (note 3/3) · [↑ Video 2](#node-lf81kas) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
