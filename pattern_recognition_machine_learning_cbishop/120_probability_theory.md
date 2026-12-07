@@ -8,21 +8,23 @@
 
 ### 🗺️ Bản đồ mục này
 
-**13 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**13 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Xác suất và tính không chắc](#node-4keka2e)
-2. [Thí nghiệm xác suất hộp trái cây](#node-uooqdjq)
-3. [Đại lượng ngẫu nhiên và Bernoulli](#node-et53657)
-4. [Định nghĩa và Tiên đề Xác suất](#node-erus8xi)
-5. [Tiên đề xác suất](#node-spyv72h)
-6. [Quy tắc Sum Product Xác suất](#node-f9tubgx)
-7. [Quy tắc xác suất cơ bản](#node-zuag6aa)
-8. [Quy ước kí hiệu Bishop](#node-amgfpbh)
-9. [Định lý Bayes và Chuẩn hóa](#node-uh641z5)
-10. [Mô hình hóa phân phối dữ liệu](#node-jfoiqx1)
-11. [Bài toán xác suất hộp trái cây](#node-93p43r7)
-12. [Cập nhật niềm tin Bayes](#node-q0e9cty)
-13. [Biến cố độc lập, Biến ngẫu nhiên](#node-qz6gnns)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Xác suất và tính không chắc](#node-4keka2e) |
+| 2 | [Thí nghiệm xác suất hộp trái cây](#node-uooqdjq) |
+| 3 | [Đại lượng ngẫu nhiên và Bernoulli](#node-et53657) |
+| 4 | [Định nghĩa và Tiên đề Xác suất](#node-erus8xi) |
+| 5 | [Tiên đề xác suất](#node-spyv72h) |
+| 6 | [Quy tắc Sum Product Xác suất](#node-f9tubgx) |
+| 7 | [Quy tắc xác suất cơ bản](#node-zuag6aa) |
+| 8 | [Quy ước kí hiệu Bishop](#node-amgfpbh) |
+| 9 | [Định lý Bayes và Chuẩn hóa](#node-uh641z5) |
+| 10 | [Mô hình hóa phân phối dữ liệu](#node-jfoiqx1) |
+| 11 | [Bài toán xác suất hộp trái cây](#node-93p43r7) |
+| 12 | [Cập nhật niềm tin Bayes](#node-q0e9cty) |
+| 13 | [Biến cố độc lập, Biến ngẫu nhiên](#node-qz6gnns) |
 
 ---
 
