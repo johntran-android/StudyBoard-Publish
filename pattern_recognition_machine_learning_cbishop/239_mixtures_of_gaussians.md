@@ -12,11 +12,15 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Mixtures of Gaussians](#node-qhez92p) |
-| 2 | [Gaussian Mixture Density Formula](#node-gm8wqi8) |
-| 3 | [Mixture Model Mixing Coefficients](#node-2ydfk6w) |
-| 4 | [Posterior Probabilities and Responsibilities](#node-81vt7s5) |
-| 5 | [MLE cho Mô hình Hỗn hợp Gaussian](#node-ftegw07) |
+| | **Motivation: Old Faithful dataset** · Động lực: bộ dữ liệu Old Faithful |
+| 1 | [Motivation — limitation of single Gaussian on multimodal data](#node-qhez92p)<br><sub>Động lực — hạn chế của Gaussian đơn trên dữ liệu đa đỉnh</sub> |
+| | **Definition of Gaussian mixtures** · Định nghĩa hỗn hợp Gaussian |
+| 2 | [Gaussian mixture — definition as a convex combination of Gaussians](#node-gm8wqi8)<br><sub>Hỗn hợp Gaussian — định nghĩa dưới dạng tổ hợp lồi các Gaussian</sub> |
+| 3 | [Gaussian mixture — validity and constraints on mixing coefficients](#node-2ydfk6w)<br><sub>Hỗn hợp Gaussian — tính hợp lệ và ràng buộc của hệ số hòa trộn</sub> |
+| | **Responsibilities and Bayes' theorem** · Xác suất trách nhiệm và định lý Bayes |
+| 4 | [Responsibilities — probabilistic interpretation and marginalization](#node-81vt7s5)<br><sub>Xác suất trách nhiệm — diễn giải xác suất và biên duyên hóa</sub> |
+| | **Maximum likelihood for Gaussian mixtures** · Hợp lý cực đại cho hỗn hợp Gaussian |
+| 5 | [Maximum likelihood — formulation of the likelihood function](#node-ftegw07)<br><sub>Hợp lý cực đại — thiết lập hàm likelihood</sub> |
 
 ---
 
@@ -26,7 +30,8 @@
 
 <a id="node-qhez92p"></a>
 
-## Mixtures of Gaussians
+## Motivation — limitation of single Gaussian on multimodal data
+<sub>Động lực — hạn chế của Gaussian đơn trên dữ liệu đa đỉnh</sub>
 
 <p align="center"><kbd><img src="assets/ghvngk60kz9.png" width="80%"></kbd></p>
 
@@ -83,7 +88,8 @@
 
 <a id="node-gm8wqi8"></a>
 
-### Gaussian Mixture Density Formula
+### Gaussian mixture — definition as a convex combination of Gaussians
+<sub>Hỗn hợp Gaussian — định nghĩa dưới dạng tổ hợp lồi các Gaussian</sub>
 
 <p align="center"><kbd><img src="assets/koi5fnozc1o.png" width="80%"></kbd></p>
 
@@ -120,13 +126,14 @@
 > **💡 Deeper notes**
 > - Để f(x) là một hàm mật độ xác suất (probability density function) hợp lệ, hai điều kiện bắt buộc đối với hệ số trộn là 0 ≤ π_k ≤ 1 và Σ π_k = 1, điều này trực tiếp biến phép cộng này thành một tổ hợp lồi (convex combination).
 
-**🔗 See also:** [MLE cho Mô hình Hỗn hợp Gaussian](#node-ftegw07)
+**🔗 See also:** [Maximum likelihood — formulation of the likelihood function](#node-ftegw07)
 
 <br>
 
 <a id="node-2ydfk6w"></a>
 
-#### Mixture Model Mixing Coefficients
+#### Gaussian mixture — validity and constraints on mixing coefficients
+<sub>Hỗn hợp Gaussian — tính hợp lệ và ràng buộc của hệ số hòa trộn</sub>
 
 <p align="center"><kbd><img src="assets/qvq79boe3dd.png" width="80%"></kbd></p>
 
@@ -174,7 +181,8 @@
 
 <a id="node-81vt7s5"></a>
 
-##### Posterior Probabilities and Responsibilities
+##### Responsibilities — probabilistic interpretation and marginalization
+<sub>Xác suất trách nhiệm — diễn giải xác suất và biên duyên hóa</sub>
 
 <p align="center"><kbd><img src="assets/jdwdkllx0xn.png" width="80%"></kbd></p>
 
@@ -254,7 +262,8 @@
 
 <a id="node-ftegw07"></a>
 
-###### MLE cho Mô hình Hỗn hợp Gaussian
+###### Maximum likelihood — formulation of the likelihood function
+<sub>Hợp lý cực đại — thiết lập hàm likelihood</sub>
 
 <p align="center"><kbd><img src="assets/2j92ki9mpou.png" width="80%"></kbd></p>
 
@@ -360,7 +369,7 @@
 >
 > Bài viết rất chính xác và cực kỳ chi tiết, giải thích rõ ràng từng bước hình thành hàm log-likelihood và lý do vì sao không có nghiệm dạng đóng. Phần bình luận về ký hiệu của Bishop cũng rất sâu sắc, giúp làm rõ những điểm gây bối rối cho người đọc.
 
-**🔗 See also:** [Gaussian Mixture Density Formula](#node-gm8wqi8)
+**🔗 See also:** [Gaussian mixture — definition as a convex combination of Gaussians](#node-gm8wqi8)
 
 <br>
 
