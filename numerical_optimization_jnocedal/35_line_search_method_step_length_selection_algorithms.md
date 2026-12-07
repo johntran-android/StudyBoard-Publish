@@ -3,6 +3,29 @@
 📊 **Progress:** `12` Notes | `17` Screenshots | `10` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**11 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Thuật toán chọn độ dài bước](#node-1lvaz9p) |
+| 2 | [Thuật toán lặp đạo hàm cấp 1](#node-5f1twtg) |
+| 3 | [Quy trình tìm kiếm đường thẳng](#node-z2ai4wg) |
+| 4 | [Interpolation](#node-0wgi08b) |
+| 5 | [Phương pháp nội suy tìm α](#node-ih52es1) |
+| 6 | [Cubic interpolation](#node-qjezt4u) |
+| 7 | [Initial Step Length](#node-u0gi9ob) |
+| 8 | [A line search algorithm for Wolfe condition](#node-umkxucl) |
+| 9 | [Thuật toán tìm alpha giúp thỏa strong Wolfe conditions](#node-tvwgggg) |
+| 10 | [Zoom algorithm](#node-mfis7p5) |
+| 11 | [Một Số Ghi Chú Về Line Search, Quay Lại Sau](#node-ssfpcl4) |
+
+---
+
 <a id="node-7nocbf5"></a>
 
 > [!NOTE]
