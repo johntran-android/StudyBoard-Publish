@@ -3,6 +3,33 @@
 📊 **Progress:** `15` Notes | `21` Screenshots | `6` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**15 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Xác suất của hàm biến ngẫu nhiên](#node-v2c2n9j) |  |
+| 2 | [Xác suất của biến đổi ngẫu nhiên](#node-0tf8zjy) |  |
+| 3 | [Chứng minh PMF Binomial](#node-0a96xaz) |  |
+| 4 | [Khó khăn tính phân phối Y=g(X)](#node-yfzgx1w) |  |
+| 5 | [CDF của sin²(X) phức tạp](#node-zdtg5p1) |  |
+| 6 | [Phân phối Y=g(X) đơn điệu](#node-sjshzi1) |  |
+| 7 | [Chứng minh Định lý 2.1.3](#node-8ixo1nj) |  |
+| 8 | [Phân phối của -log(X)](#node-ag2rjy2) |  |
+| 9 | [Định lý biến đổi hàm mật độ](#node-m779doj) |  |
+| 10 | [Phân bố Gamma ngược](#node-rpp5mf7) |  |
+| 11 | [PDF của Y=X²](#node-6yi0r3h) | [▶ Video 1](https://www.youtube.com/watch?v=KRX39ibcBlE) |
+| 12 | [Chuyển đổi PDF biến ngẫu nhiên](#node-hbxp4xf) |  |
+| 13 | [Phân phối Chi-squared từ Y=X²](#node-f14tr9i) |  |
+| 14 | [Tính phổ quát của Uniform(0,1)](#node-pxfeoev) |  |
+| 15 | [Biến đổi CDF sang Unif(0,1)](#node-gk21cay) |  |
+
+---
+
 <a id="node-0qrdxlz"></a>
 
 <br>
@@ -788,6 +815,8 @@
 <a id="node-6yi0r3h"></a>
 
 ###### PDF của Y=X²
+
+> ▶ **Video 1/1** bắt đầu ở note này (note 11/15) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/2mtuj27hhdp.png" width="80%"></kbd></p>
 
