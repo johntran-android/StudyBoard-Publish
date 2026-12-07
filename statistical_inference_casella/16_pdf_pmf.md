@@ -12,10 +12,14 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Định nghĩa và ứng dụng PMF](#node-6k21kkz) |
-| 2 | [Chứng minh P(X=x)=0](#node-29g5dq1) |
-| 3 | [Điều kiện hợp lệ PMF/PDF](#node-1qsxqre) |
-| 4 | [Hàm mật độ xác suất](#node-rm16ntz) |
+| | **Definition 1.6.1 — Probability mass function** · Định nghĩa 1.6.1 — Hàm khối xác suất |
+| 1 | [Definition 1.6.1 — definition and application](#node-6k21kkz)<br><sub>Định nghĩa 1.6.1 — định nghĩa và ứng dụng</sub> |
+| | **Continuous random variables** · Biến ngẫu nhiên liên tục |
+| 2 | [Continuous random variables — proof that P(X = x) = 0](#node-29g5dq1)<br><sub>Biến ngẫu nhiên liên tục — chứng minh P(X = x) = 0</sub> |
+| | **Theorem 1.6.5 — Valid PMF and PDF conditions** · Định lý 1.6.5 — Điều kiện hợp lệ của PMF và PDF |
+| 3 | [Theorem 1.6.5 — necessary and sufficient conditions](#node-1qsxqre)<br><sub>Định lý 1.6.5 — điều kiện cần và đủ</sub> |
+| | **Definition 1.6.3 — Probability density function** · Định nghĩa 1.6.3 — Hàm mật độ xác suất |
+| 4 | [Definition 1.6.3 — definition and properties](#node-rm16ntz)<br><sub>Định nghĩa 1.6.3 — định nghĩa và tính chất</sub> |
 
 ---
 
@@ -25,7 +29,8 @@
 
 <a id="node-6k21kkz"></a>
 
-## Định nghĩa và ứng dụng PMF
+## Definition 1.6.1 — definition and application
+<sub>Định nghĩa 1.6.1 — định nghĩa và ứng dụng</sub>
 
 <p align="center"><kbd><img src="assets/ecg4lhhwx3h.png" width="80%"></kbd></p>
 
@@ -121,7 +126,8 @@
 
 <a id="node-29g5dq1"></a>
 
-### Chứng minh P(X=x)=0
+### Continuous random variables — proof that P(X = x) = 0
+<sub>Biến ngẫu nhiên liên tục — chứng minh P(X = x) = 0</sub>
 
 <p align="center"><kbd><img src="assets/t21vy551gca.png" width="80%"></kbd></p>
 
@@ -198,13 +204,14 @@
 > **💡 Deeper notes**
 > - Chứng minh này dựa trực tiếp vào giả thiết $F_X$ liên tục tại $x$. Với biến ngẫu nhiên rời rạc hoặc hỗn hợp, $F_X$ có bước nhảy tại điểm có xác suất dương, do đó $\lim_{\epsilon \to 0^+} [F_X(x) - F_X(x - \epsilon)] = P(X = x) > 0$.
 
-**🔗 See also:** [Thuật toán Accept/Reject](./56_generating_random_sample.md#node-aebauln) · [Asymptotics of Poisson LRT Statistic](./103_hypothesis_testing.md#node-goitpzx)
+**🔗 See also:** [Accept/Reject algorithm — motivation via bounding box for Beta distribution](./56_generating_random_sample.md#node-aebauln) · [Example 10.3.2 — simulation of test statistic distribution](./103_hypothesis_testing.md#node-goitpzx)
 
 <br>
 
 <a id="node-1qsxqre"></a>
 
-#### Điều kiện hợp lệ PMF/PDF
+#### Theorem 1.6.5 — necessary and sufficient conditions
+<sub>Định lý 1.6.5 — điều kiện cần và đủ</sub>
 
 <p align="center"><kbd><img src="assets/jjph0u7inq.png" width="80%"></kbd></p>
 
@@ -234,7 +241,8 @@
 
 <a id="node-rm16ntz"></a>
 
-##### Hàm mật độ xác suất
+##### Definition 1.6.3 — definition and properties
+<sub>Định nghĩa 1.6.3 — định nghĩa và tính chất</sub>
 
 <p align="center"><kbd><img src="assets/qd45nt1omzh.png" width="80%"></kbd></p>
 
