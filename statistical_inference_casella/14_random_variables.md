@@ -12,10 +12,13 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Lí do định nghĩa biến ngẫu nhiên](#node-qy3wuvk) |
-| 2 | [Hàm xác suất cảm sinh](#node-iqhzkcd) |
-| 3 | [Xác suất cảm sinh biến ngẫu nhiên](#node-f5xy91l) |
-| 4 | [Tính xác suất biến ngẫu nhiên](#node-73athml) |
+| | **Definition 1.4.1 — Random variable** · Định nghĩa 1.4.1 — Biến ngẫu nhiên |
+| 1 | [Definition 1.4.1 — motivation and definition of a random variable](#node-qy3wuvk)<br><sub>Định nghĩa 1.4.1 — động lực và định nghĩa biến ngẫu nhiên</sub> |
+| 2 | [Definition 1.4.1 — induced probability function](#node-iqhzkcd)<br><sub>Định nghĩa 1.4.1 — hàm xác suất cảm sinh</sub> |
+| | **Example 1.4.2 — Three coin tosses** · Ví dụ 1.4.2 — Tung ba đồng xu |
+| 3 | [Example 1.4.2 — calculating induced probability by enumeration](#node-f5xy91l)<br><sub>Ví dụ 1.4.2 — tính xác suất cảm sinh bằng cách liệt kê</sub> |
+| | **Example 1.4.3 — Tossing a coin 50 times** · Ví dụ 1.4.3 — Tung đồng xu 50 lần |
+| 4 | [Example 1.4.3 — induced probability without full enumeration](#node-73athml)<br><sub>Ví dụ 1.4.3 — xác suất cảm sinh khi không thể liệt kê</sub> |
 
 ---
 
@@ -25,7 +28,8 @@
 
 <a id="node-qy3wuvk"></a>
 
-## Lí do định nghĩa biến ngẫu nhiên
+## Definition 1.4.1 — motivation and definition of a random variable
+<sub>Định nghĩa 1.4.1 — động lực và định nghĩa biến ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/ssnga43rjp.png" width="80%"></kbd></p>
 
@@ -47,7 +51,8 @@
 
 <a id="node-iqhzkcd"></a>
 
-### Hàm xác suất cảm sinh
+### Definition 1.4.1 — induced probability function
+<sub>Định nghĩa 1.4.1 — hàm xác suất cảm sinh</sub>
 
 <p align="center"><kbd><img src="assets/26eqkfm6sau.png" width="80%"></kbd></p>
 
@@ -164,13 +169,14 @@
 > ĐỊNH NGHĨA CỦA PROBABILITY FUNCTION ĐỐI VỚI
 > RANDOM VARIABLE
 
-**🔗 See also:** [Cơ sở xác suất của CDF](./15_distribution_function.md#node-wj2brgr)
+**🔗 See also:** [Definition 1.5.1 — definition](./15_distribution_function.md#node-wj2brgr)
 
 <br>
 
 <a id="node-f5xy91l"></a>
 
-#### Xác suất cảm sinh biến ngẫu nhiên
+#### Example 1.4.2 — calculating induced probability by enumeration
+<sub>Ví dụ 1.4.2 — tính xác suất cảm sinh bằng cách liệt kê</sub>
 
 <p align="center"><kbd><img src="assets/js36w7470s.png" width="80%"></kbd></p>
 
@@ -233,7 +239,8 @@
 
 <a id="node-73athml"></a>
 
-##### Tính xác suất biến ngẫu nhiên
+##### Example 1.4.3 — induced probability without full enumeration
+<sub>Ví dụ 1.4.3 — xác suất cảm sinh khi không thể liệt kê</sub>
 
 <p align="center"><kbd><img src="assets/ja4hlteop.png" width="80%"></kbd></p>
 
