@@ -8,13 +8,15 @@
 
 ### 🗺️ Bản đồ mục này
 
-**5 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**5 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Mixtures of Gaussians](#node-qhez92p)
-2. [Gaussian Mixture Density Formula](#node-gm8wqi8)
-3. [Mixture Model Mixing Coefficients](#node-2ydfk6w)
-4. [Posterior Probabilities and Responsibilities](#node-81vt7s5)
-5. [MLE cho Mô hình Hỗn hợp Gaussian](#node-ftegw07)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Mixtures of Gaussians](#node-qhez92p) |
+| 2 | [Gaussian Mixture Density Formula](#node-gm8wqi8) |
+| 3 | [Mixture Model Mixing Coefficients](#node-2ydfk6w) |
+| 4 | [Posterior Probabilities and Responsibilities](#node-81vt7s5) |
+| 5 | [MLE cho Mô hình Hỗn hợp Gaussian](#node-ftegw07) |
 
 ---
 
