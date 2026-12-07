@@ -3,6 +3,21 @@
 📊 **Progress:** `5` Notes | `8` Screenshots | `5` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**5 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Cập nhật ước lượng ML tuần tự](#node-nbpswa4)
+2. [Kì vọng có điều kiện và Hồi quy](#node-8aml01p)
+3. [Hiểu về Phương sai Có điều kiện](#node-7gpbi1v)
+4. [Ứng dụng Robbins-Monro trong MLE](#node-nnet67x)
+5. [Robbins-Monro trong MLE Gaussian](#node-eo2d0r5)
+
+---
+
 <a id="node-gbdy2ak"></a>
 
 <br>
