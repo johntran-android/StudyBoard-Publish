@@ -3,6 +3,18 @@
 📊 **Progress:** `2` Notes | `6` Screenshots | `2` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**2 note · 2 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [5.2.4 Gradient Descent Optimization](#node-n86no7e) · ▶ [Video 1: Vì sao hướng dốc nhất khiến Gradient Descent đi zíc zắc?](https://youtu.be/s0CUmjNqJO8)
+2. [On-line Gradient Descent](#node-zvkum8q) · ▶ [Video 2: Làm sao SGD thoát khỏi local minima và điểm yên ngựa?](https://www.youtube.com/watch?v=NP2YnuUjMIU)
+
+---
+
 <a id="node-j563n9w"></a>
 
 <br>
@@ -10,6 +22,8 @@
 <a id="node-n86no7e"></a>
 
 ## 5.2.4 Gradient Descent Optimization
+
+> ▶ **Video 1/2** bắt đầu ở note này (note 1/2) · [Video 2 ↓](#node-zvkum8q) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/2h2nd48fi03.png" width="80%"></kbd></p>
 
@@ -98,6 +112,8 @@
 <a id="node-zvkum8q"></a>
 
 ### On-line Gradient Descent
+
+> ▶ **Video 2/2** bắt đầu ở note này (note 2/2) · [↑ Video 1](#node-n86no7e) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/u65yettgdwe.png" width="80%"></kbd></p>
 
