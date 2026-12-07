@@ -8,14 +8,16 @@
 
 ### 🗺️ Bản đồ mục này
 
-**6 note · 1 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**6 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [Thuật toán Perceptron](#node-i051b0o)
-2. [The Perceptron Criterion](#node-s2dmh5w) · ▶ [Video 1: The Perceptron Criterion](https://www.youtube.com/watch?v=PEL_sI4YGSg)
-3. [Perceptron Weight Update Rule](#node-p0lwb30)
-4. [Perceptron Learning Algorithm](#node-m8ujr8i)
-5. [Perceptron Convergence Theorem](#node-xc10i4q)
-6. [Limitations of the Perceptron](#node-se43rik)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Thuật toán Perceptron](#node-i051b0o) |  |
+| 2 | [The Perceptron Criterion](#node-s2dmh5w) | [▶ Video 1](https://www.youtube.com/watch?v=PEL_sI4YGSg) |
+| 3 | [Perceptron Weight Update Rule](#node-p0lwb30) |  |
+| 4 | [Perceptron Learning Algorithm](#node-m8ujr8i) |  |
+| 5 | [Perceptron Convergence Theorem](#node-xc10i4q) |  |
+| 6 | [Limitations of the Perceptron](#node-se43rik) |  |
 
 ---
 
