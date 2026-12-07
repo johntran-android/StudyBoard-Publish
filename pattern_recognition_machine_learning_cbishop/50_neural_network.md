@@ -8,11 +8,13 @@
 
 ### 🗺️ Bản đồ mục này
 
-**3 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**3 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Adapting Basis Functions to Data](#node-86zmt42)
-2. [Multilayer Perceptron and Adaptive Basis Functions](#node-1woqg8x)
-3. [Neural Network Models Overview](#node-l5has0a)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Adapting Basis Functions to Data](#node-86zmt42) |
+| 2 | [Multilayer Perceptron and Adaptive Basis Functions](#node-1woqg8x) |
+| 3 | [Neural Network Models Overview](#node-l5has0a) |
 
 ---
 
