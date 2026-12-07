@@ -3,6 +3,21 @@
 📊 **Progress:** `5` Notes | `17` Screenshots | `5` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**5 note · 3 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Section 3.5.3 Effective Number of Parameters](#node-2wanjgv) · ▶ [Video 1: Tại sao ma trận chuyển cơ sở là A = W^-1 V và Q^T giúp chuyển tọa độ cơ sở e's sang u's](https://www.youtube.com/watch?v=nL-1X9-G1rk) · ▶ [Video 2: Tại sao đường đồng mức Likelihood là elip và trị riêng λ đo độ cong?](https://www.youtube.com/watch?v=xjTMaLGPvWY)
+2. [Số lượng tham số hiệu dụng](#node-jdgevif) · ▶ [Video 3: Tại sao λ và α kéo w_MAP về 0 hay w_ML?](https://www.youtube.com/watch?v=csrfieA6pNk)
+3. [Bayesian and Maximum Likelihood Variance](#node-tdezntx)
+4. [Evidence Re-estimation Limit](#node-00gilsq)
+5. [Ước lượng siêu tham số](#node-urkv3e3)
+
+---
+
 <a id="node-ca7uttw"></a>
 
 <br>
@@ -10,6 +25,8 @@
 <a id="node-2wanjgv"></a>
 
 ## Section 3.5.3 Effective Number of Parameters
+
+> ▶ **Video 1–2/3** bắt đầu ở note này (note 1/5) · [Video 3 ↓](#node-jdgevif) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/aiiljg5ul7.png" width="80%"></kbd></p>
 
@@ -653,6 +670,8 @@
 <a id="node-jdgevif"></a>
 
 ### Số lượng tham số hiệu dụng
+
+> ▶ **Video 3/3** bắt đầu ở note này (note 2/5) · [↑ Video 1](#node-2wanjgv) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/qz5rc1h2jvj.png" width="80%"></kbd></p>
 
