@@ -3,6 +3,24 @@
 📊 **Progress:** `8` Notes | `16` Screenshots | `7` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**8 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Bias-Variance Trade-off Overview](#node-897hybe)
+2. [Optimal Prediction with Squared Loss](#node-a09r921)
+3. [Expected Squared Loss Decomposition](#node-s3i1j2i)
+4. [The Bias-Variance Decomposition](#node-biq5b66)
+5. [Expected Squared Loss Decomposition](#node-w19nneq)
+6. [Bias-Variance Trade-off Explained](#node-mqos0pj)
+7. [Hình ảnh](#node-xi208eq)
+8. [Bias-Variance Trade-Off Formulas](#node-qtn6vrp)
+
+---
+
 <a id="node-0nolzxg"></a>
 
 <p align="center"><kbd><img src="assets/y54wc6qlvqb.png" width="80%"></kbd></p>
