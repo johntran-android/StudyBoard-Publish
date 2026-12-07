@@ -13,9 +13,11 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | 1 | [2.4.1 Maximum likelihood & sufficient statistic](#node-niekuox) | [▶ Video 1](https://www.youtube.com/watch?v=87DFX_8wgPE) |
-| 2 | [Moments by Differentiation](#node-z1b3dzz) |  |
-| 3 | [Maximum Likelihood Estimator Condition](#node-fm5kia1) |  |
-| 4 | [Sufficient Statistic Property](#node-5ny151v) |  |
+| | **Moments of the exponential family** · Các mô-men của họ phân phối mũ | |
+| 2 | [Moments of exponential family — motivation](#node-z1b3dzz)<br><sub>Mô-men của họ phân phối mũ — động lực</sub> |  |
+| | **Maximum likelihood and sufficient statistics** · Hợp lý cực đại và thống kê đủ | |
+| 3 | [ML and sufficient statistics — proof (1/2): log-likelihood derivation](#node-fm5kia1)<br><sub>ML và thống kê đủ — chứng minh (1/2): khai triển log-likelihood</sub> |  |
+| 4 | [ML and sufficient statistics — proof (2/2): optimality condition and sufficient statistic](#node-5ny151v)<br><sub>ML và thống kê đủ — chứng minh (2/2): điều kiện tối ưu và thống kê đủ</sub> |  |
 
 ---
 
@@ -224,13 +226,14 @@
 > **💡 Deeper notes**
 > - Việc hoán đổi dấu tích phân và đạo hàm (Leibniz integral rule) đối với tích phân suy rộng đòi hỏi điều kiện chính quy (regularity conditions). Với họ phân phối mũ, tính chất giải tích này được đảm bảo khi η nằm trong phần trong (interior) của không gian tham số tự nhiên.
 
-**🔗 See also:** [2.4 The Exponential Family](./24_the_exponential_family.md#node-1hlelhn) · [Conditional Mean in Exponential Family](./436_canonical_link_function.md#node-tp0pbj6)
+**🔗 See also:** [2.4 The Exponential Family](./24_the_exponential_family.md#node-1hlelhn) · [Exponential family target — setup and conditional mean](./436_canonical_link_function.md#node-tp0pbj6)
 
 <br>
 
 <a id="node-z1b3dzz"></a>
 
-## Moments by Differentiation
+## Moments of exponential family — motivation
+<sub>Mô-men của họ phân phối mũ — động lực</sub>
 
 <p align="center"><kbd><img src="assets/vmb0w0netqn.png" width="80%"></kbd></p>
 
@@ -241,7 +244,8 @@
 
 <a id="node-fm5kia1"></a>
 
-### Maximum Likelihood Estimator Condition
+### ML and sufficient statistics — proof (1/2): log-likelihood derivation
+<sub>ML và thống kê đủ — chứng minh (1/2): khai triển log-likelihood</sub>
 
 <p align="center"><kbd><img src="assets/g76tikenfww.png" width="80%"></kbd></p>
 
@@ -349,7 +353,8 @@
 
 <a id="node-5ny151v"></a>
 
-#### Sufficient Statistic Property
+#### ML and sufficient statistics — proof (2/2): optimality condition and sufficient statistic
+<sub>ML và thống kê đủ — chứng minh (2/2): điều kiện tối ưu và thống kê đủ</sub>
 
 <p align="center"><kbd><img src="assets/bln6x5jci7l.png" width="80%"></kbd></p>
 
