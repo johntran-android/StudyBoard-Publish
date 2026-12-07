@@ -12,10 +12,12 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Consistent Gaussian Priors](#node-v9n8uuf) | [▶ Video 1](https://www.youtube.com/watch?v=W_XXQCusF6Q) · [▶ Video 2](https://www.youtube.com/watch?v=fGd-ViSTpuo)<br><sub>Vì sao weight decay không nhất quán khi co giãn đầu vào?</sub><br><sub>Vì sao cần lambda riêng cho từng layer trong L2 regularization?</sub> |
-| 2 | [Section 5.5 Regularization in Neural Networks](#node-coru8dg) |  |
-| 3 | [Improper Priors on Bias Parameters](#node-wbjhok5) | [▶ Video 3](https://youtu.be/y3SUVfjJbPc)<br><sub>Vì sao không phạt bias dẫn đến tiên nghiệm không hợp lệ?</sub> |
-| 4 | [Improper Priors for Bias Parameters](#node-wsg2852) | [▶ Video 4](https://www.youtube.com/watch?v=dgb3RYacT4g)<br><sub>Hyperparameter của weight và bias định hình hàm số mạng thế nào?</sub> |
+| | **Consistent priors under linear transformations** · Tiên nghiệm nhất quán dưới phép biến đổi tuyến tính | |
+| 1 | [Consistent priors — motivation: standard weight decay fails under scaling](#node-v9n8uuf)<br><sub>Tiên nghiệm nhất quán — động lực: weight decay không bất biến co giãn</sub> | [▶ Video 1](https://www.youtube.com/watch?v=W_XXQCusF6Q) · [▶ Video 2](https://www.youtube.com/watch?v=fGd-ViSTpuo)<br><sub>Vì sao weight decay không nhất quán khi co giãn đầu vào?</sub><br><sub>Vì sao cần lambda riêng cho từng layer trong L2 regularization?</sub> |
+| 2 | [Consistent priors — method: separate hyperparameters per layer without bias](#node-coru8dg)<br><sub>Tiên nghiệm nhất quán — phương pháp: dùng siêu tham số riêng, bỏ qua bias</sub> |  |
+| | **Gaussian priors for bias parameters** · Tiên nghiệm Gauss cho tham số chệch | |
+| 3 | [Bias priors — issue: improper priors in Bayesian model comparison](#node-wbjhok5)<br><sub>Tiên nghiệm chệch — vấn đề: tiên nghiệm suy biến khi so sánh mô hình</sub> | [▶ Video 3](https://youtu.be/y3SUVfjJbPc)<br><sub>Vì sao không phạt bias dẫn đến tiên nghiệm không hợp lệ?</sub> |
+| 4 | [Bias priors — resolution: proper Gaussian prior with separate bias hyperparameters](#node-wsg2852)<br><sub>Tiên nghiệm chệch — giải pháp: dùng tiên nghiệm Gauss riêng cho bias</sub> | [▶ Video 4](https://www.youtube.com/watch?v=dgb3RYacT4g)<br><sub>Hyperparameter của weight và bias định hình hàm số mạng thế nào?</sub> |
 
 ---
 
@@ -25,7 +27,8 @@
 
 <a id="node-v9n8uuf"></a>
 
-## Consistent Gaussian Priors
+## Consistent priors — motivation: standard weight decay fails under scaling
+<sub>Tiên nghiệm nhất quán — động lực: weight decay không bất biến co giãn</sub>
 
 > ▶ **Video 1–2/4** bắt đầu ở note này (note 1/4) · [Video 3 ↓](#node-wbjhok5) · [🗺️ Bản đồ](#ban-do)
 
@@ -251,7 +254,8 @@
 
 <a id="node-coru8dg"></a>
 
-### Section 5.5 Regularization in Neural Networks
+### Consistent priors — method: separate hyperparameters per layer without bias
+<sub>Tiên nghiệm nhất quán — phương pháp: dùng siêu tham số riêng, bỏ qua bias</sub>
 
 <p align="center"><kbd><img src="assets/gkyrydswsrg.png" width="80%"></kbd></p>
 
@@ -330,7 +334,8 @@
 
 <a id="node-wbjhok5"></a>
 
-#### Improper Priors on Bias Parameters
+#### Bias priors — issue: improper priors in Bayesian model comparison
+<sub>Tiên nghiệm chệch — vấn đề: tiên nghiệm suy biến khi so sánh mô hình</sub>
 
 > ▶ **Video 3/4** bắt đầu ở note này (note 3/4) · [↑ Video 1](#node-v9n8uuf) · [Video 4 ↓](#node-wsg2852) · [🗺️ Bản đồ](#ban-do)
 
@@ -481,7 +486,8 @@
 
 <a id="node-wsg2852"></a>
 
-##### Improper Priors for Bias Parameters
+##### Bias priors — resolution: proper Gaussian prior with separate bias hyperparameters
+<sub>Tiên nghiệm chệch — giải pháp: dùng tiên nghiệm Gauss riêng cho bias</sub>
 
 > ▶ **Video 4/4** bắt đầu ở note này (note 4/4) · [↑ Video 3](#node-wbjhok5) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
