@@ -12,9 +12,11 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Ước lượng điểm và đánh giá](#node-sxfmwm2) |
-| 2 | [Định nghĩa điểm ước lượng](#node-c0xbdri) |
-| 3 | [Khái niệm và đánh giá Estimator](#node-x5zhf0j) |
+| | **Introduction to point estimation** · Mở đầu về ước lượng điểm |
+| 1 | [Introduction — motivation and chapter overview](#node-sxfmwm2)<br><sub>Mở đầu — động lực và tổng quan chương</sub> |
+| | **Definition 7.1.1 — Point estimator** · Định nghĩa 7.1.1 — Ước lượng điểm |
+| 2 | [Definition 7.1.1 — definition](#node-c0xbdri)<br><sub>Định nghĩa 7.1.1 — định nghĩa</sub> |
+| 3 | [Definition 7.1.1 — estimator vs. estimate](#node-x5zhf0j)<br><sub>Định nghĩa 7.1.1 — phân biệt estimator và estimate</sub> |
 
 ---
 
@@ -24,7 +26,8 @@
 
 <a id="node-sxfmwm2"></a>
 
-## Ước lượng điểm và đánh giá
+## Introduction — motivation and chapter overview
+<sub>Mở đầu — động lực và tổng quan chương</sub>
 
 <p align="center"><kbd><img src="assets/mmwz9az0q9p.png" width="80%"></kbd></p>
 
@@ -86,7 +89,8 @@
 
 <a id="node-c0xbdri"></a>
 
-### Định nghĩa điểm ước lượng
+### Definition 7.1.1 — definition
+<sub>Định nghĩa 7.1.1 — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/ticgh4z1z9f.png" width="80%"></kbd></p>
 
@@ -141,7 +145,8 @@
 
 <a id="node-x5zhf0j"></a>
 
-#### Khái niệm và đánh giá Estimator
+#### Definition 7.1.1 — estimator vs. estimate
+<sub>Định nghĩa 7.1.1 — phân biệt estimator và estimate</sub>
 
 <p align="center"><kbd><img src="assets/i2sewhgjpj8.png" width="80%"></kbd></p>
 
