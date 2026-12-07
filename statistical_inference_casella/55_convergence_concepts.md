@@ -265,7 +265,7 @@
 > **💡 Deeper notes**
 > - Định lý trong giáo trình (Casella-Berger) yêu cầu Var(X_i) = σ² < ∞ để chứng minh nhanh gọn bằng Chebyshev. Tuy nhiên, theo Luật số lớn yếu tổng quát hơn (Khinchin's WLLN), định lý vẫn đúng khi chỉ cần E|X_i| < ∞ mà không đòi hỏi phương sai hữu hạn (khi đó phải chứng minh qua hàm đặc trưng - characteristic function).
 
-**🔗 See also:** [Bất đẳng thức Markov và chứng minh](./36_inequalities.md#node-u9zgfoi) · [Tính chất trung bình phương sai mẫu](./52_of_random_variables_from_a_random_sample.md#node-411jdqg) · [Chứng minh Hiệu quả Ước lượng MLE](./101_point_estimation.md#node-ucl78tu) · [Model Evidence and Marginal Likelihood *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/34_bayesian_model_comparison.md#node-dmy6nc7) · [Taylor Expansion for M-Estimators](./102_robustness.md#node-qm1tb5s)
+**🔗 See also:** [Bất đẳng thức Markov và chứng minh](./36_inequalities.md#node-u9zgfoi) · [Tính chất trung bình phương sai mẫu](./52_of_random_variables_from_a_random_sample.md#node-411jdqg) · [Chứng minh Hiệu quả Ước lượng MLE](./101_point_estimation.md#node-ucl78tu) · [Occam factor — marginal likelihood via parameter integration *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/34_bayesian_model_comparison.md#node-dmy6nc7) · [Taylor Expansion for M-Estimators](./102_robustness.md#node-qm1tb5s)
 
 <br>
 
@@ -678,7 +678,7 @@
 >
 > tức Xnbar converge almost surely tới μ
 
-**🔗 See also:** [Phương pháp mô phỏng WLLN](./56_generating_random_sample.md#node-jeizj20) · [Model Evidence and Marginal Likelihood *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/34_bayesian_model_comparison.md#node-dmy6nc7)
+**🔗 See also:** [Phương pháp mô phỏng WLLN](./56_generating_random_sample.md#node-jeizj20) · [Occam factor — marginal likelihood via parameter integration *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/34_bayesian_model_comparison.md#node-dmy6nc7)
 
 <br>
 
@@ -1393,7 +1393,7 @@
 >
 > Thế thì, đại ý là, **DELTA METHOD** sẽ giúp trong việc này
 
-**🔗 See also:** [Logistic Sigmoid and Logit Function *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/42_probabilistic_generative_model.md#node-0mccuff)
+**🔗 See also:** [Sigmoid and softmax — definitions and properties *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/42_probabilistic_generative_model.md#node-0mccuff)
 
 <br>
 
