@@ -12,10 +12,14 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Phân phối xác suất và ước lượng mật độ](#node-ao0b0j2) |
-| 2 | [Ước lượng tham số: Frequentist/Bayesian](#node-4jxhsgg) |
-| 3 | [Priors liên hợp](#node-0k5q6g3) |
-| 4 | [Tiếp cận Nonparametric](#node-geflbbp) |
+| | **Density estimation in pattern recognition** · Ước lượng mật độ trong nhận dạng mẫu |
+| 1 | [Density estimation — motivation and problem formulation](#node-ao0b0j2)<br><sub>Ước lượng mật độ — động lực và phát biểu bài toán</sub> |
+| | **Parametric distributions and parameter estimation** · Phân phối tham số và ước lượng tham số |
+| 2 | [Parametric estimation — frequentist vs Bayesian paradigms](#node-4jxhsgg)<br><sub>Ước lượng tham số — trường phái Frequentist và Bayesian</sub> |
+| | **Conjugate priors and exponential family** · Tiền nghiệm liên hợp và họ hàm mũ |
+| 3 | [Conjugate priors — role in Bayesian inference](#node-0k5q6g3)<br><sub>Tiền nghiệm liên hợp — vai trò trong suy diễn Bayes</sub> |
+| | **Nonparametric density estimation** · Ước lượng mật độ phi tham số |
+| 4 | [Nonparametric estimation — limitations of parametric models](#node-geflbbp)<br><sub>Ước lượng phi tham số — hạn chế của mô hình tham số</sub> |
 
 ---
 
@@ -25,7 +29,8 @@
 
 <a id="node-ao0b0j2"></a>
 
-## Phân phối xác suất và ước lượng mật độ
+## Density estimation — motivation and problem formulation
+<sub>Ước lượng mật độ — động lực và phát biểu bài toán</sub>
 
 <p align="center"><kbd><img src="assets/99wzfhh65jr.png" width="80%"></kbd></p>
 
@@ -87,7 +92,8 @@
 
 <a id="node-4jxhsgg"></a>
 
-### Ước lượng tham số: Frequentist/Bayesian
+### Parametric estimation — frequentist vs Bayesian paradigms
+<sub>Ước lượng tham số — trường phái Frequentist và Bayesian</sub>
 
 <p align="center"><kbd><img src="assets/k0dq9sd17f.png" width="80%"></kbd></p>
 
@@ -114,7 +120,8 @@
 
 <a id="node-0k5q6g3"></a>
 
-#### Priors liên hợp
+#### Conjugate priors — role in Bayesian inference
+<sub>Tiền nghiệm liên hợp — vai trò trong suy diễn Bayes</sub>
 
 <p align="center"><kbd><img src="assets/aq1de6r9t3s.png" width="80%"></kbd></p>
 
@@ -143,7 +150,8 @@
 
 <a id="node-geflbbp"></a>
 
-##### Tiếp cận Nonparametric
+##### Nonparametric estimation — limitations of parametric models
+<sub>Ước lượng phi tham số — hạn chế của mô hình tham số</sub>
 
 <p align="center"><kbd><img src="assets/3xxpqykfe2.png" width="80%"></kbd></p>
 
