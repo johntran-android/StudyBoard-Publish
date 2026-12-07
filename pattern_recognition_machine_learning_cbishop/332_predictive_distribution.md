@@ -8,13 +8,15 @@
 
 ### 🗺️ Bản đồ mục này
 
-**5 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**5 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Variance of the Predictive Distribution](#node-w88dcdy)
-2. [Figure 3.8 Predictive Distribution](#node-caeueak)
-3. [Covariance of Predictive Distributions](#node-yslp52z)
-4. [Localized Basis Functions and Gaussian Processes](#node-mj6gazr)
-5. [Suy luận w và beta](#node-z7uy925)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Variance of the Predictive Distribution](#node-w88dcdy) |
+| 2 | [Figure 3.8 Predictive Distribution](#node-caeueak) |
+| 3 | [Covariance of Predictive Distributions](#node-yslp52z) |
+| 4 | [Localized Basis Functions and Gaussian Processes](#node-mj6gazr) |
+| 5 | [Suy luận w và beta](#node-z7uy925) |
 
 ---
 
