@@ -3,6 +3,31 @@
 📊 **Progress:** `13` Notes | `16` Screenshots | `1` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**13 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Định nghĩa Lấy mẫu Ngẫu nhiên](#node-nk73jfo) |
+| 2 | [Mô hình Lấy mẫu Ngẫu nhiên](#node-ntgqj4v) |
+| 3 | [Phân phối kết hợp mẫu ngẫu nhiên](#node-f1p1owb) |
+| 4 | [Mẫu ngẫu nhiên phân phối mũ](#node-z96bqg4) |
+| 5 | [Tính xác suất bằng Joint PDF](#node-7lrwn0l) |
+| 6 | [Xác suất mẫu độc lập đồng nhất](#node-bwqbjvi) |
+| 7 | [Giả định độc lập biến ngẫu nhiên](#node-8xmgcot) |
+| 8 | [Lấy mẫu có hoàn lại](#node-kh9sv0g) |
+| 9 | [Phụ thuộc trong lấy mẫu không hoàn lại](#node-qynsxfk) |
+| 10 | [Đồng phân bố nhưng không độc lập](#node-42h00kb) |
+| 11 | [Độc lập gần đúng khi N lớn](#node-723pgub) |
+| 12 | [Xác suất lấy mẫu không hoàn lại](#node-klq6i7n) |
+| 13 | [Phân phối siêu hình học](#node-un8v5j7) |
+
+---
+
 <a id="node-qlce1dx"></a>
 
 <br>
