@@ -3,6 +3,41 @@
 📊 **Progress:** `22` Notes | `28` Screenshots | `12` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**23 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Vecto Ngẫu nhiên Đa biến](#node-z3s9u2p) |  |
+| 2 | [PMF cho vector rời rạc](#node-kno8x44) |  |
+| 3 | [Hàm vô hướng của vector ngẫu nhiên](#node-96puc6j) |  |
+| 4 | [Phân phối biên và có điều kiện](#node-rh0qyqi) |  |
+| 5 | [Hàm mật độ xác suất liên hợp](#node-nr41f74) |  |
+| 6 | [Phân phối đồng thời và kỳ vọng](#node-o4skwck) |  |
+| 7 | [Hàm mật độ có điều kiện](#node-6widx3r) |  |
+| 8 | [Phân phối đa thức và nhị thức](#node-ywhue8g) |  |
+| 9 | [Ví dụ phân phối đa thức xí ngầu](#node-gbjb2zx) |  |
+| 10 | [Định lý Đa thức tổng quát](#node-4mnv9w1) |  |
+| 11 | [Liên hệ phân phối Đa thức-Nhị thức](#node-12z2ovs) |  |
+| 12 | [Phân phối đa thức có điều kiện](#node-ffhuho6) |  |
+| 13 | [Hiệp phương sai âm vector đa thức](#node-00f7vz9) |  |
+| 14 | [Độc lập vector biến ngẫu nhiên](#node-ag4s266) |  |
+| 15 | [Sự độc lập tương hỗ và từng cặp](#node-reqi8yp) |  |
+| 16 | [Các định lý độc lập n biến](#node-151qbd1) |  |
+| 17 | [Tổng biến ngẫu nhiên Gamma](#node-08ciur5) |  |
+| 18 | [Hàm sinh momen tổ hợp tuyến tính](#node-wv5kgnt) |  |
+| 19 | [Chứng minh tổng biến chuẩn](#node-uaywczk) | [▶ Video 1](https://www.youtube.com/watch?v=Aq3dsND50OA)<br><sub>Tại sao tổ hợp tuyến tính biến Normal độc lập là Normal?</sub> |
+| 20 | [Khái quát tính độc lập biến ngẫu nhiên](#node-hvcrd7p) |  |
+| 21 | [Biến đổi hàm mật độ không 1-1](#node-mokq7p0) |  |
+| 22 | [Lời nhắc quay lại](#node-cdhes1j) |  |
+| 23 | [Thống kê thứ tự](#node-7d519ii) |  |
+
+---
+
 <a id="node-1ndxf47"></a>
 
 <br>
@@ -1183,6 +1218,8 @@
 <a id="node-uaywczk"></a>
 
 ###### Chứng minh tổng biến chuẩn
+
+> ▶ **Video 1/1** bắt đầu ở note này (note 19/23) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/ji2n3zsiegk.png" width="80%"></kbd></p>
 
