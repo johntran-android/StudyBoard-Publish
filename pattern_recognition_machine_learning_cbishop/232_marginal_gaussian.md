@@ -3,6 +3,19 @@
 📊 **Progress:** `3` Notes | `7` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**3 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Phân phối Gaussian biên](#node-h2xysxl)
+2. [Hiệp phương sai phân phối biên Σaa](#node-tmn4pn3)
+3. [Phân phối Gaussian phân tách có điều kiện](#node-qwpga8o)
+
+---
+
 <a id="node-yhaqh3n"></a>
 
 <br>
