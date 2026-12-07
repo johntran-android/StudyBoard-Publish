@@ -12,13 +12,20 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Convex Programming with Inequality Constraints](#node-nr19nrj) |  |
-| 2 | [Tính lõm hàm đối ngẫu](#node-qaxpu6x) | [▶ Video 1](https://www.youtube.com/watch?v=UGddFxbogXU) |
-| 3 | [Theorem 12.11 Weak Duality](#node-pm4rolj) | [▶ Video 2](https://www.youtube.com/watch?v=GtOATZjDGQs) |
-| 4 | [KKT Conditions and Dual Problem](#node-5koe9af) | [▶ Video 3](https://www.youtube.com/watch?v=qSrfcPuiA4k) |
-| 5 | [Dual Solutions and Strict Convexity](#node-3r5tueo) | [▶ Video 4](https://www.youtube.com/watch?v=PzLtTlIO-kE) |
-| 6 | [Đối ngẫu Wolfe](#node-awruifo) | [▶ Video 5](https://www.youtube.com/watch?v=HB2-G1ppSjQ) |
-| 7 | [Example 12.11 Linear Programming Dual](#node-8y68v2o) | [▶ Video 6](https://www.youtube.com/watch?v=j85JoFMH0F0) |
+| | **Dual problem for convex programming** · Bài toán đối ngẫu cho quy hoạch lồi | |
+| 1 | [Dual problem — definition](#node-nr19nrj)<br><sub>Bài toán đối ngẫu — định nghĩa</sub> |  |
+| | **Theorem 12.10 — Concavity of dual objective** · Định lý 12.10 — Tính lõm của hàm mục tiêu đối ngẫu | |
+| 2 | [Theorem 12.10 — proof](#node-qaxpu6x)<br><sub>Định lý 12.10 — chứng minh</sub> | [▶ Video 1](https://www.youtube.com/watch?v=UGddFxbogXU)<br><sub>Tính lõm hàm đối ngẫu — Numerical Optimization_J.Nocedal</sub> |
+| | **Theorem 12.11 — Weak duality** · Định lý 12.11 — Đối ngẫu yếu | |
+| 3 | [Theorem 12.11 — statement and proof](#node-pm4rolj)<br><sub>Định lý 12.11 — phát biểu và chứng minh</sub> | [▶ Video 2](https://www.youtube.com/watch?v=GtOATZjDGQs)<br><sub>Theorem 12.11 Weak Duality — Numerical Optimization_J.Nocedal</sub> |
+| | **Theorem 12.12 — Strong duality** · Định lý 12.12 — Đối ngẫu mạnh | |
+| 4 | [Theorem 12.12 — proof: convexity of Lagrangian](#node-5koe9af)<br><sub>Định lý 12.12 — chứng minh: tính lồi của Lagrangian</sub> | [▶ Video 3](https://www.youtube.com/watch?v=qSrfcPuiA4k)<br><sub>KKT Conditions and Dual Problem — Numerical Optimization_J.Nocedal</sub> |
+| | **Theorem 12.13 — Primal solutions and strict convexity** · Định lý 12.13 — Nghiệm gốc và tính lồi ngặt | |
+| 5 | [Theorem 12.13 — statement](#node-3r5tueo)<br><sub>Định lý 12.13 — phát biểu</sub> | [▶ Video 4](https://www.youtube.com/watch?v=PzLtTlIO-kE)<br><sub>Dual Solutions and Strict Convexity — Numerical Optimization_J.Nocedal</sub> |
+| | **Theorem 12.14 — Wolfe duality** · Định lý 12.14 — Đối ngẫu Wolfe | |
+| 6 | [Theorem 12.14 — statement and proof](#node-awruifo)<br><sub>Định lý 12.14 — phát biểu và chứng minh</sub> | [▶ Video 5](https://www.youtube.com/watch?v=HB2-G1ppSjQ)<br><sub>Đối ngẫu Wolfe — Numerical Optimization_J.Nocedal</sub> |
+| | **Example 12.11 — Linear programming dual** · Ví dụ 12.11 — Đối ngẫu trong quy hoạch tuyến tính | |
+| 7 | [Example 12.11 — dual formulation](#node-8y68v2o)<br><sub>Ví dụ 12.11 — thiết lập bài toán đối ngẫu</sub> | [▶ Video 6](https://www.youtube.com/watch?v=j85JoFMH0F0)<br><sub>Example 12.11 Linear Programming Dual — Numerical Optimization_J.Nocedal</sub> |
 
 ---
 
@@ -54,7 +61,8 @@
 
 <a id="node-nr19nrj"></a>
 
-## Convex Programming with Inequality Constraints
+## Dual problem — definition
+<sub>Bài toán đối ngẫu — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/3tecf6kh8e8.png" width="80%"></kbd></p>
 
@@ -94,13 +102,14 @@
 > - Lưu ý lỗi in ấn (typo) trong ảnh gốc ở công thức (12.82) và (12.84): sách viết nhầm $q: \mathbb{R}^n \to \mathbb{R}$ và $\max_{\lambda \in \mathbb{R}^n}$, trong khi đúng bản chất phải là $\lambda \in \mathbb{R}^m$ như bạn đã nhận định.
 > - Khi $-c_i$ lồi và $\lambda \ge 0$, hàm $-\lambda_i c_i(x)$ là hàm lồi, dẫn đến Lagrangian $\mathcal{L}(\cdot, \lambda)$ lồi theo $x$, giúp mọi điểm cực tiểu địa phương đều là cực tiểu toàn cục.
 
-**🔗 See also:** [KKT Conditions and Dual Problem](#node-5koe9af) · [Dual Solutions and Strict Convexity](#node-3r5tueo)
+**🔗 See also:** [Theorem 12.12 — proof: convexity of Lagrangian](#node-5koe9af) · [Theorem 12.13 — statement](#node-3r5tueo)
 
 <br>
 
 <a id="node-qaxpu6x"></a>
 
-### Tính lõm hàm đối ngẫu
+### Theorem 12.10 — proof
+<sub>Định lý 12.10 — chứng minh</sub>
 
 > ▶ **Video 1/6** bắt đầu ở note này (note 2/7) · [Video 2 ↓](#node-pm4rolj) · [🗺️ Bản đồ](#ban-do)
 
@@ -287,13 +296,14 @@
 > - Khi đưa nhân tử ra ngoài infimum như inf[α*h(x)] = α*inf[h(x)], điều kiện cần là α ≥ 0 (ở đây α ∈ [0, 1] nên luôn thỏa mãn).
 > - Bản chất hàm dual q(λ) là infimum của một họ các hàm affine theo λ; vì infimum từng điểm (pointwise infimum) của một họ các hàm concave/affine luôn là một hàm concave, nên q(λ) luôn concave ngay cả khi bài toán gốc không lồi.
 
-**🔗 See also:** [Convex function *(EE364a, Convex Optim_S.Boyd)*](../ee364a_convex_optim_sboyd/lec_3.md#node-zktzuo5) · [linked note *(EE364a, Convex Optim_S.Boyd)*](../ee364a_convex_optim_sboyd/lec_2.md#node-65mxxf3) · [Đối ngẫu Wolfe](#node-awruifo)
+**🔗 See also:** [Convex function *(EE364a, Convex Optim_S.Boyd)*](../ee364a_convex_optim_sboyd/lec_3.md#node-zktzuo5) · [linked note *(EE364a, Convex Optim_S.Boyd)*](../ee364a_convex_optim_sboyd/lec_2.md#node-65mxxf3) · [Theorem 12.14 — statement and proof](#node-awruifo)
 
 <br>
 
 <a id="node-pm4rolj"></a>
 
-#### Theorem 12.11 Weak Duality
+#### Theorem 12.11 — statement and proof
+<sub>Định lý 12.11 — phát biểu và chứng minh</sub>
 
 > ▶ **Video 2/6** bắt đầu ở note này (note 3/7) · [↑ Video 1](#node-qaxpu6x) · [Video 3 ↓](#node-5koe9af) · [🗺️ Bản đồ](#ban-do)
 
@@ -355,7 +365,8 @@
 
 <a id="node-5koe9af"></a>
 
-##### KKT Conditions and Dual Problem
+##### Theorem 12.12 — proof: convexity of Lagrangian
+<sub>Định lý 12.12 — chứng minh: tính lồi của Lagrangian</sub>
 
 > ▶ **Video 3/6** bắt đầu ở note này (note 4/7) · [↑ Video 2](#node-pm4rolj) · [Video 4 ↓](#node-3r5tueo) · [🗺️ Bản đồ](#ban-do)
 
@@ -574,13 +585,14 @@
 > **💡 Deeper notes**
 > - Để đạo hàm theo hướng dọc theo d = x - y bằng chính xác ∇f(y)ᵀ(x - y), hàm f cần khả vi Fréchet/Gâteaux tại y. Giả thiết của định lý đã đảm bảo tính khả vi tại x̄ nên lập luận hoàn toàn hợp lệ.
 
-**🔗 See also:** [Theorem 2.1 Taylor's theorem, Taylor theorem](./21_funds_of_unconstrained_optim_whats_solution.md#node-zekxi9u) · [Convex function *(EE364a, Convex Optim_S.Boyd)*](../ee364a_convex_optim_sboyd/lec_3.md#node-zktzuo5) · [Convex Programming with Inequality Constraints](#node-nr19nrj)
+**🔗 See also:** [Theorem 2.1 — multivariate mean value theorem derivation](./21_funds_of_unconstrained_optim_whats_solution.md#node-zekxi9u) · [Convex function *(EE364a, Convex Optim_S.Boyd)*](../ee364a_convex_optim_sboyd/lec_3.md#node-zktzuo5) · [Dual problem — definition](#node-nr19nrj)
 
 <br>
 
 <a id="node-3r5tueo"></a>
 
-###### Dual Solutions and Strict Convexity
+###### Theorem 12.13 — statement
+<sub>Định lý 12.13 — phát biểu</sub>
 
 > ▶ **Video 4/6** bắt đầu ở note này (note 5/7) · [↑ Video 3](#node-5koe9af) · [Video 5 ↓](#node-awruifo) · [🗺️ Bản đồ](#ban-do)
 
@@ -803,13 +815,14 @@
 > **💡 Deeper notes**
 > - Định lý 12.13 còn mang ý nghĩa tính duy nhất của nghiệm primal: nếu ℒ(·, λ̂) lồi ngặt thì điểm cực tiểu x̂ là duy nhất, do đó x̄ = x̂ chính là nghiệm duy nhất của bài toán primal ban đầu.
 
-**🔗 See also:** [Convex Programming with Inequality Constraints](#node-nr19nrj) · [Dual Solutions and Strict Convexity](#node-3r5tueo)
+**🔗 See also:** [Dual problem — definition](#node-nr19nrj) · [Theorem 12.13 — statement](#node-3r5tueo)
 
 <br>
 
 <a id="node-awruifo"></a>
 
-###### Đối ngẫu Wolfe
+###### Theorem 12.14 — statement and proof
+<sub>Định lý 12.14 — phát biểu và chứng minh</sub>
 
 > ▶ **Video 5/6** bắt đầu ở note này (note 6/7) · [↑ Video 4](#node-3r5tueo) · [Video 6 ↓](#node-8y68v2o) · [🗺️ Bản đồ](#ban-do)
 
@@ -922,13 +935,14 @@
 > **💡 Deeper notes**
 > - Trong định lý, giả thiết LICQ chủ yếu dùng để đảm bảo sự tồn tại của nhân tử Lagrange (KKT multiplier) lambda_bar tại nghiệm x_bar; khi đã có KKT thì phần suy dẫn Wolfe dual diễn ra hoàn toàn đại số như bạn đã chỉ ra.
 
-**🔗 See also:** [Tính lõm hàm đối ngẫu](#node-qaxpu6x) · [First-Order Optimality Conditions](./123_first_order_optimality_condition.md#node-hvhhcds)
+**🔗 See also:** [Theorem 12.10 — proof](#node-qaxpu6x) · [Theorem 12.1 — statement of KKT conditions](./123_first_order_optimality_condition.md#node-hvhhcds)
 
 <br>
 
 <a id="node-8y68v2o"></a>
 
-###### Example 12.11 Linear Programming Dual
+###### Example 12.11 — dual formulation
+<sub>Ví dụ 12.11 — thiết lập bài toán đối ngẫu</sub>
 
 > ▶ **Video 6/6** bắt đầu ở note này (note 7/7) · [↑ Video 5](#node-awruifo) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
