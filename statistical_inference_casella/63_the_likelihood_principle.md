@@ -12,25 +12,33 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Hàm khả năng - Thu gọn dữ liệu](#node-x6wqaks) |
-| 2 | [Định nghĩa Hàm Khả Năng](#node-ttrbtni) |
-| 3 | [Hàm Hợp Lý Vector Rời Rạc](#node-v3l3i2d) |
-| 4 | [Hàm khả năng biến liên tục](#node-rzcdx1x) |
-| 5 | [Lập luận PMF nhị thức âm](#node-14n5hfc) |
-| 6 | [Nguyên lý Hợp lý](#node-kr518ye) |
-| 7 | [Suy luận fiducial](#node-qlgywct) |
-| 8 | [Phân phối fiducial chuẩn](#node-zz9vhcc) |
-| 9 | [Khái niệm Bằng chứng Thử nghiệm](#node-y3ovm38) |
-| 10 | [Nguyên lý thống kê đủ](#node-hr9vr6y) |
-| 11 | [Nguyên lý điều kiện](#node-42ksxxb) |
-| 12 | [Nguyên lý Điều kiện qua Thí nghiệm](#node-awo9vdb) |
-| 13 | [Mở rộng Nguyên lý Hợp lý](#node-m3lnwpx) |
-| 14 | [Chứng minh Định lý Birnbaum](#node-vayutvo) |
-| 15 | [Quy tắc Dừng: Thông tin dư thừa](#node-5cnv1rr) |
-| 16 | [Tương đương thông tin thống kê đủ](#node-ft3sp1e) |
-| 17 | [Hạn chế Nguyên lý Thống kê Đủ](#node-3fske3j) |
-| 18 | [Dư lượng và nguyên lý đủ](#node-bzw6508) |
-| 19 | [Nguyên lý Điều kiện](#node-s0mg8pj) |
+| | **Definition 6.3.1 — Likelihood function** · Định nghĩa 6.3.1 — Hàm hợp lý |
+| 1 | [Definition 6.3.1 — motivation: likelihood as a data reduction tool](#node-x6wqaks)<br><sub>Định nghĩa 6.3.1 — động lực: hàm hợp lý như công cụ thu gọn dữ liệu</sub> |
+| 2 | [Definition 6.3.1 — definition](#node-ttrbtni)<br><sub>Định nghĩa 6.3.1 — định nghĩa</sub> |
+| 3 | [Definition 6.3.1 — meaning: discrete case and plausibility](#node-v3l3i2d)<br><sub>Định nghĩa 6.3.1 — Ý nghĩa: trường hợp rời rạc và tính hợp lý</sub> |
+| 4 | [Definition 6.3.1 — meaning: continuous case and probability ratio](#node-rzcdx1x)<br><sub>Định nghĩa 6.3.1 — Ý nghĩa: trường hợp liên tục và tỉ số xác suất</sub> |
+| | **The Likelihood Principle** · Nguyên lý hợp lý |
+| 5 | [Likelihood Principle — motivation: negative binomial PMF derivation](#node-14n5hfc)<br><sub>Nguyên lý hợp lý — động lực: lập luận PMF phân phối nhị thức âm</sub> |
+| 6 | [Likelihood Principle — statement and proportionality condition](#node-kr518ye)<br><sub>Nguyên lý hợp lý — phát biểu và điều kiện tỉ lệ</sub> |
+| | **Fiducial inference** · Suy luận fiducial |
+| 7 | [Fiducial inference — concept](#node-qlgywct)<br><sub>Suy luận fiducial — khái niệm</sub> |
+| 8 | [Fiducial inference — example: normal distribution](#node-zz9vhcc)<br><sub>Suy luận fiducial — ví dụ: phân phối chuẩn</sub> |
+| | **Evidence function and Formal Sufficiency Principle** · Hàm bằng chứng và nguyên lý thống kê đủ hình thức |
+| 9 | [Sufficiency Principle — definition: experiment and evidence function Ev(E, x)](#node-y3ovm38)<br><sub>Nguyên lý thống kê đủ — định nghĩa: thử nghiệm và hàm bằng chứng Ev(E, x)</sub> |
+| 10 | [Sufficiency Principle — statement of Formal Sufficiency Principle](#node-hr9vr6y)<br><sub>Nguyên lý thống kê đủ — phát biểu nguyên lý thống kê đủ hình thức</sub> |
+| | **Conditionality Principle** · Nguyên lý điều kiện |
+| 11 | [Conditionality Principle — statement](#node-42ksxxb)<br><sub>Nguyên lý điều kiện — phát biểu</sub> |
+| 12 | [Conditionality Principle — example: mixture of binomial and negative binomial](#node-awo9vdb)<br><sub>Nguyên lý điều kiện — ví dụ: hỗn hợp nhị thức và nhị thức âm</sub> |
+| | **Theorem 6.3.5 — Birnbaum's theorem** · Định lý 6.3.5 — Định lý Birnbaum |
+| 13 | [Theorem 6.3.5 — statement: formal Likelihood Principle](#node-m3lnwpx)<br><sub>Định lý 6.3.5 — phát biểu: nguyên lý hợp lý hình thức</sub> |
+| 14 | [Theorem 6.3.5 — proof: sufficiency and conditionality imply likelihood](#node-vayutvo)<br><sub>Định lý 6.3.5 — chứng minh: tính đủ và tính điều kiện suy ra tính hợp lý</sub> |
+| | **Stopping rule principle** · Nguyên lý quy tắc dừng |
+| 15 | [Stopping rule — application: equivalence of binomial and negative binomial](#node-5cnv1rr)<br><sub>Quy tắc dừng — ứng dụng: tương đương giữa nhị thức và nhị thức âm</sub> |
+| 16 | [Stopping rule — interpretation: sufficiency equivalence in mixture experiment](#node-ft3sp1e)<br><sub>Quy tắc dừng — Ý nghĩa: tương đương thông tin thống kê đủ trong thử nghiệm hỗn hợp</sub> |
+| | **Criticisms of the Likelihood Principle** · Phản biện nguyên lý hợp lý |
+| 17 | [Criticisms of LP — violations of Formal Sufficiency Principle in practice](#node-3fske3j)<br><sub>Phản biện nguyên lý hợp lý — vi phạm nguyên lý thống kê đủ hình thức trong thực tế</sub> |
+| 18 | [Criticisms of LP — model checking and residuals violating sufficiency](#node-bzw6508)<br><sub>Phản biện nguyên lý hợp lý — kiểm tra mô hình và phần dư vi phạm tính đủ</sub> |
+| 19 | [Criticisms of LP — criticisms of the Conditionality Principle](#node-s0mg8pj)<br><sub>Phản biện nguyên lý hợp lý — phản biện đối với nguyên lý điều kiện</sub> |
 
 ---
 
@@ -40,7 +48,8 @@
 
 <a id="node-x6wqaks"></a>
 
-## Hàm khả năng - Thu gọn dữ liệu
+## Definition 6.3.1 — motivation: likelihood as a data reduction tool
+<sub>Định nghĩa 6.3.1 — động lực: hàm hợp lý như công cụ thu gọn dữ liệu</sub>
 
 <p align="center"><kbd><img src="assets/1yz66yps2yk.png" width="80%"></kbd></p>
 
@@ -66,7 +75,8 @@
 
 <a id="node-ttrbtni"></a>
 
-### Định nghĩa Hàm Khả Năng
+### Definition 6.3.1 — definition
+<sub>Định nghĩa 6.3.1 — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/tfg95dmgzu.png" width="80%"></kbd></p>
 
@@ -96,7 +106,8 @@
 
 <a id="node-v3l3i2d"></a>
 
-#### Hàm Hợp Lý Vector Rời Rạc
+#### Definition 6.3.1 — meaning: discrete case and plausibility
+<sub>Định nghĩa 6.3.1 — Ý nghĩa: trường hợp rời rạc và tính hợp lý</sub>
 
 <p align="center"><kbd><img src="assets/tvcupqf42.png" width="80%"></kbd></p>
 
@@ -125,7 +136,8 @@
 
 <a id="node-rzcdx1x"></a>
 
-##### Hàm khả năng biến liên tục
+##### Definition 6.3.1 — meaning: continuous case and probability ratio
+<sub>Định nghĩa 6.3.1 — Ý nghĩa: trường hợp liên tục và tỉ số xác suất</sub>
 
 <p align="center"><kbd><img src="assets/tjqssw2dkxd.png" width="80%"></kbd></p>
 
@@ -176,7 +188,8 @@
 
 <a id="node-14n5hfc"></a>
 
-###### Lập luận PMF nhị thức âm
+###### Likelihood Principle — motivation: negative binomial PMF derivation
+<sub>Nguyên lý hợp lý — động lực: lập luận PMF phân phối nhị thức âm</sub>
 
 <p align="center"><kbd><img src="assets/gvh5cow86o.png" width="80%"></kbd></p>
 
@@ -304,7 +317,8 @@
 
 <a id="node-kr518ye"></a>
 
-###### Nguyên lý Hợp lý
+###### Likelihood Principle — statement and proportionality condition
+<sub>Nguyên lý hợp lý — phát biểu và điều kiện tỉ lệ</sub>
 
 <p align="center"><kbd><img src="assets/lv1qk36qpch.png" width="80%"></kbd></p>
 
@@ -349,7 +363,8 @@
 
 <a id="node-qlgywct"></a>
 
-###### Suy luận fiducial
+###### Fiducial inference — concept
+<sub>Suy luận fiducial — khái niệm</sub>
 
 <p align="center"><kbd><img src="assets/nxli0o3fhnl.png" width="80%"></kbd></p>
 
@@ -360,7 +375,8 @@
 
 <a id="node-zz9vhcc"></a>
 
-###### Phân phối fiducial chuẩn
+###### Fiducial inference — example: normal distribution
+<sub>Suy luận fiducial — ví dụ: phân phối chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/2uow5pqjqar.png" width="80%"></kbd></p>
 
@@ -373,7 +389,8 @@
 
 <a id="node-y3ovm38"></a>
 
-###### Khái niệm Bằng chứng Thử nghiệm
+###### Sufficiency Principle — definition: experiment and evidence function Ev(E, x)
+<sub>Nguyên lý thống kê đủ — định nghĩa: thử nghiệm và hàm bằng chứng Ev(E, x)</sub>
 
 <p align="center"><kbd><img src="assets/tt8tx1ccj7.png" width="80%"></kbd></p>
 
@@ -413,7 +430,8 @@
 
 <a id="node-hr9vr6y"></a>
 
-###### Nguyên lý thống kê đủ
+###### Sufficiency Principle — statement of Formal Sufficiency Principle
+<sub>Nguyên lý thống kê đủ — phát biểu nguyên lý thống kê đủ hình thức</sub>
 
 <p align="center"><kbd><img src="assets/u5yki5okmpr.png" width="80%"></kbd></p>
 
@@ -447,13 +465,14 @@
 > Nên mới nói "**equate evidence if sufficient statistic match**, tức là nếu T(x)
 > = T(y) thì coi như evidence như nhau"
 
-**🔗 See also:** [Nguyên lý đủ](./62_the_sufficient_principle.md#node-t9iuvx6)
+**🔗 See also:** [Sufficiency principle — definition and meaning](./62_the_sufficient_principle.md#node-t9iuvx6)
 
 <br>
 
 <a id="node-42ksxxb"></a>
 
-###### Nguyên lý điều kiện
+###### Conditionality Principle — statement
+<sub>Nguyên lý điều kiện — phát biểu</sub>
 
 <p align="center"><kbd><img src="assets/i70ssqu1z3q.png" width="80%"></kbd></p>
 
@@ -494,7 +513,8 @@
 
 <a id="node-awo9vdb"></a>
 
-###### Nguyên lý Điều kiện qua Thí nghiệm
+###### Conditionality Principle — example: mixture of binomial and negative binomial
+<sub>Nguyên lý điều kiện — ví dụ: hỗn hợp nhị thức và nhị thức âm</sub>
 
 <p align="center"><kbd><img src="assets/gdr59rrjuuu.png" width="80%"></kbd></p>
 
@@ -524,7 +544,8 @@
 
 <a id="node-m3lnwpx"></a>
 
-###### Mở rộng Nguyên lý Hợp lý
+###### Theorem 6.3.5 — statement: formal Likelihood Principle
+<sub>Định lý 6.3.5 — phát biểu: nguyên lý hợp lý hình thức</sub>
 
 <p align="center"><kbd><img src="assets/azc8u20gk6.png" width="80%"></kbd></p>
 
@@ -754,7 +775,8 @@
 
 <a id="node-vayutvo"></a>
 
-###### Chứng minh Định lý Birnbaum
+###### Theorem 6.3.5 — proof: sufficiency and conditionality imply likelihood
+<sub>Định lý 6.3.5 — chứng minh: tính đủ và tính điều kiện suy ra tính hợp lý</sub>
 
 <p align="center"><kbd><img src="assets/1nucnwttkl6.png" width="80%"></kbd></p>
 
@@ -967,13 +989,14 @@
 > Còn để chứng minh chiều ngược lại
 > (converse) QUAY LẠI SAU
 
-**🔗 See also:** [Định lý Factorization](./62_the_sufficient_principle.md#node-dyi91g8)
+**🔗 See also:** [Theorem 6.2.6 — statement and necessary condition proof](./62_the_sufficient_principle.md#node-dyi91g8)
 
 <br>
 
 <a id="node-5cnv1rr"></a>
 
-###### Quy tắc Dừng: Thông tin dư thừa
+###### Stopping rule — application: equivalence of binomial and negative binomial
+<sub>Quy tắc dừng — ứng dụng: tương đương giữa nhị thức và nhị thức âm</sub>
 
 <p align="center"><kbd><img src="assets/e6t0vcn1wu.png" width="80%"></kbd></p>
 
@@ -1022,7 +1045,8 @@
 
 <a id="node-ft3sp1e"></a>
 
-###### Tương đương thông tin thống kê đủ
+###### Stopping rule — interpretation: sufficiency equivalence in mixture experiment
+<sub>Quy tắc dừng — Ý nghĩa: tương đương thông tin thống kê đủ trong thử nghiệm hỗn hợp</sub>
 
 <p align="center"><kbd><img src="assets/msd1blq8ba.png" width="80%"></kbd></p>
 
@@ -1053,7 +1077,8 @@
 
 <a id="node-3fske3j"></a>
 
-###### Hạn chế Nguyên lý Thống kê Đủ
+###### Criticisms of LP — violations of Formal Sufficiency Principle in practice
+<sub>Phản biện nguyên lý hợp lý — vi phạm nguyên lý thống kê đủ hình thức trong thực tế</sub>
 
 <p align="center"><kbd><img src="assets/2ijdhxx2g83.png" width="80%"></kbd></p>
 
@@ -1109,13 +1134,14 @@
 > Nên nếu cái giả định này sai thì coi chừng ta đang xài cái INSUFFICIENT
 > STATISTIC, dĩ nhiên khi đó ta đã vi phạm Formal Sufficient Principle
 
-**🔗 See also:** [Mean, Variance và Giả định Normal](./62_the_sufficient_principle.md#node-vofbsvc)
+**🔗 See also:** [Example 6.2.9 — caution on normality assumption](./62_the_sufficient_principle.md#node-vofbsvc)
 
 <br>
 
 <a id="node-bzw6508"></a>
 
-###### Dư lượng và nguyên lý đủ
+###### Criticisms of LP — model checking and residuals violating sufficiency
+<sub>Phản biện nguyên lý hợp lý — kiểm tra mô hình và phần dư vi phạm tính đủ</sub>
 
 <p align="center"><kbd><img src="assets/u77s4r18klq.png" width="80%"></kbd></p>
 
@@ -1163,7 +1189,8 @@
 
 <a id="node-s0mg8pj"></a>
 
-###### Nguyên lý Điều kiện
+###### Criticisms of LP — criticisms of the Conditionality Principle
+<sub>Phản biện nguyên lý hợp lý — phản biện đối với nguyên lý điều kiện</sub>
 
 <p align="center"><kbd><img src="assets/g47452efr8.png" width="80%"></kbd></p>
 
