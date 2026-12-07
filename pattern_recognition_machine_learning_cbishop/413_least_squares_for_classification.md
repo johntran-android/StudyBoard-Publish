@@ -8,15 +8,17 @@
 
 ### 🗺️ Bản đồ mục này
 
-**7 note · 5 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**7 note · 5 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [Least Squares for Classification](#node-x9x7ogh) · ▶ [Video 1: Least Squares for Classification](https://www.youtube.com/watch?v=PN_OLQMByOU)
-2. [Multi-Class Linear Discriminant Functions](#node-he440qv)
-3. [Sum-of-Squares Error Matrix Form](#node-qd3bhn2) · ▶ [Video 2: Sum-of-Squares Error Matrix Form](https://www.youtube.com/watch?v=AvNmmtQ7ZiA)
-4. [Least Squares Discriminant Function](#node-uez5xzu) · ▶ [Video 3: Cách tính đạo hàm ma trận để tìm nghiệm W̃ = X̃⁺T?](https://www.youtube.com/watch?v=CsOAZYm9BHE)
-5. [Linear Constraints in Least-Squares](#node-rcpu27f)
-6. [Least Squares for Classification](#node-juvn8qj) · ▶ [Video 4: Dự đoán "Quá đúng" lại bị SSE phạt nặng, hạn chế của mô hình phân loại tuyến tính theo least square](https://www.youtube.com/watch?v=D1LgZ77Hxgs)
-7. [Limitations of Least Squares Classification](#node-axnutml) · ▶ [Video 5: Limitations of Least Squares Classification](https://www.youtube.com/watch?v=TSv9sh-O1Os)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Least Squares for Classification](#node-x9x7ogh) | [▶ Video 1](https://www.youtube.com/watch?v=PN_OLQMByOU) |
+| 2 | [Multi-Class Linear Discriminant Functions](#node-he440qv) |  |
+| 3 | [Sum-of-Squares Error Matrix Form](#node-qd3bhn2) | [▶ Video 2](https://www.youtube.com/watch?v=AvNmmtQ7ZiA) |
+| 4 | [Least Squares Discriminant Function](#node-uez5xzu) | [▶ Video 3](https://www.youtube.com/watch?v=CsOAZYm9BHE)<br><sub>Cách tính đạo hàm ma trận để tìm nghiệm W̃ = X̃⁺T?</sub> |
+| 5 | [Linear Constraints in Least-Squares](#node-rcpu27f) |  |
+| 6 | [Least Squares for Classification](#node-juvn8qj) | [▶ Video 4](https://www.youtube.com/watch?v=D1LgZ77Hxgs)<br><sub>Dự đoán "Quá đúng" lại bị SSE phạt nặng, hạn chế của mô hình phân loại tuyến tính theo least square</sub> |
+| 7 | [Limitations of Least Squares Classification](#node-axnutml) | [▶ Video 5](https://www.youtube.com/watch?v=TSv9sh-O1Os) |
 
 ---
 
