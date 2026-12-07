@@ -3,6 +3,20 @@
 📊 **Progress:** `2` Notes | `2` Screenshots | `1` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**2 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Section 12.6 Other Constraint Qualifications](#node-jw8hz4k) |
+| 2 | [Definition 12.6 MFCQ](#node-prpr63d) |
+
+---
+
 <a id="node-xdidwdu"></a>
 
 <br>
