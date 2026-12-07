@@ -12,24 +12,34 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Biến Thống Kê Từ Mẫu](#node-qor4jdy) |
-| 2 | [Phân phối lấy mẫu](#node-cnykxmw) |
-| 3 | [Statistic và phân phối lấy mẫu](#node-138bli1) |
-| 4 | [Thống kê mẫu cơ bản](#node-8bhfv8j) |
-| 5 | [Tính chất trung bình phương sai mẫu](#node-jhe69j5) |
-| 6 | [Kỳ vọng và Phương sai Tổng Mẫu](#node-ii0ww7t) |
-| 7 | [Phương sai tổng hàm độc lập](#node-j3jux7k) |
-| 8 | [Tính chất trung bình phương sai mẫu](#node-411jdqg) |
-| 9 | [Ước lượng không chệch](#node-p3l84lw) |
-| 10 | [Chứng minh PDF Sample Mean](#node-vvlk5d8) |
-| 11 | [Phân phối lấy mẫu X̄](#node-lm7jg65) |
-| 12 | [Phân phối trung bình mẫu](#node-c034x4w) |
-| 13 | [Công thức tích chập Z=X+Y](#node-8ukvs63) |
-| 14 | [Giới hạn tích phân chập](#node-5ol3wjb) |
-| 15 | [Trung bình mẫu Cauchy](#node-29xhnzg) |
-| 16 | [Phân phối TB mẫu Location-Scale](#node-4qucutj) |
-| 17 | [Trung bình mẫu Location Scale](#node-put8ifc) |
-| 18 | [Phân phối thống kê hàm mũ](#node-h84h2nr) |
+| | **Definition 5.2.1 — Statistic and sampling distribution** · Định nghĩa 5.2.1 — Thống kê và phân phối mẫu |
+| 1 | [Definition 5.2.1 — concept of a sample statistic](#node-qor4jdy)<br><sub>Định nghĩa 5.2.1 — khái niệm thống kê từ mẫu</sub> |
+| 2 | [Definition 5.2.1 — concept of sampling distribution](#node-cnykxmw)<br><sub>Định nghĩa 5.2.1 — khái niệm phân phối lấy mẫu</sub> |
+| 3 | [Definition 5.2.1 — formal definition of statistic](#node-138bli1)<br><sub>Định nghĩa 5.2.1 — định nghĩa chính thức của thống kê</sub> |
+| | **Definition 5.2.3 — Sample mean and variance** · Định nghĩa 5.2.3 — Trung bình và phương sai mẫu |
+| 4 | [Definition 5.2.3 — sample mean, variance, and standard deviation](#node-8bhfv8j)<br><sub>Định nghĩa 5.2.3 — trung bình, phương sai và độ lệch chuẩn mẫu</sub> |
+| | **Theorem 5.2.4 — Minimizing sum of squared deviations** · Định lý 5.2.4 — Cực tiểu hóa tổng bình phương sai lệch |
+| 5 | [Theorem 5.2.4 — proof: sample mean minimizes squared deviations](#node-jhe69j5)<br><sub>Định lý 5.2.4 — chứng minh: trung bình mẫu cực tiểu hóa sai lệch bình phương</sub> |
+| | **Lemma 5.2.5 — Mean and variance of sample sums** · Bổ đề 5.2.5 — Kỳ vọng và phương sai của tổng mẫu |
+| 6 | [Lemma 5.2.5 — proof (a): expectation of sum of functions](#node-ii0ww7t)<br><sub>Bổ đề 5.2.5 — chứng minh (a): kỳ vọng của tổng các hàm</sub> |
+| 7 | [Lemma 5.2.5 — proof (b): variance of sum of independent functions](#node-j3jux7k)<br><sub>Bổ đề 5.2.5 — chứng minh (b): phương sai của tổng các hàm độc lập</sub> |
+| | **Theorem 5.2.6 — Moments of sample mean and variance** · Định lý 5.2.6 — Các mô-men của trung bình và phương sai mẫu |
+| 8 | [Theorem 5.2.6 — statement: mean and variance of X̄ and S²](#node-411jdqg)<br><sub>Định lý 5.2.6 — phát biểu: kỳ vọng và phương sai của X̄ và S²</sub> |
+| 9 | [Theorem 5.2.6 — meaning: unbiased estimators and divisor n - 1](#node-p3l84lw)<br><sub>Định lý 5.2.6 — Ý nghĩa: ước lượng không chệch và mẫu số n - 1</sub> |
+| | **Theorem 5.2.7 — Sampling distribution of X̄** · Định lý 5.2.7 — Phân phối mẫu của X̄ |
+| 10 | [Theorem 5.2.7 — derivation of PDF of sample mean via CDF](#node-vvlk5d8)<br><sub>Định lý 5.2.7 — dẫn xuất hàm mật độ của X̄ qua CDF</sub> |
+| 11 | [Theorem 5.2.7 — motivation: nature of sampling distribution of X̄](#node-lm7jg65)<br><sub>Định lý 5.2.7 — động lực: bản chất phân phối mẫu của X̄</sub> |
+| 12 | [Theorem 5.2.7 — statement: MGF formula for sample mean](#node-c034x4w)<br><sub>Định lý 5.2.7 — phát biểu: công thức hàm sinh mô-men của X̄</sub> |
+| | **Theorem 5.2.9 — Convolution formula** · Định lý 5.2.9 — Công thức tích chập |
+| 13 | [Theorem 5.2.9 — motivation: convolution for sum of random variables](#node-8ukvs63)<br><sub>Định lý 5.2.9 — động lực: tích chập cho tổng các biến ngẫu nhiên</sub> |
+| 14 | [Theorem 5.2.9 — method: determining integration limits from support](#node-5ol3wjb)<br><sub>Định lý 5.2.9 — cách làm: xác định cận tích phân từ giá mang</sub> |
+| | **Example 5.2.10 — Cauchy sample mean** · Ví dụ 5.2.10 — Trung bình mẫu Cauchy |
+| 15 | [Example 5.2.10 — sampling distribution of Cauchy sample mean](#node-29xhnzg)<br><sub>Ví dụ 5.2.10 — phân phối mẫu của trung bình mẫu Cauchy</sub> |
+| | **Theorem 5.2.11 — Location-scale families** · Định lý 5.2.11 — Họ vị trí-tỉ lệ |
+| 16 | [Theorem 5.2.11 — concept of location-scale families](#node-4qucutj)<br><sub>Định lý 5.2.11 — khái niệm họ phân phối vị trí-tỉ lệ</sub> |
+| 17 | [Theorem 5.2.11 — statement: sample mean relation X̄ = σ Z̄ + μ](#node-put8ifc)<br><sub>Định lý 5.2.11 — phát biểu: hệ thức trung bình mẫu X̄ = σ Z̄ + μ</sub> |
+| | **Exponential families — Sum of a random sample** · Họ hàm mũ — Tổng của mẫu ngẫu nhiên |
+| 18 | [Exponential families — sampling distribution of sums in exponential families](#node-h84h2nr)<br><sub>Họ hàm mũ — phân phối mẫu của tổng trong họ hàm mũ</sub> |
 
 ---
 
@@ -39,7 +49,8 @@
 
 <a id="node-qor4jdy"></a>
 
-## Biến Thống Kê Từ Mẫu
+## Definition 5.2.1 — concept of a sample statistic
+<sub>Định nghĩa 5.2.1 — khái niệm thống kê từ mẫu</sub>
 
 <p align="center"><kbd><img src="assets/26sb9olvasb.png" width="80%"></kbd></p>
 
@@ -96,7 +107,8 @@
 
 <a id="node-cnykxmw"></a>
 
-### Phân phối lấy mẫu
+### Definition 5.2.1 — concept of sampling distribution
+<sub>Định nghĩa 5.2.1 — khái niệm phân phối lấy mẫu</sub>
 
 <p align="center"><kbd><img src="assets/xi12ncszzu.png" width="80%"></kbd></p>
 
@@ -124,7 +136,8 @@
 
 <a id="node-138bli1"></a>
 
-#### Statistic và phân phối lấy mẫu
+#### Definition 5.2.1 — formal definition of statistic
+<sub>Định nghĩa 5.2.1 — định nghĩa chính thức của thống kê</sub>
 
 <p align="center"><kbd><img src="assets/oopnd29a7m.png" width="80%"></kbd></p>
 
@@ -166,7 +179,8 @@
 
 <a id="node-8bhfv8j"></a>
 
-##### Thống kê mẫu cơ bản
+##### Definition 5.2.3 — sample mean, variance, and standard deviation
+<sub>Định nghĩa 5.2.3 — trung bình, phương sai và độ lệch chuẩn mẫu</sub>
 
 <p align="center"><kbd><img src="assets/5lwmlfosgun.png" width="80%"></kbd></p>
 
@@ -211,13 +225,14 @@
 > sẽ chỉ possible value (hay giá trị cụ thể, hay giá trị quan sát được, cũng
 > như nhau) của X̄, S², S
 
-**🔗 See also:** [Point Estimation: Variance Estimation](./101_point_estimation.md#node-3dm7cfv)
+**🔗 See also:** [Example 10.1.20 — defining bootstrap sample variance](./101_point_estimation.md#node-3dm7cfv)
 
 <br>
 
 <a id="node-jhe69j5"></a>
 
-###### Tính chất trung bình phương sai mẫu
+###### Theorem 5.2.4 — proof: sample mean minimizes squared deviations
+<sub>Định lý 5.2.4 — chứng minh: trung bình mẫu cực tiểu hóa sai lệch bình phương</sub>
 
 <p align="center"><kbd><img src="assets/vlgsvgvg5f.png" width="80%"></kbd></p>
 
@@ -350,13 +365,14 @@
 > **💡 Deeper notes**
 > - Biểu thức Σ(x_bar - a)² thực chất là n(x_bar - a)², việc biểu diễn thành n(x_bar - a)² giúp thấy ngay giá trị nhỏ nhất bằng 0 đạt được duy nhất tại a = x_bar.
 
-**🔗 See also:** [Tìm MLE không đạo hàm](./72_method_of_finding_estimators.md#node-276or8r) · [Bootstrap Variance Formula](./101_point_estimation.md#node-uvh5j60)
+**🔗 See also:** [MLE — maximization without differentiation overview](./72_method_of_finding_estimators.md#node-276or8r) · [Example 10.1.20 — clarifying the goal of bootstrap variance](./101_point_estimation.md#node-uvh5j60)
 
 <br>
 
 <a id="node-ii0ww7t"></a>
 
-###### Kỳ vọng và Phương sai Tổng Mẫu
+###### Lemma 5.2.5 — proof (a): expectation of sum of functions
+<sub>Bổ đề 5.2.5 — chứng minh (a): kỳ vọng của tổng các hàm</sub>
 
 <p align="center"><kbd><img src="assets/nvmrj704jzq.png" width="80%"></kbd></p>
 
@@ -424,7 +440,8 @@
 
 <a id="node-j3jux7k"></a>
 
-###### Phương sai tổng hàm độc lập
+###### Lemma 5.2.5 — proof (b): variance of sum of independent functions
+<sub>Bổ đề 5.2.5 — chứng minh (b): phương sai của tổng các hàm độc lập</sub>
 
 <p align="center"><kbd><img src="assets/0w6uguepyxhj.png" width="80%"></kbd></p>
 
@@ -679,7 +696,8 @@
 
 <a id="node-411jdqg"></a>
 
-###### Tính chất trung bình phương sai mẫu
+###### Theorem 5.2.6 — statement: mean and variance of X̄ and S²
+<sub>Định lý 5.2.6 — phát biểu: kỳ vọng và phương sai của X̄ và S²</sub>
 
 <p align="center"><kbd><img src="assets/g10ssoqhv3.png" width="80%"></kbd></p>
 
@@ -950,13 +968,14 @@
 > - Ở phần (b), bước Var(∑ Xi) = ∑ Var(Xi) = n Var(X1) đòi hỏi tính độc lập (hoặc ít nhất là uncorrelated) giữa các Xi, trong khi ở phần (a) tính tuyến tính của kỳ vọng E(∑ Xi) = ∑ E(Xi) luôn đúng ngay cả khi các Xi không độc lập.
 > - Khi giải thích E(Xi²) bằng nhau giữa các biến, cơ sở chặt chẽ là do hàm biến đổi g(t) = t² được áp dụng trên các biến có cùng phân phối (Law of the Unconscious Statistician - LOTUS).
 
-**🔗 See also:** [Luật số lớn yếu WLLN](./55_convergence_concepts.md#node-j5m3pa1) · [Tính không chệch X̄ S²](./73_methods_of_evaluating_estimators.md#node-dgdrvpi) · [Ước lượng không chệch Poisson](./73_methods_of_evaluating_estimators.md#node-0ecqsqo) · [Tính nhất quán của X̄](./101_point_estimation.md#node-47kutgs) · [Point Estimation: Variance Estimation](./101_point_estimation.md#node-3dm7cfv) · [Phương sai tiệm cận và giới hạn](./101_point_estimation.md#node-62aug4x)
+**🔗 See also:** [Theorem 5.5.2 — statement and Chebyshev proof](./55_convergence_concepts.md#node-j5m3pa1) · [MSE & bias — example: unbiasedness of X̄ and S² for normal sample](./73_methods_of_evaluating_estimators.md#node-dgdrvpi) · [Example 7.3.8 — statement: X̄ and S² as unbiased Poisson estimators](./73_methods_of_evaluating_estimators.md#node-0ecqsqo) · [Theorem 10.1.3 — application to sample mean with finite variance](./101_point_estimation.md#node-47kutgs) · [Example 10.1.20 — defining bootstrap sample variance](./101_point_estimation.md#node-3dm7cfv) · [Limiting variance — definition and comparison with variance](./101_point_estimation.md#node-62aug4x)
 
 <br>
 
 <a id="node-p3l84lw"></a>
 
-###### Ước lượng không chệch
+###### Theorem 5.2.6 — meaning: unbiased estimators and divisor n - 1
+<sub>Định lý 5.2.6 — Ý nghĩa: ước lượng không chệch và mẫu số n - 1</sub>
 
 <p align="center"><kbd><img src="assets/apqo13p1gw.png" width="80%"></kbd></p>
 
@@ -1033,7 +1052,8 @@
 
 <a id="node-vvlk5d8"></a>
 
-###### Chứng minh PDF Sample Mean
+###### Theorem 5.2.7 — derivation of PDF of sample mean via CDF
+<sub>Định lý 5.2.7 — dẫn xuất hàm mật độ của X̄ qua CDF</sub>
 
 <p align="center"><kbd><img src="assets/84rkqbdw6q.png" width="80%"></kbd></p>
 
@@ -1167,7 +1187,8 @@
 
 <a id="node-lm7jg65"></a>
 
-###### Phân phối lấy mẫu X̄
+###### Theorem 5.2.7 — motivation: nature of sampling distribution of X̄
+<sub>Định lý 5.2.7 — động lực: bản chất phân phối mẫu của X̄</sub>
 
 <p align="center"><kbd><img src="assets/n01k99av0xc.png" width="80%"></kbd></p>
 
@@ -1305,7 +1326,8 @@
 
 <a id="node-c034x4w"></a>
 
-###### Phân phối trung bình mẫu
+###### Theorem 5.2.7 — statement: MGF formula for sample mean
+<sub>Định lý 5.2.7 — phát biểu: công thức hàm sinh mô-men của X̄</sub>
 
 <p align="center"><kbd><img src="assets/imrda6ltsq.png" width="80%"></kbd></p>
 
@@ -1393,13 +1415,14 @@
 >
 > QUAY LẠI SAU**
 
-**🔗 See also:** [Phân phối trung bình mẫu Poisson](./56_generating_random_sample.md#node-qmu12n8) · [Hàm lực β(θ) phân phối chuẩn](./83_methods_of_evaluating_test.md#node-55xkcix)
+**🔗 See also:** [Simulation and bootstrap — sampling distribution of Poisson sample mean](./56_generating_random_sample.md#node-qmu12n8) · [Example 8.3.3 — deriving the power function using standard normal](./83_methods_of_evaluating_test.md#node-55xkcix)
 
 <br>
 
 <a id="node-8ukvs63"></a>
 
-###### Công thức tích chập Z=X+Y
+###### Theorem 5.2.9 — motivation: convolution for sum of random variables
+<sub>Định lý 5.2.9 — động lực: tích chập cho tổng các biến ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/3ypt0mj581n.png" width="80%"></kbd></p>
 
@@ -1775,7 +1798,8 @@
 
 <a id="node-5ol3wjb"></a>
 
-###### Giới hạn tích phân chập
+###### Theorem 5.2.9 — method: determining integration limits from support
+<sub>Định lý 5.2.9 — cách làm: xác định cận tích phân từ giá mang</sub>
 
 <p align="center"><kbd><img src="assets/a96gcinvz8.png" width="80%"></kbd></p>
 
@@ -1894,7 +1918,8 @@
 
 <a id="node-29xhnzg"></a>
 
-###### Trung bình mẫu Cauchy
+###### Example 5.2.10 — sampling distribution of Cauchy sample mean
+<sub>Ví dụ 5.2.10 — phân phối mẫu của trung bình mẫu Cauchy</sub>
 
 <p align="center"><kbd><img src="assets/kwz9x4oik87.png" width="80%"></kbd></p>
 
@@ -1905,13 +1930,14 @@
 > Cauchy thì cũng là Cauchy luôn, với scale parameters bằng tổng các
 > scale params
 
-**🔗 See also:** [Biến đổi PDF Location-Scale](./35_location_and_scale_families.md#node-cs2rm3i)
+**🔗 See also:** [Theorem 3.5.6 — statement and proof via variable transformation](./35_location_and_scale_families.md#node-cs2rm3i)
 
 <br>
 
 <a id="node-4qucutj"></a>
 
-###### Phân phối TB mẫu Location-Scale
+###### Theorem 5.2.11 — concept of location-scale families
+<sub>Định lý 5.2.11 — khái niệm họ phân phối vị trí-tỉ lệ</sub>
 
 <p align="center"><kbd><img src="assets/emi5s168mvt.png" width="80%"></kbd></p>
 
@@ -2082,7 +2108,8 @@
 
 <a id="node-put8ifc"></a>
 
-###### Trung bình mẫu Location Scale
+###### Theorem 5.2.11 — statement: sample mean relation X̄ = σ Z̄ + μ
+<sub>Định lý 5.2.11 — phát biểu: hệ thức trung bình mẫu X̄ = σ Z̄ + μ</sub>
 
 <p align="center"><kbd><img src="assets/06a0t9gc28gw.png" width="80%"></kbd></p>
 
@@ -2392,7 +2419,8 @@
 
 <a id="node-h84h2nr"></a>
 
-###### Phân phối thống kê hàm mũ
+###### Exponential families — sampling distribution of sums in exponential families
+<sub>Họ hàm mũ — phân phối mẫu của tổng trong họ hàm mũ</sub>
 
 <p align="center"><kbd><img src="assets/id2byp1rm4.png" width="80%"></kbd></p>
 
@@ -2587,7 +2615,7 @@
 >
 > QUAY LẠI SAU
 
-**🔗 See also:** [Phân phối trung bình mẫu Poisson](./56_generating_random_sample.md#node-qmu12n8)
+**🔗 See also:** [Simulation and bootstrap — sampling distribution of Poisson sample mean](./56_generating_random_sample.md#node-qmu12n8)
 
 <br>
 
