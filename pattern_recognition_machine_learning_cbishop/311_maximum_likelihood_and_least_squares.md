@@ -8,14 +8,16 @@
 
 ### 🗺️ Bản đồ mục này
 
-**6 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**6 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Optimal Prediction with Gaussian Noise](#node-wsglxqn)
-2. [Gaussian Noise and Multimodal Distributions](#node-1wtfw5p)
-3. [Likelihood and Error Functions](#node-urnjdcs)
-4. [Maximum Likelihood and Gradient](#node-ogc31vz)
-5. [Bias Parameter w0 Derivation](#node-ftju6pw)
-6. [Maximum Likelihood Noise Precision β_ML](#node-vz4hsaf)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Optimal Prediction with Gaussian Noise](#node-wsglxqn) |
+| 2 | [Gaussian Noise and Multimodal Distributions](#node-1wtfw5p) |
+| 3 | [Likelihood and Error Functions](#node-urnjdcs) |
+| 4 | [Maximum Likelihood and Gradient](#node-ogc31vz) |
+| 5 | [Bias Parameter w0 Derivation](#node-ftju6pw) |
+| 6 | [Maximum Likelihood Noise Precision β_ML](#node-vz4hsaf) |
 
 ---
 
