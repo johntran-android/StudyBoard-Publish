@@ -3,6 +3,33 @@
 📊 **Progress:** `16` Notes | `26` Screenshots | `14` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**15 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [4.3 Iteraᵀive Soluᵀion Of The Subproblem](#node-gal0ace) |
+| 2 | [Phân tách trị riêng vector riêng của B và dùng nó để hiểu về \|\|p(λ)\|\|](#node-uff28gk) |
+| 3 | [Phân tích function \|\|p(λ)\|\|](#node-wqyp61p) |
+| 4 | [Giải \|\|p(λ)\|\| = Δ bằng root finding Newton's method](#node-6syvkzc) |
+| 5 | [Tái định hình bài toán để khắc phục hạn chế của Newton method:](#node-o8ah5zo) |
+| 6 | [Thử tự tính đạo hàm của hàm φ2(λ) = 1/Δ - 1/\|\|p(λ)\|\|](#node-kep1mmi) |
+| 7 | [Algorithm 4.3 Trust Region Subproblem](#node-t3v5vev) |
+| 8 | [The Hard Case: Khi q1Tg = 0](#node-ty435bj) |
+| 9 | [Proof of theorem 4.1: Lemma 4.7](#node-k08q2ml) |
+| 10 | [Một ví dụ minh họa](#node-4hwl6f7) |
+| 11 | [Proof of theorem 4.1: Chứng minh điều kiện đủ](#node-csqy8ix) |
+| 12 | [Proof of theorem 4.1: Chứng minh điều kiện cần](#node-seqk8rq) |
+| 13 | [Convergence of algorithms based on nearly exact solution](#node-tr8868m) |
+| 14 | [4.52a và 4.52b đại ý là điều kiện mà ta sẽ đặt ra cho bài toán subproblem giúp đảm bảo sự hội tụ toàn cục của cả bài toán trust region](#node-rnxo6wt) |
+| 15 | [Theorem 4.8 (Quay lại sau)](#node-falcnsi) |
+
+---
+
 <a id="node-96w0gh5"></a>
 
 > [!NOTE]
