@@ -8,10 +8,12 @@
 
 ### 🗺️ Bản đồ mục này
 
-**2 note · 1 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**2 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [4.3.1 Fixed Basis Functions](#node-khkob2k) · ▶ [Video 1: 4.3.1 Fixed Basis Functions](https://www.youtube.com/watch?v=5kKAasvIeGI)
-2. [Limitations of Fixed Basis Functions](#node-z7yltj9)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [4.3.1 Fixed Basis Functions](#node-khkob2k) | [▶ Video 1](https://www.youtube.com/watch?v=5kKAasvIeGI) |
+| 2 | [Limitations of Fixed Basis Functions](#node-z7yltj9) |  |
 
 ---
 
