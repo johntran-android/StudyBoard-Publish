@@ -12,19 +12,26 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Xác suất và tính không chắc](#node-4keka2e) |
-| 2 | [Thí nghiệm xác suất hộp trái cây](#node-uooqdjq) |
-| 3 | [Đại lượng ngẫu nhiên và Bernoulli](#node-et53657) |
-| 4 | [Định nghĩa và Tiên đề Xác suất](#node-erus8xi) |
-| 5 | [Tiên đề xác suất](#node-spyv72h) |
-| 6 | [Quy tắc Sum Product Xác suất](#node-f9tubgx) |
-| 7 | [Quy tắc xác suất cơ bản](#node-zuag6aa) |
-| 8 | [Quy ước kí hiệu Bishop](#node-amgfpbh) |
-| 9 | [Định lý Bayes và Chuẩn hóa](#node-uh641z5) |
-| 10 | [Mô hình hóa phân phối dữ liệu](#node-jfoiqx1) |
-| 11 | [Bài toán xác suất hộp trái cây](#node-93p43r7) |
-| 12 | [Cập nhật niềm tin Bayes](#node-q0e9cty) |
-| 13 | [Biến cố độc lập, Biến ngẫu nhiên](#node-qz6gnns) |
+| | **Uncertainty and probability theory** · Tính không chắc và lý thuyết xác suất |
+| 1 | [Probability and uncertainty — role in pattern recognition](#node-4keka2e)<br><sub>Xác suất và tính không chắc — vai trò trong nhận dạng mẫu</sub> |
+| | **Fruit boxes example — Setup and random variables** · Ví dụ hộp trái cây — Thiết lập và biến ngẫu nhiên |
+| 2 | [Fruit boxes setup — experimental setup and problem formulation](#node-uooqdjq)<br><sub>Thiết lập hộp trái cây — thiết lập thử nghiệm và bài toán</sub> |
+| 3 | [Fruit boxes setup — random variables as functions on sample space](#node-et53657)<br><sub>Thiết lập hộp trái cây — biến ngẫu nhiên dưới dạng hàm trên không gian mẫu</sub> |
+| | **Axioms of probability** · Tiên đề xác suất |
+| 4 | [Axioms of probability — frequentist definition and basic properties](#node-erus8xi)<br><sub>Tiên đề xác suất — định nghĩa tần suất và các tính chất cơ bản</sub> |
+| 5 | [Axioms of probability — definition 1.2.4 (Casella)](#node-spyv72h)<br><sub>Tiên đề xác suất — định nghĩa 1.2.4 (Casella)</sub> |
+| | **The rules of probability** · Các quy tắc xác suất |
+| 6 | [Rules of probability — motivation for sum and product rules](#node-f9tubgx)<br><sub>Quy tắc xác suất — động lực cho quy tắc cộng và quy tắc nhân</sub> |
+| 7 | [Rules of probability — derivation via joint frequency tables](#node-zuag6aa)<br><sub>Quy tắc xác suất — chứng minh qua bảng tần số đồng thời</sub> |
+| 8 | [Rules of probability — bishop's notation for sum and product rules](#node-amgfpbh)<br><sub>Quy tắc xác suất — ký hiệu Bishop cho quy tắc cộng và nhân</sub> |
+| 9 | [Rules of probability — bayes' theorem and normalizing constant](#node-uh641z5)<br><sub>Quy tắc xác suất — định lý Bayes và hằng số chuẩn hóa</sub> |
+| | **Modeling probability distributions** · Mô hình hóa phân phối xác suất |
+| 10 | [Modeling distributions — empirical distributions and density estimation](#node-jfoiqx1)<br><sub>Mô hình hóa phân phối — phân phối thực nghiệm và ước lượng mật độ</sub> |
+| | **Fruit boxes example — Bayesian inference** · Ví dụ hộp trái cây — Suy diễn Bayes |
+| 11 | [Fruit boxes: inference — calculating marginal and conditional probabilities](#node-93p43r7)<br><sub>Hộp trái cây: suy diễn — tính xác suất biên và có điều kiện</sub> |
+| 12 | [Fruit boxes: inference — prior, posterior, and belief updating](#node-q0e9cty)<br><sub>Hộp trái cây: suy diễn — tiền nghiệm, hậu nghiệm và cập nhật niềm tin</sub> |
+| | **Independent random variables** · Biến ngẫu nhiên độc lập |
+| 13 | [Independence — definition and factorized joint distributions](#node-qz6gnns)<br><sub>Tính độc lập — định nghĩa và phân phối đồng thời dạng tích</sub> |
 
 ---
 
@@ -34,7 +41,8 @@
 
 <a id="node-4keka2e"></a>
 
-## Xác suất và tính không chắc
+## Probability and uncertainty — role in pattern recognition
+<sub>Xác suất và tính không chắc — vai trò trong nhận dạng mẫu</sub>
 
 <p align="center"><kbd><img src="assets/vqm58z7jxdg.png" width="80%"></kbd></p>
 
@@ -54,7 +62,8 @@
 
 <a id="node-uooqdjq"></a>
 
-### Thí nghiệm xác suất hộp trái cây
+### Fruit boxes setup — experimental setup and problem formulation
+<sub>Thiết lập hộp trái cây — thiết lập thử nghiệm và bài toán</sub>
 
 <p align="center"><kbd><img src="assets/0d34g221fog7.png" width="80%"></kbd></p>
 
@@ -77,7 +86,8 @@
 
 <a id="node-et53657"></a>
 
-#### Đại lượng ngẫu nhiên và Bernoulli
+#### Fruit boxes setup — random variables as functions on sample space
+<sub>Thiết lập hộp trái cây — biến ngẫu nhiên dưới dạng hàm trên không gian mẫu</sub>
 
 <p align="center"><kbd><img src="assets/jja8epx4be.png" width="80%"></kbd></p>
 
@@ -126,7 +136,8 @@
 
 <a id="node-erus8xi"></a>
 
-##### Định nghĩa và Tiên đề Xác suất
+##### Axioms of probability — frequentist definition and basic properties
+<sub>Tiên đề xác suất — định nghĩa tần suất và các tính chất cơ bản</sub>
 
 <p align="center"><kbd><img src="assets/5ilo73g8cla.png" width="80%"></kbd></p>
 
@@ -187,7 +198,8 @@
 
 <a id="node-spyv72h"></a>
 
-###### Tiên đề xác suất
+###### Axioms of probability — definition 1.2.4 (Casella)
+<sub>Tiên đề xác suất — định nghĩa 1.2.4 (Casella)</sub>
 
 <p align="center"><kbd><img src="assets/ordj48vrf7.png" width="80%"></kbd></p>
 
@@ -199,7 +211,8 @@
 
 <a id="node-f9tubgx"></a>
 
-###### Quy tắc Sum Product Xác suất
+###### Rules of probability — motivation for sum and product rules
+<sub>Quy tắc xác suất — động lực cho quy tắc cộng và quy tắc nhân</sub>
 
 <p align="center"><kbd><img src="assets/llcwz6rbdk.png" width="80%"></kbd></p>
 
@@ -217,7 +230,8 @@
 
 <a id="node-zuag6aa"></a>
 
-###### Quy tắc xác suất cơ bản
+###### Rules of probability — derivation via joint frequency tables
+<sub>Quy tắc xác suất — chứng minh qua bảng tần số đồng thời</sub>
 
 <p align="center"><kbd><img src="assets/36upmvnjyrt.png" width="80%"></kbd></p>
 
@@ -387,7 +401,8 @@
 
 <a id="node-amgfpbh"></a>
 
-###### Quy ước kí hiệu Bishop
+###### Rules of probability — bishop's notation for sum and product rules
+<sub>Quy tắc xác suất — ký hiệu Bishop cho quy tắc cộng và nhân</sub>
 
 <p align="center"><kbd><img src="assets/94fl88qy9k.png" width="80%"></kbd></p>
 
@@ -481,7 +496,8 @@
 
 <a id="node-uh641z5"></a>
 
-###### Định lý Bayes và Chuẩn hóa
+###### Rules of probability — bayes' theorem and normalizing constant
+<sub>Quy tắc xác suất — định lý Bayes và hằng số chuẩn hóa</sub>
 
 <p align="center"><kbd><img src="assets/ge7ca7c8ysf.png" width="80%"></kbd></p>
 
@@ -532,7 +548,8 @@
 
 <a id="node-jfoiqx1"></a>
 
-###### Mô hình hóa phân phối dữ liệu
+###### Modeling distributions — empirical distributions and density estimation
+<sub>Mô hình hóa phân phối — phân phối thực nghiệm và ước lượng mật độ</sub>
 
 <p align="center"><kbd><img src="assets/v2smjzh290f.png" width="80%"></kbd></p>
 
@@ -557,13 +574,14 @@
 >
 > Để rồi sau đó, gs Bishop nói một ý quan trọng: việc **MÔ HÌNH HÓA DISTRIBUTION TỪ DỮ LIỆU (HỮU HẠN) ĐÓNG VAI TRÒ LÀ TRÁI TIM CỦA PATTERN RECOGNITION**: Câu nói này liên quan trực tiếp đến những gì đã học trong Casella: Ví dụ trong bài toán point estimator, cái ta làm chính là dựa trên giá trị quan sát được của sample 𝐗, để xây dựng một statistic δ(𝐗) làm point estimator cho θ. Nó chính là ý gs Bishop nói ở đây.
 
-**🔗 See also:** [Histogram Density Estimation](./25_non_parametric_model.md#node-qmfgqko)
+**🔗 See also:** [Section 2.5.1 — definition and normalisation of histogram estimator](./25_non_parametric_model.md#node-qmfgqko)
 
 <br>
 
 <a id="node-93p43r7"></a>
 
-###### Bài toán xác suất hộp trái cây
+###### Fruit boxes: inference — calculating marginal and conditional probabilities
+<sub>Hộp trái cây: suy diễn — tính xác suất biên và có điều kiện</sub>
 
 <p align="center"><kbd><img src="assets/xcpezale6nm.png" width="80%"></kbd></p>
 
@@ -603,7 +621,8 @@
 
 <a id="node-q0e9cty"></a>
 
-###### Cập nhật niềm tin Bayes
+###### Fruit boxes: inference — prior, posterior, and belief updating
+<sub>Hộp trái cây: suy diễn — tiền nghiệm, hậu nghiệm và cập nhật niềm tin</sub>
 
 <p align="center"><kbd><img src="assets/ztb3gjyldj.png" width="80%"></kbd></p>
 
@@ -639,7 +658,8 @@
 
 <a id="node-qz6gnns"></a>
 
-###### Biến cố độc lập, Biến ngẫu nhiên
+###### Independence — definition and factorized joint distributions
+<sub>Tính độc lập — định nghĩa và phân phối đồng thời dạng tích</sub>
 
 <p align="center"><kbd><img src="assets/18c531iib.png" width="80%"></kbd></p>
 
