@@ -12,8 +12,10 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Section 5.5.4 Tangent Propagation](#node-to3h1bm) | [▶ Video 1](https://www.youtube.com/watch?v=Fu4hPTwO1bY)<br><sub>Tangent propagation liên kết Jacobian và vectơ tiếp tuyến thế nào?</sub> |
-| 2 | [Local Invariance Regularization Function](#node-2mh0v9q) |  |
+| | **Tangent vectors on transformation manifolds** · Vector tiếp tuyến trên đa tạp biến đổi | |
+| 1 | [Tangent vectors — geometric definition via parameterized transformations](#node-to3h1bm)<br><sub>Vector tiếp tuyến — định nghĩa hình học qua phép biến đổi tham số hóa</sub> | [▶ Video 1](https://www.youtube.com/watch?v=Fu4hPTwO1bY)<br><sub>Tangent propagation liên kết Jacobian và vectơ tiếp tuyến thế nào?</sub> |
+| | **Tangent propagation regularizer** · Số hạng chính quy hóa lan truyền tiếp tuyến | |
+| 2 | [Tangent propagation — finite difference approximation and Jacobian](#node-2mh0v9q)<br><sub>Lan truyền tiếp tuyến — xấp xỉ sai phân hữu hạn và ma trận Jacobian</sub> |  |
 
 ---
 
@@ -23,7 +25,8 @@
 
 <a id="node-to3h1bm"></a>
 
-## Section 5.5.4 Tangent Propagation
+## Tangent vectors — geometric definition via parameterized transformations
+<sub>Vector tiếp tuyến — định nghĩa hình học qua phép biến đổi tham số hóa</sub>
 
 > ▶ **Video 1/1** bắt đầu ở note này (note 1/2) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -254,7 +257,8 @@
 
 <a id="node-2mh0v9q"></a>
 
-### Local Invariance Regularization Function
+### Tangent propagation — finite difference approximation and Jacobian
+<sub>Lan truyền tiếp tuyến — xấp xỉ sai phân hữu hạn và ma trận Jacobian</sub>
 
 <p align="center"><kbd><img src="assets/fhupp5oz80l.png" width="80%"></kbd></p>
 
