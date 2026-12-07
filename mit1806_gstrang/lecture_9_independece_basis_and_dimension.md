@@ -3,6 +3,59 @@
 📊 **Progress:** `35` Notes | `52` Screenshots | `33` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**37 note · 8 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 37 note (bấm để mở)</summary>
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Linear Independence, Basis and Dimension](#node-98noeys) |  |
+| 2 | [Nonzero Solutions to Ax = 0](#node-x5sbp5v) | [▶ Video 1](https://www.youtube.com/watch?v=OeiSCA8vnoU)<br><sub>Tại Sao Ax=0 Có Nghiệm Khác 0 Khi Hàng Ít Hơn Cột?</sub> |
+| 3 | [Nonzero Solutions to Homogeneous Systems](#node-che36ei) |  |
+| 4 | [Definition of Linear Independence](#node-efjctea) | [▶ Video 2](https://www.youtube.com/watch?v=OpXy96ENApE)<br><sub>Vì sao x1 phụ thuộc khi tạo được từ x2 và x3?</sub> |
+| 5 | [Linear Independence of Vectors](#node-29fsud0) |  |
+| 6 | [Sự phụ thuộc tuyến tính](#node-b24kult) | [▶ Video 3](https://www.youtube.com/watch?v=GCwrn_86Gos) |
+| 7 | [Linear Independence of Vectors](#node-kn8ookr) |  |
+| 8 | [Linear Independence of Vectors](#node-ylj0igo) |  |
+| 9 | [Linear Independence Definition](#node-xhiu9me) |  |
+| 10 | [Tính phụ thuộc tuyến tính](#node-4ojezmc) | [▶ Video 4](https://www.youtube.com/watch?v=ogUUI-lxqk0)<br><sub>Untitled — MIT 18.06</sub> |
+| 11 | [Column Independence via Nullspace](#node-tyxbmb2) |  |
+| 12 | [Matrix Rank and Free Variables](#node-suvoza3) | [▶ Video 5](https://www.youtube.com/watch?v=NrYt3dlnowY) |
+| 13 | [Linear Independence and Nullspace](#node-7nqnb3m) |  |
+| 14 | [Định nghĩa span vector](#node-bkulg9l) | [▶ Video 6](https://www.youtube.com/watch?v=RlPbmEXWyTM) |
+| 15 | [Khái niệm cơ sở Basis](#node-innyabk) | [▶ Video 7](https://www.youtube.com/watch?v=WdqD4oyv45k) |
+| 16 | [Định nghĩa cơ sở](#node-jmadjea) |  |
+| 17 | [Cơ sở chính tắc R³](#node-567bt08) |  |
+| 18 | [Another Basis in Vector Space](#node-5w8vepo) |  |
+| 19 | [Kiểm tra hệ cơ sở](#node-jjuclef) |  |
+| 20 | [Ma trận vuông khả nghịch](#node-ojpu0lh) |  |
+| 21 | [Cơ sở không gian con](#node-3si7wyy) | [▶ Video 8](https://www.youtube.com/watch?v=m3w2ZyvA8X8) |
+| 22 | [Basis and Spanning Vectors](#node-zwr5vcm) |  |
+| 23 | [Basis of Column Space](#node-ydjty85) |  |
+| 24 | [Cơ sở không gian R³](#node-7kinaoh) |  |
+| 25 | [Số lượng vector cơ sở](#node-5xozro8) |  |
+| 26 | [Definition of Vector Space Dimension](#node-1alkc5u) |  |
+| 27 | [Cơ sở và số chiều](#node-aw1w7r8) |  |
+| 28 | [Tập sinh không gian cột](#node-d6ygqo9) |  |
+| 29 | [Basis for Column Space](#node-sm3k65l) |  |
+| 30 | [Column Space and Null Space](#node-fnjextb) |  |
+| 31 | [Column Space and Nullspace](#node-4txdxnk) |  |
+| 32 | [Basis for Column Space](#node-j4dkzz9) |  |
+| 33 | [Rank and Column Space](#node-mfzlehc) |  |
+| 34 | [Rank and Column Space Dimension](#node-dh6f1jg) |  |
+| 35 | [Column Space and Matrix Rank](#node-fr6cto4) |  |
+| 36 | [Basis for the Null Space](#node-p6qgmwa) |  |
+| 37 | [Dimension of Null Space](#node-nzc6mum) |  |
+
+</details>
+
+---
+
 <a id="node-t2djvda"></a>
 
 <br>
@@ -18,6 +71,8 @@
 <a id="node-x5sbp5v"></a>
 
 ### Nonzero Solutions to Ax = 0
+
+> ▶ **Video 1/8** bắt đầu ở note này (note 2/37) · [Video 2 ↓](#node-efjctea) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/sgyjxpp1cz.png" width="80%"></kbd></p>
 
@@ -90,6 +145,8 @@
 
 ##### Definition of Linear Independence
 
+> ▶ **Video 2/8** bắt đầu ở note này (note 4/37) · [↑ Video 1](#node-x5sbp5v) · [Video 3 ↓](#node-b24kult) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/m7axls960f.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/8ds5jn2hrq6.png" width="80%"></kbd></p>
@@ -157,6 +214,8 @@
 <a id="node-b24kult"></a>
 
 ###### Sự phụ thuộc tuyến tính
+
+> ▶ **Video 3/8** bắt đầu ở note này (note 6/37) · [↑ Video 2](#node-efjctea) · [Video 4 ↓](#node-4ojezmc) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/nhv94i2eojc.png" width="80%"></kbd></p>
 
@@ -256,6 +315,8 @@
 <a id="node-4ojezmc"></a>
 
 ###### Tính phụ thuộc tuyến tính
+
+> ▶ **Video 4/8** bắt đầu ở note này (note 10/37) · [↑ Video 3](#node-b24kult) · [Video 5 ↓](#node-suvoza3) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/xy6xjcm0bjb.png" width="80%"></kbd></p>
 
@@ -369,6 +430,8 @@
 
 ###### Matrix Rank and Free Variables
 
+> ▶ **Video 5/8** bắt đầu ở note này (note 12/37) · [↑ Video 4](#node-4ojezmc) · [Video 6 ↓](#node-bkulg9l) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/okpaw0ne3wo.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/fa5giff7y44.png" width="80%"></kbd></p>
@@ -442,6 +505,8 @@
 
 ###### Định nghĩa span vector
 
+> ▶ **Video 6/8** bắt đầu ở note này (note 14/37) · [↑ Video 5](#node-suvoza3) · [Video 7 ↓](#node-innyabk) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/b33yk4wvfp.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/jzelbjtp4b.png" width="80%"></kbd></p>
@@ -470,6 +535,8 @@
 <a id="node-innyabk"></a>
 
 ###### Khái niệm cơ sở Basis
+
+> ▶ **Video 7/8** bắt đầu ở note này (note 15/37) · [↑ Video 6](#node-bkulg9l) · [Video 8 ↓](#node-3si7wyy) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/0qqbpd5yyj4.png" width="80%"></kbd></p>
 
@@ -729,6 +796,8 @@
 <a id="node-3si7wyy"></a>
 
 ###### Cơ sở không gian con
+
+> ▶ **Video 8/8** bắt đầu ở note này (note 21/37) · [↑ Video 7](#node-innyabk) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/ljfhs3py4a.png" width="80%"></kbd></p>
 
