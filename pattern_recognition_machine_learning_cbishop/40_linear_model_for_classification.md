@@ -3,6 +3,20 @@
 📊 **Progress:** `4` Notes | `5` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**4 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Linear Models for Classification](#node-6j8movi)
+2. [Linear Models for Classification](#node-r3il6p0)
+3. [Hướng tiếp cận phân loại](#node-u0mzkrg)
+4. [Generalized Linear Models](#node-mefj30s)
+
+---
+
 <a id="node-ekwdno8"></a>
 
 <br>
