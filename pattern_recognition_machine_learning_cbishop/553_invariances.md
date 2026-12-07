@@ -8,11 +8,13 @@
 
 ### 🗺️ Bản đồ mục này
 
-**3 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**3 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Section 5.5.3 Invariances](#node-bkadfn5)
-2. [Training Set Data Augmentation](#node-qtlimd3)
-3. [Data Augmentation for Invariance](#node-zmc48uc)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Section 5.5.3 Invariances](#node-bkadfn5) |
+| 2 | [Training Set Data Augmentation](#node-qtlimd3) |
+| 3 | [Data Augmentation for Invariance](#node-zmc48uc) |
 
 ---
 
