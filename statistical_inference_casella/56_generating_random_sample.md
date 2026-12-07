@@ -3,6 +3,54 @@
 📊 **Progress:** `31` Notes | `43` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**32 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 32 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Tạo mẫu ngẫu nhiên](#node-j0pok5k) |
+| 2 | [Xác suất tuổi thọ mũ](#node-pgtqow0) |
+| 3 | [Phương pháp mô phỏng WLLN](#node-jeizj20) |
+| 4 | [Ước lượng p2 bằng mô phỏng](#node-cfrpm93) |
+| 5 | [Biến đổi Uniform thành phân phối](#node-dwnh42s) |
+| 6 | [Biến đổi tích phân xác suất](#node-ezy1q8o) |
+| 7 | [Biến đổi Tích phân Xác suất](#node-lmb6x1x) |
+| 8 | [Tạo biến ngẫu nhiên mũ](#node-bxd38ye) |
+| 9 | [Hạn chế phương pháp tạo mẫu](#node-9siyt0k) |
+| 10 | [Giới hạn Biến đổi Tích phân](#node-bzrfuij) |
+| 11 | [Chuyển đổi Box-Muller](#node-c43optz) |
+| 12 | [Thuật toán Box-Muller](#node-14eg29f) |
+| 13 | [Thuật toán Biến đổi Ngược Rời rạc](#node-jndtn8k) |
+| 14 | [Tạo biến nhị thức](#node-rrpw9m9) |
+| 15 | [Phương pháp bootstrap tham số](#node-wyh1gue) |
+| 16 | [Phân phối trung bình mẫu Poisson](#node-qmu12n8) |
+| 17 | [Phân phối trung bình mẫu](#node-p6egxsa) |
+| 18 | [Mô phỏng Poisson ước lượng S²](#node-ezxhixg) |
+| 19 | [Thuật toán Accept/Reject](#node-aebauln) |
+| 20 | [Chọn c tối ưu](#node-kg24ph1) |
+| 21 | [Thuật toán Chấp nhận/Bác bỏ khái quát](#node-vntq710) |
+| 22 | [Lấy mẫu chấp nhận-loại bỏ](#node-7252yk6) |
+| 23 | [Thuật toán chấp nhận-loại bỏ](#node-h4i98x5) |
+| 24 | [M và xác suất dừng](#node-77vxakc) |
+| 25 | [Tạo biến Beta Accept/Reject](#node-6wwbqn3) |
+| 26 | [Accept/Reject: Điều kiện M](#node-d508j5b) |
+| 27 | [Thuật toán Metropolis](#node-igf6ddy) |
+| 28 | [Định lý Giới hạn Trung tâm](#node-1hwqtrw) |
+| 29 | [Độ lệch của S²](#node-m2r8vrl) |
+| 30 | [Bất đẳng thức Chebychev](#node-1evcnis) |
+| 31 | [Luật số lớn mạnh](#node-voy01dh) |
+| 32 | [Chuỗi Markov Monte Carlo](#node-kshuy97) |
+
+</details>
+
+---
+
 <a id="node-55zw1r1"></a>
 
 <br>
