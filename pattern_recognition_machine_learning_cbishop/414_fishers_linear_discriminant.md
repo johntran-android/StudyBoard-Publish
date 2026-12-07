@@ -3,6 +3,19 @@
 📊 **Progress:** `3` Notes | `9` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**3 note · 3 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Fisher's Linear Discriminant](#node-kvwpq0a) · ▶ [Video 1: Fisher's Linear Discriminant](https://www.youtube.com/watch?v=9rn2c18KCbI)
+2. [The Fisher Criterion](#node-vhsr51g) · ▶ [Video 2: The Fisher Criterion](https://www.youtube.com/watch?v=XWXHBKtAWK0)
+3. [Fisher's Linear Discriminant Projection](#node-6pxgyiw) · ▶ [Video 3: Fisher's Linear Discriminant Projection](https://www.youtube.com/watch?v=fuo5lM8PyCk)
+
+---
+
 <a id="node-bk09d1g"></a>
 
 <br>
@@ -10,6 +23,8 @@
 <a id="node-kvwpq0a"></a>
 
 ## Fisher's Linear Discriminant
+
+> ▶ **Video 1/3** bắt đầu ở note này (note 1/3) · [Video 2 ↓](#node-vhsr51g) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/s285qmlztvk.png" width="80%"></kbd></p>
 
@@ -222,6 +237,8 @@
 <a id="node-vhsr51g"></a>
 
 ### The Fisher Criterion
+
+> ▶ **Video 2/3** bắt đầu ở note này (note 2/3) · [↑ Video 1](#node-kvwpq0a) · [Video 3 ↓](#node-6pxgyiw) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/sighgnp4qbg.png" width="80%"></kbd></p>
 
@@ -538,6 +555,8 @@
 <a id="node-6pxgyiw"></a>
 
 #### Fisher's Linear Discriminant Projection
+
+> ▶ **Video 3/3** bắt đầu ở note này (note 3/3) · [↑ Video 2](#node-vhsr51g) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/bimhfak96w.png" width="80%"></kbd></p>
 
