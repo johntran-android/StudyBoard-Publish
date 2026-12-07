@@ -3,6 +3,75 @@
 📊 **Progress:** `52` Notes | `61` Screenshots | `16` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**53 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 53 note (bấm để mở)</summary>
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Phương pháp ước lượng khoảng](#node-a31idqf) |  |
+| 2 | [Đảo ngược test statistic](#node-qofmyhz) | [▶ Video 1](https://www.youtube.com/watch?v=nC7WkJULeTs) · [▶ Video 2](https://www.youtube.com/watch?v=OcJDysX87L0)<br><sub>Cách đảo ngược acceptance region thành khoảng tin cậy cho μ?</sub> |
+| 3 | [Mối liên hệ Kiểm định - Khoảng tin cậy](#node-lyfpryv) |  |
+| 4 | [Khoảng tin cậy và Kiểm định](#node-zp0egnh) |  |
+| 5 | [Mối quan hệ C(x) và A(θ)](#node-cebe6p1) |  |
+| 6 | [Liên hệ Kiểm định - Tin cậy](#node-v7ov102) | [▶ Video 3](https://www.youtube.com/watch?v=DwlKo2-RcYc)<br><sub>Làm sao biến acceptance region A(θ0) thành confidence set C(X)?</sub> |
+| 7 | [Mối quan hệ Test Tập tin cậy](#node-4x9sjxz) |  |
+| 8 | [Đảo ngược test ra khoảng tin cậy](#node-56k0gw3) |  |
+| 9 | [H1 và Dạng Tập Tin Cậy](#node-y9cjzgq) |  |
+| 10 | [Khoảng tin cậy đảo ngược LRT](#node-jw4zng6) |  |
+| 11 | [Miền chấp nhận, khoảng tin cậy](#node-ejlee85) |  |
+| 12 | [Xây dựng khoảng tin cậy](#node-9p7bal4) |  |
+| 13 | [LRT và Tập tin cậy](#node-dscz8lz) |  |
+| 14 | [Đảo ngược kiểm định](#node-r96nyc1) |  |
+| 15 | [Giới hạn tin cậy trên](#node-lw30f8x) |  |
+| 16 | [Thiết lập khoảng tin cậy một phía](#node-uohg28e) |  |
+| 17 | [Chặn dưới p nhị thức](#node-xgaovbl) |  |
+| 18 | [Thống kê đủ và kiểm định UMP](#node-lbufvmo) |  |
+| 19 | [Ngưỡng k(p0) kiểm định mức alpha](#node-50n8cdi) |  |
+| 20 | [Khoảng Tin Cậy qua Đảo Kiểm Định](#node-svku8eg) |  |
+| 21 | [Khái niệm xác suất bao phủ](#node-dgml8lx) |  |
+| 22 | [Định nghĩa đại lượng then chốt](#node-hi75sor) |  |
+| 23 | [Đại lượng then chốt và họ phân phối](#node-4msae59) |  |
+| 24 | [Đại lượng chốt phân phối mũ](#node-47nzsh2) |  |
+| 25 | [Pivot từ công thức PDF](#node-ff32hql) |  |
+| 26 | [Xây dựng tập tin cậy](#node-33zn53r) |  |
+| 27 | [Khoảng tin cậy λ phân phối mũ](#node-hmy0ory) |  |
+| 28 | [Khoảng tin cậy từ đại lượng pivot](#node-g9mg0da) |  |
+| 29 | [Khoảng tin cậy cho phương sai](#node-ek0kk9r) |  |
+| 30 | [Pivot CDF và Confidence Set](#node-viuegt2) |  |
+| 31 | [Phương pháp Sterne](#node-imd32vw) |  |
+| 32 | [Biến đổi tích phân xác suất](#node-d806mzg) |  |
+| 33 | [Vùng chấp nhận và khoảng tin cậy](#node-s0xbsjo) |  |
+| 34 | [Khoảng tin cậy xoay CDF](#node-9rq2i5l) |  |
+| 35 | [Phương pháp Khoảng Tin Cậy Pivot](#node-mg4nskf) |  |
+| 36 | [Khoảng tin cậy mũ vị trí](#node-zex540f) |  |
+| 37 | [Khoảng tin cậy số](#node-4qv2i8o) |  |
+| 38 | [Lật CDF thống kê rời rạc](#node-96jhc8n) |  |
+| 39 | [Khoảng tin cậy Poisson](#node-z5eytsr) |  |
+| 40 | [Khoảng tin cậy Poisson Chi-square](#node-s6r23qr) |  |
+| 41 | [Ví dụ của giáo sư](#node-p5oozlt) |  |
+| 42 | [Diễn giải khoảng tin cậy](#node-n5w17cn) |  |
+| 43 | [Lý thuyết và Ước lượng Bayesian](#node-1agxnpl) |  |
+| 44 | [Khoảng tin cậy Poisson Gamma](#node-ahces3c) |  |
+| 45 | [Khác biệt Credible Confidence](#node-fo5vh2r) |  |
+| 46 | [Xác suất đáng tin cậy và độ phủ](#node-kdyn56v) |  |
+| 47 | [Xác suất Credible & Tin cậy](#node-m77g4jo) |  |
+| 48 | [Xác suất đáng tin cậy khoảng](#node-h01qtjd) |  |
+| 49 | [Sai mục đích Credible Set](#node-695tsck) |  |
+| 50 | [Phân phối hậu nghiệm Bayes Normal](#node-s6b012i) |  |
+| 51 | [Khoảng tin cậy 1-α](#node-p26ry6u) |  |
+| 52 | [Độ phủ khoảng đáng tin](#node-7bzqqs2) |  |
+| 53 | [Khoảng Tin Cậy và Đáng Tin Cậy](#node-nyh5c4k) |  |
+
+</details>
+
+---
+
 <a id="node-7s1kn1j"></a>
 
 <br>
@@ -43,6 +112,8 @@
 <a id="node-qofmyhz"></a>
 
 ### Đảo ngược test statistic
+
+> ▶ **Video 1–2/3** bắt đầu ở note này (note 2/53) · [Video 3 ↓](#node-v7ov102) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/0o3u5mj02gpn.png" width="80%"></kbd></p>
 
@@ -366,6 +437,8 @@
 <a id="node-v7ov102"></a>
 
 ###### Liên hệ Kiểm định - Tin cậy
+
+> ▶ **Video 3/3** bắt đầu ở note này (note 6/53) · [↑ Video 1](#node-qofmyhz) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/07qhdsbr6ae.png" width="80%"></kbd></p>
 
