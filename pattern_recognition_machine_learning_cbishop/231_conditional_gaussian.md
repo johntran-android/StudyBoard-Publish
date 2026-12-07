@@ -8,14 +8,16 @@
 
 ### 🗺️ Bản đồ mục này
 
-**6 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**6 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Chia tách vector ngẫu nhiên Gaussian](#node-1xniye5)
-2. [Ma trận độ chính xác phân hoạch](#node-dlkfo98)
-3. [Chứng minh Gaussian điều kiện](#node-r2n5k6m)
-4. [Hiệp phương sai Gaussian điều kiện](#node-mm664xt)
-5. [Schur complement: Biến đổi hiệp phương sai](#node-su2e8a4)
-6. [Mô hình Gaussian tuyến tính](#node-usyapsm)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Chia tách vector ngẫu nhiên Gaussian](#node-1xniye5) |
+| 2 | [Ma trận độ chính xác phân hoạch](#node-dlkfo98) |
+| 3 | [Chứng minh Gaussian điều kiện](#node-r2n5k6m) |
+| 4 | [Hiệp phương sai Gaussian điều kiện](#node-mm664xt) |
+| 5 | [Schur complement: Biến đổi hiệp phương sai](#node-su2e8a4) |
+| 6 | [Mô hình Gaussian tuyến tính](#node-usyapsm) |
 
 ---
 
