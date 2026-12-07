@@ -12,11 +12,15 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Lựa chọn mô hình](#node-st9hta3) |
-| 2 | [Bộ Dữ Liệu Chống Overfit](#node-c99v773) |
-| 3 | [Cross-validation với dữ liệu ít](#node-2c6450e) |
-| 4 | [Tiêu chí đánh giá mô hình](#node-a29h1hn) |
-| 5 | [Tiêu chí thông tin và Bayes](#node-6wc179u) |
+| | **Model selection problem** · Vấn đề lựa chọn mô hình |
+| 1 | [Model selection — motivation and hyperparameter tuning](#node-st9hta3)<br><sub>Lựa chọn mô hình — động lực và tinh chỉnh siêu tham số</sub> |
+| | **Validation sets** · Tập kiểm định |
+| 2 | [Validation sets — hold-out method and validation overfitting](#node-c99v773)<br><sub>Tập kiểm định — phương pháp hold-out và quá khớp kiểm định</sub> |
+| | **Cross-validation** · Kiểm định chéo |
+| 3 | [Cross-validation — S-fold and leave-one-out methods](#node-2c6450e)<br><sub>Kiểm định chéo — phương pháp S-fold và leave-one-out</sub> |
+| 4 | [Cross-validation — computational drawbacks and alternative needs](#node-a29h1hn)<br><sub>Kiểm định chéo — nhược điểm tính toán và nhu cầu thay thế</sub> |
+| | **Information criteria and Bayesian approach** · Tiêu chí thông tin và phương pháp Bayes |
+| 5 | [Information criteria — overview of AIC, BIC, and Bayesian approach](#node-6wc179u)<br><sub>Tiêu chí thông tin — tổng quan về AIC, BIC và phương pháp Bayes</sub> |
 
 ---
 
@@ -26,7 +30,8 @@
 
 <a id="node-st9hta3"></a>
 
-## Lựa chọn mô hình
+## Model selection — motivation and hyperparameter tuning
+<sub>Lựa chọn mô hình — động lực và tinh chỉnh siêu tham số</sub>
 
 <p align="center"><kbd><img src="assets/v85u2qy9ven.png" width="80%"></kbd></p>
 
@@ -61,7 +66,8 @@
 
 <a id="node-c99v773"></a>
 
-### Bộ Dữ Liệu Chống Overfit
+### Validation sets — hold-out method and validation overfitting
+<sub>Tập kiểm định — phương pháp hold-out và quá khớp kiểm định</sub>
 
 <p align="center"><kbd><img src="assets/q96peirixq.png" width="80%"></kbd></p>
 
@@ -90,7 +96,8 @@
 
 <a id="node-2c6450e"></a>
 
-#### Cross-validation với dữ liệu ít
+#### Cross-validation — S-fold and leave-one-out methods
+<sub>Kiểm định chéo — phương pháp S-fold và leave-one-out</sub>
 
 <p align="center"><kbd><img src="assets/nge42ktvxr.png" width="80%"></kbd></p>
 
@@ -130,7 +137,8 @@
 
 <a id="node-a29h1hn"></a>
 
-##### Tiêu chí đánh giá mô hình
+##### Cross-validation — computational drawbacks and alternative needs
+<sub>Kiểm định chéo — nhược điểm tính toán và nhu cầu thay thế</sub>
 
 <p align="center"><kbd><img src="assets/h8it5hsmrac.png" width="80%"></kbd></p>
 
@@ -174,7 +182,8 @@
 
 <a id="node-6wc179u"></a>
 
-###### Tiêu chí thông tin và Bayes
+###### Information criteria — overview of AIC, BIC, and Bayesian approach
+<sub>Tiêu chí thông tin — tổng quan về AIC, BIC và phương pháp Bayes</sub>
 
 <p align="center"><kbd><img src="assets/iviuhhm48am.png" width="80%"></kbd></p>
 
