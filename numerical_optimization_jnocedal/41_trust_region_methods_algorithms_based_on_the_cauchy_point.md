@@ -3,6 +3,28 @@
 📊 **Progress:** `11` Notes | `17` Screenshots | `9` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**10 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [The Cauchy Points](#node-2vr465x) |
+| 2 | [Close formed solutin pls](#node-e8hacdf) |
+| 3 | [Công thức Cauchy point](#node-06f2kv1) |
+| 4 | [Bước Cauchy và hội tụ](#node-42j2ybl) |
+| 5 | [Improving on the Cauchy Points](#node-ix5cl2z) |
+| 6 | [The Dogleg method](#node-pf675m8) |
+| 7 | [Bổ đề 4.2](#node-68pwgig) |
+| 8 | [Giao điểm quỹ đạo gấp khúc](#node-h1c2dgh) |
+| 9 | [Ma trận B trong Dogleg](#node-6w87m5s) |
+| 10 | [Two-dimensional Subspace Minimizaᵀion](#node-nk72thi) |
+
+---
+
 <a id="node-2rvwojo"></a>
 
 > [!NOTE]
