@@ -8,40 +8,42 @@
 
 ### 🗺️ Bản đồ mục này
 
-**30 note · 11 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**30 note · 11 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-<details><summary>Danh sách 30 note (bấm để mở)</summary>
+<details><summary>Bảng 30 note (bấm để mở)</summary>
 
-1. [Lý thuyết Quyết định và Bất định](#node-ugcaq47)
-2. [Suy diễn thống kê](#node-keqwbdj) · ▶ [Video 1: Suy diễn thống kê](https://www.youtube.com/watch?v=DW22LgJKcKM)
-3. [Lý thuyết quyết định y khoa](#node-pnlj8xg) · ▶ [Video 2: Lý thuyết quyết định y khoa](https://www.youtube.com/watch?v=Y4YG0TJQ-tA)
-4. [Quyết định dựa trên Xác suất](#node-mnh7wrs) · ▶ [Video 3: Quyết định dựa trên Xác suất](https://www.youtube.com/watch?v=cs2g9gIdUpU)
-5. [Giảm thiểu tỉ lệ phân loại nhầm](#node-xhvr2pu) · ▶ [Video 4: Giảm thiểu tỉ lệ phân loại nhầm](https://www.youtube.com/watch?v=EdO4zFFBwpI)
-6. [Tối ưu hóa vùng quyết định](#node-6papqg6) · ▶ [Video 5: Tối ưu hóa vùng quyết định](https://www.youtube.com/watch?v=L_0FU59P6Ts)
-7. [Giảm thiểu lỗi phân loại](#node-oaenu4z) · ▶ [Video 6: Giảm thiểu lỗi phân loại](https://www.youtube.com/watch?v=w2H10rAb_XM)
-8. [Phân loại Bayes K lớp](#node-11mro6g) · ▶ [Video 7: Phân loại Bayes K lớp](https://www.youtube.com/watch?v=0DIv7EViwmk)
-9. [Phân loại và ưu tiên lỗi](#node-1uqmzls)
-10. [Hàm mất mát và rủi ro Bayes](#node-b12udmg)
-11. [Cấu trúc hàm mất mát](#node-jfiv67u) · ▶ [Video 8: Cấu trúc hàm mất mát](https://www.youtube.com/watch?v=Rdn5CyR1QgI)
-12. [Bayes risk và ước lượng Bayes](#node-wfazk8i)
-13. [Luật quyết định Bayes tối ưu](#node-ym5yp89)
-14. [Tuỳ chọn từ chối](#node-vgqxms7)
-15. [Lựa chọn từ chối phân loại](#node-qyo3xob)
-16. [Inference và Decision](#node-zxhy7ux)
-17. [Mô hình Generative](#node-dlnliou)
-18. [Mô hình phân biệt](#node-o0cwsv1)
-19. [Hàm phân biệt](#node-odscyh7)
-20. [Ưu điểm Cách 1: Phát hiện bất thường](#node-3xzksfu)
-21. [Hiệu quả phương pháp phân loại](#node-fks3wq7)
-22. [Lợi ích của Posterior](#node-ir8w5wg)
-23. [Điều chỉnh phân phối hậu nghiệm](#node-1ps2hou)
-24. [Naive Bayes và độc lập điều kiện](#node-lm3a6ad)
-25. [Loss functions for regression](#node-pgy5or6)
-26. [Loss Functions for Regression](#node-bv9ovhb) · ▶ [Video 9: Loss Functions for Regression](https://www.youtube.com/watch?v=bn50Fk9l3-8) · ▶ [Video 10: Tại sao lại dùng wᵀx làm prediction trong Linear Regression?](https://www.youtube.com/watch?v=qpbXwm7Wsy8) · ▶ [Video 11: Tại sao Linear Regression lại dùng wᵀx làm prediction? (cont)](https://www.youtube.com/watch?v=9RZ7m6mqCDc)
-27. [Minimizing Squared Loss Function](#node-hh6bwri)
-28. [Optimal Least Squares Predictor](#node-3ve6hfk)
-29. [Các Phương Pháp Ước Lượng](#node-nfr9orb)
-30. [Hàm mất mát Minkowski và q](#node-ip8foqy)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Lý thuyết Quyết định và Bất định](#node-ugcaq47) |  |
+| 2 | [Suy diễn thống kê](#node-keqwbdj) | [▶ Video 1](https://www.youtube.com/watch?v=DW22LgJKcKM) |
+| 3 | [Lý thuyết quyết định y khoa](#node-pnlj8xg) | [▶ Video 2](https://www.youtube.com/watch?v=Y4YG0TJQ-tA) |
+| 4 | [Quyết định dựa trên Xác suất](#node-mnh7wrs) | [▶ Video 3](https://www.youtube.com/watch?v=cs2g9gIdUpU) |
+| 5 | [Giảm thiểu tỉ lệ phân loại nhầm](#node-xhvr2pu) | [▶ Video 4](https://www.youtube.com/watch?v=EdO4zFFBwpI) |
+| 6 | [Tối ưu hóa vùng quyết định](#node-6papqg6) | [▶ Video 5](https://www.youtube.com/watch?v=L_0FU59P6Ts) |
+| 7 | [Giảm thiểu lỗi phân loại](#node-oaenu4z) | [▶ Video 6](https://www.youtube.com/watch?v=w2H10rAb_XM) |
+| 8 | [Phân loại Bayes K lớp](#node-11mro6g) | [▶ Video 7](https://www.youtube.com/watch?v=0DIv7EViwmk) |
+| 9 | [Phân loại và ưu tiên lỗi](#node-1uqmzls) |  |
+| 10 | [Hàm mất mát và rủi ro Bayes](#node-b12udmg) |  |
+| 11 | [Cấu trúc hàm mất mát](#node-jfiv67u) | [▶ Video 8](https://www.youtube.com/watch?v=Rdn5CyR1QgI) |
+| 12 | [Bayes risk và ước lượng Bayes](#node-wfazk8i) |  |
+| 13 | [Luật quyết định Bayes tối ưu](#node-ym5yp89) |  |
+| 14 | [Tuỳ chọn từ chối](#node-vgqxms7) |  |
+| 15 | [Lựa chọn từ chối phân loại](#node-qyo3xob) |  |
+| 16 | [Inference và Decision](#node-zxhy7ux) |  |
+| 17 | [Mô hình Generative](#node-dlnliou) |  |
+| 18 | [Mô hình phân biệt](#node-o0cwsv1) |  |
+| 19 | [Hàm phân biệt](#node-odscyh7) |  |
+| 20 | [Ưu điểm Cách 1: Phát hiện bất thường](#node-3xzksfu) |  |
+| 21 | [Hiệu quả phương pháp phân loại](#node-fks3wq7) |  |
+| 22 | [Lợi ích của Posterior](#node-ir8w5wg) |  |
+| 23 | [Điều chỉnh phân phối hậu nghiệm](#node-1ps2hou) |  |
+| 24 | [Naive Bayes và độc lập điều kiện](#node-lm3a6ad) |  |
+| 25 | [Loss functions for regression](#node-pgy5or6) |  |
+| 26 | [Loss Functions for Regression](#node-bv9ovhb) | [▶ Video 9](https://www.youtube.com/watch?v=bn50Fk9l3-8) · [▶ Video 10](https://www.youtube.com/watch?v=qpbXwm7Wsy8) · [▶ Video 11](https://www.youtube.com/watch?v=9RZ7m6mqCDc)<br><sub>Tại sao lại dùng wᵀx làm prediction trong Linear Regression?</sub><br><sub>Tại sao Linear Regression lại dùng wᵀx làm prediction? (cont)</sub> |
+| 27 | [Minimizing Squared Loss Function](#node-hh6bwri) |  |
+| 28 | [Optimal Least Squares Predictor](#node-3ve6hfk) |  |
+| 29 | [Các Phương Pháp Ước Lượng](#node-nfr9orb) |  |
+| 30 | [Hàm mất mát Minkowski và q](#node-ip8foqy) |  |
 
 </details>
 
