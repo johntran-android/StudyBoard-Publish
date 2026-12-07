@@ -3,6 +3,36 @@
 📊 **Progress:** `18` Notes | `27` Screenshots | `5` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**18 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Phân phối có điều kiện](#node-wo00dbo) |  |
+| 2 | [PMF có điều kiện](#node-fla87ob) |  |
+| 3 | [Tính xác suất có điều kiện](#node-a3ihpix) |  |
+| 4 | [Xác suất có điều kiện biến liên tục](#node-pltt7ab) |  |
+| 5 | [Kỳ vọng và PDF có điều kiện](#node-kwtsuph) |  |
+| 6 | [Tính toán PDF có điều kiện](#node-0ycns54) |  |
+| 7 | [PDF điều kiện và biến đổi](#node-6etzh2e) |  |
+| 8 | [Biến ngẫu nhiên tham số](#node-4d54w5v) |  |
+| 9 | [Kỳ vọng điều kiện biến ngẫu nhiên](#node-wzjnh5i) |  |
+| 10 | [Biến ngẫu nhiên độc lập](#node-cb31d67) |  |
+| 11 | [Kiểm tra tính độc lập](#node-2vfyxqz) |  |
+| 12 | [Tiêu chí độc lập không cần biên](#node-ixljkmi) |  |
+| 13 | [Tiêu chí độc lập qua miền support](#node-4bwxmsd) |  |
+| 14 | [PMF chung từ biến độc lập](#node-pwzadzd) |  |
+| 15 | [Kỳ vọng tích hàm biến độc lập](#node-8f0x6br) |  |
+| 16 | [Kỳ vọng và phương sai Expo(λ)](#node-6pr996h) |  |
+| 17 | [Định lý MGF tổng biến độc lập](#node-hx6s7er) | [▶ Video 1](https://www.youtube.com/watch?v=PWkRReS5oM8)<br><sub>Làm sao dùng LOTUS tính hàm MGF của phân phối chuẩn?</sub> |
+| 18 | [MGF của tổng phân phối chuẩn](#node-tk1wnj7) |  |
+
+---
+
 <a id="node-6ysk9w8"></a>
 
 <br>
@@ -1740,6 +1770,8 @@
 <a id="node-hx6s7er"></a>
 
 ###### Định lý MGF tổng biến độc lập
+
+> ▶ **Video 1/1** bắt đầu ở note này (note 17/18) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/k2ql8a8fiz.png" width="80%"></kbd></p>
 
