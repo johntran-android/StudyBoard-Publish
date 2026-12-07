@@ -3,6 +3,18 @@
 📊 **Progress:** `2` Notes | `7` Screenshots | `2` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**2 note · 1 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [5.5.2 Early Stopping](#node-i6v0di3) · ▶ [Video 1: Tại sao early stopping lại tương đương với L2 regularization?](https://www.youtube.com/watch?v=3O0cMGRgNJk)
+2. [Early Stopping and Weight Decay](#node-wipwskt)
+
+---
+
 <a id="node-8cw1od7"></a>
 
 <br>
@@ -10,6 +22,8 @@
 <a id="node-i6v0di3"></a>
 
 ## 5.5.2 Early Stopping
+
+> ▶ **Video 1/1** bắt đầu ở note này (note 1/2) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/jcnl88f136.png" width="80%"></kbd></p>
 
