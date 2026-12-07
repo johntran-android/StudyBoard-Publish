@@ -3,6 +3,68 @@
 📊 **Progress:** `46` Notes | `59` Screenshots | `2` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**46 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 46 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Nguyên lý đủ](#node-t9iuvx6) |
+| 2 | [Định nghĩa Thống kê đủ](#node-aog81op) |
+| 3 | [Định nghĩa Thống kê Đầy đủ](#node-1j0q4qh) |
+| 4 | [Thống kê đủ và thông tin θ](#node-umvmbmt) |
+| 5 | [Thống kê đủ và phân phối](#node-9z7xkqn) |
+| 6 | [Phân phối biên qua tính đủ](#node-imixp1w) |
+| 7 | [Định nghĩa thống kê đủ](#node-vw80nut) |
+| 8 | [Thống kê đủ nhị thức](#node-ubmvdfc) |
+| 9 | [Trung bình mẫu thống kê đủ cho μ](#node-nqvdq30) |
+| 10 | [Thống kê đủ: Giảm chiều dữ liệu](#node-n7hexnk) |
+| 11 | [Sử dụng định nghĩa thống kê đủ](#node-cadv7we) |
+| 12 | [Định lý Factorization](#node-dyi91g8) |
+| 13 | [Định lý Factorization: Điều kiện đủ](#node-4nmqg93) |
+| 14 | [Tìm Thống kê đủ Factorization](#node-b24e26s) |
+| 15 | [Phân phối đều rời rạc](#node-dasngh9) |
+| 16 | [Thống Kê Đủ Factorization](#node-xxwct63) |
+| 17 | [Thống kê đủ bằng hàm chỉ thị](#node-zgc9bub) |
+| 18 | [Thống kê đủ vector](#node-iti6fjz) |
+| 19 | [Thống kê đủ phân phối chuẩn](#node-hbgg43q) |
+| 20 | [Mean, Variance và Giả định Normal](#node-vofbsvc) |
+| 21 | [Thống kê đủ gia đình mũ](#node-yl0xsvo) |
+| 22 | [Thống kê đủ tối thiểu](#node-jul7u6g) |
+| 23 | [Thống kê đủ và hàm một-một](#node-9eienhx) |
+| 24 | [Thống kê đủ tối tiểu](#node-7cxqd8x) |
+| 25 | [Hai thống kê đủ chuẩn](#node-p1f0kzg) |
+| 26 | [Định lý Minimal Sufficient Statistic](#node-nbwuekj) |
+| 27 | [Chứng minh thống kê đủ](#node-m2iuwpb) |
+| 28 | [Thống kê đủ tối thiểu](#node-seo4hb5) |
+| 29 | [Thống kê đủ tối thiểu phân phối chuẩn](#node-j3awosq) |
+| 30 | [Thống kê đủ tối thiểu phân phối đều](#node-m5hnxtp) |
+| 31 | [Thống kê đủ tối thiểu](#node-zlo20p1) |
+| 32 | [Statistic phụ trợ](#node-wi56xcm) |
+| 33 | [Phân phối Range Ancillary](#node-abmssuo) |
+| 34 | [Thống kê khoảng biến thiên phụ](#node-mcs07q3) |
+| 35 | [Thống kê phụ trợ Range](#node-x76aniu) |
+| 36 | [Quan hệ thống kê đủ, phụ trợ](#node-e10it2g) |
+| 37 | [Đủ tối thiểu và phụ trợ](#node-7589927) |
+| 38 | [Suy luận tham số từ Ancillary](#node-o5sgryc) |
+| 39 | [Định nghĩa Tính đủ](#node-jcf9e90) |
+| 40 | [Thống kê đầy đủ nhị thức](#node-8w0tig6) |
+| 41 | [Thống kê đầy đủ đồng nhất](#node-3b33zu7) |
+| 42 | [Định lý Basu](#node-rrvib6m) |
+| 43 | [Thống kê đầy đủ họ hàm mũ](#node-d4sl8g4) |
+| 44 | [Kỳ vọng theo Định lý Basu](#node-pswxn93) |
+| 45 | [Thống kê đủ và hoàn chỉnh X̄](#node-st8akyc) |
+| 46 | [Thống kê đủ tối thiểu](#node-bbbhmwa) |
+
+</details>
+
+---
+
 <a id="node-yxj3s29"></a>
 
 <br>
