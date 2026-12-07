@@ -12,12 +12,16 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Section 3.5 The Evidence Approximation](#node-b9cf3zb) |
-| 2 | [Predictive Distribution with Hyperpriors](#node-0sy5yof) |
-| 3 | [Approximating the Predictive Distribution](#node-emrqua3) |
-| 4 | [Evidence Framework for Hyperparameter Estimation](#node-8npf22g) |
-| 5 | [Laplace Approximation vs Evidence Framework](#node-cq897a6) |
-| 6 | [Maximizing the Log Evidence](#node-x5m4676) |
+| | **Section 3.5 — Introduction to the evidence approximation** · Mục 3.5 — Mở đầu về xấp xỉ evidence |
+| 1 | [Section 3.5 — motivation: limitations of fixed hyperparameters in Bayesian regression](#node-b9cf3zb)<br><sub>Mục 3.5 — động lực: giới hạn của siêu tham số cố định trong hồi quy Bayesian</sub> |
+| | **Evidence approximation framework** · Khuôn khổ xấp xỉ evidence |
+| 2 | [Evidence framework — step (1/3): fully Bayesian predictive distribution](#node-0sy5yof)<br><sub>Khuôn khổ evidence — bước (1/3): phân phối dự đoán Bayesian đầy đủ</sub> |
+| 3 | [Evidence framework — step (2/3): approximation via sharply peaked posterior](#node-emrqua3)<br><sub>Khuôn khổ evidence — bước (2/3): xấp xỉ qua hậu nghiệm có đỉnh nhọn</sub> |
+| 4 | [Evidence framework — step (3/3): point estimation of hyperparameters via evidence](#node-8npf22g)<br><sub>Khuôn khổ evidence — bước (3/3): ước lượng điểm siêu tham số qua evidence</sub> |
+| | **Full marginalization with conjugate priors** · Tích phân hoàn toàn với tiền nghiệm liên hợp |
+| 5 | [Full marginalization — comparison: gamma priors and Laplace approximation](#node-cq897a6)<br><sub>Tích phân hoàn toàn — so sánh: tiền nghiệm Gamma và xấp xỉ Laplace</sub> |
+| | **Maximizing the evidence function** · Cực đại hóa hàm evidence |
+| 6 | [Evidence maximization — methods: analytical optimization versus EM algorithm](#node-x5m4676)<br><sub>Cực đại hóa evidence — phương pháp: tối ưu hóa giải tích so với thuật toán EM</sub> |
 
 ---
 
@@ -27,7 +31,8 @@
 
 <a id="node-b9cf3zb"></a>
 
-## Section 3.5 The Evidence Approximation
+## Section 3.5 — motivation: limitations of fixed hyperparameters in Bayesian regression
+<sub>Mục 3.5 — động lực: giới hạn của siêu tham số cố định trong hồi quy Bayesian</sub>
 
 <p align="center"><kbd><img src="assets/qjaliil2od.png" width="80%"></kbd></p>
 
@@ -72,7 +77,8 @@
 
 <a id="node-0sy5yof"></a>
 
-### Predictive Distribution with Hyperpriors
+### Evidence framework — step (1/3): fully Bayesian predictive distribution
+<sub>Khuôn khổ evidence — bước (1/3): phân phối dự đoán Bayesian đầy đủ</sub>
 
 <p align="center"><kbd><img src="assets/rxnry0di7t.png" width="80%"></kbd></p>
 
@@ -350,7 +356,8 @@
 
 <a id="node-emrqua3"></a>
 
-#### Approximating the Predictive Distribution
+#### Evidence framework — step (2/3): approximation via sharply peaked posterior
+<sub>Khuôn khổ evidence — bước (2/3): xấp xỉ qua hậu nghiệm có đỉnh nhọn</sub>
 
 <p align="center"><kbd><img src="assets/9f84qmd2aog.png" width="80%"></kbd></p>
 
@@ -418,7 +425,8 @@
 
 <a id="node-8npf22g"></a>
 
-##### Evidence Framework for Hyperparameter Estimation
+##### Evidence framework — step (3/3): point estimation of hyperparameters via evidence
+<sub>Khuôn khổ evidence — bước (3/3): ước lượng điểm siêu tham số qua evidence</sub>
 
 <p align="center"><kbd><img src="assets/gwambpfmgxq.png" width="80%"></kbd></p>
 
@@ -458,7 +466,8 @@
 
 <a id="node-cq897a6"></a>
 
-###### Laplace Approximation vs Evidence Framework
+###### Full marginalization — comparison: gamma priors and Laplace approximation
+<sub>Tích phân hoàn toàn — so sánh: tiền nghiệm Gamma và xấp xỉ Laplace</sub>
 
 <p align="center"><kbd><img src="assets/y5lo9wfhcfh.png" width="80%"></kbd></p>
 
@@ -494,7 +503,8 @@
 
 <a id="node-x5m4676"></a>
 
-###### Maximizing the Log Evidence
+###### Evidence maximization — methods: analytical optimization versus EM algorithm
+<sub>Cực đại hóa evidence — phương pháp: tối ưu hóa giải tích so với thuật toán EM</sub>
 
 <p align="center"><kbd><img src="assets/ikhah3uu15j.png" width="80%"></kbd></p>
 
