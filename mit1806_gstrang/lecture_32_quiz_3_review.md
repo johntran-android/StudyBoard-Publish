@@ -3,6 +3,29 @@
 📊 **Progress:** `35` Notes | `38` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**11 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Solving Linear Differential Equation du/dt = Au](#node-bh72n2j) |
+| 2 | [Systems of Linear Differential Equations](#node-jbnr5vv) |
+| 3 | [Differential Equations with Imaginary Eigenvalues](#node-3cilycu) |
+| 4 | [Normal Matrices and Orthogonal Eigenvectors](#node-w47ou86) |
+| 5 | [Matrix Properties from Eigenvalues](#node-p1cxqlu) |
+| 6 | [Singular Value Decomposition Definition](#node-e5fdx0v) |
+| 7 | [Singular Value Decomposition (SVD)](#node-cdvpdjs) |
+| 8 | [Singular Value Decomposition Derivation](#node-umse8ys) |
+| 9 | [Eigenvalues of Symmetric Orthogonal Matrices](#node-p26exdy) |
+| 10 | [Constructing a Projection Matrix](#node-p3i6h08) |
+| 11 | [Symmetric Orthogonal Matrices and Projections](#node-io8o5sr) |
+
+---
+
 <a id="node-dzqj7ga"></a>
 
 <br>
