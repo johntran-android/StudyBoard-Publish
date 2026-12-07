@@ -8,10 +8,12 @@
 
 ### 🗺️ Bản đồ mục này
 
-**2 note · 1 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**2 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [Section 5.5.4 Tangent Propagation](#node-to3h1bm) · ▶ [Video 1: Tangent propagation liên kết Jacobian và vectơ tiếp tuyến thế nào?](https://www.youtube.com/watch?v=Fu4hPTwO1bY)
-2. [Local Invariance Regularization Function](#node-2mh0v9q)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Section 5.5.4 Tangent Propagation](#node-to3h1bm) | [▶ Video 1](https://www.youtube.com/watch?v=Fu4hPTwO1bY)<br><sub>Tangent propagation liên kết Jacobian và vectơ tiếp tuyến thế nào?</sub> |
+| 2 | [Local Invariance Regularization Function](#node-2mh0v9q) |  |
 
 ---
 
