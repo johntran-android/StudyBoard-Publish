@@ -3,6 +3,22 @@
 📊 **Progress:** `6` Notes | `10` Screenshots | `6` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**6 note · 1 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Thuật toán Perceptron](#node-i051b0o)
+2. [The Perceptron Criterion](#node-s2dmh5w) · ▶ [Video 1: The Perceptron Criterion](https://www.youtube.com/watch?v=PEL_sI4YGSg)
+3. [Perceptron Weight Update Rule](#node-p0lwb30)
+4. [Perceptron Learning Algorithm](#node-m8ujr8i)
+5. [Perceptron Convergence Theorem](#node-xc10i4q)
+6. [Limitations of the Perceptron](#node-se43rik)
+
+---
+
 <a id="node-tu0vhf3"></a>
 
 <br>
@@ -73,6 +89,8 @@
 <a id="node-s2dmh5w"></a>
 
 ### The Perceptron Criterion
+
+> ▶ **Video 1/1** bắt đầu ở note này (note 2/6) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/eyy0eo9ilwl.png" width="80%"></kbd></p>
 
