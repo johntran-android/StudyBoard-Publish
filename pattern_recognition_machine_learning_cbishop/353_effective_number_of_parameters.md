@@ -12,11 +12,15 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Section 3.5.3 Effective Number of Parameters](#node-2wanjgv) | [▶ Video 1](https://www.youtube.com/watch?v=nL-1X9-G1rk) · [▶ Video 2](https://www.youtube.com/watch?v=xjTMaLGPvWY)<br><sub>Tại sao ma trận chuyển cơ sở là A = W^-1 V và Q^T giúp chuyển tọa độ cơ sở e's sang u's</sub><br><sub>Tại sao đường đồng mức Likelihood là elip và trị riêng λ đo độ cong?</sub> |
-| 2 | [Số lượng tham số hiệu dụng](#node-jdgevif) | [▶ Video 3](https://www.youtube.com/watch?v=csrfieA6pNk)<br><sub>Tại sao λ và α kéo w_MAP về 0 hay w_ML?</sub> |
-| 3 | [Bayesian and Maximum Likelihood Variance](#node-tdezntx) |  |
-| 4 | [Evidence Re-estimation Limit](#node-00gilsq) |  |
-| 5 | [Ước lượng siêu tham số](#node-urkv3e3) |  |
+| | **Geometric interpretation of effective parameters γ** · Ý nghĩa hình học của số tham số hiệu dụng γ | |
+| 1 | [Effective parameters γ — likelihood contours in eigenvector coordinates](#node-2wanjgv)<br><sub>Tham số hiệu dụng γ — đường đồng mức likelihood theo tọa độ vector riêng</sub> | [▶ Video 1](https://www.youtube.com/watch?v=nL-1X9-G1rk) · [▶ Video 2](https://www.youtube.com/watch?v=xjTMaLGPvWY)<br><sub>Tại sao ma trận chuyển cơ sở là A = W^-1 V và Q^T giúp chuyển tọa độ cơ sở e's sang u's</sub><br><sub>Tại sao đường đồng mức Likelihood là elip và trị riêng λ đo độ cong?</sub> |
+| 2 | [Effective parameters γ — shrinkage of w_MAP along eigenvectors](#node-jdgevif)<br><sub>Tham số hiệu dụng γ — độ co của w_MAP dọc theo các vector riêng</sub> | [▶ Video 3](https://www.youtube.com/watch?v=csrfieA6pNk)<br><sub>Tại sao λ và α kéo w_MAP về 0 hay w_ML?</sub> |
+| | **Degrees of freedom in variance re-estimation** · Bậc tự do trong tái ước lượng phương sai | |
+| 3 | [Degrees of freedom — interpretation of N - γ in variance formula](#node-tdezntx)<br><sub>Bậc tự do — ý nghĩa của N - γ trong công thức phương sai</sub> |  |
+| | **Iterative hyperparameter re-estimation** · Tái ước lượng lặp siêu tham số | |
+| 4 | [Iterative re-estimation — convergence and Figure 3.16](#node-00gilsq)<br><sub>Tái ước lượng lặp — sự hội tụ và hình 3.16</sub> |  |
+| | **Large data limit N ≫ M** · Giới hạn mẫu lớn N ≫ M | |
+| 5 | [Limit N ≫ M — hyperparameter estimation without iteration](#node-urkv3e3)<br><sub>Giới hạn N ≫ M — ước lượng siêu tham số không cần lặp</sub> |  |
 
 ---
 
@@ -26,7 +30,8 @@
 
 <a id="node-2wanjgv"></a>
 
-## Section 3.5.3 Effective Number of Parameters
+## Effective parameters γ — likelihood contours in eigenvector coordinates
+<sub>Tham số hiệu dụng γ — đường đồng mức likelihood theo tọa độ vector riêng</sub>
 
 > ▶ **Video 1–2/3** bắt đầu ở note này (note 1/5) · [Video 3 ↓](#node-jdgevif) · [🗺️ Bản đồ](#ban-do)
 
@@ -665,13 +670,14 @@
 > **💡 Deeper notes**
 > - Trong sách của Bishop (công thức 3.87), tác giả định nghĩa eigenvector và eigenvalue trực tiếp cho ma trận Hessian của likelihood bao gồm cả hệ số precision: (β Φ^T Φ) u_i = λ_i u_i. Trong ghi chú, bạn tách riêng β và đặt λ_i là trị riêng của Φ^T Φ; cách làm này hoàn toàn nhất quán về mặt toán học nhưng cần lưu ý khi đối chiếu trực tiếp với các công thức sau đó trong sách.
 
-**🔗 See also:** [PDF Gaussian Đa Biến](./124_the_gaussian_distribution.md#node-40ke7sj) · [Chuyển tọa độ eigenvector](./230_gaussian_distribution.md#node-c9cpfzj) · [Early Stopping and Weight Decay](./552_early_stopping.md#node-wipwskt)
+**🔗 See also:** [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj) · [Gaussian geometry — coordinate transformation into eigenvector basis](./230_gaussian_distribution.md#node-c9cpfzj) · [Weight decay connection — geometric view via quadratic error](./552_early_stopping.md#node-wipwskt)
 
 <br>
 
 <a id="node-jdgevif"></a>
 
-### Số lượng tham số hiệu dụng
+### Effective parameters γ — shrinkage of w_MAP along eigenvectors
+<sub>Tham số hiệu dụng γ — độ co của w_MAP dọc theo các vector riêng</sub>
 
 > ▶ **Video 3/3** bắt đầu ở note này (note 2/5) · [↑ Video 1](#node-2wanjgv) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -893,13 +899,14 @@
 > **💡 Deeper notes**
 > - Về mặt thuật ngữ, likelihood function L(w) theo biến w có dạng hàm mũ của một dạng toàn phương (tương tự đồ thị Gauss), nhưng nó không phải là một hàm mật độ xác suất chuẩn hóa trên không gian tham số w trừ khi được chuẩn hóa thành posterior tương ứng với prior phẳng.
 
-**🔗 See also:** [Early Stopping and Weight Decay](./552_early_stopping.md#node-wipwskt) · [Hessian of Regularized Error Function](./351_evaluation_of_the_evidence_function.md#node-vpu7vqs) · [Gaussian Prior and Posterior Parameters](./331_bayesian_linear_regression.md#node-nt82rck) · [Maximum Likelihood and Gradient](./311_maximum_likelihood_and_least_squares.md#node-ogc31vz)
+**🔗 See also:** [Weight decay connection — geometric view via quadratic error](./552_early_stopping.md#node-wipwskt) · [Log marginal likelihood — step 1/2: completing square of error function](./351_evaluation_of_the_evidence_function.md#node-vpu7vqs) · [Posterior distribution — meaning: mode and point estimation](./331_bayesian_linear_regression.md#node-nt82rck) · [MLE for w — (2/2): gradient and stationary point](./311_maximum_likelihood_and_least_squares.md#node-ogc31vz)
 
 <br>
 
 <a id="node-tdezntx"></a>
 
-#### Bayesian and Maximum Likelihood Variance
+#### Degrees of freedom — interpretation of N - γ in variance formula
+<sub>Bậc tự do — ý nghĩa của N - γ trong công thức phương sai</sub>
 
 <p align="center"><kbd><img src="assets/tcytki6ga1l.png" width="80%"></kbd></p>
 
@@ -1131,13 +1138,14 @@
 > **💡 Deeper notes**
 > - Khái niệm γ (effective number of parameters) trong Bayesian linear regression đo lường mức độ các tham số w bị ràng buộc bởi dữ liệu so với prior; khi prior rất lỏng (α -> 0), γ -> M và mẫu số trở thành N - M như trong hồi quy OLS chuẩn.
 
-**🔗 See also:** [Maximum Likelihood Noise Precision β_ML](./311_maximum_likelihood_and_least_squares.md#node-vz4hsaf) · [Tính không chệch X̄ S² *(Statistical Inference - Casella)*](../statistical_inference_casella/73_methods_of_evaluating_estimators.md#node-dgdrvpi) · [Ước lượng không chệch phương sai](./124_the_gaussian_distribution.md#node-wki4nv2) · [Sai lệch phương sai MLE](./124_the_gaussian_distribution.md#node-1g51yok)
+**🔗 See also:** [MLE for β — derivation of noise precision estimator](./311_maximum_likelihood_and_least_squares.md#node-vz4hsaf) · [Tính không chệch X̄ S² *(Statistical Inference - Casella)*](../statistical_inference_casella/73_methods_of_evaluating_estimators.md#node-dgdrvpi) · [MLE bias — unbiased variance estimator and relation to overfitting](./124_the_gaussian_distribution.md#node-wki4nv2) · [MLE bias — evaluating bias of mean and variance estimators](./124_the_gaussian_distribution.md#node-1g51yok)
 
 <br>
 
 <a id="node-00gilsq"></a>
 
-##### Evidence Re-estimation Limit
+##### Iterative re-estimation — convergence and Figure 3.16
+<sub>Tái ước lượng lặp — sự hội tụ và hình 3.16</sub>
 
 <p align="center"><kbd><img src="assets/3l7p5eaa5kg.png" width="80%"></kbd></p>
 
@@ -1245,13 +1253,14 @@
 >
 > Ghi chú cực kỳ chính xác và thể hiện sự hiểu biết sâu sắc về mặt toán học lẫn ý nghĩa trực quan của các hình vẽ, đặc biệt là phần giải thích về cơ chế 'giằng co' giữa prior và likelihood ở Hình 3.17. Chỉ có một vài lỗi chính tả rất nhỏ không đáng kể (như 'itererative', 'errorr').
 
-**🔗 See also:** [Section 3.5.2 Maximizing the Evidence Function](./352_maximizing_the_evidence_function.md#node-nc5qxnz) · [3.1.4 Regularized least squares](./314_regularized_least_squares.md#node-y97v4o1) · [Marginal Likelihood Maximization for Beta](./352_maximizing_the_evidence_function.md#node-l71837c)
+**🔗 See also:** [Maximizing for α — eigenvalue decomposition setup](./352_maximizing_the_evidence_function.md#node-nc5qxnz) · [3.1.4 Regularized least squares](./314_regularized_least_squares.md#node-y97v4o1) · [Maximizing for β — derivative of marginal log-likelihood](./352_maximizing_the_evidence_function.md#node-l71837c)
 
 <br>
 
 <a id="node-urkv3e3"></a>
 
-###### Ước lượng siêu tham số
+###### Limit N ≫ M — hyperparameter estimation without iteration
+<sub>Giới hạn N ≫ M — ước lượng siêu tham số không cần lặp</sub>
 
 <p align="center"><kbd><img src="assets/uv91kqlrfff.png" width="80%"></kbd></p>
 
