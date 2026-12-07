@@ -8,21 +8,28 @@
 
 ### 🗺️ Bản đồ mục này
 
-**11 note · 9 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**12 note · 9 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Section 5.2 Network Training](#node-sk6e97t) |  |
-| 2 | [Error Function for Regression](#node-y877d09) | [▶ Video 1](https://www.youtube.com/watch?v=LfNYAOHXklE) |
-| 3 | [Maximum Likelihood Noise Precision](#node-8uvuv10) | [▶ Video 2](https://www.youtube.com/watch?v=COfLYidpH6w) |
-| 4 | [Error Function Derivative for Regression](#node-f2ydksp) |  |
-| 5 | [Binary Classification and Logistic Sigmoid](#node-esrera4) | [▶ Video 3](https://www.youtube.com/watch?v=KaRfsb0rGJA) |
-| 6 | [Multiple Binary Classification Error](#node-dqy3yyv) | [▶ Video 4](https://www.youtube.com/watch?v=qBtQHf2RkQ4) |
-| 7 | [Multiple Binary Classification Error Function](#node-jcm94hf) | [▶ Video 5](https://www.youtube.com/watch?v=SCVs2NRRo7s) |
-| 8 | [Feature Sharing in Neural Networks](#node-avgsj97) | [▶ Video 6](https://www.youtube.com/watch?v=kbQmbgK_CTY) · [▶ Video 7](https://www.youtube.com/watch?v=_ny2GNFdhfo)<br><sub>Tại sao đạo hàm ∂E/∂a_k lại bằng y_k - t_k?</sub><br><sub>So sánh logistic regression và neural network</sub> |
-| 9 | [Multiclass Classification Error Function](#node-m0zazid) | [▶ Video 8](https://www.youtube.com/watch?v=56_O8qpinzE) |
-| 10 | [Exercise 5.7 Softmax Derivative](#node-5kuxlzr) | [▶ Video 9](https://www.youtube.com/watch?v=x2nqrx_1N-g) |
-| 11 | [Output Activation and Error Functions](#node-u8iarjb) |  |
+| | **Section 5.2 — Network training and probabilistic framework** · Mục 5.2 — Huấn luyện mạng và khuôn khổ xác suất | |
+| 1 | [Section 5.2 intro — probabilistic interpretation of network outputs](#node-sk6e97t)<br><sub>Mở đầu Mục 5.2 — diễn giải xác suất cho đầu ra mạng</sub> |  |
+| | **Regression models and sum-of-squares error** · Mô hình hồi quy và hàm lỗi tổng bình phương | |
+| 2 | [Regression error — gaussian noise model and squared loss](#node-y877d09)<br><sub>Lỗi hồi quy — mô hình nhiễu Gauss và tổn thất bình phương</sub> | [▶ Video 1](https://www.youtube.com/watch?v=LfNYAOHXklE)<br><sub>Error Function for Regression — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 3 | [Regression error — maximum likelihood estimate of noise precision](#node-8uvuv10)<br><sub>Lỗi hồi quy — ước lượng hợp lý cực đại cho độ chính xác nhiễu</sub> | [▶ Video 2](https://www.youtube.com/watch?v=COfLYidpH6w)<br><sub>Maximum Likelihood Noise Precision — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 4 | [Regression error — derivative with respect to output unit activations](#node-f2ydksp)<br><sub>Lỗi hồi quy — đạo hàm theo kích hoạt của đơn vị đầu ra</sub> |  |
+| | **Binary classification and cross-entropy** · Phân loại nhị phân và entropy chéo | |
+| 5 | [Binary classification — logistic sigmoid activation and cross-entropy](#node-esrera4)<br><sub>Phân loại nhị phân — hàm kích hoạt sigmoid và entropy chéo</sub> | [▶ Video 3](https://www.youtube.com/watch?v=KaRfsb0rGJA)<br><sub>Binary Classification and Logistic Sigmoid — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 6 | [Binary classification — exercise 5.4: error function with mislabelling probability](#node-dqy3yyv)<br><sub>Phân loại nhị phân — bài tập 5.4: hàm lỗi với xác suất gán nhãn sai</sub> | [▶ Video 4](https://www.youtube.com/watch?v=qBtQHf2RkQ4)<br><sub>Multiple Binary Classification Error — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Multiple independent binary classification** · Phân loại nhiều nhãn nhị phân độc lập | |
+| 7 | [Multiple binary targets — independent Bernoulli outputs and error function](#node-jcm94hf)<br><sub>Nhiều đích nhị phân — đầu ra Bernoulli độc lập và hàm lỗi</sub> | [▶ Video 5](https://www.youtube.com/watch?v=SCVs2NRRo7s)<br><sub>Multiple Binary Classification Error Function — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 8 | [Multiple binary targets — derivative with respect to output unit activations](#node-avgsj97)<br><sub>Nhiều đích nhị phân — đạo hàm theo kích hoạt của đơn vị đầu ra</sub> | [▶ Video 6](https://www.youtube.com/watch?v=kbQmbgK_CTY) · [▶ Video 7](https://www.youtube.com/watch?v=_ny2GNFdhfo)<br><sub>Tại sao đạo hàm ∂E/∂a_k lại bằng y_k - t_k?</sub><br><sub>So sánh logistic regression và neural network</sub> |
+| | **Multiclass classification and softmax** · Phân loại đa lớp và hàm softmax | |
+| 9 | [Multiclass classification — 1-of-K coding and softmax cross-entropy](#node-m0zazid)<br><sub>Phân loại đa lớp — mã hóa 1-trong-K và entropy chéo softmax</sub> | [▶ Video 8](https://www.youtube.com/watch?v=56_O8qpinzE)<br><sub>Multiclass Classification Error Function — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 10 | [Multiclass classification — exercise 5.7: derivative of softmax cross-entropy](#node-5kuxlzr)<br><sub>Phân loại đa lớp — bài tập 5.7: đạo hàm của entropy chéo softmax</sub> | [▶ Video 9](https://www.youtube.com/watch?v=x2nqrx_1N-g)<br><sub>Exercise 5.7 Softmax Derivative — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Canonical link functions and unified error derivative** · Hàm liên kết chính tắc và đạo hàm lỗi thống nhất | |
+| 11 | [Canonical link — unified form of error function derivatives](#node-u8iarjb)<br><sub>Liên kết chính tắc — dạng thống nhất của đạo hàm hàm lỗi</sub> |  |
+| 12 | [Canonical link — summary of output activations and error functions](#node-iyefmff)<br><sub>Liên kết chính tắc — tổng kết hàm kích hoạt đầu ra và hàm lỗi</sub> |  |
 
 ---
 
@@ -32,7 +39,8 @@
 
 <a id="node-sk6e97t"></a>
 
-## Section 5.2 Network Training
+## Section 5.2 intro — probabilistic interpretation of network outputs
+<sub>Mở đầu Mục 5.2 — diễn giải xác suất cho đầu ra mạng</sub>
 
 <p align="center"><kbd><img src="assets/0os89u3autu.png" width="80%"></kbd></p>
 
@@ -70,15 +78,16 @@
 > **💡 Deeper notes**
 > - Cụm từ 'output unit nonlinearity' trong sách đề cập cụ thể đến hàm kích hoạt ở tầng đầu ra (output layer activation), ví dụ như hàm đồng nhất cho hồi quy Gauss, hàm sigmoid cho Bernoulli, hay softmax cho phân loại đa lớp, chứ không phải các hàm kích hoạt ở các tầng ẩn (hidden layers).
 
-**🔗 See also:** [Maximum Likelihood Noise Precision](#node-8uvuv10)
+**🔗 See also:** [Regression error — maximum likelihood estimate of noise precision](#node-8uvuv10)
 
 <br>
 
 <a id="node-y877d09"></a>
 
-### Error Function for Regression
+### Regression error — gaussian noise model and squared loss
+<sub>Lỗi hồi quy — mô hình nhiễu Gauss và tổn thất bình phương</sub>
 
-> ▶ **Video 1/9** bắt đầu ở note này (note 2/11) · [Video 2 ↓](#node-8uvuv10) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/9** bắt đầu ở note này (note 2/12) · [Video 2 ↓](#node-8uvuv10) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/ofqhw2h3y7h.png" width="80%"></kbd></p>
 
@@ -334,9 +343,10 @@
 
 <a id="node-8uvuv10"></a>
 
-#### Maximum Likelihood Noise Precision
+#### Regression error — maximum likelihood estimate of noise precision
+<sub>Lỗi hồi quy — ước lượng hợp lý cực đại cho độ chính xác nhiễu</sub>
 
-> ▶ **Video 2/9** bắt đầu ở note này (note 3/11) · [↑ Video 1](#node-y877d09) · [Video 3 ↓](#node-esrera4) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/9** bắt đầu ở note này (note 3/12) · [↑ Video 1](#node-y877d09) · [Video 3 ↓](#node-esrera4) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/0ghj2h3g13lp.png" width="80%"></kbd></p>
 
@@ -749,13 +759,14 @@
 > - Sự ràng buộc (coupled) giữa w và Σ trong Bài 5.3: do Σ⁻¹ nằm xen kẽ giữa sai số từng mẫu, ta không thể tách riêng bài toán tối ưu w ra độc lập với Σ như trong trường hợp nhiễu đẳng hướng (Σ = β⁻¹I). Trong thực tế, điều này đòi hỏi tối ưu luân phiên (alternating optimization) hoặc giải đồng thời.
 > - Về mặt giải tích ma trận, do Σ (và Σ⁻¹) là ma trận đối xứng, khi lấy đạo hàm chuẩn tắc cần lưu ý tính đối xứng, tuy nhiên vì (𝐓 - 𝐘)(𝐓 - 𝐘)ᵀ cũng là ma trận đối xứng nên kết quả điểm dừng vẫn hoàn toàn bảo toàn.
 
-**🔗 See also:** [PDF Gaussian Đa Biến](./124_the_gaussian_distribution.md#node-40ke7sj) · [Section 5.2 Network Training](#node-sk6e97t) · [Đạo hàm Trace Ma trận](./appendix_c_matrices.md#node-0oculhd) · [Đạo hàm hàm vết ma trận](./appendix_c_matrices.md#node-f8fc5lg)
+**🔗 See also:** [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj) · [Section 5.2 intro — probabilistic interpretation of network outputs](#node-sk6e97t) · [Matrix derivatives — derivative of trace of matrix product](./appendix_c_matrices.md#node-0oculhd) · [Matrix derivatives — derivative of quadratic trace expressions](./appendix_c_matrices.md#node-f8fc5lg)
 
 <br>
 
 <a id="node-f2ydksp"></a>
 
-##### Error Function Derivative for Regression
+##### Regression error — derivative with respect to output unit activations
+<sub>Lỗi hồi quy — đạo hàm theo kích hoạt của đơn vị đầu ra</sub>
 
 <p align="center"><kbd><img src="assets/6vxl88quq5n.png" width="80%"></kbd></p>
 
@@ -829,9 +840,10 @@
 
 <a id="node-esrera4"></a>
 
-###### Binary Classification and Logistic Sigmoid
+###### Binary classification — logistic sigmoid activation and cross-entropy
+<sub>Phân loại nhị phân — hàm kích hoạt sigmoid và entropy chéo</sub>
 
-> ▶ **Video 3/9** bắt đầu ở note này (note 5/11) · [↑ Video 2](#node-8uvuv10) · [Video 4 ↓](#node-dqy3yyv) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 3/9** bắt đầu ở note này (note 5/12) · [↑ Video 2](#node-8uvuv10) · [Video 4 ↓](#node-dqy3yyv) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/rc4ircpqqxk.png" width="80%"></kbd></p>
 
@@ -1015,15 +1027,16 @@
 > **💡 Deeper notes**
 > - Khác với bài toán regression cần tham số độ chính xác của nhiễu (noise precision beta), trong bài toán classification chuẩn này ta giả định nhãn là hoàn toàn chính xác (không có label noise), do đó không xuất hiện tham số scale/precision tương tự.
 
-**🔗 See also:** [4.3.2 Logistic Regression](./432_logistic_regression.md#node-oyj7m7j)
+**🔗 See also:** [Logistic regression — definition and motivation](./432_logistic_regression.md#node-oyj7m7j)
 
 <br>
 
 <a id="node-dqy3yyv"></a>
 
-###### Multiple Binary Classification Error
+###### Binary classification — exercise 5.4: error function with mislabelling probability
+<sub>Phân loại nhị phân — bài tập 5.4: hàm lỗi với xác suất gán nhãn sai</sub>
 
-> ▶ **Video 4/9** bắt đầu ở note này (note 6/11) · [↑ Video 3](#node-esrera4) · [Video 5 ↓](#node-jcm94hf) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 4/9** bắt đầu ở note này (note 6/12) · [↑ Video 3](#node-esrera4) · [Video 5 ↓](#node-jcm94hf) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/tr07boxics.png" width="80%"></kbd></p>
 
@@ -1283,9 +1296,10 @@
 
 <a id="node-jcm94hf"></a>
 
-###### Multiple Binary Classification Error Function
+###### Multiple binary targets — independent Bernoulli outputs and error function
+<sub>Nhiều đích nhị phân — đầu ra Bernoulli độc lập và hàm lỗi</sub>
 
-> ▶ **Video 5/9** bắt đầu ở note này (note 7/11) · [↑ Video 4](#node-dqy3yyv) · [Video 6 ↓](#node-avgsj97) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 5/9** bắt đầu ở note này (note 7/12) · [↑ Video 4](#node-dqy3yyv) · [Video 6 ↓](#node-avgsj97) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/88o35llcx08.png" width="80%"></kbd></p>
 
@@ -1456,9 +1470,10 @@
 
 <a id="node-avgsj97"></a>
 
-###### Feature Sharing in Neural Networks
+###### Multiple binary targets — derivative with respect to output unit activations
+<sub>Nhiều đích nhị phân — đạo hàm theo kích hoạt của đơn vị đầu ra</sub>
 
-> ▶ **Video 6–7/9** bắt đầu ở note này (note 8/11) · [↑ Video 5](#node-jcm94hf) · [Video 8 ↓](#node-m0zazid) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 6–7/9** bắt đầu ở note này (note 8/12) · [↑ Video 5](#node-jcm94hf) · [Video 8 ↓](#node-m0zazid) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/5ml76eogja8.png" width="80%"></kbd></p>
 
@@ -1579,9 +1594,10 @@
 
 <a id="node-m0zazid"></a>
 
-###### Multiclass Classification Error Function
+###### Multiclass classification — 1-of-K coding and softmax cross-entropy
+<sub>Phân loại đa lớp — mã hóa 1-trong-K và entropy chéo softmax</sub>
 
-> ▶ **Video 8/9** bắt đầu ở note này (note 9/11) · [↑ Video 6](#node-avgsj97) · [Video 9 ↓](#node-5kuxlzr) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 8/9** bắt đầu ở note này (note 9/12) · [↑ Video 6](#node-avgsj97) · [Video 9 ↓](#node-5kuxlzr) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/va7se1wd9c.png" width="80%"></kbd></p>
 
@@ -1775,9 +1791,10 @@
 
 <a id="node-5kuxlzr"></a>
 
-###### Exercise 5.7 Softmax Derivative
+###### Multiclass classification — exercise 5.7: derivative of softmax cross-entropy
+<sub>Phân loại đa lớp — bài tập 5.7: đạo hàm của entropy chéo softmax</sub>
 
-> ▶ **Video 9/9** bắt đầu ở note này (note 10/11) · [↑ Video 8](#node-m0zazid) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 9/9** bắt đầu ở note này (note 10/12) · [↑ Video 8](#node-m0zazid) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/ibpk1xf4de.png" width="80%"></kbd></p>
 
@@ -2087,17 +2104,23 @@
 > **💡 Deeper notes**
 > - Ký hiệu hàm chỉ số $\mathbb{I}_{i=k}$ trong toán học và các sách giáo trình (như Bishop) thường được biểu diễn gọn gàng hơn bằng delta Kronecker $I_{ik}$ (hoặc $\delta_{ik}$).
 
-**🔗 See also:** [Logistic Sigmoid Error Derivative](./57_ex.md#node-p2ztaoo) · [Error Function Derivatives Exercises](./57_ex.md#node-xxadbu9) · [Jacobian Matrix Error Propagation](./534_the_jacobian_matrix.md#node-lf81kas)
+**🔗 See also:** [Exercise 5.3 — derivative with respect to activation](./57_ex.md#node-p2ztaoo) · [Error derivatives — additional exercise problems](./57_ex.md#node-xxadbu9) · [Jacobian matrix — derivation: chain rule w.r.t. network inputs](./534_the_jacobian_matrix.md#node-lf81kas)
 
 <br>
 
 <a id="node-u8iarjb"></a>
 
-###### Output Activation and Error Functions
+###### Canonical link — unified form of error function derivatives
+<sub>Liên kết chính tắc — dạng thống nhất của đạo hàm hàm lỗi</sub>
 
 <p align="center"><kbd><img src="assets/sy7qlwbhqwn.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-iyefmff"></a>
+
+###### Canonical link — summary of output activations and error functions
+<sub>Liên kết chính tắc — tổng kết hàm kích hoạt đầu ra và hàm lỗi</sub>
+
+<br>
 
