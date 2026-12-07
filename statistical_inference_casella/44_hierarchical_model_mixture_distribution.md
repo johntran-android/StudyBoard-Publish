@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**11 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**11 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
@@ -21,7 +21,7 @@
 | 7 | [Hỗn hợp Poisson-Gamma](#node-f2k0dv8) |  |
 | 8 | [Noncentral Chi-squared và mô hình tầng](#node-jaoa4am) |  |
 | 9 | [Mô hình Beta-binomial](#node-5d9xmzc) |  |
-| 10 | [Định lý phương sai toàn phần](#node-ivmktz5) | [▶ Video 1](https://youtu.be/OV40HUr1rCE)<br><sub>Làm sao chứng minh luật Adam EX = EEX\|Y?</sub> |
+| 10 | [Định lý phương sai toàn phần](#node-ivmktz5) | [▶ Video 1](https://youtu.be/OV40HUr1rCE) · [▶ Video 2](https://www.youtube.com/watch?v=3NWxyJ2ZEG8)<br><sub>Làm sao chứng minh luật Adam EX = EEX\|Y? (phần 1)</sub><br><sub>Làm sao chứng minh luật Eve Var(X) = EVar(X\|Y) + Var(EX\|Y)?</sub> |
 | 11 | [Phương sai Binomial Beta](#node-tvfka2r) |  |
 
 ---
@@ -662,7 +662,7 @@
 
 ###### Định lý phương sai toàn phần
 
-> ▶ **Video 1/1** bắt đầu ở note này (note 10/11) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1–2/2** bắt đầu ở note này (note 10/11) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/6dqcu1altv7.png" width="80%"></kbd></p>
 
@@ -721,7 +721,7 @@
 >
 >
 >
-> Dùng Adam's law: EX = E\[E(X|Y)\], hay dùng U, V cho phân biệt: 
+> Dùng Adam's law: EX = E\[E(X|Y)\], hay dùng U, V cho phân biệt:
 >
 >
 >
@@ -741,7 +741,7 @@
 >
 >
 >
-> E{\[X - g(Y)\]\[g(Y) - c\]} = E\[U\] = E\[E\[U|Y\]\] 
+> E{\[X - g(Y)\]\[g(Y) - c\]} = E\[U\] = E\[E\[U|Y\]\]
 >
 >
 >
@@ -749,7 +749,7 @@
 >
 >
 >
-> E\[U|Y\] = E\[(X - g(Y)(g(Y) - c)|Y\] = h(Y)
+> E\[U|Y\] = E\[(X - g(Y))(g(Y) - c)|Y\] = h(Y)
 >
 >
 >
@@ -757,61 +757,7 @@
 >
 >
 >
-> Xét hàm h(t) = E\[(X - g(t)(g(t) - c)|t\] = (g(t) - c) E\[(X - g(t)|t\]
->
->
->
-> h(t) = (g(t) - c) E\[(X - g(t)|t\]
->
->
->
-> h(Y) = (g(Y) - c) E\[(X - g(Y)|Y\]
->
->
->
-> ⇒ E\[(X - g(Y)(g(Y) - c)|Y\] = (g(Y) - c) E\[(X - g(Y)|Y\]
->
->
->
->  E {E\[(X - g(Y)(g(Y) - c)|Y\] } = E\[E\[U|Y\]\] = E{(g(Y) - c) E\[(X - g(Y)|Y\]}
->
->
->
->
->
->
->
-> Xét E\[(X - g(Y)|Y\] = k(Y)
->
->
->
-> xét hàm k(t) = E\[(X - g(t)|t\] = E\[X|t\] - E\[g(t)|t\] = E\[X|t\] - g(t)
->
->
->
-> do đó k(Y) = E\[X|Y\] - g(Y)
->
->
->
-> vậy E\[(X - g(Y)|Y\] = E\[X|Y\] - g(Y) = g(Y) - g(Y) = 0
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
->
-> với h(y) = E\[(X - g(Y)(g(Y) - c)|y\] chỉ là kì vọng của random variable (X - g(Y)(g(Y) - c) với Y=y, khi đó dĩ nhiên g(Y) = g(y), nên nó cũng là E\[(X - g(y)(g(y) - c)|y\], và từ đó g(y) - c chỉ là hằng số (yếu tố ngẫu nhiên chỉ còn đến từ X), theo tính linearity, đưa ra ngoài:
+> với h(y) = E\[(X - g(Y))(g(Y) - c)|y\] chỉ là kì vọng của random variable (X - g(Y)(g(Y) - c) với Y=y, khi đó dĩ nhiên g(Y) = g(y), nên nó cũng là E\[(X - g(y))(g(y) - c)|y\], và từ đó g(y) - c chỉ là hằng số (yếu tố ngẫu nhiên chỉ còn đến từ X), theo tính linearity, đưa ra ngoài:
 >
 >
 >
@@ -823,7 +769,7 @@
 >
 >
 >
-> cũng là E\[(X - g(Y)(g(Y) - c)|Y\] = (E(X|Y) - EX) E\[(X - E(X|Y)|Y\]
+> cũng là E\[(X - g(Y))(g(Y) - c)|Y\] = (E(X|Y) - EX) E\[(X - E(X|Y)|Y\]
 >
 >
 >
@@ -835,7 +781,7 @@
 >
 >
 >
-> k(y) = E\[(X - g(Y))|y\], mà cái này với Y = y thì g(Y) = g(y), nên cũng = E\[(X - g(y))|y\], theo tính tuyến tính của kì vọng, trở thành: E\[X|y\] - g(y). 
+> k(y) = E\[(X - g(Y))|y\], mà cái này với Y = y thì g(Y) = g(y), nên cũng = E\[(X - g(y))|y\], theo tính tuyến tính của kì vọng, trở thành: E\[X|y\] - g(y).
 >
 >
 >
@@ -883,6 +829,10 @@
 >
 >
 >
+> Var(X|Y) = E\[(X - E(X|Y))²|Y\]
+>
+>
+>
 >
 >
 > Vậy E\[(X - E(X|Y))²\] = E{E\[(X - E(X|Y))²|Y\]} = **E\[Var(X|Y)\]**
@@ -893,7 +843,7 @@
 >
 >
 >
-> Hoặc Var(X) = E\[X - EX\]² sang Var(X|Y) = E\[(X - E\[X|Y\])²|Y\]
+> Hoặc Var(X) = E(\[X - EX\]²) sang Var(X|Y) = E\[(X - E\[X|Y\])²|Y\]
 >
 >
 >
@@ -901,11 +851,25 @@
 >
 >
 >
-> Xét term thứ hai: E(E(X|Y) - EX)²
+> Xét term thứ hai: E(E(X|Y) - EX)² = E(g(Y) - EX)²
 >
 >
 >
-> Như đã nói nhiều lần E(X|Y) là một random variable, thì mean của nó là gì, là E\[E(X|Y)\] mà theo Adam's Law chính là EX: 
+> E\[g(Y)\] = E\[E(X|Y)\] = EX
+>
+>
+>
+> E\[(g(Y) - mean của g(Y)\]²
+>
+>
+>
+> = Var\[g(Y)\] = Var\[E(X|Y)\]
+>
+>
+>
+>
+>
+> Như đã nói nhiều lần E(X|Y) là một random variable, thì mean của nó là gì, là E\[E(X|Y)\] mà theo Adam's Law chính là EX:
 >
 >
 >
@@ -965,7 +929,7 @@
 >
 >
 >
-> g(Y) = ∫x (1/√2π) exp(-(x-Y)²/2)dx = ∫x f(x|y) dx
+> g(Y) = ∫x (1/√2π) exp(-(x-Y)²/2)dx = ∫x f(x|Y) dx
 >
 >
 >
@@ -1011,21 +975,23 @@
 >
 > EX = E\[E(X|Y)\]
 
-📹 [Xem video trên YouTube](https://youtu.be/OV40HUr1rCE)
+📹 Video 1: [Làm sao chứng minh luật Adam EX = EEX|Y? (phần 1)](https://youtu.be/OV40HUr1rCE)
+
+📹 Video 2: [Làm sao chứng minh luật Eve Var(X) = EVar(X|Y) + Var(EX|Y)?](https://www.youtube.com/watch?v=3NWxyJ2ZEG8)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
 >
-> Ghi chú rất xuất sắc, hiểu sâu sắc bản chất của định lý kỳ vọng toàn phần (Adam's law) và định lý phương sai toàn phần (Eve's law). Các bước lập luận chi tiết, giải thích rõ ràng vai trò của biến ngẫu nhiên khi điều kiện hóa theo Y.
+> Ghi chú rất xuất sắc, tự diễn giải và chứng minh chi tiết từng bước của Eve's Law lẫn Adam's Law với lập luận toán học rõ ràng và chính xác.
 >
 > **✓ Strengths**
-> - Giải thích rất cặn kẽ và chặt chẽ việc đưa đại lượng E(X|Y) ra ngoài dấu kỳ vọng có điều kiện E[...|Y] bằng cách hình dung qua hàm số g(Y) và hằng số g(y).
-> - Trình bày mạch lạc quá trình khai triển bình phương và chỉ ra rõ ràng vai trò của từng số hạng trong công thức phương sai toàn phần.
-> - Bổ sung phần chứng minh luật Adam (Law of Total Expectation) cho trường hợp biến ngẫu nhiên liên tục bằng tích phân 2 lớp và định lý LOTUS rất rõ ràng.
+> - Diễn giải cực kỳ chi tiết bản chất của biến ngẫu nhiên E(X|Y) = g(Y) và cách lấy kỳ vọng có điều kiện lồng nhau qua hàm h(y), k(y).
+> - Chứng minh số hạng chéo triệt tiêu (bằng 0) rất chặt chẽ thông qua tính chất đưa biến đã biết ra ngoài dấu kỳ vọng có điều kiện.
+> - Chứng minh bổ sung Adam's Law (Law of Total Expectation) bằng tích phân liên tục và định lý Fubini rất chính xác và trực quan.
 >
 > **💡 Deeper notes**
-> - Trong phần chứng minh luật Adam bằng tích phân, việc đổi thứ tự lấy tích phân (Fubini/Tonelli theorem) ngầm đòi hỏi giả định tích phân tuyệt đối hội tụ, tương ứng với điều kiện 'provided that the expectations exist' nêu trong định lý.
-> - Phần ví dụ phân phối chuẩn n(Y, 1) được lồng ghép như một trực giác cụ thể trước khi chuyển sang dạng tổng quát f(x|y), có thể tách riêng thành mục ví dụ minh họa để tránh hiểu nhầm là chứng minh chỉ áp dụng cho phân phối chuẩn.
+> - Định lý đòi hỏi điều kiện kỳ vọng và phương sai tồn tại hữu hạn (cụ thể là E[X²] < ∞) để các phép tách kỳ vọng và đổi thứ tự tích phân (Fubini) luôn hợp lệ.
+> - Ở phần chứng minh Adam's Law, việc đưa ví dụ phân phối chuẩn n(0,1) xen lẫn vào ký hiệu tích phân tổng quát f(x), f(x|y) chỉ đóng vai trò minh họa trực giác, bản chất phép chứng minh của bạn đã là chứng minh tổng quát cho trường hợp liên tục.
 
 **🔗 See also:** [Định lý Rao-Blackwell](./73_methods_of_evaluating_estimators.md#node-aixo4xg) · [Example 10.1.10 Large-sample Mixture Variances](./101_point_estimation.md#node-slkl4m8) · [Delta-Contamination Model](./102_robustness.md#node-bazw9hn)
 
