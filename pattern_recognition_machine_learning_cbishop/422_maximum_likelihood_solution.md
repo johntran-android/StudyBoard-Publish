@@ -3,6 +3,20 @@
 📊 **Progress:** `4` Notes | `6` Screenshots | `4` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**4 note · 4 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [4.2.2 Maximum Likelihood Solution](#node-18gm3s7)
+2. [MLE for Class Mean Vectors](#node-71dks0j) · ▶ [Video 1: MLE for Class Mean Vectors](https://www.youtube.com/watch?v=ZI3dek5QaCc)
+3. [MLE for Shared Covariance Matrix](#node-ruxkjon) · ▶ [Video 2: MLE for Shared Covariance Matrix](https://www.youtube.com/watch?v=STiYw1o_W1E) · ▶ [Video 3: Vì sao ma trận hiệp phương sai chung Σ bằng S?](https://www.youtube.com/watch?v=2Dy41xan6xg)
+4. [Vì sao giáo sư Bishop gọi S1, S2 là covariance matrix](#node-3kjbcbk) · ▶ [Video 4: Vì sao giáo sư Bishop gọi S1, S2 là covariance matrix](https://www.youtube.com/watch?v=E55dfUAdwjE)
+
+---
+
 <a id="node-cw9ndyg"></a>
 
 <br>
@@ -352,6 +366,8 @@
 
 ### MLE for Class Mean Vectors
 
+> ▶ **Video 1/4** bắt đầu ở note này (note 2/4) · [Video 2 ↓](#node-ruxkjon) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/bxo9bog0qb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -588,6 +604,8 @@
 <a id="node-ruxkjon"></a>
 
 #### MLE for Shared Covariance Matrix
+
+> ▶ **Video 2–3/4** bắt đầu ở note này (note 3/4) · [↑ Video 1](#node-71dks0j) · [Video 4 ↓](#node-3kjbcbk) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/x21d80n3v7s.png" width="80%"></kbd></p>
 
@@ -994,6 +1012,8 @@
 <a id="node-3kjbcbk"></a>
 
 ##### Vì sao giáo sư Bishop gọi S1, S2 là covariance matrix
+
+> ▶ **Video 4/4** bắt đầu ở note này (note 4/4) · [↑ Video 2](#node-ruxkjon) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/q7852nkba3.png" width="80%"></kbd></p>
 
