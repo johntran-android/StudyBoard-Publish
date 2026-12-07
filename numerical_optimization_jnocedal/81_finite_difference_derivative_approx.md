@@ -3,6 +3,38 @@
 📊 **Progress:** `20` Notes | `29` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**20 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Tính đạo hàm hàm phức tạp](#node-ijrj2ea) |
+| 2 | [Finite Differencing](#node-x3a9e8d) |
+| 3 | [Đạo hàm: Phương pháp và ứng dụng](#node-xatz9si) |
+| 4 | [Xấp xỉ đạo hàm vi phân hữu hạn](#node-24m1sl0) |
+| 5 | [Xấp xỉ Gradient](#node-a19cmwl) |
+| 6 | [Chứng minh sai phân tiến](#node-ufte9ep) |
+| 7 | [Lỗi làm tròn máy tính](#node-xfsgagf) |
+| 8 | [Ước lượng sai số đạo hàm](#node-phg1xjy) |
+| 9 | [Tối ưu sai số đạo hàm](#node-vkn2nl4) |
+| 10 | [Sai phân trung tâm](#node-9dxfe49) |
+| 11 | [Sai số đạo hàm Central Difference](#node-1pkg9ki) |
+| 12 | [Xấp xỉ Jacobian thưa](#node-0hk8mak) |
+| 13 | [Sai số Taylor Jacobian](#node-viyg7u2) |
+| 14 | [Xấp xỉ tích Jacobian-vector](#node-uv0qt75) |
+| 15 | [Tính Jacobian thưa hiệu quả](#node-hownvpu) |
+| 16 | [Tô màu đồ thị Jacobian](#node-kh08ww8) |
+| 17 | [Xấp xỉ Hessian](#node-f5vk967) |
+| 18 | [Công thức xấp xỉ Hessian-vector](#node-tnspmvs) |
+| 19 | [Xấp xỉ Hessian giá trị hàm](#node-v2rge35) |
+| 20 | [Xấp xỉ Hessian thưa](#node-h162y4s) |
+
+---
+
 <a id="node-f4shfy5"></a>
 
 <br>
