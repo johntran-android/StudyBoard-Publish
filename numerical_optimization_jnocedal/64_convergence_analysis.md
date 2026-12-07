@@ -3,6 +3,23 @@
 📊 **Progress:** `5` Notes | `6` Screenshots | `2` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**5 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [6.4 Convergence Analysis](#node-r7rljvg) |
+| 2 | [Giả định Hội tụ Toàn cục BFGS](#node-b16qi3b) |
+| 3 | [Công cụ hội tụ Quasi-Newton](#node-tyeym11) |
+| 4 | [Tính trace cập nhật BFGS](#node-gt8mtjy) |
+| 5 | [Lý thuyết hội tụ thuật toán](#node-e4msnnl) |
+
+---
+
 <a id="node-haesk0l"></a>
 
 <br>
