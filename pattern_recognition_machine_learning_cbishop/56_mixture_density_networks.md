@@ -8,15 +8,17 @@
 
 ### 🗺️ Bản đồ mục này
 
-**7 note · 4 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**7 note · 4 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [Section 5.6 Mixture Density Networks](#node-tcyi0xm) · ▶ [Video 1: Mixture Density Network](https://www.youtube.com/watch?v=aq29nFWtdRM)
-2. [Multimodality Toy Problem Setup](#node-10j4wrm)
-3. [Mixture Density Networks](#node-nyelv0g)
-4. [Mixture Model Parameter Functions](#node-pcjdr1s)
-5. [Mixture Density Network Error Function](#node-zbmbv9s) · ▶ [Video 2: Làm sao tính đạo hàm hàm lỗi trong MDN? (part 1)](https://www.youtube.com/watch?v=XF-PenyJ0TA)
-6. [Figure 5.21 Mixture Density Network](#node-v8o17zn) · ▶ [Video 3: How Do MDN Mixing Coefficients and Means Fit Multimodal Data?](https://www.youtube.com/watch?v=r-wInH289Eg)
-7. [Mixture Density Network Conditional Mean](#node-rxlmtq8) · ▶ [Video 4: Làm sao tính phương sai có điều kiện s²(x) trong MDN?](https://www.youtube.com/watch?v=kpRtOrq1TBo)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Section 5.6 Mixture Density Networks](#node-tcyi0xm) | [▶ Video 1](https://www.youtube.com/watch?v=aq29nFWtdRM)<br><sub>Mixture Density Network</sub> |
+| 2 | [Multimodality Toy Problem Setup](#node-10j4wrm) |  |
+| 3 | [Mixture Density Networks](#node-nyelv0g) |  |
+| 4 | [Mixture Model Parameter Functions](#node-pcjdr1s) |  |
+| 5 | [Mixture Density Network Error Function](#node-zbmbv9s) | [▶ Video 2](https://www.youtube.com/watch?v=XF-PenyJ0TA)<br><sub>Làm sao tính đạo hàm hàm lỗi trong MDN? (part 1)</sub> |
+| 6 | [Figure 5.21 Mixture Density Network](#node-v8o17zn) | [▶ Video 3](https://www.youtube.com/watch?v=r-wInH289Eg)<br><sub>How Do MDN Mixing Coefficients and Means Fit Multimodal Data?</sub> |
+| 7 | [Mixture Density Network Conditional Mean](#node-rxlmtq8) | [▶ Video 4](https://www.youtube.com/watch?v=kpRtOrq1TBo)<br><sub>Làm sao tính phương sai có điều kiện s²(x) trong MDN?</sub> |
 
 ---
 
