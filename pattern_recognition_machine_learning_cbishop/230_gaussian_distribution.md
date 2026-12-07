@@ -3,6 +3,32 @@
 📊 **Progress:** `16` Notes | `27` Screenshots | `15` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**16 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Phân phối Gaussian](#node-arii2cl)
+2. [Định lý giới hạn trung tâm](#node-cp5ac1u)
+3. [Dạng hình học phân phối Gaussian](#node-ee1i4nk)
+4. [Tính đối xứng của ma trận Σ](#node-ubkik90)
+5. [Phân rã Eigen hiệp phương sai](#node-ulmctg7)
+6. [Chuyển tọa độ eigenvector](#node-c9cpfzj)
+7. [Đường đồng mức Gaussian](#node-ucnx12w)
+8. [Eigenvalues Ma trận Hiệp phương sai](#node-1mvawof)
+9. [Ma trận Jacobian Gaussian](#node-1j3i0ue)
+10. [Biến đổi Gaussian độc lập](#node-1vavixz)
+11. [Chứng minh Mean Gaussian](#node-tx5105q)
+12. [Kì vọng XXᵀ Gaussian](#node-b5enpfj)
+13. [EXXᵀ Phân tích Eigen](#node-4n8u0a8)
+14. [Ma trận hiệp phương sai Σ](#node-gig7x9a)
+15. [Ma trận hiệp phương sai Normal](#node-35ylf7v)
+16. [Phân phối Gaussian và biến ẩn](#node-56jy7fs)
+
+---
+
 <a id="node-dp9al6u"></a>
 
 <br>
