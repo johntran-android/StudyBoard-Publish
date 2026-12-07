@@ -3,6 +3,22 @@
 📊 **Progress:** `6` Notes | `7` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**6 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Xử lý Bayesian đầy đủ](#node-ti0uy3l)
+2. [Phân phối dự đoán Bayes](#node-xay851g)
+3. [Phân phối hậu nghiệm Normal](#node-6vqfvyl)
+4. [Đạo hàm phân phối dự đoán Bayesian](#node-ug53f6v)
+5. [Thành phần phương sai dự đoán](#node-ejt1ih6)
+6. [Phân phối dự đoán](#node-enjiwzp)
+
+---
+
 <a id="node-w90ruv4"></a>
 
 <br>
