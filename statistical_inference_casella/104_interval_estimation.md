@@ -3,6 +3,33 @@
 📊 **Progress:** `15` Notes | `23` Screenshots | `14` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**15 note · 4 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [10.4 Interval Estimation](#node-nojdikt) |  |
+| 2 | [Approximate Maximum Likelihood Intervals](#node-tsuffya) | [▶ Video 1](https://www.youtube.com/watch?v=beyWo5KCi6c) |
+| 3 | [Approximate Confidence Interval](#node-wgk17b3) |  |
+| 4 | [Example 10.4.1 Odds Ratio CI](#node-0r0xeb1) |  |
+| 5 | [Score Statistic Confidence Intervals](#node-k8b5j5h) |  |
+| 6 | [Asymptotic Optimality of Confidence Intervals](#node-ggsgt5l) |  |
+| 7 | [Example 10.4.2 Binomial Score Interval](#node-xi6jvh6) | [▶ Video 2](https://www.youtube.com/watch?v=t5L8jQeG_nU) |
+| 8 | [Inverting the Score Statistic](#node-9xoyatw) | [▶ Video 3](https://www.youtube.com/watch?v=UO_2KJVR6fY) |
+| 9 | [Likelihood Ratio Confidence Interval](#node-025zirs) |  |
+| 10 | [Khoảng tin cậy mẫu lớn](#node-9u86a8k) |  |
+| 11 | [Example 10.4.4 Approximate Interval](#node-jyt3fl4) |  |
+| 12 | [Slutsky's Theorem and Confidence Intervals](#node-ou7niep) |  |
+| 13 | [Example 10.4.5 Approximate Poisson Interval](#node-entp6bp) | [▶ Video 4](https://www.youtube.com/watch?v=qi2c2LvaefU) |
+| 14 | [Khoảng Score nhị thức](#node-67eu3ou) |  |
+| 15 | [Comparison of Binomial Intervals](#node-kjfkeh5) |  |
+
+---
+
 <a id="node-wt27aoy"></a>
 
 <br>
@@ -50,6 +77,8 @@
 <a id="node-tsuffya"></a>
 
 ### Approximate Maximum Likelihood Intervals
+
+> ▶ **Video 1/4** bắt đầu ở note này (note 2/15) · [Video 2 ↓](#node-xi6jvh6) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/7p6ylj8nbdj.png" width="80%"></kbd></p>
 
@@ -906,6 +935,8 @@
 
 ###### Example 10.4.2 Binomial Score Interval
 
+> ▶ **Video 2/4** bắt đầu ở note này (note 7/15) · [↑ Video 1](#node-tsuffya) · [Video 3 ↓](#node-9xoyatw) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/nfjlp2uguw8.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -1162,6 +1193,8 @@
 <a id="node-9xoyatw"></a>
 
 ###### Inverting the Score Statistic
+
+> ▶ **Video 3/4** bắt đầu ở note này (note 8/15) · [↑ Video 2](#node-xi6jvh6) · [Video 4 ↓](#node-entp6bp) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/xrnr79zbp8l.png" width="80%"></kbd></p>
 
@@ -1802,6 +1835,8 @@
 <a id="node-entp6bp"></a>
 
 ###### Example 10.4.5 Approximate Poisson Interval
+
+> ▶ **Video 4/4** bắt đầu ở note này (note 13/15) · [↑ Video 3](#node-9xoyatw) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/9su54e6idhf.png" width="80%"></kbd></p>
 
