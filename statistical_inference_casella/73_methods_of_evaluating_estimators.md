@@ -390,7 +390,7 @@
 >
 > VarS² = 2σ⁴/(n-1) chỉ với normal, với distribution khác thì sẽ khác.
 
-**🔗 See also:** [Tính chất trung bình phương sai mẫu](./52_of_random_variables_from_a_random_sample.md#node-411jdqg) · [Example 10.1.22 Parametric Bootstrap](./101_point_estimation.md#node-s9n2ly7) · [Bayesian and Maximum Likelihood Variance *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/353_effective_number_of_parameters.md#node-tdezntx)
+**🔗 See also:** [Tính chất trung bình phương sai mẫu](./52_of_random_variables_from_a_random_sample.md#node-411jdqg) · [Example 10.1.22 Parametric Bootstrap](./101_point_estimation.md#node-s9n2ly7) · [Degrees of freedom — interpretation of N - γ in variance formula *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/353_effective_number_of_parameters.md#node-tdezntx)
 
 <br>
 
