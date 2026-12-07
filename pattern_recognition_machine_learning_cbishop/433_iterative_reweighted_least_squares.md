@@ -8,14 +8,16 @@
 
 ### 🗺️ Bản đồ mục này
 
-**6 note · 7 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**6 note · 7 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [Iterative Reweighted Least Squares](#node-q3zyd3g) · ▶ [Video 1: Iterative Reweighted Least Squares](https://www.youtube.com/watch?v=yOm1k_DQ3K0)
-2. [Newton-Raphson for Linear Regression](#node-m7p2qhb) · ▶ [Video 2: Newton-Raphson for Linear Regression](https://www.youtube.com/watch?v=kI2yukn25aQ) · ▶ [Video 3: Vì sao Newton-Raphson giải Linear Regression chỉ trong đúng 1 bước?](https://www.youtube.com/watch?v=KQozp2d2dy8)
-3. [Hessian for Logistic Regression](#node-7nipjyu) · ▶ [Video 4: Hessian for Logistic Regression](https://www.youtube.com/watch?v=FZ8WIyEcWwk)
-4. [Newton-Raphson for Logistic Regression](#node-4xxpqnw) · ▶ [Video 5: Newton-Raphson for Logistic Regression](https://www.youtube.com/watch?v=OefUwDAl93Q)
-5. [Iterative Reweighted Least Squares](#node-2ut4slh) · ▶ [Video 6: Iterative Reweighted Least Squares](https://www.youtube.com/watch?v=uW9swHIgaPw)
-6. [Iterative Reweighted Least Squares (IRLS)](#node-1255gjk) · ▶ [Video 7: Iterative Reweighted Least Squares (IRLS)](https://www.youtube.com/watch?v=qAxY0gbf8rM)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Iterative Reweighted Least Squares](#node-q3zyd3g) | [▶ Video 1](https://www.youtube.com/watch?v=yOm1k_DQ3K0) |
+| 2 | [Newton-Raphson for Linear Regression](#node-m7p2qhb) | [▶ Video 2](https://www.youtube.com/watch?v=kI2yukn25aQ) · [▶ Video 3](https://www.youtube.com/watch?v=KQozp2d2dy8)<br><sub>Vì sao Newton-Raphson giải Linear Regression chỉ trong đúng 1 bước?</sub> |
+| 3 | [Hessian for Logistic Regression](#node-7nipjyu) | [▶ Video 4](https://www.youtube.com/watch?v=FZ8WIyEcWwk) |
+| 4 | [Newton-Raphson for Logistic Regression](#node-4xxpqnw) | [▶ Video 5](https://www.youtube.com/watch?v=OefUwDAl93Q) |
+| 5 | [Iterative Reweighted Least Squares](#node-2ut4slh) | [▶ Video 6](https://www.youtube.com/watch?v=uW9swHIgaPw) |
+| 6 | [Iterative Reweighted Least Squares (IRLS)](#node-1255gjk) | [▶ Video 7](https://www.youtube.com/watch?v=qAxY0gbf8rM) |
 
 ---
 
