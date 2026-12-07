@@ -3,6 +3,32 @@
 📊 **Progress:** `13` Notes | `20` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**16 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Hồi quy đường cong đa thức](#node-fa2patq)
+2. [Xác suất và quyết định học máy](#node-0ji8r20)
+3. [Khớp đường cong hàm đa thức](#node-79h9mtc)
+4. [Giải pháp bình phương tối thiểu](#node-7gck8b3)
+5. [Tối ưu hóa và lựa chọn mô hình](#node-6d73heg)
+6. [Khớp đa thức các bậc](#node-wd4j4t4)
+7. [Lỗi mô hình và độ phức tạp](#node-cubopx0)
+8. [Sai số và Overfitting](#node-gosr077)
+9. [Nghịch lý bậc đa thức](#node-lp33fl9)
+10. [M và Độ lớn Hệ số](#node-xu6fhy7)
+11. [Overfitting và Phương pháp Bayesian](#node-dsmf55e)
+12. [Kỹ thuật Regularization và Shrinkage](#node-bwb4qwy)
+13. [Ảnh hưởng của λ](#node-52s00hc)
+14. [Khớp đa thức chính quy hóa](#node-eby1ek9)
+15. [Tác động của λ](#node-a0ug1y4)
+16. [Tối ưu độ phức tạp mô hình](#node-4siqx81)
+
+---
+
 <a id="node-3eb9aq4"></a>
 
 <br>
