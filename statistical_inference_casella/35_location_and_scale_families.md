@@ -12,18 +12,26 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Xây dựng Family Phân phối Location/Scale](#node-1pgjrf5) |
-| 2 | [Biến đổi hàm mật độ](#node-6l6anqi) |
-| 3 | [Định nghĩa Gia đình Location](#node-xnzmjhc) |
-| 4 | [Tạo Location Family từ PDF](#node-qsbwe2h) |
-| 5 | [Location Family và Sai số đo](#node-pusr70d) |
-| 6 | [Họ phân phối vị trí mũ](#node-mrz72cz) |
-| 7 | [Họ phân phối Scale](#node-5y6bm6a) |
-| 8 | [Họ phân phối Location-Scale](#node-zmiosz0) |
-| 9 | [Biến đổi PDF Location-Scale](#node-cs2rm3i) |
-| 10 | [Phân phối chuẩn hóa Z](#node-1oibkxl) |
-| 11 | [Kỳ vọng, phương sai biến đổi tuyến tính](#node-9cmwr9d) |
-| 12 | [Ý nghĩa tham số Location-Scale](#node-t86ulc6) |
+| | **Introduction to location and scale families** · Mở đầu về họ vị trí và tỉ lệ |
+| 1 | [Introduction — motivation and construction of families](#node-1pgjrf5)<br><sub>Mở đầu — động lực và cách xây dựng các họ phân phối</sub> |
+| | **Theorem 3.5.1 — validity of location-scale transformation** · Định lý 3.5.1 — tính hợp lệ của biến đổi vị trí - tỉ lệ |
+| 2 | [Theorem 3.5.1 — statement and proof that g(x\|μ, σ) is a pdf](#node-6l6anqi)<br><sub>Định lý 3.5.1 — phát biểu và chứng minh g(x\|μ, σ) là một pdf</sub> |
+| | **Definition 3.5.2 — location family** · Định nghĩa 3.5.2 — họ vị trí |
+| 3 | [Definition 3.5.2 — definition and geometric interpretation](#node-xnzmjhc)<br><sub>Định nghĩa 3.5.2 — định nghĩa và ý nghĩa hình học</sub> |
+| 4 | [Definition 3.5.2 — example: normal distribution as a location family](#node-qsbwe2h)<br><sub>Định nghĩa 3.5.2 — ví dụ: phân phối chuẩn là một họ vị trí</sub> |
+| 5 | [Definition 3.5.2 — interpretation: measurement error model](#node-pusr70d)<br><sub>Định nghĩa 3.5.2 — ý nghĩa: mô hình sai số đo lường</sub> |
+| | **Example 3.5.3 — exponential location family** · Ví dụ 3.5.3 — họ vị trí mũ |
+| 6 | [Example 3.5.3 — location family of the exponential distribution](#node-mrz72cz)<br><sub>Ví dụ 3.5.3 — họ vị trí của phân phối mũ</sub> |
+| | **Definition 3.5.4 — scale family** · Định nghĩa 3.5.4 — họ tỉ lệ |
+| 7 | [Definition 3.5.4 — definition and scaling effect](#node-5y6bm6a)<br><sub>Định nghĩa 3.5.4 — định nghĩa và hiệu ứng tỉ lệ</sub> |
+| | **Definition 3.5.5 — location-scale family** · Định nghĩa 3.5.5 — họ vị trí - tỉ lệ |
+| 8 | [Definition 3.5.5 — definition and combined geometric effect](#node-zmiosz0)<br><sub>Định nghĩa 3.5.5 — định nghĩa và hiệu ứng hình học kết hợp</sub> |
+| | **Theorem 3.5.6 — random variable transformation** · Định lý 3.5.6 — biến đổi biến ngẫu nhiên |
+| 9 | [Theorem 3.5.6 — statement and proof via variable transformation](#node-cs2rm3i)<br><sub>Định lý 3.5.6 — phát biểu và chứng minh qua phép đổi biến</sub> |
+| 10 | [Theorem 3.5.6 — corollary: standardizing a random variable](#node-1oibkxl)<br><sub>Định lý 3.5.6 — hệ quả: chuẩn hóa một biến ngẫu nhiên</sub> |
+| | **Theorem 3.5.7 — moments of location-scale families** · Định lý 3.5.7 — mômen của họ vị trí - tỉ lệ |
+| 11 | [Theorem 3.5.7 — statement and proof for mean and variance](#node-9cmwr9d)<br><sub>Định lý 3.5.7 — phát biểu và chứng minh cho kỳ vọng và phương sai</sub> |
+| 12 | [Theorem 3.5.7 — meaning when standard pdf has EZ = 0, Var Z = 1](#node-t86ulc6)<br><sub>Định lý 3.5.7 — ý nghĩa khi pdf chuẩn có EZ = 0, Var Z = 1</sub> |
 
 ---
 
@@ -33,7 +41,8 @@
 
 <a id="node-1pgjrf5"></a>
 
-## Xây dựng Family Phân phối Location/Scale
+## Introduction — motivation and construction of families
+<sub>Mở đầu — động lực và cách xây dựng các họ phân phối</sub>
 
 <p align="center"><kbd><img src="assets/jkounlpp3pl.png" width="80%"></kbd></p>
 
@@ -62,7 +71,8 @@
 
 <a id="node-6l6anqi"></a>
 
-### Biến đổi hàm mật độ
+### Theorem 3.5.1 — statement and proof that g(x|μ, σ) is a pdf
+<sub>Định lý 3.5.1 — phát biểu và chứng minh g(x|μ, σ) là một pdf</sub>
 
 <p align="center"><kbd><img src="assets/gcihtq5rx16.png" width="80%"></kbd></p>
 
@@ -137,7 +147,8 @@
 
 <a id="node-xnzmjhc"></a>
 
-#### Định nghĩa Gia đình Location
+#### Definition 3.5.2 — definition and geometric interpretation
+<sub>Định nghĩa 3.5.2 — định nghĩa và ý nghĩa hình học</sub>
 
 <p align="center"><kbd><img src="assets/j98jah6lkw.png" width="80%"></kbd></p>
 
@@ -207,7 +218,8 @@
 
 <a id="node-qsbwe2h"></a>
 
-##### Tạo Location Family từ PDF
+##### Definition 3.5.2 — example: normal distribution as a location family
+<sub>Định nghĩa 3.5.2 — ví dụ: phân phối chuẩn là một họ vị trí</sub>
 
 <p align="center"><kbd><img src="assets/t02vrdzy84.png" width="80%"></kbd></p>
 
@@ -265,7 +277,8 @@
 
 <a id="node-pusr70d"></a>
 
-###### Location Family và Sai số đo
+###### Definition 3.5.2 — interpretation: measurement error model
+<sub>Định nghĩa 3.5.2 — ý nghĩa: mô hình sai số đo lường</sub>
 
 <p align="center"><kbd><img src="assets/3nkhn53o3v.png" width="80%"></kbd></p>
 
@@ -314,7 +327,8 @@
 
 <a id="node-mrz72cz"></a>
 
-###### Họ phân phối vị trí mũ
+###### Example 3.5.3 — location family of the exponential distribution
+<sub>Ví dụ 3.5.3 — họ vị trí của phân phối mũ</sub>
 
 <p align="center"><kbd><img src="assets/ctzqvtk6fzv.png" width="80%"></kbd></p>
 
@@ -351,7 +365,8 @@
 
 <a id="node-5y6bm6a"></a>
 
-###### Họ phân phối Scale
+###### Definition 3.5.4 — definition and scaling effect
+<sub>Định nghĩa 3.5.4 — định nghĩa và hiệu ứng tỉ lệ</sub>
 
 <p align="center"><kbd><img src="assets/cuakerqscfs.png" width="80%"></kbd></p>
 
@@ -380,7 +395,8 @@
 
 <a id="node-zmiosz0"></a>
 
-###### Họ phân phối Location-Scale
+###### Definition 3.5.5 — definition and combined geometric effect
+<sub>Định nghĩa 3.5.5 — định nghĩa và hiệu ứng hình học kết hợp</sub>
 
 <p align="center"><kbd><img src="assets/rs4sekizglt.png" width="80%"></kbd></p>
 
@@ -421,13 +437,14 @@
 > **💡 Deeper notes**
 > - Nên ghi rõ điều kiện tham số: σ > 0 và -∞ < μ < ∞ để đảm bảo tính hợp lệ của hàm mật độ xác suất (pdf).
 
-**🔗 See also:** [Hàm lực β(θ) phân phối chuẩn](./83_methods_of_evaluating_test.md#node-55xkcix)
+**🔗 See also:** [Example 8.3.3 — deriving the power function using standard normal](./83_methods_of_evaluating_test.md#node-55xkcix)
 
 <br>
 
 <a id="node-cs2rm3i"></a>
 
-###### Biến đổi PDF Location-Scale
+###### Theorem 3.5.6 — statement and proof via variable transformation
+<sub>Định lý 3.5.6 — phát biểu và chứng minh qua phép đổi biến</sub>
 
 <p align="center"><kbd><img src="assets/lgadd81lqho.png" width="80%"></kbd></p>
 
@@ -545,13 +562,14 @@
 >
 > = f(z). Chứng minh xong
 
-**🔗 See also:** [Trung bình mẫu Cauchy](./52_of_random_variables_from_a_random_sample.md#node-29xhnzg) · [Proof of Theorem 5.5.14](./55_convergence_concepts.md#node-yzn3dv1) · [Thống kê phụ trợ Range](./62_the_sufficient_principle.md#node-x76aniu) · [Hàm lực β(θ) phân phối chuẩn](./83_methods_of_evaluating_test.md#node-55xkcix) · [Kiểm định UMP tham số trung bình](./83_methods_of_evaluating_test.md#node-kd3nfb2) · [Tối ưu hóa kỳ vọng độ dài](./93_methods_of_evaluating_interval_estimators.md#node-cu30bvl)
+**🔗 See also:** [Example 5.2.10 — sampling distribution of Cauchy sample mean](./52_of_random_variables_from_a_random_sample.md#node-29xhnzg) · [Theorem 5.5.14 — proof (1/3): standardization setup](./55_convergence_concepts.md#node-yzn3dv1) · [Example 6.2.18 — cdf proof for location families](./62_the_sufficient_principle.md#node-x76aniu) · [Example 8.3.3 — deriving the power function using standard normal](./83_methods_of_evaluating_test.md#node-55xkcix) · [Example 8.3.15 — finding the UMP test for normal means](./83_methods_of_evaluating_test.md#node-kd3nfb2) · [Pivotal intervals — minimizing expected length with t pivot](./93_methods_of_evaluating_interval_estimators.md#node-cu30bvl)
 
 <br>
 
 <a id="node-1oibkxl"></a>
 
-###### Phân phối chuẩn hóa Z
+###### Theorem 3.5.6 — corollary: standardizing a random variable
+<sub>Định lý 3.5.6 — hệ quả: chuẩn hóa một biến ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/muc9krfpw9.png" width="80%"></kbd></p>
 
@@ -577,7 +595,8 @@
 
 <a id="node-9cmwr9d"></a>
 
-###### Kỳ vọng, phương sai biến đổi tuyến tính
+###### Theorem 3.5.7 — statement and proof for mean and variance
+<sub>Định lý 3.5.7 — phát biểu và chứng minh cho kỳ vọng và phương sai</sub>
 
 <p align="center"><kbd><img src="assets/loiuov1xs2b.png" width="80%"></kbd></p>
 
@@ -608,7 +627,8 @@
 
 <a id="node-t86ulc6"></a>
 
-###### Ý nghĩa tham số Location-Scale
+###### Theorem 3.5.7 — meaning when standard pdf has EZ = 0, Var Z = 1
+<sub>Định lý 3.5.7 — ý nghĩa khi pdf chuẩn có EZ = 0, Var Z = 1</sub>
 
 <p align="center"><kbd><img src="assets/esbzkdzsz2j.png" width="80%"></kbd></p>
 
