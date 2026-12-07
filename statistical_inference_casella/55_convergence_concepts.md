@@ -14,48 +14,71 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Khái niệm hội tụ](#node-0pl1tf2) |
-| 2 | [Hội tụ xác suất](#node-ybskg1i) |
-| 3 | [Luật số lớn yếu WLLN](#node-j5m3pa1) |
-| 4 | [WLLN và nhất quán](#node-fvhedp5) |
-| 5 | [Tính nhất quán của phương sai mẫu](#node-0qd6k83) |
-| 6 | [Định lý ánh xạ liên tục](#node-4nopzwp) |
-| 7 | [Tính nhất quán và chệch S](#node-5z4hn2f) |
-| 8 | [Hội tụ hầu chắc](#node-jayixv4) |
-| 9 | [Hội tụ hầu chắc](#node-1z9xvgn) |
-| 10 | [Hội tụ xác suất không hầu chắc](#node-58ihfld) |
-| 11 | [Hội tụ hầu chắc chắn](#node-mmaekd6) |
-| 12 | [Định luật số lớn mạnh](#node-vfj18l8) |
-| 13 | [Luật số lớn mạnh](#node-0yeml4r) |
-| 14 | [Hội tụ theo phân phối](#node-ok89lxf) |
-| 15 | [X(n) hội tụ xác suất](#node-4c1bzlu) |
-| 16 | [Hội tụ xác suất và phân phối](#node-dhadrsn) |
-| 17 | [Hội tụ xác suất sang phân phối](#node-f944h0i) |
-| 18 | [Hội tụ xác suất và phân phối](#node-wqcasc6) |
-| 19 | [CLT - Định lý giới hạn trung tâm](#node-32vkewg) |
-| 20 | [Định lý Giới hạn Trung tâm](#node-efueime) |
-| 21 | [Proof of Theorem 5.5.14](#node-yzn3dv1) |
-| 22 | [Khai triển Taylor MGF Moment](#node-o94eaek) |
-| 23 | [Định lý Taylor](#node-pv5v3rp) |
-| 24 | [Stronger Central Limit Theorem](#node-yngnkwh) |
-| 25 | [Xấp xỉ Chuẩn Nhị thức Âm](#node-z9v0fvw) |
-| 26 | [Định lý Slutsky](#node-uwbmbt7) |
-| 27 | [Ước lượng Odds và Delta Method](#node-q6etf0o) |
-| 28 | [Khai triển Taylor](#node-kd4hd37) |
-| 29 | [Xấp xỉ kỳ vọng Taylor](#node-o8nor00) |
-| 30 | [Công thức phương sai hàm](#node-pkuyin2) |
-| 31 | [Phương sai Tỷ lệ Odd](#node-44z7xj9) |
-| 32 | [Xấp xỉ kì vọng phương sai](#node-mpw7a57) |
-| 33 | [Phương pháp Delta](#node-lo99k23) |
-| 34 | [Phương pháp Delta 1/X̄](#node-1zfrnml) |
-| 35 | [Ước lượng Tham số Slutsky](#node-o60d9cf) |
-| 36 | [Chia ước lượng phương sai](#node-01ynaew) |
-| 37 | [Delta method bậc hai](#node-0zbphvb) |
-| 38 | [Mở rộng Delta đa biến](#node-ratw2n8) |
-| 39 | [Đạo hàm riêng tỉ lệ](#node-475o694) |
-| 40 | [Xấp xỉ Mean Variance Tỉ số](#node-oj905vr) |
-| 41 | [CLT ước lượng tỉ số](#node-w9x29p6) |
-| 42 | [Phương pháp Delta Đa biến](#node-7o5yh86) |
+| | **Introduction to convergence concepts** · Giới thiệu về các khái niệm hội tụ |
+| 1 | [Introduction — motivation and overview](#node-0pl1tf2)<br><sub>Mở đầu — động lực và tổng quan</sub> |
+| | **Definition 5.5.1 — Convergence in probability** · Định nghĩa 5.5.1 — Hội tụ theo xác suất |
+| 2 | [Definition 5.5.1 — definition](#node-ybskg1i)<br><sub>Định nghĩa 5.5.1 — định nghĩa</sub> |
+| | **Theorem 5.5.2 — Weak Law of Large Numbers** · Định lý 5.5.2 — Luật số lớn yếu |
+| 3 | [Theorem 5.5.2 — statement and Chebyshev proof](#node-j5m3pa1)<br><sub>Định lý 5.5.2 — phát biểu và chứng minh bằng Chebyshev</sub> |
+| 4 | [Theorem 5.5.2 — meaning and consistency of sample mean](#node-fvhedp5)<br><sub>Định lý 5.5.2 — Ý nghĩa và tính nhất quán của trung bình mẫu</sub> |
+| | **Example 5.5.3 — Consistency of S²** · Ví dụ 5.5.3 — Tính nhất quán của S² |
+| 5 | [Example 5.5.3 — consistency of sample variance](#node-0qd6k83)<br><sub>Ví dụ 5.5.3 — tính nhất quán của phương sai mẫu</sub> |
+| | **Theorem 5.5.4 — Continuous mapping theorem** · Định lý 5.5.4 — Định lý ánh xạ liên tục |
+| 6 | [Theorem 5.5.4 — statement](#node-4nopzwp)<br><sub>Định lý 5.5.4 — phát biểu</sub> |
+| | **Example 5.5.5 — Consistency of S** · Ví dụ 5.5.5 — Tính nhất quán của S |
+| 7 | [Example 5.5.5 — consistency and bias of S](#node-5z4hn2f)<br><sub>Ví dụ 5.5.5 — tính nhất quán và độ chệch của S</sub> |
+| | **Definition 5.5.6 — Almost sure convergence** · Định nghĩa 5.5.6 — Hội tụ hầu chắc chắn |
+| 8 | [Definition 5.5.6 — definition](#node-jayixv4)<br><sub>Định nghĩa 5.5.6 — định nghĩa</sub> |
+| | **Example 5.5.7 — Almost sure convergence** · Ví dụ 5.5.7 — Hội tụ hầu chắc chắn |
+| 9 | [Example 5.5.7 — example of almost sure convergence](#node-1z9xvgn)<br><sub>Ví dụ 5.5.7 — ví dụ về hội tụ hầu chắc chắn</sub> |
+| | **Example 5.5.8 — Convergence in probability without almost sure convergence** · Ví dụ 5.5.8 — Hội tụ theo xác suất nhưng không hầu chắc chắn |
+| 10 | [Example 5.5.8 — convergence in probability (1/2)](#node-58ihfld)<br><sub>Ví dụ 5.5.8 — hội tụ theo xác suất (1/2)</sub> |
+| 11 | [Example 5.5.8 — failure of almost sure convergence (2/2)](#node-mmaekd6)<br><sub>Ví dụ 5.5.8 — không hội tụ hầu chắc chắn (2/2)</sub> |
+| | **Theorem 5.5.9 — Strong Law of Large Numbers** · Định lý 5.5.9 — Luật số lớn mạnh |
+| 12 | [Theorem 5.5.9 — motivation and relation to WLLN](#node-vfj18l8)<br><sub>Định lý 5.5.9 — động lực và liên hệ với WLLN</sub> |
+| 13 | [Theorem 5.5.9 — statement](#node-0yeml4r)<br><sub>Định lý 5.5.9 — phát biểu</sub> |
+| | **Definition 5.5.10 — Convergence in distribution** · Định nghĩa 5.5.10 — Hội tụ theo phân phối |
+| 14 | [Definition 5.5.10 — definition](#node-ok89lxf)<br><sub>Định nghĩa 5.5.10 — định nghĩa</sub> |
+| | **Example 5.5.11 — Asymptotic distribution of maximum** · Ví dụ 5.5.11 — Phân phối tiệm cận của cực đại |
+| 15 | [Example 5.5.11 — convergence in probability of X(n)](#node-4c1bzlu)<br><sub>Ví dụ 5.5.11 — hội tụ theo xác suất của X(n)</sub> |
+| 16 | [Example 5.5.11 — convergence in distribution to Exponential(1)](#node-dhadrsn)<br><sub>Ví dụ 5.5.11 — hội tụ theo phân phối về Exponential(1)</sub> |
+| | **Theorem 5.5.12 — Convergence to a constant** · Định lý 5.5.12 — Hội tụ về hằng số |
+| 17 | [Theorem 5.5.12 — relation between modes of convergence](#node-f944h0i)<br><sub>Định lý 5.5.12 — liên hệ giữa các kiểu hội tụ</sub> |
+| 18 | [Theorem 5.5.12 — equivalence for constant limit](#node-wqcasc6)<br><sub>Định lý 5.5.12 — tương đương khi giới hạn là hằng số</sub> |
+| | **Theorem 5.5.14 — Central Limit Theorem** · Định lý 5.5.14 — Định lý giới hạn trung tâm |
+| 19 | [Theorem 5.5.14 — statement](#node-32vkewg)<br><sub>Định lý 5.5.14 — phát biểu</sub> |
+| 20 | [Theorem 5.5.14 — assumptions and significance](#node-efueime)<br><sub>Định lý 5.5.14 — giả định và ý nghĩa</sub> |
+| 21 | [Theorem 5.5.14 — proof (1/3): standardization setup](#node-yzn3dv1)<br><sub>Định lý 5.5.14 — chứng minh (1/3): thiết lập chuẩn hóa</sub> |
+| 22 | [Theorem 5.5.14 — proof (2/3): taylor expansion of MGF](#node-o94eaek)<br><sub>Định lý 5.5.14 — chứng minh (2/3): khai triển Taylor hàm MGF</sub> |
+| 23 | [Theorem 5.5.14 — proof (3/3): conclusion](#node-pv5v3rp)<br><sub>Định lý 5.5.14 — chứng minh (3/3): hoàn tất chứng minh</sub> |
+| | **Theorem 5.5.15 — Stronger Central Limit Theorem** · Định lý 5.5.15 — Định lý giới hạn trung tâm mạnh hơn |
+| 24 | [Theorem 5.5.15 — statement and comparison](#node-yngnkwh)<br><sub>Định lý 5.5.15 — phát biểu và so sánh</sub> |
+| | **Example 5.5.16 — Normal approximation to negative binomial** · Ví dụ 5.5.16 — Xấp xỉ chuẩn cho phân phối nhị thức âm |
+| 25 | [Example 5.5.16 — normal approximation](#node-z9v0fvw)<br><sub>Ví dụ 5.5.16 — ứng dụng xấp xỉ chuẩn</sub> |
+| | **Theorem 5.5.17 — Slutsky's Theorem** · Định lý 5.5.17 — Định lý Slutsky |
+| 26 | [Theorem 5.5.17 — statement](#node-uwbmbt7)<br><sub>Định lý 5.5.17 — phát biểu</sub> |
+| | **Taylor approximations for mean and variance** · Xấp xỉ Taylor cho kỳ vọng và phương sai |
+| 27 | [Taylor approximations — motivation and the odds ratio](#node-q6etf0o)<br><sub>Xấp xỉ Taylor — động lực và tỷ số odds</sub> |
+| 28 | [Taylor approximations — taylor expansion review](#node-kd4hd37)<br><sub>Xấp xỉ Taylor — ôn tập khai triển Taylor</sub> |
+| 29 | [Taylor approximations — approximating the mean of g(T)](#node-o8nor00)<br><sub>Xấp xỉ Taylor — xấp xỉ kỳ vọng của g(T)</sub> |
+| 30 | [Taylor approximations — approximating the variance of g(T)](#node-pkuyin2)<br><sub>Xấp xỉ Taylor — xấp xỉ phương sai của g(T)</sub> |
+| 31 | [Taylor approximations — variance of the odds estimator](#node-44z7xj9)<br><sub>Xấp xỉ Taylor — phương sai của ước lượng odds</sub> |
+| 32 | [Taylor approximations — univariate mean and variance](#node-mpw7a57)<br><sub>Xấp xỉ Taylor — kỳ vọng và phương sai một biến</sub> |
+| | **Theorem 5.5.24 — The Delta Method** · Định lý 5.5.24 — Phương pháp Delta |
+| 33 | [Theorem 5.5.24 — statement and proof](#node-lo99k23)<br><sub>Định lý 5.5.24 — phát biểu và chứng minh</sub> |
+| | **Example 5.5.25 — Delta method with 1/X̄** · Ví dụ 5.5.25 — Phương pháp Delta với 1/X̄ |
+| 34 | [Example 5.5.25 — asymptotic distribution of 1/X̄](#node-1zfrnml)<br><sub>Ví dụ 5.5.25 — phân phối tiệm cận của 1/X̄</sub> |
+| 35 | [Example 5.5.25 — normalizing with Slutsky's theorem](#node-o60d9cf)<br><sub>Ví dụ 5.5.25 — chuẩn hóa bằng định lý Slutsky</sub> |
+| 36 | [Example 5.5.25 — variance estimation](#node-01ynaew)<br><sub>Ví dụ 5.5.25 — ước lượng phương sai</sub> |
+| | **Theorem 5.5.26 — Second-order Delta Method** · Định lý 5.5.26 — Phương pháp Delta bậc hai |
+| 37 | [Theorem 5.5.26 — derivation and chi-squared limit](#node-0zbphvb)<br><sub>Định lý 5.5.26 — dẫn giải và giới hạn khi-bình phương</sub> |
+| | **Approximate moments of a ratio** · Xấp xỉ mô-men của một tỷ số |
+| 38 | [Moments of a ratio — motivation](#node-ratw2n8)<br><sub>Mô-men của tỷ số — động lực</sub> |
+| 39 | [Moments of a ratio — partial derivatives](#node-475o694)<br><sub>Mô-men của tỷ số — đạo hàm riêng</sub> |
+| 40 | [Moments of a ratio — mean and variance formulas](#node-oj905vr)<br><sub>Mô-men của tỷ số — công thức kỳ vọng và phương sai</sub> |
+| | **Theorem 5.5.28 — Multivariate Delta Method** · Định lý 5.5.28 — Phương pháp Delta đa biến |
+| 41 | [Theorem 5.5.28 — multivariate Taylor expansion setup](#node-w9x29p6)<br><sub>Định lý 5.5.28 — thiết lập khai triển Taylor đa biến</sub> |
+| 42 | [Theorem 5.5.28 — statement](#node-7o5yh86)<br><sub>Định lý 5.5.28 — phát biểu</sub> |
 
 </details>
 
@@ -67,7 +90,8 @@
 
 <a id="node-0pl1tf2"></a>
 
-## Khái niệm hội tụ
+## Introduction — motivation and overview
+<sub>Mở đầu — động lực và tổng quan</sub>
 
 <p align="center"><kbd><img src="assets/xwztqiz0tth.png" width="80%"></kbd></p>
 
@@ -93,7 +117,8 @@
 
 <a id="node-ybskg1i"></a>
 
-### Hội tụ xác suất
+### Definition 5.5.1 — definition
+<sub>Định nghĩa 5.5.1 — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/k0t5nn6dq4r.png" width="80%"></kbd></p>
 
@@ -118,13 +143,14 @@
 > variable hội tụ về một constant, trong đó **cái random variable mà ta quan
 > tâm** là **sample mean**
 
-**🔗 See also:** [Hội tụ hầu chắc](#node-jayixv4) · [Hội tụ xác suất thống kê](./101_point_estimation.md#node-4pzd0to)
+**🔗 See also:** [Definition 5.5.6 — definition](#node-jayixv4) · [Definition 10.1.1 — meaning of convergence in probability across parameters](./101_point_estimation.md#node-4pzd0to)
 
 <br>
 
 <a id="node-j5m3pa1"></a>
 
-#### Luật số lớn yếu WLLN
+#### Theorem 5.5.2 — statement and Chebyshev proof
+<sub>Định lý 5.5.2 — phát biểu và chứng minh bằng Chebyshev</sub>
 
 <p align="center"><kbd><img src="assets/h3ay3ovf49q.png" width="80%"></kbd></p>
 
@@ -265,13 +291,14 @@
 > **💡 Deeper notes**
 > - Định lý trong giáo trình (Casella-Berger) yêu cầu Var(X_i) = σ² < ∞ để chứng minh nhanh gọn bằng Chebyshev. Tuy nhiên, theo Luật số lớn yếu tổng quát hơn (Khinchin's WLLN), định lý vẫn đúng khi chỉ cần E|X_i| < ∞ mà không đòi hỏi phương sai hữu hạn (khi đó phải chứng minh qua hàm đặc trưng - characteristic function).
 
-**🔗 See also:** [Bất đẳng thức Markov và chứng minh](./36_inequalities.md#node-u9zgfoi) · [Tính chất trung bình phương sai mẫu](./52_of_random_variables_from_a_random_sample.md#node-411jdqg) · [Chứng minh Hiệu quả Ước lượng MLE](./101_point_estimation.md#node-ucl78tu) · [Occam factor — marginal likelihood via parameter integration *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/34_bayesian_model_comparison.md#node-dmy6nc7) · [Taylor Expansion for M-Estimators](./102_robustness.md#node-qm1tb5s)
+**🔗 See also:** [Theorem 3.6.1 — statement and proof](./36_inequalities.md#node-u9zgfoi) · [Theorem 5.2.6 — statement: mean and variance of X̄ and S²](./52_of_random_variables_from_a_random_sample.md#node-411jdqg) · [Theorem 10.1.12 — proof via Taylor expansion of score](./101_point_estimation.md#node-ucl78tu) · [Occam factor — marginal likelihood via parameter integration *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/34_bayesian_model_comparison.md#node-dmy6nc7) · [Asymptotics of M-estimators — derivation via Taylor expansion](./102_robustness.md#node-qm1tb5s)
 
 <br>
 
 <a id="node-fvhedp5"></a>
 
-##### WLLN và nhất quán
+##### Theorem 5.5.2 — meaning and consistency of sample mean
+<sub>Định lý 5.5.2 — Ý nghĩa và tính nhất quán của trung bình mẫu</sub>
 
 <p align="center"><kbd><img src="assets/kw218nk7c2.png" width="80%"></kbd></p>
 
@@ -290,7 +317,8 @@
 
 <a id="node-0qd6k83"></a>
 
-###### Tính nhất quán của phương sai mẫu
+###### Example 5.5.3 — consistency of sample variance
+<sub>Ví dụ 5.5.3 — tính nhất quán của phương sai mẫu</sub>
 
 <p align="center"><kbd><img src="assets/ptyobcgfbq.png" width="80%"></kbd></p>
 
@@ -348,13 +376,14 @@
 >
 > và như vậy Var(Sn²) phải → 0
 
-**🔗 See also:** [Tạo biến ngẫu nhiên mũ](./56_generating_random_sample.md#node-bxd38ye)
+**🔗 See also:** [Inverse CDF method — verifying simulated sample using sample moments](./56_generating_random_sample.md#node-bxd38ye)
 
 <br>
 
 <a id="node-4nopzwp"></a>
 
-###### Định lý ánh xạ liên tục
+###### Theorem 5.5.4 — statement
+<sub>Định lý 5.5.4 — phát biểu</sub>
 
 <p align="center"><kbd><img src="assets/byu9xbbz6z4.png" width="80%"></kbd></p>
 
@@ -370,7 +399,8 @@
 
 <a id="node-5z4hn2f"></a>
 
-###### Tính nhất quán và chệch S
+###### Example 5.5.5 — consistency and bias of S
+<sub>Ví dụ 5.5.5 — tính nhất quán và độ chệch của S</sub>
 
 <p align="center"><kbd><img src="assets/3usynydltj6.png" width="80%"></kbd></p>
 
@@ -385,7 +415,8 @@
 
 <a id="node-jayixv4"></a>
 
-###### Hội tụ hầu chắc
+###### Definition 5.5.6 — definition
+<sub>Định nghĩa 5.5.6 — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/yncy5io3qd8.png" width="80%"></kbd></p>
 
@@ -416,13 +447,14 @@
 >
 > lim n → inf Xn(s) = X(s)
 
-**🔗 See also:** [Hội tụ xác suất](#node-ybskg1i)
+**🔗 See also:** [Definition 5.5.1 — definition](#node-ybskg1i)
 
 <br>
 
 <a id="node-1z9xvgn"></a>
 
-###### Hội tụ hầu chắc
+###### Example 5.5.7 — example of almost sure convergence
+<sub>Ví dụ 5.5.7 — ví dụ về hội tụ hầu chắc chắn</sub>
 
 <p align="center"><kbd><img src="assets/ugsc0xjm9y9.png" width="80%"></kbd></p>
 
@@ -469,7 +501,8 @@
 
 <a id="node-58ihfld"></a>
 
-###### Hội tụ xác suất không hầu chắc
+###### Example 5.5.8 — convergence in probability (1/2)
+<sub>Ví dụ 5.5.8 — hội tụ theo xác suất (1/2)</sub>
 
 <p align="center"><kbd><img src="assets/ty7yu7ada2.png" width="80%"></kbd></p>
 
@@ -552,7 +585,8 @@
 
 <a id="node-mmaekd6"></a>
 
-###### Hội tụ hầu chắc chắn
+###### Example 5.5.8 — failure of almost sure convergence (2/2)
+<sub>Ví dụ 5.5.8 — không hội tụ hầu chắc chắn (2/2)</sub>
 
 <p align="center"><kbd><img src="assets/f1gfgapqoye.png" width="80%"></kbd></p>
 
@@ -631,7 +665,8 @@
 
 <a id="node-vfj18l8"></a>
 
-###### Định luật số lớn mạnh
+###### Theorem 5.5.9 — motivation and relation to WLLN
+<sub>Định lý 5.5.9 — động lực và liên hệ với WLLN</sub>
 
 <p align="center"><kbd><img src="assets/osiogtbn65r.png" width="80%"></kbd></p>
 
@@ -659,7 +694,8 @@
 
 <a id="node-0yeml4r"></a>
 
-###### Luật số lớn mạnh
+###### Theorem 5.5.9 — statement
+<sub>Định lý 5.5.9 — phát biểu</sub>
 
 <p align="center"><kbd><img src="assets/eocepafk34.png" width="80%"></kbd></p>
 
@@ -678,13 +714,14 @@
 >
 > tức Xnbar converge almost surely tới μ
 
-**🔗 See also:** [Phương pháp mô phỏng WLLN](./56_generating_random_sample.md#node-jeizj20) · [Occam factor — marginal likelihood via parameter integration *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/34_bayesian_model_comparison.md#node-dmy6nc7)
+**🔗 See also:** [Simulation introduction — WLLN foundation for Monte Carlo estimation](./56_generating_random_sample.md#node-jeizj20) · [Occam factor — marginal likelihood via parameter integration *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/34_bayesian_model_comparison.md#node-dmy6nc7)
 
 <br>
 
 <a id="node-ok89lxf"></a>
 
-###### Hội tụ theo phân phối
+###### Definition 5.5.10 — definition
+<sub>Định nghĩa 5.5.10 — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/fdl1gmr2gvj.png" width="80%"></kbd></p>
 
@@ -701,7 +738,8 @@
 
 <a id="node-4c1bzlu"></a>
 
-###### X(n) hội tụ xác suất
+###### Example 5.5.11 — convergence in probability of X(n)
+<sub>Ví dụ 5.5.11 — hội tụ theo xác suất của X(n)</sub>
 
 <p align="center"><kbd><img src="assets/x4fey7f28o.png" width="80%"></kbd></p>
 
@@ -778,7 +816,8 @@
 
 <a id="node-dhadrsn"></a>
 
-###### Hội tụ xác suất và phân phối
+###### Example 5.5.11 — convergence in distribution to Exponential(1)
+<sub>Ví dụ 5.5.11 — hội tụ theo phân phối về Exponential(1)</sub>
 
 <p align="center"><kbd><img src="assets/gb33aihcii4.png" width="80%"></kbd></p>
 
@@ -841,7 +880,8 @@
 
 <a id="node-f944h0i"></a>
 
-###### Hội tụ xác suất sang phân phối
+###### Theorem 5.5.12 — relation between modes of convergence
+<sub>Định lý 5.5.12 — liên hệ giữa các kiểu hội tụ</sub>
 
 <p align="center"><kbd><img src="assets/gr6p5brqclg.png" width="80%"></kbd></p>
 
@@ -864,7 +904,8 @@
 
 <a id="node-wqcasc6"></a>
 
-###### Hội tụ xác suất và phân phối
+###### Theorem 5.5.12 — equivalence for constant limit
+<sub>Định lý 5.5.12 — tương đương khi giới hạn là hằng số</sub>
 
 <p align="center"><kbd><img src="assets/8o53owg5luu.png" width="80%"></kbd></p>
 
@@ -887,13 +928,14 @@
 >
 > Và theorem này mào đầu cho một thoerem quan trọng bậc nhất trong statistic Central Limit Theorem
 
-**🔗 See also:** [Theorem 10.1.12 (Asymptotic efficiency of MLEs)](./101_point_estimation.md#node-n1mqtrr)
+**🔗 See also:** [Theorem 10.1.12 — statement and asymptotic normality](./101_point_estimation.md#node-n1mqtrr)
 
 <br>
 
 <a id="node-32vkewg"></a>
 
-###### CLT - Định lý giới hạn trung tâm
+###### Theorem 5.5.14 — statement
+<sub>Định lý 5.5.14 — phát biểu</sub>
 
 <p align="center"><kbd><img src="assets/xjdz8ybz0zl.png" width="80%"></kbd></p>
 
@@ -947,13 +989,14 @@
 > **💡 Deeper notes**
 > - Phiên bản CLT trong giáo trình này yêu cầu mgf tồn tại trong lân cận của 0 nhằm phục vụ chứng minh thông qua mgf; trên thực tế, định lý giới hạn trung tâm dạng Lindeberg–Lévy tổng quát chỉ cần điều kiện kỳ vọng và phương sai hữu hạn (0 < σ² < ∞) mà không bắt buộc mgf phải tồn tại.
 
-**🔗 See also:** [Phương pháp Delta 1/X̄](#node-1zfrnml) · [Stronger Central Limit Theorem](#node-yngnkwh) · [Theorem 10.1.12 (Asymptotic efficiency of MLEs)](./101_point_estimation.md#node-n1mqtrr) · [Taylor Expansion for M-Estimators](./102_robustness.md#node-qm1tb5s) · [The Wald Test Statistic](./103_hypothesis_testing.md#node-2zkyopq) · [Large-Sample Binomial Tests](./103_hypothesis_testing.md#node-8xsav7v) · [Kiểm định hai phía](./103_hypothesis_testing.md#node-c96epf4) · [Example 10.4.5 Approximate Poisson Interval](./104_interval_estimation.md#node-entp6bp)
+**🔗 See also:** [Example 5.5.25 — asymptotic distribution of 1/X̄](#node-1zfrnml) · [Theorem 5.5.15 — statement and comparison](#node-yngnkwh) · [Theorem 10.1.12 — statement and asymptotic normality](./101_point_estimation.md#node-n1mqtrr) · [Asymptotics of M-estimators — derivation via Taylor expansion](./102_robustness.md#node-qm1tb5s) · [Wald test — definition of the Wald test statistic](./103_hypothesis_testing.md#node-2zkyopq) · [Binomial tests — one-sided Wald test for proportion](./103_hypothesis_testing.md#node-8xsav7v) · [Binomial tests — two-sided test and standard error choices](./103_hypothesis_testing.md#node-c96epf4) · [Example 10.4.5 — comparing general method with model-specific interval](./104_interval_estimation.md#node-entp6bp)
 
 <br>
 
 <a id="node-efueime"></a>
 
-###### Định lý Giới hạn Trung tâm
+###### Theorem 5.5.14 — assumptions and significance
+<sub>Định lý 5.5.14 — giả định và ý nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/bowsrimnov.png" width="80%"></kbd></p>
 
@@ -972,13 +1015,14 @@
 >
 > Cuối cũng, với **sức mạnh tính toán ngày càng lớn thì tầm quan trọng của theorem này ngày càng ít**
 
-**🔗 See also:** [MGF của aX+b](./23_mgf.md#node-4ypjp34) · [Các định lý độc lập n biến](./46_multi_variate_distribution.md#node-151qbd1)
+**🔗 See also:** [Linear transformation MGF — formula and proof for M_{aX+b}(t)](./23_mgf.md#node-4ypjp34) · [MGFs of sums — expectations of products and MGF of sums](./46_multi_variate_distribution.md#node-151qbd1)
 
 <br>
 
 <a id="node-yzn3dv1"></a>
 
-###### Proof of Theorem 5.5.14
+###### Theorem 5.5.14 — proof (1/3): standardization setup
+<sub>Định lý 5.5.14 — chứng minh (1/3): thiết lập chuẩn hóa</sub>
 
 <p align="center"><kbd><img src="assets/a6mzbf1ze0d.png" width="80%"></kbd></p>
 
@@ -1125,13 +1169,14 @@
 >
 > ... = \[MY(t /√n)\]^n
 
-**🔗 See also:** [Biến đổi PDF Location-Scale](./35_location_and_scale_families.md#node-cs2rm3i) · [MGF của aX+b](./23_mgf.md#node-4ypjp34)
+**🔗 See also:** [Theorem 3.5.6 — statement and proof via variable transformation](./35_location_and_scale_families.md#node-cs2rm3i) · [Linear transformation MGF — formula and proof for M_{aX+b}(t)](./23_mgf.md#node-4ypjp34)
 
 <br>
 
 <a id="node-o94eaek"></a>
 
-###### Khai triển Taylor MGF Moment
+###### Theorem 5.5.14 — proof (2/3): taylor expansion of MGF
+<sub>Định lý 5.5.14 — chứng minh (2/3): khai triển Taylor hàm MGF</sub>
 
 <p align="center"><kbd><img src="assets/ysqpacdl0mk.png" width="80%"></kbd></p>
 
@@ -1168,7 +1213,8 @@
 
 <a id="node-pv5v3rp"></a>
 
-###### Định lý Taylor
+###### Theorem 5.5.14 — proof (3/3): conclusion
+<sub>Định lý 5.5.14 — chứng minh (3/3): hoàn tất chứng minh</sub>
 
 <p align="center"><kbd><img src="assets/mllgwtonmep.png" width="80%"></kbd></p>
 
@@ -1183,7 +1229,8 @@
 
 <a id="node-yngnkwh"></a>
 
-###### Stronger Central Limit Theorem
+###### Theorem 5.5.15 — statement and comparison
+<sub>Định lý 5.5.15 — phát biểu và so sánh</sub>
 
 <p align="center"><kbd><img src="assets/6ss9jv782oi.png" width="80%"></kbd></p>
 
@@ -1204,13 +1251,14 @@
 >
 > Cái CLT này cho ta một công cụ hữu ích, **all-purpose approximation**, nhưng phải lưu ý rằng **chất lượng của approximation này phải xem lại**. Trong thực tế, nó luôn có ích trong việc đưa ra những tính toán sơ bộ đầu tiên
 
-**🔗 See also:** [CLT - Định lý giới hạn trung tâm](#node-32vkewg) · [MLE of e-lambda with Delta Method](./101_point_estimation.md#node-jiyzyog) · [Asymptotic Normality of the Median](./102_robustness.md#node-zvthtrd) · [Chứng minh Hiệu quả Ước lượng MLE](./101_point_estimation.md#node-ucl78tu)
+**🔗 See also:** [Theorem 5.5.14 — statement](#node-32vkewg) · [Example 10.1.17 — MLE of e^(-λ) and Delta method variance](./101_point_estimation.md#node-jiyzyog) · [ARE of median to mean — asymptotic normality of the median](./102_robustness.md#node-zvthtrd) · [Theorem 10.1.12 — proof via Taylor expansion of score](./101_point_estimation.md#node-ucl78tu)
 
 <br>
 
 <a id="node-z9v0fvw"></a>
 
-###### Xấp xỉ Chuẩn Nhị thức Âm
+###### Example 5.5.16 — normal approximation
+<sub>Ví dụ 5.5.16 — ứng dụng xấp xỉ chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/1axhgdorv9c.png" width="80%"></kbd></p>
 
@@ -1317,7 +1365,8 @@
 
 <a id="node-uwbmbt7"></a>
 
-###### Định lý Slutsky
+###### Theorem 5.5.17 — statement
+<sub>Định lý 5.5.17 — phát biểu</sub>
 
 <p align="center"><kbd><img src="assets/vwxxek3j5.png" width="80%"></kbd></p>
 
@@ -1340,13 +1389,14 @@
 >
 > Gs cũng không chứng minh theorem này
 
-**🔗 See also:** [Theorem 10.1.12 (Asymptotic efficiency of MLEs)](./101_point_estimation.md#node-n1mqtrr) · [Taylor Expansion for M-Estimators](./102_robustness.md#node-qm1tb5s) · [Example 10.4.5 Approximate Poisson Interval](./104_interval_estimation.md#node-entp6bp)
+**🔗 See also:** [Theorem 10.1.12 — statement and asymptotic normality](./101_point_estimation.md#node-n1mqtrr) · [Asymptotics of M-estimators — derivation via Taylor expansion](./102_robustness.md#node-qm1tb5s) · [Example 10.4.5 — comparing general method with model-specific interval](./104_interval_estimation.md#node-entp6bp)
 
 <br>
 
 <a id="node-q6etf0o"></a>
 
-###### Ước lượng Odds và Delta Method
+###### Taylor approximations — motivation and the odds ratio
+<sub>Xấp xỉ Taylor — động lực và tỷ số odds</sub>
 
 <p align="center"><kbd><img src="assets/f6l9bp32e3k.png" width="80%"></kbd></p>
 
@@ -1399,7 +1449,8 @@
 
 <a id="node-kd4hd37"></a>
 
-###### Khai triển Taylor
+###### Taylor approximations — taylor expansion review
+<sub>Xấp xỉ Taylor — ôn tập khai triển Taylor</sub>
 
 <p align="center"><kbd><img src="assets/xyrceis8z9.png" width="80%"></kbd></p>
 
@@ -1576,7 +1627,8 @@
 
 <a id="node-o8nor00"></a>
 
-###### Xấp xỉ kỳ vọng Taylor
+###### Taylor approximations — approximating the mean of g(T)
+<sub>Xấp xỉ Taylor — xấp xỉ kỳ vọng của g(T)</sub>
 
 <p align="center"><kbd><img src="assets/3n0807mluum.png" width="80%"></kbd></p>
 
@@ -1695,13 +1747,14 @@
 >
 > Chú ý, vì ta đang dùng xấp xỉ bậc 1 cho g, nên cái ta có chỉ là approximated của E\_**θ** g(**T**).
 
-**🔗 See also:** [Xấp xỉ Mean Variance Tỉ số](#node-oj905vr)
+**🔗 See also:** [Moments of a ratio — mean and variance formulas](#node-oj905vr)
 
 <br>
 
 <a id="node-pkuyin2"></a>
 
-###### Công thức phương sai hàm
+###### Taylor approximations — approximating the variance of g(T)
+<sub>Xấp xỉ Taylor — xấp xỉ phương sai của g(T)</sub>
 
 <p align="center"><kbd><img src="assets/aux4mv76ou6.png" width="80%"></kbd></p>
 
@@ -1793,7 +1846,8 @@
 
 <a id="node-44z7xj9"></a>
 
-###### Phương sai Tỷ lệ Odd
+###### Taylor approximations — variance of the odds estimator
+<sub>Xấp xỉ Taylor — phương sai của ước lượng odds</sub>
 
 <p align="center"><kbd><img src="assets/xlqxdmqg4cc.png" width="80%"></kbd></p>
 
@@ -1917,13 +1971,14 @@
 >
 > Ghi chú của bạn cực kỳ chính xác và có chiều sâu vượt trội so với nội dung hình ảnh, giải thích cặn kẽ từng bước và cơ sở lý thuyết. Để nâng cao hơn nữa, bạn có thể cân nhắc nêu rõ tên "phương pháp Delta" ngay từ đầu.
 
-**🔗 See also:** [Phương sai tiệm cận và giới hạn](./101_point_estimation.md#node-62aug4x)
+**🔗 See also:** [Limiting variance — definition and comparison with variance](./101_point_estimation.md#node-62aug4x)
 
 <br>
 
 <a id="node-mpw7a57"></a>
 
-###### Xấp xỉ kì vọng phương sai
+###### Taylor approximations — univariate mean and variance
+<sub>Xấp xỉ Taylor — kỳ vọng và phương sai một biến</sub>
 
 <p align="center"><kbd><img src="assets/ny47vlh7sx.png" width="80%"></kbd></p>
 
@@ -2114,7 +2169,8 @@
 
 <a id="node-lo99k23"></a>
 
-###### Phương pháp Delta
+###### Theorem 5.5.24 — statement and proof
+<sub>Định lý 5.5.24 — phát biểu và chứng minh</sub>
 
 <p align="center"><kbd><img src="assets/chc7savsk3n.png" width="80%"></kbd></p>
 
@@ -2237,13 +2293,14 @@
 >
 > Từ đó kết luận U \~ n(0, g'(θ)² × σ²)
 
-**🔗 See also:** [10.1.3 Calculations and Comparisons](./101_point_estimation.md#node-iwgmm5t)
+**🔗 See also:** [Variance of MLEs — overview of estimation via Fisher information](./101_point_estimation.md#node-iwgmm5t)
 
 <br>
 
 <a id="node-1zfrnml"></a>
 
-###### Phương pháp Delta 1/X̄
+###### Example 5.5.25 — asymptotic distribution of 1/X̄
+<sub>Ví dụ 5.5.25 — phân phối tiệm cận của 1/X̄</sub>
 
 <p align="center"><kbd><img src="assets/p8rtkb1w0gr.png" width="80%"></kbd></p>
 
@@ -2322,13 +2379,14 @@
 >
 > Vậy ta có **√n(1/X̄ - 1/μ) → n(0, (1/μ⁴) Var X1)** là vậy
 
-**🔗 See also:** [CLT - Định lý giới hạn trung tâm](#node-32vkewg)
+**🔗 See also:** [Theorem 5.5.14 — statement](#node-32vkewg)
 
 <br>
 
 <a id="node-o60d9cf"></a>
 
-###### Ước lượng Tham số Slutsky
+###### Example 5.5.25 — normalizing with Slutsky's theorem
+<sub>Ví dụ 5.5.25 — chuẩn hóa bằng định lý Slutsky</sub>
 
 <p align="center"><kbd><img src="assets/5tusqz5k2u.png" width="80%"></kbd></p>
 
@@ -2489,7 +2547,8 @@
 
 <a id="node-01ynaew"></a>
 
-###### Chia ước lượng phương sai
+###### Example 5.5.25 — variance estimation
+<sub>Ví dụ 5.5.25 — ước lượng phương sai</sub>
 
 <p align="center"><kbd><img src="assets/qcsu3z36u9.png" width="80%"></kbd></p>
 
@@ -2502,7 +2561,8 @@
 
 <a id="node-0zbphvb"></a>
 
-###### Delta method bậc hai
+###### Theorem 5.5.26 — derivation and chi-squared limit
+<sub>Định lý 5.5.26 — dẫn giải và giới hạn khi-bình phương</sub>
 
 <p align="center"><kbd><img src="assets/epysybvkvlb.png" width="80%"></kbd></p>
 
@@ -2664,7 +2724,8 @@
 
 <a id="node-ratw2n8"></a>
 
-###### Mở rộng Delta đa biến
+###### Moments of a ratio — motivation
+<sub>Mô-men của tỷ số — động lực</sub>
 
 <p align="center"><kbd><img src="assets/qxo0oa15jhk.png" width="80%"></kbd></p>
 
@@ -2679,7 +2740,8 @@
 
 <a id="node-475o694"></a>
 
-###### Đạo hàm riêng tỉ lệ
+###### Moments of a ratio — partial derivatives
+<sub>Mô-men của tỷ số — đạo hàm riêng</sub>
 
 <p align="center"><kbd><img src="assets/5bnrrngl5lh.png" width="80%"></kbd></p>
 
@@ -2704,7 +2766,8 @@
 
 <a id="node-oj905vr"></a>
 
-###### Xấp xỉ Mean Variance Tỉ số
+###### Moments of a ratio — mean and variance formulas
+<sub>Mô-men của tỷ số — công thức kỳ vọng và phương sai</sub>
 
 <p align="center"><kbd><img src="assets/3nhmfrwrx83.png" width="80%"></kbd></p>
 
@@ -2757,13 +2820,14 @@
 > của hai normal là một random variable thuộc lại Cauchy. mà ta đã biết nó ko có
 > mean (xem link xanh)
 
-**🔗 See also:** [Xấp xỉ kỳ vọng Taylor](#node-o8nor00) · [Đặc điểm phân phối Cauchy](./22_expected_value.md#node-d6kf31i)
+**🔗 See also:** [Taylor approximations — approximating the mean of g(T)](#node-o8nor00) · [Example 2.2.4 — undefined mean and divergence of E|X|](./22_expected_value.md#node-d6kf31i)
 
 <br>
 
 <a id="node-w9x29p6"></a>
 
-###### CLT ước lượng tỉ số
+###### Theorem 5.5.28 — multivariate Taylor expansion setup
+<sub>Định lý 5.5.28 — thiết lập khai triển Taylor đa biến</sub>
 
 <p align="center"><kbd><img src="assets/kuxpzbl0ew.png" width="80%"></kbd></p>
 
@@ -2812,7 +2876,8 @@
 
 <a id="node-7o5yh86"></a>
 
-###### Phương pháp Delta Đa biến
+###### Theorem 5.5.28 — statement
+<sub>Định lý 5.5.28 — phát biểu</sub>
 
 <p align="center"><kbd><img src="assets/pc9wt9nzdra.png" width="80%"></kbd></p>
 
