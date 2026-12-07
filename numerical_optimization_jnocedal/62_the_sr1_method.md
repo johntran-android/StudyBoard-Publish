@@ -3,6 +3,24 @@
 📊 **Progress:** `6` Notes | `15` Screenshots | `4` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**6 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [6.2 The SR1 Method](#node-i86qemm) |
+| 2 | [Tính xác định dương của SR1](#node-xzbxj9e) |
+| 3 | [Nhược điểm cập nhật SR1](#node-igdze6q) |
+| 4 | [SR1: Bỏ qua cập nhật](#node-xntmpve) |
+| 5 | [Thuật toán SR1 Vùng tin cậy](#node-fsif7wv) |
+| 6 | [Tính chất của SR1 trong việc xấp xỉ Hessian tốt hơn BFGS](#node-bei9w43) |
+
+---
+
 <a id="node-n2rjiqi"></a>
 
 <br>
