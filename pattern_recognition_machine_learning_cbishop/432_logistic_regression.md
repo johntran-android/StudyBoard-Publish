@@ -8,13 +8,15 @@
 
 ### 🗺️ Bản đồ mục này
 
-**5 note · 5 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**5 note · 5 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [4.3.2 Logistic Regression](#node-oyj7m7j) · ▶ [Video 1: 4.3.2 Logistic Regression](https://www.youtube.com/watch?v=YN8gyl1HEAA)
-2. [Derivative of Logistic Sigmoid Function](#node-5dukhnc) · ▶ [Video 2: Derivative of Logistic Sigmoid Function](https://www.youtube.com/watch?v=W4pQ_271eXE)
-3. [Cross-Entropy Error Function Gradient](#node-gvw6cdv) · ▶ [Video 3: Cross-Entropy Error Function Gradient](https://www.youtube.com/watch?v=IJMvYy5NB-k)
-4. [Gradient of Logistic Error Function](#node-to86xxj)
-5. [Maximum Likelihood on Linearly Separable Data](#node-kdbn2hb) · ▶ [Video 4: Maximum Likelihood on Linearly Separable Data](https://www.youtube.com/watch?v=LNW4K9FY_As) · ▶ [Video 5: Tại sao MLE làm norm của W tiến ra vô cực?](https://www.youtube.com/watch?v=XzhGTA5AeNU)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [4.3.2 Logistic Regression](#node-oyj7m7j) | [▶ Video 1](https://www.youtube.com/watch?v=YN8gyl1HEAA) |
+| 2 | [Derivative of Logistic Sigmoid Function](#node-5dukhnc) | [▶ Video 2](https://www.youtube.com/watch?v=W4pQ_271eXE) |
+| 3 | [Cross-Entropy Error Function Gradient](#node-gvw6cdv) | [▶ Video 3](https://www.youtube.com/watch?v=IJMvYy5NB-k) |
+| 4 | [Gradient of Logistic Error Function](#node-to86xxj) |  |
+| 5 | [Maximum Likelihood on Linearly Separable Data](#node-kdbn2hb) | [▶ Video 4](https://www.youtube.com/watch?v=LNW4K9FY_As) · [▶ Video 5](https://www.youtube.com/watch?v=XzhGTA5AeNU)<br><sub>Tại sao MLE làm norm của W tiến ra vô cực?</sub> |
 
 ---
 
