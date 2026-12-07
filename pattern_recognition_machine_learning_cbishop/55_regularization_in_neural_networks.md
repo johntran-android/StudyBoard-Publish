@@ -3,6 +3,18 @@
 📊 **Progress:** `2` Notes | `6` Screenshots | `2` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**2 note · 2 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Regularization in Neural Networks](#node-ernkfj7) · ▶ [Video 1: Vì sao số node ẩn M chưa đủ quyết định test error?](https://youtu.be/vsLY94KCVew)
+2. [Regularization in Neural Networks](#node-isdhxmf) · ▶ [Video 2: Vì sao regularization bậc hai tương đương với tiên nghiệm Gaussian?](https://www.youtube.com/watch?v=cpsMJoxEAms)
+
+---
+
 <a id="node-w8ibfnz"></a>
 
 <br>
@@ -10,6 +22,8 @@
 <a id="node-ernkfj7"></a>
 
 ## Regularization in Neural Networks
+
+> ▶ **Video 1/2** bắt đầu ở note này (note 1/2) · [Video 2 ↓](#node-isdhxmf) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/92r25sepaum.png" width="80%"></kbd></p>
 
@@ -78,6 +92,8 @@
 <a id="node-isdhxmf"></a>
 
 ### Regularization in Neural Networks
+
+> ▶ **Video 2/2** bắt đầu ở note này (note 2/2) · [↑ Video 1](#node-ernkfj7) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/romnz4da9y.png" width="80%"></kbd></p>
 
