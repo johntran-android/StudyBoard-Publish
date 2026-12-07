@@ -12,8 +12,10 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [K-Class Linear Discriminant Functions](#node-yhoheyw) |
-| 2 | [Convexity of Decision Regions](#node-87ovmkb) |
+| | **K-class linear discriminant** · Hàm phân biệt tuyến tính K lớp |
+| 1 | [K-class discriminant — definition and decision boundaries](#node-yhoheyw)<br><sub>Hàm phân biệt K lớp — định nghĩa và ranh giới quyết định</sub> |
+| | **Convexity of decision regions** · Tính lồi của các miền quyết định |
+| 2 | [Convexity of decision regions — proof setup using convex combinations](#node-87ovmkb)<br><sub>Tính lồi của các miền quyết định — thiết lập chứng minh dùng tổ hợp lồi</sub> |
 
 ---
 
@@ -53,7 +55,8 @@
 
 <a id="node-yhoheyw"></a>
 
-## K-Class Linear Discriminant Functions
+## K-class discriminant — definition and decision boundaries
+<sub>Hàm phân biệt K lớp — định nghĩa và ranh giới quyết định</sub>
 
 <p align="center"><kbd><img src="assets/xmfb0xssloj.png" width="80%"></kbd></p>
 
@@ -80,13 +83,14 @@
 >
 > ⇔ (𝐰k - 𝐰j)ᵀ𝐱 + wk0 - wj0 = 0
 
-**🔗 See also:** [Section 4.1 Discriminant Functions](./411_discriminant_functions.md#node-fjps9mx) · [Least Squares for Classification](./413_least_squares_for_classification.md#node-x9x7ogh)
+**🔗 See also:** [Section 4.1 Discriminant Functions](./411_discriminant_functions.md#node-fjps9mx) · [Motivation — analogy with linear regression and decision theory](./413_least_squares_for_classification.md#node-x9x7ogh)
 
 <br>
 
 <a id="node-87ovmkb"></a>
 
-### Convexity of Decision Regions
+### Convexity of decision regions — proof setup using convex combinations
+<sub>Tính lồi của các miền quyết định — thiết lập chứng minh dùng tổ hợp lồi</sub>
 
 <p align="center"><kbd><img src="assets/n7qvq6k9a4.png" width="80%"></kbd></p>
 
