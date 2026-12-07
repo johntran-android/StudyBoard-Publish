@@ -8,13 +8,15 @@
 
 ### 🗺️ Bản đồ mục này
 
-**5 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**5 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Functional và bài toán cực trị](#node-1zqfvss)
-2. [Định lí Taylor và Đạo hàm](#node-r07j2v2)
-3. [Đạo hàm phiếm hàm và điểm dừng](#node-pex6kc1)
-4. [Phương trình Euler-Lagrange](#node-ktj8ugn)
-5. [Euler-Lagrange dạng G(y,x)](#node-of8u2wm)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Functional và bài toán cực trị](#node-1zqfvss) |
+| 2 | [Định lí Taylor và Đạo hàm](#node-r07j2v2) |
+| 3 | [Đạo hàm phiếm hàm và điểm dừng](#node-pex6kc1) |
+| 4 | [Phương trình Euler-Lagrange](#node-ktj8ugn) |
+| 5 | [Euler-Lagrange dạng G(y,x)](#node-of8u2wm) |
 
 ---
 
