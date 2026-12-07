@@ -12,10 +12,12 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Outer Product Approximation](#node-4mv1qsv) | [▶ Video 1](https://www.youtube.com/watch?v=uF2pBk9VPxg)<br><sub>Làm sao tính ma trận Hessian của hàm lỗi E theo W?</sub> |
-| 2 | [Bản chất hàm dự đoán](#node-zkz6gsj) | [▶ Video 2](https://youtu.be/GJojz_jbdoc) · [▶ Video 3](https://www.youtube.com/watch?v=xxcxiTXNEYo)<br><sub>Điểm khác nhau giữa linear regression và neural network regression.</sub><br><sub>Vì sao yn - tn có kỳ vọng bằng 0?</sub> |
-| 3 | [Outer Product Hessian Approximation](#node-zi7e7rf) |  |
-| 4 | [Hessian Approximation for Cross-Entropy](#node-mjkv6do) | [▶ Video 4](https://www.youtube.com/watch?v=1qi4xJ1oBss)<br><sub>Làm sao tính xấp xỉ ma trận Hessian cho hàm cross-entropy?</sub> |
+| | **Section 5.4.2 — Outer product approximation** · Mục 5.4.2 — Xấp xỉ tích ngoài | |
+| 1 | [Section 5.4.2 — derivation of sum-of-squares Hessian](#node-4mv1qsv)<br><sub>Mục 5.4.2 — khai triển ma trận Hessian của sai số bình phương</sub> | [▶ Video 1](https://www.youtube.com/watch?v=uF2pBk9VPxg)<br><sub>Làm sao tính ma trận Hessian của hàm lỗi E theo W?</sub> |
+| 2 | [Section 5.4.2 — probabilistic justification for dropping the residual term](#node-zkz6gsj)<br><sub>Mục 5.4.2 — cơ sở xác suất để bỏ qua số hạng phần dư</sub> | [▶ Video 2](https://youtu.be/GJojz_jbdoc) · [▶ Video 3](https://www.youtube.com/watch?v=xxcxiTXNEYo)<br><sub>Điểm khác nhau giữa linear regression và neural network regression.</sub><br><sub>Vì sao yn - tn có kỳ vọng bằng 0?</sub> |
+| 3 | [Section 5.4.2 — computational complexity of the approximation](#node-zi7e7rf)<br><sub>Mục 5.4.2 — độ phức tạp tính toán của phép xấp xỉ</sub> |  |
+| | **Exercise 5.19 — Hessian for cross-entropy error** · Bài tập 5.19 — Ma trận Hessian cho sai số cross-entropy | |
+| 4 | [Exercise 5.19 — derivation of Hessian matrix](#node-mjkv6do)<br><sub>Bài tập 5.19 — biến đổi đại số tìm ma trận Hessian</sub> | [▶ Video 4](https://www.youtube.com/watch?v=1qi4xJ1oBss)<br><sub>Làm sao tính xấp xỉ ma trận Hessian cho hàm cross-entropy?</sub> |
 
 ---
 
@@ -25,7 +27,8 @@
 
 <a id="node-4mv1qsv"></a>
 
-## Outer Product Approximation
+## Section 5.4.2 — derivation of sum-of-squares Hessian
+<sub>Mục 5.4.2 — khai triển ma trận Hessian của sai số bình phương</sub>
 
 > ▶ **Video 1/4** bắt đầu ở note này (note 1/4) · [Video 2 ↓](#node-zkz6gsj) · [🗺️ Bản đồ](#ban-do)
 
@@ -92,7 +95,8 @@
 
 <a id="node-zkz6gsj"></a>
 
-### Bản chất hàm dự đoán
+### Section 5.4.2 — probabilistic justification for dropping the residual term
+<sub>Mục 5.4.2 — cơ sở xác suất để bỏ qua số hạng phần dư</sub>
 
 > ▶ **Video 2–3/4** bắt đầu ở note này (note 2/4) · [↑ Video 1](#node-4mv1qsv) · [Video 4 ↓](#node-mjkv6do) · [🗺️ Bản đồ](#ban-do)
 
@@ -295,13 +299,14 @@
 > - Về mặt bản chất, kỳ vọng có điều kiện E[y(x) - t | x] = y(x) - E[t | x] = 0 ngay với mỗi x cố định (nếu mô hình đạt hàm hồi quy tối ưu). Do đó, E[y(X) - T] = E_X[E[y(X) - T | X]] = E_X[0] = 0 mà không nhất thiết phải triển khai tích phân 2 lớp đầy đủ.
 > - Để số hạng tổng chia cho N tiến về 0, ta còn ngầm giả định luật số lớn (Law of Large Numbers) và phương sai của số hạng đó hữu hạn.
 
-**🔗 See also:** [Minimizing Squared Loss Function](./15_decision_theory.md#node-hh6bwri)
+**🔗 See also:** [Section 1.5.5 — minimizing squared loss: derivative derivation](./15_decision_theory.md#node-hh6bwri)
 
 <br>
 
 <a id="node-zi7e7rf"></a>
 
-#### Outer Product Hessian Approximation
+#### Section 5.4.2 — computational complexity of the approximation
+<sub>Mục 5.4.2 — độ phức tạp tính toán của phép xấp xỉ</sub>
 
 <p align="center"><kbd><img src="assets/x4iw82q0qa.png" width="80%"></kbd></p>
 
@@ -335,7 +340,8 @@
 
 <a id="node-mjkv6do"></a>
 
-##### Hessian Approximation for Cross-Entropy
+##### Exercise 5.19 — derivation of Hessian matrix
+<sub>Bài tập 5.19 — biến đổi đại số tìm ma trận Hessian</sub>
 
 > ▶ **Video 4/4** bắt đầu ở note này (note 4/4) · [↑ Video 2](#node-zkz6gsj) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -458,7 +464,7 @@
 > **💡 Deeper notes**
 > - Bước xấp xỉ bỏ qua số hạng đạo hàm bậc hai thứ hai (ti - yi)∇²a_i dựa trên giả định mô hình đã được huấn luyện tốt (phần dư ti - yi nhỏ) hoặc xấp xỉ dạng Gauss-Newton / ma trận Fisher Information.
 
-**🔗 See also:** [Cross-Entropy Error Function Gradient](./432_logistic_regression.md#node-gvw6cdv) · [Multiclass Cross-Entropy Error Function](./434_multiclass_logistic_regression.md#node-ndts6t4)
+**🔗 See also:** [Error function gradient — motivation and setup (1/2)](./432_logistic_regression.md#node-gvw6cdv) · [Cross-entropy error — likelihood formulation with 1-of-K coding](./434_multiclass_logistic_regression.md#node-ndts6t4)
 
 <br>
 
