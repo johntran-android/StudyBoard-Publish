@@ -3,6 +3,31 @@
 📊 **Progress:** `12` Notes | `16` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**13 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Xác suất rút 4 lá Ách](#node-z4ilf15) |
+| 2 | [Phân biệt P(A) và P(A\|B)](#node-nwwsfsu) |
+| 3 | [Xác suất có điều kiện bốc Ách](#node-7phbwrb) |
+| 4 | [Tiên đề xác suất có điều kiện](#node-6wnefij) |
+| 5 | [Bài toán ba tù nhân](#node-abmq336) |
+| 6 | [Biểu đồ nhánh xác suất W](#node-gl0y438) |
+| 7 | [Biểu đồ nhánh và xác suất](#node-egr4n0e) |
+| 8 | [Định lý Bayes: Các phiên bản](#node-pzsb0sd) |
+| 9 | [Độ tin cậy tín hiệu Morse](#node-vvilvcv) |
+| 10 | [Sự kiện độc lập thống kê](#node-5x8paui) |
+| 11 | [Xác suất ít nhất một 6](#node-4lk3khh) |
+| 12 | [Độc lập biến cố và phần bù](#node-13euzuz) |
+| 13 | [Còn hai ví dụ đại khái là minh họa rằng điều kiện \\*INDEPENDENT\\* phải là \\*MUTUAL INDEPENDENT\\*](#node-oval3u7) |
+
+---
+
 <a id="node-5qan0fk"></a>
 
 <br>
