@@ -8,12 +8,14 @@
 
 ### 🗺️ Bản đồ mục này
 
-**4 note · 4 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**4 note · 4 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [Outer Product Approximation](#node-4mv1qsv) · ▶ [Video 1: Làm sao tính ma trận Hessian của hàm lỗi E theo W?](https://www.youtube.com/watch?v=uF2pBk9VPxg)
-2. [Bản chất hàm dự đoán](#node-zkz6gsj) · ▶ [Video 2: Điểm khác nhau giữa linear regression và neural network regression.](https://youtu.be/GJojz_jbdoc) · ▶ [Video 3: Vì sao yn - tn có kỳ vọng bằng 0?](https://www.youtube.com/watch?v=xxcxiTXNEYo)
-3. [Outer Product Hessian Approximation](#node-zi7e7rf)
-4. [Hessian Approximation for Cross-Entropy](#node-mjkv6do) · ▶ [Video 4: Làm sao tính xấp xỉ ma trận Hessian cho hàm cross-entropy?](https://www.youtube.com/watch?v=1qi4xJ1oBss)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Outer Product Approximation](#node-4mv1qsv) | [▶ Video 1](https://www.youtube.com/watch?v=uF2pBk9VPxg)<br><sub>Làm sao tính ma trận Hessian của hàm lỗi E theo W?</sub> |
+| 2 | [Bản chất hàm dự đoán](#node-zkz6gsj) | [▶ Video 2](https://youtu.be/GJojz_jbdoc) · [▶ Video 3](https://www.youtube.com/watch?v=xxcxiTXNEYo)<br><sub>Điểm khác nhau giữa linear regression và neural network regression.</sub><br><sub>Vì sao yn - tn có kỳ vọng bằng 0?</sub> |
+| 3 | [Outer Product Hessian Approximation](#node-zi7e7rf) |  |
+| 4 | [Hessian Approximation for Cross-Entropy](#node-mjkv6do) | [▶ Video 4](https://www.youtube.com/watch?v=1qi4xJ1oBss)<br><sub>Làm sao tính xấp xỉ ma trận Hessian cho hàm cross-entropy?</sub> |
 
 ---
 
