@@ -3,6 +3,18 @@
 📊 **Progress:** `2` Notes | `4` Screenshots | `2` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**2 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Minimizing the Error Function](#node-jtmjyli)
+2. [Equivalent Minima in Weight Space](#node-nu1r5qg)
+
+---
+
 <a id="node-wxlcs2m"></a>
 
 <br>
