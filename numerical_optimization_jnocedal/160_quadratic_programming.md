@@ -3,6 +3,21 @@
 📊 **Progress:** `3` Notes | `6` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**3 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Quadratic Programming Definition](#node-2xunn6m) |  |
+| 2 | [Example 16.1 Portfolio Optimization](#node-7glkjzs) |  |
+| 3 | [Portfolio Investment Constraints](#node-uy30xgt) | [▶ Video 1](https://www.youtube.com/watch?v=t6pKTKzIX_o) |
+
+---
+
 <a id="node-sfegulm"></a>
 
 <br>
@@ -95,6 +110,8 @@
 <a id="node-uy30xgt"></a>
 
 #### Portfolio Investment Constraints
+
+> ▶ **Video 1/1** bắt đầu ở note này (note 3/3) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/l0vcthjk5gd.png" width="80%"></kbd></p>
 
