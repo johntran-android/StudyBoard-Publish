@@ -3,6 +3,27 @@
 📊 **Progress:** `9` Notes | `11` Screenshots | `8` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**9 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Bình phương tối thiểu tuyến tính](#node-1ovdxo4) |
+| 2 | [Giải phương trình chuẩn Cholesky](#node-ceyn10w) |
+| 3 | [Optimal x* Solution](#node-4qw5hsw) |
+| 4 | [Singular-Value Decomposition (SVD)](#node-jhu33ml) |
+| 5 | [Phương pháp SVD bình phương tối thiểu](#node-xupdku2) |
+| 6 | [Formula (10.21) Sensitiviᵀy](#node-2tsnkwj) |
+| 7 | [Cholesky and QR Approaches](#node-na2d7pw) |
+| 8 | [SVD Approach and Singular Values](#node-0hoe8tb) |
+| 9 | [Conjugate Gradient Method Iterations](#node-x7aktmm) |
+
+---
+
 <a id="node-r7vnce1"></a>
 
 <br>
