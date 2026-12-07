@@ -3,6 +3,23 @@
 📊 **Progress:** `40` Notes | `42` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**5 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Matrix Diagonalization Formula](#node-d0gbu4a) |
+| 2 | [Matrix Diagonalization AS = SΛ](#node-2jhlbd4) |
+| 3 | [Eigenvalues of Matrix Powers](#node-b80km3h) |
+| 4 | [Matrix Diagonalization and Powers of A](#node-i3svf3p) |
+| 5 | [Linear Combination of Eigenvectors](#node-eegruj7) |
+
+---
+
 <a id="node-0yo30y7"></a>
 
 <br>
