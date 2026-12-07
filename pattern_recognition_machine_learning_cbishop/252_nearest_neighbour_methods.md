@@ -3,6 +3,21 @@
 📊 **Progress:** `5` Notes | `10` Screenshots | `5` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**5 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [2.5.2 Nearest-neighbour methods](#node-hr4ynja)
+2. [Local Density Estimation Method](#node-qpzx5xr)
+3. [K-nearest-neighbour Classification using Bayes' Theorem](#node-n40ednw)
+4. [K-Nearest Neighbor Classification](#node-mtmr0qc)
+5. [Figure 2.28 K-nearest-neighbour Algorithm](#node-2ctjqyp)
+
+---
+
 <a id="node-1dy0iuq"></a>
 
 <br>
