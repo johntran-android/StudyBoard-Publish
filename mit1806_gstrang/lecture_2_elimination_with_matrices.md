@@ -3,6 +3,52 @@
 📊 **Progress:** `30` Notes | `31` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**30 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 30 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Phương pháp khử hệ phương trình](#node-iu19hqa) |
+| 2 | [Pivot đầu tiên trong hệ phương trình](#node-jbt8gkh) |
+| 3 | [Bước (2,3) khử a21](#node-rf8yqmg) |
+| 4 | [Tạm bỏ vế phải](#node-h9qov8q) |
+| 5 | [Khử hệ số ma trận](#node-ftpzuie) |
+| 6 | [Tích pivot tính định thức](#node-5jfuigm) |
+| 7 | [Thất bại ma trận do số 0](#node-xw4qqql) |
+| 8 | [Chuyển đổi vế phải thành c](#node-wvucdql) |
+| 9 | [Hệ phương trình và thay thế ngược](#node-sgjdv0i) |
+| 10 | [Tích ma trận vector theo cột](#node-cbidsa4) |
+| 11 | [Phép nhân ma trận và tổ hợp](#node-596cn5u) |
+| 12 | [Ma trận biến đổi hàng sơ cấp](#node-bb6donm) |
+| 13 | [Tính hàng ma trận cần tìm](#node-cm4or4d) |
+| 14 | [Cách xác định hàng ma trận](#node-wi2iape) |
+| 15 | [Tính chất ma trận đơn vị](#node-ols4hv1) |
+| 16 | [Tổ hợp tuyến tính hàng ma trận](#node-vs9k0ap) |
+| 17 | [Phần tử ma trận tích](#node-zi97w9p) |
+| 18 | [Ma trận khử E_21](#node-115obvu) |
+| 19 | [Ma trận sơ cấp E32](#node-s9rlcic) |
+| 20 | [Biến đổi A thành U](#node-szgupqg) |
+| 21 | [Ma trận đưa về U](#node-pwjwrwl) |
+| 22 | [Luật kết hợp phép nhân ma trận](#node-gxgmk0r) |
+| 23 | [Ma trận đổi hai hàng](#node-rpr9msy) |
+| 24 | [Ma trận hoán vị](#node-swa33vs) |
+| 25 | [Ma trận hoán vị cột](#node-slwolcs) |
+| 26 | [Hoán vị cột ma trận](#node-b1vx0pe) |
+| 27 | [Thứ tự nhân ma trận](#node-bvqtt2v) |
+| 28 | [Ma trận khả nghịch](#node-c45tfqh) |
+| 29 | [Ma trận sơ cấp nghịch đảo](#node-5hkmnie) |
+| 30 | [Ký hiệu ma trận E⁻¹](#node-e8b965t) |
+
+</details>
+
+---
+
 <a id="node-7bup4vs"></a>
 
 <br>
