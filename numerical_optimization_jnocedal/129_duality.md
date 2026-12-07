@@ -3,6 +3,25 @@
 📊 **Progress:** `8` Notes | `12` Screenshots | `8` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**7 note · 6 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Convex Programming with Inequality Constraints](#node-nr19nrj) |  |
+| 2 | [Tính lõm hàm đối ngẫu](#node-qaxpu6x) | [▶ Video 1](https://www.youtube.com/watch?v=UGddFxbogXU) |
+| 3 | [Theorem 12.11 Weak Duality](#node-pm4rolj) | [▶ Video 2](https://www.youtube.com/watch?v=GtOATZjDGQs) |
+| 4 | [KKT Conditions and Dual Problem](#node-5koe9af) | [▶ Video 3](https://www.youtube.com/watch?v=qSrfcPuiA4k) |
+| 5 | [Dual Solutions and Strict Convexity](#node-3r5tueo) | [▶ Video 4](https://www.youtube.com/watch?v=PzLtTlIO-kE) |
+| 6 | [Đối ngẫu Wolfe](#node-awruifo) | [▶ Video 5](https://www.youtube.com/watch?v=HB2-G1ppSjQ) |
+| 7 | [Example 12.11 Linear Programming Dual](#node-8y68v2o) | [▶ Video 6](https://www.youtube.com/watch?v=j85JoFMH0F0) |
+
+---
+
 <a id="node-j9in33p"></a>
 
 <p align="center"><kbd><img src="assets/1dalpzawkpg.png" width="80%"></kbd></p>
@@ -82,6 +101,8 @@
 <a id="node-qaxpu6x"></a>
 
 ### Tính lõm hàm đối ngẫu
+
+> ▶ **Video 1/6** bắt đầu ở note này (note 2/7) · [Video 2 ↓](#node-pm4rolj) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/lopkugddcfr.png" width="80%"></kbd></p>
 
@@ -274,6 +295,8 @@
 
 #### Theorem 12.11 Weak Duality
 
+> ▶ **Video 2/6** bắt đầu ở note này (note 3/7) · [↑ Video 1](#node-qaxpu6x) · [Video 3 ↓](#node-5koe9af) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/vli512mx80e.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -333,6 +356,8 @@
 <a id="node-5koe9af"></a>
 
 ##### KKT Conditions and Dual Problem
+
+> ▶ **Video 3/6** bắt đầu ở note này (note 4/7) · [↑ Video 2](#node-pm4rolj) · [Video 4 ↓](#node-3r5tueo) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/x0hymphrcca.png" width="80%"></kbd></p>
 
@@ -556,6 +581,8 @@
 <a id="node-3r5tueo"></a>
 
 ###### Dual Solutions and Strict Convexity
+
+> ▶ **Video 4/6** bắt đầu ở note này (note 5/7) · [↑ Video 3](#node-5koe9af) · [Video 5 ↓](#node-awruifo) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/56drcf0eyap.png" width="80%"></kbd></p>
 
@@ -784,6 +811,8 @@
 
 ###### Đối ngẫu Wolfe
 
+> ▶ **Video 5/6** bắt đầu ở note này (note 6/7) · [↑ Video 4](#node-3r5tueo) · [Video 6 ↓](#node-8y68v2o) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/y8vev8kndvn.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/yyqv7bwha1e.png" width="80%"></kbd></p>
@@ -900,6 +929,8 @@
 <a id="node-8y68v2o"></a>
 
 ###### Example 12.11 Linear Programming Dual
+
+> ▶ **Video 6/6** bắt đầu ở note này (note 7/7) · [↑ Video 5](#node-awruifo) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/75lrgdbbx59.png" width="80%"></kbd></p>
 
