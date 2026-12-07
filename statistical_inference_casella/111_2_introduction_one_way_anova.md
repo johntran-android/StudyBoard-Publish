@@ -3,6 +3,48 @@
 📊 **Progress:** `26` Notes | `38` Screenshots | `26` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**26 note · 4 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 26 note (bấm để mở)</summary>
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Section 11.1 Introduction](#node-lnkp84f) |  |
+| 2 | [Simple Linear Regression Overview](#node-7xs67e7) |  |
+| 3 | [Oneway Analysis of Variance](#node-bbj2x4f) |  |
+| 4 | [Example 11.2.1 Oneway ANOVA](#node-c5xww9y) |  |
+| 5 | [The Overparameterized Model](#node-je4gy3i) |  |
+| 6 | [Definition 11.2.2 Identifiability](#node-1kxg1d6) |  |
+| 7 | [Identifiability in ANOVA Models](#node-u0vqhxl) |  |
+| 8 | [Oneway ANOVA Assumptions](#node-2zo08q5) |  |
+| 9 | [Section 11.2 Oneway Analysis of Variance](#node-cdum9ns) |  |
+| 10 | [The Classic ANOVA Hypothesis](#node-lcqp7ha) |  |
+| 11 | [Inverting Tests for Confidence Regions](#node-5s0xpks) | [▶ Video 1](https://www.youtube.com/watch?v=iyUvmtl4bpg) |
+| 12 | [Breaking Down ANOVA Hypotheses](#node-nxn6q1i) |  |
+| 13 | [Definition 11.2.4 Contrasts and Linear Combinations](#node-ib6av8x) |  |
+| 14 | [Theorem 11.2.5 Parameter Contrasts](#node-480xxk5) |  |
+| 15 | [ANOVA Hypotheses via Contrasts](#node-tfggl48) |  |
+| 16 | [Section 11.2.3 Linear Combinations of Means](#node-k4sw356) |  |
+| 17 | [Oneway ANOVA Assumptions](#node-tp60spi) | [▶ Video 2](https://www.youtube.com/watch?v=LLi-ShGm1AI) |
+| 18 | [Pooled Estimator and Student t Distribution](#node-680r0w1) | [▶ Video 3](https://www.youtube.com/watch?v=ecVQI3CJzPc) |
+| 19 | [Testing Linear Combinations of Means](#node-gjyj05b) | [▶ Video 4](https://www.youtube.com/watch?v=7zjlggrD-iQ)<br><sub>Làm sao dẫn xuất quy tắc t-test từ Likelihood Ratio Test?</sub> |
+| 20 | [Kiểm định ANOVA size α](#node-a1xjk4i) |  |
+| 21 | [Confidence Interval for Linear Combinations](#node-b20gnve) |  |
+| 22 | [Nội dung xem lại sau](#node-g1b4gie) |  |
+| 23 | [Section 11.2.4 The ANOVA F Test](#node-yhgppns) |  |
+| 24 | [Union-Intersection Test in ANOVA](#node-bcxrmfx) |  |
+| 25 | [Lemma 11.2.7 Contrast Maximization (bản sao)](#node-fmkt4vb) |  |
+| 26 | [Maximizing the Contrast T-Statistic](#node-o4n9nrm) |  |
+
+</details>
+
+---
+
 <a id="node-c5qtmoe"></a>
 
 <br>
@@ -395,6 +437,8 @@
 
 ###### Inverting Tests for Confidence Regions
 
+> ▶ **Video 1/4** bắt đầu ở note này (note 11/26) · [Video 2 ↓](#node-tp60spi) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/w28fzp23gtf.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -759,6 +803,8 @@
 
 ###### Oneway ANOVA Assumptions
 
+> ▶ **Video 2/4** bắt đầu ở note này (note 17/26) · [↑ Video 1](#node-5s0xpks) · [Video 3 ↓](#node-680r0w1) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/pu7q6x1x3pm.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/fl1uac00bq.png" width="80%"></kbd></p>
@@ -873,6 +919,8 @@
 <a id="node-680r0w1"></a>
 
 ###### Pooled Estimator and Student t Distribution
+
+> ▶ **Video 3/4** bắt đầu ở note này (note 18/26) · [↑ Video 2](#node-tp60spi) · [Video 4 ↓](#node-gjyj05b) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/rpj0ypt4yh.png" width="80%"></kbd></p>
 
@@ -1004,6 +1052,8 @@
 <a id="node-gjyj05b"></a>
 
 ###### Testing Linear Combinations of Means
+
+> ▶ **Video 4/4** bắt đầu ở note này (note 19/26) · [↑ Video 3](#node-680r0w1) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/yd539y7mbj.png" width="80%"></kbd></p>
 
