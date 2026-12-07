@@ -3,6 +3,18 @@
 📊 **Progress:** `3` Notes | `7` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**2 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [General Regularizer and Lasso](#node-1msg8km)
+2. [Model Complexity and Regularization](#node-3n3lhao)
+
+---
+
 <a id="node-y97v4o1"></a>
 
 <p align="center"><kbd><img src="assets/qlvzygyyfz.png" width="80%"></kbd></p>
