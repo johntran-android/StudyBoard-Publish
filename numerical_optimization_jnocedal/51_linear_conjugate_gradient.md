@@ -3,6 +3,41 @@
 📊 **Progress:** `23` Notes | `72` Screenshots | `23` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**23 note · 14 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [5.1 Linear Conjugate Gradient](#node-5lfpgbu) |  |
+| 2 | [5.1 The Linear Conjugate Gradient Method](#node-hpdy8sw) |  |
+| 3 | [Conjugate Direction Method](#node-0lu7h6i) | [▶ Video 1](https://youtu.be/dWWDrFxObGg) · [▶ Video 2](https://www.youtube.com/watch?v=wgdR-pmFiBM)<br><sub>Tại sao các vectơ liên hợp luôn độc lập tuyến tính?</sub><br><sub>Làm sao tính bước nhảy alpha trong phương pháp hướng liên hợp?</sub> |
+| 4 | [Theorem 5.1](#node-g0algzt) | [▶ Video 3](https://youtu.be/V3qSJFNY3HM)<br><sub>Vì sao phương pháp hướng liên hợp hội tụ sau tối đa n bước?</sub> |
+| 5 | [Góc nhìn hình học lí giải tính chất của conjugate direction](#node-aads1j4) |  |
+| 6 | [Chuyển đổi A thành diagonal](#node-tikzhc4) | [▶ Video 4](https://youtu.be/zYeJv7A0Hns) · [▶ Video 5](https://www.youtube.com/watch?v=LdqakqsyBRY)<br><sub>Vì sao ma trận SᵀAS là ma trận đường chéo?</sub><br><sub>Làm sao xây dựng ma trận chuyển cơ sở S⁻¹V?</sub> |
+| 7 | [Tối ưu hóa tọa độ Hessian chéo](#node-b04ox8f) |  |
+| 8 | [Vài suy nghĩ về bản chất của Conjugate Gradient method](#node-6z4orxx) |  |
+| 9 | [Một lập luận khác, sẽ cho thuật toán khác](#node-0dwz0wg) |  |
+| 10 | [Theorem 5.2 (Expanding Subspace Minimization)](#node-v8xtih8) | [▶ Video 6](https://www.youtube.com/watch?v=QpNTm5otibM)<br><sub>Tại sao cực tiểu hóa phi tương đương r_x vuông góc p_i?</sub> |
+| 11 | [Chứng minh eigenvector conjugate + ôn lại Gram-Smidth](#node-q9vjuhz) |  |
+| 12 | [Basic properties of conjugate gradient method](#node-p6jzgvh) | [▶ Video 7](https://www.youtube.com/watch?v=rdfTaWa_d8w)<br><sub>Thuật toán CG sơ bộ.</sub> |
+| 13 | [Theorem 5.3](#node-e7cob1z) | [▶ Video 8](https://www.youtube.com/watch?v=LqnLjjuFg2k)<br><sub>Chứng minh theorem 5.3 (Conjugate Gradient)</sub> |
+| 14 | [Cái tên Conjugate Gradient Method gây hiểu sai, gradient không conjugate](#node-h5xdpvv) |  |
+| 15 | [A Practical Form Of The Conjugate Gradient Method.](#node-jdgssae) | [▶ Video 9](https://www.youtube.com/watch?v=fuxN3Abpx2M)<br><sub>Thuật toán 5.2 Practical Conjugate Gradient</sub> |
+| 16 | [Rate of Convergence](#node-3zg5huu) | [▶ Video 10](https://www.youtube.com/watch?v=c6gBFtYkgSk)<br><sub>Làm sao biểu diễn sai số conjugate gradient qua các trị riêng?</sub> |
+| 17 | [Theorem 5.4](#node-ji36w8z) | [▶ Video 11](https://www.youtube.com/watch?v=0ANvAfw43UE)<br><sub>Vì sao conjugate gradient chỉ mất r bước với r trị riêng?</sub> |
+| 18 | [Theorem 5.5](#node-66uzm1b) | [▶ Video 12](https://www.youtube.com/watch?v=oXPpOjqmydk)<br><sub>Tại sao conjugate gradient hội tụ nhanh khi trị riêng co cụm? (phần 1)</sub> |
+| 19 | [Hội tụ CG: Trị riêng cụm](#node-du3xr2h) |  |
+| 20 | [Thể hiện tính hội tụ theo condition number, và ôn lại condition number một chút.](#node-seub1zs) | [▶ Video 13](https://www.youtube.com/watch?v=h9LjOsBxP8s)<br><sub>Ôn lại condition number và tỷ số (√κ - 1)/(√κ + 1) đánh giá sai số conjugate gradient thế nào?</sub> |
+| 21 | [Preconditioning](#node-30ches9) |  |
+| 22 | [Thuật toán PCG](#node-f79h1dw) | [▶ Video 14](https://www.youtube.com/watch?v=y32g58ig4uE)<br><sub>Thuật toán Preconditioned CG</sub> |
+| 23 | [Practical Preconditioners](#node-hu6jp00) |  |
+
+---
+
 <a id="node-ezxbb8s"></a>
 
 <br>
@@ -149,6 +184,8 @@
 <a id="node-0lu7h6i"></a>
 
 #### Conjugate Direction Method
+
+> ▶ **Video 1–2/14** bắt đầu ở note này (note 3/23) · [Video 3 ↓](#node-g0algzt) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/j8d3z9w11fr.png" width="80%"></kbd></p>
 
@@ -401,6 +438,8 @@
 <a id="node-g0algzt"></a>
 
 ##### Theorem 5.1
+
+> ▶ **Video 3/14** bắt đầu ở note này (note 4/23) · [↑ Video 1](#node-0lu7h6i) · [Video 4 ↓](#node-tikzhc4) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/3ad8qcl7x4o.png" width="80%"></kbd></p>
 
@@ -810,6 +849,8 @@
 <a id="node-tikzhc4"></a>
 
 ###### Chuyển đổi A thành diagonal
+
+> ▶ **Video 4–5/14** bắt đầu ở note này (note 6/23) · [↑ Video 3](#node-g0algzt) · [Video 6 ↓](#node-v8xtih8) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/6b9gzofz8bx.png" width="80%"></kbd></p>
 
@@ -1630,6 +1671,8 @@
 
 ###### Theorem 5.2 (Expanding Subspace Minimization)
 
+> ▶ **Video 6/14** bắt đầu ở note này (note 10/23) · [↑ Video 4](#node-tikzhc4) · [Video 7 ↓](#node-p6jzgvh) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/8teim7g0y9j.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/yts0xlux0g.png" width="80%"></kbd></p>
@@ -2347,6 +2390,8 @@
 
 ###### Basic properties of conjugate gradient method
 
+> ▶ **Video 7/14** bắt đầu ở note này (note 12/23) · [↑ Video 6](#node-v8xtih8) · [Video 8 ↓](#node-e7cob1z) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/2tmwdnwcb4h.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/l0lw3wtpuic.png" width="80%"></kbd></p>
@@ -2464,6 +2509,8 @@
 <a id="node-e7cob1z"></a>
 
 ###### Theorem 5.3
+
+> ▶ **Video 8/14** bắt đầu ở note này (note 13/23) · [↑ Video 7](#node-p6jzgvh) · [Video 9 ↓](#node-jdgssae) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/joi5kb8s7hg.png" width="80%"></kbd></p>
 
@@ -3323,6 +3370,8 @@
 
 ###### A Practical Form Of The Conjugate Gradient Method.
 
+> ▶ **Video 9/14** bắt đầu ở note này (note 15/23) · [↑ Video 8](#node-e7cob1z) · [Video 10 ↓](#node-3zg5huu) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/yg3mqv5tiqs.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/zwbhmb5fr.png" width="80%"></kbd></p>
@@ -3661,6 +3710,8 @@
 <a id="node-3zg5huu"></a>
 
 ###### Rate of Convergence
+
+> ▶ **Video 10/14** bắt đầu ở note này (note 16/23) · [↑ Video 9](#node-jdgssae) · [Video 11 ↓](#node-ji36w8z) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/1tjkkat03yk.png" width="80%"></kbd></p>
 
@@ -4403,6 +4454,8 @@
 
 ###### Theorem 5.4
 
+> ▶ **Video 11/14** bắt đầu ở note này (note 17/23) · [↑ Video 10](#node-3zg5huu) · [Video 12 ↓](#node-66uzm1b) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/ascsw2ygvr5.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -4639,6 +4692,8 @@
 
 ###### Theorem 5.5
 
+> ▶ **Video 12/14** bắt đầu ở note này (note 18/23) · [↑ Video 11](#node-ji36w8z) · [Video 13 ↓](#node-seub1zs) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/u7ytp5lazdp.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/5jdstzuqnrq.png" width="80%"></kbd></p>
@@ -4781,6 +4836,8 @@
 <a id="node-seub1zs"></a>
 
 ###### Thể hiện tính hội tụ theo condition number, và ôn lại condition number một chút.
+
+> ▶ **Video 13/14** bắt đầu ở note này (note 20/23) · [↑ Video 12](#node-66uzm1b) · [Video 14 ↓](#node-f79h1dw) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/mnvkcq7lppq.png" width="80%"></kbd></p>
 
@@ -5153,6 +5210,8 @@
 <a id="node-f79h1dw"></a>
 
 ###### Thuật toán PCG
+
+> ▶ **Video 14/14** bắt đầu ở note này (note 22/23) · [↑ Video 13](#node-seub1zs) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/p2kn5ertd68.png" width="80%"></kbd></p>
 
