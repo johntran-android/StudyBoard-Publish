@@ -3,6 +3,18 @@
 📊 **Progress:** `2` Notes | `5` Screenshots | `2` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**2 note · 1 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [4.3.1 Fixed Basis Functions](#node-khkob2k) · ▶ [Video 1: 4.3.1 Fixed Basis Functions](https://www.youtube.com/watch?v=5kKAasvIeGI)
+2. [Limitations of Fixed Basis Functions](#node-z7yltj9)
+
+---
+
 <a id="node-pcqn2bl"></a>
 
 <br>
@@ -10,6 +22,8 @@
 <a id="node-khkob2k"></a>
 
 ## 4.3.1 Fixed Basis Functions
+
+> ▶ **Video 1/1** bắt đầu ở note này (note 1/2) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/ghi6913rvyt.png" width="80%"></kbd></p>
 
