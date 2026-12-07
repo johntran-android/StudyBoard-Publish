@@ -8,12 +8,15 @@
 
 ### 🗺️ Bản đồ mục này
 
-**2 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**3 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [5.2.4 Gradient Descent Optimization](#node-n86no7e) | [▶ Video 1](https://youtu.be/s0CUmjNqJO8)<br><sub>Vì sao hướng dốc nhất khiến Gradient Descent đi zíc zắc?</sub> |
-| 2 | [On-line Gradient Descent](#node-zvkum8q) | [▶ Video 2](https://www.youtube.com/watch?v=NP2YnuUjMIU)<br><sub>Làm sao SGD thoát khỏi local minima và điểm yên ngựa?</sub> |
+| | **Batch gradient descent** · Hạ gradient theo lô | |
+| 1 | [Batch gradient descent — formulation and limitations](#node-n86no7e)<br><sub>Hạ gradient theo lô — công thức và hạn chế</sub> | [▶ Video 1](https://youtu.be/s0CUmjNqJO8)<br><sub>Vì sao hướng dốc nhất khiến Gradient Descent đi zíc zắc?</sub> |
+| | **On-line gradient descent** · Hạ gradient trực tuyến | |
+| 2 | [On-line gradient descent — formulation and update rule](#node-zvkum8q)<br><sub>Hạ gradient trực tuyến — công thức và quy tắc cập nhật</sub> | [▶ Video 2](https://www.youtube.com/watch?v=NP2YnuUjMIU)<br><sub>Làm sao SGD thoát khỏi local minima và điểm yên ngựa?</sub> |
+| 3 | [On-line gradient descent — continuation](#node-qiwnsqw)<br><sub>Hạ gradient trực tuyến — phần tiếp theo</sub> |  |
 
 ---
 
@@ -23,9 +26,10 @@
 
 <a id="node-n86no7e"></a>
 
-## 5.2.4 Gradient Descent Optimization
+## Batch gradient descent — formulation and limitations
+<sub>Hạ gradient theo lô — công thức và hạn chế</sub>
 
-> ▶ **Video 1/2** bắt đầu ở note này (note 1/2) · [Video 2 ↓](#node-zvkum8q) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/2** bắt đầu ở note này (note 1/3) · [Video 2 ↓](#node-zvkum8q) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/2h2nd48fi03.png" width="80%"></kbd></p>
 
@@ -113,9 +117,10 @@
 
 <a id="node-zvkum8q"></a>
 
-### On-line Gradient Descent
+### On-line gradient descent — formulation and update rule
+<sub>Hạ gradient trực tuyến — công thức và quy tắc cập nhật</sub>
 
-> ▶ **Video 2/2** bắt đầu ở note này (note 2/2) · [↑ Video 1](#node-n86no7e) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/2** bắt đầu ở note này (note 2/3) · [↑ Video 1](#node-n86no7e) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/u65yettgdwe.png" width="80%"></kbd></p>
 
@@ -217,4 +222,9 @@
 <br>
 
 <a id="node-qiwnsqw"></a>
+
+#### On-line gradient descent — continuation
+<sub>Hạ gradient trực tuyến — phần tiếp theo</sub>
+
+<br>
 
