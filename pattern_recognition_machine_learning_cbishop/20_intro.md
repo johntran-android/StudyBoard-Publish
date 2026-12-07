@@ -3,6 +3,20 @@
 📊 **Progress:** `4` Notes | `5` Screenshots | `1` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**4 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Phân phối xác suất và ước lượng mật độ](#node-ao0b0j2)
+2. [Ước lượng tham số: Frequentist/Bayesian](#node-4jxhsgg)
+3. [Priors liên hợp](#node-0k5q6g3)
+4. [Tiếp cận Nonparametric](#node-geflbbp)
+
+---
+
 <a id="node-9hoqrts"></a>
 
 <br>
