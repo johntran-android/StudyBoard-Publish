@@ -8,12 +8,14 @@
 
 ### 🗺️ Bản đồ mục này
 
-**4 note · 4 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**4 note · 4 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [4.3.5 Probit Regression (bản sao)](#node-hyepxp3) · ▶ [Video 1: 4.3.5 Probit Regression (bản sao)](https://www.youtube.com/watch?v=bHTMl05EoAY)
-2. [Probit Function and Probit Regression](#node-cdwakw5) · ▶ [Video 2: Probit Function and Probit Regression](https://www.youtube.com/watch?v=no5efrUg8rs)
-3. [Probit vs Logistic Regression Outliers](#node-yeynirm) · ▶ [Video 3: Probit vs Logistic Regression Outliers](https://www.youtube.com/watch?v=YrNpRZMgk-4)
-4. [Xác suất gán nhãn sai](#node-dths7pd) · ▶ [Video 4: Xác suất gán nhãn sai](https://www.youtube.com/watch?v=V6oCEsXYSxA)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [4.3.5 Probit Regression (bản sao)](#node-hyepxp3) | [▶ Video 1](https://www.youtube.com/watch?v=bHTMl05EoAY) |
+| 2 | [Probit Function and Probit Regression](#node-cdwakw5) | [▶ Video 2](https://www.youtube.com/watch?v=no5efrUg8rs) |
+| 3 | [Probit vs Logistic Regression Outliers](#node-yeynirm) | [▶ Video 3](https://www.youtube.com/watch?v=YrNpRZMgk-4) |
+| 4 | [Xác suất gán nhãn sai](#node-dths7pd) | [▶ Video 4](https://www.youtube.com/watch?v=V6oCEsXYSxA) |
 
 ---
 
