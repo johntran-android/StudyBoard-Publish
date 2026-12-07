@@ -3,6 +3,22 @@
 📊 **Progress:** `4` Notes | `5` Screenshots | `2` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**4 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Định nghĩa và ứng dụng PMF](#node-6k21kkz) |
+| 2 | [Chứng minh P(X=x)=0](#node-29g5dq1) |
+| 3 | [Điều kiện hợp lệ PMF/PDF](#node-1qsxqre) |
+| 4 | [Hàm mật độ xác suất](#node-rm16ntz) |
+
+---
+
 <a id="node-05uz3pr"></a>
 
 <br>
