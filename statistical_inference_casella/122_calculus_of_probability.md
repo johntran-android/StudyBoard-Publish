@@ -3,6 +3,24 @@
 📊 **Progress:** `5` Notes | `9` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**6 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Hệ quả từ tiên đề xác suất](#node-ux6vxx8) |
+| 2 | [Các tính chất xác suất](#node-9qioy43) |
+| 3 | [Cận dưới xác suất giao Bonferroni](#node-jgljylb) |
+| 4 | [Hai Định Lý Xác Suất Quan Trọng](#node-bxt3vic) |
+| 5 | [Bất đẳng thức Boole](#node-ouabc44) |
+| 6 | [Điểm tương đồng Bool-Bonferroni](#node-4jj12y1) |
+
+---
+
 <a id="node-lx2d7y5"></a>
 
 <br>
