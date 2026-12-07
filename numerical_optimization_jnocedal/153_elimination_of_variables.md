@@ -12,15 +12,19 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Section 15.3 Elimination of Variables](#node-xnnrxab) |  |
-| 2 | [Danger of Nonlinear Elimination](#node-kfed0j9) |  |
-| 3 | [Simple Elimination Using Linear Constraints](#node-m09mn4f) | [▶ Video 1](https://www.youtube.com/watch?v=Gl4aCDchTAs) |
-| 4 | [Example 15.3 Basis Matrix Partitioning](#node-m4g19pq) | [▶ Video 2](https://www.youtube.com/watch?v=63NedgBej6I)<br><sub>Tại sao chọn cột 3 và 6 để tìm B⁻¹ dễ nhất?</sub> |
-| 5 | [Null Space Basis Representation](#node-no855li) | [▶ Video 3](https://www.youtube.com/watch?v=-9nfMosuj58) |
-| 6 | [Simple Elimination for Feasible Points](#node-frgne4v) | [▶ Video 4](https://www.youtube.com/watch?v=V688_8gu1X4)<br><sub>Vì sao x = Yb + ZxN trượt trên Null Space?</sub> |
-| 7 | [Numerical Instabilities in Elimination](#node-jp4ulmy) |  |
-| 8 | [Reduction Strategies for Linear Constraints](#node-oyz2ue4) | [▶ Video 5](https://www.youtube.com/watch?v=zUdZtRFHlYg) |
-| 9 | [QR Factorization for Y and Z](#node-nlqpdrl) | [▶ Video 6](https://www.youtube.com/watch?v=zjAzLlTsl44) · [▶ Video 7](https://www.youtube.com/watch?v=JyhO5lX_IZQ)<br><sub>Vì sao nghiệm Y(AY)⁻¹b từ phân rã QR là Least-Norm?</sub><br><sub>Phép chiếu Gram Schmidt và QR factor</sub> |
+| | **Introduction to variable elimination** · Mở đầu về khử biến | |
+| 1 | [Introduction — motivation and risks of ill conditioning](#node-xnnrxab)<br><sub>Mở đầu — động lực và nguy cơ xấu điều kiện</sub> |  |
+| | **Pitfalls of nonlinear elimination** · Cạm bẫy của khử biến phi tuyến | |
+| 2 | [Nonlinear elimination — hidden constraints and unbounded objective](#node-kfed0j9)<br><sub>Khử biến phi tuyến — ràng buộc ẩn và hàm mục tiêu không bị chặn</sub> |  |
+| | **Simple elimination for linear constraints** · Khử biến đơn giản cho ràng buộc tuyến tính | |
+| 3 | [Simple elimination — full row rank assumption and consistency](#node-m09mn4f)<br><sub>Khử biến đơn giản — giả định đủ hạng hàng và tính tương thích</sub> | [▶ Video 1](https://www.youtube.com/watch?v=Gl4aCDchTAs)<br><sub>Simple Elimination Using Linear Constraints — Numerical Optimization_J.Nocedal</sub> |
+| 4 | [Simple elimination — example 15.3: basis partitioning and Gaussian elimination](#node-m4g19pq)<br><sub>Khử biến đơn giản — ví dụ 15.3: phân hoạch cơ sở và phép khử Gauss</sub> | [▶ Video 2](https://www.youtube.com/watch?v=63NedgBej6I)<br><sub>Tại sao chọn cột 3 và 6 để tìm B⁻¹ dễ nhất?</sub> |
+| 5 | [Simple elimination — null space basis and coordinate representation](#node-no855li)<br><sub>Khử biến đơn giản — cơ sở không gian hạt nhân và biểu diễn tọa độ</sub> | [▶ Video 3](https://www.youtube.com/watch?v=-9nfMosuj58)<br><sub>Null Space Basis Representation — Numerical Optimization_J.Nocedal</sub> |
+| 6 | [Simple elimination — geometric interpretation and unconstrained formulation](#node-frgne4v)<br><sub>Khử biến đơn giản — ý nghĩa hình học và bài toán không ràng buộc</sub> | [▶ Video 4](https://www.youtube.com/watch?v=V688_8gu1X4)<br><sub>Vì sao x = Yb + ZxN trượt trên Null Space?</sub> |
+| 7 | [Simple elimination — numerical cancellation and basis instability](#node-jp4ulmy)<br><sub>Khử biến đơn giản — triệt tiêu số học và tính mất ổn định của cơ sở</sub> |  |
+| | **General reduction strategy for linear constraints** · Chiến lược rút gọn tổng quát cho ràng buộc tuyến tính | |
+| 8 | [General reduction — null space decomposition of feasible points](#node-oyz2ue4)<br><sub>Rút gọn tổng quát — phân tích không gian hạt nhân của điểm chấp nhận được</sub> | [▶ Video 5](https://www.youtube.com/watch?v=zUdZtRFHlYg)<br><sub>Reduction Strategies for Linear Constraints — Numerical Optimization_J.Nocedal</sub> |
+| 9 | [General reduction — QR factorization for well-conditioned bases](#node-nlqpdrl)<br><sub>Rút gọn tổng quát — phân tích QR để tạo các cơ sở tốt điều kiện</sub> | [▶ Video 6](https://www.youtube.com/watch?v=zjAzLlTsl44) · [▶ Video 7](https://www.youtube.com/watch?v=JyhO5lX_IZQ)<br><sub>Vì sao nghiệm Y(AY)⁻¹b từ phân rã QR là Least-Norm?</sub><br><sub>Phép chiếu Gram Schmidt và QR factor</sub> |
 
 ---
 
@@ -30,7 +34,8 @@
 
 <a id="node-xnnrxab"></a>
 
-## Section 15.3 Elimination of Variables
+## Introduction — motivation and risks of ill conditioning
+<sub>Mở đầu — động lực và nguy cơ xấu điều kiện</sub>
 
 <p align="center"><kbd><img src="assets/kmiq07k3f4i.png" width="80%"></kbd></p>
 
@@ -59,7 +64,8 @@
 
 <a id="node-kfed0j9"></a>
 
-### Danger of Nonlinear Elimination
+### Nonlinear elimination — hidden constraints and unbounded objective
+<sub>Khử biến phi tuyến — ràng buộc ẩn và hàm mục tiêu không bị chặn</sub>
 
 <p align="center"><kbd><img src="assets/wljtys2qkak.png" width="80%"></kbd></p>
 
@@ -95,7 +101,8 @@
 
 <a id="node-m09mn4f"></a>
 
-#### Simple Elimination Using Linear Constraints
+#### Simple elimination — full row rank assumption and consistency
+<sub>Khử biến đơn giản — giả định đủ hạng hàng và tính tương thích</sub>
 
 > ▶ **Video 1/7** bắt đầu ở note này (note 3/9) · [Video 2 ↓](#node-m4g19pq) · [🗺️ Bản đồ](#ban-do)
 
@@ -233,7 +240,8 @@
 
 <a id="node-m4g19pq"></a>
 
-##### Example 15.3 Basis Matrix Partitioning
+##### Simple elimination — example 15.3: basis partitioning and Gaussian elimination
+<sub>Khử biến đơn giản — ví dụ 15.3: phân hoạch cơ sở và phép khử Gauss</sub>
 
 > ▶ **Video 2/7** bắt đầu ở note này (note 4/9) · [↑ Video 1](#node-m09mn4f) · [Video 3 ↓](#node-no855li) · [🗺️ Bản đồ](#ban-do)
 
@@ -277,7 +285,8 @@
 
 <a id="node-no855li"></a>
 
-###### Null Space Basis Representation
+###### Simple elimination — null space basis and coordinate representation
+<sub>Khử biến đơn giản — cơ sở không gian hạt nhân và biểu diễn tọa độ</sub>
 
 > ▶ **Video 3/7** bắt đầu ở note này (note 5/9) · [↑ Video 2](#node-m4g19pq) · [Video 4 ↓](#node-frgne4v) · [🗺️ Bản đồ](#ban-do)
 
@@ -417,7 +426,8 @@
 
 <a id="node-frgne4v"></a>
 
-###### Simple Elimination for Feasible Points
+###### Simple elimination — geometric interpretation and unconstrained formulation
+<sub>Khử biến đơn giản — ý nghĩa hình học và bài toán không ràng buộc</sub>
 
 > ▶ **Video 4/7** bắt đầu ở note này (note 6/9) · [↑ Video 3](#node-no855li) · [Video 5 ↓](#node-oyz2ue4) · [🗺️ Bản đồ](#ban-do)
 
@@ -525,7 +535,8 @@
 
 <a id="node-jp4ulmy"></a>
 
-###### Numerical Instabilities in Elimination
+###### Simple elimination — numerical cancellation and basis instability
+<sub>Khử biến đơn giản — triệt tiêu số học và tính mất ổn định của cơ sở</sub>
 
 <p align="center"><kbd><img src="assets/jqmxr29g05.png" width="80%"></kbd></p>
 
@@ -557,7 +568,8 @@
 
 <a id="node-oyz2ue4"></a>
 
-###### Reduction Strategies for Linear Constraints
+###### General reduction — null space decomposition of feasible points
+<sub>Rút gọn tổng quát — phân tích không gian hạt nhân của điểm chấp nhận được</sub>
 
 > ▶ **Video 5/7** bắt đầu ở note này (note 8/9) · [↑ Video 4](#node-frgne4v) · [Video 6 ↓](#node-nlqpdrl) · [🗺️ Bản đồ](#ban-do)
 
@@ -633,13 +645,14 @@
 > **💡 Deeper notes**
 > - Phép biến đổi này phân rã không gian $\mathbb{R}^n$ thành hai thành phần: thành phần nghiệm riêng (particular solution) phụ thuộc vào $b$ thông qua $Y(AY)^{-1}b$ (nằm trong không gian bổ sung của null space), và thành phần nghiệm thuần nhất $Zx_Z$ tự do nằm hoàn toàn trong không gian hạt nhân $\mathcal{N}(A)$.
 
-**🔗 See also:** [Null-Space Method](./162_direct_solution_of_kkt_system.md#node-ph9ro56)
+**🔗 See also:** [Null-space method — step decomposition using null-space basis](./162_direct_solution_of_kkt_system.md#node-ph9ro56)
 
 <br>
 
 <a id="node-nlqpdrl"></a>
 
-###### QR Factorization for Y and Z
+###### General reduction — QR factorization for well-conditioned bases
+<sub>Rút gọn tổng quát — phân tích QR để tạo các cơ sở tốt điều kiện</sub>
 
 > ▶ **Video 6–7/7** bắt đầu ở note này (note 9/9) · [↑ Video 5](#node-oyz2ue4) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -900,7 +913,7 @@
 > **💡 Deeper notes**
 > - Tính chất $\kappa(AY) = \kappa(R) = \kappa(A)$ áp dụng chặt chẽ cho số điều kiện theo chuẩn 2 (spectral condition number) vì các ma trận trực giao (như $\Pi$, $Q_1$) bảo toàn chuẩn 2 và các giá trị suy biến (singular values).
 
-**🔗 See also:** [Bản chất phân rã QR](./125_second_order_conditions.md#node-cok7zlx)
+**🔗 See also:** [Projected Hessians — null-space basis via QR factorization](./125_second_order_conditions.md#node-cok7zlx)
 
 <br>
 
