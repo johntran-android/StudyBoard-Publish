@@ -3,6 +3,54 @@
 📊 **Progress:** `32` Notes | `37` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**32 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 32 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Cách tìm null-space và column-space](#node-ufz540f) |
+| 2 | [Khử ma trận chữ nhật](#node-smtg46k) |
+| 3 | [Ảnh hưởng của phép khử](#node-gwwrkaj) |
+| 4 | [Phép khử hàng Gauss](#node-1ukxnco) |
+| 5 | [Cột phụ thuộc tuyến tính](#node-ww804pl) |
+| 6 | [Ma trận dạng bậc thang](#node-pvqdlyf) |
+| 7 | [Rank and Number of Pivots](#node-wp737iz) |
+| 8 | [Nullspace qua phép khử Gauss](#node-dtict6d) |
+| 9 | [Vector in the Null Space](#node-iw4p78u) |
+| 10 | [Nghiệm đặc biệt của null-space](#node-ftx8eg7) |
+| 11 | [Nghiệm đặc biệt và Nullspace](#node-xpxaf8g) |
+| 12 | [Nguồn gốc hàng số không](#node-isp5jls) |
+| 13 | [Quy trình biến đổi RREF](#node-pzchlka) |
+| 14 | [Lệnh rref trong MATLAB](#node-qcxzsyz) |
+| 15 | [Tính độc lập của pivot](#node-262tj7b) |
+| 16 | [Nghiệm của Ax=0 và Rx=0](#node-vvgb5gf) |
+| 17 | [Cấu trúc nghiệm đặc biệt](#node-e30sm7e) |
+| 18 | [Cấu trúc RREF điển hình](#node-wuiyewh) |
+| 19 | [Nullspace Matrix from RREF Form](#node-1hhdal7) |
+| 20 | [Bản chất ma trận Nullspace](#node-naw056r) |
+| 21 | [Số biến pivot ma trận](#node-6lrv2rd) |
+| 22 | [Các bước khử Gauss](#node-g1o0dxb) |
+| 23 | [Phép đổi hàng pivot](#node-pi0ldnh) |
+| 24 | [Phép biến đổi hàng Gauss](#node-f68mo86) |
+| 25 | [Ma trận tam giác trên](#node-xhtpxlk) |
+| 26 | [Nghiệm đặc biệt của nullspace](#node-o9zdw8l) |
+| 27 | [Sự phụ thuộc tuyến tính](#node-2hcturd) |
+| 28 | [Bản chất không gian null](#node-uipe2bj) |
+| 29 | [Nullspace and Free Variables](#node-vpxmij3) |
+| 30 | [Dạng bậc thang rút gọn](#node-r7qd5ov) |
+| 31 | [Ma trận I và F](#node-nkx5u2k) |
+| 32 | [Nullspace and Special Solutions](#node-cdcpg1u) |
+
+</details>
+
+---
+
 <a id="node-7xjaxan"></a>
 
 <br>
