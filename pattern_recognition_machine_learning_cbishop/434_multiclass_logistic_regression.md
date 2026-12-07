@@ -12,11 +12,15 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Multiclass Logistic Regression](#node-fbzfqyw) | [▶ Video 1](https://www.youtube.com/watch?v=-9YldVmpmPU) |
-| 2 | [Activation Derivative for Maximum Likelihood](#node-bhochq3) | [▶ Video 2](https://www.youtube.com/watch?v=RfrcgvaQmgU) |
-| 3 | [Multiclass Cross-Entropy Error Function](#node-ndts6t4) | [▶ Video 3](https://youtu.be/S4kORpAgTsQ)<br><sub>Từ Likelihood suy ra Multiclass Cross-Entropy Loss như thế nào?</sub> |
-| 4 | [Gradient of Softmax Error Function](#node-8j52rv4) | [▶ Video 4](https://www.youtube.com/watch?v=SNbte9J7NL8) |
-| 5 | [Hessian for Multiclass Logistic Regression](#node-y3mt2hk) | [▶ Video 5](https://www.youtube.com/watch?v=Sz2QRKW9wLA) · [▶ Video 6](https://www.youtube.com/watch?v=kGoVAIslUsQ)<br><sub>Vì Sao Ma Trận Hessian Của Multiclass Logistic Regression Gồm Các Block M×M (p2) ?</sub> |
+| | **Section 4.3.4 — Multiclass logistic regression model** · Mục 4.3.4 — Mô hình hồi quy logistic nhiều lớp | |
+| 1 | [Multiclass logistic model — generative motivation and softmax posterior](#node-fbzfqyw)<br><sub>Mô hình logistic nhiều lớp — động lực mô hình sinh và xác suất softmax</sub> | [▶ Video 1](https://www.youtube.com/watch?v=-9YldVmpmPU)<br><sub>Multiclass Logistic Regression — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 2 | [Multiclass logistic model — direct discriminative approach](#node-bhochq3)<br><sub>Mô hình logistic nhiều lớp — tiếp cận phân biệt trực tiếp</sub> | [▶ Video 2](https://www.youtube.com/watch?v=RfrcgvaQmgU)<br><sub>Activation Derivative for Maximum Likelihood — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Section 4.3.4 — Maximum likelihood and cross-entropy error** · Mục 4.3.4 — Hợp lý cực đại và sai số cross-entropy | |
+| 3 | [Cross-entropy error — likelihood formulation with 1-of-K coding](#node-ndts6t4)<br><sub>Sai số cross-entropy — thiết lập hàm hợp lý với mã hóa 1-trong-K</sub> | [▶ Video 3](https://youtu.be/S4kORpAgTsQ)<br><sub>Từ Likelihood suy ra Multiclass Cross-Entropy Loss như thế nào?</sub> |
+| | **Section 4.3.4 — Gradient of the error function** · Mục 4.3.4 — Gradient của hàm sai số | |
+| 4 | [Error gradient — derivative with respect to weight vectors](#node-8j52rv4)<br><sub>Gradient sai số — đạo hàm theo các vector trọng số</sub> | [▶ Video 4](https://www.youtube.com/watch?v=SNbte9J7NL8)<br><sub>Gradient of Softmax Error Function — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Section 4.3.4 — Newton-Raphson optimization and Hessian** · Mục 4.3.4 — Tối ưu hóa Newton-Raphson và Hessian | |
+| 5 | [Newton-Raphson & Hessian — second-order parameter update](#node-y3mt2hk)<br><sub>Newton-Raphson & Hessian — cập nhật tham số bậc hai</sub> | [▶ Video 5](https://www.youtube.com/watch?v=Sz2QRKW9wLA) · [▶ Video 6](https://www.youtube.com/watch?v=kGoVAIslUsQ)<br><sub>Hessian for Multiclass Logistic Regression — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Vì Sao Ma Trận Hessian Của Multiclass Logistic Regression Gồm Các Block M×M (p2) ?</sub> |
 
 ---
 
@@ -26,7 +30,8 @@
 
 <a id="node-fbzfqyw"></a>
 
-## Multiclass Logistic Regression
+## Multiclass logistic model — generative motivation and softmax posterior
+<sub>Mô hình logistic nhiều lớp — động lực mô hình sinh và xác suất softmax</sub>
 
 > ▶ **Video 1/6** bắt đầu ở note này (note 1/5) · [Video 2 ↓](#node-bhochq3) · [🗺️ Bản đồ](#ban-do)
 
@@ -166,13 +171,14 @@
 > - Trong công thức (4.105), tác giả Bishop quy ước vector đặc trưng phi đã bao gồm phần tử bias (dummy feature phi_0 = 1) nên a_k được viết gọn là w_k^T phi; trong khai triển của bạn, hằng số -(1/2)mu_k^T Sigma^-1 mu_k + ln P(C_k) chính là trọng số định kiến (bias w_{k0}) đó.
 > - Việc lấy exp(ln(...)) rồi lại tách ra có phần hơi thừa bước đại số (chỉ cần triệt tiêu trực tiếp phần tử chung từ f(Phi|C_k)), nhưng kết quả cuối cùng hoàn toàn chính xác.
 
-**🔗 See also:** [PDF Gaussian Đa Biến](./124_the_gaussian_distribution.md#node-40ke7sj)
+**🔗 See also:** [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj)
 
 <br>
 
 <a id="node-bhochq3"></a>
 
-### Activation Derivative for Maximum Likelihood
+### Multiclass logistic model — direct discriminative approach
+<sub>Mô hình logistic nhiều lớp — tiếp cận phân biệt trực tiếp</sub>
 
 > ▶ **Video 2/6** bắt đầu ở note này (note 2/5) · [↑ Video 1](#node-fbzfqyw) · [Video 3 ↓](#node-ndts6t4) · [🗺️ Bản đồ](#ban-do)
 
@@ -329,13 +335,14 @@
 > - Ký hiệu phần tử ma trận đơn vị Ikj trong toán học và học máy thường được gọi là ký hiệu Kronecker delta (ký hiệu là δkj), mang ý nghĩa bằng 1 khi k = j và bằng 0 khi k ≠ j.
 > - Do các yk có tổng bằng 1 (ràng buộc simplex), ma trận Jacobian ∂y/∂a thực chất bị suy biến (rank tối đa là K - 1), phản ánh tính chất redundant/over-parameterized của hàm softmax nếu không cố định một w làm mốc.
 
-**🔗 See also:** [Gradient of Softmax Error Function](#node-8j52rv4) · [Hessian for Multiclass Logistic Regression](#node-y3mt2hk)
+**🔗 See also:** [Error gradient — derivative with respect to weight vectors](#node-8j52rv4) · [Newton-Raphson & Hessian — second-order parameter update](#node-y3mt2hk)
 
 <br>
 
 <a id="node-ndts6t4"></a>
 
-#### Multiclass Cross-Entropy Error Function
+#### Cross-entropy error — likelihood formulation with 1-of-K coding
+<sub>Sai số cross-entropy — thiết lập hàm hợp lý với mã hóa 1-trong-K</sub>
 
 > ▶ **Video 3/6** bắt đầu ở note này (note 3/5) · [↑ Video 2](#node-bhochq3) · [Video 4 ↓](#node-8j52rv4) · [🗺️ Bản đồ](#ban-do)
 
@@ -495,13 +502,14 @@
 > **💡 Deeper notes**
 > - Hàm phân phối này thực chất là phân phối Categorical (hay Multinoulli / Generalized Bernoulli). Dạng tích lũy thừa Π y_k^{t_k} tương tự như Bernoulli (y^t (1-y)^{1-t}) nhưng mở rộng cho K classes với ràng buộc vector t có đúng một phần tử bằng 1 và tổng y_k bằng 1.
 
-**🔗 See also:** [Hessian Approximation for Cross-Entropy](./542_outer_product_approximation.md#node-mjkv6do)
+**🔗 See also:** [Exercise 5.19 — derivation of Hessian matrix](./542_outer_product_approximation.md#node-mjkv6do)
 
 <br>
 
 <a id="node-8j52rv4"></a>
 
-##### Gradient of Softmax Error Function
+##### Error gradient — derivative with respect to weight vectors
+<sub>Gradient sai số — đạo hàm theo các vector trọng số</sub>
 
 > ▶ **Video 4/6** bắt đầu ở note này (note 4/5) · [↑ Video 3](#node-ndts6t4) · [Video 5 ↓](#node-y3mt2hk) · [🗺️ Bản đồ](#ban-do)
 
@@ -692,13 +700,14 @@
 > - Ký hiệu I_kj trong Bishop đóng vai trò là delta Kronecker (thường ký hiệu là δ_kj), bằng 1 khi k = j và bằng 0 khi k ≠ j.
 > - Trong bài toán phân loại nhiều lớp, hàm log-likelihood là hàm lồi (convex/concave) theo W nên không có cực trị địa phương (local minima), tuy nhiên nghiệm tối ưu không có dạng đóng (closed-form) nên cần dùng các thuật toán lặp như Newton-Raphson (IRLS) hoặc Gradient Descent.
 
-**🔗 See also:** [Activation Derivative for Maximum Likelihood](#node-bhochq3) · [Section 4.3.6 Canonical Link Functions](./436_canonical_link_function.md#node-tn8x82z)
+**🔗 See also:** [Multiclass logistic model — direct discriminative approach](#node-bhochq3) · [Section 4.3.6 — motivation and error gradient pattern](./436_canonical_link_function.md#node-tn8x82z)
 
 <br>
 
 <a id="node-y3mt2hk"></a>
 
-###### Hessian for Multiclass Logistic Regression
+###### Newton-Raphson & Hessian — second-order parameter update
+<sub>Newton-Raphson & Hessian — cập nhật tham số bậc hai</sub>
 
 > ▶ **Video 5–6/6** bắt đầu ở note này (note 5/5) · [↑ Video 4](#node-8j52rv4) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -1084,9 +1093,9 @@
 > **💡 Deeper notes**
 > - Về tính xác định: Sách trong phần text ghi 'positive definite' nhưng bài tập 4.20 lại yêu cầu chứng minh 'positive semidefinite' (bán dương). Điều này là do softmax có tính overparameterization (nếu cộng cùng một vector hằng số vào tất cả các wk thì xác suất y không đổi), dẫn đến Hessian có trị riêng bằng 0 (không khả nghịch trừ khi cố định một lớp làm chuẩn hoặc thêm L2 regularization).
 
-**🔗 See also:** [Activation Derivative for Maximum Likelihood](#node-bhochq3) · [Iterative Reweighted Least Squares](./433_iterative_reweighted_least_squares.md#node-q3zyd3g)
+**🔗 See also:** [Multiclass logistic model — direct discriminative approach](#node-bhochq3) · [Newton-Raphson for linear regression — motivation: quadratic log-likelihood](./433_iterative_reweighted_least_squares.md#node-q3zyd3g)
 
-🔗 **Video liên quan:** [Từ Likelihood suy ra Multiclass Cross-Entropy Loss như thế nào?](https://youtu.be/S4kORpAgTsQ) · [Đọc ghi chú: "Multiclass Cross-Entropy Error Function"](#node-ndts6t4)
+🔗 **Video liên quan:** [Từ Likelihood suy ra Multiclass Cross-Entropy Loss như thế nào?](https://youtu.be/S4kORpAgTsQ) · [Đọc ghi chú: "Cross-entropy error — likelihood formulation with 1-of-K coding"](#node-ndts6t4)
 
 <br>
 
