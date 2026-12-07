@@ -14,48 +14,55 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Phương pháp tìm Estimator](#node-zsuc7bv) |  |
-| 2 | [Phương pháp Moment](#node-8qfp0vx) |  |
-| 3 | [Phương pháp moment phân phối chuẩn](#node-bn68hte) |  |
-| 4 | [Phương pháp moment nhị thức](#node-3tj98mt) |  |
-| 5 | [Ước lượng Satterthwaite](#node-fosb15b) |  |
-| 6 | [Ước lượng bậc tự do Satterthwaite](#node-cm80dbi) |  |
-| 7 | [Ước lượng Satterthwaite dương](#node-z0ze1t9) |  |
-| 8 | [Ước lượng Hợp lý Tối đa](#node-wxp53go) | [▶ Video 1](https://www.youtube.com/watch?v=iy-3owjYDYI)<br><sub>Tại sao hàm likelihood là hàm của theta chứ không phải x?</sub> |
-| 9 | [Maximum Likelihood Estimator](#node-jkdovk5) |  |
-| 10 | [Khái niệm và nhược điểm MLE](#node-nhpym6g) |  |
-| 11 | [Điều kiện tìm MLE](#node-l9ary6g) |  |
-| 12 | [MLE Phân phối Chuẩn](#node-qe4w7u6) |  |
-| 13 | [Tìm MLE không đạo hàm](#node-276or8r) |  |
-| 14 | [Ước lượng hợp lý cực đại Bernoulli](#node-x4jgau5) |  |
-| 15 | [MLE có ràng buộc](#node-ochksqx) |  |
-| 16 | [Binomial MLE K chưa biết](#node-ejujagz) |  |
-| 17 | [Chứng minh tính bất biến MLE](#node-6d46egj) |  |
-| 18 | [Hàm hợp lý cảm ứng](#node-90k73p1) |  |
-| 19 | [Tính bất biến của MLE](#node-5fmoqr8) |  |
-| 20 | [Tính bất biến của MLE đa biến](#node-i829lwu) |  |
-| 21 | [MLEs phân phối chuẩn](#node-6nhtwtp) |  |
-| 22 | [Điều kiện đủ cực đại](#node-auqb0ls) |  |
-| 23 | [Hessian log likelihood chuẩn](#node-19nyc96) |  |
-| 24 | [Bất ổn định của ước lượng MLE](#node-tvdry6j) |  |
-| 25 | [Phương pháp Bayesian](#node-1zrz6du) |  |
-| 26 | [Phân phối hậu nghiệm](#node-pkhjlso) |  |
-| 27 | [Ước lượng Bayes Binomial](#node-c7vhpqt) |  |
-| 28 | [Ước lượng Bayes và Họ liên hợp](#node-tofw262) |  |
-| 29 | [Gia đình liên hợp](#node-ezdw2sh) |  |
-| 30 | [Ước lượng Bayes phân phối chuẩn](#node-5ldrh78) |  |
-| 31 | [Ước lượng Bayes và trọng số](#node-houeudi) |  |
-| 32 | [Thuật toán EM](#node-1mb63f8) |  |
-| 33 | [Tỷ lệ Poisson đa](#node-bgfmx4q) |  |
-| 34 | [MLE Tham số β, τ](#node-6yw5xf0) |  |
-| 35 | [Hàm likelihood không đầy đủ](#node-qi1xp1x) |  |
-| 36 | [Likelihood Dữ liệu Thiếu/Đủ](#node-5vtypth) |  |
-| 37 | [Hàm khả dĩ dữ liệu khuyết](#node-tkdapiz) |  |
-| 38 | [Thuật toán EM](#node-2vjmewo) |  |
-| 39 | [Tính toán E-step EM](#node-5xvjzb0) |  |
-| 40 | [Tối đa hóa hàm likelihood](#node-ryq60uz) |  |
-| 41 | [EM: Thay thế X1](#node-y9vv1u6) |  |
-| 42 | [Hội tụ thuật toán EM](#node-mkv4q7h) |  |
+| | **Introduction to finding estimators** · Mở đầu về các phương pháp tìm ước lượng | |
+| 1 | [Introduction — motivation for finding estimators](#node-zsuc7bv)<br><sub>Mở đầu — động lực tìm kiếm ước lượng</sub> |  |
+| | **Method of moments** · Phương pháp moment | |
+| 2 | [Method of moments — definition and general approach](#node-8qfp0vx)<br><sub>Phương pháp moment — định nghĩa và cách tiếp cận chung</sub> |  |
+| 3 | [Example 7.2.1 — normal distribution MOM estimators](#node-bn68hte)<br><sub>Ví dụ 7.2.1 — ước lượng MOM cho phân phối chuẩn</sub> |  |
+| 4 | [Example 7.2.2 — binomial distribution MOM estimators](#node-3tj98mt)<br><sub>Ví dụ 7.2.2 — ước lượng MOM cho phân phối nhị thức</sub> |  |
+| 5 | [Satterthwaite approximation — idea of moment matching](#node-fosb15b)<br><sub>Xấp xỉ Satterthwaite — Ý tưởng khớp moment</sub> |  |
+| 6 | [Satterthwaite approximation — degrees of freedom derivation](#node-cm80dbi)<br><sub>Xấp xỉ Satterthwaite — dẫn xuất bậc tự do</sub> |  |
+| 7 | [Satterthwaite approximation — estimation with positive coefficients](#node-z0ze1t9)<br><sub>Xấp xỉ Satterthwaite — ước lượng với hệ số dương</sub> |  |
+| | **Maximum likelihood estimators** · Ước lượng hợp lý cực đại | |
+| 8 | [MLE — motivation and connection to statistics](#node-wxp53go)<br><sub>MLE — động lực và mối liên hệ với thống kê</sub> | [▶ Video 1](https://www.youtube.com/watch?v=iy-3owjYDYI)<br><sub>Tại sao hàm likelihood là hàm của theta chứ không phải x?</sub> |
+| 9 | [Definition 7.2.4 — maximum likelihood estimator definition](#node-jkdovk5)<br><sub>Định nghĩa 7.2.4 — định nghĩa ước lượng hợp lý cực đại</sub> |  |
+| 10 | [MLE — parameter range and optimization drawbacks](#node-nhpym6g)<br><sub>MLE — miền tham số và nhược điểm tối ưu hóa</sub> |  |
+| 11 | [MLE — first-order necessary condition via calculus](#node-l9ary6g)<br><sub>MLE — điều kiện cần bậc nhất qua giải tích</sub> |  |
+| 12 | [Example 7.2.5 — normal distribution with known variance](#node-qe4w7u6)<br><sub>Ví dụ 7.2.5 — phân phối chuẩn với phương sai đã biết</sub> |  |
+| 13 | [MLE — maximization without differentiation overview](#node-276or8r)<br><sub>MLE — tổng quan tối đa hóa không dùng đạo hàm</sub> |  |
+| 14 | [Example 7.2.6 — bernoulli log-likelihood maximization](#node-x4jgau5)<br><sub>Ví dụ 7.2.6 — tối đa hóa log-likelihood của Bernoulli</sub> |  |
+| 15 | [Example 7.2.8 — normal MLE with restricted parameter space](#node-ochksqx)<br><sub>Ví dụ 7.2.8 — MLE chuẩn với không gian tham số bị ràng buộc</sub> |  |
+| 16 | [Binomial MLE — unknown number of trials k](#node-ejujagz)<br><sub>MLE nhị thức — số phép thử k chưa biết</sub> |  |
+| | **Invariance property of MLEs** · Tính bất biến của MLE | |
+| 17 | [Invariance property — one-to-one reparameterization](#node-6d46egj)<br><sub>Tính bất biến — trường hợp tham số hóa một-một</sub> |  |
+| 18 | [Invariance property — induced likelihood function definition](#node-90k73p1)<br><sub>Tính bất biến — định nghĩa hàm hợp lý cảm ứng</sub> |  |
+| 19 | [Theorem 7.2.10 — statement and proof of invariance property](#node-5fmoqr8)<br><sub>Định lý 7.2.10 — phát biểu và chứng minh tính bất biến</sub> |  |
+| 20 | [Theorem 7.2.10 — extension to multiparameter cases](#node-i829lwu)<br><sub>Định lý 7.2.10 — mở rộng cho trường hợp đa tham số</sub> |  |
+| | **Multiparameter MLE and optimization** · MLE đa tham số và tối ưu hóa | |
+| 21 | [Example 7.2.11 — normal MLE with both parameters unknown](#node-6nhtwtp)<br><sub>Ví dụ 7.2.11 — MLE chuẩn khi cả hai tham số chưa biết</sub> |  |
+| 22 | [Hessian conditions — second-order sufficiency for local maximum](#node-auqb0ls)<br><sub>Điều kiện Hessian — điều kiện đủ bậc hai cho cực đại cục bộ</sub> |  |
+| 23 | [Example 7.2.11 — checking Hessian for normal log-likelihood](#node-19nyc96)<br><sub>Ví dụ 7.2.11 — kiểm tra Hessian cho log-likelihood chuẩn</sub> |  |
+| 24 | [Numerical instability — sensitivity of MLE to small perturbations](#node-tvdry6j)<br><sub>Bất ổn định số học — độ nhạy của MLE với nhiễu nhỏ</sub> |  |
+| | **Bayes estimators** · Ước lượng Bayes | |
+| 25 | [Bayesian approach — concept and comparison with classical](#node-1zrz6du)<br><sub>Phương pháp Bayes — khái niệm và so sánh với cổ điển</sub> |  |
+| 26 | [Bayesian framework — prior, marginal, and posterior distributions](#node-pkhjlso)<br><sub>Khung lý thuyết Bayes — phân phối tiên nghiệm, biên và hậu nghiệm</sub> |  |
+| 27 | [Example 7.2.13 — binomial model with Beta prior derivation](#node-c7vhpqt)<br><sub>Ví dụ 7.2.13 — dẫn xuất mô hình nhị thức với tiên nghiệm Beta</sub> |  |
+| 28 | [Example 7.2.13 — posterior mean as weighted linear combination](#node-tofw262)<br><sub>Ví dụ 7.2.13 — trung bình hậu nghiệm dạng tổ hợp tuyến tính</sub> |  |
+| 29 | [Definition 7.2.15 — conjugate family definition and advantages](#node-ezdw2sh)<br><sub>Định nghĩa 7.2.15 — định nghĩa họ liên hợp và lợi thế</sub> |  |
+| 30 | [Example 7.2.16 — normal model with Normal prior setup](#node-5ldrh78)<br><sub>Ví dụ 7.2.16 — thiết lập mô hình chuẩn với tiên nghiệm chuẩn</sub> |  |
+| 31 | [Example 7.2.16 — precision-weighted posterior mean interpretation](#node-houeudi)<br><sub>Ví dụ 7.2.16 — Ý nghĩa trung bình hậu nghiệm theo trọng số độ chính xác</sub> |  |
+| | **The EM algorithm** · Thuật toán EM | |
+| 32 | [EM algorithm — motivation and iterative optimization approach](#node-1mb63f8)<br><sub>Thuật toán EM — động lực và cách tiếp cận lặp tối ưu</sub> |  |
+| 33 | [Example 7.2.17 — multiple Poisson rates problem formulation](#node-bgfmx4q)<br><sub>Ví dụ 7.2.17 — mô hình tỷ lệ Poisson đa biến</sub> |  |
+| 34 | [Example 7.2.17 — joint pmf and complete-data likelihood](#node-6yw5xf0)<br><sub>Ví dụ 7.2.17 — pmf đồng thời và hàm hợp lý dữ liệu đầy đủ</sub> |  |
+| 35 | [Incomplete-data likelihood — marginalization over missing data](#node-qi1xp1x)<br><sub>Hợp lý dữ liệu khuyết — tính tổng biên theo dữ liệu thiếu</sub> |  |
+| 36 | [Missing data likelihood — general relation between complete and incomplete](#node-5vtypth)<br><sub>Hợp lý dữ liệu thiếu — mối liên hệ tổng quát giữa dữ liệu đủ và thiếu</sub> |  |
+| 37 | [Example 7.2.17 — missing observation x1 likelihood equations](#node-tkdapiz)<br><sub>Ví dụ 7.2.17 — hệ phương trình hợp lý khi thiếu quan sát x1</sub> |  |
+| 38 | [EM algorithm — mathematical formulation with missing data](#node-2vjmewo)<br><sub>Thuật toán EM — công thức toán học khi thiếu dữ liệu</sub> |  |
+| 39 | [Example 7.2.17 — log-likelihood identity for E-step](#node-5xvjzb0)<br><sub>Ví dụ 7.2.17 — đồng nhất thức log-likelihood cho bước E</sub> |  |
+| 40 | [Example 7.2.17 — expectation step over missing variable X1](#node-ryq60uz)<br><sub>Ví dụ 7.2.17 — bước tính kỳ vọng theo biến khuyết X1</sub> |  |
+| 41 | [Example 7.2.17 — M-step and replacing X1 by conditional mean](#node-y9vv1u6)<br><sub>Ví dụ 7.2.17 — bước M và thay thế X1 bằng kỳ vọng có điều kiện</sub> |  |
+| 42 | [Theorem 7.2.20 — monotonicity and convergence of EM algorithm](#node-mkv4q7h)<br><sub>Định lý 7.2.20 — tính đơn điệu và sự hội tụ của thuật toán EM</sub> |  |
 
 </details>
 
@@ -67,7 +74,8 @@
 
 <a id="node-zsuc7bv"></a>
 
-## Phương pháp tìm Estimator
+## Introduction — motivation for finding estimators
+<sub>Mở đầu — động lực tìm kiếm ước lượng</sub>
 
 <p align="center"><kbd><img src="assets/hhj9x80s6cr.png" width="80%"></kbd></p>
 
@@ -95,7 +103,8 @@
 
 <a id="node-8qfp0vx"></a>
 
-### Phương pháp Moment
+### Method of moments — definition and general approach
+<sub>Phương pháp moment — định nghĩa và cách tiếp cận chung</sub>
 
 <p align="center"><kbd><img src="assets/7lb014a4ynl.png" width="80%"></kbd></p>
 
@@ -291,7 +300,8 @@
 
 <a id="node-bn68hte"></a>
 
-#### Phương pháp moment phân phối chuẩn
+#### Example 7.2.1 — normal distribution MOM estimators
+<sub>Ví dụ 7.2.1 — ước lượng MOM cho phân phối chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/ppz6p8xwmqq.png" width="80%"></kbd></p>
 
@@ -384,7 +394,8 @@
 
 <a id="node-3tj98mt"></a>
 
-##### Phương pháp moment nhị thức
+##### Example 7.2.2 — binomial distribution MOM estimators
+<sub>Ví dụ 7.2.2 — ước lượng MOM cho phân phối nhị thức</sub>
 
 <p align="center"><kbd><img src="assets/h2s8b3y9em5.png" width="80%"></kbd></p>
 
@@ -485,7 +496,8 @@
 
 <a id="node-fosb15b"></a>
 
-###### Ước lượng Satterthwaite
+###### Satterthwaite approximation — idea of moment matching
+<sub>Xấp xỉ Satterthwaite — Ý tưởng khớp moment</sub>
 
 <p align="center"><kbd><img src="assets/poj72ofq7a.png" width="80%"></kbd></p>
 
@@ -531,13 +543,14 @@
 > (vì ta biết Σi Yi tức là Σi aiYi với ai = 1, là Chi-square, thì ta đoán Σi aiYi cũng
 > sẽ là Chi-square)
 
-**🔗 See also:** [Bổ đề Chi-square](./53_sampling_from_the_normal_distribution.md#node-udtt0nq)
+**🔗 See also:** [Theorem 5.3.1 — lemma 5.3.2: properties of chi-squared distribution](./53_sampling_from_the_normal_distribution.md#node-udtt0nq)
 
 <br>
 
 <a id="node-cm80dbi"></a>
 
-###### Ước lượng bậc tự do Satterthwaite
+###### Satterthwaite approximation — degrees of freedom derivation
+<sub>Xấp xỉ Satterthwaite — dẫn xuất bậc tự do</sub>
 
 <p align="center"><kbd><img src="assets/rq0i98erxs.png" width="80%"></kbd></p>
 
@@ -796,7 +809,8 @@
 
 <a id="node-z0ze1t9"></a>
 
-###### Ước lượng Satterthwaite dương
+###### Satterthwaite approximation — estimation with positive coefficients
+<sub>Xấp xỉ Satterthwaite — ước lượng với hệ số dương</sub>
 
 <p align="center"><kbd><img src="assets/gqz1esnokl.png" width="80%"></kbd></p>
 
@@ -807,7 +821,8 @@
 
 <a id="node-wxp53go"></a>
 
-###### Ước lượng Hợp lý Tối đa
+###### MLE — motivation and connection to statistics
+<sub>MLE — động lực và mối liên hệ với thống kê</sub>
 
 > ▶ **Video 1/1** bắt đầu ở note này (note 8/42) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -887,7 +902,8 @@
 
 <a id="node-jkdovk5"></a>
 
-###### Maximum Likelihood Estimator
+###### Definition 7.2.4 — maximum likelihood estimator definition
+<sub>Định nghĩa 7.2.4 — định nghĩa ước lượng hợp lý cực đại</sub>
 
 <p align="center"><kbd><img src="assets/x9l8yv01l1i.png" width="80%"></kbd></p>
 
@@ -923,7 +939,8 @@
 
 <a id="node-nhpym6g"></a>
 
-###### Khái niệm và nhược điểm MLE
+###### MLE — parameter range and optimization drawbacks
+<sub>MLE — miền tham số và nhược điểm tối ưu hóa</sub>
 
 <p align="center"><kbd><img src="assets/j8lxxrn5por.png" width="80%"></kbd></p>
 
@@ -968,7 +985,8 @@
 
 <a id="node-l9ary6g"></a>
 
-###### Điều kiện tìm MLE
+###### MLE — first-order necessary condition via calculus
+<sub>MLE — điều kiện cần bậc nhất qua giải tích</sub>
 
 <p align="center"><kbd><img src="assets/b446ph3eu7k.png" width="80%"></kbd></p>
 
@@ -1010,7 +1028,8 @@
 
 <a id="node-qe4w7u6"></a>
 
-###### MLE Phân phối Chuẩn
+###### Example 7.2.5 — normal distribution with known variance
+<sub>Ví dụ 7.2.5 — phân phối chuẩn với phương sai đã biết</sub>
 
 <p align="center"><kbd><img src="assets/fb0pkpnqnsl.png" width="80%"></kbd></p>
 
@@ -1379,7 +1398,8 @@
 
 <a id="node-276or8r"></a>
 
-###### Tìm MLE không đạo hàm
+###### MLE — maximization without differentiation overview
+<sub>MLE — tổng quan tối đa hóa không dùng đạo hàm</sub>
 
 <p align="center"><kbd><img src="assets/bwa82yu9wdp.png" width="80%"></kbd></p>
 
@@ -1475,13 +1495,14 @@
 >
 > Vậy Θ^(𝐗)  = X̄(𝐗) chính là MLE
 
-**🔗 See also:** [Tính chất trung bình phương sai mẫu](./52_of_random_variables_from_a_random_sample.md#node-jhe69j5)
+**🔗 See also:** [Theorem 5.2.4 — proof: sample mean minimizes squared deviations](./52_of_random_variables_from_a_random_sample.md#node-jhe69j5)
 
 <br>
 
 <a id="node-x4jgau5"></a>
 
-###### Ước lượng hợp lý cực đại Bernoulli
+###### Example 7.2.6 — bernoulli log-likelihood maximization
+<sub>Ví dụ 7.2.6 — tối đa hóa log-likelihood của Bernoulli</sub>
 
 <p align="center"><kbd><img src="assets/7ees8gwzxm.png" width="80%"></kbd></p>
 
@@ -1783,7 +1804,8 @@
 
 <a id="node-ochksqx"></a>
 
-###### MLE có ràng buộc
+###### Example 7.2.8 — normal MLE with restricted parameter space
+<sub>Ví dụ 7.2.8 — MLE chuẩn với không gian tham số bị ràng buộc</sub>
 
 <p align="center"><kbd><img src="assets/zwdtl9h804.png" width="80%"></kbd></p>
 
@@ -1929,7 +1951,8 @@
 
 <a id="node-ejujagz"></a>
 
-###### Binomial MLE K chưa biết
+###### Binomial MLE — unknown number of trials k
+<sub>MLE nhị thức — số phép thử k chưa biết</sub>
 
 <p align="center"><kbd><img src="assets/5ydrnkgdfxl.png" width="80%"></kbd></p>
 
@@ -2163,7 +2186,8 @@
 
 <a id="node-6d46egj"></a>
 
-###### Chứng minh tính bất biến MLE
+###### Invariance property — one-to-one reparameterization
+<sub>Tính bất biến — trường hợp tham số hóa một-một</sub>
 
 <p align="center"><kbd><img src="assets/hqsotp6ta6l.png" width="80%"></kbd></p>
 
@@ -2251,13 +2275,14 @@
 >
 > Hay η_mle, cũng là τ(θ)_mle chính là τ(θ_mle)
 
-**🔗 See also:** [MLE of e-lambda with Delta Method](./101_point_estimation.md#node-jiyzyog)
+**🔗 See also:** [Example 10.1.17 — MLE of e^(-λ) and Delta method variance](./101_point_estimation.md#node-jiyzyog)
 
 <br>
 
 <a id="node-90k73p1"></a>
 
-###### Hàm hợp lý cảm ứng
+###### Invariance property — induced likelihood function definition
+<sub>Tính bất biến — định nghĩa hàm hợp lý cảm ứng</sub>
 
 <p align="center"><kbd><img src="assets/fssxyqrh2ln.png" width="80%"></kbd></p>
 
@@ -2342,7 +2367,8 @@
 
 <a id="node-5fmoqr8"></a>
 
-###### Tính bất biến của MLE
+###### Theorem 7.2.10 — statement and proof of invariance property
+<sub>Định lý 7.2.10 — phát biểu và chứng minh tính bất biến</sub>
 
 <p align="center"><kbd><img src="assets/evygwtzim4k.png" width="80%"></kbd></p>
 
@@ -2418,7 +2444,8 @@
 
 <a id="node-i829lwu"></a>
 
-###### Tính bất biến của MLE đa biến
+###### Theorem 7.2.10 — extension to multiparameter cases
+<sub>Định lý 7.2.10 — mở rộng cho trường hợp đa tham số</sub>
 
 <p align="center"><kbd><img src="assets/kotankbfy29.png" width="80%"></kbd></p>
 
@@ -2456,7 +2483,8 @@
 
 <a id="node-6nhtwtp"></a>
 
-###### MLEs phân phối chuẩn
+###### Example 7.2.11 — normal MLE with both parameters unknown
+<sub>Ví dụ 7.2.11 — MLE chuẩn khi cả hai tham số chưa biết</sub>
 
 <p align="center"><kbd><img src="assets/1sw2z3zod8n.png" width="80%"></kbd></p>
 
@@ -2646,13 +2674,14 @@
 >
 > CÁI NÀY CÓ MỘT KHÁI NIỆM MỚI PROFILE LIKELIHOOD của σ²
 
-**🔗 See also:** [Testing Linear Combinations of Means](./111_2_introduction_one_way_anova.md#node-gjyj05b)
+**🔗 See also:** [Theorem 11.2.6 — deriving the t-test via likelihood ratio test](./111_2_introduction_one_way_anova.md#node-gjyj05b)
 
 <br>
 
 <a id="node-auqb0ls"></a>
 
-###### Điều kiện đủ cực đại
+###### Hessian conditions — second-order sufficiency for local maximum
+<sub>Điều kiện Hessian — điều kiện đủ bậc hai cho cực đại cục bộ</sub>
 
 <p align="center"><kbd><img src="assets/jf8hbc691v.png" width="80%"></kbd></p>
 
@@ -2704,7 +2733,8 @@
 
 <a id="node-19nyc96"></a>
 
-###### Hessian log likelihood chuẩn
+###### Example 7.2.11 — checking Hessian for normal log-likelihood
+<sub>Ví dụ 7.2.11 — kiểm tra Hessian cho log-likelihood chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/vcaerbvdn3b.png" width="80%"></kbd></p>
 
@@ -2720,13 +2750,14 @@
 > Nhưng ý chính gs nói là có thể thấy tính toán rất dài. Do đó nên hạn chế tính
 > Hessian
 
-**🔗 See also:** [Ước lượng chệch MSE](./73_methods_of_evaluating_estimators.md#node-iyvngjt)
+**🔗 See also:** [MSE & bias — example: biased MLE of σ² has smaller MSE](./73_methods_of_evaluating_estimators.md#node-iyvngjt)
 
 <br>
 
 <a id="node-tvdry6j"></a>
 
-###### Bất ổn định của ước lượng MLE
+###### Numerical instability — sensitivity of MLE to small perturbations
+<sub>Bất ổn định số học — độ nhạy của MLE với nhiễu nhỏ</sub>
 
 <p align="center"><kbd><img src="assets/qg4t2e9um9.png" width="80%"></kbd></p>
 
@@ -2769,7 +2800,8 @@
 
 <a id="node-1zrz6du"></a>
 
-###### Phương pháp Bayesian
+###### Bayesian approach — concept and comparison with classical
+<sub>Phương pháp Bayes — khái niệm và so sánh với cổ điển</sub>
 
 <p align="center"><kbd><img src="assets/a198vc8vpxj.png" width="80%"></kbd></p>
 
@@ -2805,7 +2837,8 @@
 
 <a id="node-pkhjlso"></a>
 
-###### Phân phối hậu nghiệm
+###### Bayesian framework — prior, marginal, and posterior distributions
+<sub>Khung lý thuyết Bayes — phân phối tiên nghiệm, biên và hậu nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/82c8dlnno4g.png" width="80%"></kbd></p>
 
@@ -2849,7 +2882,8 @@
 
 <a id="node-c7vhpqt"></a>
 
-###### Ước lượng Bayes Binomial
+###### Example 7.2.13 — binomial model with Beta prior derivation
+<sub>Ví dụ 7.2.13 — dẫn xuất mô hình nhị thức với tiên nghiệm Beta</sub>
 
 <p align="center"><kbd><img src="assets/v35kvcbv2kb.png" width="80%"></kbd></p>
 
@@ -3016,13 +3050,14 @@
 > observed sample. f(p|y). Và vì nó là một phân phối xác suất, nên để estimate
 >  một điểm giá trị của nó thì lẽ tự nhiên nhất chính là lấy mean.
 
-**🔗 See also:** [Ước lượng Bayes Loss Tuyệt đối](./73_methods_of_evaluating_estimators.md#node-w61d148)
+**🔗 See also:** [Example 7.3.33 — statement: posterior median for Beta-Binomial under absolute loss](./73_methods_of_evaluating_estimators.md#node-w61d148)
 
 <br>
 
 <a id="node-tofw262"></a>
 
-###### Ước lượng Bayes và Họ liên hợp
+###### Example 7.2.13 — posterior mean as weighted linear combination
+<sub>Ví dụ 7.2.13 — trung bình hậu nghiệm dạng tổ hợp tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/hz5fhypwuor.png" width="80%"></kbd></p>
 
@@ -3076,7 +3111,8 @@
 
 <a id="node-ezdw2sh"></a>
 
-###### Gia đình liên hợp
+###### Definition 7.2.15 — conjugate family definition and advantages
+<sub>Định nghĩa 7.2.15 — định nghĩa họ liên hợp và lợi thế</sub>
 
 <p align="center"><kbd><img src="assets/3tg6uv8u3mw.png" width="80%"></kbd></p>
 
@@ -3108,7 +3144,8 @@
 
 <a id="node-5ldrh78"></a>
 
-###### Ước lượng Bayes phân phối chuẩn
+###### Example 7.2.16 — normal model with Normal prior setup
+<sub>Ví dụ 7.2.16 — thiết lập mô hình chuẩn với tiên nghiệm chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/8jz9ev6s7xn.png" width="80%"></kbd></p>
 
@@ -3391,13 +3428,14 @@
 >
 > θ^_B(x) = [τ² / (τ² + σ²)]x + [σ² / (τ² + σ²)]μ
 
-**🔗 See also:** [Ước lượng Bayes chuẩn](./73_methods_of_evaluating_estimators.md#node-vscj9eh) · [Luật quyết định kiểm định Bayesian](./82_method_of_finding_tests.md#node-zk8yeue) · [Phân phối hậu nghiệm Bayes Normal](./92_methods_of_finding_interval_estimators.md#node-s6b012i)
+**🔗 See also:** [Example 7.3.32 — calculation: normal posterior distribution and Bayes estimator](./73_methods_of_evaluating_estimators.md#node-vscj9eh) · [Example 8.2.7 — derivation of decision rule](./82_method_of_finding_tests.md#node-zk8yeue) · [Example 9.2.17 — posterior distribution for normal mean](./92_methods_of_finding_interval_estimators.md#node-s6b012i)
 
 <br>
 
 <a id="node-houeudi"></a>
 
-###### Ước lượng Bayes và trọng số
+###### Example 7.2.16 — precision-weighted posterior mean interpretation
+<sub>Ví dụ 7.2.16 — Ý nghĩa trung bình hậu nghiệm theo trọng số độ chính xác</sub>
 
 <p align="center"><kbd><img src="assets/osi9ys295tm.png" width="80%"></kbd></p>
 
@@ -3443,7 +3481,8 @@
 
 <a id="node-1mb63f8"></a>
 
-###### Thuật toán EM
+###### EM algorithm — motivation and iterative optimization approach
+<sub>Thuật toán EM — động lực và cách tiếp cận lặp tối ưu</sub>
 
 <p align="center"><kbd><img src="assets/zvfzcpjbwtp.png" width="80%"></kbd></p>
 
@@ -3463,7 +3502,8 @@
 
 <a id="node-bgfmx4q"></a>
 
-###### Tỷ lệ Poisson đa
+###### Example 7.2.17 — multiple Poisson rates problem formulation
+<sub>Ví dụ 7.2.17 — mô hình tỷ lệ Poisson đa biến</sub>
 
 <p align="center"><kbd><img src="assets/4i2il6mqpp5.png" width="80%"></kbd></p>
 
@@ -3499,7 +3539,8 @@
 
 <a id="node-6yw5xf0"></a>
 
-###### MLE Tham số β, τ
+###### Example 7.2.17 — joint pmf and complete-data likelihood
+<sub>Ví dụ 7.2.17 — pmf đồng thời và hàm hợp lý dữ liệu đầy đủ</sub>
 
 <p align="center"><kbd><img src="assets/tnnogk7tb3b.png" width="80%"></kbd></p>
 
@@ -3966,7 +4007,8 @@
 
 <a id="node-qi1xp1x"></a>
 
-###### Hàm likelihood không đầy đủ
+###### Incomplete-data likelihood — marginalization over missing data
+<sub>Hợp lý dữ liệu khuyết — tính tổng biên theo dữ liệu thiếu</sub>
 
 <p align="center"><kbd><img src="assets/rrhux4ze8dk.png" width="80%"></kbd></p>
 
@@ -4011,7 +4053,8 @@
 
 <a id="node-5vtypth"></a>
 
-###### Likelihood Dữ liệu Thiếu/Đủ
+###### Missing data likelihood — general relation between complete and incomplete
+<sub>Hợp lý dữ liệu thiếu — mối liên hệ tổng quát giữa dữ liệu đủ và thiếu</sub>
 
 <p align="center"><kbd><img src="assets/nk4r752n5rd.png" width="80%"></kbd></p>
 
@@ -4063,7 +4106,8 @@
 
 <a id="node-tkdapiz"></a>
 
-###### Hàm khả dĩ dữ liệu khuyết
+###### Example 7.2.17 — missing observation x1 likelihood equations
+<sub>Ví dụ 7.2.17 — hệ phương trình hợp lý khi thiếu quan sát x1</sub>
 
 <p align="center"><kbd><img src="assets/bsyk43shu97.png" width="80%"></kbd></p>
 
@@ -4116,7 +4160,8 @@
 
 <a id="node-2vjmewo"></a>
 
-###### Thuật toán EM
+###### EM algorithm — mathematical formulation with missing data
+<sub>Thuật toán EM — công thức toán học khi thiếu dữ liệu</sub>
 
 <p align="center"><kbd><img src="assets/arez7f1qq.png" width="80%"></kbd></p>
 
@@ -4328,7 +4373,8 @@
 
 <a id="node-5xvjzb0"></a>
 
-###### Tính toán E-step EM
+###### Example 7.2.17 — log-likelihood identity for E-step
+<sub>Ví dụ 7.2.17 — đồng nhất thức log-likelihood cho bước E</sub>
 
 <p align="center"><kbd><img src="assets/tbg3spejwgr.png" width="80%"></kbd></p>
 
@@ -4510,7 +4556,8 @@
 
 <a id="node-ryq60uz"></a>
 
-###### Tối đa hóa hàm likelihood
+###### Example 7.2.17 — expectation step over missing variable X1
+<sub>Ví dụ 7.2.17 — bước tính kỳ vọng theo biến khuyết X1</sub>
 
 <p align="center"><kbd><img src="assets/cs8ai68b6s.png" width="80%"></kbd></p>
 
@@ -4711,7 +4758,8 @@
 
 <a id="node-y9vv1u6"></a>
 
-###### EM: Thay thế X1
+###### Example 7.2.17 — M-step and replacing X1 by conditional mean
+<sub>Ví dụ 7.2.17 — bước M và thay thế X1 bằng kỳ vọng có điều kiện</sub>
 
 <p align="center"><kbd><img src="assets/pvqj30prsr.png" width="80%"></kbd></p>
 
@@ -4960,7 +5008,8 @@
 
 <a id="node-mkv4q7h"></a>
 
-###### Hội tụ thuật toán EM
+###### Theorem 7.2.20 — monotonicity and convergence of EM algorithm
+<sub>Định lý 7.2.20 — tính đơn điệu và sự hội tụ của thuật toán EM</sub>
 
 <p align="center"><kbd><img src="assets/6uaupljhakn.png" width="80%"></kbd></p>
 
