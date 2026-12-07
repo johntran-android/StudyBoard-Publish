@@ -1,6 +1,6 @@
 {
   "title": "Statistical Inference - Casella",
-  "publishedAt": 1796606530224,
+  "publishedAt": 1796670888106,
   "sections": [
     {
       "title": "📋 Overview",
@@ -337,6 +337,14 @@
   "totalImages": 1283,
   "videos": [
     {
+      "id": "OV40HUr1rCE",
+      "title": "Làm sao chứng minh luật Adam E[X] = E[E[X|Y]]?",
+      "uploadedAt": 1796665396105,
+      "at": [
+        "4.4 HIERARCHICAL MODEL & MIXTURE DISTRIBUTION"
+      ]
+    },
+    {
       "id": "poSnFMbZrPE",
       "title": "Làm sao chứng minh ước lượng nhất quán thông qua phương sai và bias?",
       "uploadedAt": 1796577349935,
@@ -357,9 +365,6 @@
       "title": "Làm sao logistic regression dự đoán thảm họa tàu Challenger ở 31°F?",
       "uploadedAt": 1796059360430,
       "at": [
-        "Section 12.3.2 Estimation",
-        "12.3.1 The Model",
-        "Section 12.3 Logistic Regression",
         "12.3 LOGISTIC REGRESSION"
       ]
     },
@@ -368,9 +373,6 @@
       "title": "Vì sao MLE của Logistic Regression không tồn tại với extreme data?",
       "uploadedAt": 1795824657667,
       "at": [
-        "Section 12.3.2 Estimation",
-        "12.3.1 The Model",
-        "Section 12.3 Logistic Regression",
         "12.3 LOGISTIC REGRESSION"
       ]
     },
@@ -379,9 +381,6 @@
       "title": "Xây dựng likelihood của Logistics Regression như thế nào? (phần 1)",
       "uploadedAt": 1795655700923,
       "at": [
-        "Section 12.3.2 Estimation",
-        "12.3.1 The Model",
-        "Section 12.3 Logistic Regression",
         "12.3 LOGISTIC REGRESSION"
       ]
     },
@@ -390,8 +389,6 @@
       "title": "Tham số alpha và beta trong logistic regression có ý nghĩa gì?",
       "uploadedAt": 1795466816174,
       "at": [
-        "12.3.1 The Model",
-        "Section 12.3 Logistic Regression",
         "12.3 LOGISTIC REGRESSION"
       ]
     },
@@ -400,8 +397,6 @@
       "title": "Vì sao hồi quy logistic và tuyến tính đều là GLM?",
       "uploadedAt": 1795304584598,
       "at": [
-        "12.3.1 The Model",
-        "Section 12.3 Logistic Regression",
         "12.3 LOGISTIC REGRESSION"
       ]
     },
