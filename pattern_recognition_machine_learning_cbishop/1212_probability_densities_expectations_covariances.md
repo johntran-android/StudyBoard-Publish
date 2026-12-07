@@ -1,8 +1,32 @@
 # 1.2.1&2 Probability densities & Expectations Covariances
 
-📊 **Progress:** `14` Notes | `18` Screenshots
+📊 **Progress:** `14` Notes | `18` Screenshots | `1` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**14 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Định nghĩa PDF](#node-ainsl7e)
+2. [Tính chất PDF](#node-ixxtyu8)
+3. [Định lý biến đổi hàm mật độ](#node-rprfk66)
+4. [Cực đại PDF và biến đổi](#node-t04pitw)
+5. [Hàm phân phối tích lũy](#node-vgduzcj)
+6. [Hàm mật độ đồng thời](#node-lzkvzf2)
+7. [Quy tắc tổng tích PDF](#node-1z352km)
+8. [Kì vọng hàm số](#node-nto2go4)
+9. [Xấp xỉ kì vọng](#node-z150bh8)
+10. [Kì vọng theo một biến](#node-tkufstj)
+11. [Kỳ vọng có điều kiện: Ước lượng Bayes](#node-hcodu2l)
+12. [Định nghĩa Variance](#node-n9nlkxk)
+13. [Covariance và biến độc lập](#node-umwxc6g)
+14. [Ma trận Hiệp Phương Sai](#node-jrsj465)
+
+---
+
 <a id="node-i5fw9bl"></a>
 
 <br>
@@ -620,6 +644,29 @@
 >
 >
 > chính là có dạng của E[f|y] = ∫p(x|y)f(x) đó.
+
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú rất tốt, liên hệ chính xác và sâu sắc khái niệm kỳ vọng có điều kiện với Bayes estimator (posterior mean) trong thống kê suy diễn.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"E_x[f|y] tức là kì vọng của f(x) wrt distribution của x."*
+>
+> Cần nêu rõ là kỳ vọng theo phân phối có điều kiện p(x|y) thay vì chỉ nói 'distribution của x', nhằm tránh nhầm lẫn với phân phối biên p(x).
+>
+> **2.** *"E[f|y] = ∫p(x|y)f(x) đó"*
+>
+> Biểu thức tích phân ở trường hợp biến liên tục bị thiếu vi phân tích phân dx (∫p(x|y)f(x)dx).
+>
+>
+> **✓ Strengths**
+> - Liên hệ thực tế và rất chính xác định nghĩa kỳ vọng có điều kiện với ước lượng Bayes dưới hàm tổn thất bình phương (squared error loss).
+> - Trình bày chuẩn xác mối quan hệ giữa tiên nghiệm (prior), hàm hợp lý (likelihood) và hậu nghiệm (posterior).
+>
+> **💡 Deeper notes**
+> - Kỳ vọng có điều kiện E[f(X)|Y=y] là một hàm của giá trị y đã biết (deterministic value), nhưng nếu xét E[f(X)|Y] thì bản thân nó là một biến ngẫu nhiên phụ thuộc vào biến ngẫu nhiên Y.
 
 <br>
 
