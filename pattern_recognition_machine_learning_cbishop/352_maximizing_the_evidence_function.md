@@ -3,6 +3,19 @@
 📊 **Progress:** `3` Notes | `4` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**3 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Section 3.5.2 Maximizing the Evidence Function](#node-nc5qxnz)
+2. [Iterative Estimation of Alpha](#node-vstyyq2)
+3. [Marginal Likelihood Maximization for Beta](#node-l71837c)
+
+---
+
 <a id="node-672b1t4"></a>
 
 <br>
