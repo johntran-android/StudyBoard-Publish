@@ -12,20 +12,29 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Tối ưu không ràng buộc](#node-azejzbf) |
-| 2 | [Bài toán khớp đường cong](#node-uw3qu1k) |
-| 3 | [Giải pháp: Toàn cục và Cục bộ](#node-hthgns2) |
-| 4 | [Cực tiểu địa phương và toàn cục](#node-54tf956) |
-| 5 | [Cực tiểu cục bộ: Gradient, Hessian](#node-slr4bzx) |
-| 6 | [Theorem 2.1 Taylor's theorem, Taylor theorem](#node-zekxi9u) |
-| 7 | [Điều kiện cần bậc nhất](#node-v0zxbya) |
-| 8 | [Điều kiện cần bậc hai](#node-lvmdfpg) |
-| 9 | [Chứng minh điều kiện đủ cấp hai](#node-4x41639) |
-| 10 | [Chứng minh điều kiện đủ bậc hai](#node-e5vd9lq) |
-| 11 | [Cực tiểu: cần, đủ, chặt](#node-qb85dvq) |
-| 12 | [Hàm lồi: Local minimizer là global](#node-9dw0mi9) |
-| 13 | [Điểm dừng và tối ưu toàn cục](#node-iqziy0r) |
-| 14 | [Minimizer hàm không trơn](#node-n5yeozz) |
+| | **Introduction to unconstrained optimization** · Mở đầu về tối ưu không ràng buộc |
+| 1 | [Introduction — problem formulation and algorithmic motivation](#node-azejzbf)<br><sub>Mở đầu — phát biểu bài toán và động lực thuật toán</sub> |
+| 2 | [Introduction — curve fitting example as unconstrained optimization](#node-uw3qu1k)<br><sub>Mở đầu — ví dụ khớp đường cong dạng tối ưu không ràng buộc</sub> |
+| | **Definitions of minimizers** · Định nghĩa các điểm cực tiểu |
+| 3 | [Minimizers — global and local minimizer definitions](#node-hthgns2)<br><sub>Điểm cực tiểu — định nghĩa cực tiểu toàn cục và cục bộ</sub> |
+| 4 | [Minimizers — weak, strict, and isolated local minimizers](#node-54tf956)<br><sub>Điểm cực tiểu — cực tiểu cục bộ yếu, ngặt và cô lập</sub> |
+| | **Theorem 2.1 — Taylor's theorem** · Định lý 2.1 — Định lý Taylor |
+| 5 | [Theorem 2.1 — motivation: using gradient and Hessian](#node-slr4bzx)<br><sub>Định lý 2.1 — động lực: dùng gradient và Hessian</sub> |
+| 6 | [Theorem 2.1 — multivariate mean value theorem derivation](#node-zekxi9u)<br><sub>Định lý 2.1 — suy dẫn định lý giá trị trung bình đa biến</sub> |
+| | **Theorem 2.2 — First-order necessary condition** · Định lý 2.2 — Điều kiện cần bậc nhất |
+| 7 | [Theorem 2.2 — statement and proof by contradiction](#node-v0zxbya)<br><sub>Định lý 2.2 — phát biểu và chứng minh phản chứng</sub> |
+| | **Theorem 2.3 — Second-order necessary condition** · Định lý 2.3 — Điều kiện cần bậc hai |
+| 8 | [Theorem 2.3 — statement and proof by contradiction](#node-lvmdfpg)<br><sub>Định lý 2.3 — phát biểu và chứng minh phản chứng</sub> |
+| | **Theorem 2.4 — Second-order sufficient conditions** · Định lý 2.4 — Điều kiện đủ bậc hai |
+| 9 | [Theorem 2.4 — proof (1/2): positive definiteness in a neighborhood](#node-4x41639)<br><sub>Định lý 2.4 — chứng minh (1/2): xác định dương trong lân cận</sub> |
+| 10 | [Theorem 2.4 — proof (2/2): taylor expansion yields strict minimality](#node-e5vd9lq)<br><sub>Định lý 2.4 — chứng minh (2/2): khai triển Taylor suy ra cực tiểu ngặt</sub> |
+| | **Optimality conditions** · Điều kiện tối ưu |
+| 11 | [Optimality conditions — comparison of necessary and sufficient conditions](#node-qb85dvq)<br><sub>Điều kiện tối ưu — so sánh điều kiện cần và điều kiện đủ</sub> |
+| | **Theorem 2.5 — Minimizers of convex functions** · Định lý 2.5 — Cực tiểu của hàm lồi |
+| 12 | [Theorem 2.5 — proof: local minimizer is global minimizer](#node-9dw0mi9)<br><sub>Định lý 2.5 — chứng minh: cực tiểu cục bộ là cực tiểu toàn cục</sub> |
+| 13 | [Theorem 2.5 — proof: stationary point is global minimizer](#node-iqziy0r)<br><sub>Định lý 2.5 — chứng minh: điểm dừng là cực tiểu toàn cục</sub> |
+| | **Nonsmooth optimization** · Tối ưu không trơn |
+| 14 | [Nonsmooth optimization — piecewise smooth functions](#node-n5yeozz)<br><sub>Tối ưu không trơn — hàm trơn từng đoạn</sub> |
 
 ---
 
@@ -38,7 +47,8 @@
 
 <a id="node-azejzbf"></a>
 
-## Tối ưu không ràng buộc
+## Introduction — problem formulation and algorithmic motivation
+<sub>Mở đầu — phát biểu bài toán và động lực thuật toán</sub>
 
 <p align="center"><kbd><img src="assets/oomhdoxvaf.png" width="80%"></kbd></p>
 
@@ -77,7 +87,8 @@
 
 <a id="node-uw3qu1k"></a>
 
-### Bài toán khớp đường cong
+### Introduction — curve fitting example as unconstrained optimization
+<sub>Mở đầu — ví dụ khớp đường cong dạng tối ưu không ràng buộc</sub>
 
 <p align="center"><kbd><img src="assets/0c7tnyhff7h5.png" width="80%"></kbd></p>
 
@@ -128,7 +139,8 @@
 
 <a id="node-hthgns2"></a>
 
-#### Giải pháp: Toàn cục và Cục bộ
+#### Minimizers — global and local minimizer definitions
+<sub>Điểm cực tiểu — định nghĩa cực tiểu toàn cục và cục bộ</sub>
 
 <p align="center"><kbd><img src="assets/flazr7hbqhm.png" width="80%"></kbd></p>
 
@@ -172,7 +184,8 @@
 
 <a id="node-54tf956"></a>
 
-##### Cực tiểu địa phương và toàn cục
+##### Minimizers — weak, strict, and isolated local minimizers
+<sub>Điểm cực tiểu — cực tiểu cục bộ yếu, ngặt và cô lập</sub>
 
 <p align="center"><kbd><img src="assets/as8y0ou4k94.png" width="80%"></kbd></p>
 
@@ -234,7 +247,8 @@
 
 <a id="node-slr4bzx"></a>
 
-###### Cực tiểu cục bộ: Gradient, Hessian
+###### Theorem 2.1 — motivation: using gradient and Hessian
+<sub>Định lý 2.1 — động lực: dùng gradient và Hessian</sub>
 
 <p align="center"><kbd><img src="assets/5zd2troi6wm.png" width="80%"></kbd></p>
 
@@ -262,7 +276,8 @@
 
 <a id="node-zekxi9u"></a>
 
-###### Theorem 2.1 Taylor's theorem, Taylor theorem
+###### Theorem 2.1 — multivariate mean value theorem derivation
+<sub>Định lý 2.1 — suy dẫn định lý giá trị trung bình đa biến</sub>
 
 <p align="center"><kbd><img src="assets/zx5jjl59d0h.png" width="80%"></kbd></p>
 
@@ -466,13 +481,14 @@
 >
 > Học sinh đã nắm vững mục đích của Định lý Taylor và mối liên hệ của nó với Định lý Giá trị Trung bình một biến, cùng với cách biểu diễn điểm trung gian (X + T * P). Tuy nhiên, bài giải còn thiếu các điều kiện quan trọng của định lý và hoàn toàn bỏ qua việc giải thích công thức 2.5 và 2.6, vốn là một phần đáng kể của tài liệu gốc.
 
-**🔗 See also:** [Nguyên lý phương pháp Quasi-Newton](./22_funds_of_unconstrained_optim_overview_of_algorithms.md#node-p3pvsbu) · [Chứng minh theorem 4.5](./42_trust_region_methods_global_convergence.md#node-oli585n) · [Ôn lại Taylor's theorem](./61_the_bfgs_method.md#node-qy13j57) · [Quasi-Newton bất biến tỉ lệ](./61_the_bfgs_method.md#node-j54km63) · [KKT Conditions and Dual Problem](./129_duality.md#node-5koe9af)
+**🔗 See also:** [Quasi-Newton — gradient change and curvature information](./22_funds_of_unconstrained_optim_overview_of_algorithms.md#node-p3pvsbu) · [Theorem 4.5 — proof (1/3): taylor bound on predicted reduction error](./42_trust_region_methods_global_convergence.md#node-oli585n) · [Secant equation — derivation from Taylor's theorem](./61_the_bfgs_method.md#node-qy13j57) · [Secant equation — rationale for matching gradients at adjacent iterates](./61_the_bfgs_method.md#node-j54km63) · [Theorem 12.12 — proof: convexity of Lagrangian](./129_duality.md#node-5koe9af)
 
 <br>
 
 <a id="node-v0zxbya"></a>
 
-###### Điều kiện cần bậc nhất
+###### Theorem 2.2 — statement and proof by contradiction
+<sub>Định lý 2.2 — phát biểu và chứng minh phản chứng</sub>
 
 <p align="center"><kbd><img src="assets/p6wu52tel0q.png" width="80%"></kbd></p>
 
@@ -593,7 +609,8 @@
 
 <a id="node-lvmdfpg"></a>
 
-###### Điều kiện cần bậc hai
+###### Theorem 2.3 — statement and proof by contradiction
+<sub>Định lý 2.3 — phát biểu và chứng minh phản chứng</sub>
 
 <p align="center"><kbd><img src="assets/j2wmgdy7hd.png" width="80%"></kbd></p>
 
@@ -682,7 +699,8 @@
 
 <a id="node-4x41639"></a>
 
-###### Chứng minh điều kiện đủ cấp hai
+###### Theorem 2.4 — proof (1/2): positive definiteness in a neighborhood
+<sub>Định lý 2.4 — chứng minh (1/2): xác định dương trong lân cận</sub>
 
 <p align="center"><kbd><img src="assets/lpl5g4sazb.png" width="80%"></kbd></p>
 
@@ -728,7 +746,8 @@
 
 <a id="node-e5vd9lq"></a>
 
-###### Chứng minh điều kiện đủ bậc hai
+###### Theorem 2.4 — proof (2/2): taylor expansion yields strict minimality
+<sub>Định lý 2.4 — chứng minh (2/2): khai triển Taylor suy ra cực tiểu ngặt</sub>
 
 <p align="center"><kbd><img src="assets/12pt8297t9v.png" width="80%"></kbd></p>
 
@@ -774,7 +793,8 @@
 
 <a id="node-qb85dvq"></a>
 
-###### Cực tiểu: cần, đủ, chặt
+###### Optimality conditions — comparison of necessary and sufficient conditions
+<sub>Điều kiện tối ưu — so sánh điều kiện cần và điều kiện đủ</sub>
 
 <p align="center"><kbd><img src="assets/6qlfsdh6c8f.png" width="80%"></kbd></p>
 
@@ -833,7 +853,8 @@
 
 <a id="node-9dw0mi9"></a>
 
-###### Hàm lồi: Local minimizer là global
+###### Theorem 2.5 — proof: local minimizer is global minimizer
+<sub>Định lý 2.5 — chứng minh: cực tiểu cục bộ là cực tiểu toàn cục</sub>
 
 <p align="center"><kbd><img src="assets/psau3tzsxt.png" width="80%"></kbd></p>
 
@@ -870,7 +891,8 @@
 
 <a id="node-iqziy0r"></a>
 
-###### Điểm dừng và tối ưu toàn cục
+###### Theorem 2.5 — proof: stationary point is global minimizer
+<sub>Định lý 2.5 — chứng minh: điểm dừng là cực tiểu toàn cục</sub>
 
 <p align="center"><kbd><img src="assets/kf86c32m69c.png" width="80%"></kbd></p>
 
@@ -916,13 +938,14 @@
 > Và giáo sư nhận xét: Như mọi thuật toán đều tìm kiếm điểm gradient
 > vanish
 
-**🔗 See also:** [Two-dimensional Subspace Minimizaᵀion](./41_trust_region_methods_algorithms_based_on_the_cauchy_point.md#node-nk72thi)
+**🔗 See also:** [2D subspace minimization — motivation and search space expansion](./41_trust_region_methods_algorithms_based_on_the_cauchy_point.md#node-nk72thi)
 
 <br>
 
 <a id="node-n5yeozz"></a>
 
-###### Minimizer hàm không trơn
+###### Nonsmooth optimization — piecewise smooth functions
+<sub>Tối ưu không trơn — hàm trơn từng đoạn</sub>
 
 <p align="center"><kbd><img src="assets/4uwl1oke9ae.png" width="80%"></kbd></p>
 
