@@ -3,6 +3,20 @@
 📊 **Progress:** `4` Notes | `4` Screenshots | `4` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**4 note · 3 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Section 4.3.6 Canonical Link Functions](#node-tn8x82z)
+2. [Conditional Mean in Exponential Family](#node-tp0pbj6) · ▶ [Video 1: Conditional Mean in Exponential Family](https://www.youtube.com/watch?v=IGptJPe9ENw)
+3. [Generalized Linear Models Likelihood](#node-94u51hz) · ▶ [Video 2: Generalized Linear Models Likelihood](https://www.youtube.com/watch?v=4_PShg7dBDo)
+4. [Canonical Link Function Gradient](#node-17q6goh) · ▶ [Video 3: Canonical Link Function Gradient](https://www.youtube.com/watch?v=K9QxrW2g1z4)
+
+---
+
 <a id="node-vnbkj4t"></a>
 
 <br>
@@ -44,6 +58,8 @@
 <a id="node-tp0pbj6"></a>
 
 ### Conditional Mean in Exponential Family
+
+> ▶ **Video 1/3** bắt đầu ở note này (note 2/4) · [Video 2 ↓](#node-94u51hz) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/eggki7qvnjc.png" width="80%"></kbd></p>
 
@@ -200,6 +216,8 @@
 
 #### Generalized Linear Models Likelihood
 
+> ▶ **Video 2/3** bắt đầu ở note này (note 3/4) · [↑ Video 1](#node-tp0pbj6) · [Video 3 ↓](#node-17q6goh) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/pkass4l6iic.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -300,6 +318,8 @@
 <a id="node-17q6goh"></a>
 
 ##### Canonical Link Function Gradient
+
+> ▶ **Video 3/3** bắt đầu ở note này (note 4/4) · [↑ Video 2](#node-94u51hz) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/7itw3kp0lwm.png" width="80%"></kbd></p>
 
