@@ -3,6 +3,57 @@
 📊 **Progress:** `34` Notes | `35` Screenshots | `2` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**35 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 35 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Đánh giá ước lượng khoảng](#node-f8q4lwy) |
+| 2 | [Tối ưu độ dài khoảng tin cậy](#node-axekpmc) |
+| 3 | [Khoảng tin cậy ngắn nhất](#node-wmx5181) |
+| 4 | [Đoạn ngắn nhất PDF đơn đỉnh](#node-ah69d2y) |
+| 5 | [Chứng minh xác suất đoạn ngắn nhất](#node-smdxtqa) |
+| 6 | [Khoảng tin cậy tối ưu](#node-uj1aylo) |
+| 7 | [Tối ưu hóa kỳ vọng độ dài](#node-cu30bvl) |
+| 8 | [Khoảng tin cậy ngắn nhất β](#node-p0wtclz) |
+| 9 | [Điều kiện khoảng tin cậy tối ưu](#node-g482p67) |
+| 10 | [Khoảng ngắn nhất: Trục và Tổng thể](#node-fiappqb) |
+| 11 | [Tính tối ưu liên quan kiểm định](#node-x4e1c5a) |
+| 12 | [Xác suất phủ sai](#node-fulf1oe) |
+| 13 | [Tập tin cậy UMA và UMP](#node-z5fk0x6) |
+| 14 | [Định lý 9.3.5: UMA Confidence Set](#node-3nnpc36) |
+| 15 | [UMA từ kiểm định UMP](#node-6ofz752) |
+| 16 | [UMA từ Test UMP](#node-xumc7wb) |
+| 17 | [Tính không chệch kiểm định ước lượng](#node-ve55c6x) |
+| 18 | [Tập tin cậy không chệch](#node-h64j2oo) |
+| 19 | [Khoảng tin cậy không chệch](#node-d8pc9jk) |
+| 20 | [Neyman-shortest: Chiều dài khoảng tin cậy](#node-fvhd1du) |
+| 21 | [Chứng minh kỳ vọng độ dài C(X)](#node-5q122qr) |
+| 22 | [Tối ưu chiều dài khoảng tin cậy](#node-n3etvsm) |
+| 23 | [Tối ưu khoảng tin cậy Bayesian](#node-qthljbf) |
+| 24 | [Vùng HPD và Likelihood](#node-1e5nbsx) |
+| 25 | [Vùng HPD Poisson](#node-yh9h8wy) |
+| 26 | [Vùng HPD bất đối xứng](#node-xyjk0o1) |
+| 27 | [Tối ưu hàm mất mát](#node-um19bvy) |
+| 28 | [Hàm quyết định C(x)](#node-9e0albh) |
+| 29 | [Hàm mất mát ước lượng khoảng](#node-3nhar2c) |
+| 30 | [Hàm mất mát và rủi ro](#node-9qgprpf) |
+| 31 | [Hàm rủi ro: Kiểm soát Trade-off](#node-phc7we9) |
+| 32 | [Rủi ro ước lượng khoảng chuẩn](#node-9p4wibq) |
+| 33 | [Ước lượng khoảng tối ưu](#node-q5o5180) |
+| 34 | [Lý thuyết quyết định ước lượng khoảng](#node-kwm81pf) |
+| 35 | [Vấn đề hình dạng tập hợp](#node-nwk4rki) |
+
+</details>
+
+---
+
 <a id="node-osahc74"></a>
 
 <br>
