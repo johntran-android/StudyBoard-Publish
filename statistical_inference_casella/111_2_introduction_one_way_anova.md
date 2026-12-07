@@ -14,32 +14,40 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Section 11.1 Introduction](#node-lnkp84f) |  |
-| 2 | [Simple Linear Regression Overview](#node-7xs67e7) |  |
-| 3 | [Oneway Analysis of Variance](#node-bbj2x4f) |  |
-| 4 | [Example 11.2.1 Oneway ANOVA](#node-c5xww9y) |  |
-| 5 | [The Overparameterized Model](#node-je4gy3i) |  |
-| 6 | [Definition 11.2.2 Identifiability](#node-1kxg1d6) |  |
-| 7 | [Identifiability in ANOVA Models](#node-u0vqhxl) |  |
-| 8 | [Oneway ANOVA Assumptions](#node-2zo08q5) |  |
-| 9 | [Section 11.2 Oneway Analysis of Variance](#node-cdum9ns) |  |
-| 10 | [The Classic ANOVA Hypothesis](#node-lcqp7ha) |  |
-| 11 | [Inverting Tests for Confidence Regions](#node-5s0xpks) | [▶ Video 1](https://www.youtube.com/watch?v=iyUvmtl4bpg) |
-| 12 | [Breaking Down ANOVA Hypotheses](#node-nxn6q1i) |  |
-| 13 | [Definition 11.2.4 Contrasts and Linear Combinations](#node-ib6av8x) |  |
-| 14 | [Theorem 11.2.5 Parameter Contrasts](#node-480xxk5) |  |
-| 15 | [ANOVA Hypotheses via Contrasts](#node-tfggl48) |  |
-| 16 | [Section 11.2.3 Linear Combinations of Means](#node-k4sw356) |  |
-| 17 | [Oneway ANOVA Assumptions](#node-tp60spi) | [▶ Video 2](https://www.youtube.com/watch?v=LLi-ShGm1AI) |
-| 18 | [Pooled Estimator and Student t Distribution](#node-680r0w1) | [▶ Video 3](https://www.youtube.com/watch?v=ecVQI3CJzPc) |
-| 19 | [Testing Linear Combinations of Means](#node-gjyj05b) | [▶ Video 4](https://www.youtube.com/watch?v=7zjlggrD-iQ)<br><sub>Làm sao dẫn xuất quy tắc t-test từ Likelihood Ratio Test?</sub> |
-| 20 | [Kiểm định ANOVA size α](#node-a1xjk4i) |  |
-| 21 | [Confidence Interval for Linear Combinations](#node-b20gnve) |  |
-| 22 | [Nội dung xem lại sau](#node-g1b4gie) |  |
-| 23 | [Section 11.2.4 The ANOVA F Test](#node-yhgppns) |  |
-| 24 | [Union-Intersection Test in ANOVA](#node-bcxrmfx) |  |
-| 25 | [Lemma 11.2.7 Contrast Maximization (bản sao)](#node-fmkt4vb) |  |
-| 26 | [Maximizing the Contrast T-Statistic](#node-o4n9nrm) |  |
+| | **Section 11.1 — Introduction to linear models** · Mục 11.1 — Giới thiệu về mô hình tuyến tính | |
+| 1 | [Section 11.1 — modeling responses with covariates and parameters](#node-lnkp84f)<br><sub>Mục 11.1 — mô hình hóa biến ngẫu nhiên với biến hiệp biến</sub> |  |
+| 2 | [Section 11.1 — overview of simple linear regression](#node-7xs67e7)<br><sub>Mục 11.1 — tổng quan về hồi quy tuyến tính đơn</sub> |  |
+| | **Section 11.2 — Oneway ANOVA model formulation** · Mục 11.2 — Xây dựng mô hình ANOVA một nhân tố | |
+| 3 | [Oneway ANOVA — cell means model formulation](#node-bbj2x4f)<br><sub>ANOVA một nhân tố — xây dựng mô hình số trung bình ô</sub> |  |
+| 4 | [Example 11.2.1 — data structure and treatment means](#node-c5xww9y)<br><sub>Ví dụ 11.2.1 — cấu trúc dữ liệu và trung bình nghiệm thức</sub> |  |
+| 5 | [Oneway ANOVA — the overparameterized model](#node-je4gy3i)<br><sub>ANOVA một nhân tố — mô hình thừa tham số</sub> |  |
+| | **Definition 11.2.2 — Identifiability** · Định nghĩa 11.2.2 — Tính định danh (identifiability) | |
+| 6 | [Definition 11.2.2 — definition of parameter identifiability](#node-1kxg1d6)<br><sub>Định nghĩa 11.2.2 — định nghĩa tính định danh của tham số</sub> |  |
+| 7 | [Definition 11.2.2 — identifiability in ANOVA model parameterizations](#node-u0vqhxl)<br><sub>Định nghĩa 11.2.2 — tính định danh giữa các dạng mô hình ANOVA</sub> |  |
+| | **Section 11.2 — Oneway ANOVA assumptions and robustness** · Mục 11.2 — Giả định và tính bền vững của ANOVA một nhân tố | |
+| 8 | [ANOVA assumptions — error distribution assumptions in oneway ANOVA](#node-2zo08q5)<br><sub>Giả định ANOVA — các giả định sai số trong ANOVA một nhân tố</sub> |  |
+| 9 | [ANOVA assumptions — variance homogeneity, transformation, and robustness](#node-cdum9ns)<br><sub>Giả định ANOVA — tính đồng nhất phương sai, biến đổi và độ bền vững</sub> |  |
+| | **Section 11.2 — The classic ANOVA hypothesis** · Mục 11.2 — Giả thuyết ANOVA cổ điển | |
+| 10 | [ANOVA hypothesis — null hypothesis and testing versus estimation](#node-lcqp7ha)<br><sub>Giả thuyết ANOVA — giả thuyết không và so sánh kiểm định với ước lượng</sub> |  |
+| 11 | [ANOVA hypothesis — test inversion for confidence regions](#node-5s0xpks)<br><sub>Giả thuyết ANOVA — đảo ngược kiểm định để tìm vùng tin cậy</sub> | [▶ Video 1](https://www.youtube.com/watch?v=iyUvmtl4bpg)<br><sub>Inverting Tests for Confidence Regions — Statistical Inference - Casella</sub> |
+| 12 | [ANOVA hypothesis — decomposing hypotheses via union-intersection](#node-nxn6q1i)<br><sub>Giả thuyết ANOVA — phân rã giả thuyết bằng phương pháp hợp-giao</sub> |  |
+| | **Definition 11.2.4 & Theorem 11.2.5 — Contrasts** · Định nghĩa 11.2.4 & Định lý 11.2.5 — Tương phản (contrasts) | |
+| 13 | [Definition 11.2.4 — definition of parameter contrasts](#node-ib6av8x)<br><sub>Định nghĩa 11.2.4 — định nghĩa tổ hợp tương phản</sub> |  |
+| 14 | [Theorem 11.2.5 — equivalence of equal means and zero contrasts](#node-480xxk5)<br><sub>Định lý 11.2.5 — tính tương đương giữa trung bình bằng nhau và tương phản triệt tiêu</sub> |  |
+| 15 | [Theorem 11.2.5 — expressing ANOVA hypotheses via contrasts](#node-tfggl48)<br><sub>Định lý 11.2.5 — biểu diễn giả thuyết ANOVA qua các tương phản</sub> |  |
+| | **Theorem 11.2.6 — Inference for linear combinations of means** · Định lý 11.2.6 — Suy luận cho tổ hợp tuyến tính các giá trị trung bình | |
+| 16 | [Theorem 11.2.6 — motivation for linear combinations of means](#node-k4sw356)<br><sub>Định lý 11.2.6 — động lực nghiên cứu tổ hợp tuyến tính các trung bình</sub> |  |
+| 17 | [Theorem 11.2.6 — normality of cell means and linear combinations](#node-tp60spi)<br><sub>Định lý 11.2.6 — tính chuẩn của trung bình mẫu từng nhóm và tổ hợp tuyến tính</sub> | [▶ Video 2](https://www.youtube.com/watch?v=LLi-ShGm1AI)<br><sub>Oneway ANOVA Assumptions — Statistical Inference - Casella</sub> |
+| 18 | [Theorem 11.2.6 — pooled variance estimator and Student t distribution](#node-680r0w1)<br><sub>Định lý 11.2.6 — ước lượng phương sai gộp và phân phối Student t</sub> | [▶ Video 3](https://www.youtube.com/watch?v=ecVQI3CJzPc)<br><sub>Pooled Estimator and Student t Distribution — Statistical Inference - Casella</sub> |
+| 19 | [Theorem 11.2.6 — deriving the t-test via likelihood ratio test](#node-gjyj05b)<br><sub>Định lý 11.2.6 — dẫn xuất kiểm định t bằng phương pháp tỷ số hợp lý</sub> | [▶ Video 4](https://www.youtube.com/watch?v=7zjlggrD-iQ)<br><sub>Làm sao dẫn xuất quy tắc t-test từ Likelihood Ratio Test?</sub> |
+| 20 | [Theorem 11.2.6 — size alpha test for linear combinations of means](#node-a1xjk4i)<br><sub>Định lý 11.2.6 — kiểm định kích thước alpha cho tổ hợp tuyến tính trung bình</sub> |  |
+| 21 | [Theorem 11.2.6 — confidence intervals for linear combinations of means](#node-b20gnve)<br><sub>Định lý 11.2.6 — khoảng tin cậy cho tổ hợp tuyến tính các trung bình</sub> |  |
+| 22 | [Theorem 11.2.6 — two-sample mean difference as a contrast test](#node-g1b4gie)<br><sub>Định lý 11.2.6 — kiểm định sai khác hai trung bình dưới dạng tương phản</sub> |  |
+| | **Section 11.2.4 — The ANOVA F test via union-intersection** · Mục 11.2.4 — Kiểm định F trong ANOVA qua phương pháp hợp-giao | |
+| 23 | [ANOVA F test — expressing the global null as an intersection](#node-yhgppns)<br><sub>Kiểm định F trong ANOVA — biểu diễn giả thuyết không dưới dạng giao các giả thuyết con</sub> |  |
+| 24 | [ANOVA F test — constructing the union-intersection test statistic](#node-bcxrmfx)<br><sub>Kiểm định F trong ANOVA — xây dựng thống kê kiểm định hợp-giao</sub> |  |
+| 25 | [Lemma 11.2.7 — cauchy-Schwarz inequality for contrast maximization](#node-fmkt4vb)<br><sub>Bổ đề 11.2.7 — bất đẳng thức Cauchy-Schwarz dùng để cực đại hóa tương phản</sub> |  |
+| 26 | [ANOVA F test — maximized contrast statistic and the F distribution](#node-o4n9nrm)<br><sub>Kiểm định F trong ANOVA — thống kê tương phản cực đại và phân phối F</sub> |  |
 
 </details>
 
@@ -51,7 +59,8 @@
 
 <a id="node-lnkp84f"></a>
 
-## Section 11.1 Introduction
+## Section 11.1 — modeling responses with covariates and parameters
+<sub>Mục 11.1 — mô hình hóa biến ngẫu nhiên với biến hiệp biến</sub>
 
 <p align="center"><kbd><img src="assets/y17ngqyalh.png" width="80%"></kbd></p>
 
@@ -86,7 +95,8 @@
 
 <a id="node-7xs67e7"></a>
 
-### Simple Linear Regression Overview
+### Section 11.1 — overview of simple linear regression
+<sub>Mục 11.1 — tổng quan về hồi quy tuyến tính đơn</sub>
 
 <p align="center"><kbd><img src="assets/316p9nyo2ts.png" width="80%"></kbd></p>
 
@@ -108,7 +118,8 @@
 
 <a id="node-bbj2x4f"></a>
 
-#### Oneway Analysis of Variance
+#### Oneway ANOVA — cell means model formulation
+<sub>ANOVA một nhân tố — xây dựng mô hình số trung bình ô</sub>
 
 <p align="center"><kbd><img src="assets/06opmv4n4oyt.png" width="80%"></kbd></p>
 
@@ -148,13 +159,14 @@
 > - Về mặt giả định mô hình, các quần thể thường được giả định tuân theo phân phối chuẩn (normal distribution).
 > - Trong suy diễn thống kê hiện đại cho ANOVA, bài giảng đặc biệt nhấn mạnh tầm quan trọng của suy diễn dựa trên các tương phản (contrasts).
 
-**🔗 See also:** [Oneway ANOVA Assumptions](#node-2zo08q5)
+**🔗 See also:** [ANOVA assumptions — error distribution assumptions in oneway ANOVA](#node-2zo08q5)
 
 <br>
 
 <a id="node-c5xww9y"></a>
 
-##### Example 11.2.1 Oneway ANOVA
+##### Example 11.2.1 — data structure and treatment means
+<sub>Ví dụ 11.2.1 — cấu trúc dữ liệu và trung bình nghiệm thức</sub>
 
 <p align="center"><kbd><img src="assets/98cheobgob7.png" width="80%"></kbd></p>
 
@@ -206,7 +218,8 @@
 
 <a id="node-je4gy3i"></a>
 
-###### The Overparameterized Model
+###### Oneway ANOVA — the overparameterized model
+<sub>ANOVA một nhân tố — mô hình thừa tham số</sub>
 
 <p align="center"><kbd><img src="assets/2h2i5j1r6oq.png" width="80%"></kbd></p>
 
@@ -237,7 +250,8 @@
 
 <a id="node-1kxg1d6"></a>
 
-###### Definition 11.2.2 Identifiability
+###### Definition 11.2.2 — definition of parameter identifiability
+<sub>Định nghĩa 11.2.2 — định nghĩa tính định danh của tham số</sub>
 
 <p align="center"><kbd><img src="assets/7529j7uxl.png" width="80%"></kbd></p>
 
@@ -272,7 +286,8 @@
 
 <a id="node-u0vqhxl"></a>
 
-###### Identifiability in ANOVA Models
+###### Definition 11.2.2 — identifiability in ANOVA model parameterizations
+<sub>Định nghĩa 11.2.2 — tính định danh giữa các dạng mô hình ANOVA</sub>
 
 <p align="center"><kbd><img src="assets/56qgdfvfje.png" width="80%"></kbd></p>
 
@@ -299,7 +314,8 @@
 
 <a id="node-2zo08q5"></a>
 
-###### Oneway ANOVA Assumptions
+###### ANOVA assumptions — error distribution assumptions in oneway ANOVA
+<sub>Giả định ANOVA — các giả định sai số trong ANOVA một nhân tố</sub>
 
 <p align="center"><kbd><img src="assets/kqf7nijrgaf.png" width="80%"></kbd></p>
 
@@ -351,13 +367,14 @@
 > - Về mặt kỹ thuật, ước lượng điểm (point estimation) chỉ cần giả định tối thiểu là E[ε_ij] = 0 và phương sai hữu hạn, không nhất thiết phải cần phân phối chuẩn.
 > - Đoạn cuối giáo trình có mở rộng: khi không có giả định phân phối chuẩn hoàn hảo, Định lý Giới hạn Trung tâm (CLT) vẫn cho phép suy diễn xấp xỉ nếu cỡ mẫu đủ lớn và phân phối không quá lệch.
 
-**🔗 See also:** [Oneway Analysis of Variance](#node-bbj2x4f) · [Oneway ANOVA Assumptions](#node-tp60spi)
+**🔗 See also:** [Oneway ANOVA — cell means model formulation](#node-bbj2x4f) · [Theorem 11.2.6 — normality of cell means and linear combinations](#node-tp60spi)
 
 <br>
 
 <a id="node-cdum9ns"></a>
 
-###### Section 11.2 Oneway Analysis of Variance
+###### ANOVA assumptions — variance homogeneity, transformation, and robustness
+<sub>Giả định ANOVA — tính đồng nhất phương sai, biến đổi và độ bền vững</sub>
 
 <p align="center"><kbd><img src="assets/1vrpp30054x.png" width="80%"></kbd></p>
 
@@ -400,7 +417,8 @@
 
 <a id="node-lcqp7ha"></a>
 
-###### The Classic ANOVA Hypothesis
+###### ANOVA hypothesis — null hypothesis and testing versus estimation
+<sub>Giả thuyết ANOVA — giả thuyết không và so sánh kiểm định với ước lượng</sub>
 
 <p align="center"><kbd><img src="assets/9074xmw3sr4.png" width="80%"></kbd></p>
 
@@ -435,7 +453,8 @@
 
 <a id="node-5s0xpks"></a>
 
-###### Inverting Tests for Confidence Regions
+###### ANOVA hypothesis — test inversion for confidence regions
+<sub>Giả thuyết ANOVA — đảo ngược kiểm định để tìm vùng tin cậy</sub>
 
 > ▶ **Video 1/4** bắt đầu ở note này (note 11/26) · [Video 2 ↓](#node-tp60spi) · [🗺️ Bản đồ](#ban-do)
 
@@ -585,7 +604,8 @@
 
 <a id="node-nxn6q1i"></a>
 
-###### Breaking Down ANOVA Hypotheses
+###### ANOVA hypothesis — decomposing hypotheses via union-intersection
+<sub>Giả thuyết ANOVA — phân rã giả thuyết bằng phương pháp hợp-giao</sub>
 
 <p align="center"><kbd><img src="assets/m5ewn3ax0ce.png" width="80%"></kbd></p>
 
@@ -625,7 +645,8 @@
 
 <a id="node-ib6av8x"></a>
 
-###### Definition 11.2.4 Contrasts and Linear Combinations
+###### Definition 11.2.4 — definition of parameter contrasts
+<sub>Định nghĩa 11.2.4 — định nghĩa tổ hợp tương phản</sub>
 
 <p align="center"><kbd><img src="assets/i5wusgfpipi.png" width="80%"></kbd></p>
 
@@ -656,7 +677,8 @@
 
 <a id="node-480xxk5"></a>
 
-###### Theorem 11.2.5 Parameter Contrasts
+###### Theorem 11.2.5 — equivalence of equal means and zero contrasts
+<sub>Định lý 11.2.5 — tính tương đương giữa trung bình bằng nhau và tương phản triệt tiêu</sub>
 
 <p align="center"><kbd><img src="assets/8bw5r32xjoo.png" width="80%"></kbd></p>
 
@@ -730,7 +752,8 @@
 
 <a id="node-tfggl48"></a>
 
-###### ANOVA Hypotheses via Contrasts
+###### Theorem 11.2.5 — expressing ANOVA hypotheses via contrasts
+<sub>Định lý 11.2.5 — biểu diễn giả thuyết ANOVA qua các tương phản</sub>
 
 <p align="center"><kbd><img src="assets/f4jvlt8gs2.png" width="80%"></kbd></p>
 
@@ -769,7 +792,8 @@
 
 <a id="node-k4sw356"></a>
 
-###### Section 11.2.3 Linear Combinations of Means
+###### Theorem 11.2.6 — motivation for linear combinations of means
+<sub>Định lý 11.2.6 — động lực nghiên cứu tổ hợp tuyến tính các trung bình</sub>
 
 <p align="center"><kbd><img src="assets/mhuvpfz8uiq.png" width="80%"></kbd></p>
 
@@ -801,7 +825,8 @@
 
 <a id="node-tp60spi"></a>
 
-###### Oneway ANOVA Assumptions
+###### Theorem 11.2.6 — normality of cell means and linear combinations
+<sub>Định lý 11.2.6 — tính chuẩn của trung bình mẫu từng nhóm và tổ hợp tuyến tính</sub>
 
 > ▶ **Video 2/4** bắt đầu ở note này (note 17/26) · [↑ Video 1](#node-5s0xpks) · [Video 3 ↓](#node-680r0w1) · [🗺️ Bản đồ](#ban-do)
 
@@ -912,13 +937,14 @@
 > - Khi chia cho hằng số a trong họ vị trí - tỉ lệ (scale σ/a), cần ngầm hiểu a > 0 vì tham số tỉ lệ (scale) luôn mang giá trị dương; với cỡ mẫu n_i thì điều này luôn thỏa mãn.
 > - Việc tính tổng phương sai Var(Σ Y_ij/n_i) = Σ Var(Y_ij/n_i) đòi hỏi tính độc lập giữa các quan sát Y_ij trong cùng một nhóm và giữa các nhóm, một giả định cốt lõi của one-way ANOVA.
 
-**🔗 See also:** [Chứng minh tổng biến chuẩn](./46_multi_variate_distribution.md#node-uaywczk) · [Oneway ANOVA Assumptions](#node-2zo08q5)
+**🔗 See also:** [Corollary 4.6.9 — proof that linear combinations of normals are normal](./46_multi_variate_distribution.md#node-uaywczk) · [ANOVA assumptions — error distribution assumptions in oneway ANOVA](#node-2zo08q5)
 
 <br>
 
 <a id="node-680r0w1"></a>
 
-###### Pooled Estimator and Student t Distribution
+###### Theorem 11.2.6 — pooled variance estimator and Student t distribution
+<sub>Định lý 11.2.6 — ước lượng phương sai gộp và phân phối Student t</sub>
 
 > ▶ **Video 3/4** bắt đầu ở note này (note 18/26) · [↑ Video 2](#node-tp60spi) · [Video 4 ↓](#node-gjyj05b) · [🗺️ Bản đồ](#ban-do)
 
@@ -1041,17 +1067,18 @@
 > **💡 Deeper notes**
 > - Để $Z = \frac{\sum a_i \bar{Y}_i - \sum a_i \theta_i}{\sigma \sqrt{\sum a_i^2/n_i}} \sim N(0,1)$ và độc lập với $S_p^2$, giả định nền tảng của mô hình ANOVA là sai số phân phối chuẩn $Y_{ij} \sim N(\theta_i, \sigma^2)$ và phương sai đồng nhất giữa các nhóm (homoscedasticity).
 
-**🔗 See also:** [Tính chất Trung bình & Phương sai mẫu](./53_sampling_from_the_normal_distribution.md#node-aytwme7) · [Bổ đề Chi-square](./53_sampling_from_the_normal_distribution.md#node-udtt0nq) · [Phân phối và biến động trung bình mẫu](./53_sampling_from_the_normal_distribution.md#node-153vzn2) · [Tổng biến ngẫu nhiên Gamma](./46_multi_variate_distribution.md#node-08ciur5)
+**🔗 See also:** [Theorem 5.3.1 — statement and properties of sample mean and variance](./53_sampling_from_the_normal_distribution.md#node-aytwme7) · [Theorem 5.3.1 — lemma 5.3.2: properties of chi-squared distribution](./53_sampling_from_the_normal_distribution.md#node-udtt0nq) · [t distribution — motivation: estimating variance of the sample mean](./53_sampling_from_the_normal_distribution.md#node-153vzn2) · [MGFs of sums — sum of independent Gamma variables](./46_multi_variate_distribution.md#node-08ciur5)
 
-🔗 **Video liên quan:** [Làm sao suy ra pdf Student's t từ tỉ số U/√(V/p) (cont)?](https://www.youtube.com/watch?v=MRIIRaMOWAs) · [Đọc ghi chú: "Derive pdf của phân phối t-Student"](./53_sampling_from_the_normal_distribution.md#node-5eltn4g)
+🔗 **Video liên quan:** [Làm sao suy ra pdf Student's t từ tỉ số U/√(V/p) (cont)?](https://www.youtube.com/watch?v=MRIIRaMOWAs) · [Đọc ghi chú: "t distribution — derivation of the PDF via bivariate transformation"](./53_sampling_from_the_normal_distribution.md#node-5eltn4g)
 
-🔗 **Video liên quan:** [Chứng minh S² Chi-square — Statistical Inference - Casella](https://www.youtube.com/watch?v=V4s75gq78PI) · [Đọc ghi chú: "Chứng minh S² Chi-square"](./53_sampling_from_the_normal_distribution.md#node-nh8m52t)
+🔗 **Video liên quan:** [Chứng minh S² Chi-square — Statistical Inference - Casella](https://www.youtube.com/watch?v=V4s75gq78PI) · [Đọc ghi chú: "Theorem 5.3.1 — proof (c): distribution of S² by induction"](./53_sampling_from_the_normal_distribution.md#node-nh8m52t)
 
 <br>
 
 <a id="node-gjyj05b"></a>
 
-###### Testing Linear Combinations of Means
+###### Theorem 11.2.6 — deriving the t-test via likelihood ratio test
+<sub>Định lý 11.2.6 — dẫn xuất kiểm định t bằng phương pháp tỷ số hợp lý</sub>
 
 > ▶ **Video 4/4** bắt đầu ở note này (note 19/26) · [↑ Video 3](#node-680r0w1) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -1574,13 +1601,14 @@
 > - Quy tắc bác bỏ trong đề bài dùng dấu '>' thay vì '≥', tuy nhiên do thống kê T tuân theo phân phối liên tục t_{n-1} nên P(|T| = t_{n-1, α/2}) = 0, việc dùng '>' hay '≥' không làm thay đổi kích thước mức α của kiểm định.
 > - Ngưỡng hằng số c của LRT luôn thoả mãn 0 < c ≤ 1 để đảm bảo c^(-2/n) - 1 ≥ 0, tương ứng với miền bác bỏ hợp lệ.
 
-**🔗 See also:** [Kiểm định LRT cho trung bình](./82_method_of_finding_tests.md#node-ouhenhy) · [LRT với tham số gây nhiễu](./82_method_of_finding_tests.md#node-elajwsz) · [MLEs phân phối chuẩn](./72_method_of_finding_estimators.md#node-6nhtwtp) · [Phân phối và biến động trung bình mẫu](./53_sampling_from_the_normal_distribution.md#node-153vzn2) · [Section 11.3 Simple Linear Regression](./113_simple_linear_regression.md#node-0czbau8)
+**🔗 See also:** [Example 8.2.8 — one-sided component test](./82_method_of_finding_tests.md#node-ouhenhy) · [Example 8.2.6 — derivation with nuisance parameter](./82_method_of_finding_tests.md#node-elajwsz) · [Example 7.2.11 — normal MLE with both parameters unknown](./72_method_of_finding_estimators.md#node-6nhtwtp) · [t distribution — motivation: estimating variance of the sample mean](./53_sampling_from_the_normal_distribution.md#node-153vzn2) · [Inference for β — hypothesis testing that slope equals zero](./113_simple_linear_regression.md#node-0czbau8)
 
 <br>
 
 <a id="node-a1xjk4i"></a>
 
-###### Kiểm định ANOVA size α
+###### Theorem 11.2.6 — size alpha test for linear combinations of means
+<sub>Định lý 11.2.6 — kiểm định kích thước alpha cho tổ hợp tuyến tính trung bình</sub>
 
 <p align="center"><kbd><img src="assets/yd539y7mbj.png" width="80%"></kbd></p>
 
@@ -1683,7 +1711,8 @@
 
 <a id="node-b20gnve"></a>
 
-###### Confidence Interval for Linear Combinations
+###### Theorem 11.2.6 — confidence intervals for linear combinations of means
+<sub>Định lý 11.2.6 — khoảng tin cậy cho tổ hợp tuyến tính các trung bình</sub>
 
 <p align="center"><kbd><img src="assets/h73lwf8i8gm.png" width="80%"></kbd></p>
 
@@ -1954,7 +1983,8 @@
 
 <a id="node-g1b4gie"></a>
 
-###### Nội dung xem lại sau
+###### Theorem 11.2.6 — two-sample mean difference as a contrast test
+<sub>Định lý 11.2.6 — kiểm định sai khác hai trung bình dưới dạng tương phản</sub>
 
 <p align="center"><kbd><img src="assets/bdmhy3fnnvu.png" width="80%"></kbd></p>
 
@@ -2020,7 +2050,8 @@
 
 <a id="node-yhgppns"></a>
 
-###### Section 11.2.4 The ANOVA F Test
+###### ANOVA F test — expressing the global null as an intersection
+<sub>Kiểm định F trong ANOVA — biểu diễn giả thuyết không dưới dạng giao các giả thuyết con</sub>
 
 <p align="center"><kbd><img src="assets/3yx019u1vez.png" width="80%"></kbd></p>
 
@@ -2067,7 +2098,8 @@
 
 <a id="node-bcxrmfx"></a>
 
-###### Union-Intersection Test in ANOVA
+###### ANOVA F test — constructing the union-intersection test statistic
+<sub>Kiểm định F trong ANOVA — xây dựng thống kê kiểm định hợp-giao</sub>
 
 <p align="center"><kbd><img src="assets/y7kqf8uawvk.png" width="80%"></kbd></p>
 
@@ -2130,7 +2162,8 @@
 
 <a id="node-fmkt4vb"></a>
 
-###### Lemma 11.2.7 Contrast Maximization (bản sao)
+###### Lemma 11.2.7 — cauchy-Schwarz inequality for contrast maximization
+<sub>Bổ đề 11.2.7 — bất đẳng thức Cauchy-Schwarz dùng để cực đại hóa tương phản</sub>
 
 <p align="center"><kbd><img src="assets/h550a9c9c8m.png" width="80%"></kbd></p>
 
@@ -2593,7 +2626,8 @@
 
 <a id="node-o4n9nrm"></a>
 
-###### Maximizing the Contrast T-Statistic
+###### ANOVA F test — maximized contrast statistic and the F distribution
+<sub>Kiểm định F trong ANOVA — thống kê tương phản cực đại và phân phối F</sub>
 
 <p align="center"><kbd><img src="assets/fjf14esk66w.png" width="80%"></kbd></p>
 
