@@ -8,14 +8,16 @@
 
 ### 🗺️ Bản đồ mục này
 
-**6 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**6 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Improper Prior Distributions](#node-hurbkay)
-2. [Probability Density Transformation](#node-h91qyno)
-3. [Noninformative Priors: Translation Invariance](#node-fbz0q2r)
-4. [Density and Translation Invariance](#node-thjiwuy)
-5. [Scale Invariance and Prior Distributions](#node-6t8ihcb)
-6. [Noninformative Prior for Precision](#node-bqzipap)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Improper Prior Distributions](#node-hurbkay) |
+| 2 | [Probability Density Transformation](#node-h91qyno) |
+| 3 | [Noninformative Priors: Translation Invariance](#node-fbz0q2r) |
+| 4 | [Density and Translation Invariance](#node-thjiwuy) |
+| 5 | [Scale Invariance and Prior Distributions](#node-6t8ihcb) |
+| 6 | [Noninformative Prior for Precision](#node-bqzipap) |
 
 ---
 
