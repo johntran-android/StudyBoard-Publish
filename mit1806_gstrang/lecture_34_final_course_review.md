@@ -3,6 +3,24 @@
 📊 **Progress:** `32` Notes | `34` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**6 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Properties of Aᵀ A and AAᵀ](#node-n3tyiq4) |
+| 2 | [Solutions to Transpose Linear System](#node-ae6pb78) |
+| 3 | [Markov Matrix Eigenvalues](#node-krjnvjz) |
+| 4 | [Powers of Markov Matrix](#node-1gnwljk) |
+| 5 | [Projection onto Column Space](#node-r2ib0as) |
+| 6 | [Projection onto Column Space](#node-sxueefz) |
+
+---
+
 <a id="node-dbt0id9"></a>
 
 <br>
