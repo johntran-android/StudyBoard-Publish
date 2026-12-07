@@ -8,10 +8,12 @@
 
 ### 🗺️ Bản đồ mục này
 
-**2 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**2 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Minimizing the Error Function](#node-jtmjyli)
-2. [Equivalent Minima in Weight Space](#node-nu1r5qg)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Minimizing the Error Function](#node-jtmjyli) |
+| 2 | [Equivalent Minima in Weight Space](#node-nu1r5qg) |
 
 ---
 
