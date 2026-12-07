@@ -8,22 +8,24 @@
 
 ### 🗺️ Bản đồ mục này
 
-**14 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**14 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Định nghĩa PDF](#node-ainsl7e)
-2. [Tính chất PDF](#node-ixxtyu8)
-3. [Định lý biến đổi hàm mật độ](#node-rprfk66)
-4. [Cực đại PDF và biến đổi](#node-t04pitw)
-5. [Hàm phân phối tích lũy](#node-vgduzcj)
-6. [Hàm mật độ đồng thời](#node-lzkvzf2)
-7. [Quy tắc tổng tích PDF](#node-1z352km)
-8. [Kì vọng hàm số](#node-nto2go4)
-9. [Xấp xỉ kì vọng](#node-z150bh8)
-10. [Kì vọng theo một biến](#node-tkufstj)
-11. [Kỳ vọng có điều kiện: Ước lượng Bayes](#node-hcodu2l)
-12. [Định nghĩa Variance](#node-n9nlkxk)
-13. [Covariance và biến độc lập](#node-umwxc6g)
-14. [Ma trận Hiệp Phương Sai](#node-jrsj465)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Định nghĩa PDF](#node-ainsl7e) |
+| 2 | [Tính chất PDF](#node-ixxtyu8) |
+| 3 | [Định lý biến đổi hàm mật độ](#node-rprfk66) |
+| 4 | [Cực đại PDF và biến đổi](#node-t04pitw) |
+| 5 | [Hàm phân phối tích lũy](#node-vgduzcj) |
+| 6 | [Hàm mật độ đồng thời](#node-lzkvzf2) |
+| 7 | [Quy tắc tổng tích PDF](#node-1z352km) |
+| 8 | [Kì vọng hàm số](#node-nto2go4) |
+| 9 | [Xấp xỉ kì vọng](#node-z150bh8) |
+| 10 | [Kì vọng theo một biến](#node-tkufstj) |
+| 11 | [Kỳ vọng có điều kiện: Ước lượng Bayes](#node-hcodu2l) |
+| 12 | [Định nghĩa Variance](#node-n9nlkxk) |
+| 13 | [Covariance và biến độc lập](#node-umwxc6g) |
+| 14 | [Ma trận Hiệp Phương Sai](#node-jrsj465) |
 
 ---
 
