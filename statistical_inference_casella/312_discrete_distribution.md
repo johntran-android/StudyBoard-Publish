@@ -12,26 +12,33 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Các phân phối thống kê](#node-sewmhuc) |
-| 2 | [Đặc trưng phân phối đều rời rạc](#node-25ar9ag) |
-| 3 | [Phân biệt Hypergeometric và Binomial](#node-e41wet0) |
-| 4 | [Kỳ vọng phân phối siêu hình học](#node-pttd7ak) |
-| 5 | [Ứng dụng phân phối Hypergeometric](#node-z6auo5b) |
-| 6 | [Biến ngẫu nhiên Bernoulli](#node-njx4cxj) |
-| 7 | [Hai câu chuyện phân phối nhị thức](#node-5opn50d) |
-| 8 | [Định lý và Phân phối Nhị thức](#node-pga23jp) |
-| 9 | [Xác suất ít nhất một mặt 6](#node-ljwkqux) |
-| 10 | [Bài toán Newton-Pepys](#node-fvmyn3c) |
-| 11 | [Liên hệ Poisson-Exponential và ứng dụng](#node-5yfw058) |
-| 12 | [Phân phối Poisson và Kỳ vọng](#node-n5pp9ik) |
-| 13 | [Phân phối Poisson cho cuộc gọi](#node-27srddu) |
-| 14 | [Công thức đệ quy Poisson và Binomial](#node-uvpqigy) |
-| 15 | [Ước lượng Poisson lỗi đánh máy](#node-wxzapdy) |
-| 16 | [Lập luận PMF Nhị thức Âm](#node-sdeb90k) |
-| 17 | [Tính toán Kỳ vọng và Phương sai](#node-zgdxsvo) |
-| 18 | [Xác suất thu thập ruồi thoái hóa](#node-6hbfudo) |
-| 19 | [Phân phối Geometric và thuộc tính](#node-lhccuzi) |
-| 20 | [Phân phối hình học bóng đèn](#node-37wuarb) |
+| | **Introduction to discrete distributions** · Mở đầu về các phân phối rời rạc |
+| 1 | [Introduction — overview](#node-sewmhuc)<br><sub>Mở đầu — tổng quan</sub> |
+| | **Discrete uniform distribution** · Phân phối đều rời rạc |
+| 2 | [Discrete uniform — definition and basic properties](#node-25ar9ag)<br><sub>Phân phối đều rời rạc — định nghĩa và đặc trưng cơ bản</sub> |
+| | **Hypergeometric distribution** · Phân phối siêu bội |
+| 3 | [Hypergeometric — comparison with binomial distribution](#node-e41wet0)<br><sub>Phân phối siêu bội — so sánh với phân phối nhị thức</sub> |
+| 4 | [Hypergeometric — expected value calculation](#node-pttd7ak)<br><sub>Phân phối siêu bội — tính kỳ vọng</sub> |
+| 5 | [Hypergeometric — example of application](#node-z6auo5b)<br><sub>Phân phối siêu bội — ví dụ ứng dụng</sub> |
+| | **Bernoulli and binomial distributions** · Phân phối Bernoulli và nhị thức |
+| 6 | [Binomial distribution — bernoulli random variable definition](#node-njx4cxj)<br><sub>Phân phối nhị thức — định nghĩa biến ngẫu nhiên Bernoulli</sub> |
+| 7 | [Binomial distribution — two formulations of binomial random variables](#node-5opn50d)<br><sub>Phân phối nhị thức — hai cách tiếp cận biến ngẫu nhiên nhị thức</sub> |
+| 8 | [Binomial distribution — binomial theorem and pmf validity](#node-pga23jp)<br><sub>Phân phối nhị thức — định lý nhị thức và kiểm tra pmf</sub> |
+| 9 | [Binomial distribution — example: dice problem with at least one six](#node-ljwkqux)<br><sub>Phân phối nhị thức — ví dụ: bài toán có ít nhất một mặt sáu</sub> |
+| 10 | [Binomial distribution — example: newton-Pepys problem](#node-fvmyn3c)<br><sub>Phân phối nhị thức — ví dụ: bài toán Newton-Pepys</sub> |
+| | **Poisson distribution** · Phân phối Poisson |
+| 11 | [Poisson distribution — connection to exponential distribution](#node-5yfw058)<br><sub>Phân phối Poisson — liên hệ với phân phối mũ</sub> |
+| 12 | [Poisson distribution — pmf validity and expectation calculation](#node-n5pp9ik)<br><sub>Phân phối Poisson — kiểm tra pmf và tính kỳ vọng</sub> |
+| 13 | [Poisson distribution — example: incoming phone calls](#node-27srddu)<br><sub>Phân phối Poisson — ví dụ: số cuộc gọi đến</sub> |
+| 14 | [Poisson distribution — recursive formula and binomial approximation](#node-uvpqigy)<br><sub>Phân phối Poisson — công thức đệ quy và xấp xỉ nhị thức</sub> |
+| 15 | [Poisson distribution — example: approximating typographical errors](#node-wxzapdy)<br><sub>Phân phối Poisson — ví dụ: xấp xỉ lỗi in ấn</sub> |
+| | **Negative binomial distribution** · Phân phối nhị thức âm |
+| 16 | [Negative binomial — definition and pmf derivation](#node-sdeb90k)<br><sub>Phân phối nhị thức âm — định nghĩa và dẫn xuất pmf</sub> |
+| 17 | [Negative binomial — expectation and variance calculation](#node-zgdxsvo)<br><sub>Phân phối nhị thức âm — tính kỳ vọng và phương sai</sub> |
+| 18 | [Negative binomial — example: sampling mutant fruit flies](#node-6hbfudo)<br><sub>Phân phối nhị thức âm — ví dụ: thu thập ruồi giấm đột biến</sub> |
+| | **Geometric distribution** · Phân phối hình học |
+| 19 | [Geometric distribution — definition and special case of negative binomial](#node-lhccuzi)<br><sub>Phân phối hình học — định nghĩa và trường hợp đặc biệt của nhị thức âm</sub> |
+| 20 | [Geometric distribution — example: bulb lifetime and memoryless property](#node-37wuarb)<br><sub>Phân phối hình học — ví dụ: tuổi thọ bóng đèn và tính không nhớ</sub> |
 
 ---
 
@@ -41,7 +48,8 @@
 
 <a id="node-sewmhuc"></a>
 
-## Các phân phối thống kê
+## Introduction — overview
+<sub>Mở đầu — tổng quan</sub>
 
 <p align="center"><kbd><img src="assets/wlumxi8bkq7.png" width="80%"></kbd></p>
 
@@ -52,7 +60,8 @@
 
 <a id="node-25ar9ag"></a>
 
-### Đặc trưng phân phối đều rời rạc
+### Discrete uniform — definition and basic properties
+<sub>Phân phối đều rời rạc — định nghĩa và đặc trưng cơ bản</sub>
 
 <p align="center"><kbd><img src="assets/sc3hlm6fyrr.png" width="80%"></kbd></p>
 
@@ -151,7 +160,8 @@
 
 <a id="node-e41wet0"></a>
 
-#### Phân biệt Hypergeometric và Binomial
+#### Hypergeometric — comparison with binomial distribution
+<sub>Phân phối siêu bội — so sánh với phân phối nhị thức</sub>
 
 <p align="center"><kbd><img src="assets/20q248mf4t2.png" width="80%"></kbd></p>
 
@@ -258,7 +268,8 @@
 
 <a id="node-pttd7ak"></a>
 
-##### Kỳ vọng phân phối siêu hình học
+##### Hypergeometric — expected value calculation
+<sub>Phân phối siêu bội — tính kỳ vọng</sub>
 
 <p align="center"><kbd><img src="assets/jbe5wtceera.png" width="80%"></kbd></p>
 
@@ -359,7 +370,8 @@
 
 <a id="node-z6auo5b"></a>
 
-###### Ứng dụng phân phối Hypergeometric
+###### Hypergeometric — example of application
+<sub>Phân phối siêu bội — ví dụ ứng dụng</sub>
 
 <p align="center"><kbd><img src="assets/7i0x07z8f1p.png" width="80%"></kbd></p>
 
@@ -373,7 +385,8 @@
 
 <a id="node-njx4cxj"></a>
 
-###### Biến ngẫu nhiên Bernoulli
+###### Binomial distribution — bernoulli random variable definition
+<sub>Phân phối nhị thức — định nghĩa biến ngẫu nhiên Bernoulli</sub>
 
 <p align="center"><kbd><img src="assets/lo5xd7sj4ak.png" width="80%"></kbd></p>
 
@@ -385,7 +398,8 @@
 
 <a id="node-5opn50d"></a>
 
-###### Hai câu chuyện phân phối nhị thức
+###### Binomial distribution — two formulations of binomial random variables
+<sub>Phân phối nhị thức — hai cách tiếp cận biến ngẫu nhiên nhị thức</sub>
 
 <p align="center"><kbd><img src="assets/uwtgt5u13a.png" width="80%"></kbd></p>
 
@@ -409,7 +423,8 @@
 
 <a id="node-pga23jp"></a>
 
-###### Định lý và Phân phối Nhị thức
+###### Binomial distribution — binomial theorem and pmf validity
+<sub>Phân phối nhị thức — định lý nhị thức và kiểm tra pmf</sub>
 
 <p align="center"><kbd><img src="assets/hyja911zdk9.png" width="80%"></kbd></p>
 
@@ -473,7 +488,8 @@
 
 <a id="node-ljwkqux"></a>
 
-###### Xác suất ít nhất một mặt 6
+###### Binomial distribution — example: dice problem with at least one six
+<sub>Phân phối nhị thức — ví dụ: bài toán có ít nhất một mặt sáu</sub>
 
 <p align="center"><kbd><img src="assets/vs8qkohftsb.png" width="80%"></kbd></p>
 
@@ -742,7 +758,8 @@
 
 <a id="node-fvmyn3c"></a>
 
-###### Bài toán Newton-Pepys
+###### Binomial distribution — example: newton-Pepys problem
+<sub>Phân phối nhị thức — ví dụ: bài toán Newton-Pepys</sub>
 
 <p align="center"><kbd><img src="assets/pekt9jjcf2.png" width="80%"></kbd></p>
 
@@ -781,7 +798,8 @@
 
 <a id="node-5yfw058"></a>
 
-###### Liên hệ Poisson-Exponential và ứng dụng
+###### Poisson distribution — connection to exponential distribution
+<sub>Phân phối Poisson — liên hệ với phân phối mũ</sub>
 
 <p align="center"><kbd><img src="assets/5zj1j74wdso.png" width="80%"></kbd></p>
 
@@ -821,7 +839,8 @@
 
 <a id="node-n5pp9ik"></a>
 
-###### Phân phối Poisson và Kỳ vọng
+###### Poisson distribution — pmf validity and expectation calculation
+<sub>Phân phối Poisson — kiểm tra pmf và tính kỳ vọng</sub>
 
 <p align="center"><kbd><img src="assets/doteskqndwi.png" width="80%"></kbd></p>
 
@@ -937,7 +956,8 @@
 
 <a id="node-27srddu"></a>
 
-###### Phân phối Poisson cho cuộc gọi
+###### Poisson distribution — example: incoming phone calls
+<sub>Phân phối Poisson — ví dụ: số cuộc gọi đến</sub>
 
 <p align="center"><kbd><img src="assets/d2h7qjkq1pa.png" width="80%"></kbd></p>
 
@@ -978,7 +998,8 @@
 
 <a id="node-uvpqigy"></a>
 
-###### Công thức đệ quy Poisson và Binomial
+###### Poisson distribution — recursive formula and binomial approximation
+<sub>Phân phối Poisson — công thức đệ quy và xấp xỉ nhị thức</sub>
 
 <p align="center"><kbd><img src="assets/ojne5ywm6a.png" width="80%"></kbd></p>
 
@@ -1063,7 +1084,8 @@
 
 <a id="node-wxzapdy"></a>
 
-###### Ước lượng Poisson lỗi đánh máy
+###### Poisson distribution — example: approximating typographical errors
+<sub>Phân phối Poisson — ví dụ: xấp xỉ lỗi in ấn</sub>
 
 <p align="center"><kbd><img src="assets/kn1cdlk55w9.png" width="80%"></kbd></p>
 
@@ -1120,7 +1142,8 @@
 
 <a id="node-sdeb90k"></a>
 
-###### Lập luận PMF Nhị thức Âm
+###### Negative binomial — definition and pmf derivation
+<sub>Phân phối nhị thức âm — định nghĩa và dẫn xuất pmf</sub>
 
 <p align="center"><kbd><img src="assets/phw1vvi024.png" width="80%"></kbd></p>
 
@@ -1331,7 +1354,8 @@
 
 <a id="node-zgdxsvo"></a>
 
-###### Tính toán Kỳ vọng và Phương sai
+###### Negative binomial — expectation and variance calculation
+<sub>Phân phối nhị thức âm — tính kỳ vọng và phương sai</sub>
 
 <p align="center"><kbd><img src="assets/9vpmj2ldnys.png" width="80%"></kbd></p>
 
@@ -1410,7 +1434,8 @@
 
 <a id="node-6hbfudo"></a>
 
-###### Xác suất thu thập ruồi thoái hóa
+###### Negative binomial — example: sampling mutant fruit flies
+<sub>Phân phối nhị thức âm — ví dụ: thu thập ruồi giấm đột biến</sub>
 
 <p align="center"><kbd><img src="assets/j93u2aeezk.png" width="80%"></kbd></p>
 
@@ -1461,7 +1486,8 @@
 
 <a id="node-lhccuzi"></a>
 
-###### Phân phối Geometric và thuộc tính
+###### Geometric distribution — definition and special case of negative binomial
+<sub>Phân phối hình học — định nghĩa và trường hợp đặc biệt của nhị thức âm</sub>
 
 <p align="center"><kbd><img src="assets/ksvwt5w2uen.png" width="80%"></kbd></p>
 
@@ -1910,7 +1936,8 @@
 
 <a id="node-37wuarb"></a>
 
-###### Phân phối hình học bóng đèn
+###### Geometric distribution — example: bulb lifetime and memoryless property
+<sub>Phân phối hình học — ví dụ: tuổi thọ bóng đèn và tính không nhớ</sub>
 
 <p align="center"><kbd><img src="assets/ma6y7cnyax.png" width="80%"></kbd></p>
 
