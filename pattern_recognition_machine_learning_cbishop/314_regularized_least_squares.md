@@ -8,10 +8,12 @@
 
 ### 🗺️ Bản đồ mục này
 
-**2 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**2 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [General Regularizer and Lasso](#node-1msg8km)
-2. [Model Complexity and Regularization](#node-3n3lhao)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [General Regularizer and Lasso](#node-1msg8km) |
+| 2 | [Model Complexity and Regularization](#node-3n3lhao) |
 
 ---
 
