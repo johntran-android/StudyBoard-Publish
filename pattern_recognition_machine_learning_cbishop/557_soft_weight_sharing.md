@@ -3,6 +3,21 @@
 📊 **Progress:** `5` Notes | `12` Screenshots | `4` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**5 note · 2 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Section 5.5.7 Soft Weight Sharing](#node-qpm55s6) · ▶ [Video 1: Tại sao cần để mạng tự học cách chia sẻ trọng số? — Soft Weight Sharing §5.5.7 (phần 1)](https://www.youtube.com/watch?v=856zuU_VmJg)
+2. [Mixture of Gaussians Regularizer](#node-biftuft)
+3. [Error Function Derivatives with Priors](#node-hyin3tw) · ▶ [Video 2: Soft weight sharing tự động gom cụm trọng số thế nào? (phần 2)](https://www.youtube.com/watch?v=2aWLf4m1SxY)
+4. [Soft Weight Sharing Derivatives](#node-co99q0y)
+5. [Softmax Parameterization of Mixture Weights](#node-ivqbtiv)
+
+---
+
 <a id="node-k7zk8tb"></a>
 
 <br>
@@ -10,6 +25,8 @@
 <a id="node-qpm55s6"></a>
 
 ## Section 5.5.7 Soft Weight Sharing
+
+> ▶ **Video 1/2** bắt đầu ở note này (note 1/5) · [Video 2 ↓](#node-hyin3tw) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/9lza6od9y2k.png" width="80%"></kbd></p>
 
@@ -313,6 +330,8 @@
 <a id="node-hyin3tw"></a>
 
 #### Error Function Derivatives with Priors
+
+> ▶ **Video 2/2** bắt đầu ở note này (note 3/5) · [↑ Video 1](#node-qpm55s6) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/61oxtigdxe4.png" width="80%"></kbd></p>
 
