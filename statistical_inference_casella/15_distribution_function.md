@@ -12,16 +12,24 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Cơ sở xác suất của CDF](#node-wj2brgr) |
-| 2 | [Hàm phân bố tích lũy của X](#node-01j9h9z) |
-| 3 | [Hàm phân phối tích lũy](#node-ehjraqn) |
-| 4 | [Điều kiện của hàm phân phối](#node-nsbo9t3) |
-| 5 | [Số lần tung đến Head](#node-fwtocma) |
-| 6 | [Chứng minh tính chất hàm phân bố](#node-9y8jqsc) |
-| 7 | [Hàm phân phối Logistics](#node-b5jxnwe) |
-| 8 | [Định nghĩa biến liên tục, rời rạc](#node-zj12ku5) |
-| 9 | [Borel Field và Hàm phân phối](#node-ecxtok0) |
-| 10 | [Định nghĩa biến phân phối đồng nhất](#node-7lropka) |
+| | **Definition 1.5.1 — Cumulative distribution function** · Định nghĩa 1.5.1 — Hàm phân phối tích lũy |
+| 1 | [Definition 1.5.1 — definition](#node-wj2brgr)<br><sub>Định nghĩa 1.5.1 — định nghĩa</sub> |
+| | **Example 1.5.2 — CDF of coin tosses** · Ví dụ 1.5.2 — Hàm phân phối của số mặt ngửa khi tung xu |
+| 2 | [Example 1.5.2 — step CDF derivation for three coin tosses](#node-01j9h9z)<br><sub>Ví dụ 1.5.2 — thiết lập hàm phân phối bậc thang khi tung ba đồng xu</sub> |
+| 3 | [Example 1.5.2 — graph of the step CDF](#node-ehjraqn)<br><sub>Ví dụ 1.5.2 — đồ thị hàm phân phối bậc thang</sub> |
+| | **Theorem 1.5.3 — Conditions for a valid CDF** · Định lý 1.5.3 — Điều kiện của một hàm phân phối hợp lệ |
+| 4 | [Theorem 1.5.3 — statement](#node-nsbo9t3)<br><sub>Định lý 1.5.3 — phát biểu</sub> |
+| | **Example 1.5.4 — Toss until first head** · Ví dụ 1.5.4 — Tung đồng xu đến khi được mặt ngửa |
+| 5 | [Example 1.5.4 — setup and induced probability](#node-fwtocma)<br><sub>Ví dụ 1.5.4 — thiết lập và xác suất cảm sinh</sub> |
+| 6 | [Example 1.5.4 — verification of CDF conditions](#node-9y8jqsc)<br><sub>Ví dụ 1.5.4 — kiểm tra các điều kiện hàm phân phối</sub> |
+| | **Example 1.5.5 — Logistic distribution** · Ví dụ 1.5.5 — Phân phối logistic |
+| 7 | [Example 1.5.5 — continuous CDF of logistic distribution](#node-b5jxnwe)<br><sub>Ví dụ 1.5.5 — hàm phân phối liên tục của phân phối logistic</sub> |
+| | **Definition 1.5.7 — Continuous and discrete random variables** · Định nghĩa 1.5.7 — Biến ngẫu nhiên liên tục và rời rạc |
+| 8 | [Definition 1.5.7 — definition](#node-zj12ku5)<br><sub>Định nghĩa 1.5.7 — định nghĩa</sub> |
+| | **CDF and Borel field** · Hàm phân phối và trường Borel |
+| 9 | [Borel field — distribution determination on Borel field](#node-ecxtok0)<br><sub>Trường Borel — xác định phân phối trên trường Borel</sub> |
+| | **Identically distributed random variables** · Biến ngẫu nhiên có cùng phân phối |
+| 10 | [Identically distributed — definition and equivalence theorem](#node-7lropka)<br><sub>Cùng phân phối — định nghĩa và định lý tương đương</sub> |
 
 ---
 
@@ -31,7 +39,8 @@
 
 <a id="node-wj2brgr"></a>
 
-## Cơ sở xác suất của CDF
+## Definition 1.5.1 — definition
+<sub>Định nghĩa 1.5.1 — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/ju8donbm4t9.png" width="80%"></kbd></p>
 
@@ -64,13 +73,14 @@
 >
 > ĐỊNH NGHĨA CỦA CDF
 
-**🔗 See also:** [Hàm xác suất cảm sinh](./14_random_variables.md#node-iqhzkcd)
+**🔗 See also:** [Definition 1.4.1 — induced probability function](./14_random_variables.md#node-iqhzkcd)
 
 <br>
 
 <a id="node-01j9h9z"></a>
 
-### Hàm phân bố tích lũy của X
+### Example 1.5.2 — step CDF derivation for three coin tosses
+<sub>Ví dụ 1.5.2 — thiết lập hàm phân phối bậc thang khi tung ba đồng xu</sub>
 
 <p align="center"><kbd><img src="assets/ur6gnj9bck7.png" width="80%"></kbd></p>
 
@@ -140,7 +150,8 @@
 
 <a id="node-ehjraqn"></a>
 
-#### Hàm phân phối tích lũy
+#### Example 1.5.2 — graph of the step CDF
+<sub>Ví dụ 1.5.2 — đồ thị hàm phân phối bậc thang</sub>
 
 <p align="center"><kbd><img src="assets/eqm0zchkwfj.png" width="80%"></kbd></p>
 
@@ -148,7 +159,8 @@
 
 <a id="node-nsbo9t3"></a>
 
-##### Điều kiện của hàm phân phối
+##### Theorem 1.5.3 — statement
+<sub>Định lý 1.5.3 — phát biểu</sub>
 
 <p align="center"><kbd><img src="assets/l2w36i0jn7h.png" width="80%"></kbd></p>
 
@@ -160,7 +172,8 @@
 
 <a id="node-fwtocma"></a>
 
-###### Số lần tung đến Head
+###### Example 1.5.4 — setup and induced probability
+<sub>Ví dụ 1.5.4 — thiết lập và xác suất cảm sinh</sub>
 
 <p align="center"><kbd><img src="assets/5g2osrpg7fi.png" width="80%"></kbd></p>
 
@@ -359,7 +372,8 @@
 
 <a id="node-9y8jqsc"></a>
 
-###### Chứng minh tính chất hàm phân bố
+###### Example 1.5.4 — verification of CDF conditions
+<sub>Ví dụ 1.5.4 — kiểm tra các điều kiện hàm phân phối</sub>
 
 <p align="center"><kbd><img src="assets/s3l764nne88.png" width="80%"></kbd></p>
 
@@ -373,7 +387,8 @@
 
 <a id="node-b5jxnwe"></a>
 
-###### Hàm phân phối Logistics
+###### Example 1.5.5 — continuous CDF of logistic distribution
+<sub>Ví dụ 1.5.5 — hàm phân phối liên tục của phân phối logistic</sub>
 
 <p align="center"><kbd><img src="assets/6qhgsm00hex.png" width="80%"></kbd></p>
 
@@ -403,13 +418,14 @@
 > **💡 Deeper notes**
 > - Để một hàm là cdf hợp lệ, hàm đó cần thỏa mãn 3 điều kiện: giới hạn tiến về 0 tại -vô cùng, tiến về 1 tại +vô cùng, và là hàm không giảm (ở đây đạo hàm luôn dương nên đồng biến nghiêm ngặt).
 
-**🔗 See also:** [Hàm liên kết khác — mở rộng qua các hàm CDF như Probit](./123_logistic_regression.md#node-7hcnyrb)
+**🔗 See also:** [Alternative links — probit and other CDF links](./123_logistic_regression.md#node-7hcnyrb)
 
 <br>
 
 <a id="node-zj12ku5"></a>
 
-###### Định nghĩa biến liên tục, rời rạc
+###### Definition 1.5.7 — definition
+<sub>Định nghĩa 1.5.7 — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/qc32uenbw5h.png" width="80%"></kbd></p>
 
@@ -428,7 +444,8 @@
 
 <a id="node-ecxtok0"></a>
 
-###### Borel Field và Hàm phân phối
+###### Borel field — distribution determination on Borel field
+<sub>Trường Borel — xác định phân phối trên trường Borel</sub>
 
 <p align="center"><kbd><img src="assets/phwylw9ifmb.png" width="80%"></kbd></p>
 
@@ -461,7 +478,8 @@
 
 <a id="node-7lropka"></a>
 
-###### Định nghĩa biến phân phối đồng nhất
+###### Identically distributed — definition and equivalence theorem
+<sub>Cùng phân phối — định nghĩa và định lý tương đương</sub>
 
 <p align="center"><kbd><img src="assets/0g3oxpez5659.png" width="80%"></kbd></p>
 
