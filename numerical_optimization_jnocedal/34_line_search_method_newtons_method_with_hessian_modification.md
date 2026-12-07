@@ -12,29 +12,35 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Phương pháp Newton sửa đổi Hessian](#node-att76s3) |
-| 2 | [Newton với sửa đổi Hessian](#node-ij80zd8) |
-| 3 | [Điều kiện hội tụ thuật toán 3.2](#node-xamqjj9) |
-| 4 | [Theorem 3.8](#node-f4zdhnw) |
-| 5 | [Hội tụ bậc hai Thuật toán 3.2](#node-dxmqa2m) |
-| 6 | [Hội tụ tuyến tính Hessian đơn trị](#node-ul5s5qx) |
-| 7 | [Sửa đổi giá trị riêng](#node-8iaysmh) |
-| 8 | [Các chiến lược sửa đổi Hessian](#node-a9edmoj) |
-| 9 | [Matrix delta a có Fnorm nhỏ nhất](#node-915bw72) |
-| 10 | [Delta A có cấu trúc diagonal và có spectral norm (L2 norm) nhỏ nhất](#node-o2shqb0) |
-| 11 | [Chiến lược chỉnh sửa ma trận](#node-7f8x060) |
-| 12 | [Cholesky với cộng ma trận đơn vị](#node-vo3sl8p) |
-| 13 | [Modified Cholesky factorization](#node-pwaeza0) |
-| 14 | [Giải thích cách tính L, D](#node-ijshp9n) |
-| 15 | [Thuật toán Cholesky LDLᵀ](#node-bapd4vr) |
-| 16 | [Phân tích Cholesky tiêu chuẩn](#node-m1ru7a4) |
-| 17 | [Cholesky Factorization chuẩn](#node-f1zouok) |
-| 18 | [Modified Cholesky Factorization](#node-nxpccgq) |
-| 19 | [Quay lại nói về ý nghĩa của thuật toán Modified Cholesky Factorization](#node-50cg30c) |
-| 20 | [Thuật toán Cholesky sửa đổi](#node-pcqci56) |
-| 21 | [Phân tích đối xứng bất định sửa đổi](#node-2ltif9d) |
-| 22 | [Ví dụ của P A Pᵀ = L B Lᵀ](#node-g9xdq5g) |
-| 23 | [Modified indefinite symmetric factorization](#node-qlg6w8b) |
+| | **Algorithm 3.2 — Newton with Hessian modification** · Thuật toán 3.2 — phương pháp Newton với sửa đổi Hessian |
+| 1 | [Algorithm 3.2 — motivation: indefinite Hessian and non-descent directions](#node-att76s3)<br><sub>Thuật toán 3.2 — động lực: hessian không xác định và hướng không giảm</sub> |
+| 2 | [Algorithm 3.2 — definition: hessian modification framework](#node-ij80zd8)<br><sub>Thuật toán 3.2 — định nghĩa: khung phương pháp sửa đổi Hessian</sub> |
+| | **Convergence of Algorithm 3.2** · Sự hội tụ của Thuật toán 3.2 |
+| 3 | [Convergence of Algorithm 3.2 — condition: bounded modified factorization](#node-xamqjj9)<br><sub>Hội tụ của Thuật toán 3.2 — điều kiện: phân rã sửa đổi bị chặn</sub> |
+| 4 | [Convergence of Algorithm 3.2 — theorem 3.8: global convergence statement](#node-f4zdhnw)<br><sub>Hội tụ của Thuật toán 3.2 — định lý 3.8: phát biểu hội tụ toàn cục</sub> |
+| 5 | [Convergence of Algorithm 3.2 — property: quadratic convergence for positive definite Hessian](#node-dxmqa2m)<br><sub>Hội tụ của Thuật toán 3.2 — tính chất: hội tụ bậc hai khi Hessian xác định dương</sub> |
+| 6 | [Convergence of Algorithm 3.2 — property: linear convergence for near-singular Hessian](#node-ul5s5qx)<br><sub>Hội tụ của Thuật toán 3.2 — tính chất: hội tụ tuyến tính khi Hessian gần suy biến</sub> |
+| | **Eigenvalue modification** · Chỉnh sửa giá trị riêng |
+| 7 | [Eigenvalue modification — example: pitfalls of small positive eigenvalue replacement](#node-8iaysmh)<br><sub>Chỉnh sửa giá trị riêng — ví dụ: rủi ro khi thay trị riêng bằng số dương nhỏ</sub> |
+| 8 | [Eigenvalue modification — method: alternative eigenvalue shifting strategies](#node-a9edmoj)<br><sub>Chỉnh sửa giá trị riêng — phương pháp: các chiến lược dịch chuyển trị riêng thay thế</sub> |
+| 9 | [Eigenvalue modification — method: minimum Frobenius norm perturbation](#node-915bw72)<br><sub>Chỉnh sửa giá trị riêng — phương pháp: nhiễu loạn chuẩn Frobenius nhỏ nhất</sub> |
+| 10 | [Eigenvalue modification — method: minimum spectral norm perturbation via τI](#node-o2shqb0)<br><sub>Chỉnh sửa giá trị riêng — phương pháp: nhiễu loạn chuẩn phổ nhỏ nhất qua τI</sub> |
+| | **Cholesky with added multiple of identity** · Cholesky với cộng bội số ma trận đơn vị |
+| 11 | [Adding multiple of identity — motivation: practical alternative to spectral decomposition](#node-7f8x060)<br><sub>Cộng bội số ma trận đơn vị — động lực: giải pháp thực tế thay thế phân rã phổ</sub> |
+| 12 | [Adding multiple of identity — method: iterative Cholesky factorization checks](#node-vo3sl8p)<br><sub>Cộng bội số ma trận đơn vị — phương pháp: kiểm tra lặp với phân tích Cholesky</sub> |
+| | **Modified Cholesky factorization** · Phân tích Cholesky sửa đổi |
+| 13 | [Modified Cholesky — motivation: single-pass on-the-fly modification](#node-pwaeza0)<br><sub>Cholesky sửa đổi — động lực: sửa đổi tức thời trong một lượt phân rã</sub> |
+| 14 | [Modified Cholesky — derivation: computing entries of L and D](#node-ijshp9n)<br><sub>Cholesky sửa đổi — dẫn xuất: cách tính các phần tử của L và D</sub> |
+| 15 | [Modified Cholesky — algorithm: standard LDLᵀ and breakdown on nonpositive pivots](#node-bapd4vr)<br><sub>Cholesky sửa đổi — thuật toán: LDLᵀ chuẩn và sự cố khi pivot không dương</sub> |
+| 16 | [Modified Cholesky — property: diagonal positivity in positive definite matrices](#node-m1ru7a4)<br><sub>Cholesky sửa đổi — tính chất: tính dương của đường chéo ma trận xác định dương</sub> |
+| 17 | [Modified Cholesky — algorithm: standard LLᵀ Cholesky and crash conditions](#node-f1zouok)<br><sub>Cholesky sửa đổi — thuật toán: cholesky LLᵀ chuẩn và điều kiện gặp sự cố</sub> |
+| 18 | [Modified Cholesky — algorithm: dynamic diagonal adjustment for positive definiteness](#node-nxpccgq)<br><sub>Cholesky sửa đổi — thuật toán: điều chỉnh đường chéo động để bảo đảm xác định dương</sub> |
+| 19 | [Modified Cholesky — meaning: advantages over trial-and-error Cholesky](#node-50cg30c)<br><sub>Cholesky sửa đổi — ý nghĩa: ưu điểm so với thử-sai trong Cholesky thông thường</sub> |
+| 20 | [Modified Cholesky — definition: matrix form PAPᵀ + E = LDLᵀ](#node-pcqci56)<br><sub>Cholesky sửa đổi — định nghĩa: dạng ma trận PAPᵀ + E = LDLᵀ</sub> |
+| | **Modified symmetric indefinite factorization** · Phân tích đối xứng bất định sửa đổi |
+| 21 | [Symmetric indefinite factorization — motivation: stability via block factorization](#node-2ltif9d)<br><sub>Phân tích đối xứng bất định — động lực: tính ổn định qua phân tích khối</sub> |
+| 22 | [Symmetric indefinite factorization — example: decomposition PAPᵀ = LBLᵀ](#node-g9xdq5g)<br><sub>Phân tích đối xứng bất định — ví dụ: phân tích PAPᵀ = LBLᵀ</sub> |
+| 23 | [Symmetric indefinite factorization — method: modifying block diagonal matrix B](#node-qlg6w8b)<br><sub>Phân tích đối xứng bất định — phương pháp: chỉnh sửa ma trận đường chéo khối B</sub> |
 
 ---
 
@@ -47,7 +53,8 @@
 
 <a id="node-att76s3"></a>
 
-## Phương pháp Newton sửa đổi Hessian
+## Algorithm 3.2 — motivation: indefinite Hessian and non-descent directions
+<sub>Thuật toán 3.2 — động lực: hessian không xác định và hướng không giảm</sub>
 
 <p align="center"><kbd><img src="assets/iqs5ev4e6po.png" width="80%"></kbd></p>
 
@@ -80,7 +87,8 @@
 
 <a id="node-ij80zd8"></a>
 
-### Newton với sửa đổi Hessian
+### Algorithm 3.2 — definition: hessian modification framework
+<sub>Thuật toán 3.2 — định nghĩa: khung phương pháp sửa đổi Hessian</sub>
 
 <p align="center"><kbd><img src="assets/804wry17puj.png" width="80%"></kbd></p>
 
@@ -107,7 +115,8 @@
 
 <a id="node-xamqjj9"></a>
 
-#### Điều kiện hội tụ thuật toán 3.2
+#### Convergence of Algorithm 3.2 — condition: bounded modified factorization
+<sub>Hội tụ của Thuật toán 3.2 — điều kiện: phân rã sửa đổi bị chặn</sub>
 
 <p align="center"><kbd><img src="assets/3ifj4sr64n.png" width="80%"></kbd></p>
 
@@ -225,7 +234,8 @@
 
 <a id="node-f4zdhnw"></a>
 
-##### Theorem 3.8
+##### Convergence of Algorithm 3.2 — theorem 3.8: global convergence statement
+<sub>Hội tụ của Thuật toán 3.2 — định lý 3.8: phát biểu hội tụ toàn cục</sub>
 
 <p align="center"><kbd><img src="assets/s8eq81sz5y.png" width="80%"></kbd></p>
 
@@ -244,7 +254,8 @@
 
 <a id="node-dxmqa2m"></a>
 
-###### Hội tụ bậc hai Thuật toán 3.2
+###### Convergence of Algorithm 3.2 — property: quadratic convergence for positive definite Hessian
+<sub>Hội tụ của Thuật toán 3.2 — tính chất: hội tụ bậc hai khi Hessian xác định dương</sub>
 
 <p align="center"><kbd><img src="assets/mvfsub4cfus.png" width="80%"></kbd></p>
 
@@ -266,7 +277,8 @@
 
 <a id="node-ul5s5qx"></a>
 
-###### Hội tụ tuyến tính Hessian đơn trị
+###### Convergence of Algorithm 3.2 — property: linear convergence for near-singular Hessian
+<sub>Hội tụ của Thuật toán 3.2 — tính chất: hội tụ tuyến tính khi Hessian gần suy biến</sub>
 
 <p align="center"><kbd><img src="assets/kr123zrb7bi.png" width="80%"></kbd></p>
 
@@ -296,7 +308,8 @@
 
 <a id="node-8iaysmh"></a>
 
-###### Sửa đổi giá trị riêng
+###### Eigenvalue modification — example: pitfalls of small positive eigenvalue replacement
+<sub>Chỉnh sửa giá trị riêng — ví dụ: rủi ro khi thay trị riêng bằng số dương nhỏ</sub>
 
 <p align="center"><kbd><img src="assets/0f9il2np5jp5.png" width="80%"></kbd></p>
 
@@ -398,7 +411,8 @@
 
 <a id="node-a9edmoj"></a>
 
-###### Các chiến lược sửa đổi Hessian
+###### Eigenvalue modification — method: alternative eigenvalue shifting strategies
+<sub>Chỉnh sửa giá trị riêng — phương pháp: các chiến lược dịch chuyển trị riêng thay thế</sub>
 
 <p align="center"><kbd><img src="assets/plsd8rrqmno.png" width="80%"></kbd></p>
 
@@ -415,7 +429,8 @@
 
 <a id="node-915bw72"></a>
 
-###### Matrix delta a có Fnorm nhỏ nhất
+###### Eigenvalue modification — method: minimum Frobenius norm perturbation
+<sub>Chỉnh sửa giá trị riêng — phương pháp: nhiễu loạn chuẩn Frobenius nhỏ nhất</sub>
 
 <p align="center"><kbd><img src="assets/eeqwau8mjym.png" width="80%"></kbd></p>
 
@@ -511,7 +526,8 @@
 
 <a id="node-o2shqb0"></a>
 
-###### Delta A có cấu trúc diagonal và có spectral norm (L2 norm) nhỏ nhất
+###### Eigenvalue modification — method: minimum spectral norm perturbation via τI
+<sub>Chỉnh sửa giá trị riêng — phương pháp: nhiễu loạn chuẩn phổ nhỏ nhất qua τI</sub>
 
 <p align="center"><kbd><img src="assets/i0kcub7akp.png" width="80%"></kbd></p>
 
@@ -551,7 +567,8 @@
 
 <a id="node-7f8x060"></a>
 
-###### Chiến lược chỉnh sửa ma trận
+###### Adding multiple of identity — motivation: practical alternative to spectral decomposition
+<sub>Cộng bội số ma trận đơn vị — động lực: giải pháp thực tế thay thế phân rã phổ</sub>
 
 <p align="center"><kbd><img src="assets/rj6y1m470e8.png" width="80%"></kbd></p>
 
@@ -575,7 +592,8 @@
 
 <a id="node-vo3sl8p"></a>
 
-###### Cholesky với cộng ma trận đơn vị
+###### Adding multiple of identity — method: iterative Cholesky factorization checks
+<sub>Cộng bội số ma trận đơn vị — phương pháp: kiểm tra lặp với phân tích Cholesky</sub>
 
 <p align="center"><kbd><img src="assets/1fn3dx4dgzrh.png" width="80%"></kbd></p>
 
@@ -662,7 +680,8 @@
 
 <a id="node-pwaeza0"></a>
 
-###### Modified Cholesky factorization
+###### Modified Cholesky — motivation: single-pass on-the-fly modification
+<sub>Cholesky sửa đổi — động lực: sửa đổi tức thời trong một lượt phân rã</sub>
 
 <p align="center"><kbd><img src="assets/rz393yp1al.png" width="80%"></kbd></p>
 
@@ -702,7 +721,8 @@
 
 <a id="node-ijshp9n"></a>
 
-###### Giải thích cách tính L, D
+###### Modified Cholesky — derivation: computing entries of L and D
+<sub>Cholesky sửa đổi — dẫn xuất: cách tính các phần tử của L và D</sub>
 
 <p align="center"><kbd><img src="assets/b075zob8gsi.png" width="80%"></kbd></p>
 
@@ -731,7 +751,8 @@
 
 <a id="node-bapd4vr"></a>
 
-###### Thuật toán Cholesky LDLᵀ
+###### Modified Cholesky — algorithm: standard LDLᵀ and breakdown on nonpositive pivots
+<sub>Cholesky sửa đổi — thuật toán: LDLᵀ chuẩn và sự cố khi pivot không dương</sub>
 
 <p align="center"><kbd><img src="assets/5y3lov0gk13.png" width="80%"></kbd></p>
 
@@ -753,7 +774,8 @@
 
 <a id="node-m1ru7a4"></a>
 
-###### Phân tích Cholesky tiêu chuẩn
+###### Modified Cholesky — property: diagonal positivity in positive definite matrices
+<sub>Cholesky sửa đổi — tính chất: tính dương của đường chéo ma trận xác định dương</sub>
 
 <p align="center"><kbd><img src="assets/r3a2j426dun.png" width="80%"></kbd></p>
 
@@ -766,7 +788,8 @@
 
 <a id="node-f1zouok"></a>
 
-###### Cholesky Factorization chuẩn
+###### Modified Cholesky — algorithm: standard LLᵀ Cholesky and crash conditions
+<sub>Cholesky sửa đổi — thuật toán: cholesky LLᵀ chuẩn và điều kiện gặp sự cố</sub>
 
 <p align="center"><kbd><img src="assets/rqp4b7ukzcd.png" width="80%"></kbd></p>
 
@@ -794,7 +817,8 @@
 
 <a id="node-nxpccgq"></a>
 
-###### Modified Cholesky Factorization
+###### Modified Cholesky — algorithm: dynamic diagonal adjustment for positive definiteness
+<sub>Cholesky sửa đổi — thuật toán: điều chỉnh đường chéo động để bảo đảm xác định dương</sub>
 
 <p align="center"><kbd><img src="assets/q27pu3dpamh.png" width="80%"></kbd></p>
 
@@ -895,7 +919,8 @@
 
 <a id="node-50cg30c"></a>
 
-###### Quay lại nói về ý nghĩa của thuật toán Modified Cholesky Factorization
+###### Modified Cholesky — meaning: advantages over trial-and-error Cholesky
+<sub>Cholesky sửa đổi — ý nghĩa: ưu điểm so với thử-sai trong Cholesky thông thường</sub>
 
 <p align="center"><kbd><img src="assets/z58gcbcal4r.png" width="80%"></kbd></p>
 
@@ -942,7 +967,8 @@
 
 <a id="node-pcqci56"></a>
 
-###### Thuật toán Cholesky sửa đổi
+###### Modified Cholesky — definition: matrix form PAPᵀ + E = LDLᵀ
+<sub>Cholesky sửa đổi — định nghĩa: dạng ma trận PAPᵀ + E = LDLᵀ</sub>
 
 <p align="center"><kbd><img src="assets/wskhicc6228.png" width="80%"></kbd></p>
 
@@ -970,7 +996,8 @@
 
 <a id="node-2ltif9d"></a>
 
-###### Phân tích đối xứng bất định sửa đổi
+###### Symmetric indefinite factorization — motivation: stability via block factorization
+<sub>Phân tích đối xứng bất định — động lực: tính ổn định qua phân tích khối</sub>
 
 <p align="center"><kbd><img src="assets/wnv00ppymu.png" width="80%"></kbd></p>
 
@@ -1008,7 +1035,8 @@
 
 <a id="node-g9xdq5g"></a>
 
-###### Ví dụ của P A Pᵀ = L B Lᵀ
+###### Symmetric indefinite factorization — example: decomposition PAPᵀ = LBLᵀ
+<sub>Phân tích đối xứng bất định — ví dụ: phân tích PAPᵀ = LBLᵀ</sub>
 
 <p align="center"><kbd><img src="assets/izxpdmxmdd.png" width="80%"></kbd></p>
 
@@ -1023,7 +1051,8 @@
 
 <a id="node-qlg6w8b"></a>
 
-###### Modified indefinite symmetric factorization
+###### Symmetric indefinite factorization — method: modifying block diagonal matrix B
+<sub>Phân tích đối xứng bất định — phương pháp: chỉnh sửa ma trận đường chéo khối B</sub>
 
 <p align="center"><kbd><img src="assets/dsvqytw869w.png" width="80%"></kbd></p>
 
