@@ -12,24 +12,30 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [3.3 Rate of convergence](#node-1sc73f3) |
-| 2 | [Xung đột Hội tụ nhanh và Toàn cục](#node-w6dpmr1) |
-| 3 | [Tốc độ hội tụ Steepest Descent](#node-4ki3ex7) |
-| 4 | [Đường đi ziz zac giảm dốc](#node-haconpq) |
-| 5 | [Định lượng tốc độ hội tụ](#node-ms2did5) |
-| 6 | [Theorem 3.3 Tốc độ hội tụ của Steepest Descent](#node-lut7jz5) |
-| 7 | [Theorem 3.4 Tốc độ hội tụ Steepest Descent](#node-tziaxo8) |
-| 8 | [Qua phân tích Hội tụ phương pháp Newton](#node-wwnb5t0) |
-| 9 | [Theorem 3.5 Hội tụ Newton](#node-k782xxo) |
-| 10 | [Chứng minh Theorem 3.5](#node-xl5sz2p) |
-| 11 | [Giải thích hội tụ bậc hai](#node-9fdbaka) |
-| 12 | [Chứng minh Hội tụ gradient bậc hai](#node-137du95) |
-| 13 | [Bước Newton đầy đủ gần nghiệm](#node-tkrsiwv) |
-| 14 | [Phương pháp Quasi-Newton](#node-8g6rf7x) |
-| 15 | [Định lý 3.6: Hội tụ siêu tuyến tính](#node-sn062tn) |
-| 16 | [Phân tích Armijo với c1](#node-3acxdua) |
-| 17 | [Điều kiện hội tụ siêu tuyến tính Quasi-Newton](#node-3uu0w64) |
-| 18 | [Hội tụ siêu tuyến tính Quasi Newton](#node-n31da73) |
+| | **Convergence rate vs global convergence** · Tốc độ hội tụ và hội tụ toàn cục |
+| 1 | [Convergence trade-off — limitations of the angle test](#node-1sc73f3)<br><sub>Đánh đổi hội tụ — hạn chế của kiểm tra góc</sub> |
+| 2 | [Convergence trade-off — steepest descent vs Newton method](#node-w6dpmr1)<br><sub>Đánh đổi hội tụ — steepest descent đối đầu phương pháp Newton</sub> |
+| | **Theorem 3.3 — Rate of steepest descent on quadratic functions** · Định lý 3.3 — Tốc độ steepest descent trên hàm bậc hai |
+| 3 | [Theorem 3.3 — quadratic model and exact line search](#node-4ki3ex7)<br><sub>Định lý 3.3 — mô hình bậc hai và dò tia chính xác</sub> |
+| 4 | [Theorem 3.3 — geometry of contours and eigenvectors](#node-haconpq)<br><sub>Định lý 3.3 — hình học đường mức và véctơ riêng</sub> |
+| 5 | [Theorem 3.3 — error decrease in weighted norm](#node-ms2did5)<br><sub>Định lý 3.3 — mức giảm sai số theo chuẩn trọng số</sub> |
+| 6 | [Theorem 3.3 — statement and linear convergence](#node-lut7jz5)<br><sub>Định lý 3.3 — phát biểu và sự hội tụ tuyến tính</sub> |
+| | **Theorem 3.4 — Rate of steepest descent on general functions** · Định lý 3.4 — Tốc độ steepest descent trên hàm tổng quát |
+| 7 | [Theorem 3.4 — statement and condition number impact](#node-tziaxo8)<br><sub>Định lý 3.4 — phát biểu và ảnh hưởng của số điều kiện</sub> |
+| | **Theorem 3.5 — Local convergence of Newton's method** · Định lý 3.5 — Sự hội tụ cục bộ của phương pháp Newton |
+| 8 | [Theorem 3.5 — motivation: newton direction and descent property](#node-wwnb5t0)<br><sub>Định lý 3.5 — động lực: hướng Newton và tính giảm dốc</sub> |
+| 9 | [Theorem 3.5 — statement of quadratic convergence](#node-k782xxo)<br><sub>Định lý 3.5 — phát biểu về hội tụ bậc hai</sub> |
+| 10 | [Theorem 3.5 — proof (1/3): error bound via Taylor theorem](#node-xl5sz2p)<br><sub>Định lý 3.5 — chứng minh (1/3): chặn sai số qua định lý Taylor</sub> |
+| 11 | [Theorem 3.5 — proof (2/3): quadratic convergence of iterate error](#node-9fdbaka)<br><sub>Định lý 3.5 — chứng minh (2/3): hội tụ bậc hai của sai số điểm lặp</sub> |
+| 12 | [Theorem 3.5 — proof (3/3): quadratic convergence of gradient norm](#node-137du95)<br><sub>Định lý 3.5 — chứng minh (3/3): hội tụ bậc hai của chuẩn gradient</sub> |
+| | **Theorem 3.6 — Superlinear convergence and unit step length** · Định lý 3.6 — Hội tụ siêu tuyến tính và bước nhảy đơn vị |
+| 13 | [Theorem 3.6 — motivation: full step length near solution](#node-tkrsiwv)<br><sub>Định lý 3.6 — động lực: bước nhảy đầy đủ gần nghiệm</sub> |
+| 14 | [Theorem 3.6 — context: quasi-Newton framework and line search](#node-8g6rf7x)<br><sub>Định lý 3.6 — bối cảnh: khung quasi-Newton và dò tia</sub> |
+| 15 | [Theorem 3.6 — statement of superlinear convergence](#node-sn062tn)<br><sub>Định lý 3.6 — phát biểu về hội tụ siêu tuyến tính</sub> |
+| 16 | [Theorem 3.6 — analysis of Armijo parameter c1](#node-3acxdua)<br><sub>Định lý 3.6 — phân tích tham số c1 trong điều kiện Armijo</sub> |
+| | **Theorem 3.7 — Superlinear convergence of quasi-Newton methods** · Định lý 3.7 — Hội tụ siêu tuyến tính của phương pháp quasi-Newton |
+| 17 | [Theorem 3.7 — dennis-Moré condition for quasi-Newton](#node-3uu0w64)<br><sub>Định lý 3.7 — điều kiện Dennis-Moré cho quasi-Newton</sub> |
+| 18 | [Theorem 3.7 — statement of characterization theorem](#node-n31da73)<br><sub>Định lý 3.7 — phát biểu định lý đặc trưng</sub> |
 
 ---
 
@@ -42,7 +48,8 @@
 
 <a id="node-1sc73f3"></a>
 
-## 3.3 Rate of convergence
+## Convergence trade-off — limitations of the angle test
+<sub>Đánh đổi hội tụ — hạn chế của kiểm tra góc</sub>
 
 <p align="center"><kbd><img src="assets/pdh4xgggnu.png" width="80%"></kbd></p>
 
@@ -87,7 +94,8 @@
 
 <a id="node-w6dpmr1"></a>
 
-### Xung đột Hội tụ nhanh và Toàn cục
+### Convergence trade-off — steepest descent vs Newton method
+<sub>Đánh đổi hội tụ — steepest descent đối đầu phương pháp Newton</sub>
 
 <p align="center"><kbd><img src="assets/am7cam4vd6q.png" width="80%"></kbd></p>
 
@@ -145,7 +153,8 @@
 
 <a id="node-4ki3ex7"></a>
 
-#### Tốc độ hội tụ Steepest Descent
+#### Theorem 3.3 — quadratic model and exact line search
+<sub>Định lý 3.3 — mô hình bậc hai và dò tia chính xác</sub>
 
 <p align="center"><kbd><img src="assets/5ypbafk3ogn.png" width="80%"></kbd></p>
 
@@ -241,7 +250,8 @@
 
 <a id="node-haconpq"></a>
 
-##### Đường đi ziz zac giảm dốc
+##### Theorem 3.3 — geometry of contours and eigenvectors
+<sub>Định lý 3.3 — hình học đường mức và véctơ riêng</sub>
 
 <p align="center"><kbd><img src="assets/0xidxg4kgyl.png" width="80%"></kbd></p>
 
@@ -337,7 +347,8 @@
 
 <a id="node-ms2did5"></a>
 
-###### Định lượng tốc độ hội tụ
+###### Theorem 3.3 — error decrease in weighted norm
+<sub>Định lý 3.3 — mức giảm sai số theo chuẩn trọng số</sub>
 
 <p align="center"><kbd><img src="assets/c9ql3edobn.png" width="80%"></kbd></p>
 
@@ -374,13 +385,14 @@
 >
 > Đại ý là tuy công thức này co thể cho ta biết chính xác mức giảm của f tại mỗi iteration, nhưng vì cái term ở trong {} rất khó hiểu nên sẽ hữu ích hơn nếu ta sử dụng công cụ chặn (bound)
 
-**🔗 See also:** [Liên hệ với Wolfe conditions](./61_the_bfgs_method.md#node-zk38kse)
+**🔗 See also:** [Secant equation — connection with Wolfe line search conditions](./61_the_bfgs_method.md#node-zk38kse)
 
 <br>
 
 <a id="node-lut7jz5"></a>
 
-###### Theorem 3.3 Tốc độ hội tụ của Steepest Descent
+###### Theorem 3.3 — statement and linear convergence
+<sub>Định lý 3.3 — phát biểu và sự hội tụ tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/g8k88uopc2e.png" width="80%"></kbd></p>
 
@@ -448,7 +460,8 @@
 
 <a id="node-tziaxo8"></a>
 
-###### Theorem 3.4 Tốc độ hội tụ Steepest Descent
+###### Theorem 3.4 — statement and condition number impact
+<sub>Định lý 3.4 — phát biểu và ảnh hưởng của số điều kiện</sub>
 
 <p align="center"><kbd><img src="assets/babj9qcdpbo.png" width="80%"></kbd></p>
 
@@ -501,7 +514,8 @@
 
 <a id="node-wwnb5t0"></a>
 
-###### Qua phân tích Hội tụ phương pháp Newton
+###### Theorem 3.5 — motivation: newton direction and descent property
+<sub>Định lý 3.5 — động lực: hướng Newton và tính giảm dốc</sub>
 
 <p align="center"><kbd><img src="assets/ps3ezawi27h.png" width="80%"></kbd></p>
 
@@ -572,7 +586,8 @@
 
 <a id="node-k782xxo"></a>
 
-###### Theorem 3.5 Hội tụ Newton
+###### Theorem 3.5 — statement of quadratic convergence
+<sub>Định lý 3.5 — phát biểu về hội tụ bậc hai</sub>
 
 <p align="center"><kbd><img src="assets/czvq8asbs99.png" width="80%"></kbd></p>
 
@@ -619,7 +634,8 @@
 
 <a id="node-xl5sz2p"></a>
 
-###### Chứng minh Theorem 3.5
+###### Theorem 3.5 — proof (1/3): error bound via Taylor theorem
+<sub>Định lý 3.5 — chứng minh (1/3): chặn sai số qua định lý Taylor</sub>
 
 <p align="center"><kbd><img src="assets/88v8rfaaqxm.png" width="80%"></kbd></p>
 
@@ -728,7 +744,8 @@
 
 <a id="node-9fdbaka"></a>
 
-###### Giải thích hội tụ bậc hai
+###### Theorem 3.5 — proof (2/3): quadratic convergence of iterate error
+<sub>Định lý 3.5 — chứng minh (2/3): hội tụ bậc hai của sai số điểm lặp</sub>
 
 <p align="center"><kbd><img src="assets/kyjhghfq33q.png" width="80%"></kbd></p>
 
@@ -835,7 +852,8 @@
 
 <a id="node-137du95"></a>
 
-###### Chứng minh Hội tụ gradient bậc hai
+###### Theorem 3.5 — proof (3/3): quadratic convergence of gradient norm
+<sub>Định lý 3.5 — chứng minh (3/3): hội tụ bậc hai của chuẩn gradient</sub>
 
 <p align="center"><kbd><img src="assets/mr1quj9ocbr.png" width="80%"></kbd></p>
 
@@ -921,7 +939,8 @@
 
 <a id="node-tkrsiwv"></a>
 
-###### Bước Newton đầy đủ gần nghiệm
+###### Theorem 3.6 — motivation: full step length near solution
+<sub>Định lý 3.6 — động lực: bước nhảy đầy đủ gần nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/gp219srfk3.png" width="80%"></kbd></p>
 
@@ -934,7 +953,8 @@
 
 <a id="node-8g6rf7x"></a>
 
-###### Phương pháp Quasi-Newton
+###### Theorem 3.6 — context: quasi-Newton framework and line search
+<sub>Định lý 3.6 — bối cảnh: khung quasi-Newton và dò tia</sub>
 
 <p align="center"><kbd><img src="assets/fpbkw5xha9f.png" width="80%"></kbd></p>
 
@@ -959,7 +979,8 @@
 
 <a id="node-sn062tn"></a>
 
-###### Định lý 3.6: Hội tụ siêu tuyến tính
+###### Theorem 3.6 — statement of superlinear convergence
+<sub>Định lý 3.6 — phát biểu về hội tụ siêu tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/zzbrfb2wmdc.png" width="80%"></kbd></p>
 
@@ -976,7 +997,8 @@
 
 <a id="node-3acxdua"></a>
 
-###### Phân tích Armijo với c1
+###### Theorem 3.6 — analysis of Armijo parameter c1
+<sub>Định lý 3.6 — phân tích tham số c1 trong điều kiện Armijo</sub>
 
 <p align="center"><kbd><img src="assets/qk9ndv9mamd.png" width="80%"></kbd></p>
 
@@ -1062,7 +1084,8 @@
 
 <a id="node-3uu0w64"></a>
 
-###### Điều kiện hội tụ siêu tuyến tính Quasi-Newton
+###### Theorem 3.7 — dennis-Moré condition for quasi-Newton
+<sub>Định lý 3.7 — điều kiện Dennis-Moré cho quasi-Newton</sub>
 
 <p align="center"><kbd><img src="assets/0pslia57slb.png" width="80%"></kbd></p>
 
@@ -1078,7 +1101,8 @@
 
 <a id="node-n31da73"></a>
 
-###### Hội tụ siêu tuyến tính Quasi Newton
+###### Theorem 3.7 — statement of characterization theorem
+<sub>Định lý 3.7 — phát biểu định lý đặc trưng</sub>
 
 <p align="center"><kbd><img src="assets/sbpqv13kace.png" width="80%"></kbd></p>
 
