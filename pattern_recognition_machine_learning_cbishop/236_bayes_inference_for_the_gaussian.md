@@ -12,13 +12,17 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Phân phối hậu nghiệm Normal](#node-c3tjoe0) |
-| 2 | [Hậu nghiệm và ước lượng ML](#node-bfszdsi) |
-| 3 | [Ước lượng Tuần tự Bayesian](#node-wz2u8ys) |
-| 4 | [Suy diễn Bayesian độ chính xác](#node-qrylnps) |
-| 5 | [Mẫu hiệu quả trong Gamma prior](#node-0krdszq) |
-| 6 | [Phân phối Gaussian-Gamma](#node-klxmvr0) |
-| 7 | [Suy luận tham số Gaussian đa biến](#node-5sg7gx0) |
+| | **Bayesian inference for the Gaussian mean (known variance)** · Suy diễn Bayes cho kỳ vọng phân phối Gauss (đã biết phương sai) |
+| 1 | [Inference for the mean — derivation of posterior Gaussian distribution](#node-c3tjoe0)<br><sub>Suy diễn cho kỳ vọng — dẫn xuất phân phối hậu nghiệm Gauss</sub> |
+| 2 | [Inference for the mean — interpretation and comparison with maximum likelihood](#node-bfszdsi)<br><sub>Suy diễn cho kỳ vọng — ý nghĩa và so sánh với ước lượng ML</sub> |
+| 3 | [Inference for the mean — sequential Bayesian learning perspective](#node-wz2u8ys)<br><sub>Suy diễn cho kỳ vọng — góc nhìn học tuần tự Bayes</sub> |
+| | **Bayesian inference for the Gaussian precision (known mean)** · Suy diễn Bayes cho độ chính xác Gauss (đã biết kỳ vọng) |
+| 4 | [Inference for precision — precision parameter and Gamma conjugate prior](#node-qrylnps)<br><sub>Suy diễn cho độ chính xác — tham số độ chính xác và tiên nghiệm Gamma</sub> |
+| 5 | [Inference for precision — interpretation of prior as effective observations](#node-0krdszq)<br><sub>Suy diễn cho độ chính xác — ý nghĩa tiên nghiệm như số mẫu hiệu dụng</sub> |
+| | **Joint inference for Gaussian mean and precision** · Suy diễn đồng thời kỳ vọng và độ chính xác Gauss |
+| 6 | [Joint mean and precision — gaussian-Gamma conjugate prior](#node-klxmvr0)<br><sub>Kỳ vọng và độ chính xác đồng thời — tiên nghiệm liên hợp Gauss-Gamma</sub> |
+| | **Bayesian inference for multivariate Gaussian distributions** · Suy diễn Bayes cho phân phối Gauss đa biến |
+| 7 | [Multivariate Gaussian inference — extensions with Wishart and Gaussian-Wishart priors](#node-5sg7gx0)<br><sub>Suy diễn Gauss đa biến — mở rộng với tiên nghiệm Wishart và Gauss-Wishart</sub> |
 
 ---
 
@@ -106,7 +110,8 @@
 
 <a id="node-c3tjoe0"></a>
 
-## Phân phối hậu nghiệm Normal
+## Inference for the mean — derivation of posterior Gaussian distribution
+<sub>Suy diễn cho kỳ vọng — dẫn xuất phân phối hậu nghiệm Gauss</sub>
 
 <p align="center"><kbd><img src="assets/ur6f808g4z.png" width="80%"></kbd></p>
 
@@ -296,7 +301,8 @@
 
 <a id="node-bfszdsi"></a>
 
-### Hậu nghiệm và ước lượng ML
+### Inference for the mean — interpretation and comparison with maximum likelihood
+<sub>Suy diễn cho kỳ vọng — ý nghĩa và so sánh với ước lượng ML</sub>
 
 <p align="center"><kbd><img src="assets/77pjuvex4zf.png" width="80%"></kbd></p>
 
@@ -346,7 +352,8 @@
 
 <a id="node-wz2u8ys"></a>
 
-#### Ước lượng Tuần tự Bayesian
+#### Inference for the mean — sequential Bayesian learning perspective
+<sub>Suy diễn cho kỳ vọng — góc nhìn học tuần tự Bayes</sub>
 
 <p align="center"><kbd><img src="assets/t6qlvu21q4q.png" width="80%"></kbd></p>
 
@@ -419,7 +426,8 @@
 
 <a id="node-qrylnps"></a>
 
-##### Suy diễn Bayesian độ chính xác
+##### Inference for precision — precision parameter and Gamma conjugate prior
+<sub>Suy diễn cho độ chính xác — tham số độ chính xác và tiên nghiệm Gamma</sub>
 
 <p align="center"><kbd><img src="assets/uplg8kpo3p.png" width="80%"></kbd></p>
 
@@ -595,7 +603,8 @@
 
 <a id="node-0krdszq"></a>
 
-###### Mẫu hiệu quả trong Gamma prior
+###### Inference for precision — interpretation of prior as effective observations
+<sub>Suy diễn cho độ chính xác — ý nghĩa tiên nghiệm như số mẫu hiệu dụng</sub>
 
 <p align="center"><kbd><img src="assets/0s8yydm2vl3l.png" width="80%"></kbd></p>
 
@@ -635,7 +644,8 @@
 
 <a id="node-klxmvr0"></a>
 
-###### Phân phối Gaussian-Gamma
+###### Joint mean and precision — gaussian-Gamma conjugate prior
+<sub>Kỳ vọng và độ chính xác đồng thời — tiên nghiệm liên hợp Gauss-Gamma</sub>
 
 <p align="center"><kbd><img src="assets/xhsrqgshy8l.png" width="80%"></kbd></p>
 
@@ -853,7 +863,8 @@
 
 <a id="node-5sg7gx0"></a>
 
-###### Suy luận tham số Gaussian đa biến
+###### Multivariate Gaussian inference — extensions with Wishart and Gaussian-Wishart priors
+<sub>Suy diễn Gauss đa biến — mở rộng với tiên nghiệm Wishart và Gauss-Wishart</sub>
 
 <p align="center"><kbd><img src="assets/lb84nzfcv4l.png" width="80%"></kbd></p>
 
