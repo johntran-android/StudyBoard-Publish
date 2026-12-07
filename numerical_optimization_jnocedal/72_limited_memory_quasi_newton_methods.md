@@ -12,26 +12,33 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Phương pháp Quasi-Newton Bộ nhớ Giới hạn](#node-6itkze4) |
-| 2 | [Phương pháp Quasi-Newton bộ nhớ hạn chế](#node-mubjb7r) |
-| 3 | [Thuật toán BFGS](#node-e81n8ja) |
-| 4 | [L-BFGS: Giới hạn bộ nhớ](#node-elv7ovu) |
-| 5 | [Thuật toán L-BFGS hai vòng](#node-y1png2s) |
-| 6 | [L-BFGS Độ phức tạp tính toán](#node-hula40j) |
-| 7 | [Tối ưu hóa khởi tạo H0 BFGS](#node-knhgroa) |
-| 8 | [Chọn H0k BFGS](#node-p7raki8) |
-| 9 | [Thuật toán L-BFGS](#node-g99xogb) |
-| 10 | [Hiệu suất thuật toán L-BFGS](#node-hhhhhvj) |
-| 11 | [L-BFGS: Ưu nhược điểm](#node-suwi1of) |
-| 12 | [BFGS không bộ nhớ & Gradient](#node-e5ub9jr) |
-| 13 | [L-BFGS Dạng Compact](#node-4oo973l) |
-| 14 | [Cập nhật BFGS dạng gọn](#node-00mhcwo) |
-| 15 | [L-BFGS Dạng Compact](#node-cht8t3c) |
-| 16 | [Chi phí tính Bk v](#node-c850kd8) |
-| 17 | [L-BFGS: Xấp xỉ Bk, Hk](#node-wpz6td3) |
-| 18 | [SR1 Compact Form](#node-4f0nj34) |
-| 19 | [Unrolling công thức BFGS](#node-4pszvky) |
-| 20 | [Chi phí cao hơn compact](#node-m8vxt2t) |
+| | **L-BFGS — Motivation and basic idea** · L-BFGS — Động lực và ý tưởng cơ bản |
+| 1 | [L-BFGS concept — motivation: saving storage via curvature pairs](#node-6itkze4)<br><sub>Khái niệm L-BFGS — động lực: tiết kiệm bộ nhớ nhờ các cặp độ cong</sub> |
+| 2 | [L-BFGS concept — overview of limited-memory quasi-Newton methods](#node-mubjb7r)<br><sub>Khái niệm L-BFGS — tổng quan về phương pháp quasi-Newton bộ nhớ giới hạn</sub> |
+| 3 | [L-BFGS concept — review: BFGS update and Newton step](#node-e81n8ja)<br><sub>Khái niệm L-BFGS — ôn tập: bước cập nhật BFGS và bước Newton</sub> |
+| 4 | [L-BFGS concept — core idea: storing m recent vector pairs](#node-elv7ovu)<br><sub>Khái niệm L-BFGS — Ý tưởng cốt lõi: lưu trữ m cặp vector gần nhất</sub> |
+| | **Algorithm 7.4 — L-BFGS two-loop recursion** · Thuật toán 7.4 — Đệ quy hai vòng của L-BFGS |
+| 5 | [Algorithm 7.4 — derivation: unrolling the inverse Hessian update](#node-y1png2s)<br><sub>Thuật toán 7.4 — khai triển: mở rộng công thức cập nhật nghịch đảo Hessian</sub> |
+| 6 | [Algorithm 7.4 — computational complexity: 4mn floating-point operations](#node-hula40j)<br><sub>Thuật toán 7.4 — độ phức tạp tính toán: 4mn phép tính dấu phẩy động</sub> |
+| | **Initial Hessian approximation scaling** · Tỉ lệ hóa ma trận xấp xỉ Hessian ban đầu |
+| 7 | [Initial scaling — motivation: choosing H₀ in standard BFGS](#node-knhgroa)<br><sub>Tỉ lệ hóa ban đầu — động lực: cách chọn H₀ trong BFGS chuẩn</sub> |
+| 8 | [Initial scaling — formula: scaling factor γₖ along the latest step](#node-p7raki8)<br><sub>Tỉ lệ hóa ban đầu — công thức: hệ số tỉ lệ γₖ theo bước gần nhất</sub> |
+| | **Algorithm 7.5 — L-BFGS algorithm** · Thuật toán 7.5 — Thuật toán L-BFGS |
+| 9 | [Algorithm 7.5 — statement and workflow of L-BFGS](#node-g99xogb)<br><sub>Thuật toán 7.5 — phát biểu và quy trình của thuật toán L-BFGS</sub> |
+| 10 | [Algorithm 7.5 — performance: CPU time and function evaluations](#node-hhhhhvj)<br><sub>Thuật toán 7.5 — hiệu năng: thời gian CPU và số lần tính hàm</sub> |
+| 11 | [Algorithm 7.5 — pros and cons: ill-conditioned problems vs CG](#node-suwi1of)<br><sub>Thuật toán 7.5 — ưu nhược điểm: bài toán điều kiện xấu so với CG</sub> |
+| 12 | [Algorithm 7.5 — connection: memoryless BFGS method](#node-e5ub9jr)<br><sub>Thuật toán 7.5 — mối liên hệ: phương pháp BFGS không bộ nhớ</sub> |
+| | **Theorem 7.2 — Compact representation of BFGS updating** · Định lý 7.2 — Dạng biểu diễn compact của cập nhật BFGS |
+| 13 | [Theorem 7.2 — motivation: matrix compact form for trust-region methods](#node-4oo973l)<br><sub>Định lý 7.2 — động lực: dạng ma trận compact cho vùng tin cậy</sub> |
+| 14 | [Theorem 7.2 — derivation: outer-product representation for Bₖ](#node-00mhcwo)<br><sub>Định lý 7.2 — dẫn xuất: biểu diễn tích ngoài cho Bₖ</sub> |
+| 15 | [Theorem 7.2 — limited-memory formula: compact Bₖ with m pairs](#node-cht8t3c)<br><sub>Định lý 7.2 — công thức bộ nhớ giới hạn: compact Bₖ với m cặp</sub> |
+| 16 | [Theorem 7.2 — complexity: factoring the middle 2m × 2m matrix](#node-c850kd8)<br><sub>Định lý 7.2 — độ phức tạp: phân tích ma trận 2m × 2m ở giữa</sub> |
+| 17 | [Theorem 7.2 — extension: compact inverse Hₖ and constrained problems](#node-wpz6td3)<br><sub>Định lý 7.2 — mở rộng: ma trận nghịch đảo compact Hₖ và bài toán ràng buộc</sub> |
+| | **Compact representation of SR1 updating** · Dạng biểu diễn compact của cập nhật SR1 |
+| 18 | [Compact SR1 — formulation: compact representation for limited-memory SR1](#node-4f0nj34)<br><sub>SR1 dạng compact — công thức: dạng biểu diễn compact cho SR1 bộ nhớ giới hạn</sub> |
+| | **Direct unrolling vs compact representation** · Khai triển trực tiếp so với dạng compact |
+| 19 | [Unrolling vs compact — alternative: unrolling the Bₖ update directly](#node-4pszvky)<br><sub>Khai triển và compact — phương án khác: khai triển trực tiếp cập nhật Bₖ</sub> |
+| 20 | [Unrolling vs compact — comparison: higher cost than compact form](#node-m8vxt2t)<br><sub>Khai triển và compact — so sánh: chi phí cao hơn dạng compact</sub> |
 
 ---
 
@@ -41,7 +48,8 @@
 
 <a id="node-6itkze4"></a>
 
-## Phương pháp Quasi-Newton Bộ nhớ Giới hạn
+## L-BFGS concept — motivation: saving storage via curvature pairs
+<sub>Khái niệm L-BFGS — động lực: tiết kiệm bộ nhớ nhờ các cặp độ cong</sub>
 
 <p align="center"><kbd><img src="assets/12x8priceof.png" width="80%"></kbd></p>
 
@@ -60,7 +68,8 @@
 
 <a id="node-mubjb7r"></a>
 
-### Phương pháp Quasi-Newton bộ nhớ hạn chế
+### L-BFGS concept — overview of limited-memory quasi-Newton methods
+<sub>Khái niệm L-BFGS — tổng quan về phương pháp quasi-Newton bộ nhớ giới hạn</sub>
 
 <p align="center"><kbd><img src="assets/6h4vzv2sdqe.png" width="80%"></kbd></p>
 
@@ -68,7 +77,8 @@
 
 <a id="node-e81n8ja"></a>
 
-#### Thuật toán BFGS
+#### L-BFGS concept — review: BFGS update and Newton step
+<sub>Khái niệm L-BFGS — ôn tập: bước cập nhật BFGS và bước Newton</sub>
 
 <p align="center"><kbd><img src="assets/1wu3z54n7h9.png" width="80%"></kbd></p>
 
@@ -161,7 +171,8 @@
 
 <a id="node-elv7ovu"></a>
 
-##### L-BFGS: Giới hạn bộ nhớ
+##### L-BFGS concept — core idea: storing m recent vector pairs
+<sub>Khái niệm L-BFGS — Ý tưởng cốt lõi: lưu trữ m cặp vector gần nhất</sub>
 
 <p align="center"><kbd><img src="assets/om4re94f0b.png" width="80%"></kbd></p>
 
@@ -188,7 +199,8 @@
 
 <a id="node-y1png2s"></a>
 
-###### Thuật toán L-BFGS hai vòng
+###### Algorithm 7.4 — derivation: unrolling the inverse Hessian update
+<sub>Thuật toán 7.4 — khai triển: mở rộng công thức cập nhật nghịch đảo Hessian</sub>
 
 <p align="center"><kbd><img src="assets/1mqgheqxb5kj.png" width="80%"></kbd></p>
 
@@ -425,7 +437,8 @@
 
 <a id="node-hula40j"></a>
 
-###### L-BFGS Độ phức tạp tính toán
+###### Algorithm 7.4 — computational complexity: 4mn floating-point operations
+<sub>Thuật toán 7.4 — độ phức tạp tính toán: 4mn phép tính dấu phẩy động</sub>
 
 <p align="center"><kbd><img src="assets/mb9s2ha896f.png" width="80%"></kbd></p>
 
@@ -475,7 +488,8 @@
 
 <a id="node-knhgroa"></a>
 
-###### Tối ưu hóa khởi tạo H0 BFGS
+###### Initial scaling — motivation: choosing H₀ in standard BFGS
+<sub>Tỉ lệ hóa ban đầu — động lực: cách chọn H₀ trong BFGS chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/0h8c03tm9g55.png" width="80%"></kbd></p>
 
@@ -622,7 +636,8 @@
 
 <a id="node-p7raki8"></a>
 
-###### Chọn H0k BFGS
+###### Initial scaling — formula: scaling factor γₖ along the latest step
+<sub>Tỉ lệ hóa ban đầu — công thức: hệ số tỉ lệ γₖ theo bước gần nhất</sub>
 
 <p align="center"><kbd><img src="assets/fbqd7cj5zhw.png" width="80%"></kbd></p>
 
@@ -637,7 +652,8 @@
 
 <a id="node-g99xogb"></a>
 
-###### Thuật toán L-BFGS
+###### Algorithm 7.5 — statement and workflow of L-BFGS
+<sub>Thuật toán 7.5 — phát biểu và quy trình của thuật toán L-BFGS</sub>
 
 <p align="center"><kbd><img src="assets/flbvwoso8dk.png" width="80%"></kbd></p>
 
@@ -715,7 +731,8 @@
 
 <a id="node-hhhhhvj"></a>
 
-###### Hiệu suất thuật toán L-BFGS
+###### Algorithm 7.5 — performance: CPU time and function evaluations
+<sub>Thuật toán 7.5 — hiệu năng: thời gian CPU và số lần tính hàm</sub>
 
 <p align="center"><kbd><img src="assets/4vbr6atned4.png" width="80%"></kbd></p>
 
@@ -735,7 +752,8 @@
 
 <a id="node-suwi1of"></a>
 
-###### L-BFGS: Ưu nhược điểm
+###### Algorithm 7.5 — pros and cons: ill-conditioned problems vs CG
+<sub>Thuật toán 7.5 — ưu nhược điểm: bài toán điều kiện xấu so với CG</sub>
 
 <p align="center"><kbd><img src="assets/22hp54jhesk.png" width="80%"></kbd></p>
 
@@ -751,7 +769,8 @@
 
 <a id="node-e5ub9jr"></a>
 
-###### BFGS không bộ nhớ & Gradient
+###### Algorithm 7.5 — connection: memoryless BFGS method
+<sub>Thuật toán 7.5 — mối liên hệ: phương pháp BFGS không bộ nhớ</sub>
 
 <p align="center"><kbd><img src="assets/mk7mopod2ok.png" width="80%"></kbd></p>
 
@@ -764,7 +783,8 @@
 
 <a id="node-4oo973l"></a>
 
-###### L-BFGS Dạng Compact
+###### Theorem 7.2 — motivation: matrix compact form for trust-region methods
+<sub>Định lý 7.2 — động lực: dạng ma trận compact cho vùng tin cậy</sub>
 
 <p align="center"><kbd><img src="assets/ae3ckj612c8.png" width="80%"></kbd></p>
 
@@ -790,7 +810,8 @@
 
 <a id="node-00mhcwo"></a>
 
-###### Cập nhật BFGS dạng gọn
+###### Theorem 7.2 — derivation: outer-product representation for Bₖ
+<sub>Định lý 7.2 — dẫn xuất: biểu diễn tích ngoài cho Bₖ</sub>
 
 <p align="center"><kbd><img src="assets/i5y933ej7r.png" width="80%"></kbd></p>
 
@@ -873,7 +894,8 @@
 
 <a id="node-cht8t3c"></a>
 
-###### L-BFGS Dạng Compact
+###### Theorem 7.2 — limited-memory formula: compact Bₖ with m pairs
+<sub>Định lý 7.2 — công thức bộ nhớ giới hạn: compact Bₖ với m cặp</sub>
 
 <p align="center"><kbd><img src="assets/rt7qiogvudm.png" width="80%"></kbd></p>
 
@@ -936,7 +958,8 @@
 
 <a id="node-c850kd8"></a>
 
-###### Chi phí tính Bk v
+###### Theorem 7.2 — complexity: factoring the middle 2m × 2m matrix
+<sub>Định lý 7.2 — độ phức tạp: phân tích ma trận 2m × 2m ở giữa</sub>
 
 <p align="center"><kbd><img src="assets/bryymmesvbh.png" width="80%"></kbd></p>
 
@@ -1024,7 +1047,8 @@
 
 <a id="node-wpz6td3"></a>
 
-###### L-BFGS: Xấp xỉ Bk, Hk
+###### Theorem 7.2 — extension: compact inverse Hₖ and constrained problems
+<sub>Định lý 7.2 — mở rộng: ma trận nghịch đảo compact Hₖ và bài toán ràng buộc</sub>
 
 <p align="center"><kbd><img src="assets/p9p63i12e2b.png" width="80%"></kbd></p>
 
@@ -1045,7 +1069,8 @@
 
 <a id="node-4f0nj34"></a>
 
-###### SR1 Compact Form
+###### Compact SR1 — formulation: compact representation for limited-memory SR1
+<sub>SR1 dạng compact — công thức: dạng biểu diễn compact cho SR1 bộ nhớ giới hạn</sub>
 
 <p align="center"><kbd><img src="assets/r4iz9xwkar.png" width="80%"></kbd></p>
 
@@ -1131,7 +1156,8 @@
 
 <a id="node-4pszvky"></a>
 
-###### Unrolling công thức BFGS
+###### Unrolling vs compact — alternative: unrolling the Bₖ update directly
+<sub>Khai triển và compact — phương án khác: khai triển trực tiếp cập nhật Bₖ</sub>
 
 <p align="center"><kbd><img src="assets/wtg1a5h309l.png" width="80%"></kbd></p>
 
@@ -1174,7 +1200,8 @@
 
 <a id="node-m8vxt2t"></a>
 
-###### Chi phí cao hơn compact
+###### Unrolling vs compact — comparison: higher cost than compact form
+<sub>Khai triển và compact — so sánh: chi phí cao hơn dạng compact</sub>
 
 <p align="center"><kbd><img src="assets/0s6lsf6fekxs.png" width="80%"></kbd></p>
 
