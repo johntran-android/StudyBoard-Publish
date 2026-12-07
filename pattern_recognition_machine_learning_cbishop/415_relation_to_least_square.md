@@ -3,6 +3,18 @@
 📊 **Progress:** `2` Notes | `3` Screenshots | `1` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**2 note · 1 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Section 4.1.5 Relation to Least Squares](#node-s37f72k)
+2. [Bình phương tối thiểu phân lớp](#node-8zzhmi6) · ▶ [Video 1: Bình phương tối thiểu phân lớp](https://www.youtube.com/watch?v=AxZbMJ3AD1E)
+
+---
+
 <a id="node-gfdn8sc"></a>
 
 <br>
@@ -37,6 +49,8 @@
 <a id="node-8zzhmi6"></a>
 
 ### Bình phương tối thiểu phân lớp
+
+> ▶ **Video 1/1** bắt đầu ở note này (note 2/2) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/oah8axhlpc.png" width="80%"></kbd></p>
 
