@@ -3,6 +3,20 @@
 📊 **Progress:** `4` Notes | `7` Screenshots | `4` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**4 note · 4 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [4.3.5 Probit Regression (bản sao)](#node-hyepxp3) · ▶ [Video 1: 4.3.5 Probit Regression (bản sao)](https://www.youtube.com/watch?v=bHTMl05EoAY)
+2. [Probit Function and Probit Regression](#node-cdwakw5) · ▶ [Video 2: Probit Function and Probit Regression](https://www.youtube.com/watch?v=no5efrUg8rs)
+3. [Probit vs Logistic Regression Outliers](#node-yeynirm) · ▶ [Video 3: Probit vs Logistic Regression Outliers](https://www.youtube.com/watch?v=YrNpRZMgk-4)
+4. [Xác suất gán nhãn sai](#node-dths7pd) · ▶ [Video 4: Xác suất gán nhãn sai](https://www.youtube.com/watch?v=V6oCEsXYSxA)
+
+---
+
 <a id="node-de69sdj"></a>
 
 <br>
@@ -10,6 +24,8 @@
 <a id="node-hyepxp3"></a>
 
 ## 4.3.5 Probit Regression (bản sao)
+
+> ▶ **Video 1/4** bắt đầu ở note này (note 1/4) · [Video 2 ↓](#node-cdwakw5) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/vri6vhne7x.png" width="80%"></kbd></p>
 
@@ -131,6 +147,8 @@
 <a id="node-cdwakw5"></a>
 
 ### Probit Function and Probit Regression
+
+> ▶ **Video 2/4** bắt đầu ở note này (note 2/4) · [↑ Video 1](#node-hyepxp3) · [Video 3 ↓](#node-yeynirm) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/9jdd7g9of6p.png" width="80%"></kbd></p>
 
@@ -256,6 +274,8 @@
 <a id="node-yeynirm"></a>
 
 #### Probit vs Logistic Regression Outliers
+
+> ▶ **Video 3/4** bắt đầu ở note này (note 3/4) · [↑ Video 2](#node-cdwakw5) · [Video 4 ↓](#node-dths7pd) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/lyscslup7qe.png" width="80%"></kbd></p>
 
@@ -392,6 +412,8 @@
 <a id="node-dths7pd"></a>
 
 ##### Xác suất gán nhãn sai
+
+> ▶ **Video 4/4** bắt đầu ở note này (note 4/4) · [↑ Video 3](#node-yeynirm) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/hcdldcapqld.png" width="80%"></kbd></p>
 
