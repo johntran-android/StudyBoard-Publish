@@ -3,6 +3,30 @@
 📊 **Progress:** `12` Notes | `17` Screenshots | `5` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**12 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Xây dựng Family Phân phối Location/Scale](#node-1pgjrf5) |
+| 2 | [Biến đổi hàm mật độ](#node-6l6anqi) |
+| 3 | [Định nghĩa Gia đình Location](#node-xnzmjhc) |
+| 4 | [Tạo Location Family từ PDF](#node-qsbwe2h) |
+| 5 | [Location Family và Sai số đo](#node-pusr70d) |
+| 6 | [Họ phân phối vị trí mũ](#node-mrz72cz) |
+| 7 | [Họ phân phối Scale](#node-5y6bm6a) |
+| 8 | [Họ phân phối Location-Scale](#node-zmiosz0) |
+| 9 | [Biến đổi PDF Location-Scale](#node-cs2rm3i) |
+| 10 | [Phân phối chuẩn hóa Z](#node-1oibkxl) |
+| 11 | [Kỳ vọng, phương sai biến đổi tuyến tính](#node-9cmwr9d) |
+| 12 | [Ý nghĩa tham số Location-Scale](#node-t86ulc6) |
+
+---
+
 <a id="node-zqu9nqh"></a>
 
 <br>
