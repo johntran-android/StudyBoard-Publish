@@ -12,10 +12,13 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Phân phối Student t](#node-uji4ipq) |
-| 2 | [Student's t: Tính vững ngoại lai](#node-hjg66r6) |
-| 3 | [Ưu điểm Robust của Student t](#node-68fv2mj) |
-| 4 | [Phân phối Student T Đa biến](#node-oj5ujby) |
+| | **Univariate Student's t-distribution** · Phân phối Student t đơn biến |
+| 1 | [Univariate Student t — derivation by marginalizing precision](#node-uji4ipq)<br><sub>Student t đơn biến — dẫn xuất bằng cách biên duyên hóa độ chính xác</sub> |
+| | **Robustness of Student's t-distribution** · Tính vững của phân phối Student t |
+| 2 | [Robustness — mixture interpretation and heavier tails](#node-hjg66r6)<br><sub>Tính vững — diễn giải hỗn hợp Gaussian và đuôi nặng hơn</sub> |
+| 3 | [Robustness — comparison with Gaussian and robust regression](#node-68fv2mj)<br><sub>Tính vững — so sánh với Gaussian và hồi quy vững</sub> |
+| | **Multivariate Student's t-distribution** · Phân phối Student t đa biến |
+| 4 | [Multivariate Student t — generalization to multiple dimensions](#node-oj5ujby)<br><sub>Student t đa biến — khái quát hóa cho trường hợp nhiều chiều</sub> |
 
 ---
 
@@ -25,7 +28,8 @@
 
 <a id="node-uji4ipq"></a>
 
-## Phân phối Student t
+## Univariate Student t — derivation by marginalizing precision
+<sub>Student t đơn biến — dẫn xuất bằng cách biên duyên hóa độ chính xác</sub>
 
 <p align="center"><kbd><img src="assets/fyb5wxc429c.png" width="80%"></kbd></p>
 
@@ -197,7 +201,8 @@
 
 <a id="node-hjg66r6"></a>
 
-### Student's t: Tính vững ngoại lai
+### Robustness — mixture interpretation and heavier tails
+<sub>Tính vững — diễn giải hỗn hợp Gaussian và đuôi nặng hơn</sub>
 
 <p align="center"><kbd><img src="assets/kj3vpo39wmq.png" width="80%"></kbd></p>
 
@@ -256,7 +261,8 @@
 
 <a id="node-68fv2mj"></a>
 
-#### Ưu điểm Robust của Student t
+#### Robustness — comparison with Gaussian and robust regression
+<sub>Tính vững — so sánh với Gaussian và hồi quy vững</sub>
 
 <p align="center"><kbd><img src="assets/2k225zzu29u.png" width="80%"></kbd></p>
 
@@ -276,7 +282,8 @@
 
 <a id="node-oj5ujby"></a>
 
-##### Phân phối Student T Đa biến
+##### Multivariate Student t — generalization to multiple dimensions
+<sub>Student t đa biến — khái quát hóa cho trường hợp nhiều chiều</sub>
 
 <p align="center"><kbd><img src="assets/pag7hkvdtr.png" width="80%"></kbd></p>
 
