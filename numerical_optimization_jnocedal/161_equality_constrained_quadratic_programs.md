@@ -3,6 +3,23 @@
 📊 **Progress:** `5` Notes | `16` Screenshots | `5` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**5 note · 5 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Equality-Constrained Quadratic Programs](#node-twtaw8f) | [▶ Video 1](https://www.youtube.com/watch?v=SyvGCGAjrtQ) |
+| 2 | [Karush-Kuhn-Tucker Matrix Formulation](#node-feah6f9) |  |
+| 3 | [KKT Matrix Nonsingularity Conditions](#node-zj5iwy0) | [▶ Video 2](https://www.youtube.com/watch?v=TYA0HbfhlHQ) |
+| 4 | [Example 16.2 Quadratic Programming Problem](#node-uskk83z) | [▶ Video 3](https://www.youtube.com/watch?v=sNjOXBKz0YM) · [▶ Video 4](https://www.youtube.com/watch?v=2u9U3nA1768) · [▶ Video 5](https://www.youtube.com/watch?v=jg7rbTIx6Wk)<br><sub>Mượn bài toán lập hệ ma trận KKT để ôn cách tìm gradient và Hessian hàm bậc hai.</sub><br><sub>Mượn bài toán tối ưu để ôn lại vài kiến thức đại số tuyến tính.</sub><br><sub>Ví dụ 16.2 minh họa một bài toán QP có nghiệm duy nhất.</sub> |
+| 5 | [Theorem 16.2 Reduced-Hessian Optimality](#node-j4b00kx) |  |
+
+---
+
 <a id="node-bat3b7g"></a>
 
 <br>
@@ -10,6 +27,8 @@
 <a id="node-twtaw8f"></a>
 
 ## Equality-Constrained Quadratic Programs
+
+> ▶ **Video 1/5** bắt đầu ở note này (note 1/5) · [Video 2 ↓](#node-zj5iwy0) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/7qqhobmy3oq.png" width="80%"></kbd></p>
 
@@ -162,6 +181,8 @@
 <a id="node-zj5iwy0"></a>
 
 #### KKT Matrix Nonsingularity Conditions
+
+> ▶ **Video 2/5** bắt đầu ở note này (note 3/5) · [↑ Video 1](#node-twtaw8f) · [Video 3 ↓](#node-uskk83z) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/dl6xnzwr1jm.png" width="80%"></kbd></p>
 
@@ -320,6 +341,8 @@
 <a id="node-uskk83z"></a>
 
 ###### Example 16.2 Quadratic Programming Problem
+
+> ▶ **Video 3–5/5** bắt đầu ở note này (note 4/5) · [↑ Video 2](#node-zj5iwy0) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/pvfxagfln4g.png" width="80%"></kbd></p>
 
