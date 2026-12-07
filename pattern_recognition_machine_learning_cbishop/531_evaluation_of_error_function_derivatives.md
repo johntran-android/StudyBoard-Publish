@@ -12,11 +12,15 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Section 5.3 Error Backpropagation](#node-y0dd02r) |  |
-| 2 | [5.3.1 Evaluation of Error-Function Derivatives](#node-jh4l6wo) |  |
-| 3 | [Feed-Forward Network Unit Activation](#node-krbtnm2) |  |
-| 4 | [Weight Derivative Evaluation](#node-noaxia8) | [▶ Video 1](https://www.youtube.com/watch?v=X3c2DARr8EM)<br><sub>Cách Suy Ra Công Thức Backpropagation 5.56 Bằng Vi Phân Toàn Phần?</sub> |
-| 5 | [Total Error Derivative in Batch Methods](#node-ick0e05) |  |
+| | **Section 5.3 — Overview of error backpropagation** · Mục 5.3 — Tổng quan về lan truyền ngược sai số | |
+| 1 | [Section 5.3 overview — definition and role in optimization](#node-y0dd02r)<br><sub>Tổng quan Mục 5.3 — định nghĩa và vai trò trong tối ưu hóa</sub> |  |
+| | **Section 5.3.1 — Derivatives for linear models** · Mục 5.3.1 — Đạo hàm cho mô hình tuyến tính | |
+| 2 | [Linear model derivatives — derivation of local error gradient](#node-jh4l6wo)<br><sub>Đạo hàm mô hình tuyến tính — dẫn xuất gradient sai số cục bộ</sub> |  |
+| | **Section 5.3.1 — Error backpropagation in general networks** · Mục 5.3.1 — Lan truyền ngược sai số trong mạng tổng quát | |
+| 3 | [General backpropagation — forward activation formulas](#node-krbtnm2)<br><sub>Lan truyền ngược tổng quát — công thức kích hoạt lan truyền xuôi</sub> |  |
+| 4 | [General backpropagation — derivation of the backpropagation formula](#node-noaxia8)<br><sub>Lan truyền ngược tổng quát — chứng minh công thức lan truyền sai số</sub> | [▶ Video 1](https://www.youtube.com/watch?v=X3c2DARr8EM)<br><sub>Cách Suy Ra Công Thức Backpropagation 5.56 Bằng Vi Phân Toàn Phần?</sub> |
+| | **Section 5.3.1 — Batch evaluation of total error derivative** · Mục 5.3.1 — Đạo hàm sai số toàn phần theo lô | |
+| 5 | [Batch error derivative — summation over training patterns](#node-ick0e05)<br><sub>Đạo hàm sai số theo lô — tính tổng trên các mẫu huấn luyện</sub> |  |
 
 ---
 
@@ -26,7 +30,8 @@
 
 <a id="node-y0dd02r"></a>
 
-## Section 5.3 Error Backpropagation
+## Section 5.3 overview — definition and role in optimization
+<sub>Tổng quan Mục 5.3 — định nghĩa và vai trò trong tối ưu hóa</sub>
 
 <p align="center"><kbd><img src="assets/32x9s6kr9a.png" width="80%"></kbd></p>
 
@@ -54,7 +59,8 @@
 
 <a id="node-jh4l6wo"></a>
 
-### 5.3.1 Evaluation of Error-Function Derivatives
+### Linear model derivatives — derivation of local error gradient
+<sub>Đạo hàm mô hình tuyến tính — dẫn xuất gradient sai số cục bộ</sub>
 
 <p align="center"><kbd><img src="assets/3doeis4pw3c.png" width="80%"></kbd></p>
 
@@ -152,7 +158,8 @@
 
 <a id="node-krbtnm2"></a>
 
-#### Feed-Forward Network Unit Activation
+#### General backpropagation — forward activation formulas
+<sub>Lan truyền ngược tổng quát — công thức kích hoạt lan truyền xuôi</sub>
 
 <p align="center"><kbd><img src="assets/i97okg3kyah.png" width="80%"></kbd></p>
 
@@ -179,13 +186,14 @@
 > **💡 Deeper notes**
 > - Sách dùng công thức tổng quát cho mạng 'feed-forward' nói chung (có thể có kết nối nhảy cóc/skip-connection giữa các tầng không liền kề), trong khi ví dụ của bạn đang cụ thể hóa cho mạng nhiều tầng tuần tự (layered feed-forward network).
 
-**🔗 See also:** [Efficiency of Backpropagation](./533_efficiency_of_backpropagation.md#node-xgrbhhi) · [5.4.1 Diagonal Approximation](./54_the_hessian_matrix.md#node-oap5h48)
+**🔗 See also:** [Efficiency of Backpropagation](./533_efficiency_of_backpropagation.md#node-xgrbhhi) · [Section 5.4.1 — second derivatives with respect to weights](./54_the_hessian_matrix.md#node-oap5h48)
 
 <br>
 
 <a id="node-noaxia8"></a>
 
-##### Weight Derivative Evaluation
+##### General backpropagation — derivation of the backpropagation formula
+<sub>Lan truyền ngược tổng quát — chứng minh công thức lan truyền sai số</sub>
 
 > ▶ **Video 1/1** bắt đầu ở note này (note 4/5) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -368,13 +376,14 @@
 > **💡 Deeper notes**
 > - Ở bước liên hệ với mô hình tuyến tính, ghi chú nhắc đến δ = y - t; trong Bishop, điều này áp dụng khi activation output đi kèm hàm lỗi tương ứng là canonical link (ví dụ softmax + cross-entropy hoặc identity + sum-of-squares).
 
-**🔗 See also:** [Efficiency of Backpropagation](./533_efficiency_of_backpropagation.md#node-xgrbhhi) · [5.4.1 Diagonal Approximation](./54_the_hessian_matrix.md#node-oap5h48)
+**🔗 See also:** [Efficiency of Backpropagation](./533_efficiency_of_backpropagation.md#node-xgrbhhi) · [Section 5.4.1 — second derivatives with respect to weights](./54_the_hessian_matrix.md#node-oap5h48)
 
 <br>
 
 <a id="node-ick0e05"></a>
 
-###### Total Error Derivative in Batch Methods
+###### Batch error derivative — summation over training patterns
+<sub>Đạo hàm sai số theo lô — tính tổng trên các mẫu huấn luyện</sub>
 
 <p align="center"><kbd><img src="assets/fqhm8694tja.png" width="80%"></kbd></p>
 
