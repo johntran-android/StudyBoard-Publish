@@ -3,6 +3,19 @@
 📊 **Progress:** `3` Notes | `6` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**3 note · 1 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [5.5.5 Training with Transformed Data](#node-gy33med) · ▶ [Video 1: Vì sao data augmentation tương đương tangent propagation?](https://www.youtube.com/watch?v=g_7hFLLIgX4)
+2. [Transformation Regularization Term](#node-031snbo)
+3. [Tikhonov Regularization and Input Noise](#node-sievddk)
+
+---
+
 <a id="node-o7exshe"></a>
 
 <br>
@@ -10,6 +23,8 @@
 <a id="node-gy33med"></a>
 
 ## 5.5.5 Training with Transformed Data
+
+> ▶ **Video 1/1** bắt đầu ở note này (note 1/3) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/co75dddjwdk.png" width="80%"></kbd></p>
 
