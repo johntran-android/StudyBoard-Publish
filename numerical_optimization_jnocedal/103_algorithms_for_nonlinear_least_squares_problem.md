@@ -3,6 +3,36 @@
 📊 **Progress:** `14` Notes | `23` Screenshots | `10` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**18 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [The Gauss-Newton Method](#node-76os6gb) |
+| 2 | [Gauss-Newton Method Approximation](#node-2yk17h9) |
+| 3 | [Gauss-Newton Descent Direction](#node-ztr7qli) |
+| 4 | [Gauss-Newton and Least-Squares](#node-fwg1upb) |
+| 5 | [Gauss-Newton steps accumulation](#node-xco4cxp) |
+| 6 | [Gauss-Newton Search Direction Motivation](#node-z30uszf) |
+| 7 | [Convergence of the Gauss–Newton Method](#node-2f8rzim) |
+| 8 | [Theorem 10.1](#node-p7l4kri) |
+| 9 | [Algorithms for Nonlinear Least-Squares](#node-yq2hekh) |
+| 10 | [Phương pháp Levenberg-Marquardt](#node-fj4b7z2) |
+| 11 | [Lemma 10.2: Trust-Region Solution](#node-za3zjv6) |
+| 12 | [Solving Least-Squares Subproblem](#node-1z7vmo9) |
+| 13 | [Triển khai Levenberg-Marquardt](#node-gb1ww4r) |
+| 14 | [Implementation of the Levenberg-Marquardt Method](#node-yf11h74) |
+| 15 | [Ellipsoidal Trust-Region Subproblem](#node-pbz00ng) |
+| 16 | [CG-Steihaug with Gauss-Newton Approximation](#node-9nrimbz) |
+| 17 | [Convergence of the Levenberg-Marquardt Method](#node-mqcb3ri) |
+| 18 | [Methods for Large-Residual Problems](#node-ggaazzm) |
+
+---
+
 <a id="node-i8zrnvn"></a>
 
 <br>
