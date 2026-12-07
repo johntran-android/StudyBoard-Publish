@@ -8,11 +8,13 @@
 
 ### 🗺️ Bản đồ mục này
 
-**3 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**3 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Section 3.5.2 Maximizing the Evidence Function](#node-nc5qxnz)
-2. [Iterative Estimation of Alpha](#node-vstyyq2)
-3. [Marginal Likelihood Maximization for Beta](#node-l71837c)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Section 3.5.2 Maximizing the Evidence Function](#node-nc5qxnz) |
+| 2 | [Iterative Estimation of Alpha](#node-vstyyq2) |
+| 3 | [Marginal Likelihood Maximization for Beta](#node-l71837c) |
 
 ---
 
