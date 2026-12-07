@@ -12,14 +12,20 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Feed-forward Network Functions](#node-ks8plop) | [▶ Video 1](https://www.youtube.com/watch?v=t2-pF0WzwD0) |
-| 2 | [Figure 5.1 Two-Layer Neural Network](#node-fum466c) |  |
-| 3 | [Multilayer Perceptron Network Function](#node-ulxmich) |  |
-| 4 | [Networks of Linear Hidden Units](#node-uzyru4g) | [▶ Video 2](https://www.youtube.com/watch?v=ue09Y3gKJVI)<br><sub>Vì sao mạng nơ-ron nhiều tầng tuyến tính chỉ là linear model?</sub> |
-| 5 | [Counting Layers in Neural Networks](#node-wo5a8sb) |  |
-| 6 | [General Feed-Forward Network Architecture](#node-j2qvqft) |  |
-| 7 | [Universal Approximation of Neural Networks](#node-flxqmj6) |  |
-| 8 | [5.1.1 Weight-Space Symmetries](#node-vz6c0nx) | [▶ Video 3](https://www.youtube.com/watch?v=OjExYWYwgbQ) |
+| | **Introduction to feed-forward networks** · Mở đầu về mạng truyền thẳng | |
+| 1 | [Introduction — motivation from linear models](#node-ks8plop)<br><sub>Mở đầu — động lực từ các mô hình tuyến tính</sub> | [▶ Video 1](https://www.youtube.com/watch?v=t2-pF0WzwD0)<br><sub>Feed-forward Network Functions — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Two-layer network formulation** · Dạng hàm của mạng hai lớp | |
+| 2 | [Two-layer network — network diagram representation](#node-fum466c)<br><sub>Mạng hai lớp — biểu diễn sơ đồ mạng</sub> |  |
+| 3 | [Two-layer network — mathematical formulation](#node-ulxmich)<br><sub>Mạng hai lớp — công thức toán học</sub> |  |
+| | **Networks of linear hidden units** · Mạng với đơn vị ẩn tuyến tính | |
+| 4 | [Linear hidden units — collapse to linear models](#node-uzyru4g)<br><sub>Đơn vị ẩn tuyến tính — suy biến thành mô hình tuyến tính</sub> | [▶ Video 2](https://www.youtube.com/watch?v=ue09Y3gKJVI)<br><sub>Vì sao mạng nơ-ron nhiều tầng tuyến tính chỉ là linear model?</sub> |
+| | **General feed-forward architectures** · Kiến trúc mạng truyền thẳng tổng quát | |
+| 5 | [Network architectures — skip-layer connections](#node-wo5a8sb)<br><sub>Kiến trúc mạng — kết nối bỏ qua tầng</sub> |  |
+| 6 | [Network architectures — directed acyclic graph property](#node-j2qvqft)<br><sub>Kiến trúc mạng — tính chất đồ thị có hướng không chu trình</sub> |  |
+| | **Universal approximation theorem** · Định lý xấp xỉ phổ quát | |
+| 7 | [Universal approximation — function approximation capability](#node-flxqmj6)<br><sub>Xấp xỉ phổ quát — khả năng xấp xỉ hàm</sub> |  |
+| | **Section 5.1.1 — Weight-space symmetries** · Mục 5.1.1 — Tính đối xứng không gian trọng số | |
+| 8 | [Section 5.1.1 — equivalent weight configurations](#node-vz6c0nx)<br><sub>Mục 5.1.1 — các cấu hình trọng số tương đương</sub> | [▶ Video 3](https://www.youtube.com/watch?v=OjExYWYwgbQ)<br><sub>5.1.1 Weight-Space Symmetries — Pattern Recognition Machine Learning_C.Bishop</sub> |
 
 ---
 
@@ -29,7 +35,8 @@
 
 <a id="node-ks8plop"></a>
 
-## Feed-forward Network Functions
+## Introduction — motivation from linear models
+<sub>Mở đầu — động lực từ các mô hình tuyến tính</sub>
 
 > ▶ **Video 1/3** bắt đầu ở note này (note 1/8) · [Video 2 ↓](#node-uzyru4g) · [🗺️ Bản đồ](#ban-do)
 
@@ -229,7 +236,8 @@
 
 <a id="node-fum466c"></a>
 
-### Figure 5.1 Two-Layer Neural Network
+### Two-layer network — network diagram representation
+<sub>Mạng hai lớp — biểu diễn sơ đồ mạng</sub>
 
 <p align="center"><kbd><img src="assets/xhpkynmrxng.png" width="80%"></kbd></p>
 
@@ -253,7 +261,8 @@
 
 <a id="node-ulxmich"></a>
 
-#### Multilayer Perceptron Network Function
+#### Two-layer network — mathematical formulation
+<sub>Mạng hai lớp — công thức toán học</sub>
 
 <p align="center"><kbd><img src="assets/lkwefmqt6.png" width="80%"></kbd></p>
 
@@ -311,7 +320,8 @@
 
 <a id="node-uzyru4g"></a>
 
-##### Networks of Linear Hidden Units
+##### Linear hidden units — collapse to linear models
+<sub>Đơn vị ẩn tuyến tính — suy biến thành mô hình tuyến tính</sub>
 
 > ▶ **Video 2/3** bắt đầu ở note này (note 4/8) · [↑ Video 1](#node-ks8plop) · [Video 3 ↓](#node-vz6c0nx) · [🗺️ Bản đồ](#ban-do)
 
@@ -415,7 +425,8 @@
 
 <a id="node-wo5a8sb"></a>
 
-###### Counting Layers in Neural Networks
+###### Network architectures — skip-layer connections
+<sub>Kiến trúc mạng — kết nối bỏ qua tầng</sub>
 
 <p align="center"><kbd><img src="assets/ojirr2guiaa.png" width="80%"></kbd></p>
 
@@ -436,7 +447,8 @@
 
 <a id="node-j2qvqft"></a>
 
-###### General Feed-Forward Network Architecture
+###### Network architectures — directed acyclic graph property
+<sub>Kiến trúc mạng — tính chất đồ thị có hướng không chu trình</sub>
 
 <p align="center"><kbd><img src="assets/c5vcjrlimyj.png" width="80%"></kbd></p>
 
@@ -468,7 +480,8 @@
 
 <a id="node-flxqmj6"></a>
 
-###### Universal Approximation of Neural Networks
+###### Universal approximation — function approximation capability
+<sub>Xấp xỉ phổ quát — khả năng xấp xỉ hàm</sub>
 
 <p align="center"><kbd><img src="assets/ldtw4odx46o.png" width="80%"></kbd></p>
 
@@ -522,7 +535,8 @@
 
 <a id="node-vz6c0nx"></a>
 
-###### 5.1.1 Weight-Space Symmetries
+###### Section 5.1.1 — equivalent weight configurations
+<sub>Mục 5.1.1 — các cấu hình trọng số tương đương</sub>
 
 > ▶ **Video 3/3** bắt đầu ở note này (note 8/8) · [↑ Video 2](#node-uzyru4g) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
