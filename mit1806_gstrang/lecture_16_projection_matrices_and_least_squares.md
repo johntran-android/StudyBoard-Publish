@@ -3,6 +3,59 @@
 📊 **Progress:** `38` Notes | `43` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**37 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 37 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Projection Matrix Formula and Properties](#node-6a96qa7) |
+| 2 | [Projection Matrix Properties](#node-yg6paoj) |
+| 3 | [Orthogonal Projection onto Column Space](#node-kov66sh) |
+| 4 | [Ma trận chiếu I-P](#node-3b7wnzq) |
+| 5 | [Ma trận chiếu bù I-P](#node-j2e9bro) |
+| 6 | [Ứng dụng ma trận chiếu](#node-w9nkjfp) |
+| 7 | [Nghiệm xấp xỉ tốt nhất](#node-4kbw1yf) |
+| 8 | [Bản chất sai số bình phương](#node-f0131ga) |
+| 9 | [Hồi quy tuyến tính](#node-qybrvyy) |
+| 10 | [Squared error phát hiện outlier](#node-eth529a) |
+| 11 | [Giả định không có outlier](#node-01672jn) |
+| 12 | [Sai số trên đường thẳng](#node-7674oyq) |
+| 13 | [Đường thẳng qua ba điểm](#node-zgpgk6i) |
+| 14 | [Phép chiếu không gian cột](#node-onzn0v0) |
+| 15 | [Phép chiếu không gian cột](#node-9n4dt3v) |
+| 16 | [Projection Matrix and Normal Equations](#node-gpz01cc) |
+| 17 | [Tính chất của AᵀA](#node-nir3uvv) |
+| 18 | [Hệ phương trình chuẩn](#node-rigclww) |
+| 19 | [Đạo hàm hàm sai số](#node-rpxfd96) |
+| 20 | [Nghiệm bình phương cực tiểu](#node-jmdgmei) |
+| 21 | [Đáp án bài tập C, D](#node-078cpvr) |
+| 22 | [Hệ số đường hồi quy](#node-81mcedt) |
+| 23 | [Công thức tính p, e](#node-f4eju4e) |
+| 24 | [Orthogonal Projection Vector Decomposition](#node-6eofzkb) |
+| 25 | [Vector picture và best line](#node-qaulzr2) |
+| 26 | [Nghiệm bài toán Least Squares](#node-ld4nqy7) |
+| 27 | [Tính chất ma trận AᵀA](#node-taomu1c) |
+| 28 | [Tính khả nghịch của AᵀA](#node-lsrpf0x) |
+| 29 | [Tính khả nghịch của AᵀA](#node-erki4wx) |
+| 30 | [Cách chứng minh AᵀAx = 0](#node-m61e6dh) |
+| 31 | [Invertibility of A Transpose A](#node-54qkul5) |
+| 32 | [Tính khả nghịch của AᵀA](#node-ho17455) |
+| 33 | [Tính khả nghịch của AᵀA](#node-jpltfxn) |
+| 34 | [Tính khả nghịch của AtA](#node-4cpzh0f) |
+| 35 | [Invertibility of Matrix A^T A](#node-qq18y6p) |
+| 36 | [Vector đơn vị trực giao](#node-5k1xpy3) |
+| 37 | [Cơ sở trực chuẩn](#node-ohso8c3) |
+
+</details>
+
+---
+
 <a id="node-cp1tmdc"></a>
 
 <br>
