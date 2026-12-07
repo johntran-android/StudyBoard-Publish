@@ -8,10 +8,12 @@
 
 ### 🗺️ Bản đồ mục này
 
-**2 note · 3 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**2 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [Section 4.4.1 Model Comparison and BIC](#node-lln8f53) · ▶ [Video 1: Section 4.4.1 Model Comparison and BIC](https://www.youtube.com/watch?v=_IFymiaGRCQ)
-2. [Model Evidence and Occam Factor](#node-vwb8lk4) · ▶ [Video 2: Vì sao Occam Factor xấp xỉ thành -(1/2)M ln N trong BIC?](https://www.youtube.com/watch?v=zhoOSzo1jv4) · ▶ [Video 3: Tại sao Occam Factor phạt mô hình bằng -(1/2)M ln N?](https://www.youtube.com/watch?v=k8p6u6uWNU8)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Section 4.4.1 Model Comparison and BIC](#node-lln8f53) | [▶ Video 1](https://www.youtube.com/watch?v=_IFymiaGRCQ) |
+| 2 | [Model Evidence and Occam Factor](#node-vwb8lk4) | [▶ Video 2](https://www.youtube.com/watch?v=zhoOSzo1jv4) · [▶ Video 3](https://www.youtube.com/watch?v=k8p6u6uWNU8)<br><sub>Vì sao Occam Factor xấp xỉ thành -(1/2)M ln N trong BIC?</sub><br><sub>Tại sao Occam Factor phạt mô hình bằng -(1/2)M ln N?</sub> |
 
 ---
 
