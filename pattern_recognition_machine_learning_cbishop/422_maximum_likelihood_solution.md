@@ -12,10 +12,13 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [4.2.2 Maximum Likelihood Solution](#node-18gm3s7) |  |
-| 2 | [MLE for Class Mean Vectors](#node-71dks0j) | [▶ Video 1](https://www.youtube.com/watch?v=ZI3dek5QaCc) |
-| 3 | [MLE for Shared Covariance Matrix](#node-ruxkjon) | [▶ Video 2](https://www.youtube.com/watch?v=STiYw1o_W1E) · [▶ Video 3](https://www.youtube.com/watch?v=2Dy41xan6xg)<br><sub>Vì sao ma trận hiệp phương sai chung Σ bằng S?</sub> |
-| 4 | [Vì sao giáo sư Bishop gọi S1, S2 là covariance matrix](#node-3kjbcbk) | [▶ Video 4](https://www.youtube.com/watch?v=E55dfUAdwjE) |
+| | **Section 4.2.2 — Maximum likelihood setup** · Mục 4.2.2 — Thiết lập ước lượng hợp lý cực đại | |
+| 1 | [Section 4.2.2 — motivation: likelihood function and parameters](#node-18gm3s7)<br><sub>Mục 4.2.2 — động lực: hàm hợp lý và các tham số</sub> |  |
+| | **MLE for class means μ1, μ2** · MLE cho vector trung bình các lớp μ1, μ2 | |
+| 2 | [Class means — derivation: maximizing likelihood for μ1](#node-71dks0j)<br><sub>Vector trung bình — biến đổi: tối đa hóa hàm hợp lý theo μ1</sub> | [▶ Video 1](https://www.youtube.com/watch?v=ZI3dek5QaCc)<br><sub>MLE for Class Mean Vectors — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **MLE for shared covariance matrix Σ** · MLE cho ma trận hiệp phương sai chung Σ | |
+| 3 | [Covariance Σ — derivation (1/2): log likelihood terms for Σ](#node-ruxkjon)<br><sub>Hiệp phương sai Σ — biến đổi (1/2): các số hạng hợp lý chứa Σ</sub> | [▶ Video 2](https://www.youtube.com/watch?v=STiYw1o_W1E) · [▶ Video 3](https://www.youtube.com/watch?v=2Dy41xan6xg)<br><sub>MLE for Shared Covariance Matrix — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Vì sao ma trận hiệp phương sai chung Σ bằng S?</sub> |
+| 4 | [Covariance Σ — meaning (2/2): weighted sum of sample covariances](#node-3kjbcbk)<br><sub>Hiệp phương sai Σ — ý nghĩa (2/2): trung bình trọng số hiệp phương sai mẫu</sub> | [▶ Video 4](https://www.youtube.com/watch?v=E55dfUAdwjE)<br><sub>Vì sao giáo sư Bishop gọi S1, S2 là covariance matrix — Pattern Recognition Machine Learning_C.Bishop</sub> |
 
 ---
 
@@ -25,7 +28,8 @@
 
 <a id="node-18gm3s7"></a>
 
-## 4.2.2 Maximum Likelihood Solution
+## Section 4.2.2 — motivation: likelihood function and parameters
+<sub>Mục 4.2.2 — động lực: hàm hợp lý và các tham số</sub>
 
 <p align="center"><kbd><img src="assets/zbar1d0of38.png" width="80%"></kbd></p>
 
@@ -366,7 +370,8 @@
 
 <a id="node-71dks0j"></a>
 
-### MLE for Class Mean Vectors
+### Class means — derivation: maximizing likelihood for μ1
+<sub>Vector trung bình — biến đổi: tối đa hóa hàm hợp lý theo μ1</sub>
 
 > ▶ **Video 1/4** bắt đầu ở note này (note 2/4) · [Video 2 ↓](#node-ruxkjon) · [🗺️ Bản đồ](#ban-do)
 
@@ -599,13 +604,14 @@
 > **💡 Deeper notes**
 > - Việc nhân cả hai vế với 𝚺 để triệt tiêu 𝚺⁻¹ ngầm dựa trên giả định ma trận hiệp phương sai 𝚺 là khả nghịch (dương xác định).
 
-**🔗 See also:** [PDF Gaussian Đa Biến](./124_the_gaussian_distribution.md#node-40ke7sj)
+**🔗 See also:** [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj)
 
 <br>
 
 <a id="node-ruxkjon"></a>
 
-#### MLE for Shared Covariance Matrix
+#### Covariance Σ — derivation (1/2): log likelihood terms for Σ
+<sub>Hiệp phương sai Σ — biến đổi (1/2): các số hạng hợp lý chứa Σ</sub>
 
 > ▶ **Video 2–3/4** bắt đầu ở note này (note 3/4) · [↑ Video 1](#node-71dks0j) · [Video 4 ↓](#node-3kjbcbk) · [🗺️ Bản đồ](#ban-do)
 
@@ -1013,7 +1019,8 @@
 
 <a id="node-3kjbcbk"></a>
 
-##### Vì sao giáo sư Bishop gọi S1, S2 là covariance matrix
+##### Covariance Σ — meaning (2/2): weighted sum of sample covariances
+<sub>Hiệp phương sai Σ — ý nghĩa (2/2): trung bình trọng số hiệp phương sai mẫu</sub>
 
 > ▶ **Video 4/4** bắt đầu ở note này (note 4/4) · [↑ Video 2](#node-ruxkjon) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
