@@ -3,6 +3,28 @@
 📊 **Progress:** `10` Notes | `14` Screenshots | `5` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**10 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Xác suất outcome đồng khả năng](#node-qmb2rou) |
+| 2 | [Xác suất rút 4 Át](#node-9wsbvqw) |
+| 3 | [Xác suất các tay bài Poker](#node-bjn9iaf) |
+| 4 | [Ordered and Unordered Sample Space](#node-512w59h) |
+| 5 | [Example 1.2.19 Sampling with Replacement](#node-c8b8ios) |
+| 6 | [Hiểu sai "equally likely"](#node-pu2z1e2) |
+| 7 | [Example 1.2.20 Calculating Average](#node-pl75v3r) |
+| 8 | [Đếm mẫu tính xác suất](#node-q02rbqh) |
+| 9 | [Histogram of Sample Averages](#node-56gu8sw) |
+| 10 | [The Bootstrap Statistical Technique](#node-h4ac7kx) |
+
+---
+
 <a id="node-8twizz7"></a>
 
 <br>
