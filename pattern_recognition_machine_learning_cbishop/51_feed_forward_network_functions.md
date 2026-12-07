@@ -8,16 +8,18 @@
 
 ### 🗺️ Bản đồ mục này
 
-**8 note · 3 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**8 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [Feed-forward Network Functions](#node-ks8plop) · ▶ [Video 1: Feed-forward Network Functions](https://www.youtube.com/watch?v=t2-pF0WzwD0)
-2. [Figure 5.1 Two-Layer Neural Network](#node-fum466c)
-3. [Multilayer Perceptron Network Function](#node-ulxmich)
-4. [Networks of Linear Hidden Units](#node-uzyru4g) · ▶ [Video 2: Vì sao mạng nơ-ron nhiều tầng tuyến tính chỉ là linear model?](https://www.youtube.com/watch?v=ue09Y3gKJVI)
-5. [Counting Layers in Neural Networks](#node-wo5a8sb)
-6. [General Feed-Forward Network Architecture](#node-j2qvqft)
-7. [Universal Approximation of Neural Networks](#node-flxqmj6)
-8. [5.1.1 Weight-Space Symmetries](#node-vz6c0nx) · ▶ [Video 3: 5.1.1 Weight-Space Symmetries](https://www.youtube.com/watch?v=OjExYWYwgbQ)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Feed-forward Network Functions](#node-ks8plop) | [▶ Video 1](https://www.youtube.com/watch?v=t2-pF0WzwD0) |
+| 2 | [Figure 5.1 Two-Layer Neural Network](#node-fum466c) |  |
+| 3 | [Multilayer Perceptron Network Function](#node-ulxmich) |  |
+| 4 | [Networks of Linear Hidden Units](#node-uzyru4g) | [▶ Video 2](https://www.youtube.com/watch?v=ue09Y3gKJVI)<br><sub>Vì sao mạng nơ-ron nhiều tầng tuyến tính chỉ là linear model?</sub> |
+| 5 | [Counting Layers in Neural Networks](#node-wo5a8sb) |  |
+| 6 | [General Feed-Forward Network Architecture](#node-j2qvqft) |  |
+| 7 | [Universal Approximation of Neural Networks](#node-flxqmj6) |  |
+| 8 | [5.1.1 Weight-Space Symmetries](#node-vz6c0nx) | [▶ Video 3](https://www.youtube.com/watch?v=OjExYWYwgbQ) |
 
 ---
 
