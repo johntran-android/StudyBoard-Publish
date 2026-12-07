@@ -3,6 +3,29 @@
 📊 **Progress:** `11` Notes | `19` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**11 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Mô hình phân cấp](#node-lytbbql) |
+| 2 | [Phân phối Poisson của X](#node-xtkaa4b) |
+| 3 | [Luật Kỳ Vọng Toàn Phần](#node-3aseb34) |
+| 4 | [Định nghĩa phân phối hỗn hợp](#node-ux7w713) |
+| 5 | [Mô hình phân tầng](#node-d9y0usw) |
+| 6 | [Mô hình ba cấp thành hai](#node-coenx9x) |
+| 7 | [Hỗn hợp Poisson-Gamma](#node-f2k0dv8) |
+| 8 | [Noncentral Chi-squared và mô hình tầng](#node-jaoa4am) |
+| 9 | [Mô hình Beta-binomial](#node-5d9xmzc) |
+| 10 | [Định lý phương sai toàn phần](#node-ivmktz5) |
+| 11 | [Phương sai Binomial Beta](#node-tvfka2r) |
+
+---
+
 <a id="node-s5hrhdz"></a>
 
 <br>
