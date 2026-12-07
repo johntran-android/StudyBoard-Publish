@@ -3,6 +3,41 @@
 📊 **Progress:** `24` Notes | `36` Screenshots | `20` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**23 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Tổng quan thuật toán tối ưu](#node-7y0mp72) |
+| 2 | [Chiến lược Line Search](#node-91pamkz) |
+| 3 | [Chiến lược Trust Region](#node-5xc69wg) |
+| 4 | [Vùng tin cậy: Bước và hướng](#node-jed1zsj) |
+| 5 | [Line Search và Trust Region](#node-ixn27an) |
+| 6 | [Hướng dốc nhất và Taylor](#node-6xvbag7) |
+| 7 | [Steepest descent và bước nhảy](#node-k9sqzy0) |
+| 8 | [Hướng Newton qua xấp xỉ Taylor](#node-wqcshqx) |
+| 9 | [Độ tin cậy phương pháp Newton](#node-u8epw6t) |
+| 10 | [Hướng Newton là hướng giảm](#node-yw2hzjc) |
+| 11 | [Sải bước tự nhiên của Newton](#node-vwfz9t9) |
+| 12 | [Newton: Điều kiện và chi phí](#node-nv3sbgy) |
+| 13 | [Nguyên lý phương pháp Quasi-Newton](#node-p3pvsbu) |
+| 14 | [Hessian xác định dương gần x*](#node-cp5fa4k) |
+| 15 | [Xấp xỉ Hessian và Secant](#node-j9epg7b) |
+| 16 | [Công thức xấp xỉ Hessian SR1, BFGS](#node-bduulna) |
+| 17 | [Cập nhật nghịch đảo Quasi-Newton](#node-q82d1ll) |
+| 18 | [Tổng quan Conjugate Gradient phi tuyến](#node-p2dwwvl) |
+| 19 | [Steepest Descent trong Trust Region](#node-fzsjy59) |
+| 20 | [Thuật toán vùng tin cậy Hessian](#node-rlyd3im) |
+| 21 | [Vấn đề Scaling trong tối ưu](#node-00nhamu) |
+| 22 | [Scaling, Steepest Descent, Newton](#node-bcna8vy) |
+| 23 | [Thiết kế thuật toán bất biến tỉ lệ](#node-2myt2fm) |
+
+---
+
 <a id="node-ch96e0i"></a>
 
 > [!NOTE]
