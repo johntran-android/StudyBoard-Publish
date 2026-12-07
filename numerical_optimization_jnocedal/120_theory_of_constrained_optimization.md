@@ -3,6 +3,23 @@
 📊 **Progress:** `5` Notes | `8` Screenshots | `4` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**5 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Tối ưu có ràng buộc](#node-zvou6r4) |
+| 2 | [Local and Global Solutions](#node-egutmfa) |
+| 3 | [Local Solutions in Constrained Optimization](#node-7ant08x) |
+| 4 | [Smoothness in Constrained Optimization](#node-u3tnntf) |
+| 5 | [Nonsmooth to Smooth Constrained Reformulation](#node-erai1kt) |
+
+---
+
 <a id="node-ib4a59o"></a>
 
 <br>
