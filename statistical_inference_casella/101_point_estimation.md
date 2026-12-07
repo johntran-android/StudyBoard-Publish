@@ -3,6 +3,64 @@
 📊 **Progress:** `42` Notes | `50` Screenshots | `36` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**42 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 42 note (bấm để mở)</summary>
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Đánh giá tiệm cận](#node-wapn3q2) |  |
+| 2 | [Giá trị tiệm cận](#node-ozps89j) |  |
+| 3 | [Tính nhất quán chuỗi ước lượng](#node-eqqhqsv) | [▶ Video 1](https://www.youtube.com/watch?v=0VsNJwvCuyc)<br><sub>Vì sao trung bình mẫu là ước lượng nhất quán của theta?</sub> |
+| 4 | [Chuỗi Estimator Nhất Quán](#node-tpmiims) |  |
+| 5 | [Hội tụ xác suất thống kê](#node-4pzd0to) |  |
+| 6 | [Tính nhất quán của X̄](#node-yx0vqu9) |  |
+| 7 | [Điều kiện vững ước lượng](#node-u07qsmw) | [▶ Video 2](https://www.youtube.com/watch?v=poSnFMbZrPE)<br><sub>Làm sao chứng minh ước lượng nhất quán thông qua phương sai và bias?</sub> |
+| 8 | [Tính nhất quán của X̄](#node-47kutgs) |  |
+| 9 | [Định lý ước lượng nhất quán](#node-itwfbr1) |  |
+| 10 | [Tính nhất quán của MLE](#node-d19dn75) |  |
+| 11 | [Tính nhất quán và hiệu quả](#node-e2xtw8s) |  |
+| 12 | [Phương sai tiệm cận và giới hạn](#node-62aug4x) |  |
+| 13 | [Example 10.1.10 Large-sample Mixture Variances](#node-slkl4m8) |  |
+| 14 | [Definition 10.1.11 Asymptotic Efficiency](#node-bgijdqy) |  |
+| 15 | [Theorem 10.1.12 (Asymptotic efficiency of MLEs)](#node-n1mqtrr) |  |
+| 16 | [Chứng minh Hiệu quả Ước lượng MLE](#node-ucl78tu) |  |
+| 17 | [Chuẩn tiệm cận, nhất quán, hiệu quả](#node-v1s5jks) |  |
+| 18 | [10.1.3 Calculations and Comparisons](#node-iwgmm5t) |  |
+| 19 | [Delta Method Variance Approximation](#node-2mwxabg) |  |
+| 20 | [Theorem 10.1.6 on Consistent Estimators](#node-cpdjv2x) |  |
+| 21 | [Approximate binomial variance](#node-ytulpwg) |  |
+| 22 | [Asymptotic Efficiency of Estimator p̂](#node-ct81g3i) |  |
+| 23 | [Asymptotic Efficiency of Estimator p̂ (bản sao)](#node-suvnj6h) |  |
+| 24 | [Section 10.1 Point Estimation](#node-13p5sy2) |  |
+| 25 | [MLE Variance Approximation Limitations](#node-0d20ljz) |  |
+| 26 | [Example 10.1.15 Bernoulli Variance](#node-irc30cd) |  |
+| 27 | [Asymptotic Relative Efficiency](#node-2y7vyqf) |  |
+| 28 | [Example 10.1.17 Poisson Estimators](#node-eej3duv) |  |
+| 29 | [MLE of e-lambda with Delta Method](#node-jiyzyog) |  |
+| 30 | [Asymptotic Relative Efficiency Analysis](#node-wgjpxiz) |  |
+| 31 | [Estimating a Gamma Mean](#node-dv9sls8) |  |
+| 32 | [Bootstrap Standard Errors](#node-gumecun) |  |
+| 33 | [Bootstrapping a variance](#node-f5aaasl) |  |
+| 34 | [Point Estimation: Variance Estimation](#node-3dm7cfv) |  |
+| 35 | [Bootstrap Mean and Variance](#node-6duo97a) |  |
+| 36 | [Bootstrap Variance Formula](#node-uvh5j60) |  |
+| 37 | [Bootstrapping a Binomial Variance](#node-1gfsb6x) |  |
+| 38 | [Bootstrap Variance Estimation](#node-z5s820i) |  |
+| 39 | [Bootstrap and Delta Method Variances](#node-fu6c70x) |  |
+| 40 | [Introduction to Parametric Bootstrap](#node-gy8w62g) |  |
+| 41 | [Example 10.1.22 Parametric Bootstrap](#node-s9n2ly7) |  |
+| 42 | [Consistency of the Bootstrap](#node-lrc4e54) |  |
+
+</details>
+
+---
+
 <a id="node-2ixm3r0"></a>
 
 <br>
@@ -71,6 +129,8 @@
 <a id="node-eqqhqsv"></a>
 
 #### Tính nhất quán chuỗi ước lượng
+
+> ▶ **Video 1/2** bắt đầu ở note này (note 3/42) · [Video 2 ↓](#node-u07qsmw) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/1djij1bol1i.png" width="80%"></kbd></p>
 
@@ -308,6 +368,8 @@
 <a id="node-u07qsmw"></a>
 
 ###### Điều kiện vững ước lượng
+
+> ▶ **Video 2/2** bắt đầu ở note này (note 7/42) · [↑ Video 1](#node-eqqhqsv) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/rpgc3s7hqf.png" width="80%"></kbd></p>
 
