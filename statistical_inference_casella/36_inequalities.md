@@ -12,15 +12,23 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Bất đẳng thức Markov và chứng minh](#node-u9zgfoi) |
-| 2 | [Bất đẳng thức Chebyshev](#node-8q2eo23) |
-| 3 | [Tính bảo thủ của Chebyshev](#node-nmymxe7) |
-| 4 | [Công thức đệ quy phân phối rời rạc](#node-3wnz8p8) |
-| 5 | [Chứng minh đẳng thức Gamma](#node-pc1n71r) |
-| 6 | [Bổ đề Stein và tích phân từng phần](#node-x7i764m) |
-| 7 | [Kỳ vọng biến Chi bình phương](#node-j3ve8th) |
-| 8 | [Định lý Hwang](#node-va86ec1) |
-| 9 | [Mô-men bậc cao Poisson](#node-19ngua9) |
+| | **Theorem 3.6.1 — Chebyshev's inequality** · Định lý 3.6.1 — Bất đẳng thức Chebyshev |
+| 1 | [Theorem 3.6.1 — statement and proof](#node-u9zgfoi)<br><sub>Định lý 3.6.1 — phát biểu và chứng minh</sub> |
+| 2 | [Theorem 3.6.1 — standard form and interpretation](#node-8q2eo23)<br><sub>Định lý 3.6.1 — dạng chuẩn tắc và ý nghĩa</sub> |
+| | **Example 3.6.3 — Conservativeness of Chebyshev's inequality** · Ví dụ 3.6.3 — Tính bảo thủ của bất đẳng thức Chebyshev |
+| 3 | [Example 3.6.3 — conservativeness of Chebyshev's bound](#node-nmymxe7)<br><sub>Ví dụ 3.6.3 — tính bảo thủ của chặn Chebyshev</sub> |
+| | **Discrete recurrence relations** · Hệ thức đệ quy cho phân phối rời rạc |
+| 4 | [Discrete recurrence relations — poisson example and proof](#node-3wnz8p8)<br><sub>Hệ thức đệ quy rời rạc — ví dụ Poisson và chứng minh</sub> |
+| | **Theorem 3.6.4 — Gamma distribution identity** · Định lý 3.6.4 — Đẳng thức phân phối Gamma |
+| 5 | [Theorem 3.6.4 — statement and proof](#node-pc1n71r)<br><sub>Định lý 3.6.4 — phát biểu và chứng minh</sub> |
+| | **Lemma 3.6.5 — Stein's lemma** · Bổ đề 3.6.5 — Bổ đề Stein |
+| 6 | [Lemma 3.6.5 — statement and proof via integration by parts](#node-x7i764m)<br><sub>Bổ đề 3.6.5 — phát biểu và chứng minh bằng tích phân từng phần</sub> |
+| | **Example 3.6.6 — Expectation of a chi-squared variable** · Ví dụ 3.6.6 — Kỳ vọng của biến Chi bình phương |
+| 7 | [Example 3.6.6 — expectation of a chi-squared variable](#node-j3ve8th)<br><sub>Ví dụ 3.6.6 — kỳ vọng của biến Chi bình phương</sub> |
+| | **Theorem 3.6.7 — Hwang's theorem** · Định lý 3.6.7 — Định lý Hwang |
+| 8 | [Theorem 3.6.7 — statement of Hwang's identity](#node-va86ec1)<br><sub>Định lý 3.6.7 — phát biểu đẳng thức Hwang</sub> |
+| | **Example 3.6.8 — Higher moments of Poisson distribution** · Ví dụ 3.6.8 — Mô-men bậc cao của phân phối Poisson |
+| 9 | [Example 3.6.8 — application of Hwang's identity to Poisson moments](#node-19ngua9)<br><sub>Ví dụ 3.6.8 — ứng dụng đẳng thức Hwang tính mô-men Poisson</sub> |
 
 ---
 
@@ -30,7 +38,8 @@
 
 <a id="node-u9zgfoi"></a>
 
-## Bất đẳng thức Markov và chứng minh
+## Theorem 3.6.1 — statement and proof
+<sub>Định lý 3.6.1 — phát biểu và chứng minh</sub>
 
 <p align="center"><kbd><img src="assets/6e1agkhaq85.png" width="80%"></kbd></p>
 
@@ -113,13 +122,14 @@
 > **💡 Deeper notes**
 > - Chứng minh trong giáo trình đang dùng tích phân cho biến ngẫu nhiên liên tục; đối với biến ngẫu nhiên rời rạc, các bước tương tự được thực hiện bằng tổng sigma thay vì tích phân.
 
-**🔗 See also:** [Luật số lớn yếu WLLN](./55_convergence_concepts.md#node-j5m3pa1) · [Điều kiện vững ước lượng](./101_point_estimation.md#node-u07qsmw)
+**🔗 See also:** [Theorem 5.5.2 — statement and Chebyshev proof](./55_convergence_concepts.md#node-j5m3pa1) · [Theorem 10.1.3 — statement and Chebyshev inequality proof](./101_point_estimation.md#node-u07qsmw)
 
 <br>
 
 <a id="node-8q2eo23"></a>
 
-### Bất đẳng thức Chebyshev
+### Theorem 3.6.1 — standard form and interpretation
+<sub>Định lý 3.6.1 — dạng chuẩn tắc và ý nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/t7jxevfdm9.png" width="80%"></kbd></p>
 
@@ -231,7 +241,8 @@
 
 <a id="node-nmymxe7"></a>
 
-#### Tính bảo thủ của Chebyshev
+#### Example 3.6.3 — conservativeness of Chebyshev's bound
+<sub>Ví dụ 3.6.3 — tính bảo thủ của chặn Chebyshev</sub>
 
 <p align="center"><kbd><img src="assets/gpumhhiec0q.png" width="80%"></kbd></p>
 
@@ -252,7 +263,8 @@
 
 <a id="node-3wnz8p8"></a>
 
-##### Công thức đệ quy phân phối rời rạc
+##### Discrete recurrence relations — poisson example and proof
+<sub>Hệ thức đệ quy rời rạc — ví dụ Poisson và chứng minh</sub>
 
 <p align="center"><kbd><img src="assets/f28bc8stsdu.png" width="80%"></kbd></p>
 
@@ -296,7 +308,8 @@
 
 <a id="node-pc1n71r"></a>
 
-###### Chứng minh đẳng thức Gamma
+###### Theorem 3.6.4 — statement and proof
+<sub>Định lý 3.6.4 — phát biểu và chứng minh</sub>
 
 <p align="center"><kbd><img src="assets/g4v53kde7oa.png" width="80%"></kbd></p>
 
@@ -455,13 +468,14 @@
 > một cái tích phân mà ta có thể tính được (evaluated analytically) vì với
 > α = 1, thì Γ(1, β) chính là exponential distribution (theo link)
 
-**🔗 See also:** [Trường hợp Gamma đặc biệt](./33_continuous_distribution.md#node-cvm81t8)
+**🔗 See also:** [Gamma distribution — chi-squared and exponential special cases](./33_continuous_distribution.md#node-cvm81t8)
 
 <br>
 
 <a id="node-x7i764m"></a>
 
-###### Bổ đề Stein và tích phân từng phần
+###### Lemma 3.6.5 — statement and proof via integration by parts
+<sub>Bổ đề 3.6.5 — phát biểu và chứng minh bằng tích phân từng phần</sub>
 
 <p align="center"><kbd><img src="assets/106ojf6yovv.png" width="80%"></kbd></p>
 
@@ -575,7 +589,8 @@
 
 <a id="node-j3ve8th"></a>
 
-###### Kỳ vọng biến Chi bình phương
+###### Example 3.6.6 — expectation of a chi-squared variable
+<sub>Ví dụ 3.6.6 — kỳ vọng của biến Chi bình phương</sub>
 
 <p align="center"><kbd><img src="assets/7w7akzdwqd5.png" width="80%"></kbd></p>
 
@@ -588,7 +603,8 @@
 
 <a id="node-va86ec1"></a>
 
-###### Định lý Hwang
+###### Theorem 3.6.7 — statement of Hwang's identity
+<sub>Định lý 3.6.7 — phát biểu đẳng thức Hwang</sub>
 
 <p align="center"><kbd><img src="assets/qejil6rrzoq.png" width="80%"></kbd></p>
 
@@ -599,7 +615,8 @@
 
 <a id="node-19ngua9"></a>
 
-###### Mô-men bậc cao Poisson
+###### Example 3.6.8 — application of Hwang's identity to Poisson moments
+<sub>Ví dụ 3.6.8 — ứng dụng đẳng thức Hwang tính mô-men Poisson</sub>
 
 <p align="center"><kbd><img src="assets/bce7qrm12qw.png" width="80%"></kbd></p>
 
