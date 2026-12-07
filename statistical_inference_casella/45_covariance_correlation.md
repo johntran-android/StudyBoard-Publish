@@ -12,25 +12,37 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Hiệp phương sai và Tương quan](#node-lb5gjlm) |  |
-| 2 | [Covariance và Correlation](#node-fsj542i) |  |
-| 3 | [Covariance, Correlation, Công thức](#node-9r0g6c2) |  |
-| 4 | [Phân phối biên và Tương quan](#node-zphel1p) |  |
-| 5 | [Định lý Độc lập Hiệp phương sai](#node-o2ergsg) |  |
-| 6 | [Hiệp phương sai và độc lập](#node-60rnyjg) |  |
-| 7 | [Định lý phương sai tổng](#node-jmex719) |  |
-| 8 | [Phương sai tổng biến ngẫu nhiên](#node-7ms3bg2) |  |
-| 9 | [Giới hạn và ý nghĩa tương quan](#node-08l2mqd) |  |
-| 10 | [Ý nghĩa hệ số tương quan](#node-qv5sqiy) |  |
-| 11 | [Hàm mật độ liên hợp (X,Y)](#node-rrg9pye) |  |
-| 12 | [Tính Cov(X, X+Z)](#node-q6bws1d) |  |
-| 13 | [Độ chặt quan hệ X,Y](#node-t3q7fd0) |  |
-| 14 | [Tương quan zero quan hệ phi tuyến](#node-xug8deu) |  |
-| 15 | [Phân phối chuẩn hai biến](#node-ljt1bsi) | [▶ Video 1](https://www.youtube.com/watch?v=6upP75ujeSM) |
-| 16 | [Bivariate Normal Distribution Definition](#node-e9v9gbu) |  |
-| 17 | [Biến đổi hệ số tương quan](#node-s2u2sl9) |  |
-| 18 | [Chứng minh ρXY = ρ](#node-gn8tsfs) |  |
-| 19 | [Hội tụ phân phối có điều kiện](#node-g2hs1nk) |  |
+| | **Introduction to covariance and correlation** · Mở đầu về hiệp phương sai và tương quan | |
+| 1 | [Introduction — motivation and physical intuition](#node-lb5gjlm)<br><sub>Mở đầu — động lực và trực giác vật lý</sub> |  |
+| | **Definition 4.5.1 — Covariance and correlation** · Định nghĩa 4.5.1 — Hiệp phương sai và tương quan | |
+| 2 | [Definition 4.5.1 — definition and intuitive interpretation](#node-fsj542i)<br><sub>Định nghĩa 4.5.1 — định nghĩa và ý nghĩa trực giác</sub> |  |
+| | **Theorem 4.5.3 — Alternative formula for covariance** · Định lý 4.5.3 — Công thức tính hiệp phương sai | |
+| 3 | [Theorem 4.5.3 — formula Cov(X, Y) = E(XY) - μXμY](#node-9r0g6c2)<br><sub>Định lý 4.5.3 — công thức Cov(X, Y) = E(XY) - μXμY</sub> |  |
+| | **Example 4.5.4 — Non-zero correlation of dependent uniform variables** · Ví dụ 4.5.4 — Tương quan khác không của hai biến đều phụ thuộc | |
+| 4 | [Example 4.5.4 — finding marginal distributions of X and Y](#node-zphel1p)<br><sub>Ví dụ 4.5.4 — tìm các phân phối biên của X và Y</sub> |  |
+| | **Theorem 4.5.5 — Independence implies zero covariance** · Định lý 4.5.5 — Tính độc lập dẫn đến hiệp phương sai bằng không | |
+| 5 | [Theorem 4.5.5 — statement and proof via 2D LOTUS](#node-o2ergsg)<br><sub>Định lý 4.5.5 — phát biểu và chứng minh bằng LOTUS hai chiều</sub> |  |
+| 6 | [Theorem 4.5.5 — converse fails and linear relationship limitation](#node-60rnyjg)<br><sub>Định lý 4.5.5 — chiều ngược lại không đúng và giới hạn quan hệ tuyến tính</sub> |  |
+| | **Theorem 4.5.6 — Variance of a linear combination** · Định lý 4.5.6 — Phương sai của tổ hợp tuyến tính | |
+| 7 | [Theorem 4.5.6 — statement and algebraic proof](#node-jmex719)<br><sub>Định lý 4.5.6 — phát biểu và chứng minh đại số</sub> |  |
+| 8 | [Theorem 4.5.6 — effect of positive and negative correlation](#node-7ms3bg2)<br><sub>Định lý 4.5.6 — ảnh hưởng của tương quan dương và tương quan âm</sub> |  |
+| | **Theorem 4.5.7 — Bounds on correlation** · Định lý 4.5.7 — Giới hạn của hệ số tương quan | |
+| 9 | [Theorem 4.5.7 — proof of bounds via quadratic discriminant (1/2)](#node-08l2mqd)<br><sub>Định lý 4.5.7 — chứng minh giới hạn qua biệt thức bậc hai (1/2)</sub> |  |
+| 10 | [Theorem 4.5.7 — meaning of correlation reaching ±1 (2/2)](#node-qv5sqiy)<br><sub>Định lý 4.5.7 — Ý nghĩa khi hệ số tương quan đạt ±1 (2/2)</sub> |  |
+| | **Example 4.5.8 — Strong linear relationship** · Ví dụ 4.5.8 — Mối quan hệ tuyến tính mạnh | |
+| 11 | [Example 4.5.8 — support and joint distribution (1/3)](#node-rrg9pye)<br><sub>Ví dụ 4.5.8 — miền giá trị và phân phối liên hợp (1/3)</sub> |  |
+| 12 | [Example 4.5.8 — computing Cov(X, X+Z) (2/3)](#node-q6bws1d)<br><sub>Ví dụ 4.5.8 — tính Cov(X, X+Z) (2/3)</sub> |  |
+| 13 | [Example 4.5.8 — correlation calculation and comparison to Example 4.5.4 (3/3)](#node-t3q7fd0)<br><sub>Ví dụ 4.5.8 — tính hệ số tương quan và so sánh với Ví dụ 4.5.4 (3/3)</sub> |  |
+| | **Example 4.5.9 — Nonlinear relationship with zero correlation** · Ví dụ 4.5.9 — Quan hệ phi tuyến có tương quan bằng không | |
+| 14 | [Example 4.5.9 — strongly dependent variables with zero correlation](#node-xug8deu)<br><sub>Ví dụ 4.5.9 — các biến phụ thuộc mạnh nhưng có tương quan bằng không</sub> |  |
+| | **Exercise 4.46 — Construction of bivariate normal** · Bài tập 4.46 — Xây dựng phân phối chuẩn hai biến | |
+| 15 | [Exercise 4.46 — means, variances, and covariance of linear transformations](#node-ljt1bsi)<br><sub>Bài tập 4.46 — kỳ vọng, phương sai và hiệp phương sai của tổ hợp</sub> | [▶ Video 1](https://www.youtube.com/watch?v=6upP75ujeSM)<br><sub>Phân phối chuẩn hai biến — Statistical Inference - Casella</sub> |
+| | **Definition 4.5.10 — Bivariate normal distribution** · Định nghĩa 4.5.10 — Phân phối chuẩn hai biến | |
+| 16 | [Definition 4.5.10 — joint pdf and key properties](#node-e9v9gbu)<br><sub>Định nghĩa 4.5.10 — hàm mật độ liên hợp và các tính chất chính</sub> |  |
+| 17 | [Definition 4.5.10 — standardising transformation for correlation proof (1/2)](#node-s2u2sl9)<br><sub>Định nghĩa 4.5.10 — biến đổi chuẩn hóa để chứng minh hệ số tương quan (1/2)</sub> |  |
+| 18 | [Definition 4.5.10 — proof that ρXY = ρ (2/2)](#node-gn8tsfs)<br><sub>Định nghĩa 4.5.10 — chứng minh ρXY = ρ (2/2)</sub> |  |
+| | **Theorem 4.5.11 — Conditional distribution of bivariate normal** · Định lý 4.5.11 — Phân phối có điều kiện của phân phối chuẩn hai biến | |
+| 19 | [Theorem 4.5.11 — normal conditional distribution of Y given X = x](#node-g2hs1nk)<br><sub>Định lý 4.5.11 — phân phối chuẩn có điều kiện của Y khi biết X = x</sub> |  |
 
 ---
 
@@ -40,7 +52,8 @@
 
 <a id="node-lb5gjlm"></a>
 
-## Hiệp phương sai và Tương quan
+## Introduction — motivation and physical intuition
+<sub>Mở đầu — động lực và trực giác vật lý</sub>
 
 <p align="center"><kbd><img src="assets/81mphgoljhu.png" width="80%"></kbd></p>
 
@@ -75,7 +88,8 @@
 
 <a id="node-fsj542i"></a>
 
-### Covariance và Correlation
+### Definition 4.5.1 — definition and intuitive interpretation
+<sub>Định nghĩa 4.5.1 — định nghĩa và ý nghĩa trực giác</sub>
 
 <p align="center"><kbd><img src="assets/vttzl5y8ui.png" width="80%"></kbd></p>
 
@@ -102,7 +116,8 @@
 
 <a id="node-9r0g6c2"></a>
 
-#### Covariance, Correlation, Công thức
+#### Theorem 4.5.3 — formula Cov(X, Y) = E(XY) - μXμY
+<sub>Định lý 4.5.3 — công thức Cov(X, Y) = E(XY) - μXμY</sub>
 
 <p align="center"><kbd><img src="assets/hd8ix5e3qq8.png" width="80%"></kbd></p>
 
@@ -125,7 +140,8 @@
 
 <a id="node-zphel1p"></a>
 
-##### Phân phối biên và Tương quan
+##### Example 4.5.4 — finding marginal distributions of X and Y
+<sub>Ví dụ 4.5.4 — tìm các phân phối biên của X và Y</sub>
 
 <p align="center"><kbd><img src="assets/u2gf5kh29ht.png" width="80%"></kbd></p>
 
@@ -349,7 +365,8 @@
 
 <a id="node-o2ergsg"></a>
 
-###### Định lý Độc lập Hiệp phương sai
+###### Theorem 4.5.5 — statement and proof via 2D LOTUS
+<sub>Định lý 4.5.5 — phát biểu và chứng minh bằng LOTUS hai chiều</sub>
 
 <p align="center"><kbd><img src="assets/iz4sp7owm3n.png" width="80%"></kbd></p>
 
@@ -421,13 +438,14 @@
 > - Việc tách tích phân kép về mặt toán học chặt chẽ cần điều kiện khả tích tuyệt đối E|X| < \infty và E|Y| < \infty (theo định lý Fubini).
 > - Trường hợp biến rời rạc chứng minh hoàn toàn tương tự bằng cách thay dấu tích phân bằng dấu tổng trên hàm khối xác suất p(x,y).
 
-**🔗 See also:** [Điều kiện độc lập tổ hợp Normal](./53_sampling_from_the_normal_distribution.md#node-91dxhtz)
+**🔗 See also:** [Lemma 5.3.3 — proof (1/3): zero covariance condition for independence](./53_sampling_from_the_normal_distribution.md#node-91dxhtz)
 
 <br>
 
 <a id="node-60rnyjg"></a>
 
-###### Hiệp phương sai và độc lập
+###### Theorem 4.5.5 — converse fails and linear relationship limitation
+<sub>Định lý 4.5.5 — chiều ngược lại không đúng và giới hạn quan hệ tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/qd9co37tvw.png" width="80%"></kbd></p>
 
@@ -462,7 +480,8 @@
 
 <a id="node-jmex719"></a>
 
-###### Định lý phương sai tổng
+###### Theorem 4.5.6 — statement and algebraic proof
+<sub>Định lý 4.5.6 — phát biểu và chứng minh đại số</sub>
 
 <p align="center"><kbd><img src="assets/x8r8ryt4ex9.png" width="80%"></kbd></p>
 
@@ -536,7 +555,8 @@
 
 <a id="node-7ms3bg2"></a>
 
-###### Phương sai tổng biến ngẫu nhiên
+###### Theorem 4.5.6 — effect of positive and negative correlation
+<sub>Định lý 4.5.6 — ảnh hưởng của tương quan dương và tương quan âm</sub>
 
 <p align="center"><kbd><img src="assets/hbl0cnlupku.png" width="80%"></kbd></p>
 
@@ -573,7 +593,8 @@
 
 <a id="node-08l2mqd"></a>
 
-###### Giới hạn và ý nghĩa tương quan
+###### Theorem 4.5.7 — proof of bounds via quadratic discriminant (1/2)
+<sub>Định lý 4.5.7 — chứng minh giới hạn qua biệt thức bậc hai (1/2)</sub>
 
 <p align="center"><kbd><img src="assets/pgsfasss5rk.png" width="80%"></kbd></p>
 
@@ -737,7 +758,8 @@
 
 <a id="node-qv5sqiy"></a>
 
-###### Ý nghĩa hệ số tương quan
+###### Theorem 4.5.7 — meaning of correlation reaching ±1 (2/2)
+<sub>Định lý 4.5.7 — Ý nghĩa khi hệ số tương quan đạt ±1 (2/2)</sub>
 
 <p align="center"><kbd><img src="assets/0t8gvw1co4od.png" width="80%"></kbd></p>
 
@@ -761,7 +783,8 @@
 
 <a id="node-rrg9pye"></a>
 
-###### Hàm mật độ liên hợp (X,Y)
+###### Example 4.5.8 — support and joint distribution (1/3)
+<sub>Ví dụ 4.5.8 — miền giá trị và phân phối liên hợp (1/3)</sub>
 
 <p align="center"><kbd><img src="assets/joodbwxamwl.png" width="80%"></kbd></p>
 
@@ -1035,7 +1058,8 @@
 
 <a id="node-q6bws1d"></a>
 
-###### Tính Cov(X, X+Z)
+###### Example 4.5.8 — computing Cov(X, X+Z) (2/3)
+<sub>Ví dụ 4.5.8 — tính Cov(X, X+Z) (2/3)</sub>
 
 <p align="center"><kbd><img src="assets/hig68pf6use.png" width="80%"></kbd></p>
 
@@ -1105,7 +1129,8 @@
 
 <a id="node-t3q7fd0"></a>
 
-###### Độ chặt quan hệ X,Y
+###### Example 4.5.8 — correlation calculation and comparison to Example 4.5.4 (3/3)
+<sub>Ví dụ 4.5.8 — tính hệ số tương quan và so sánh với Ví dụ 4.5.4 (3/3)</sub>
 
 <p align="center"><kbd><img src="assets/96m6shkt2d.png" width="80%"></kbd></p>
 
@@ -1217,7 +1242,8 @@
 
 <a id="node-xug8deu"></a>
 
-###### Tương quan zero quan hệ phi tuyến
+###### Example 4.5.9 — strongly dependent variables with zero correlation
+<sub>Ví dụ 4.5.9 — các biến phụ thuộc mạnh nhưng có tương quan bằng không</sub>
 
 <p align="center"><kbd><img src="assets/5othwm61oqi.png" width="80%"></kbd></p>
 
@@ -1355,7 +1381,8 @@
 
 <a id="node-ljt1bsi"></a>
 
-###### Phân phối chuẩn hai biến
+###### Exercise 4.46 — means, variances, and covariance of linear transformations
+<sub>Bài tập 4.46 — kỳ vọng, phương sai và hiệp phương sai của tổ hợp</sub>
 
 > ▶ **Video 1/1** bắt đầu ở note này (note 15/19) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -1831,13 +1858,14 @@
 > - Bài 4.46 còn có câu (d) yêu cầu chỉ ra nghiệm ở câu (b) không phải là duy nhất (nghiệm hệ phương trình ma trận hiệp phương sai có vô số nghiệm do liên quan đến phép quay trực giao).
 > - Phép đổi biến bằng ma trận khả nghịch đòi hỏi det(A) ≠ 0, tức là điều kiện -1 < ρ < 1 (nếu ρ = ±1 thì phân phối suy biến, không tồn tại hàm mật độ bivariate normal thông thường).
 
-**🔗 See also:** [Section 11.3 Simple Linear Regression](./113_simple_linear_regression.md#node-73smgnz)
+**🔗 See also:** [Least squares — two steps in regression analysis](./113_simple_linear_regression.md#node-73smgnz)
 
 <br>
 
 <a id="node-e9v9gbu"></a>
 
-###### Bivariate Normal Distribution Definition
+###### Definition 4.5.10 — joint pdf and key properties
+<sub>Định nghĩa 4.5.10 — hàm mật độ liên hợp và các tính chất chính</sub>
 
 <p align="center"><kbd><img src="assets/d1hbfbygb19.png" width="80%"></kbd></p>
 
@@ -1894,7 +1922,8 @@
 
 <a id="node-s2u2sl9"></a>
 
-###### Biến đổi hệ số tương quan
+###### Definition 4.5.10 — standardising transformation for correlation proof (1/2)
+<sub>Định nghĩa 4.5.10 — biến đổi chuẩn hóa để chứng minh hệ số tương quan (1/2)</sub>
 
 <p align="center"><kbd><img src="assets/8kahb8nqlmc.png" width="80%"></kbd></p>
 
@@ -1917,7 +1946,8 @@
 
 <a id="node-gn8tsfs"></a>
 
-###### Chứng minh ρXY = ρ
+###### Definition 4.5.10 — proof that ρXY = ρ (2/2)
+<sub>Định nghĩa 4.5.10 — chứng minh ρXY = ρ (2/2)</sub>
 
 <p align="center"><kbd><img src="assets/1hdi2omnuubh.png" width="80%"></kbd></p>
 
@@ -1940,7 +1970,8 @@
 
 <a id="node-g2hs1nk"></a>
 
-###### Hội tụ phân phối có điều kiện
+###### Theorem 4.5.11 — normal conditional distribution of Y given X = x
+<sub>Định lý 4.5.11 — phân phối chuẩn có điều kiện của Y khi biết X = x</sub>
 
 <p align="center"><kbd><img src="assets/gvojsipxjp.png" width="80%"></kbd></p>
 
@@ -1959,7 +1990,7 @@
 > Ghi chú hoàn toàn chưa có nội dung học tập, phân tích hay tóm tắt kiến thức từ tài liệu tham khảo.
 >
 
-**🔗 See also:** [Section 11.3 Simple Linear Regression](./113_simple_linear_regression.md#node-73smgnz)
+**🔗 See also:** [Least squares — two steps in regression analysis](./113_simple_linear_regression.md#node-73smgnz)
 
 <br>
 
