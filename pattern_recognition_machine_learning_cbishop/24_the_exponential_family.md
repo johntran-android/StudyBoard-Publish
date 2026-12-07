@@ -8,13 +8,15 @@
 
 ### 🗺️ Bản đồ mục này
 
-**5 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**5 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Bernoulli Distribution Exponential Family](#node-odjpnlm)
-2. [Multinomial Distribution Representation](#node-0yp7q5f)
-3. [Parameter Constraint and Reduction](#node-rqzjrqx)
-4. [Softmax Function and Multinomial Distribution](#node-r7rx7yg)
-5. [Solving for mu_k](#node-cc9f9ml)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Bernoulli Distribution Exponential Family](#node-odjpnlm) |
+| 2 | [Multinomial Distribution Representation](#node-0yp7q5f) |
+| 3 | [Parameter Constraint and Reduction](#node-rqzjrqx) |
+| 4 | [Softmax Function and Multinomial Distribution](#node-r7rx7yg) |
+| 5 | [Solving for mu_k](#node-cc9f9ml) |
 
 ---
 
