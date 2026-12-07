@@ -3,6 +3,27 @@
 📊 **Progress:** `9` Notes | `27` Screenshots | `9` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**9 note · 7 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Section 15.3 Elimination of Variables](#node-xnnrxab) |  |
+| 2 | [Danger of Nonlinear Elimination](#node-kfed0j9) |  |
+| 3 | [Simple Elimination Using Linear Constraints](#node-m09mn4f) | [▶ Video 1](https://www.youtube.com/watch?v=Gl4aCDchTAs) |
+| 4 | [Example 15.3 Basis Matrix Partitioning](#node-m4g19pq) | [▶ Video 2](https://www.youtube.com/watch?v=63NedgBej6I)<br><sub>Tại sao chọn cột 3 và 6 để tìm B⁻¹ dễ nhất?</sub> |
+| 5 | [Null Space Basis Representation](#node-no855li) | [▶ Video 3](https://www.youtube.com/watch?v=-9nfMosuj58) |
+| 6 | [Simple Elimination for Feasible Points](#node-frgne4v) | [▶ Video 4](https://www.youtube.com/watch?v=V688_8gu1X4)<br><sub>Vì sao x = Yb + ZxN trượt trên Null Space?</sub> |
+| 7 | [Numerical Instabilities in Elimination](#node-jp4ulmy) |  |
+| 8 | [Reduction Strategies for Linear Constraints](#node-oyz2ue4) | [▶ Video 5](https://www.youtube.com/watch?v=zUdZtRFHlYg) |
+| 9 | [QR Factorization for Y and Z](#node-nlqpdrl) | [▶ Video 6](https://www.youtube.com/watch?v=zjAzLlTsl44) · [▶ Video 7](https://www.youtube.com/watch?v=JyhO5lX_IZQ)<br><sub>Vì sao nghiệm Y(AY)⁻¹b từ phân rã QR là Least-Norm?</sub><br><sub>Phép chiếu Gram Schmidt và QR factor</sub> |
+
+---
+
 <a id="node-eavmrgx"></a>
 
 <br>
@@ -75,6 +96,8 @@
 <a id="node-m09mn4f"></a>
 
 #### Simple Elimination Using Linear Constraints
+
+> ▶ **Video 1/7** bắt đầu ở note này (note 3/9) · [Video 2 ↓](#node-m4g19pq) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/8vqi4tzhgdw.png" width="80%"></kbd></p>
 
@@ -212,6 +235,8 @@
 
 ##### Example 15.3 Basis Matrix Partitioning
 
+> ▶ **Video 2/7** bắt đầu ở note này (note 4/9) · [↑ Video 1](#node-m09mn4f) · [Video 3 ↓](#node-no855li) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/til96s6zuz.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/x6sxol11nl.png" width="80%"></kbd></p>
@@ -253,6 +278,8 @@
 <a id="node-no855li"></a>
 
 ###### Null Space Basis Representation
+
+> ▶ **Video 3/7** bắt đầu ở note này (note 5/9) · [↑ Video 2](#node-m4g19pq) · [Video 4 ↓](#node-frgne4v) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/1bue1vdpjtq.png" width="80%"></kbd></p>
 
@@ -392,6 +419,8 @@
 
 ###### Simple Elimination for Feasible Points
 
+> ▶ **Video 4/7** bắt đầu ở note này (note 6/9) · [↑ Video 3](#node-no855li) · [Video 5 ↓](#node-oyz2ue4) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/rdc7mag9dq.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/ba2u7fl2kfb.png" width="80%"></kbd></p>
@@ -530,6 +559,8 @@
 
 ###### Reduction Strategies for Linear Constraints
 
+> ▶ **Video 5/7** bắt đầu ở note này (note 8/9) · [↑ Video 4](#node-frgne4v) · [Video 6 ↓](#node-nlqpdrl) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/ft7y5mk5a2j.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/jzyr3p1p7dl.png" width="80%"></kbd></p>
@@ -609,6 +640,8 @@
 <a id="node-nlqpdrl"></a>
 
 ###### QR Factorization for Y and Z
+
+> ▶ **Video 6–7/7** bắt đầu ở note này (note 9/9) · [↑ Video 5](#node-oyz2ue4) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/9ri7ibj6tdu.png" width="80%"></kbd></p>
 
