@@ -8,11 +8,13 @@
 
 ### 🗺️ Bản đồ mục này
 
-**3 note · 4 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**3 note · 4 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [Bayesian Logistic Regression](#node-1plrjxe) · ▶ [Video 1: Bayesian Logistic Regression](https://www.youtube.com/watch?v=qsnFuqhhQhI)
-2. [4.5.1 Laplace Approximation](#node-gnv598k) · ▶ [Video 2: 4.5.1 Laplace Approximation](https://www.youtube.com/watch?v=BOlKZldjLic)
-3. [Gaussian Approximation to Posterior Distribution](#node-tf9n2kb) · ▶ [Video 3: Gaussian Approximation to Posterior Distribution](https://www.youtube.com/watch?v=g7UVXPc31tw) · ▶ [Video 4: Derive công thức Sn, covariance của Gaussian xấp xỉ Laplace cho phân phối posterior của w (p2)](https://www.youtube.com/watch?v=BulxSUVG87E)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Bayesian Logistic Regression](#node-1plrjxe) | [▶ Video 1](https://www.youtube.com/watch?v=qsnFuqhhQhI) |
+| 2 | [4.5.1 Laplace Approximation](#node-gnv598k) | [▶ Video 2](https://www.youtube.com/watch?v=BOlKZldjLic) |
+| 3 | [Gaussian Approximation to Posterior Distribution](#node-tf9n2kb) | [▶ Video 3](https://www.youtube.com/watch?v=g7UVXPc31tw) · [▶ Video 4](https://www.youtube.com/watch?v=BulxSUVG87E)<br><sub>Derive công thức Sn, covariance của Gaussian xấp xỉ Laplace cho phân phối posterior của w (p2)</sub> |
 
 ---
 
