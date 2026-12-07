@@ -12,8 +12,10 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Regularization in Neural Networks](#node-ernkfj7) | [▶ Video 1](https://youtu.be/vsLY94KCVew)<br><sub>Vì sao số node ẩn M chưa đủ quyết định test error?</sub> |
-| 2 | [Regularization in Neural Networks](#node-isdhxmf) | [▶ Video 2](https://www.youtube.com/watch?v=cpsMJoxEAms)<br><sub>Vì sao regularization bậc hai tương đương với tiên nghiệm Gaussian?</sub> |
+| | **Controlling complexity via hidden units** · Kiểm soát độ phức tạp qua số lượng đơn vị ẩn | |
+| 1 | [Model complexity — role of hidden units M and random initialization](#node-ernkfj7)<br><sub>Độ phức tạp mô hình — vai trò của số đơn vị ẩn M và khởi tạo ngẫu nhiên</sub> | [▶ Video 1](https://youtu.be/vsLY94KCVew)<br><sub>Vì sao số node ẩn M chưa đủ quyết định test error?</sub> |
+| | **Section 5.5.1 — Weight decay** · Mục 5.5.1 — Suy giảm trọng số (Weight decay) | |
+| 2 | [Section 5.5.1 — L2 regularization and Bayesian MAP interpretation](#node-isdhxmf)<br><sub>Mục 5.5.1 — điều chuẩn L2 và cách diễn giải theo chuẩn tắc Bayesian MAP</sub> | [▶ Video 2](https://www.youtube.com/watch?v=cpsMJoxEAms)<br><sub>Vì sao regularization bậc hai tương đương với tiên nghiệm Gaussian?</sub> |
 
 ---
 
@@ -23,7 +25,8 @@
 
 <a id="node-ernkfj7"></a>
 
-## Regularization in Neural Networks
+## Model complexity — role of hidden units M and random initialization
+<sub>Độ phức tạp mô hình — vai trò của số đơn vị ẩn M và khởi tạo ngẫu nhiên</sub>
 
 > ▶ **Video 1/2** bắt đầu ở note này (note 1/2) · [Video 2 ↓](#node-isdhxmf) · [🗺️ Bản đồ](#ban-do)
 
@@ -93,7 +96,8 @@
 
 <a id="node-isdhxmf"></a>
 
-### Regularization in Neural Networks
+### Section 5.5.1 — L2 regularization and Bayesian MAP interpretation
+<sub>Mục 5.5.1 — điều chuẩn L2 và cách diễn giải theo chuẩn tắc Bayesian MAP</sub>
 
 > ▶ **Video 2/2** bắt đầu ở note này (note 2/2) · [↑ Video 1](#node-ernkfj7) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
