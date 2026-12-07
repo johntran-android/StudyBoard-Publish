@@ -3,6 +3,22 @@
 📊 **Progress:** `6` Notes | `9` Screenshots | `6` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**6 note · 7 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Iterative Reweighted Least Squares](#node-q3zyd3g) · ▶ [Video 1: Iterative Reweighted Least Squares](https://www.youtube.com/watch?v=yOm1k_DQ3K0)
+2. [Newton-Raphson for Linear Regression](#node-m7p2qhb) · ▶ [Video 2: Newton-Raphson for Linear Regression](https://www.youtube.com/watch?v=kI2yukn25aQ) · ▶ [Video 3: Vì sao Newton-Raphson giải Linear Regression chỉ trong đúng 1 bước?](https://www.youtube.com/watch?v=KQozp2d2dy8)
+3. [Hessian for Logistic Regression](#node-7nipjyu) · ▶ [Video 4: Hessian for Logistic Regression](https://www.youtube.com/watch?v=FZ8WIyEcWwk)
+4. [Newton-Raphson for Logistic Regression](#node-4xxpqnw) · ▶ [Video 5: Newton-Raphson for Logistic Regression](https://www.youtube.com/watch?v=OefUwDAl93Q)
+5. [Iterative Reweighted Least Squares](#node-2ut4slh) · ▶ [Video 6: Iterative Reweighted Least Squares](https://www.youtube.com/watch?v=uW9swHIgaPw)
+6. [Iterative Reweighted Least Squares (IRLS)](#node-1255gjk) · ▶ [Video 7: Iterative Reweighted Least Squares (IRLS)](https://www.youtube.com/watch?v=qAxY0gbf8rM)
+
+---
+
 <a id="node-89ydraa"></a>
 
 <br>
@@ -10,6 +26,8 @@
 <a id="node-q3zyd3g"></a>
 
 ## Iterative Reweighted Least Squares
+
+> ▶ **Video 1/7** bắt đầu ở note này (note 1/6) · [Video 2 ↓](#node-m7p2qhb) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/s7lsn2zoqyh.png" width="80%"></kbd></p>
 
@@ -182,6 +200,8 @@
 <a id="node-m7p2qhb"></a>
 
 ### Newton-Raphson for Linear Regression
+
+> ▶ **Video 2–3/7** bắt đầu ở note này (note 2/6) · [↑ Video 1](#node-q3zyd3g) · [Video 4 ↓](#node-7nipjyu) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/djri8kw7c5a.png" width="80%"></kbd></p>
 
@@ -424,6 +444,8 @@
 
 #### Hessian for Logistic Regression
 
+> ▶ **Video 4/7** bắt đầu ở note này (note 3/6) · [↑ Video 2](#node-m7p2qhb) · [Video 5 ↓](#node-4xxpqnw) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/usgty2sfue.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/kjod1nynyv.png" width="80%"></kbd></p>
@@ -654,6 +676,8 @@
 
 ##### Newton-Raphson for Logistic Regression
 
+> ▶ **Video 5/7** bắt đầu ở note này (note 4/6) · [↑ Video 4](#node-7nipjyu) · [Video 6 ↓](#node-2ut4slh) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/ti4syxjf2ri.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -791,6 +815,8 @@
 
 ###### Iterative Reweighted Least Squares
 
+> ▶ **Video 6/7** bắt đầu ở note này (note 5/6) · [↑ Video 5](#node-4xxpqnw) · [Video 7 ↓](#node-1255gjk) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/2twqakpcjov.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -901,6 +927,8 @@
 <a id="node-1255gjk"></a>
 
 ###### Iterative Reweighted Least Squares (IRLS)
+
+> ▶ **Video 7/7** bắt đầu ở note này (note 6/6) · [↑ Video 6](#node-2ut4slh) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/lmmi5lpjzl7.png" width="80%"></kbd></p>
 
