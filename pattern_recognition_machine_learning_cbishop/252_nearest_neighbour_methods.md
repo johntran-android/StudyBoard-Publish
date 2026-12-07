@@ -8,13 +8,15 @@
 
 ### 🗺️ Bản đồ mục này
 
-**5 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**5 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [2.5.2 Nearest-neighbour methods](#node-hr4ynja)
-2. [Local Density Estimation Method](#node-qpzx5xr)
-3. [K-nearest-neighbour Classification using Bayes' Theorem](#node-n40ednw)
-4. [K-Nearest Neighbor Classification](#node-mtmr0qc)
-5. [Figure 2.28 K-nearest-neighbour Algorithm](#node-2ctjqyp)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [2.5.2 Nearest-neighbour methods](#node-hr4ynja) |
+| 2 | [Local Density Estimation Method](#node-qpzx5xr) |
+| 3 | [K-nearest-neighbour Classification using Bayes' Theorem](#node-n40ednw) |
+| 4 | [K-Nearest Neighbor Classification](#node-mtmr0qc) |
+| 5 | [Figure 2.28 K-nearest-neighbour Algorithm](#node-2ctjqyp) |
 
 ---
 
