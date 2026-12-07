@@ -3,6 +3,25 @@
 📊 **Progress:** `9` Notes | `11` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**9 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Curve Fitting Góc Nhìn Xác Suất](#node-21cf3yh)
+2. [Mô hình xác suất khớp đường cong](#node-2pnnmnh)
+3. [Phân phối chuẩn điều kiện](#node-ia6n6nm)
+4. [Phân phối chung và Likelihood](#node-8u1p4w9)
+5. [Ước lượng hợp lí cực đại](#node-r1gqc9l)
+6. [Ước lượng ML w và β](#node-pbdo1sz)
+7. [Ước lượng ML, Phân phối tiên đoán](#node-iw7c6u7)
+8. [Phân phối Bayesian của w](#node-20mqbje)
+9. [Ước lượng Bayes và MAP](#node-8z48xwr)
+
+---
+
 <a id="node-gdpz55o"></a>
 
 <br>
