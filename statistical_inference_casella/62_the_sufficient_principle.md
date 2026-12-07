@@ -14,52 +14,79 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Nguyên lý đủ](#node-t9iuvx6) |
-| 2 | [Định nghĩa Thống kê đủ](#node-aog81op) |
-| 3 | [Định nghĩa Thống kê Đầy đủ](#node-1j0q4qh) |
-| 4 | [Thống kê đủ và thông tin θ](#node-umvmbmt) |
-| 5 | [Thống kê đủ và phân phối](#node-9z7xkqn) |
-| 6 | [Phân phối biên qua tính đủ](#node-imixp1w) |
-| 7 | [Định nghĩa thống kê đủ](#node-vw80nut) |
-| 8 | [Thống kê đủ nhị thức](#node-ubmvdfc) |
-| 9 | [Trung bình mẫu thống kê đủ cho μ](#node-nqvdq30) |
-| 10 | [Thống kê đủ: Giảm chiều dữ liệu](#node-n7hexnk) |
-| 11 | [Sử dụng định nghĩa thống kê đủ](#node-cadv7we) |
-| 12 | [Định lý Factorization](#node-dyi91g8) |
-| 13 | [Định lý Factorization: Điều kiện đủ](#node-4nmqg93) |
-| 14 | [Tìm Thống kê đủ Factorization](#node-b24e26s) |
-| 15 | [Phân phối đều rời rạc](#node-dasngh9) |
-| 16 | [Thống Kê Đủ Factorization](#node-xxwct63) |
-| 17 | [Thống kê đủ bằng hàm chỉ thị](#node-zgc9bub) |
-| 18 | [Thống kê đủ vector](#node-iti6fjz) |
-| 19 | [Thống kê đủ phân phối chuẩn](#node-hbgg43q) |
-| 20 | [Mean, Variance và Giả định Normal](#node-vofbsvc) |
-| 21 | [Thống kê đủ gia đình mũ](#node-yl0xsvo) |
-| 22 | [Thống kê đủ tối thiểu](#node-jul7u6g) |
-| 23 | [Thống kê đủ và hàm một-một](#node-9eienhx) |
-| 24 | [Thống kê đủ tối tiểu](#node-7cxqd8x) |
-| 25 | [Hai thống kê đủ chuẩn](#node-p1f0kzg) |
-| 26 | [Định lý Minimal Sufficient Statistic](#node-nbwuekj) |
-| 27 | [Chứng minh thống kê đủ](#node-m2iuwpb) |
-| 28 | [Thống kê đủ tối thiểu](#node-seo4hb5) |
-| 29 | [Thống kê đủ tối thiểu phân phối chuẩn](#node-j3awosq) |
-| 30 | [Thống kê đủ tối thiểu phân phối đều](#node-m5hnxtp) |
-| 31 | [Thống kê đủ tối thiểu](#node-zlo20p1) |
-| 32 | [Statistic phụ trợ](#node-wi56xcm) |
-| 33 | [Phân phối Range Ancillary](#node-abmssuo) |
-| 34 | [Thống kê khoảng biến thiên phụ](#node-mcs07q3) |
-| 35 | [Thống kê phụ trợ Range](#node-x76aniu) |
-| 36 | [Quan hệ thống kê đủ, phụ trợ](#node-e10it2g) |
-| 37 | [Đủ tối thiểu và phụ trợ](#node-7589927) |
-| 38 | [Suy luận tham số từ Ancillary](#node-o5sgryc) |
-| 39 | [Định nghĩa Tính đủ](#node-jcf9e90) |
-| 40 | [Thống kê đầy đủ nhị thức](#node-8w0tig6) |
-| 41 | [Thống kê đầy đủ đồng nhất](#node-3b33zu7) |
-| 42 | [Định lý Basu](#node-rrvib6m) |
-| 43 | [Thống kê đầy đủ họ hàm mũ](#node-d4sl8g4) |
-| 44 | [Kỳ vọng theo Định lý Basu](#node-pswxn93) |
-| 45 | [Thống kê đủ và hoàn chỉnh X̄](#node-st8akyc) |
-| 46 | [Thống kê đủ tối thiểu](#node-bbbhmwa) |
+| | **Section 6.2 — The sufficiency principle** · Mục 6.2 — Nguyên lý đủ |
+| 1 | [Sufficiency principle — definition and meaning](#node-t9iuvx6)<br><sub>Nguyên lý đủ — định nghĩa và ý nghĩa</sub> |
+| | **Definition 6.2.1 — Sufficient statistic** · Định nghĩa 6.2.1 — Thống kê đủ |
+| 2 | [Definition 6.2.1 — formal statement](#node-aog81op)<br><sub>Định nghĩa 6.2.1 — phát biểu định nghĩa</sub> |
+| 3 | [Definition 6.2.1 — parameter space and sampling distribution](#node-1j0q4qh)<br><sub>Định nghĩa 6.2.1 — không gian tham số và phân phối mẫu</sub> |
+| 4 | [Definition 6.2.1 — two experimenters interpretation](#node-umvmbmt)<br><sub>Định nghĩa 6.2.1 — trực giác hai nhà quan sát</sub> |
+| 5 | [Definition 6.2.1 — independence from parameter review](#node-9z7xkqn)<br><sub>Định nghĩa 6.2.1 — ôn lại tính không phụ thuộc tham số</sub> |
+| 6 | [Definition 6.2.1 — proof of identical marginal distribution](#node-imixp1w)<br><sub>Định nghĩa 6.2.1 — chứng minh phân phối biên đồng nhất</sub> |
+| | **Theorem 6.2.2 — Ratio criterion for sufficiency** · Định lý 6.2.2 — Tiêu chuẩn tỉ số của tính đủ |
+| 7 | [Theorem 6.2.2 — statement and ratio criterion](#node-vw80nut)<br><sub>Định lý 6.2.2 — phát biểu và tiêu chuẩn tỉ số</sub> |
+| | **Example 6.2.3 — Binomial sufficient statistic** · Ví dụ 6.2.3 — Thống kê đủ nhị thức |
+| 8 | [Example 6.2.3 — sufficiency of Bernoulli sample sum](#node-ubmvdfc)<br><sub>Ví dụ 6.2.3 — tính đủ của tổng mẫu Bernoulli</sub> |
+| | **Example 6.2.4 — Normal sample mean sufficiency** · Ví dụ 6.2.4 — Tính đủ của trung bình mẫu chuẩn |
+| 9 | [Example 6.2.4 — sufficiency of X̄ for μ](#node-nqvdq30)<br><sub>Ví dụ 6.2.4 — tính đủ của X̄ cho μ</sub> |
+| | **Example 6.2.5 — Order statistics sufficiency** · Ví dụ 6.2.5 — Tính đủ của thống kê thứ tự |
+| 10 | [Example 6.2.5 — order statistics and data reduction](#node-n7hexnk)<br><sub>Ví dụ 6.2.5 — thống kê thứ tự và thu gọn dữ liệu</sub> |
+| | **Theorem 6.2.6 — Factorization theorem** · Định lý 6.2.6 — Định lý nhân tử hóa |
+| 11 | [Theorem 6.2.6 — motivation: unwieldy definition](#node-cadv7we)<br><sub>Định lý 6.2.6 — động lực: định nghĩa cồng kềnh</sub> |
+| 12 | [Theorem 6.2.6 — statement and necessary condition proof](#node-dyi91g8)<br><sub>Định lý 6.2.6 — phát biểu và chứng minh điều kiện cần</sub> |
+| 13 | [Theorem 6.2.6 — proof of sufficient condition](#node-4nmqg93)<br><sub>Định lý 6.2.6 — chứng minh điều kiện đủ</sub> |
+| 14 | [Theorem 6.2.6 — application to normal sample mean](#node-b24e26s)<br><sub>Định lý 6.2.6 — áp dụng cho trung bình mẫu chuẩn</sub> |
+| | **Example 6.2.7 — Discrete uniform sufficient statistic** · Ví dụ 6.2.7 — Thống kê đủ phân phối đều rời rạc |
+| 15 | [Example 6.2.7 — joint pmf derivation](#node-dasngh9)<br><sub>Ví dụ 6.2.7 — xây dựng pmf đồng thời</sub> |
+| 16 | [Example 6.2.7 — factorization via maximum order statistic](#node-xxwct63)<br><sub>Ví dụ 6.2.7 — nhân tử hóa qua giá trị lớn nhất</sub> |
+| 17 | [Example 6.2.7 — factorization using indicator function](#node-zgc9bub)<br><sub>Ví dụ 6.2.7 — nhân tử hóa dùng hàm chỉ thị</sub> |
+| | **Example 6.2.9 — Normal sample with unknown mean and variance** · Ví dụ 6.2.9 — Mẫu chuẩn chưa biết kỳ vọng và phương sai |
+| 18 | [Example 6.2.9 — vector sufficient statistics motivation](#node-iti6fjz)<br><sub>Ví dụ 6.2.9 — động lực cho thống kê đủ dạng vector</sub> |
+| 19 | [Example 6.2.9 — factorization for (X̄, S²)](#node-hbgg43q)<br><sub>Ví dụ 6.2.9 — nhân tử hóa tìm (X̄, S²)</sub> |
+| 20 | [Example 6.2.9 — caution on normality assumption](#node-vofbsvc)<br><sub>Ví dụ 6.2.9 — cảnh báo về giả định phân phối chuẩn</sub> |
+| | **Theorem 6.2.10 — Exponential family sufficient statistics** · Định lý 6.2.10 — Thống kê đủ của họ hàm mũ |
+| 21 | [Theorem 6.2.10 — statement and derivation](#node-yl0xsvo)<br><sub>Định lý 6.2.10 — phát biểu và dẫn xuất</sub> |
+| | **Definition 6.2.11 — Minimal sufficient statistic** · Định nghĩa 6.2.11 — Thống kê đủ tối thiểu |
+| 22 | [Definition 6.2.11 — non-uniqueness and sample sufficiency](#node-jul7u6g)<br><sub>Định nghĩa 6.2.11 — tính không duy nhất và mẫu toàn phần</sub> |
+| 23 | [Definition 6.2.11 — invariance under one-to-one transformation](#node-9eienhx)<br><sub>Định nghĩa 6.2.11 — bất biến qua phép ánh xạ một-một</sub> |
+| 24 | [Definition 6.2.11 — formal definition of minimality](#node-7cxqd8x)<br><sub>Định nghĩa 6.2.11 — định nghĩa chính thức tính tối thiểu</sub> |
+| 25 | [Definition 6.2.11 — comparing X̄ and (X̄, S²)](#node-p1f0kzg)<br><sub>Định nghĩa 6.2.11 — so sánh giữa X̄ và (X̄, S²)</sub> |
+| | **Theorem 6.2.13 — Minimal sufficiency criterion** · Định lý 6.2.13 — Tiêu chuẩn thống kê đủ tối thiểu |
+| 26 | [Theorem 6.2.13 — statement of ratio condition](#node-nbwuekj)<br><sub>Định lý 6.2.13 — phát biểu điều kiện tỉ số</sub> |
+| 27 | [Theorem 6.2.13 — proof (1/2): sufficiency of T(X)](#node-m2iuwpb)<br><sub>Định lý 6.2.13 — chứng minh (1/2): tính đủ của T(X)</sub> |
+| 28 | [Theorem 6.2.13 — proof (2/2): minimality of T(X)](#node-seo4hb5)<br><sub>Định lý 6.2.13 — chứng minh (2/2): tính tối thiểu của T(X)</sub> |
+| | **Example 6.2.14 — Normal minimal sufficient statistic** · Ví dụ 6.2.14 — Thống kê đủ tối thiểu phân phối chuẩn |
+| 29 | [Example 6.2.14 — verification for (X̄, S²)](#node-j3awosq)<br><sub>Ví dụ 6.2.14 — kiểm chứng cho (X̄, S²)</sub> |
+| | **Example 6.2.15 — Uniform(θ, θ+1) minimal sufficiency** · Ví dụ 6.2.15 — Tính đủ tối thiểu của Uniform(θ, θ+1) |
+| 30 | [Example 6.2.15 — likelihood ratio for extreme order statistics](#node-m5hnxtp)<br><sub>Ví dụ 6.2.15 — tỉ số hàm hợp lý cho thống kê thứ tự biên</sub> |
+| 31 | [Example 6.2.15 — non-uniqueness via one-to-one transformations](#node-zlo20p1)<br><sub>Ví dụ 6.2.15 — tính không duy nhất qua phép biến đổi một-một</sub> |
+| | **Definition 6.2.16 — Ancillary statistic** · Định nghĩa 6.2.16 — Thống kê phụ trợ |
+| 32 | [Definition 6.2.16 — statement and role in inference](#node-wi56xcm)<br><sub>Định nghĩa 6.2.16 — phát biểu và vai trò trong suy luận</sub> |
+| | **Example 6.2.17 — Uniform range as ancillary** · Ví dụ 6.2.17 — Biến thiên của phân phối đều là phụ trợ |
+| 33 | [Example 6.2.17 — joint pdf and distribution of Range](#node-abmssuo)<br><sub>Ví dụ 6.2.17 — mật độ đồng thời và phân phối khoảng biến thiên</sub> |
+| 34 | [Example 6.2.17 — range ancillarity in location families](#node-mcs07q3)<br><sub>Ví dụ 6.2.17 — tính phụ trợ của Range trong họ vị trí</sub> |
+| | **Example 6.2.18 — Location and scale ancillary statistics** · Ví dụ 6.2.18 — Thống kê phụ trợ họ vị trí và tỉ lệ |
+| 35 | [Example 6.2.18 — cdf proof for location families](#node-x76aniu)<br><sub>Ví dụ 6.2.18 — chứng minh cdf cho họ vị trí</sub> |
+| | **Section 6.2.3 — Sufficiency and ancillarity relation** · Mục 6.2.3 — Mối quan hệ giữa tính đủ và tính phụ trợ |
+| 36 | [Section 6.2.3 — introduction to sufficient-ancillary link](#node-e10it2g)<br><sub>Mục 6.2.3 — mở đầu quan hệ thống kê đủ và phụ trợ</sub> |
+| 37 | [Section 6.2.3 — minimal sufficient and ancillary overlap](#node-7589927)<br><sub>Mục 6.2.3 — giao thoa giữa đủ tối thiểu và phụ trợ</sub> |
+| | **Example 6.2.20 — Ancillary statistics recover information** · Ví dụ 6.2.20 — Thống kê phụ trợ giúp khôi phục thông tin |
+| 38 | [Example 6.2.20 — parameter inference from ancillary statistic](#node-o5sgryc)<br><sub>Ví dụ 6.2.20 — suy luận tham số từ thống kê phụ trợ</sub> |
+| | **Definition 6.2.21 — Complete statistic** · Định nghĩa 6.2.21 — Thống kê đầy đủ |
+| 39 | [Definition 6.2.21 — formal definition of completeness](#node-jcf9e90)<br><sub>Định nghĩa 6.2.21 — định nghĩa chính thức tính đầy đủ</sub> |
+| | **Example 6.2.22 — Binomial complete statistic** · Ví dụ 6.2.22 — Thống kê đầy đủ phân phối nhị thức |
+| 40 | [Example 6.2.22 — proof of completeness via polynomials](#node-8w0tig6)<br><sub>Ví dụ 6.2.22 — chứng minh tính đầy đủ qua đa thức</sub> |
+| | **Example 6.2.23 — Uniform(0, θ) complete statistic** · Ví dụ 6.2.23 — Thống kê đầy đủ Uniform(0, θ) |
+| 41 | [Example 6.2.23 — completeness of sample maximum](#node-3b33zu7)<br><sub>Ví dụ 6.2.23 — tính đầy đủ của cực đại mẫu</sub> |
+| | **Theorem 6.2.24 — Basu's theorem** · Định lý 6.2.24 — Định lý Basu |
+| 42 | [Theorem 6.2.24 — statement and proof for discrete case](#node-rrvib6m)<br><sub>Định lý 6.2.24 — phát biểu và chứng minh trường hợp rời rạc</sub> |
+| | **Theorem 6.2.25 — Completeness of exponential families** · Định lý 6.2.25 — Tính đầy đủ của họ hàm mũ |
+| 43 | [Theorem 6.2.25 — statement and conditions](#node-d4sl8g4)<br><sub>Định lý 6.2.25 — phát biểu và các điều kiện</sub> |
+| | **Example 6.2.26 — Basu's theorem application** · Ví dụ 6.2.26 — Ứng dụng định lý Basu |
+| 44 | [Example 6.2.26 — calculating expectation in exponential sample](#node-pswxn93)<br><sub>Ví dụ 6.2.26 — tính kỳ vọng trong mẫu phân phối mũ</sub> |
+| | **Example 6.2.27 — Normal mean completeness** · Ví dụ 6.2.27 — Tính đầy đủ của trung bình mẫu chuẩn |
+| 45 | [Example 6.2.27 — completeness of X̄ via exponential family](#node-st8akyc)<br><sub>Ví dụ 6.2.27 — tính đầy đủ của X̄ qua họ hàm mũ</sub> |
+| | **Section 6.2 — Review of sufficiency concepts** · Mục 6.2 — Ôn tập các khái niệm tính đủ |
+| 46 | [Sufficiency review — summary of key properties](#node-bbbhmwa)<br><sub>Ôn tập tính đủ — tổng hợp các tính chất chính</sub> |
 
 </details>
 
@@ -71,7 +98,8 @@
 
 <a id="node-t9iuvx6"></a>
 
-## Nguyên lý đủ
+## Sufficiency principle — definition and meaning
+<sub>Nguyên lý đủ — định nghĩa và ý nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/vtwpw89ksm.png" width="80%"></kbd></p>
 
@@ -88,13 +116,14 @@
 > trị quan sát được cụ thể của X1,..Xn) thì **việc suy luận về θ sẽ giống nhau**,
 > dù cho ta dùng bộ giá trị nào. X1,..Xn = x1,..xn hay X1,...Xn = y1,...yn
 
-**🔗 See also:** [Nguyên lý thống kê đủ](./63_the_likelihood_principle.md#node-hr9vr6y)
+**🔗 See also:** [Sufficiency Principle — statement of Formal Sufficiency Principle](./63_the_likelihood_principle.md#node-hr9vr6y)
 
 <br>
 
 <a id="node-aog81op"></a>
 
-### Định nghĩa Thống kê đủ
+### Definition 6.2.1 — formal statement
+<sub>Định nghĩa 6.2.1 — phát biểu định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/wpnjcsz1fwr.png" width="80%"></kbd></p>
 
@@ -124,13 +153,14 @@
 > Do đó ở đây gs đề nghị ta **chỉ xét discrete** T(𝐗) và chỉ ra những điểm tương
 > đồng với continuous case
 
-**🔗 See also:** [Thống kê đủ loại bỏ θ](./73_methods_of_evaluating_estimators.md#node-ap81sh3) · [P-value qua thống kê đủ](./83_methods_of_evaluating_test.md#node-e7v2aj1)
+**🔗 See also:** [Example 7.3.24 — calculation: conditioning on complete sufficient statistic](./73_methods_of_evaluating_estimators.md#node-ap81sh3) · [Conditional p-values — constructing p-values given a sufficient statistic](./83_methods_of_evaluating_test.md#node-e7v2aj1)
 
 <br>
 
 <a id="node-1j0q4qh"></a>
 
-#### Định nghĩa Thống kê Đầy đủ
+#### Definition 6.2.1 — parameter space and sampling distribution
+<sub>Định nghĩa 6.2.1 — không gian tham số và phân phối mẫu</sub>
 
 <p align="center"><kbd><img src="assets/g575panygwf.png" width="80%"></kbd></p>
 
@@ -234,7 +264,8 @@
 
 <a id="node-umvmbmt"></a>
 
-##### Thống kê đủ và thông tin θ
+##### Definition 6.2.1 — two experimenters interpretation
+<sub>Định nghĩa 6.2.1 — trực giác hai nhà quan sát</sub>
 
 <p align="center"><kbd><img src="assets/6pszy50dsti.png" width="80%"></kbd></p>
 
@@ -323,7 +354,8 @@
 
 <a id="node-9z7xkqn"></a>
 
-###### Thống kê đủ và phân phối
+###### Definition 6.2.1 — independence from parameter review
+<sub>Định nghĩa 6.2.1 — ôn lại tính không phụ thuộc tham số</sub>
 
 <p align="center"><kbd><img src="assets/itolun8e7e.png" width="80%"></kbd></p>
 
@@ -700,7 +732,8 @@
 
 <a id="node-imixp1w"></a>
 
-###### Phân phối biên qua tính đủ
+###### Definition 6.2.1 — proof of identical marginal distribution
+<sub>Định nghĩa 6.2.1 — chứng minh phân phối biên đồng nhất</sub>
 
 <p align="center"><kbd><img src="assets/razqcsykbme.png" width="80%"></kbd></p>
 
@@ -781,7 +814,8 @@
 
 <a id="node-vw80nut"></a>
 
-###### Định nghĩa thống kê đủ
+###### Theorem 6.2.2 — statement and ratio criterion
+<sub>Định lý 6.2.2 — phát biểu và tiêu chuẩn tỉ số</sub>
 
 <p align="center"><kbd><img src="assets/nuyij2dfnnk.png" width="80%"></kbd></p>
 
@@ -844,7 +878,8 @@
 
 <a id="node-ubmvdfc"></a>
 
-###### Thống kê đủ nhị thức
+###### Example 6.2.3 — sufficiency of Bernoulli sample sum
+<sub>Ví dụ 6.2.3 — tính đủ của tổng mẫu Bernoulli</sub>
 
 <p align="center"><kbd><img src="assets/z1hgeb1v25a.png" width="80%"></kbd></p>
 
@@ -913,13 +948,14 @@
 > kết quả này rõ ràng hoàn toàn không phụ thuộc θ nữa.** Do đó T(𝐗) = X1 + ..
 > .+Xn là sufficient statistic của θ
 
-**🔗 See also:** [Ước lượng không chệch tốt nhất Binomial](./73_methods_of_evaluating_estimators.md#node-brmf2r9)
+**🔗 See also:** [Example 7.3.24 — setup: estimating probability of exactly one success](./73_methods_of_evaluating_estimators.md#node-brmf2r9)
 
 <br>
 
 <a id="node-nqvdq30"></a>
 
-###### Trung bình mẫu thống kê đủ cho μ
+###### Example 6.2.4 — sufficiency of X̄ for μ
+<sub>Ví dụ 6.2.4 — tính đủ của X̄ cho μ</sub>
 
 <p align="center"><kbd><img src="assets/8a6oshein6c.png" width="80%"></kbd></p>
 
@@ -1105,13 +1141,14 @@
 > **💡 Deeper notes**
 > - Định lý 6.2.2 (tiêu chuẩn tỉ số p/q) yêu cầu tập giá trị mà q(T(x)|θ) > 0 phải bao hàm các điểm x mà f(x|θ) > 0; với phân phối chuẩn trên toàn trục số thực thì điều kiện này hiển nhiên thỏa mãn.
 
-**🔗 See also:** [Thống kê đủ và hoàn chỉnh X̄](#node-st8akyc)
+**🔗 See also:** [Example 6.2.27 — completeness of X̄ via exponential family](#node-st8akyc)
 
 <br>
 
 <a id="node-n7hexnk"></a>
 
-###### Thống kê đủ: Giảm chiều dữ liệu
+###### Example 6.2.5 — order statistics and data reduction
+<sub>Ví dụ 6.2.5 — thống kê thứ tự và thu gọn dữ liệu</sub>
 
 <p align="center"><kbd><img src="assets/2mh4mwn5ips.png" width="80%"></kbd></p>
 
@@ -1169,13 +1206,14 @@
 > Còn **với các family khác** (như Cauchy, Logistic) thì **ORDER STATISTIC LÀ
 > CÁI TỐT NHẤT RỒI.**
 
-**🔗 See also:** [Miền bác bỏ kiểm định tỉ số khả dĩ](./82_method_of_finding_tests.md#node-efq5sem)
+**🔗 See also:** [Example 8.2.3 — rejection region](./82_method_of_finding_tests.md#node-efq5sem)
 
 <br>
 
 <a id="node-cadv7we"></a>
 
-###### Sử dụng định nghĩa thống kê đủ
+###### Theorem 6.2.6 — motivation: unwieldy definition
+<sub>Định lý 6.2.6 — động lực: định nghĩa cồng kềnh</sub>
 
 <p align="center"><kbd><img src="assets/ptcxbw00xh.png" width="80%"></kbd></p>
 
@@ -1208,7 +1246,8 @@
 
 <a id="node-dyi91g8"></a>
 
-###### Định lý Factorization
+###### Theorem 6.2.6 — statement and necessary condition proof
+<sub>Định lý 6.2.6 — phát biểu và chứng minh điều kiện cần</sub>
 
 <p align="center"><kbd><img src="assets/olyc9ad4u1f.png" width="80%"></kbd></p>
 
@@ -1263,13 +1302,14 @@
 > Vậy là đã chứng minh xong chiều đi: nếu T(𝐗) là sufficient static, thì 
 > f(𝐱|θ) = g(T(𝐱)|θ)h(𝐱)
 
-**🔗 See also:** [Chứng minh Định lý Birnbaum](./63_the_likelihood_principle.md#node-vayutvo) · [Định lý LRT Thống kê đủ](./82_method_of_finding_tests.md#node-gfm4olm) · [Kiểm định chính xác Fisher](./83_methods_of_evaluating_test.md#node-29b2q27)
+**🔗 See also:** [Theorem 6.3.5 — proof: sufficiency and conditionality imply likelihood](./63_the_likelihood_principle.md#node-vayutvo) · [Theorem 8.2.4 — statement](./82_method_of_finding_tests.md#node-gfm4olm) · [Example 8.3.31 — formulating Fisher's exact test via conditioning](./83_methods_of_evaluating_test.md#node-29b2q27)
 
 <br>
 
 <a id="node-4nmqg93"></a>
 
-###### Định lý Factorization: Điều kiện đủ
+###### Theorem 6.2.6 — proof of sufficient condition
+<sub>Định lý 6.2.6 — chứng minh điều kiện đủ</sub>
 
 <p align="center"><kbd><img src="assets/1rjs107l2yt.png" width="80%"></kbd></p>
 
@@ -1419,7 +1459,8 @@
 
 <a id="node-b24e26s"></a>
 
-###### Tìm Thống kê đủ Factorization
+###### Theorem 6.2.6 — application to normal sample mean
+<sub>Định lý 6.2.6 — áp dụng cho trung bình mẫu chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/hfq9z05bl9r.png" width="80%"></kbd></p>
 
@@ -1476,7 +1517,8 @@
 
 <a id="node-dasngh9"></a>
 
-###### Phân phối đều rời rạc
+###### Example 6.2.7 — joint pmf derivation
+<sub>Ví dụ 6.2.7 — xây dựng pmf đồng thời</sub>
 
 <p align="center"><kbd><img src="assets/fb1oq5dm9vb.png" width="80%"></kbd></p>
 
@@ -1532,7 +1574,8 @@
 
 <a id="node-xxwct63"></a>
 
-###### Thống Kê Đủ Factorization
+###### Example 6.2.7 — factorization via maximum order statistic
+<sub>Ví dụ 6.2.7 — nhân tử hóa qua giá trị lớn nhất</sub>
 
 <p align="center"><kbd><img src="assets/69l1arl8y1p.png" width="80%"></kbd></p>
 
@@ -1619,13 +1662,14 @@
 >
 > Như vậy T(𝐗) = maxi Xi chính là sufficient statistic của θ
 
-**🔗 See also:** [Thống kê đầy đủ đồng nhất](#node-3b33zu7)
+**🔗 See also:** [Example 6.2.23 — completeness of sample maximum](#node-3b33zu7)
 
 <br>
 
 <a id="node-zgc9bub"></a>
 
-###### Thống kê đủ bằng hàm chỉ thị
+###### Example 6.2.7 — factorization using indicator function
+<sub>Ví dụ 6.2.7 — nhân tử hóa dùng hàm chỉ thị</sub>
 
 <p align="center"><kbd><img src="assets/06ptt0uy9r0v.png" width="80%"></kbd></p>
 
@@ -1696,7 +1740,8 @@
 
 <a id="node-iti6fjz"></a>
 
-###### Thống kê đủ vector
+###### Example 6.2.9 — vector sufficient statistics motivation
+<sub>Ví dụ 6.2.9 — động lực cho thống kê đủ dạng vector</sub>
 
 <p align="center"><kbd><img src="assets/dtv5qxfsitt.png" width="80%"></kbd></p>
 
@@ -1728,7 +1773,8 @@
 
 <a id="node-hbgg43q"></a>
 
-###### Thống kê đủ phân phối chuẩn
+###### Example 6.2.9 — factorization for (X̄, S²)
+<sub>Ví dụ 6.2.9 — nhân tử hóa tìm (X̄, S²)</sub>
 
 <p align="center"><kbd><img src="assets/0jx0n8dlwgj6.png" width="80%"></kbd></p>
 
@@ -1823,7 +1869,8 @@
 
 <a id="node-vofbsvc"></a>
 
-###### Mean, Variance và Giả định Normal
+###### Example 6.2.9 — caution on normality assumption
+<sub>Ví dụ 6.2.9 — cảnh báo về giả định phân phối chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/nzqkkiueqfm.png" width="80%"></kbd></p>
 
@@ -1846,13 +1893,14 @@
 > sample variance** thì TA CŨNG **ĐÃ QUÁ DỰA DẪM VÀO GIẢ ĐỊNH RẰNG
 > POPULATION LÀ NORMAL**
 
-**🔗 See also:** [Hạn chế Nguyên lý Thống kê Đủ](./63_the_likelihood_principle.md#node-3fske3j)
+**🔗 See also:** [Criticisms of LP — violations of Formal Sufficiency Principle in practice](./63_the_likelihood_principle.md#node-3fske3j)
 
 <br>
 
 <a id="node-yl0xsvo"></a>
 
-###### Thống kê đủ gia đình mũ
+###### Theorem 6.2.10 — statement and derivation
+<sub>Định lý 6.2.10 — phát biểu và dẫn xuất</sub>
 
 <p align="center"><kbd><img src="assets/r9be8t3jpor.png" width="80%"></kbd></p>
 
@@ -1924,7 +1972,8 @@
 
 <a id="node-jul7u6g"></a>
 
-###### Thống kê đủ tối thiểu
+###### Definition 6.2.11 — non-uniqueness and sample sufficiency
+<sub>Định nghĩa 6.2.11 — tính không duy nhất và mẫu toàn phần</sub>
 
 <p align="center"><kbd><img src="assets/axukp52nh4j.png" width="80%"></kbd></p>
 
@@ -1955,7 +2004,8 @@
 
 <a id="node-9eienhx"></a>
 
-###### Thống kê đủ và hàm một-một
+###### Definition 6.2.11 — invariance under one-to-one transformation
+<sub>Định nghĩa 6.2.11 — bất biến qua phép ánh xạ một-một</sub>
 
 <p align="center"><kbd><img src="assets/c4pikgfp8pu.png" width="80%"></kbd></p>
 
@@ -2000,7 +2050,8 @@
 
 <a id="node-7cxqd8x"></a>
 
-###### Thống kê đủ tối tiểu
+###### Definition 6.2.11 — formal definition of minimality
+<sub>Định nghĩa 6.2.11 — định nghĩa chính thức tính tối thiểu</sub>
 
 <p align="center"><kbd><img src="assets/j9fa1dvf3ei.png" width="80%"></kbd></p>
 
@@ -2055,7 +2106,8 @@
 
 <a id="node-p1f0kzg"></a>
 
-###### Hai thống kê đủ chuẩn
+###### Definition 6.2.11 — comparing X̄ and (X̄, S²)
+<sub>Định nghĩa 6.2.11 — so sánh giữa X̄ và (X̄, S²)</sub>
 
 <p align="center"><kbd><img src="assets/ejzic1bp29u.png" width="80%"></kbd></p>
 
@@ -2113,7 +2165,8 @@
 
 <a id="node-nbwuekj"></a>
 
-###### Định lý Minimal Sufficient Statistic
+###### Theorem 6.2.13 — statement of ratio condition
+<sub>Định lý 6.2.13 — phát biểu điều kiện tỉ số</sub>
 
 <p align="center"><kbd><img src="assets/hj5556bq9j6.png" width="80%"></kbd></p>
 
@@ -2149,7 +2202,8 @@
 
 <a id="node-m2iuwpb"></a>
 
-###### Chứng minh thống kê đủ
+###### Theorem 6.2.13 — proof (1/2): sufficiency of T(X)
+<sub>Định lý 6.2.13 — chứng minh (1/2): tính đủ của T(X)</sub>
 
 <p align="center"><kbd><img src="assets/mtrkzo0c4ph.png" width="80%"></kbd></p>
 
@@ -2255,7 +2309,8 @@
 
 <a id="node-seo4hb5"></a>
 
-###### Thống kê đủ tối thiểu
+###### Theorem 6.2.13 — proof (2/2): minimality of T(X)
+<sub>Định lý 6.2.13 — chứng minh (2/2): tính tối thiểu của T(X)</sub>
 
 <p align="center"><kbd><img src="assets/sz1y0xiem3h.png" width="80%"></kbd></p>
 
@@ -2332,7 +2387,8 @@
 
 <a id="node-j3awosq"></a>
 
-###### Thống kê đủ tối thiểu phân phối chuẩn
+###### Example 6.2.14 — verification for (X̄, S²)
+<sub>Ví dụ 6.2.14 — kiểm chứng cho (X̄, S²)</sub>
 
 <p align="center"><kbd><img src="assets/apzni7lo44d.png" width="80%"></kbd></p>
 
@@ -2401,7 +2457,8 @@
 
 <a id="node-m5hnxtp"></a>
 
-###### Thống kê đủ tối thiểu phân phối đều
+###### Example 6.2.15 — likelihood ratio for extreme order statistics
+<sub>Ví dụ 6.2.15 — tỉ số hàm hợp lý cho thống kê thứ tự biên</sub>
 
 <p align="center"><kbd><img src="assets/r4bno71jesm.png" width="80%"></kbd></p>
 
@@ -2523,7 +2580,8 @@
 
 <a id="node-zlo20p1"></a>
 
-###### Thống kê đủ tối thiểu
+###### Example 6.2.15 — non-uniqueness via one-to-one transformations
+<sub>Ví dụ 6.2.15 — tính không duy nhất qua phép biến đổi một-một</sub>
 
 <p align="center"><kbd><img src="assets/2kjyk7tap5d.png" width="80%"></kbd></p>
 
@@ -2536,7 +2594,8 @@
 
 <a id="node-wi56xcm"></a>
 
-###### Statistic phụ trợ
+###### Definition 6.2.16 — statement and role in inference
+<sub>Định nghĩa 6.2.16 — phát biểu và vai trò trong suy luận</sub>
 
 <p align="center"><kbd><img src="assets/97jhlnpdsc9.png" width="80%"></kbd></p>
 
@@ -2557,7 +2616,8 @@
 
 <a id="node-abmssuo"></a>
 
-###### Phân phối Range Ancillary
+###### Example 6.2.17 — joint pdf and distribution of Range
+<sub>Ví dụ 6.2.17 — mật độ đồng thời và phân phối khoảng biến thiên</sub>
 
 <p align="center"><kbd><img src="assets/420uld9zdtf.png" width="80%"></kbd></p>
 
@@ -2722,13 +2782,14 @@
 >
 > Và quan trọng là pdf này không phụ thuộc θ. DO ĐÓ R LÀ MỘT ANCILLARY
 
-**🔗 See also:** [PDF đồng thời thống kê thứ tự](./54_order_statistic.md#node-xnvn76c)
+**🔗 See also:** [Theorem 5.4.6 — statement](./54_order_statistic.md#node-xnvn76c)
 
 <br>
 
 <a id="node-mcs07q3"></a>
 
-###### Thống kê khoảng biến thiên phụ
+###### Example 6.2.17 — range ancillarity in location families
+<sub>Ví dụ 6.2.17 — tính phụ trợ của Range trong họ vị trí</sub>
 
 <p align="center"><kbd><img src="assets/nnqtya4giv.png" width="80%"></kbd></p>
 
@@ -2801,7 +2862,8 @@
 
 <a id="node-x76aniu"></a>
 
-###### Thống kê phụ trợ Range
+###### Example 6.2.18 — cdf proof for location families
+<sub>Ví dụ 6.2.18 — chứng minh cdf cho họ vị trí</sub>
 
 <p align="center"><kbd><img src="assets/fcb2m285xwi.png" width="80%"></kbd></p>
 
@@ -2898,13 +2960,14 @@
 > và kết quả này ko phụ thuộc θ nữa vì Zi có distribution với location 0, ko phụ
 > thuộc θ nữa
 
-**🔗 See also:** [Biến đổi PDF Location-Scale](./35_location_and_scale_families.md#node-cs2rm3i)
+**🔗 See also:** [Theorem 3.5.6 — statement and proof via variable transformation](./35_location_and_scale_families.md#node-cs2rm3i)
 
 <br>
 
 <a id="node-e10it2g"></a>
 
-###### Quan hệ thống kê đủ, phụ trợ
+###### Section 6.2.3 — introduction to sufficient-ancillary link
+<sub>Mục 6.2.3 — mở đầu quan hệ thống kê đủ và phụ trợ</sub>
 
 <p align="center"><kbd><img src="assets/i64j0fral.png" width="80%"></kbd></p>
 
@@ -2914,13 +2977,14 @@
 > PHẦN SAU SẼ NÓI VỀ QUAN HỆ GIỮA SUFFICIENT  STATISTIC VÀ
 > ANCILLARY STATISTIC
 
-**🔗 See also:** [Kỳ vọng theo Định lý Basu](#node-pswxn93)
+**🔗 See also:** [Example 6.2.26 — calculating expectation in exponential sample](#node-pswxn93)
 
 <br>
 
 <a id="node-7589927"></a>
 
-###### Đủ tối thiểu và phụ trợ
+###### Section 6.2.3 — minimal sufficient and ancillary overlap
+<sub>Mục 6.2.3 — giao thoa giữa đủ tối thiểu và phụ trợ</sub>
 
 <p align="center"><kbd><img src="assets/u7ntaih9tsb.png" width="80%"></kbd></p>
 
@@ -2956,7 +3020,8 @@
 
 <a id="node-o5sgryc"></a>
 
-###### Suy luận tham số từ Ancillary
+###### Example 6.2.20 — parameter inference from ancillary statistic
+<sub>Ví dụ 6.2.20 — suy luận tham số từ thống kê phụ trợ</sub>
 
 <p align="center"><kbd><img src="assets/se724hfmkld.png" width="80%"></kbd></p>
 
@@ -3080,7 +3145,8 @@
 
 <a id="node-jcf9e90"></a>
 
-###### Định nghĩa Tính đủ
+###### Definition 6.2.21 — formal definition of completeness
+<sub>Định nghĩa 6.2.21 — định nghĩa chính thức tính đầy đủ</sub>
 
 <p align="center"><kbd><img src="assets/0xj82ysns3nm.png" width="80%"></kbd></p>
 
@@ -3159,13 +3225,14 @@
 > ~ n(θ,1) thì không có hàm của X nào, TRỪ KHI NÓ LÀ ZERO FUNCTION, thỏa
 > E_θ(g(X)) = 0 với mọi θ. Nên n(θ,1) là họ complete
 
-**🔗 See also:** [Tính đầy đủ và ước lượng](./73_methods_of_evaluating_estimators.md#node-8bbly0i)
+**🔗 See also:** [Theorem 7.3.23 — motivation: complete statistics eliminate non-zero estimators of 0](./73_methods_of_evaluating_estimators.md#node-8bbly0i)
 
 <br>
 
 <a id="node-8w0tig6"></a>
 
-###### Thống kê đầy đủ nhị thức
+###### Example 6.2.22 — proof of completeness via polynomials
+<sub>Ví dụ 6.2.22 — chứng minh tính đầy đủ qua đa thức</sub>
 
 <p align="center"><kbd><img src="assets/w22tc6nuz9t.png" width="80%"></kbd></p>
 
@@ -3335,13 +3402,14 @@
 >
 > Kết luận P_p(g(T) = 0) = 1 với mọi p. nên T là complete statistic
 
-**🔗 See also:** [Chứng minh PDF thống kê thứ tự](./54_order_statistic.md#node-1zc19ro)
+**🔗 See also:** [Theorem 5.4.4 — statement and proof via CDF](./54_order_statistic.md#node-1zc19ro)
 
 <br>
 
 <a id="node-3b33zu7"></a>
 
-###### Thống kê đầy đủ đồng nhất
+###### Example 6.2.23 — completeness of sample maximum
+<sub>Ví dụ 6.2.23 — tính đầy đủ của cực đại mẫu</sub>
 
 <p align="center"><kbd><img src="assets/bjzdk32oiv7.png" width="80%"></kbd></p>
 
@@ -3518,13 +3586,14 @@
 > có thể chấp nhận vì đại ý là hầu như mọi function có thể nghĩ ra đều là
 > Reiman-integrable
 
-**🔗 See also:** [Thống Kê Đủ Factorization](#node-xxwct63)
+**🔗 See also:** [Example 6.2.7 — factorization via maximum order statistic](#node-xxwct63)
 
 <br>
 
 <a id="node-rrvib6m"></a>
 
-###### Định lý Basu
+###### Theorem 6.2.24 — statement and proof for discrete case
+<sub>Định lý 6.2.24 — phát biểu và chứng minh trường hợp rời rạc</sub>
 
 <p align="center"><kbd><img src="assets/yeicwa5lyi.png" width="80%"></kbd></p>
 
@@ -3762,7 +3831,8 @@
 
 <a id="node-d4sl8g4"></a>
 
-###### Thống kê đầy đủ họ hàm mũ
+###### Theorem 6.2.25 — statement and conditions
+<sub>Định lý 6.2.25 — phát biểu và các điều kiện</sub>
 
 <p align="center"><kbd><img src="assets/orbz3t1be.png" width="80%"></kbd></p>
 
@@ -3804,7 +3874,8 @@
 
 <a id="node-pswxn93"></a>
 
-###### Kỳ vọng theo Định lý Basu
+###### Example 6.2.26 — calculating expectation in exponential sample
+<sub>Ví dụ 6.2.26 — tính kỳ vọng trong mẫu phân phối mũ</sub>
 
 <p align="center"><kbd><img src="assets/h0kri149moo.png" width="80%"></kbd></p>
 
@@ -4007,13 +4078,14 @@
 >
 > = 1/n
 
-**🔗 See also:** [Quan hệ thống kê đủ, phụ trợ](#node-e10it2g)
+**🔗 See also:** [Section 6.2.3 — introduction to sufficient-ancillary link](#node-e10it2g)
 
 <br>
 
 <a id="node-st8akyc"></a>
 
-###### Thống kê đủ và hoàn chỉnh X̄
+###### Example 6.2.27 — completeness of X̄ via exponential family
+<sub>Ví dụ 6.2.27 — tính đầy đủ của X̄ qua họ hàm mũ</sub>
 
 <p align="center"><kbd><img src="assets/3bi4ml45de5.png" width="80%"></kbd></p>
 
@@ -4332,13 +4404,14 @@
 > statistic. Nên theo Basu Theorem, X̄ (complete statistic) và S² (ancillary)
 > độc lập
 
-**🔗 See also:** [Trung bình mẫu thống kê đủ cho μ](#node-nqvdq30)
+**🔗 See also:** [Example 6.2.4 — sufficiency of X̄ for μ](#node-nqvdq30)
 
 <br>
 
 <a id="node-bbbhmwa"></a>
 
-###### Thống kê đủ tối thiểu
+###### Sufficiency review — summary of key properties
+<sub>Ôn tập tính đủ — tổng hợp các tính chất chính</sub>
 
 <p align="center"><kbd><img src="assets/3h268ahyag.png" width="80%"></kbd></p>
 
