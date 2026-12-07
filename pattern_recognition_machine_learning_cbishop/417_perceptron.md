@@ -12,12 +12,17 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Thuật toán Perceptron](#node-i051b0o) |  |
-| 2 | [The Perceptron Criterion](#node-s2dmh5w) | [▶ Video 1](https://www.youtube.com/watch?v=PEL_sI4YGSg) |
-| 3 | [Perceptron Weight Update Rule](#node-p0lwb30) |  |
-| 4 | [Perceptron Learning Algorithm](#node-m8ujr8i) |  |
-| 5 | [Perceptron Convergence Theorem](#node-xc10i4q) |  |
-| 6 | [Limitations of the Perceptron](#node-se43rik) |  |
+| | **Perceptron model** · Mô hình perceptron | |
+| 1 | [Perceptron model — definition](#node-i051b0o)<br><sub>Mô hình perceptron — định nghĩa</sub> |  |
+| | **Perceptron criterion** · Tiêu chuẩn perceptron | |
+| 2 | [Perceptron criterion — motivation](#node-s2dmh5w)<br><sub>Tiêu chuẩn perceptron — động lực</sub> | [▶ Video 1](https://www.youtube.com/watch?v=PEL_sI4YGSg)<br><sub>The Perceptron Criterion — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Perceptron learning algorithm** · Thuật toán học perceptron | |
+| 3 | [Learning algorithm — update rule derivation](#node-p0lwb30)<br><sub>Thuật toán học — suy dẫn quy tắc cập nhật</sub> |  |
+| 4 | [Learning algorithm — stochastic gradient descent](#node-m8ujr8i)<br><sub>Thuật toán học — hạ gradient ngẫu nhiên</sub> |  |
+| | **Perceptron convergence theorem** · Định lý hội tụ perceptron | |
+| 5 | [Convergence theorem — statement and behavior](#node-xc10i4q)<br><sub>Định lý hội tụ — phát biểu và đặc điểm</sub> |  |
+| | **Limitations of the perceptron** · Hạn chế của perceptron | |
+| 6 | [Limitations — drawbacks and comparisons](#node-se43rik)<br><sub>Hạn chế — nhược điểm và so sánh</sub> |  |
 
 ---
 
@@ -27,7 +32,8 @@
 
 <a id="node-i051b0o"></a>
 
-## Thuật toán Perceptron
+## Perceptron model — definition
+<sub>Mô hình perceptron — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/ewf7jj26z6.png" width="80%"></kbd></p>
 
@@ -84,13 +90,14 @@
 > - Trong sách, Bishop nhấn mạnh phép biến đổi phi(x) là 'fixed nonlinear transformation' (phép biến đổi phi tuyến cố định, không học tham số của phi như mạng nơ-ron sâu sau này), đây là điểm phân biệt quan trọng giữa Perceptron cổ điển và các mạng nơ-ron hiện đại.
 > - Thành phần bias w0 thường được tích hợp ngầm vào vector w bằng cách đặt đặc trưng bias phi_0(x) = 1, giúp biểu thức gọn thành w^T phi(x).
 
-**🔗 See also:** [Generalized Linear Models](./40_linear_model_for_classification.md#node-mefj30s)
+**🔗 See also:** [Generalized linear models — basis functions and linear formulation](./40_linear_model_for_classification.md#node-mefj30s)
 
 <br>
 
 <a id="node-s2dmh5w"></a>
 
-### The Perceptron Criterion
+### Perceptron criterion — motivation
+<sub>Tiêu chuẩn perceptron — động lực</sub>
 
 > ▶ **Video 1/1** bắt đầu ở note này (note 2/6) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -193,7 +200,8 @@
 
 <a id="node-p0lwb30"></a>
 
-#### Perceptron Weight Update Rule
+#### Learning algorithm — update rule derivation
+<sub>Thuật toán học — suy dẫn quy tắc cập nhật</sub>
 
 <p align="center"><kbd><img src="assets/sot7jwzaef.png" width="80%"></kbd></p>
 
@@ -401,7 +409,8 @@
 
 <a id="node-m8ujr8i"></a>
 
-##### Perceptron Learning Algorithm
+##### Learning algorithm — stochastic gradient descent
+<sub>Thuật toán học — hạ gradient ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/i9ez9g2ff7.png" width="80%"></kbd></p>
 
@@ -547,7 +556,8 @@
 
 <a id="node-xc10i4q"></a>
 
-###### Perceptron Convergence Theorem
+###### Convergence theorem — statement and behavior
+<sub>Định lý hội tụ — phát biểu và đặc điểm</sub>
 
 <p align="center"><kbd><img src="assets/fr1b5d91dip.png" width="80%"></kbd></p>
 
@@ -585,7 +595,8 @@
 
 <a id="node-se43rik"></a>
 
-###### Limitations of the Perceptron
+###### Limitations — drawbacks and comparisons
+<sub>Hạn chế — nhược điểm và so sánh</sub>
 
 <p align="center"><kbd><img src="assets/ylpvo5lb11.png" width="80%"></kbd></p>
 
