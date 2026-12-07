@@ -8,11 +8,13 @@
 
 ### 🗺️ Bản đồ mục này
 
-**3 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**3 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Section 4.2.1 Continuous Inputs](#node-gsbsdud)
-2. [Generalized Linear Model for K Classes](#node-q8w0jnb)
-3. [Quadratic Discriminant Functions](#node-dbjj9g6)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Section 4.2.1 Continuous Inputs](#node-gsbsdud) |
+| 2 | [Generalized Linear Model for K Classes](#node-q8w0jnb) |
+| 3 | [Quadratic Discriminant Functions](#node-dbjj9g6) |
 
 ---
 
