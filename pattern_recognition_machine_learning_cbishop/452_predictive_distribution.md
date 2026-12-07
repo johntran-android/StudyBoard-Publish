@@ -3,6 +3,21 @@
 📊 **Progress:** `5` Notes | `8` Screenshots | `5` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**5 note · 8 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Section 4.5.2 Predictive Distribution](#node-qcs0gvs) · ▶ [Video 1: Section 4.5.2 Predictive Distribution](https://www.youtube.com/watch?v=pYfey6Xqi14) · ▶ [Video 2: Làm sao rút tích phân M chiều σ(wᵀΦ) về một biến a?](https://www.youtube.com/watch?v=Zo8OaL3lIDI)
+2. [Chứng minh khi linear transform một normal thì cũng được normal](#node-7if4x5p) · ▶ [Video 3: Untitled — Pattern Recognition Machine Learning_C.Bishop](https://www.youtube.com/watch?v=8da1j43ayzk) · ▶ [Video 4: Vì sao X là normal thì Y = AX cũng vậy?](https://www.youtube.com/watch?v=8K6GOCshz9Q)
+3. [Probit Approximation to Logistic Sigmoid](#node-t0795j6) · ▶ [Video 5: Probit Approximation to Logistic Sigmoid](https://www.youtube.com/watch?v=pqzGU1xMTGo)
+4. [Convolution of Probit and Gaussian](#node-dtpl38s) · ▶ [Video 6: Convolution of Probit and Gaussian](https://www.youtube.com/watch?v=uX4Oofuqo1Y) · ▶ [Video 7: Làm sao tính tích chập hàm Probit Φ(λa) và Gaussian bằng P(Z ≤ λA)?](https://www.youtube.com/watch?v=qOrOKM71YhI)
+5. [Approximate Predictive Distribution](#node-ucwxk6n) · ▶ [Video 8: Approximate Predictive Distribution](https://www.youtube.com/watch?v=E2W9KwyCmy8)
+
+---
+
 <a id="node-o3n19bt"></a>
 
 <br>
@@ -10,6 +25,8 @@
 <a id="node-qcs0gvs"></a>
 
 ## Section 4.5.2 Predictive Distribution
+
+> ▶ **Video 1–2/8** bắt đầu ở note này (note 1/5) · [Video 3 ↓](#node-7if4x5p) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/ef24pbhjydu.png" width="80%"></kbd></p>
 
@@ -354,6 +371,8 @@
 
 ### Chứng minh khi linear transform một normal thì cũng được normal
 
+> ▶ **Video 3–4/8** bắt đầu ở note này (note 2/5) · [↑ Video 1](#node-qcs0gvs) · [Video 5 ↓](#node-t0795j6) · [🗺️ Bản đồ](#ban-do)
+
 > [!NOTE]
 > Chứng minh nếu 𝐗 \~ 𝒩(𝛍,𝚺) thì 𝐘 = 𝐀𝐗 cũng \~ 𝒩(𝛕, 𝚲)
 >
@@ -656,6 +675,8 @@
 
 #### Probit Approximation to Logistic Sigmoid
 
+> ▶ **Video 5/8** bắt đầu ở note này (note 3/5) · [↑ Video 3](#node-7if4x5p) · [Video 6 ↓](#node-dtpl38s) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/fv4a0v3ubte.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/rnc2a4zrlns.png" width="80%"></kbd></p>
@@ -811,6 +832,8 @@
 <a id="node-dtpl38s"></a>
 
 ##### Convolution of Probit and Gaussian
+
+> ▶ **Video 6–7/8** bắt đầu ở note này (note 4/5) · [↑ Video 5](#node-t0795j6) · [Video 8 ↓](#node-ucwxk6n) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/63b25z1t1kd.png" width="80%"></kbd></p>
 
@@ -1025,6 +1048,8 @@
 <a id="node-ucwxk6n"></a>
 
 ###### Approximate Predictive Distribution
+
+> ▶ **Video 8/8** bắt đầu ở note này (note 5/5) · [↑ Video 6](#node-dtpl38s) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/r90a5icaqos.png" width="80%"></kbd></p>
 
