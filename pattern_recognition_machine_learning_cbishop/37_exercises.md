@@ -3,6 +3,22 @@
 📊 **Progress:** `6` Notes | `7` Screenshots | `6` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**6 note · 1 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Ex 3.2 Orthogonal Projection and Least Squares](#node-2dv7p1f)
+2. [Ex 3.5 Lagrange Multipliers in Regularization](#node-tu3cct2)
+3. [Ex 3.4 Regularization via Input Noise](#node-y5iamw4)
+4. [Ex 3.6 MLE Hồi quy Đa biến](#node-cq8t94f)
+5. [Ex 3.7 Posterior Distribution in Linear Basis Models](#node-97teyoh) · ▶ [Video 1: Ex 3.7 Posterior Distribution in Linear Basis Models](https://www.youtube.com/watch?v=1oPb9ILEL3I)
+6. [Ex 3.21 Log Determinant Derivative Identity](#node-3ldsqi5)
+
+---
+
 <a id="node-rasw876"></a>
 
 <br>
@@ -1420,6 +1436,8 @@
 <a id="node-97teyoh"></a>
 
 ###### Ex 3.7 Posterior Distribution in Linear Basis Models
+
+> ▶ **Video 1/1** bắt đầu ở note này (note 5/6) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/4a3ntypxntu.png" width="80%"></kbd></p>
 
