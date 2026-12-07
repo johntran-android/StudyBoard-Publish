@@ -12,30 +12,37 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Lý thuyết thông tin](#node-v5xo1lp) |
-| 2 | [Định nghĩa lượng thông tin](#node-x3trgeb) |
-| 3 | [Định nghĩa Entropy](#node-4sycxea) |
-| 4 | [Entropy và độ dài mã](#node-q281q0o) |
-| 5 | [Entropy: Bits và Nats](#node-elslwki) |
-| 6 | [Entropy: Thước đo sự hỗn loạn](#node-kxh9r4e) |
-| 7 | [Xấp xỉ Stirling và Entropy](#node-ezq1odt) |
-| 8 | [Microstate, Macrostate, Trọng số](#node-lzssfch) |
-| 9 | [Đối chiếu Entropy Thông tin Vật lý](#node-nrk591v) |
-| 10 | [Entropy và Phân phối Xác suất](#node-4o27gpm) |
-| 11 | [Tối ưu Entropy và Hàm Lagrangian](#node-hhyh07u) |
-| 12 | [Mở rộng PDF biến liên tục](#node-r4hbo0k) |
-| 13 | [Entropy vi phân](#node-1l1fbic) |
-| 14 | [Phân phối chuẩn entropy tối đa](#node-71bnwai) |
-| 15 | [Entropy phân phối Gauss](#node-veonl24) |
-| 16 | [Entropy có điều kiện](#node-3i7z68a) |
-| 17 | [KL Divergence](#node-c9tv275) |
-| 18 | [Hàm lồi: Đạo hàm bậc hai](#node-2akd8za) |
-| 19 | [Bất đẳng thức Jensen](#node-nvpf8to) |
-| 20 | [KL-divergence và tính chất](#node-hh2wohi) |
-| 21 | [Nén dữ liệu và Entropy thông tin](#node-fl1grsl) |
-| 22 | [Ước lượng độ phân kỳ KL](#node-1tako5e) |
-| 23 | [Đo lường độc lập bằng KL-divergence](#node-9aycafp) |
-| 24 | [Giảm bất định của thông tin tương hỗ](#node-rhe33yu) |
+| | **Section 1.6 — Discrete entropy and coding** · Mục 1.6 — Entropy rời rạc và mã hóa |
+| 1 | [Discrete entropy — overview: information theory in machine learning](#node-v5xo1lp)<br><sub>Entropy rời rạc — tổng quan: lý thuyết thông tin trong học máy</sub> |
+| 2 | [Discrete entropy — definition: information content](#node-x3trgeb)<br><sub>Entropy rời rạc — định nghĩa: lượng thông tin</sub> |
+| 3 | [Discrete entropy — definition: discrete entropy](#node-4sycxea)<br><sub>Entropy rời rạc — định nghĩa: entropy rời rạc</sub> |
+| 4 | [Discrete entropy — interpretation: coding length and compression](#node-q281q0o)<br><sub>Entropy rời rạc — ý nghĩa: độ dài mã hóa và nén dữ liệu</sub> |
+| 5 | [Discrete entropy — property: units of entropy, bits and nats](#node-elslwki)<br><sub>Entropy rời rạc — tính chất: đơn vị đo entropy, bit và nat</sub> |
+| | **Section 1.6 — Physical interpretation of entropy** · Mục 1.6 — Bản chất vật lý của entropy |
+| 6 | [Physical entropy — motivation: measure of disorder and multiplicity](#node-kxh9r4e)<br><sub>Entropy vật lý — động lực: thước đo độ hỗn loạn và số vi trạng thái</sub> |
+| 7 | [Physical entropy — derivation: stirling's approximation to entropy](#node-ezq1odt)<br><sub>Entropy vật lý — biến đổi: xấp xỉ Stirling dẫn đến entropy</sub> |
+| 8 | [Physical entropy — concept: microstates, macrostates, and multiplicity](#node-lzssfch)<br><sub>Entropy vật lý — khái niệm: vi trạng thái, vĩ trạng thái và trọng số</sub> |
+| 9 | [Physical entropy — comparison: information entropy versus physical entropy](#node-nrk591v)<br><sub>Entropy vật lý — đối chiếu: entropy thông tin và entropy vật lý</sub> |
+| | **Section 1.6 — Maximum entropy for discrete distributions** · Mục 1.6 — Cực đại hóa entropy cho phân phối rời rạc |
+| 10 | [Maximum entropy — intuition: distribution peakedness and entropy](#node-4o27gpm)<br><sub>Entropy cực đại — trực giác: độ tập trung của phân phối và entropy</sub> |
+| 11 | [Maximum entropy — derivation: lagrange multipliers for uniform distribution](#node-hhyh07u)<br><sub>Entropy cực đại — biến đổi: nhân tử Lagrange cho phân phối đều</sub> |
+| | **Section 1.6 — Differential and conditional entropy** · Mục 1.6 — Entropy vi phân và entropy có điều kiện |
+| 12 | [Differential entropy — derivation: continuous extension via discretization](#node-r4hbo0k)<br><sub>Entropy vi phân — biến đổi: mở rộng liên tục qua rời rạc hóa</sub> |
+| 13 | [Differential entropy — definition: differential entropy of continuous variables](#node-1l1fbic)<br><sub>Entropy vi phân — định nghĩa: entropy vi phân cho biến liên tục</sub> |
+| 14 | [Differential entropy — problem: maximizing differential entropy under constraints](#node-71bnwai)<br><sub>Entropy vi phân — bài toán: cực đại hóa entropy vi phân có ràng buộc</sub> |
+| 15 | [Differential entropy — example: differential entropy of Gaussian distribution](#node-veonl24)<br><sub>Entropy vi phân — ví dụ: entropy vi phân của phân phối Gauss</sub> |
+| 16 | [Differential entropy — definition: conditional entropy](#node-3i7z68a)<br><sub>Entropy vi phân — định nghĩa: entropy có điều kiện</sub> |
+| | **Section 1.6 — Relative entropy and Jensen's inequality** · Mục 1.6 — Entropy tương đối và bất đẳng thức Jensen |
+| 17 | [Relative entropy — definition: kullback-Leibler divergence](#node-c9tv275)<br><sub>Entropy tương đối — định nghĩa: độ phân kỳ Kullback-Leibler</sub> |
+| 18 | [Relative entropy — property: convex functions and curvature](#node-2akd8za)<br><sub>Entropy tương đối — tính chất: hàm lồi và độ cong</sub> |
+| 19 | [Relative entropy — proof: jensen's inequality by induction](#node-nvpf8to)<br><sub>Entropy tương đối — chứng minh: bất đẳng thức Jensen bằng quy nạp</sub> |
+| 20 | [Relative entropy — proof: non-negativity of KL divergence](#node-hh2wohi)<br><sub>Entropy tương đối — chứng minh: tính không âm của độ phân kỳ KL</sub> |
+| | **Section 1.6 — KL divergence and maximum likelihood** · Mục 1.6 — Phân kỳ KL và hợp lý cực đại |
+| 21 | [KL in estimation — connection: data compression and density estimation](#node-fl1grsl)<br><sub>KL trong ước lượng — liên hệ: nén dữ liệu và ước lượng mật độ</sub> |
+| 22 | [KL in estimation — approximation: sample average and maximum likelihood](#node-1tako5e)<br><sub>KL trong ước lượng — xấp xỉ: trung bình mẫu và hợp lý cực đại</sub> |
+| | **Section 1.6 — Mutual information** · Mục 1.6 — Thông tin tương hỗ |
+| 23 | [Mutual information — definition: measuring independence via KL divergence](#node-9aycafp)<br><sub>Thông tin tương hỗ — định nghĩa: đo tính độc lập qua phân kỳ KL</sub> |
+| 24 | [Mutual information — interpretation: reduction in uncertainty](#node-rhe33yu)<br><sub>Thông tin tương hỗ — ý nghĩa: mức giảm của độ bất định</sub> |
 
 ---
 
@@ -45,7 +52,8 @@
 
 <a id="node-v5xo1lp"></a>
 
-## Lý thuyết thông tin
+## Discrete entropy — overview: information theory in machine learning
+<sub>Entropy rời rạc — tổng quan: lý thuyết thông tin trong học máy</sub>
 
 <p align="center"><kbd><img src="assets/51z9zuddg5c.png" width="80%"></kbd></p>
 
@@ -62,7 +70,8 @@
 
 <a id="node-x3trgeb"></a>
 
-### Định nghĩa lượng thông tin
+### Discrete entropy — definition: information content
+<sub>Entropy rời rạc — định nghĩa: lượng thông tin</sub>
 
 <p align="center"><kbd><img src="assets/6zfaln01xu5.png" width="80%"></kbd></p>
 
@@ -132,7 +141,8 @@
 
 <a id="node-4sycxea"></a>
 
-#### Định nghĩa Entropy
+#### Discrete entropy — definition: discrete entropy
+<sub>Entropy rời rạc — định nghĩa: entropy rời rạc</sub>
 
 <p align="center"><kbd><img src="assets/uv8e5kvskv.png" width="80%"></kbd></p>
 
@@ -205,7 +215,8 @@
 
 <a id="node-q281q0o"></a>
 
-##### Entropy và độ dài mã
+##### Discrete entropy — interpretation: coding length and compression
+<sub>Entropy rời rạc — ý nghĩa: độ dài mã hóa và nén dữ liệu</sub>
 
 <p align="center"><kbd><img src="assets/mj0agn9ced.png" width="80%"></kbd></p>
 
@@ -268,7 +279,8 @@
 
 <a id="node-elslwki"></a>
 
-###### Entropy: Bits và Nats
+###### Discrete entropy — property: units of entropy, bits and nats
+<sub>Entropy rời rạc — tính chất: đơn vị đo entropy, bit và nat</sub>
 
 <p align="center"><kbd><img src="assets/c302adptxyi.png" width="80%"></kbd></p>
 
@@ -285,7 +297,8 @@
 
 <a id="node-kxh9r4e"></a>
 
-###### Entropy: Thước đo sự hỗn loạn
+###### Physical entropy — motivation: measure of disorder and multiplicity
+<sub>Entropy vật lý — động lực: thước đo độ hỗn loạn và số vi trạng thái</sub>
 
 <p align="center"><kbd><img src="assets/y4o8b8qexqd.png" width="80%"></kbd></p>
 
@@ -384,7 +397,8 @@
 
 <a id="node-ezq1odt"></a>
 
-###### Xấp xỉ Stirling và Entropy
+###### Physical entropy — derivation: stirling's approximation to entropy
+<sub>Entropy vật lý — biến đổi: xấp xỉ Stirling dẫn đến entropy</sub>
 
 <p align="center"><kbd><img src="assets/91qapr8arud.png" width="80%"></kbd></p>
 
@@ -489,7 +503,8 @@
 
 <a id="node-lzssfch"></a>
 
-###### Microstate, Macrostate, Trọng số
+###### Physical entropy — concept: microstates, macrostates, and multiplicity
+<sub>Entropy vật lý — khái niệm: vi trạng thái, vĩ trạng thái và trọng số</sub>
 
 <p align="center"><kbd><img src="assets/2dmkna55pc9.png" width="80%"></kbd></p>
 
@@ -521,7 +536,8 @@
 
 <a id="node-nrk591v"></a>
 
-###### Đối chiếu Entropy Thông tin Vật lý
+###### Physical entropy — comparison: information entropy versus physical entropy
+<sub>Entropy vật lý — đối chiếu: entropy thông tin và entropy vật lý</sub>
 
 <p align="center"><kbd><img src="assets/91ogt0w455e.png" width="80%"></kbd></p>
 
@@ -579,7 +595,8 @@
 
 <a id="node-4o27gpm"></a>
 
-###### Entropy và Phân phối Xác suất
+###### Maximum entropy — intuition: distribution peakedness and entropy
+<sub>Entropy cực đại — trực giác: độ tập trung của phân phối và entropy</sub>
 
 <p align="center"><kbd><img src="assets/u8zduyqcuws.png" width="80%"></kbd></p>
 
@@ -628,7 +645,8 @@
 
 <a id="node-hhyh07u"></a>
 
-###### Tối ưu Entropy và Hàm Lagrangian
+###### Maximum entropy — derivation: lagrange multipliers for uniform distribution
+<sub>Entropy cực đại — biến đổi: nhân tử Lagrange cho phân phối đều</sub>
 
 <p align="center"><kbd><img src="assets/wusfz0s69v.png" width="80%"></kbd></p>
 
@@ -1091,13 +1109,14 @@
 >
 > Do đó theo secondary test, p*1, p*2 ...là minimum.
 
-**🔗 See also:** [Phân phối Gaussian](./230_gaussian_distribution.md#node-arii2cl)
+**🔗 See also:** [Gaussian motivation — maximum entropy property](./230_gaussian_distribution.md#node-arii2cl)
 
 <br>
 
 <a id="node-r4hbo0k"></a>
 
-###### Mở rộng PDF biến liên tục
+###### Differential entropy — derivation: continuous extension via discretization
+<sub>Entropy vi phân — biến đổi: mở rộng liên tục qua rời rạc hóa</sub>
 
 <p align="center"><kbd><img src="assets/bg4xrzktq5e.png" width="80%"></kbd></p>
 
@@ -1262,7 +1281,8 @@
 
 <a id="node-1l1fbic"></a>
 
-###### Entropy vi phân
+###### Differential entropy — definition: differential entropy of continuous variables
+<sub>Entropy vi phân — định nghĩa: entropy vi phân cho biến liên tục</sub>
 
 <p align="center"><kbd><img src="assets/aacvt8kkzf.png" width="80%"></kbd></p>
 
@@ -1273,7 +1293,8 @@
 
 <a id="node-71bnwai"></a>
 
-###### Phân phối chuẩn entropy tối đa
+###### Differential entropy — problem: maximizing differential entropy under constraints
+<sub>Entropy vi phân — bài toán: cực đại hóa entropy vi phân có ràng buộc</sub>
 
 <p align="center"><kbd><img src="assets/t12fpw4sqln.png" width="80%"></kbd></p>
 
@@ -1564,13 +1585,14 @@
 >
 > Vậy, kết quả là f(x) = pdf của normal(μ, σ²). như kết quả 1.109 trong sách
 
-**🔗 See also:** [Phân phối Gaussian](./230_gaussian_distribution.md#node-arii2cl)
+**🔗 See also:** [Gaussian motivation — maximum entropy property](./230_gaussian_distribution.md#node-arii2cl)
 
 <br>
 
 <a id="node-veonl24"></a>
 
-###### Entropy phân phối Gauss
+###### Differential entropy — example: differential entropy of Gaussian distribution
+<sub>Entropy vi phân — ví dụ: entropy vi phân của phân phối Gauss</sub>
 
 <p align="center"><kbd><img src="assets/q4vxbl06gy.png" width="80%"></kbd></p>
 
@@ -1658,7 +1680,8 @@
 
 <a id="node-3i7z68a"></a>
 
-###### Entropy có điều kiện
+###### Differential entropy — definition: conditional entropy
+<sub>Entropy vi phân — định nghĩa: entropy có điều kiện</sub>
 
 <p align="center"><kbd><img src="assets/6i1tk5c7sag.png" width="80%"></kbd></p>
 
@@ -1758,7 +1781,8 @@
 
 <a id="node-c9tv275"></a>
 
-###### KL Divergence
+###### Relative entropy — definition: kullback-Leibler divergence
+<sub>Entropy tương đối — định nghĩa: độ phân kỳ Kullback-Leibler</sub>
 
 <p align="center"><kbd><img src="assets/b9ntfgfs5u.png" width="80%"></kbd></p>
 
@@ -1838,7 +1862,8 @@
 
 <a id="node-2akd8za"></a>
 
-###### Hàm lồi: Đạo hàm bậc hai
+###### Relative entropy — property: convex functions and curvature
+<sub>Entropy tương đối — tính chất: hàm lồi và độ cong</sub>
 
 <p align="center"><kbd><img src="assets/ivo3wiae12g.png" width="80%"></kbd></p>
 
@@ -1995,7 +2020,8 @@
 
 <a id="node-nvpf8to"></a>
 
-###### Bất đẳng thức Jensen
+###### Relative entropy — proof: jensen's inequality by induction
+<sub>Entropy tương đối — chứng minh: bất đẳng thức Jensen bằng quy nạp</sub>
 
 <p align="center"><kbd><img src="assets/qs0fq7p65gi.png" width="80%"></kbd></p>
 
@@ -2083,7 +2109,8 @@
 
 <a id="node-hh2wohi"></a>
 
-###### KL-divergence và tính chất
+###### Relative entropy — proof: non-negativity of KL divergence
+<sub>Entropy tương đối — chứng minh: tính không âm của độ phân kỳ KL</sub>
 
 <p align="center"><kbd><img src="assets/d8l7npyh76u.png" width="80%"></kbd></p>
 
@@ -2202,13 +2229,14 @@
 > này được dùng để đo sự khác nhau (phân tách / divergence) của hai
 > phân phối xác suất
 
-**🔗 See also:** [Bayesian Model Comparison](./34_bayesian_model_comparison.md#node-7rkr8xy)
+**🔗 See also:** [KL divergence — expectation of log Bayes factor favoring true model](./34_bayesian_model_comparison.md#node-7rkr8xy)
 
 <br>
 
 <a id="node-fl1grsl"></a>
 
-###### Nén dữ liệu và Entropy thông tin
+###### KL in estimation — connection: data compression and density estimation
+<sub>KL trong ước lượng — liên hệ: nén dữ liệu và ước lượng mật độ</sub>
 
 <p align="center"><kbd><img src="assets/eyib1qfuas.png" width="80%"></kbd></p>
 
@@ -2315,7 +2343,8 @@
 
 <a id="node-1tako5e"></a>
 
-###### Ước lượng độ phân kỳ KL
+###### KL in estimation — approximation: sample average and maximum likelihood
+<sub>KL trong ước lượng — xấp xỉ: trung bình mẫu và hợp lý cực đại</sub>
 
 <p align="center"><kbd><img src="assets/30a1ft34ari.png" width="80%"></kbd></p>
 
@@ -2453,7 +2482,8 @@
 
 <a id="node-9aycafp"></a>
 
-###### Đo lường độc lập bằng KL-divergence
+###### Mutual information — definition: measuring independence via KL divergence
+<sub>Thông tin tương hỗ — định nghĩa: đo tính độc lập qua phân kỳ KL</sub>
 
 <p align="center"><kbd><img src="assets/9b06s0iwlf.png" width="80%"></kbd></p>
 
@@ -2483,7 +2513,8 @@
 
 <a id="node-rhe33yu"></a>
 
-###### Giảm bất định của thông tin tương hỗ
+###### Mutual information — interpretation: reduction in uncertainty
+<sub>Thông tin tương hỗ — ý nghĩa: mức giảm của độ bất định</sub>
 
 <p align="center"><kbd><img src="assets/je442lszwu.png" width="80%"></kbd></p>
 
