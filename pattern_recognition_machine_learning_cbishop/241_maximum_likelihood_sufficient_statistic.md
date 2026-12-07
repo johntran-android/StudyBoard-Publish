@@ -3,7 +3,23 @@
 📊 **Progress:** `4` Notes | `4` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**4 note · 1 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [2.4.1 Maximum likelihood & sufficient statistic](#node-niekuox) · ▶ [Video 1: 2.4.1 Maximum likelihood & sufficient statistic](https://www.youtube.com/watch?v=87DFX_8wgPE)
+2. [Moments by Differentiation](#node-z1b3dzz)
+3. [Maximum Likelihood Estimator Condition](#node-fm5kia1)
+4. [Sufficient Statistic Property](#node-5ny151v)
+
+---
+
 <a id="node-niekuox"></a>
+
+> ▶ **Video 1/1** bắt đầu ở note này (note 1/4) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/7swge4ekywk.png" width="80%"></kbd></p>
 
