@@ -8,13 +8,15 @@
 
 ### 🗺️ Bản đồ mục này
 
-**5 note · 6 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**5 note · 6 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [Multiclass Logistic Regression](#node-fbzfqyw) · ▶ [Video 1: Multiclass Logistic Regression](https://www.youtube.com/watch?v=-9YldVmpmPU)
-2. [Activation Derivative for Maximum Likelihood](#node-bhochq3) · ▶ [Video 2: Activation Derivative for Maximum Likelihood](https://www.youtube.com/watch?v=RfrcgvaQmgU)
-3. [Multiclass Cross-Entropy Error Function](#node-ndts6t4) · ▶ [Video 3: Từ Likelihood suy ra Multiclass Cross-Entropy Loss như thế nào?](https://youtu.be/S4kORpAgTsQ)
-4. [Gradient of Softmax Error Function](#node-8j52rv4) · ▶ [Video 4: Gradient of Softmax Error Function](https://www.youtube.com/watch?v=SNbte9J7NL8)
-5. [Hessian for Multiclass Logistic Regression](#node-y3mt2hk) · ▶ [Video 5: Hessian for Multiclass Logistic Regression](https://www.youtube.com/watch?v=Sz2QRKW9wLA) · ▶ [Video 6: Vì Sao Ma Trận Hessian Của Multiclass Logistic Regression Gồm Các Block M×M (p2) ?](https://www.youtube.com/watch?v=kGoVAIslUsQ)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Multiclass Logistic Regression](#node-fbzfqyw) | [▶ Video 1](https://www.youtube.com/watch?v=-9YldVmpmPU) |
+| 2 | [Activation Derivative for Maximum Likelihood](#node-bhochq3) | [▶ Video 2](https://www.youtube.com/watch?v=RfrcgvaQmgU) |
+| 3 | [Multiclass Cross-Entropy Error Function](#node-ndts6t4) | [▶ Video 3](https://youtu.be/S4kORpAgTsQ)<br><sub>Từ Likelihood suy ra Multiclass Cross-Entropy Loss như thế nào?</sub> |
+| 4 | [Gradient of Softmax Error Function](#node-8j52rv4) | [▶ Video 4](https://www.youtube.com/watch?v=SNbte9J7NL8) |
+| 5 | [Hessian for Multiclass Logistic Regression](#node-y3mt2hk) | [▶ Video 5](https://www.youtube.com/watch?v=Sz2QRKW9wLA) · [▶ Video 6](https://www.youtube.com/watch?v=kGoVAIslUsQ)<br><sub>Vì Sao Ma Trận Hessian Của Multiclass Logistic Regression Gồm Các Block M×M (p2) ?</sub> |
 
 ---
 
