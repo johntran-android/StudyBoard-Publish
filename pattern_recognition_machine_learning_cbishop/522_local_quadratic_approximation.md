@@ -12,10 +12,13 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [5.2.2 Local Quadratic Approximation](#node-tn8apr4) |  |
-| 2 | [Local Quadratic Approximation](#node-m4ct289) | [▶ Video 1](https://www.youtube.com/watch?v=Rzqf70LRGXU) · [▶ Video 2](https://www.youtube.com/watch?v=Vb8O7m3jSBQ)<br><sub>Vì sao ma trận chuyển cơ sở lại có dạng U^-1 V?</sub><br><sub>Vì sao trị riêng Hessian H quyết định trục elip hàm lỗi E(w)?</sub> |
-| 3 | [Positive Definite Hessian Matrix](#node-b0ew8l7) |  |
-| 4 | [Exercise 5.12 Local Minimum Condition](#node-ukztrdt) |  |
+| | **Section 5.2.2 — Local quadratic approximation** · Mục 5.2.2 — Xấp xỉ bậc hai cục bộ | |
+| 1 | [Section 5.2.2 — overview](#node-tn8apr4)<br><sub>Mục 5.2.2 — tổng quan</sub> |  |
+| 2 | [Section 5.2.2 — taylor expansion of error function](#node-m4ct289)<br><sub>Mục 5.2.2 — khai triển Taylor của hàm lỗi</sub> | [▶ Video 1](https://www.youtube.com/watch?v=Rzqf70LRGXU) · [▶ Video 2](https://www.youtube.com/watch?v=Vb8O7m3jSBQ)<br><sub>Vì sao ma trận chuyển cơ sở lại có dạng U^-1 V?</sub><br><sub>Vì sao trị riêng Hessian H quyết định trục elip hàm lỗi E(w)?</sub> |
+| | **Positive definite Hessian matrix** · Ma trận Hessian xác định dương | |
+| 3 | [Positive definite Hessian — equivalence with positive eigenvalues](#node-b0ew8l7)<br><sub>Hessian xác định dương — tương đương với các trị riêng dương</sub> |  |
+| | **Exercise 5.12 — Local minimum condition** · Bài tập 5.12 — Điều kiện cực tiểu cục bộ | |
+| 4 | [Exercise 5.12 — necessary and sufficient condition proof](#node-ukztrdt)<br><sub>Bài tập 5.12 — chứng minh điều kiện cần và đủ</sub> |  |
 
 ---
 
@@ -25,13 +28,15 @@
 
 <a id="node-tn8apr4"></a>
 
-## 5.2.2 Local Quadratic Approximation
+## Section 5.2.2 — overview
+<sub>Mục 5.2.2 — tổng quan</sub>
 
 <br>
 
 <a id="node-m4ct289"></a>
 
-### Local Quadratic Approximation
+### Section 5.2.2 — taylor expansion of error function
+<sub>Mục 5.2.2 — khai triển Taylor của hàm lỗi</sub>
 
 > ▶ **Video 1–2/2** bắt đầu ở note này (note 2/4) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -558,7 +563,8 @@
 
 <a id="node-b0ew8l7"></a>
 
-#### Positive Definite Hessian Matrix
+#### Positive definite Hessian — equivalence with positive eigenvalues
+<sub>Hessian xác định dương — tương đương với các trị riêng dương</sub>
 
 <p align="center"><kbd><img src="assets/aypc0fqxee8.png" width="80%"></kbd></p>
 
@@ -663,7 +669,8 @@
 
 <a id="node-ukztrdt"></a>
 
-##### Exercise 5.12 Local Minimum Condition
+##### Exercise 5.12 — necessary and sufficient condition proof
+<sub>Bài tập 5.12 — chứng minh điều kiện cần và đủ</sub>
 
 <p align="center"><kbd><img src="assets/cudefulksct.png" width="80%"></kbd></p>
 
