@@ -3,6 +3,21 @@
 📊 **Progress:** `30` Notes | `33` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**3 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Left Inverses and Full Column Rank](#node-llvpyyw) |
+| 2 | [Projection Matrix Formula](#node-z093u5z) |
+| 3 | [Finding Pseudoinverse via SVD](#node-ij69zxa) |
+
+---
+
 <a id="node-ox87q7t"></a>
 
 <br>
