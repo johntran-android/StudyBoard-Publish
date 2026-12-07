@@ -8,10 +8,12 @@
 
 ### 🗺️ Bản đồ mục này
 
-**2 note · 2 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**2 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [5.2.4 Gradient Descent Optimization](#node-n86no7e) · ▶ [Video 1: Vì sao hướng dốc nhất khiến Gradient Descent đi zíc zắc?](https://youtu.be/s0CUmjNqJO8)
-2. [On-line Gradient Descent](#node-zvkum8q) · ▶ [Video 2: Làm sao SGD thoát khỏi local minima và điểm yên ngựa?](https://www.youtube.com/watch?v=NP2YnuUjMIU)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [5.2.4 Gradient Descent Optimization](#node-n86no7e) | [▶ Video 1](https://youtu.be/s0CUmjNqJO8)<br><sub>Vì sao hướng dốc nhất khiến Gradient Descent đi zíc zắc?</sub> |
+| 2 | [On-line Gradient Descent](#node-zvkum8q) | [▶ Video 2](https://www.youtube.com/watch?v=NP2YnuUjMIU)<br><sub>Làm sao SGD thoát khỏi local minima và điểm yên ngựa?</sub> |
 
 ---
 
