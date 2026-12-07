@@ -12,11 +12,14 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Sống còn với Kiểm định giả thuyết](#node-vgua6or) |
-| 2 | [Kiểm định giả thuyết thống kê](#node-gr3mhf6) |
-| 3 | [Giả thuyết không và đối thuyết](#node-8a7jzag) |
-| 4 | [Định nghĩa kiểm định giả thuyết](#node-ae7hz64) |
-| 5 | [Kiểm định giả thuyết: Khái niệm cơ bản](#node-2cgk98m) |
+| | **Introduction to hypothesis testing** · Mở đầu về kiểm định giả thuyết |
+| 1 | [Introduction — motivation: estimation versus hypothesis testing](#node-vgua6or)<br><sub>Mở đầu — động lực: ước lượng và kiểm định giả thuyết</sub> |
+| | **Hypotheses and parameter spaces** · Giả thuyết và không gian tham số |
+| 2 | [Statistical hypotheses — definition and objective](#node-gr3mhf6)<br><sub>Giả thuyết thống kê — định nghĩa và mục tiêu</sub> |
+| 3 | [Statistical hypotheses — null and alternative hypotheses](#node-8a7jzag)<br><sub>Giả thuyết thống kê — giả thuyết không và đối thuyết</sub> |
+| | **Hypothesis testing procedure** · Quy trình kiểm định giả thuyết |
+| 4 | [Hypothesis test — definition and critical region](#node-ae7hz64)<br><sub>Kiểm định giả thuyết — định nghĩa và miền bác bỏ</sub> |
+| 5 | [Hypothesis test — interpretation of decisions and test statistic](#node-2cgk98m)<br><sub>Kiểm định giả thuyết — diễn giải quyết định và thống kê kiểm định</sub> |
 
 ---
 
@@ -26,7 +29,8 @@
 
 <a id="node-vgua6or"></a>
 
-## Sống còn với Kiểm định giả thuyết
+## Introduction — motivation: estimation versus hypothesis testing
+<sub>Mở đầu — động lực: ước lượng và kiểm định giả thuyết</sub>
 
 <p align="center"><kbd><img src="assets/7862wrtxa0q.png" width="80%"></kbd></p>
 
@@ -118,7 +122,8 @@
 
 <a id="node-gr3mhf6"></a>
 
-### Kiểm định giả thuyết thống kê
+### Statistical hypotheses — definition and objective
+<sub>Giả thuyết thống kê — định nghĩa và mục tiêu</sub>
 
 <p align="center"><kbd><img src="assets/nc6ec0tdixc.png" width="80%"></kbd></p>
 
@@ -155,7 +160,8 @@
 
 <a id="node-8a7jzag"></a>
 
-#### Giả thuyết không và đối thuyết
+#### Statistical hypotheses — null and alternative hypotheses
+<sub>Giả thuyết thống kê — giả thuyết không và đối thuyết</sub>
 
 <p align="center"><kbd><img src="assets/q8abydqa33i.png" width="80%"></kbd></p>
 
@@ -197,7 +203,8 @@
 
 <a id="node-ae7hz64"></a>
 
-##### Định nghĩa kiểm định giả thuyết
+##### Hypothesis test — definition and critical region
+<sub>Kiểm định giả thuyết — định nghĩa và miền bác bỏ</sub>
 
 <p align="center"><kbd><img src="assets/x74mx6q58ck.png" width="80%"></kbd></p>
 
@@ -235,7 +242,8 @@
 
 <a id="node-2cgk98m"></a>
 
-###### Kiểm định giả thuyết: Khái niệm cơ bản
+###### Hypothesis test — interpretation of decisions and test statistic
+<sub>Kiểm định giả thuyết — diễn giải quyết định và thống kê kiểm định</sub>
 
 <p align="center"><kbd><img src="assets/5f72b6fv0dc.png" width="80%"></kbd></p>
 
