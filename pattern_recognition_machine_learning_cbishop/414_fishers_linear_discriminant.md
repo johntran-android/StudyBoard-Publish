@@ -12,9 +12,12 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Fisher's Linear Discriminant](#node-kvwpq0a) | [▶ Video 1](https://www.youtube.com/watch?v=9rn2c18KCbI) |
-| 2 | [The Fisher Criterion](#node-vhsr51g) | [▶ Video 2](https://www.youtube.com/watch?v=XWXHBKtAWK0) |
-| 3 | [Fisher's Linear Discriminant Projection](#node-6pxgyiw) | [▶ Video 3](https://www.youtube.com/watch?v=fuo5lM8PyCk) |
+| | **Section 4.1.4 — Dimensionality reduction perspective** · Mục 4.1.4 — Góc nhìn giảm số chiều | |
+| 1 | [Section 4.1.4 — motivation: classification as dimensionality reduction](#node-kvwpq0a)<br><sub>Mục 4.1.4 — động lực: phân lớp dưới góc nhìn giảm số chiều</sub> | [▶ Video 1](https://www.youtube.com/watch?v=9rn2c18KCbI)<br><sub>Fisher's Linear Discriminant — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Fisher's criterion** · Tiêu chuẩn Fisher | |
+| 2 | [Fisher criterion — motivation: between-class distance versus within-class variance](#node-vhsr51g)<br><sub>Tiêu chuẩn Fisher — động lực: khoảng cách giữa các lớp và phương sai nội lớp</sub> | [▶ Video 2](https://www.youtube.com/watch?v=XWXHBKtAWK0)<br><sub>The Fisher Criterion — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Threshold selection for classification** · Chọn ngưỡng quyết định | |
+| 3 | [Threshold selection — method: gaussian modeling of 1D projected data](#node-6pxgyiw)<br><sub>Chọn ngưỡng — cách: mô hình hóa Gauss cho dữ liệu chiếu 1 chiều</sub> | [▶ Video 3](https://www.youtube.com/watch?v=fuo5lM8PyCk)<br><sub>Fisher's Linear Discriminant Projection — Pattern Recognition Machine Learning_C.Bishop</sub> |
 
 ---
 
@@ -24,7 +27,8 @@
 
 <a id="node-kvwpq0a"></a>
 
-## Fisher's Linear Discriminant
+## Section 4.1.4 — motivation: classification as dimensionality reduction
+<sub>Mục 4.1.4 — động lực: phân lớp dưới góc nhìn giảm số chiều</sub>
 
 > ▶ **Video 1/3** bắt đầu ở note này (note 1/3) · [Video 2 ↓](#node-vhsr51g) · [🗺️ Bản đồ](#ban-do)
 
@@ -238,7 +242,8 @@
 
 <a id="node-vhsr51g"></a>
 
-### The Fisher Criterion
+### Fisher criterion — motivation: between-class distance versus within-class variance
+<sub>Tiêu chuẩn Fisher — động lực: khoảng cách giữa các lớp và phương sai nội lớp</sub>
 
 > ▶ **Video 2/3** bắt đầu ở note này (note 2/3) · [↑ Video 1](#node-kvwpq0a) · [Video 3 ↓](#node-6pxgyiw) · [🗺️ Bản đồ](#ban-do)
 
@@ -556,7 +561,8 @@
 
 <a id="node-6pxgyiw"></a>
 
-#### Fisher's Linear Discriminant Projection
+#### Threshold selection — method: gaussian modeling of 1D projected data
+<sub>Chọn ngưỡng — cách: mô hình hóa Gauss cho dữ liệu chiếu 1 chiều</sub>
 
 > ▶ **Video 3/3** bắt đầu ở note này (note 3/3) · [↑ Video 2](#node-vhsr51g) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
