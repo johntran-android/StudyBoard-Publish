@@ -8,13 +8,15 @@
 
 ### 🗺️ Bản đồ mục này
 
-**5 note · 1 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**5 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [Section 5.3 Error Backpropagation](#node-y0dd02r)
-2. [5.3.1 Evaluation of Error-Function Derivatives](#node-jh4l6wo)
-3. [Feed-Forward Network Unit Activation](#node-krbtnm2)
-4. [Weight Derivative Evaluation](#node-noaxia8) · ▶ [Video 1: Cách Suy Ra Công Thức Backpropagation 5.56 Bằng Vi Phân Toàn Phần?](https://www.youtube.com/watch?v=X3c2DARr8EM)
-5. [Total Error Derivative in Batch Methods](#node-ick0e05)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Section 5.3 Error Backpropagation](#node-y0dd02r) |  |
+| 2 | [5.3.1 Evaluation of Error-Function Derivatives](#node-jh4l6wo) |  |
+| 3 | [Feed-Forward Network Unit Activation](#node-krbtnm2) |  |
+| 4 | [Weight Derivative Evaluation](#node-noaxia8) | [▶ Video 1](https://www.youtube.com/watch?v=X3c2DARr8EM)<br><sub>Cách Suy Ra Công Thức Backpropagation 5.56 Bằng Vi Phân Toàn Phần?</sub> |
+| 5 | [Total Error Derivative in Batch Methods](#node-ick0e05) |  |
 
 ---
 
