@@ -12,9 +12,11 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [5.5.5 Training with Transformed Data](#node-gy33med) | [▶ Video 1](https://www.youtube.com/watch?v=g_7hFLLIgX4)<br><sub>Vì sao data augmentation tương đương tangent propagation?</sub> |
-| 2 | [Transformation Regularization Term](#node-031snbo) |  |
-| 3 | [Tikhonov Regularization and Input Noise](#node-sievddk) |  |
+| | **Transformed data error function** · Hàm sai số với dữ liệu biến đổi | |
+| 1 | [Transformed error — infinite data limit formulation](#node-gy33med)<br><sub>Sai số biến đổi — thiết lập trong giới hạn dữ liệu vô hạn</sub> | [▶ Video 1](https://www.youtube.com/watch?v=g_7hFLLIgX4)<br><sub>Vì sao data augmentation tương đương tangent propagation?</sub> |
+| | **Equivalence to regularized error** · Sự tương đương với sai số có điều chuẩn | |
+| 2 | [Regularization equivalence — derivation (1/2): expansion and marginalization](#node-031snbo)<br><sub>Tương đương điều chuẩn — dẫn xuất (1/2): khai triển và tích phân biên</sub> |  |
+| 3 | [Regularization equivalence — derivation (2/2): simplification near minimum](#node-sievddk)<br><sub>Tương đương điều chuẩn — dẫn xuất (2/2): rút gọn quanh cực tiểu</sub> |  |
 
 ---
 
@@ -24,7 +26,8 @@
 
 <a id="node-gy33med"></a>
 
-## 5.5.5 Training with Transformed Data
+## Transformed error — infinite data limit formulation
+<sub>Sai số biến đổi — thiết lập trong giới hạn dữ liệu vô hạn</sub>
 
 > ▶ **Video 1/1** bắt đầu ở note này (note 1/3) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -474,7 +477,8 @@
 
 <a id="node-031snbo"></a>
 
-### Transformation Regularization Term
+### Regularization equivalence — derivation (1/2): expansion and marginalization
+<sub>Tương đương điều chuẩn — dẫn xuất (1/2): khai triển và tích phân biên</sub>
 
 <p align="center"><kbd><img src="assets/qmq8lb1fu1.png" width="80%"></kbd></p>
 
@@ -618,7 +622,8 @@
 
 <a id="node-sievddk"></a>
 
-#### Tikhonov Regularization and Input Noise
+#### Regularization equivalence — derivation (2/2): simplification near minimum
+<sub>Tương đương điều chuẩn — dẫn xuất (2/2): rút gọn quanh cực tiểu</sub>
 
 <p align="center"><kbd><img src="assets/0gima1shht6.png" width="80%"></kbd></p>
 
