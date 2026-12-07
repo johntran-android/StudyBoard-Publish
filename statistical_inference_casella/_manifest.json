@@ -1,6 +1,6 @@
 {
   "title": "Statistical Inference - Casella",
-  "publishedAt": 1796670888106,
+  "publishedAt": 1796675095330,
   "sections": [
     {
       "title": "📋 Overview",
@@ -337,8 +337,16 @@
   "totalImages": 1283,
   "videos": [
     {
+      "id": "3NWxyJ2ZEG8",
+      "title": "Làm sao chứng minh luật Eve Var(X) = E[Var(X|Y)] + Var(E[X|Y])?",
+      "uploadedAt": 1796673909500,
+      "at": [
+        "4.4 HIERARCHICAL MODEL & MIXTURE DISTRIBUTION"
+      ]
+    },
+    {
       "id": "OV40HUr1rCE",
-      "title": "Làm sao chứng minh luật Adam E[X] = E[E[X|Y]]?",
+      "title": "Làm sao chứng minh luật Adam E[X] = E[E[X|Y]]? (phần 1)",
       "uploadedAt": 1796665396105,
       "at": [
         "4.4 HIERARCHICAL MODEL & MIXTURE DISTRIBUTION"
