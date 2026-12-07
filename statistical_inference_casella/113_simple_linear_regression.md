@@ -14,43 +14,53 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Simple Linear Regression](#node-0xbdf1h) |  |
-| 2 | [Population Regression Function and Variables](#node-jc8c4m4) |  |
-| 3 | [Linear Regression and Conditional Expectation](#node-5swaigg) | [▶ Video 1](https://www.youtube.com/watch?v=26Q9kLHdbkc) |
-| 4 | [Example 11.3.1 Predicting Grape Crops](#node-o9p0cdo) |  |
-| 5 | [Section 11.3 Simple Linear Regression](#node-73smgnz) | [▶ Video 2](https://www.youtube.com/watch?v=V-6BNavEGgU) |
-| 6 | [Two Steps of Regression Analysis](#node-7ilb1oo) |  |
-| 7 | [Figure 11.3.1 Vertical Distances for RSS](#node-g2r7hr9) |  |
-| 8 | [Horizontal Distance Least Squares Line](#node-2hdz214) |  |
-| 9 | [Least Squares Solutions vs Estimates](#node-p6369qb) |  |
-| 10 | [Best Linear Unbiased Estimators](#node-l6jbbvb) |  |
-| 11 | [Linear Unbiased Estimator for Slope](#node-9e061wl) |  |
-| 12 | [Best Linear Unbiased Estimator (BLUE)](#node-xyldl8i) | [▶ Video 3](https://www.youtube.com/watch?v=0QxT5Qi1RfE) |
-| 13 | [BLUE of Linear Estimators](#node-s1vw0l4) |  |
-| 14 | [Lemma 11.2.7 Contrast Maximization](#node-fgu25fe) | [▶ Video 4](https://www.youtube.com/watch?v=BnLldZjJnlc) · [▶ Video 5](https://www.youtube.com/watch?v=gpURGn0c_74)<br><sub>Chứng minh bất đẳng thức Cauchy-Schwarz không cần học thuộc lòng.</sub> |
-| 15 | [Application of Lemma 11.2.7](#node-q19qd3o) |  |
-| 16 | [Geometric Description of BLUE](#node-be2name) |  |
-| 17 | [Optimal Design for Slope Estimator](#node-akqu751) |  |
-| 18 | [Gauss-Markov Theorem and BLUE](#node-8ao1cbi) |  |
-| 19 | [Models and Distribution Assumptions](#node-a17n579) |  |
-| 20 | [Conditional Normal Model](#node-lur3wot) |  |
-| 21 | [Joint PDF for Linear Regression](#node-q4wudzl) |  |
-| 22 | [Bivariate Normal Model](#node-efv27w1) |  |
-| 23 | [Bivariate Normal Regression Model](#node-3wizpa4) |  |
-| 24 | [Estimation with Normal Errors](#node-c6564df) | [▶ Video 6](https://www.youtube.com/watch?v=dQ-blTqxLaM)<br><sub>Cách tìm ước lượng MLE cho α và β từ log-likelihood?</sub> |
-| 25 | [Lemma 11.3.2 Covariance of Linear Combinations](#node-26ktgyo) |  |
-| 26 | [Residuals and Bias in Variance](#node-zj557yy) |  |
-| 27 | [Theorem 11.3.3 Sampling Distributions of Estimators](#node-gytarq0) |  |
-| 28 | [Independence of Regression Estimators and S2](#node-0c21ixk) |  |
-| 29 | [Inference on Linear Regression Parameters](#node-tgodcuh) |  |
-| 30 | [Section 11.3 Simple Linear Regression](#node-0czbau8) |  |
-| 31 | [Regression and Residual Sum of Squares](#node-71s1z11) |  |
-| 32 | [Inference for Slope Parameter Beta](#node-ph4z8v7) | [▶ Video 7](https://www.youtube.com/watch?v=K8f2yncHnxg)<br><sub>Vì sao miền chấp nhận tạo ra khoảng tin cậy cho beta?</sub> |
-| 33 | [Estimation and Prediction at Specified x](#node-y5p4urs) | [▶ Video 8](https://youtu.be/Gyi8uj3s0e4)<br><sub>Làm sao xây dựng khoảng tin cậy cho alpha + beta x0?</sub> |
-| 34 | [Definition 11.3.5 Prediction Interval](#node-bdew5im) |  |
-| 35 | [Prediction Interval for New Observation](#node-en1koyf) |  |
-| 36 | [Simultaneous Estimation and Confidence Bands](#node-r89an6j) |  |
-| 37 | [Theorem 11.3.6 Simultaneous Inference](#node-66m6it1) |  |
+| | **Simple linear regression model** · Mô hình hồi quy tuyến tính đơn | |
+| 1 | [Regression model — definition and population regression function](#node-0xbdf1h)<br><sub>Mô hình hồi quy — định nghĩa và hàm hồi quy tổng thể</sub> |  |
+| 2 | [Regression model — predictor versus response variables](#node-jc8c4m4)<br><sub>Mô hình hồi quy — biến dự báo so với biến phản hồi</sub> |  |
+| 3 | [Regression model — linearity in parameters versus variables](#node-5swaigg)<br><sub>Mô hình hồi quy — tuyến tính theo tham số so với theo biến</sub> | [▶ Video 1](https://www.youtube.com/watch?v=26Q9kLHdbkc)<br><sub>Linear Regression and Conditional Expectation — Statistical Inference - Casella</sub> |
+| | **Example 11.3.1 — Predicting grape crops** · Ví dụ 11.3.1 — Dự đoán sản lượng nho | |
+| 4 | [Example 11.3.1 — grape harvest prediction data](#node-o9p0cdo)<br><sub>Ví dụ 11.3.1 — dữ liệu dự đoán sản lượng vụ nho</sub> |  |
+| | **Least squares estimation** · Ước lượng bình phương tối thiểu | |
+| 5 | [Least squares — two steps in regression analysis](#node-73smgnz)<br><sub>Bình phương tối thiểu — hai bước trong phân tích hồi quy</sub> | [▶ Video 2](https://www.youtube.com/watch?v=V-6BNavEGgU)<br><sub>Section 11.3 Simple Linear Regression — Statistical Inference - Casella</sub> |
+| 6 | [Least squares — summary statistics and sample sums of squares](#node-7ilb1oo)<br><sub>Bình phương tối thiểu — thống kê tóm tắt và tổng bình phương mẫu</sub> |  |
+| 7 | [Least squares — vertical distance minimization and solutions](#node-g2r7hr9)<br><sub>Bình phương tối thiểu — cực tiểu hóa khoảng cách đứng và nghiệm</sub> |  |
+| 8 | [Least squares — vertical versus horizontal distance lines](#node-2hdz214)<br><sub>Bình phương tối thiểu — đường hồi quy theo khoảng cách đứng và ngang</sub> |  |
+| 9 | [Least squares — mathematical solution versus statistical estimate](#node-p6369qb)<br><sub>Bình phương tối thiểu — nghiệm toán học so với ước lượng thống kê</sub> |  |
+| | **Best linear unbiased estimators** · Ước lượng tuyến tính không chệch tốt nhất | |
+| 10 | [BLUE — model assumptions for Gauss-Markov setup](#node-l6jbbvb)<br><sub>BLUE — giả định mô hình cho thiết lập Gauss-Markov</sub> |  |
+| 11 | [BLUE — unbiased linear estimator conditions for slope](#node-9e061wl)<br><sub>BLUE — điều kiện ước lượng tuyến tính không chệch cho hệ số góc</sub> |  |
+| 12 | [BLUE — minimum variance criterion for unbiased estimators](#node-xyldl8i)<br><sub>BLUE — tiêu chuẩn phương sai cực tiểu cho ước lượng không chệch</sub> | [▶ Video 3](https://www.youtube.com/watch?v=0QxT5Qi1RfE)<br><sub>Best Linear Unbiased Estimator (BLUE) — Statistical Inference - Casella</sub> |
+| 13 | [BLUE — variance expression of linear estimators](#node-s1vw0l4)<br><sub>BLUE — biểu thức phương sai của ước lượng tuyến tính</sub> |  |
+| 14 | [Lemma 11.2.7 — contrast maximization and Cauchy-Schwarz inequality](#node-fgu25fe)<br><sub>Bổ đề 11.2.7 — cực đại hóa tương phản và bất đẳng thức Cauchy-Schwarz</sub> | [▶ Video 4](https://www.youtube.com/watch?v=BnLldZjJnlc) · [▶ Video 5](https://www.youtube.com/watch?v=gpURGn0c_74)<br><sub>Lemma 11.2.7 Contrast Maximization — Statistical Inference - Casella</sub><br><sub>Chứng minh bất đẳng thức Cauchy-Schwarz không cần học thuộc lòng.</sub> |
+| 15 | [BLUE — derivation of optimal slope weights using Lemma 11.2.7](#node-q19qd3o)<br><sub>BLUE — tìm trọng số tối ưu cho hệ số góc bằng Bổ đề 11.2.7</sub> |  |
+| 16 | [BLUE — geometric interpretation as projection onto hyperplanes](#node-be2name)<br><sub>BLUE — ý nghĩa hình học là hình chiếu lên giao tuyến siêu phẳng</sub> |  |
+| 17 | [BLUE — optimal experimental design for minimizing slope variance](#node-akqu751)<br><sub>BLUE — thiết kế thực nghiệm tối ưu để cực tiểu phương sai hệ số góc</sub> |  |
+| 18 | [BLUE — gauss-Markov theorem for intercept estimator](#node-8ao1cbi)<br><sub>BLUE — định lý Gauss-Markov cho ước lượng hệ số chặn</sub> |  |
+| | **Normal regression models** · Các mô hình hồi quy chuẩn | |
+| 19 | [Normal models — comparison of distributional assumptions](#node-a17n579)<br><sub>Mô hình chuẩn — so sánh các giả định phân phối</sub> |  |
+| 20 | [Normal models — formulation of conditional normal model](#node-lur3wot)<br><sub>Mô hình chuẩn — thiết lập mô hình chuẩn có điều kiện</sub> |  |
+| 21 | [Normal models — joint likelihood under conditional normality](#node-q4wudzl)<br><sub>Mô hình chuẩn — hàm hợp lý đồng thời dưới điều kiện chuẩn</sub> |  |
+| 22 | [Normal models — bivariate normal data model](#node-efv27w1)<br><sub>Mô hình chuẩn — mô hình dữ liệu phân phối chuẩn hai chiều</sub> |  |
+| 23 | [Normal models — implied linear regression from bivariate normality](#node-3wizpa4)<br><sub>Mô hình chuẩn — hàm hồi quy tuyến tính từ phân phối chuẩn hai chiều</sub> |  |
+| | **Maximum likelihood estimation** · Ước lượng hợp lý cực đại | |
+| 24 | [ML estimation — derivation of likelihood equations for parameters](#node-c6564df)<br><sub>Ước lượng ML — thiết lập phương trình hợp lý cho các tham số</sub> | [▶ Video 6](https://www.youtube.com/watch?v=dQ-blTqxLaM)<br><sub>Cách tìm ước lượng MLE cho α và β từ log-likelihood?</sub> |
+| 25 | [Lemma 11.3.2 — covariance of linear combinations](#node-26ktgyo)<br><sub>Bổ đề 11.3.2 — hiệp phương sai của các tổ hợp tuyến tính</sub> |  |
+| 26 | [ML estimation — bias of error variance MLE and unbiased S²](#node-zj557yy)<br><sub>Ước lượng ML — độ chệch của MLE phương sai sai số và S² không chệch</sub> |  |
+| | **Theorem 11.3.3 — Sampling distributions** · Định lý 11.3.3 — Phân phối mẫu | |
+| 27 | [Theorem 11.3.3 — statement of distributions of α̂, β̂, S²](#node-gytarq0)<br><sub>Định lý 11.3.3 — phát biểu phân phối mẫu của α̂, β̂, S²</sub> |  |
+| 28 | [Theorem 11.3.3 — independence of regression estimators and S²](#node-0c21ixk)<br><sub>Định lý 11.3.3 — tính độc lập của các ước lượng hồi quy và S²</sub> |  |
+| 29 | [Theorem 11.3.3 — student's t pivots for α and β](#node-tgodcuh)<br><sub>Định lý 11.3.3 — đại lượng then chốt t của Student cho α và β</sub> |  |
+| | **Inferences about the slope β** · Suy luận về hệ số góc β | |
+| 30 | [Inference for β — hypothesis testing that slope equals zero](#node-0czbau8)<br><sub>Suy luận về β — kiểm định giả thuyết hệ số góc bằng 0</sub> |  |
+| 31 | [Inference for β — F test formulation and regression sum of squares](#node-71s1z11)<br><sub>Suy luận về β — dạng kiểm định F và tổng bình phương hồi quy</sub> |  |
+| 32 | [Inference for β — confidence interval construction for slope](#node-ph4z8v7)<br><sub>Suy luận về β — xây dựng khoảng tin cậy cho hệ số góc</sub> | [▶ Video 7](https://www.youtube.com/watch?v=K8f2yncHnxg)<br><sub>Vì sao miền chấp nhận tạo ra khoảng tin cậy cho beta?</sub> |
+| | **Estimation and prediction at x₀** · Ước lượng và dự đoán tại x₀ | |
+| 33 | [Prediction at x₀ — estimating mean response at x₀](#node-y5p4urs)<br><sub>Dự đoán tại x₀ — ước lượng đáp ứng trung bình tại x₀</sub> | [▶ Video 8](https://youtu.be/Gyi8uj3s0e4)<br><sub>Làm sao xây dựng khoảng tin cậy cho alpha + beta x0?</sub> |
+| 34 | [Definition 11.3.5 — definition of prediction interval](#node-bdew5im)<br><sub>Định nghĩa 11.3.5 — định nghĩa khoảng dự đoán</sub> |  |
+| 35 | [Prediction at x₀ — constructing prediction interval for new observation](#node-en1koyf)<br><sub>Dự đoán tại x₀ — xây dựng khoảng dự đoán cho quan sát mới</sub> |  |
+| | **Theorem 11.3.6 — Simultaneous confidence bands** · Định lý 11.3.6 — Dải tin cậy đồng thời | |
+| 36 | [Theorem 11.3.6 — pointwise intervals versus simultaneous bands](#node-r89an6j)<br><sub>Định lý 11.3.6 — khoảng từng điểm so với dải tin cậy đồng thời</sub> |  |
+| 37 | [Theorem 11.3.6 — simultaneous confidence band for entire regression line](#node-66m6it1)<br><sub>Định lý 11.3.6 — dải tin cậy đồng thời cho toàn bộ đường hồi quy</sub> |  |
 
 </details>
 
@@ -62,7 +72,8 @@
 
 <a id="node-0xbdf1h"></a>
 
-## Simple Linear Regression
+## Regression model — definition and population regression function
+<sub>Mô hình hồi quy — định nghĩa và hàm hồi quy tổng thể</sub>
 
 <p align="center"><kbd><img src="assets/l65ztblrfym.png" width="80%"></kbd></p>
 
@@ -113,13 +124,14 @@
 > **💡 Deeper notes**
 > - Trong thống kê cổ điển (fixed design), x_i thường được xem là các giá trị cố định được chọn trước thay vì biến ngẫu nhiên. Khi chuyển sang góc nhìn tổng quát hơn (random design như trong Bishop), ta viết rõ là kỳ vọng có điều kiện E[Y|X=x].
 
-**🔗 See also:** [Best Linear Unbiased Estimators](#node-l6jbbvb)
+**🔗 See also:** [BLUE — model assumptions for Gauss-Markov setup](#node-l6jbbvb)
 
 <br>
 
 <a id="node-jc8c4m4"></a>
 
-### Population Regression Function and Variables
+### Regression model — predictor versus response variables
+<sub>Mô hình hồi quy — biến dự báo so với biến phản hồi</sub>
 
 <p align="center"><kbd><img src="assets/s86b3cclu9d.png" width="80%"></kbd></p>
 
@@ -166,7 +178,8 @@
 
 <a id="node-5swaigg"></a>
 
-#### Linear Regression and Conditional Expectation
+#### Regression model — linearity in parameters versus variables
+<sub>Mô hình hồi quy — tuyến tính theo tham số so với theo biến</sub>
 
 > ▶ **Video 1/8** bắt đầu ở note này (note 3/37) · [Video 2 ↓](#node-73smgnz) · [🗺️ Bản đồ](#ban-do)
 
@@ -230,7 +243,8 @@
 
 <a id="node-o9p0cdo"></a>
 
-##### Example 11.3.1 Predicting Grape Crops
+##### Example 11.3.1 — grape harvest prediction data
+<sub>Ví dụ 11.3.1 — dữ liệu dự đoán sản lượng vụ nho</sub>
 
 <p align="center"><kbd><img src="assets/dnuasxfww9a.png" width="80%"></kbd></p>
 
@@ -254,7 +268,8 @@
 
 <a id="node-73smgnz"></a>
 
-###### Section 11.3 Simple Linear Regression
+###### Least squares — two steps in regression analysis
+<sub>Bình phương tối thiểu — hai bước trong phân tích hồi quy</sub>
 
 > ▶ **Video 2/8** bắt đầu ở note này (note 5/37) · [↑ Video 1](#node-5swaigg) · [Video 3 ↓](#node-xyldl8i) · [🗺️ Bản đồ](#ban-do)
 
@@ -312,13 +327,14 @@
 > **💡 Deeper notes**
 > - Ở bước suy diễn thống kê (bước 2), để thiết lập các kiểm định và khoảng tin cậy chính xác cho các tham số tổng thể α và β, ta thường giả định quan hệ kỳ vọng trong tổng thể thỏa mãn chính xác E[Y|X=x] = α + βx (đi kèm giả định về sai số) thay vì chỉ là xấp xỉ.
 
-**🔗 See also:** [Phân phối chuẩn hai biến](./45_covariance_correlation.md#node-ljt1bsi) · [Hội tụ phân phối có điều kiện](./45_covariance_correlation.md#node-g2hs1nk)
+**🔗 See also:** [Exercise 4.46 — means, variances, and covariance of linear transformations](./45_covariance_correlation.md#node-ljt1bsi) · [Theorem 4.5.11 — normal conditional distribution of Y given X = x](./45_covariance_correlation.md#node-g2hs1nk)
 
 <br>
 
 <a id="node-7ilb1oo"></a>
 
-###### Two Steps of Regression Analysis
+###### Least squares — summary statistics and sample sums of squares
+<sub>Bình phương tối thiểu — thống kê tóm tắt và tổng bình phương mẫu</sub>
 
 <p align="center"><kbd><img src="assets/uff97moaxxj.png" width="80%"></kbd></p>
 
@@ -371,13 +387,14 @@
 > **💡 Deeper notes**
 > - Công thức hệ số góc $b = S_{xy} / S_{xx}$ ngầm giả định $S_{xx} > 0$, tức các điểm dữ liệu $x_i$ không hoàn toàn trùng nhau (ít nhất có hai giá trị $x$ khác nhau).
 
-**🔗 See also:** [BLUE of Linear Estimators](#node-s1vw0l4) · [Estimation with Normal Errors](#node-c6564df)
+**🔗 See also:** [BLUE — variance expression of linear estimators](#node-s1vw0l4) · [ML estimation — derivation of likelihood equations for parameters](#node-c6564df)
 
 <br>
 
 <a id="node-g2r7hr9"></a>
 
-###### Figure 11.3.1 Vertical Distances for RSS
+###### Least squares — vertical distance minimization and solutions
+<sub>Bình phương tối thiểu — cực tiểu hóa khoảng cách đứng và nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/qy9dy0fuh2.png" width="80%"></kbd></p>
 
@@ -510,7 +527,8 @@
 
 <a id="node-2hdz214"></a>
 
-###### Horizontal Distance Least Squares Line
+###### Least squares — vertical versus horizontal distance lines
+<sub>Bình phương tối thiểu — đường hồi quy theo khoảng cách đứng và ngang</sub>
 
 <p align="center"><kbd><img src="assets/31qvzbnlr2.png" width="80%"></kbd></p>
 
@@ -567,7 +585,8 @@
 
 <a id="node-p6369qb"></a>
 
-###### Least Squares Solutions vs Estimates
+###### Least squares — mathematical solution versus statistical estimate
+<sub>Bình phương tối thiểu — nghiệm toán học so với ước lượng thống kê</sub>
 
 <p align="center"><kbd><img src="assets/pyq23c1dgea.png" width="80%"></kbd></p>
 
@@ -603,7 +622,8 @@
 
 <a id="node-l6jbbvb"></a>
 
-###### Best Linear Unbiased Estimators
+###### BLUE — model assumptions for Gauss-Markov setup
+<sub>BLUE — giả định mô hình cho thiết lập Gauss-Markov</sub>
 
 <p align="center"><kbd><img src="assets/7yzz0mpqg7f.png" width="80%"></kbd></p>
 
@@ -699,13 +719,14 @@
 > **💡 Deeper notes**
 > - Trong thiết kế thực nghiệm với $x_i$ cố định (fixed-X design), việc các sai số $\epsilon_i$ không tương quan dẫn trực tiếp đến các $Y_i$ không tương quan; nếu mở rộng sang mô hình $X$ ngẫu nhiên (random design), ta thường cần điều kiện kỳ vọng có điều kiện $E[\epsilon|X]=0$ và các cặp $(X_i, Y_i)$ độc lập.
 
-**🔗 See also:** [Simple Linear Regression](#node-0xbdf1h)
+**🔗 See also:** [Regression model — definition and population regression function](#node-0xbdf1h)
 
 <br>
 
 <a id="node-9e061wl"></a>
 
-###### Linear Unbiased Estimator for Slope
+###### BLUE — unbiased linear estimator conditions for slope
+<sub>BLUE — điều kiện ước lượng tuyến tính không chệch cho hệ số góc</sub>
 
 <p align="center"><kbd><img src="assets/vm8bd7fm619.png" width="80%"></kbd></p>
 
@@ -774,7 +795,8 @@
 
 <a id="node-xyldl8i"></a>
 
-###### Best Linear Unbiased Estimator (BLUE)
+###### BLUE — minimum variance criterion for unbiased estimators
+<sub>BLUE — tiêu chuẩn phương sai cực tiểu cho ước lượng không chệch</sub>
 
 > ▶ **Video 3/8** bắt đầu ở note này (note 12/37) · [↑ Video 2](#node-73smgnz) · [Video 4 ↓](#node-fgu25fe) · [🗺️ Bản đồ](#ban-do)
 
@@ -934,7 +956,8 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 
 <a id="node-s1vw0l4"></a>
 
-###### BLUE of Linear Estimators
+###### BLUE — variance expression of linear estimators
+<sub>BLUE — biểu thức phương sai của ước lượng tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/chu05f305s4.png" width="80%"></kbd></p>
 
@@ -1015,13 +1038,14 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 > - Tài liệu gốc sử dụng ký hiệu S_{xY} (với Y viết hoa) để nhấn mạnh đây là biến ngẫu nhiên / ước lượng (estimator), phụ thuộc vào các biến ngẫu nhiên Y_i, khác với giá trị mẫu cụ thể S_{xy}.
 > - Đoạn văn bản chủ yếu tập trung chứng minh b là ước lượng tuyến tính không chệch tốt nhất (BLUE) của β dựa trên việc tối thiểu hóa tổng d_i^2.
 
-**🔗 See also:** [Two Steps of Regression Analysis](#node-7ilb1oo)
+**🔗 See also:** [Least squares — summary statistics and sample sums of squares](#node-7ilb1oo)
 
 <br>
 
 <a id="node-fgu25fe"></a>
 
-###### Lemma 11.2.7 Contrast Maximization
+###### Lemma 11.2.7 — contrast maximization and Cauchy-Schwarz inequality
+<sub>Bổ đề 11.2.7 — cực đại hóa tương phản và bất đẳng thức Cauchy-Schwarz</sub>
 
 > ▶ **Video 4–5/8** bắt đầu ở note này (note 14/37) · [↑ Video 3](#node-xyldl8i) · [Video 6 ↓](#node-c6564df) · [🗺️ Bản đồ](#ban-do)
 
@@ -1386,7 +1410,8 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 
 <a id="node-q19qd3o"></a>
 
-###### Application of Lemma 11.2.7
+###### BLUE — derivation of optimal slope weights using Lemma 11.2.7
+<sub>BLUE — tìm trọng số tối ưu cho hệ số góc bằng Bổ đề 11.2.7</sub>
 
 <p align="center"><kbd><img src="assets/ld8gf90z8nq.png" width="80%"></kbd></p>
 
@@ -1517,13 +1542,14 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 > **💡 Deeper notes**
 > - Điều kiện tồn tại K = 1/Sxx ngầm định rằng Sxx = Σ (xi - x̄)² > 0, nghĩa là các điểm dữ liệu xi không được hoàn toàn trùng nhau (không suy biến).
 
-**🔗 See also:** [Theorem 11.3.3 Sampling Distributions of Estimators](#node-gytarq0)
+**🔗 See also:** [Theorem 11.3.3 — statement of distributions of α̂, β̂, S²](#node-gytarq0)
 
 <br>
 
 <a id="node-be2name"></a>
 
-###### Geometric Description of BLUE
+###### BLUE — geometric interpretation as projection onto hyperplanes
+<sub>BLUE — ý nghĩa hình học là hình chiếu lên giao tuyến siêu phẳng</sub>
 
 <p align="center"><kbd><img src="assets/wjf86fkamz.png" width="80%"></kbd></p>
 
@@ -1564,7 +1590,8 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 
 <a id="node-akqu751"></a>
 
-###### Optimal Design for Slope Estimator
+###### BLUE — optimal experimental design for minimizing slope variance
+<sub>BLUE — thiết kế thực nghiệm tối ưu để cực tiểu phương sai hệ số góc</sub>
 
 <p align="center"><kbd><img src="assets/2cf9flekq5g.png" width="80%"></kbd></p>
 
@@ -1608,7 +1635,8 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 
 <a id="node-8ao1cbi"></a>
 
-###### Gauss-Markov Theorem and BLUE
+###### BLUE — gauss-Markov theorem for intercept estimator
+<sub>BLUE — định lý Gauss-Markov cho ước lượng hệ số chặn</sub>
 
 <p align="center"><kbd><img src="assets/6kkxpt5n8aj.png" width="80%"></kbd></p>
 
@@ -1630,7 +1658,8 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 
 <a id="node-a17n579"></a>
 
-###### Models and Distribution Assumptions
+###### Normal models — comparison of distributional assumptions
+<sub>Mô hình chuẩn — so sánh các giả định phân phối</sub>
 
 <p align="center"><kbd><img src="assets/2d3duq4fkn4.png" width="80%"></kbd></p>
 
@@ -1680,7 +1709,8 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 
 <a id="node-lur3wot"></a>
 
-###### Conditional Normal Model
+###### Normal models — formulation of conditional normal model
+<sub>Mô hình chuẩn — thiết lập mô hình chuẩn có điều kiện</sub>
 
 <p align="center"><kbd><img src="assets/nm7mmpnti3n.png" width="80%"></kbd></p>
 
@@ -1766,7 +1796,8 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 
 <a id="node-q4wudzl"></a>
 
-###### Joint PDF for Linear Regression
+###### Normal models — joint likelihood under conditional normality
+<sub>Mô hình chuẩn — hàm hợp lý đồng thời dưới điều kiện chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/6702ditiqb5.png" width="80%"></kbd></p>
 
@@ -1790,7 +1821,8 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 
 <a id="node-efv27w1"></a>
 
-###### Bivariate Normal Model
+###### Normal models — bivariate normal data model
+<sub>Mô hình chuẩn — mô hình dữ liệu phân phối chuẩn hai chiều</sub>
 
 <p align="center"><kbd><img src="assets/nvkt4fr1ih.png" width="80%"></kbd></p>
 
@@ -1823,7 +1855,8 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 
 <a id="node-3wizpa4"></a>
 
-###### Bivariate Normal Regression Model
+###### Normal models — implied linear regression from bivariate normality
+<sub>Mô hình chuẩn — hàm hồi quy tuyến tính từ phân phối chuẩn hai chiều</sub>
 
 <p align="center"><kbd><img src="assets/1xg46xfncz5.png" width="80%"></kbd></p>
 
@@ -1872,7 +1905,8 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 
 <a id="node-c6564df"></a>
 
-###### Estimation with Normal Errors
+###### ML estimation — derivation of likelihood equations for parameters
+<sub>Ước lượng ML — thiết lập phương trình hợp lý cho các tham số</sub>
 
 > ▶ **Video 6/8** bắt đầu ở note này (note 24/37) · [↑ Video 4](#node-fgu25fe) · [Video 7 ↓](#node-ph4z8v7) · [🗺️ Bản đồ](#ban-do)
 
@@ -2269,13 +2303,14 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 > **💡 Deeper notes**
 > - Để tìm nghiệm MLE của σ², bạn thay α̂ và β̂ vừa tìm được vào log-likelihood, lấy đạo hàm theo σ² (hoặc σ) và cho bằng 0 sẽ thu được công thức σ̂² = (1/n) RSS. Chú ý rằng đây là ước lượng chệch (biased), khác với ước lượng không chệch s² = RSS / (n - 2).
 
-**🔗 See also:** [Two Steps of Regression Analysis](#node-7ilb1oo) · [Regression and Residual Sum of Squares](#node-71s1z11)
+**🔗 See also:** [Least squares — summary statistics and sample sums of squares](#node-7ilb1oo) · [Inference for β — F test formulation and regression sum of squares](#node-71s1z11)
 
 <br>
 
 <a id="node-26ktgyo"></a>
 
-###### Lemma 11.3.2 Covariance of Linear Combinations
+###### Lemma 11.3.2 — covariance of linear combinations
+<sub>Bổ đề 11.3.2 — hiệp phương sai của các tổ hợp tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/f33qm04tbcj.png" width="80%"></kbd></p>
 
@@ -2299,13 +2334,14 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 >
 > Vui lòng nhập lời giải thích của bạn để được chấm điểm.
 
-**🔗 See also:** [Độc lập trung bình phương sai](./53_sampling_from_the_normal_distribution.md#node-qx3kch2) · [Independence of Regression Estimators and S2](#node-0c21ixk)
+**🔗 See also:** [Lemma 5.3.3 — statement: independence of linear combinations via covariance](./53_sampling_from_the_normal_distribution.md#node-qx3kch2) · [Theorem 11.3.3 — independence of regression estimators and S²](#node-0c21ixk)
 
 <br>
 
 <a id="node-zj557yy"></a>
 
-###### Residuals and Bias in Variance
+###### ML estimation — bias of error variance MLE and unbiased S²
+<sub>Ước lượng ML — độ chệch của MLE phương sai sai số và S² không chệch</sub>
 
 <p align="center"><kbd><img src="assets/kk4dyxx4n6e.png" width="80%"></kbd></p>
 
@@ -2342,13 +2378,14 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 > **💡 Deeper notes**
 > - Trong bài toán ML tổng quát Ti ~ Normal(wᵀxi, 1/β) với w có d chiều, số bậc tự do bị mất bằng d (thay vì 2 như trong hồi quy đơn biến), khi đó E[1/β_ML] = [(n-d)/n](1/β).
 
-**🔗 See also:** [Independence of Regression Estimators and S2](#node-0c21ixk) · [Regression and Residual Sum of Squares](#node-71s1z11)
+**🔗 See also:** [Theorem 11.3.3 — independence of regression estimators and S²](#node-0c21ixk) · [Inference for β — F test formulation and regression sum of squares](#node-71s1z11)
 
 <br>
 
 <a id="node-gytarq0"></a>
 
-###### Theorem 11.3.3 Sampling Distributions of Estimators
+###### Theorem 11.3.3 — statement of distributions of α̂, β̂, S²
+<sub>Định lý 11.3.3 — phát biểu phân phối mẫu của α̂, β̂, S²</sub>
 
 <p align="center"><kbd><img src="assets/axddywm7j15.png" width="80%"></kbd></p>
 
@@ -2631,13 +2668,14 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 > - Khi xét tính độc lập từ tính không tương quan (uncorrelated), điều kiện cần là các biến ngẫu nhiên phải có phân phối chuẩn đồng thời (jointly normal); trong mô hình hồi quy, điều này được đảm bảo do giả định các sai số/quan sát độc lập ngay từ đầu.
 > - Đoạn cuối bạn ghi chú sẽ dùng Bổ đề 11.3.2 để tính Cov(alpha mũ, beta mũ), lưu ý bổ đề này thường dựa trên công thức Cov(sum a_i Y_i, sum b_i Y_i) = sigma^2 sum a_i b_i khi các Y_i độc lập.
 
-**🔗 See also:** [Application of Lemma 11.2.7](#node-q19qd3o) · [Estimation and Prediction at Specified x](#node-y5p4urs)
+**🔗 See also:** [BLUE — derivation of optimal slope weights using Lemma 11.2.7](#node-q19qd3o) · [Prediction at x₀ — estimating mean response at x₀](#node-y5p4urs)
 
 <br>
 
 <a id="node-0c21ixk"></a>
 
-###### Independence of Regression Estimators and S2
+###### Theorem 11.3.3 — independence of regression estimators and S²
+<sub>Định lý 11.3.3 — tính độc lập của các ước lượng hồi quy và S²</sub>
 
 <p align="center"><kbd><img src="assets/fyxcnrtygot.png" width="80%"></kbd></p>
 
@@ -2747,13 +2785,14 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 > **💡 Deeper notes**
 > - Để suy ra S² độc lập với (α̂, β̂), về mặt chặt chẽ cần vector phần dư (ε̂₁, ..., ε̂_n) độc lập đồng thời (jointly independent) với (α̂, β̂), chứ không chỉ là độc lập đôi một (pairwise independence). Tuy nhiên, vì đây là vector chuẩn nhiều chiều nên hiệp phương sai bằng 0 với mọi thành phần đảm bảo được tính độc lập đồng thời này.
 
-**🔗 See also:** [Độc lập trung bình phương sai](./53_sampling_from_the_normal_distribution.md#node-qx3kch2) · [Lemma 11.3.2 Covariance of Linear Combinations](#node-26ktgyo) · [Residuals and Bias in Variance](#node-zj557yy)
+**🔗 See also:** [Lemma 5.3.3 — statement: independence of linear combinations via covariance](./53_sampling_from_the_normal_distribution.md#node-qx3kch2) · [Lemma 11.3.2 — covariance of linear combinations](#node-26ktgyo) · [ML estimation — bias of error variance MLE and unbiased S²](#node-zj557yy)
 
 <br>
 
 <a id="node-tgodcuh"></a>
 
-###### Inference on Linear Regression Parameters
+###### Theorem 11.3.3 — student's t pivots for α and β
+<sub>Định lý 11.3.3 — đại lượng then chốt t của Student cho α và β</sub>
 
 <p align="center"><kbd><img src="assets/o5eftls78k.png" width="80%"></kbd></p>
 
@@ -2866,7 +2905,8 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 
 <a id="node-0czbau8"></a>
 
-###### Section 11.3 Simple Linear Regression
+###### Inference for β — hypothesis testing that slope equals zero
+<sub>Suy luận về β — kiểm định giả thuyết hệ số góc bằng 0</sub>
 
 <p align="center"><kbd><img src="assets/ji04haxl3dr.png" width="80%"></kbd></p>
 
@@ -3013,13 +3053,14 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 > - Ký hiệu alpha bị trùng lặp giữa hệ số chặn (intercept) của hồi quy tuyến tính và mức ý nghĩa kiểm định (significance level). Khi viết công thức tính xác suất lỗi loại I, nên ký hiệu phân biệt (ví dụ alpha_level hoặc alpha_0) để tránh nhầm lẫn.
 > - Trong không gian tham số H0: beta = 0, H0 là giả thuyết phức (composite hypothesis) do còn chứa các tham số phụ (nuisance parameters) là alpha (intercept) và sigma^2; tuy nhiên do thống kê kiểm định là một pivotal quantity dưới H0 nên xác suất không phụ thuộc vào các tham số này.
 
-**🔗 See also:** [Phân phối F và Đối xứng Cầu](./53_sampling_from_the_normal_distribution.md#node-hd9jnpj) · [Tính chất phân phối F và t](./53_sampling_from_the_normal_distribution.md#node-85e946b) · [Testing Linear Combinations of Means](./111_2_introduction_one_way_anova.md#node-gjyj05b)
+**🔗 See also:** [F distribution — definition and PDF of Snedecor's F distribution](./53_sampling_from_the_normal_distribution.md#node-hd9jnpj) · [Theorem 5.3.8 — relations between F, t, and beta distributions](./53_sampling_from_the_normal_distribution.md#node-85e946b) · [Theorem 11.2.6 — deriving the t-test via likelihood ratio test](./111_2_introduction_one_way_anova.md#node-gjyj05b)
 
 <br>
 
 <a id="node-71s1z11"></a>
 
-###### Regression and Residual Sum of Squares
+###### Inference for β — F test formulation and regression sum of squares
+<sub>Suy luận về β — dạng kiểm định F và tổng bình phương hồi quy</sub>
 
 <p align="center"><kbd><img src="assets/dii0sy1jhxk.png" width="80%"></kbd></p>
 
@@ -3184,13 +3225,14 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 > - Đẳng thức phân rã tổng bình phương TSS = RegSS + RSS chỉ giữ được khi mô hình có hệ số chặn (intercept α̂), bởi vì hệ số chặn đảm bảo điều kiện trực giao (cross-term biến mất: Σ (ŷi - ȳ)(yi - ŷi) = 0).
 > - Trong hồi quy tuyến tính đơn, r² trùng với bình phương hệ số tương quan mẫu của Pearson giữa x và y: r² = Sxy² / (Sxx * Syy).
 
-**🔗 See also:** [Estimation with Normal Errors](#node-c6564df) · [Residuals and Bias in Variance](#node-zj557yy)
+**🔗 See also:** [ML estimation — derivation of likelihood equations for parameters](#node-c6564df) · [ML estimation — bias of error variance MLE and unbiased S²](#node-zj557yy)
 
 <br>
 
 <a id="node-ph4z8v7"></a>
 
-###### Inference for Slope Parameter Beta
+###### Inference for β — confidence interval construction for slope
+<sub>Suy luận về β — xây dựng khoảng tin cậy cho hệ số góc</sub>
 
 > ▶ **Video 7/8** bắt đầu ở note này (note 32/37) · [↑ Video 6](#node-c6564df) · [Video 8 ↓](#node-y5p4urs) · [🗺️ Bản đồ](#ban-do)
 
@@ -3485,13 +3527,14 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 > **💡 Deeper notes**
 > - Vì thống kê T tuân theo phân phối liên tục (Student's t), việc lấy dấu bất đẳng thức ngặt (<, >) hay không ngặt (≤, ≥) ở biên không làm thay đổi độ đo xác suất cũng như độ tin cậy của khoảng.
 
-**🔗 See also:** [Liên hệ Kiểm định - Tin cậy](./92_methods_of_finding_interval_estimators.md#node-v7ov102)
+**🔗 See also:** [Theorem 9.2.2 — statement: inverting level α acceptance regions](./92_methods_of_finding_interval_estimators.md#node-v7ov102)
 
 <br>
 
 <a id="node-y5p4urs"></a>
 
-###### Estimation and Prediction at Specified x
+###### Prediction at x₀ — estimating mean response at x₀
+<sub>Dự đoán tại x₀ — ước lượng đáp ứng trung bình tại x₀</sub>
 
 > ▶ **Video 8/8** bắt đầu ở note này (note 33/37) · [↑ Video 7](#node-ph4z8v7) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -3801,13 +3844,14 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 > **💡 Deeper notes**
 > - Phần biến đổi đại số của Var(α̂ + β̂ x₀) được bạn chủ động để lại tính sau; nếu cần chứng minh đầy đủ, việc sử dụng Cov(α̂, β̂) = -x̄σ²/Sxx và Var(α̂) = (σ²/n)(∑xᵢ²/Sxx) như trong giáo trình sẽ hoàn thiện 100% dẫn xuất.
 
-**🔗 See also:** [Theorem 11.3.3 Sampling Distributions of Estimators](#node-gytarq0)
+**🔗 See also:** [Theorem 11.3.3 — statement of distributions of α̂, β̂, S²](#node-gytarq0)
 
 <br>
 
 <a id="node-bdew5im"></a>
 
-###### Definition 11.3.5 Prediction Interval
+###### Definition 11.3.5 — definition of prediction interval
+<sub>Định nghĩa 11.3.5 — định nghĩa khoảng dự đoán</sub>
 
 <p align="center"><kbd><img src="assets/s7v67j9xcl.png" width="80%"></kbd></p>
 
@@ -3856,7 +3900,8 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 
 <a id="node-en1koyf"></a>
 
-###### Prediction Interval for New Observation
+###### Prediction at x₀ — constructing prediction interval for new observation
+<sub>Dự đoán tại x₀ — xây dựng khoảng dự đoán cho quan sát mới</sub>
 
 <p align="center"><kbd><img src="assets/rkidoz5btrr.png" width="80%"></kbd></p>
 
@@ -4004,7 +4049,8 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 
 <a id="node-r89an6j"></a>
 
-###### Simultaneous Estimation and Confidence Bands
+###### Theorem 11.3.6 — pointwise intervals versus simultaneous bands
+<sub>Định lý 11.3.6 — khoảng từng điểm so với dải tin cậy đồng thời</sub>
 
 <p align="center"><kbd><img src="assets/fzamrdqy29f.png" width="80%"></kbd></p>
 
@@ -4109,7 +4155,8 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 
 <a id="node-66m6it1"></a>
 
-###### Theorem 11.3.6 Simultaneous Inference
+###### Theorem 11.3.6 — simultaneous confidence band for entire regression line
+<sub>Định lý 11.3.6 — dải tin cậy đồng thời cho toàn bộ đường hồi quy</sub>
 
 <p align="center"><kbd><img src="assets/zt65mukx1b.png" width="80%"></kbd></p>
 
