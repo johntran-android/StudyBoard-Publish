@@ -12,18 +12,23 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Hội tụ toàn cục điểm Cauchy](#node-edr7lqw) |
-| 2 | [Mức giảm Dogleg và Wolfe, (4.20)](#node-flrtdwa) |
-| 3 | [Lemma 4.3: Cauchy point thỏa điều kiện giảm đủ](#node-csq4ymh) |
-| 4 | [Theorem 4.4 về điều kiện giảm đủ của pk khi tương quan với Cauchy point](#node-1evgr39) |
-| 5 | [Đại ý là dogleg và 2D subspace method thỏa.](#node-29hd8yy) |
-| 6 | [Convergence to Stationary Points](#node-k0era47) |
-| 7 | [Một số giả định trước khi đi vào phân tích](#node-5e0rp1k) |
-| 8 | [Theorem 4.5](#node-fg12jtm) |
-| 9 | [Chứng minh theorem 4.5](#node-oli585n) |
-| 10 | [Chứng minh theorem 4.5 (cont 1)](#node-c4u2j3o) |
-| 11 | [Chứng minh theorem 4.5 (cont 2)](#node-ke89jtq) |
-| 12 | [Theorem 4.6 #QUAY LẠI SAU](#node-i5wiv3l) |
+| | **Lemma 4.3 — Cauchy step decrease** · Bổ đề 4.3 — Mức giảm của bước Cauchy |
+| 1 | [Lemma 4.3 — motivation: role of Cauchy point in global convergence](#node-edr7lqw)<br><sub>Bổ đề 4.3 — động lực: vai trò điểm Cauchy trong hội tụ toàn cục</sub> |
+| 2 | [Lemma 4.3 — definition: sufficient reduction condition (4.20)](#node-flrtdwa)<br><sub>Bổ đề 4.3 — định nghĩa: điều kiện giảm đủ (4.20)</sub> |
+| 3 | [Lemma 4.3 — statement: cauchy step satisfies sufficient reduction](#node-csq4ymh)<br><sub>Bổ đề 4.3 — phát biểu: bước Cauchy thỏa mãn điều kiện giảm đủ</sub> |
+| | **Theorem 4.4 — sufficient reduction from Cauchy decrease** · Định lý 4.4 — giảm đủ từ mức giảm của Cauchy |
+| 4 | [Theorem 4.4 — statement and proof](#node-1evgr39)<br><sub>Định lý 4.4 — phát biểu và chứng minh</sub> |
+| 5 | [Theorem 4.4 — application to dogleg and 2D subspace methods](#node-29hd8yy)<br><sub>Định lý 4.4 — áp dụng cho phương pháp dogleg và không gian con 2D</sub> |
+| | **Global convergence framework and assumptions** · Khung hội tụ toàn cục và các giả thiết |
+| 6 | [Convergence framework — trust-region algorithm parameter variations](#node-k0era47)<br><sub>Khung hội tụ — các biến thể tham số của thuật toán trust-region</sub> |
+| 7 | [Convergence framework — assumptions on boundedness and step lengths](#node-5e0rp1k)<br><sub>Khung hội tụ — các giả thiết về tính bị chặn và độ dài bước</sub> |
+| | **Theorem 4.5 — global convergence with η = 0** · Định lý 4.5 — hội tụ toàn cục với η = 0 |
+| 8 | [Theorem 4.5 — statement](#node-fg12jtm)<br><sub>Định lý 4.5 — phát biểu</sub> |
+| 9 | [Theorem 4.5 — proof (1/3): taylor bound on predicted reduction error](#node-oli585n)<br><sub>Định lý 4.5 — chứng minh (1/3): chặn sai số giảm dự đoán qua Taylor</sub> |
+| 10 | [Theorem 4.5 — proof (2/3): bound under non-vanishing gradient assumption](#node-c4u2j3o)<br><sub>Định lý 4.5 — chứng minh (2/3): đánh giá dưới giả định gradient không triệt tiêu</sub> |
+| 11 | [Theorem 4.5 — proof (3/3): contradiction on trust-region radius](#node-ke89jtq)<br><sub>Định lý 4.5 — chứng minh (3/3): mâu thuẫn về bán kính trust-region</sub> |
+| | **Theorem 4.6 — global convergence with η 0** · Định lý 4.6 — hội tụ toàn cục với η 0 |
+| 12 | [Theorem 4.6 — proof: neighborhood analysis around non-stationary point](#node-i5wiv3l)<br><sub>Định lý 4.6 — chứng minh: phân tích lân cận quanh điểm không dừng</sub> |
 
 ---
 
@@ -36,7 +41,8 @@
 
 <a id="node-edr7lqw"></a>
 
-## Hội tụ toàn cục điểm Cauchy
+## Lemma 4.3 — motivation: role of Cauchy point in global convergence
+<sub>Bổ đề 4.3 — động lực: vai trò điểm Cauchy trong hội tụ toàn cục</sub>
 
 <p align="center"><kbd><img src="assets/k26h25yyq0m.png" width="80%"></kbd></p>
 
@@ -60,13 +66,14 @@
 >
 > Bài phân tích rất chính xác và sâu sắc, không chỉ dịch đúng nội dung mà còn giải thích rõ ràng cách xây dựng Cauchy point, thể hiện sự hiểu biết vững chắc về chủ đề. Cần lưu ý thống nhất ký hiệu (ví dụ t và τ) để đảm bảo tính mạch lạc tối đa.
 
-**🔗 See also:** [Algorithm 4.1 (Trust Region)](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-c4gu30d)
+**🔗 See also:** [Algorithm 4.1 — statement and step-acceptance mechanism](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-c4gu30d)
 
 <br>
 
 <a id="node-flrtdwa"></a>
 
-### Mức giảm Dogleg và Wolfe, (4.20)
+### Lemma 4.3 — definition: sufficient reduction condition (4.20)
+<sub>Bổ đề 4.3 — định nghĩa: điều kiện giảm đủ (4.20)</sub>
 
 <p align="center"><kbd><img src="assets/gujgltq9cs7.png" width="80%"></kbd></p>
 
@@ -91,13 +98,14 @@
 >
 > Bản tóm tắt rất chính xác, đặc biệt là phần diễn giải về mối liên hệ với điều kiện Wolfe đầu tiên và sự tỉ lệ với gradient và kích thước bước, thể hiện sự hiểu biết sâu sắc. Tuy nhiên, việc đưa thêm thông tin không có trong đoạn văn được đánh dấu ("có 3 phương pháp thuộc dạng Improving Cauchy point...") cần được cân nhắc lại khi chỉ tóm tắt một đoạn văn cụ thể. Cụm từ "Là sao nhỉ" cũng quá thân mật cho một ghi chú học thuật.
 
-**🔗 See also:** [Theorem 4.5](#node-fg12jtm) · [Convergence of algorithms based on nearly exact solution](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-tr8868m) · [4.52a và 4.52b đại ý là điều kiện mà ta sẽ đặt ra cho bài toán subproblem giúp đảm bảo sự hội tụ toàn cục của cả bài toán trust region](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-rnxo6wt)
+**🔗 See also:** [Theorem 4.5 — statement](#node-fg12jtm) · [Theorem 4.8 — motivation and nearly exact solution criteria](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-tr8868m) · [Theorem 4.8 — conditions (4.52) and saddle point avoidance](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-rnxo6wt)
 
 <br>
 
 <a id="node-csq4ymh"></a>
 
-#### Lemma 4.3: Cauchy point thỏa điều kiện giảm đủ
+#### Lemma 4.3 — statement: cauchy step satisfies sufficient reduction
+<sub>Bổ đề 4.3 — phát biểu: bước Cauchy thỏa mãn điều kiện giảm đủ</sub>
 
 <p align="center"><kbd><img src="assets/b6k8fjtt4gs.png" width="80%"></kbd></p>
 
@@ -291,13 +299,14 @@
 > - Sinh viên đã giải thích rất rõ ràng ý nghĩa của `mk(0) - mk(pk)` và mối quan hệ của nó với giá trị hàm mục tiêu tại `xk` và `xk + pk`.
 > - Sinh viên đã định nghĩa chuẩn ma trận `||B||` một cách chính xác là "stretch factor lớn nhất".
 
-**🔗 See also:** [Công thức Cauchy point](./41_trust_region_methods_algorithms_based_on_the_cauchy_point.md#node-06f2kv1)
+**🔗 See also:** [Cauchy point — derivation of optimal scalar τ and final formula](./41_trust_region_methods_algorithms_based_on_the_cauchy_point.md#node-06f2kv1)
 
 <br>
 
 <a id="node-1evgr39"></a>
 
-##### Theorem 4.4 về điều kiện giảm đủ của pk khi tương quan với Cauchy point
+##### Theorem 4.4 — statement and proof
+<sub>Định lý 4.4 — phát biểu và chứng minh</sub>
 
 <p align="center"><kbd><img src="assets/n3co82x40ye.png" width="80%"></kbd></p>
 
@@ -331,7 +340,8 @@
 
 <a id="node-29hd8yy"></a>
 
-###### Đại ý là dogleg và 2D subspace method thỏa.
+###### Theorem 4.4 — application to dogleg and 2D subspace methods
+<sub>Định lý 4.4 — áp dụng cho phương pháp dogleg và không gian con 2D</sub>
 
 <p align="center"><kbd><img src="assets/7i0dd2qb69r.png" width="80%"></kbd></p>
 
@@ -342,7 +352,8 @@
 
 <a id="node-k0era47"></a>
 
-###### Convergence to Stationary Points
+###### Convergence framework — trust-region algorithm parameter variations
+<sub>Khung hội tụ — các biến thể tham số của thuật toán trust-region</sub>
 
 <p align="center"><kbd><img src="assets/of9u4ub95m.png" width="80%"></kbd></p>
 
@@ -365,13 +376,14 @@
 >
 > Thế thì, tác giả nói, ở case thứ nhất ta có thể chứng minh chuỗi gradient gj sẽ hội tụ về 0, và với case sau (nghiêm ngặt hơn) thì thậm chí ta còn có kết quả tốt hơn.
 
-**🔗 See also:** [Algorithm 4.1 (Trust Region)](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-c4gu30d)
+**🔗 See also:** [Algorithm 4.1 — statement and step-acceptance mechanism](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-c4gu30d)
 
 <br>
 
 <a id="node-5e0rp1k"></a>
 
-###### Một số giả định trước khi đi vào phân tích
+###### Convergence framework — assumptions on boundedness and step lengths
+<sub>Khung hội tụ — các giả thiết về tính bị chặn và độ dài bước</sub>
 
 <p align="center"><kbd><img src="assets/u8rdwg7bnqn.png" width="80%"></kbd></p>
 
@@ -398,7 +410,8 @@
 
 <a id="node-fg12jtm"></a>
 
-###### Theorem 4.5
+###### Theorem 4.5 — statement
+<sub>Định lý 4.5 — phát biểu</sub>
 
 <p align="center"><kbd><img src="assets/2cuevszgtbj.png" width="80%"></kbd></p>
 
@@ -425,13 +438,14 @@
 >
 > Chú ý đây là liminf tức là giới hạn dưới.
 
-**🔗 See also:** [Mức giảm Dogleg và Wolfe, (4.20)](#node-flrtdwa) · [Convergence of algorithms based on nearly exact solution](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-tr8868m)
+**🔗 See also:** [Lemma 4.3 — definition: sufficient reduction condition (4.20)](#node-flrtdwa) · [Theorem 4.8 — motivation and nearly exact solution criteria](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-tr8868m)
 
 <br>
 
 <a id="node-oli585n"></a>
 
-###### Chứng minh theorem 4.5
+###### Theorem 4.5 — proof (1/3): taylor bound on predicted reduction error
+<sub>Định lý 4.5 — chứng minh (1/3): chặn sai số giảm dự đoán qua Taylor</sub>
 
 <p align="center"><kbd><img src="assets/ec76kvxcb4d.png" width="80%"></kbd></p>
 
@@ -591,13 +605,14 @@
 >
 > Phần chứng minh của bạn rất chi tiết và thể hiện sự hiểu biết sâu sắc về các định lý cơ bản như Định lý cơ bản của Giải tích (FTC) và tính chất Lipschitz. Đặc biệt, việc bạn tự mình dẫn ra công thức Taylor dạng tích phân và chỉ ra sự thiếu chính xác trong cách đặt câu "for some t ∈ (0,1)" trong văn bản gốc là điểm rất ấn tượng. Tuy nhiên, trong bước đánh giá cận trên cho hạng tử thứ hai của bất đẳng thức (4.27), mặc dù kết quả cuối cùng khớp với văn bản gốc, việc chuyển từ ∫t dt = 1/2 sang ≤ ∫1 dt = 1 khiến cho việc suy luận thiếu chặt chẽ. Cụ thể, sau khi tính được ∫0:1 t dt = 1/2, hạng tử chính xác phải là (β1/2)||pk||^2. Việc dùng cận lỏng hơn (≤ β1||pk||^2) là đúng về mặt toán học, nhưng một bài chứng minh chặt chẽ sẽ hoặc giữ nguyên cận chặt nhất hoặc giải thích rõ ràng lý do sử dụng cận lỏng hơn. Hãy chú ý hơn đến sự chính xác và chặt chẽ trong từng bước toán học.
 
-**🔗 See also:** [Outline of the trust-region method](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-464kbau) · [Theorem 2.1 Taylor's theorem, Taylor theorem](./21_funds_of_unconstrained_optim_whats_solution.md#node-zekxi9u)
+**🔗 See also:** [Algorithm 4.1 — general outline and motivation](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-464kbau) · [Theorem 2.1 — multivariate mean value theorem derivation](./21_funds_of_unconstrained_optim_whats_solution.md#node-zekxi9u)
 
 <br>
 
 <a id="node-c4u2j3o"></a>
 
-###### Chứng minh theorem 4.5 (cont 1)
+###### Theorem 4.5 — proof (2/3): bound under non-vanishing gradient assumption
+<sub>Định lý 4.5 — chứng minh (2/3): đánh giá dưới giả định gradient không triệt tiêu</sub>
 
 <p align="center"><kbd><img src="assets/ta7949t7z4a.png" width="80%"></kbd></p>
 
@@ -643,7 +658,8 @@
 
 <a id="node-ke89jtq"></a>
 
-###### Chứng minh theorem 4.5 (cont 2)
+###### Theorem 4.5 — proof (3/3): contradiction on trust-region radius
+<sub>Định lý 4.5 — chứng minh (3/3): mâu thuẫn về bán kính trust-region</sub>
 
 <p align="center"><kbd><img src="assets/yotc1usayb.png" width="80%"></kbd></p>
 
@@ -734,7 +750,8 @@
 
 <a id="node-i5wiv3l"></a>
 
-###### Theorem 4.6 #QUAY LẠI SAU
+###### Theorem 4.6 — proof: neighborhood analysis around non-stationary point
+<sub>Định lý 4.6 — chứng minh: phân tích lân cận quanh điểm không dừng</sub>
 
 <p align="center"><kbd><img src="assets/87gq2edwcs.png" width="80%"></kbd></p>
 
@@ -758,7 +775,7 @@
 >
 > #QUAY LẠI SAU
 
-**🔗 See also:** [Convergence of algorithms based on nearly exact solution](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-tr8868m)
+**🔗 See also:** [Theorem 4.8 — motivation and nearly exact solution criteria](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-tr8868m)
 
 <br>
 
