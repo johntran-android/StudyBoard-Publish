@@ -8,11 +8,13 @@
 
 ### 🗺️ Bản đồ mục này
 
-**3 note · 3 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**3 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [Fisher's Linear Discriminant](#node-kvwpq0a) · ▶ [Video 1: Fisher's Linear Discriminant](https://www.youtube.com/watch?v=9rn2c18KCbI)
-2. [The Fisher Criterion](#node-vhsr51g) · ▶ [Video 2: The Fisher Criterion](https://www.youtube.com/watch?v=XWXHBKtAWK0)
-3. [Fisher's Linear Discriminant Projection](#node-6pxgyiw) · ▶ [Video 3: Fisher's Linear Discriminant Projection](https://www.youtube.com/watch?v=fuo5lM8PyCk)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Fisher's Linear Discriminant](#node-kvwpq0a) | [▶ Video 1](https://www.youtube.com/watch?v=9rn2c18KCbI) |
+| 2 | [The Fisher Criterion](#node-vhsr51g) | [▶ Video 2](https://www.youtube.com/watch?v=XWXHBKtAWK0) |
+| 3 | [Fisher's Linear Discriminant Projection](#node-6pxgyiw) | [▶ Video 3](https://www.youtube.com/watch?v=fuo5lM8PyCk) |
 
 ---
 
