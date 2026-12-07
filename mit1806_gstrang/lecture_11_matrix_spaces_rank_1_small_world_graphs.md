@@ -3,6 +3,56 @@
 📊 **Progress:** `33` Notes | `34` Screenshots | `11` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**34 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 34 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Đại số tuyến tính Bài 11](#node-6yimf88) |
+| 2 | [Không gian ma trận](#node-q4jrt2z) |
+| 3 | [Không gian con ma trận](#node-rscfhbb) |
+| 4 | [Cơ sở không gian R³x3](#node-9ako3jo) |
+| 5 | [Số chiều không gian con](#node-8gda1z6) |
+| 6 | [Số chiều ma trận chéo](#node-dtpyrq9) |
+| 7 | [Hợp hai không gian con](#node-20agvz8) |
+| 8 | [Biểu diễn ma trận S+U](#node-ghiktqb) |
+| 9 | [Công thức cộng số chiều](#node-sxwwix6) |
+| 10 | [Công thức số chiều Grassmann](#node-ri2ahk4) |
+| 11 | [Nghiệm phương trình vi phân](#node-3yvsiaj) |
+| 12 | [Không gian vector hàm số](#node-08x65pz) |
+| 13 | [Hạng ma trận bằng một](#node-dsgo74o) |
+| 14 | [Không gian dòng và cột](#node-u7u0fel) |
+| 15 | [Tích ma trận cột-hàng](#node-tr5j7kf) |
+| 16 | [Ma trận rank-1 trong LoRA](#node-7gk57e5) |
+| 17 | [Ma trận hạng 1](#node-2dlvaq2) |
+| 18 | [Subspace ma trận hạng 4](#node-c01gf4n) |
+| 19 | [Hạng của tổng ma trận](#node-7kwg37n) |
+| 20 | [Ma trận rank và subspace](#node-pxve33a) |
+| 21 | [Không gian con của R4](#node-r8bu0wl) |
+| 22 | [Cơ sở và số chiều](#node-99doyu3) |
+| 23 | [Nullspace của tập hợp S](#node-k0vo80d) |
+| 24 | [Số chiều của Nullspace](#node-amu0lle) |
+| 25 | [Cơ sở của Nullspace](#node-30d7nqe) |
+| 26 | [Cơ sở không gian con S](#node-35iizs0) |
+| 27 | [Không gian cột C(A)](#node-heyh5a8) |
+| 28 | [Không gian cột C(A)](#node-lq805ld) |
+| 29 | [Left Nullspace N(Aᵀ)](#node-jy31k1q) |
+| 30 | [Nullspace của Aᵀ](#node-abdcf7y) |
+| 31 | [Fundamental Subspaces Matrix Dimensions](#node-i918k6o) |
+| 32 | [Đồ thị và Ma trận](#node-ddsi7qo) |
+| 33 | [Khái niệm đồ thị cơ bản](#node-kttqhwf) |
+| 34 | [Khoảng cách trong đồ thị](#node-ivf8ywo) |
+
+</details>
+
+---
+
 <a id="node-4n31leg"></a>
 
 <br>
