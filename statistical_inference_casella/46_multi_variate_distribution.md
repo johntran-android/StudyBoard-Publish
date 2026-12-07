@@ -1296,7 +1296,7 @@
 > **💡 Deeper notes**
 > - Cơ sở lý thuyết để kết luận Z có phân phối chuẩn từ việc đồng nhất mgf chính là định lý duy nhất (uniqueness theorem) của hàm sinh mô-men.
 
-**🔗 See also:** [Điều kiện độc lập tổ hợp Normal](./53_sampling_from_the_normal_distribution.md#node-91dxhtz) · [Oneway ANOVA Assumptions](./111_2_introduction_one_way_anova.md#node-tp60spi) · [Convolution of Probit and Gaussian *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/452_predictive_distribution.md#node-dtpl38s)
+**🔗 See also:** [Điều kiện độc lập tổ hợp Normal](./53_sampling_from_the_normal_distribution.md#node-91dxhtz) · [Oneway ANOVA Assumptions](./111_2_introduction_one_way_anova.md#node-tp60spi) · [Probit convolution — calculation via joint probabilities *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/452_predictive_distribution.md#node-dtpl38s)
 
 <br>
 
