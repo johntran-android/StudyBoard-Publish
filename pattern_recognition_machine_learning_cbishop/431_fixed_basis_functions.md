@@ -12,8 +12,10 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [4.3.1 Fixed Basis Functions](#node-khkob2k) | [▶ Video 1](https://www.youtube.com/watch?v=5kKAasvIeGI) |
-| 2 | [Limitations of Fixed Basis Functions](#node-z7yltj9) |  |
+| | **Section 4.3.1 — Fixed basis functions** · Mục 4.3.1 — Hàm cơ sở cố định | |
+| 1 | [Section 4.3.1 — feature space transformation and decision boundaries](#node-khkob2k)<br><sub>Mục 4.3.1 — biến đổi không gian đặc trưng và ranh giới quyết định</sub> | [▶ Video 1](https://www.youtube.com/watch?v=5kKAasvIeGI)<br><sub>4.3.1 Fixed Basis Functions — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Limitations of fixed basis functions** · Hạn chế của hàm cơ sở cố định | |
+| 2 | [Limitations — overlapping class-conditional densities and Bayes error](#node-z7yltj9)<br><sub>Hạn chế — mật độ có điều kiện chồng lấn và sai số Bayes</sub> |  |
 
 ---
 
@@ -23,7 +25,8 @@
 
 <a id="node-khkob2k"></a>
 
-## 4.3.1 Fixed Basis Functions
+## Section 4.3.1 — feature space transformation and decision boundaries
+<sub>Mục 4.3.1 — biến đổi không gian đặc trưng và ranh giới quyết định</sub>
 
 > ▶ **Video 1/1** bắt đầu ở note này (note 1/2) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -75,7 +78,8 @@
 
 <a id="node-z7yltj9"></a>
 
-### Limitations of Fixed Basis Functions
+### Limitations — overlapping class-conditional densities and Bayes error
+<sub>Hạn chế — mật độ có điều kiện chồng lấn và sai số Bayes</sub>
 
 <p align="center"><kbd><img src="assets/fvnswayfc25.png" width="80%"></kbd></p>
 
