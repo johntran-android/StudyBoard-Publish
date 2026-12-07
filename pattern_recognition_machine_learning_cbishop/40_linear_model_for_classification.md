@@ -12,10 +12,14 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Linear Models for Classification](#node-6j8movi) |
-| 2 | [Linear Models for Classification](#node-r3il6p0) |
-| 3 | [Hướng tiếp cận phân loại](#node-u0mzkrg) |
-| 4 | [Generalized Linear Models](#node-mefj30s) |
+| | **Introduction to linear classification** · Mở đầu về phân loại tuyến tính |
+| 1 | [Introduction — problem setup and decision boundaries](#node-6j8movi)<br><sub>Mở đầu — thiết lập bài toán và biên quyết định</sub> |
+| | **Target representation in classification** · Biểu diễn biến mục tiêu trong phân loại |
+| 2 | [Target representation — binary targets and probabilistic meaning](#node-r3il6p0)<br><sub>Biểu diễn mục tiêu — biến mục tiêu nhị phân và ý nghĩa xác suất</sub> |
+| | **Three approaches to classification** · Ba hướng tiếp cận bài toán phân loại |
+| 3 | [Classification approaches — discriminant function, discriminative, and generative](#node-u0mzkrg)<br><sub>Hướng tiếp cận phân loại — hàm phân biệt, phân biệt và tạo sinh</sub> |
+| | **Generalized linear models** · Mô hình tuyến tính tổng quát |
+| 4 | [Generalized linear models — basis functions and linear formulation](#node-mefj30s)<br><sub>Mô hình tuyến tính tổng quát — hàm cơ sở và dạng mô hình tuyến tính</sub> |
 
 ---
 
@@ -25,7 +29,8 @@
 
 <a id="node-6j8movi"></a>
 
-## Linear Models for Classification
+## Introduction — problem setup and decision boundaries
+<sub>Mở đầu — thiết lập bài toán và biên quyết định</sub>
 
 <p align="center"><kbd><img src="assets/w04i8bxozw.png" width="80%"></kbd></p>
 
@@ -69,7 +74,8 @@
 
 <a id="node-r3il6p0"></a>
 
-### Linear Models for Classification
+### Target representation — binary targets and probabilistic meaning
+<sub>Biểu diễn mục tiêu — biến mục tiêu nhị phân và ý nghĩa xác suất</sub>
 
 <p align="center"><kbd><img src="assets/zrmrxqlow7.png" width="80%"></kbd></p>
 
@@ -121,7 +127,8 @@
 
 <a id="node-u0mzkrg"></a>
 
-#### Hướng tiếp cận phân loại
+#### Classification approaches — discriminant function, discriminative, and generative
+<sub>Hướng tiếp cận phân loại — hàm phân biệt, phân biệt và tạo sinh</sub>
 
 <p align="center"><kbd><img src="assets/t2rq4fec1um.png" width="80%"></kbd></p>
 
@@ -144,7 +151,8 @@
 
 <a id="node-mefj30s"></a>
 
-##### Generalized Linear Models
+##### Generalized linear models — basis functions and linear formulation
+<sub>Mô hình tuyến tính tổng quát — hàm cơ sở và dạng mô hình tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/5muqun3l76u.png" width="80%"></kbd></p>
 
@@ -200,7 +208,7 @@
 >
 > Note rất xuất sắc, giải thích cực kỳ cặn kẽ và chính xác bản chất toán học của Generalized Linear Model, đặc biệt là việc làm rõ lý do tại sao decision boundary vẫn là tuyến tính dù có sử dụng hàm kích hoạt phi tuyến. Bạn chỉ cần lưu ý tránh một vài lỗi gõ phím nhỏ (như 'classfication', 'TUYẾNTÍNH') để ghi chú thêm phần hoàn hảo.
 
-**🔗 See also:** [Thuật toán Perceptron](./417_perceptron.md#node-i051b0o)
+**🔗 See also:** [Perceptron model — definition](./417_perceptron.md#node-i051b0o)
 
 <br>
 
