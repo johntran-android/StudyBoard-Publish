@@ -12,17 +12,21 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Xác suất Bayesian](#node-dls8evk) |
-| 2 | [Cơ sở xác suất Bayes](#node-5l04ilf) |
-| 3 | [Xác suất Frequentist & Bayes](#node-fhacpjo) |
-| 4 | [Bayes và Ước lượng Tham số](#node-f3jh159) |
-| 5 | [Hằng số Chuẩn hóa Định lý Bayes](#node-ou7tcc1) |
-| 6 | [Nguồn Gốc Bất Định: Frequentist Bayesian](#node-h1ylwjp) |
-| 7 | [MLE và Hàm lỗi](#node-rcntpny) |
-| 8 | [Bootstrap và Error Bars](#node-mul6va4) |
-| 9 | [Ưu điểm Bayesian: Kiến thức tiên nghiệm](#node-7snt2ef) |
-| 10 | [Tranh luận Frequentist Bayesian](#node-qiq9m0c) |
-| 11 | [Tiếp cận Bayesian hiện đại](#node-ivoeaz5) |
+| | **Bayesian versus frequentist interpretations of probability** · Quan niệm Bayes và tần suất về xác suất |
+| 1 | [Probability interpretation — definition: degree of belief versus frequency](#node-dls8evk)<br><sub>Quan niệm xác suất — định nghĩa: mức độ tin tưởng so với tần suất</sub> |
+| 2 | [Probability interpretation — justification: quantifying uncertainty with probability](#node-5l04ilf)<br><sub>Quan niệm xác suất — cơ sở: định lượng tính bất định bằng xác suất</sub> |
+| 3 | [Probability interpretation — motivation: parameter and model uncertainty in learning](#node-fhacpjo)<br><sub>Quan niệm xác suất — động lực: tính bất định của mô hình và tham số</sub> |
+| | **Bayes' theorem for parameter estimation** · Định lý Bayes trong ước lượng tham số |
+| 4 | [Bayes for parameters — statement: updating prior belief via likelihood](#node-f3jh159)<br><sub>Bayes cho tham số — phát biểu: cập nhật niềm tin tiên nghiệm qua hàm hợp lý</sub> |
+| 5 | [Bayes for parameters — formula (1.45): normalisation constant and marginal likelihood](#node-ou7tcc1)<br><sub>Bayes cho tham số — công thức (1.45): hằng số chuẩn hóa và hợp lý biên</sub> |
+| | **Frequentist parameter estimation and uncertainty** · Ước lượng tham số và tính bất định theo tần suất |
+| 6 | [Frequentist estimation — perspective: fixed parameters versus sampling variability](#node-h1ylwjp)<br><sub>Ước lượng tần suất — góc nhìn: tham số cố định so với biến thiên mẫu</sub> |
+| 7 | [Frequentist estimation — method: maximum likelihood estimation (MLE)](#node-rcntpny)<br><sub>Ước lượng tần suất — phương pháp: ước lượng hợp lý cực đại (MLE)</sub> |
+| 8 | [Frequentist estimation — method: bootstrap for evaluating error bars](#node-mul6va4)<br><sub>Ước lượng tần suất — phương pháp: bootstrap đánh giá khoảng sai số</sub> |
+| | **Bayesian advantages and the modern paradigm** · Ưu điểm của Bayes và cách tiếp cận hiện đại |
+| 9 | [Modern Bayesian view — advantage: incorporating prior knowledge to avoid overfitting](#node-7snt2ef)<br><sub>Góc nhìn Bayes hiện đại — ưu điểm: tích hợp tri thức tiên nghiệm chống quá khớp</sub> |
+| 10 | [Modern Bayesian view — debate: subjective priors versus frequentist validation](#node-qiq9m0c)<br><sub>Góc nhìn Bayes hiện đại — tranh luận: tính chủ quan tiên nghiệm và kiểm định tần suất</sub> |
+| 11 | [Modern Bayesian view — practice: computational sampling and practical integration](#node-ivoeaz5)<br><sub>Góc nhìn Bayes hiện đại — thực tiễn: lấy mẫu tính toán và tích hợp ứng dụng</sub> |
 
 ---
 
@@ -32,7 +36,8 @@
 
 <a id="node-dls8evk"></a>
 
-## Xác suất Bayesian
+## Probability interpretation — definition: degree of belief versus frequency
+<sub>Quan niệm xác suất — định nghĩa: mức độ tin tưởng so với tần suất</sub>
 
 <p align="center"><kbd><img src="assets/85bybs2d4s2.png" width="80%"></kbd></p>
 
@@ -100,7 +105,8 @@
 
 <a id="node-5l04ilf"></a>
 
-### Cơ sở xác suất Bayes
+### Probability interpretation — justification: quantifying uncertainty with probability
+<sub>Quan niệm xác suất — cơ sở: định lượng tính bất định bằng xác suất</sub>
 
 <p align="center"><kbd><img src="assets/grhdo465o4a.png" width="80%"></kbd></p>
 
@@ -112,7 +118,8 @@
 
 <a id="node-fhacpjo"></a>
 
-#### Xác suất Frequentist & Bayes
+#### Probability interpretation — motivation: parameter and model uncertainty in learning
+<sub>Quan niệm xác suất — động lực: tính bất định của mô hình và tham số</sub>
 
 <p align="center"><kbd><img src="assets/lubdmdzoxvd.png" width="80%"></kbd></p>
 
@@ -138,7 +145,8 @@
 
 <a id="node-f3jh159"></a>
 
-##### Bayes và Ước lượng Tham số
+##### Bayes for parameters — statement: updating prior belief via likelihood
+<sub>Bayes cho tham số — phát biểu: cập nhật niềm tin tiên nghiệm qua hàm hợp lý</sub>
 
 <p align="center"><kbd><img src="assets/pyuc0iy19vq.png" width="80%"></kbd></p>
 
@@ -307,7 +315,8 @@
 
 <a id="node-ou7tcc1"></a>
 
-###### Hằng số Chuẩn hóa Định lý Bayes
+###### Bayes for parameters — formula (1.45): normalisation constant and marginal likelihood
+<sub>Bayes cho tham số — công thức (1.45): hằng số chuẩn hóa và hợp lý biên</sub>
 
 <p align="center"><kbd><img src="assets/22miw5omvi6.png" width="80%"></kbd></p>
 
@@ -374,7 +383,8 @@
 
 <a id="node-h1ylwjp"></a>
 
-###### Nguồn Gốc Bất Định: Frequentist Bayesian
+###### Frequentist estimation — perspective: fixed parameters versus sampling variability
+<sub>Ước lượng tần suất — góc nhìn: tham số cố định so với biến thiên mẫu</sub>
 
 <p align="center"><kbd><img src="assets/u1drtlto2q.png" width="80%"></kbd></p>
 
@@ -474,7 +484,8 @@
 
 <a id="node-rcntpny"></a>
 
-###### MLE và Hàm lỗi
+###### Frequentist estimation — method: maximum likelihood estimation (MLE)
+<sub>Ước lượng tần suất — phương pháp: ước lượng hợp lý cực đại (MLE)</sub>
 
 <p align="center"><kbd><img src="assets/txct5cy3tla.png" width="80%"></kbd></p>
 
@@ -571,7 +582,8 @@
 
 <a id="node-mul6va4"></a>
 
-###### Bootstrap và Error Bars
+###### Frequentist estimation — method: bootstrap for evaluating error bars
+<sub>Ước lượng tần suất — phương pháp: bootstrap đánh giá khoảng sai số</sub>
 
 <p align="center"><kbd><img src="assets/cq3hnl8beli.png" width="80%"></kbd></p>
 
@@ -591,7 +603,8 @@
 
 <a id="node-7snt2ef"></a>
 
-###### Ưu điểm Bayesian: Kiến thức tiên nghiệm
+###### Modern Bayesian view — advantage: incorporating prior knowledge to avoid overfitting
+<sub>Góc nhìn Bayes hiện đại — ưu điểm: tích hợp tri thức tiên nghiệm chống quá khớp</sub>
 
 <p align="center"><kbd><img src="assets/kzs41j78iol.png" width="80%"></kbd></p>
 
@@ -933,7 +946,8 @@
 
 <a id="node-qiq9m0c"></a>
 
-###### Tranh luận Frequentist Bayesian
+###### Modern Bayesian view — debate: subjective priors versus frequentist validation
+<sub>Góc nhìn Bayes hiện đại — tranh luận: tính chủ quan tiên nghiệm và kiểm định tần suất</sub>
 
 <p align="center"><kbd><img src="assets/o7u9as3hbee.png" width="80%"></kbd></p>
 
@@ -960,7 +974,8 @@
 
 <a id="node-ivoeaz5"></a>
 
-###### Tiếp cận Bayesian hiện đại
+###### Modern Bayesian view — practice: computational sampling and practical integration
+<sub>Góc nhìn Bayes hiện đại — thực tiễn: lấy mẫu tính toán và tích hợp ứng dụng</sub>
 
 <p align="center"><kbd><img src="assets/b1886c1p5bc.png" width="80%"></kbd></p>
 
