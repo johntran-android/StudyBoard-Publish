@@ -3,6 +3,19 @@
 📊 **Progress:** `3` Notes | `10` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**3 note · 3 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [5.3.4 The Jacobian Matrix](#node-9inziif) · ▶ [Video 1: Tại sao công thức 5.71 chỉ là vi phân toàn phần?](https://www.youtube.com/watch?v=shn4HGB4mrQ)
+2. [Jacobian Matrix Error Propagation](#node-lf81kas) · ▶ [Video 2: Làm Sao Dùng Vi Phân Toàn Phần Tính Ma Trận Jacobian?](https://youtu.be/oc3MeNvCth0)
+3. [Evaluating the Jacobian Matrix](#node-ab9nwmf) · ▶ [Video 3: Làm sao tính từng hàng ma trận Jacobian của y theo x?](https://youtu.be/SamIRKfN5no)
+
+---
+
 <a id="node-begz3qw"></a>
 
 <br>
@@ -10,6 +23,8 @@
 <a id="node-9inziif"></a>
 
 ## 5.3.4 The Jacobian Matrix
+
+> ▶ **Video 1/3** bắt đầu ở note này (note 1/3) · [Video 2 ↓](#node-lf81kas) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/im7mtn9ab4d.png" width="80%"></kbd></p>
 
@@ -137,6 +152,8 @@
 <a id="node-lf81kas"></a>
 
 ### Jacobian Matrix Error Propagation
+
+> ▶ **Video 2/3** bắt đầu ở note này (note 2/3) · [↑ Video 1](#node-9inziif) · [Video 3 ↓](#node-ab9nwmf) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/9rjaz5ryl7o.png" width="80%"></kbd></p>
 
@@ -436,6 +453,8 @@
 <a id="node-ab9nwmf"></a>
 
 #### Evaluating the Jacobian Matrix
+
+> ▶ **Video 3/3** bắt đầu ở note này (note 3/3) · [↑ Video 2](#node-lf81kas) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/6tilpffi60q.png" width="80%"></kbd></p>
 
