@@ -12,11 +12,14 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Bernoulli Distribution Exponential Family](#node-odjpnlm) |
-| 2 | [Multinomial Distribution Representation](#node-0yp7q5f) |
-| 3 | [Parameter Constraint and Reduction](#node-rqzjrqx) |
-| 4 | [Softmax Function and Multinomial Distribution](#node-r7rx7yg) |
-| 5 | [Solving for mu_k](#node-cc9f9ml) |
+| | **Bernoulli distribution as an exponential family** · Phân phối Bernoulli dưới dạng họ hàm mũ |
+| 1 | [Bernoulli distribution — exponential family representation](#node-odjpnlm)<br><sub>Phân phối Bernoulli — biểu diễn dạng họ hàm mũ</sub> |
+| | **Multinomial distribution as an exponential family** · Phân phối đa thức dưới dạng họ hàm mũ |
+| 2 | [Multinomial distribution — unconstrained exponential family form](#node-0yp7q5f)<br><sub>Phân phối đa thức — dạng họ hàm mũ chưa khử ràng buộc</sub> |
+| 3 | [Multinomial distribution — eliminating parameter redundancy](#node-rqzjrqx)<br><sub>Phân phối đa thức — khử ràng buộc dư thừa của tham số</sub> |
+| 4 | [Multinomial distribution — formulation with independent parameters](#node-r7rx7yg)<br><sub>Phân phối đa thức — biểu diễn với các tham số độc lập</sub> |
+| | **Gaussian distribution as an exponential family** · Phân phối Gauss dưới dạng họ hàm mũ |
+| 5 | [Gaussian distribution — exponential family representation](#node-cc9f9ml)<br><sub>Phân phối Gauss — biểu diễn dạng họ hàm mũ</sub> |
 
 ---
 
@@ -78,7 +81,8 @@
 
 <a id="node-odjpnlm"></a>
 
-## Bernoulli Distribution Exponential Family
+## Bernoulli distribution — exponential family representation
+<sub>Phân phối Bernoulli — biểu diễn dạng họ hàm mũ</sub>
 
 <p align="center"><kbd><img src="assets/kwdijfhg5t.png" width="80%"></kbd></p>
 
@@ -212,7 +216,8 @@
 
 <a id="node-0yp7q5f"></a>
 
-### Multinomial Distribution Representation
+### Multinomial distribution — unconstrained exponential family form
+<sub>Phân phối đa thức — dạng họ hàm mũ chưa khử ràng buộc</sub>
 
 <p align="center"><kbd><img src="assets/ptivly9yp5f.png" width="80%"></kbd></p>
 
@@ -419,7 +424,8 @@
 
 <a id="node-rqzjrqx"></a>
 
-#### Parameter Constraint and Reduction
+#### Multinomial distribution — eliminating parameter redundancy
+<sub>Phân phối đa thức — khử ràng buộc dư thừa của tham số</sub>
 
 <p align="center"><kbd><img src="assets/l13xdqnkbb.png" width="80%"></kbd></p>
 
@@ -497,7 +503,8 @@
 
 <a id="node-r7rx7yg"></a>
 
-##### Softmax Function and Multinomial Distribution
+##### Multinomial distribution — formulation with independent parameters
+<sub>Phân phối đa thức — biểu diễn với các tham số độc lập</sub>
 
 <p align="center"><kbd><img src="assets/3jw58px2h5d.png" width="80%"></kbd></p>
 
@@ -565,7 +572,8 @@
 
 <a id="node-cc9f9ml"></a>
 
-###### Solving for mu_k
+###### Gaussian distribution — exponential family representation
+<sub>Phân phối Gauss — biểu diễn dạng họ hàm mũ</sub>
 
 <p align="center"><kbd><img src="assets/1epys69jmy.png" width="80%"></kbd></p>
 
