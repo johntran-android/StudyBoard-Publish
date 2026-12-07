@@ -12,12 +12,15 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Đại diện hướng gió bằng véc-tơ](#node-pbuz9b1) |
-| 2 | [Von Mises Distribution](#node-4bhnm85) |
-| 3 | [Gaussian distribution polar coordinates](#node-i1syg53) |
-| 4 | [Figure 2.19 von Mises Distribution](#node-or60w4s) |
-| 5 | [Maximum Likelihood Estimators for Von Mises](#node-o5sdsgo) |
-| 6 | [A(m) Function and Maximum Likelihood](#node-vdmr1cv) |
+| | **Mean of periodic variables** · Trung bình của biến chu kỳ |
+| 1 | [Mean of periodic variables — 2D vector representation on the unit circle](#node-pbuz9b1)<br><sub>Trung bình của biến chu kỳ — biểu diễn véc-tơ 2D trên đường tròn đơn vị</sub> |
+| | **von Mises distribution** · Phân phối von Mises |
+| 2 | [von Mises distribution — derivation (1/2): bivariate Gaussian setup](#node-4bhnm85)<br><sub>Phân phối von Mises — dẫn xuất (1/2): thiết lập Gaussian hai chiều</sub> |
+| 3 | [von Mises distribution — derivation (2/2): polar coordinate transformation](#node-i1syg53)<br><sub>Phân phối von Mises — dẫn xuất (2/2): biến đổi sang tọa độ cực</sub> |
+| 4 | [von Mises distribution — figure 2.19: effect of parameter m](#node-or60w4s)<br><sub>Phân phối von Mises — hình 2.19: ảnh hưởng của tham số m</sub> |
+| | **Maximum likelihood for the von Mises distribution** · Hợp lý cực đại cho phân phối von Mises |
+| 5 | [ML for von Mises — estimation of mean direction θ₀](#node-o5sdsgo)<br><sub>ML cho von Mises — ước lượng hướng trung bình θ₀</sub> |
+| 6 | [ML for von Mises — estimation of concentration parameter m via A(m)](#node-vdmr1cv)<br><sub>ML cho von Mises — ước lượng tham số tập trung m qua A(m)</sub> |
 
 ---
 
@@ -49,7 +52,8 @@
 
 <a id="node-pbuz9b1"></a>
 
-## Đại diện hướng gió bằng véc-tơ
+## Mean of periodic variables — 2D vector representation on the unit circle
+<sub>Trung bình của biến chu kỳ — biểu diễn véc-tơ 2D trên đường tròn đơn vị</sub>
 
 <p align="center"><kbd><img src="assets/ovjnl7ud92.png" width="80%"></kbd></p>
 
@@ -117,7 +121,8 @@
 
 <a id="node-4bhnm85"></a>
 
-### Von Mises Distribution
+### von Mises distribution — derivation (1/2): bivariate Gaussian setup
+<sub>Phân phối von Mises — dẫn xuất (1/2): thiết lập Gaussian hai chiều</sub>
 
 <p align="center"><kbd><img src="assets/rhe4sl5rnd9.png" width="80%"></kbd></p>
 
@@ -217,7 +222,8 @@
 
 <a id="node-i1syg53"></a>
 
-#### Gaussian distribution polar coordinates
+#### von Mises distribution — derivation (2/2): polar coordinate transformation
+<sub>Phân phối von Mises — dẫn xuất (2/2): biến đổi sang tọa độ cực</sub>
 
 <p align="center"><kbd><img src="assets/hpkfwc0f0r9.png" width="80%"></kbd></p>
 
@@ -425,7 +431,8 @@
 
 <a id="node-or60w4s"></a>
 
-##### Figure 2.19 von Mises Distribution
+##### von Mises distribution — figure 2.19: effect of parameter m
+<sub>Phân phối von Mises — hình 2.19: ảnh hưởng của tham số m</sub>
 
 <p align="center"><kbd><img src="assets/lqi0y5ntker.png" width="80%"></kbd></p>
 
@@ -509,7 +516,8 @@
 
 <a id="node-o5sdsgo"></a>
 
-###### Maximum Likelihood Estimators for Von Mises
+###### ML for von Mises — estimation of mean direction θ₀
+<sub>ML cho von Mises — ước lượng hướng trung bình θ₀</sub>
 
 <p align="center"><kbd><img src="assets/86wbd31qec.png" width="80%"></kbd></p>
 
@@ -672,7 +680,8 @@
 
 <a id="node-vdmr1cv"></a>
 
-###### A(m) Function and Maximum Likelihood
+###### ML for von Mises — estimation of concentration parameter m via A(m)
+<sub>ML cho von Mises — ước lượng tham số tập trung m qua A(m)</sub>
 
 <p align="center"><kbd><img src="assets/opz5hh4qu88.png" width="80%"></kbd></p>
 
