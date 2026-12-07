@@ -3,6 +3,43 @@
 📊 **Progress:** `22` Notes | `28` Screenshots | `15` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**25 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Tối ưu không ràng buộc quy mô lớn](#node-pvuqi1m) |
+| 2 | [Thuật toán tối ưu quy mô lớn](#node-sijdcir) |
+| 3 | [Phân rã thưa trong Newton](#node-no4xt3p) |
+| 4 | [In-exact Newton](#node-ornbsjg) |
+| 5 | [L-BFGS và Hessian thưa](#node-em8ep7s) |
+| 6 | [Phương pháp Newton không chính xác](#node-n0cbr8d) |
+| 7 | [Local Convergence of Inexact Newtons](#node-ts4mvv1) |
+| 8 | [Line-Search Newton-CG Method](#node-zb201bp) |
+| 9 | [Vòng lặp trong CG Newton](#node-x4092kb) |
+| 10 | [Thuật toán Newton-CG](#node-rwy213p) |
+| 11 | [Newton-CG Hessian gần suy biến](#node-8vcwotc) |
+| 12 | [Phương pháp Newton không Hessian](#node-5hnsref) |
+| 13 | [Phương pháp Trust-Region Newton CG](#node-8tkd9oh) |
+| 14 | [Trust Region Newton CG](#node-4fbrszp) |
+| 15 | [Trust Region & Inexact Newton](#node-ngzc1r1) |
+| 16 | [Điểm Cauchy và hội tụ](#node-lqxn0xz) |
+| 17 | [Trust Region Newton CG](#node-iw5i5g4) |
+| 18 | [Định lý 7.3: Tính chất dãy](#node-imxeywh) |
+| 19 | [Chứng minh norm zj tăng](#node-q78yfdt) |
+| 20 | [So sánh Dogleg và 7.2](#node-c21ufur) |
+| 21 | [Đường Dogleg Newton](#node-z1vw0a9) |
+| 22 | [Tiền xử lí Trust-Region Newton-CG](#node-llp166r) |
+| 23 | [Tiền điều kiện Cholesky không hoàn chỉnh](#node-yl8no1o) |
+| 24 | [Cholesky sửa đổi không chính xác](#node-8qeqega) |
+| 25 | [Phương pháp Newton-Lanczos Vùng Tin Cậy](#node-b24vre7) |
+
+---
+
 <a id="node-hfsjg8c"></a>
 
 <br>
