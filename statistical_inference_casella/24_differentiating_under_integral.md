@@ -3,6 +3,29 @@
 📊 **Progress:** `11` Notes | `19` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**11 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Đạo hàm dưới dấu tích phân](#node-817xtmo) |
+| 2 | [Đạo hàm dưới dấu tích phân](#node-or3ajbc) |
+| 3 | [Đạo hàm dưới dấu tích phân](#node-khwznuf) |
+| 4 | [Điều kiện đổi chỗ tích phân](#node-brxodwp) |
+| 5 | [Biện minh đổi chỗ tích phân](#node-hpuoadp) |
+| 6 | [Công thức đệ quy momen](#node-m94jjdl) |
+| 7 | [Đổi chỗ tích phân đạo hàm](#node-f1srg8g) |
+| 8 | [Khả tích dưới dấu tích phân](#node-nu0vtkw) |
+| 9 | [Đổi chỗ Đạo hàm và Tổng](#node-xsgavig) |
+| 10 | [Đổi chỗ đạo hàm và tổng](#node-njwmqfu) |
+| 11 | [Hội tụ đều tổng đạo hàm](#node-g9asefx) |
+
+---
+
 <a id="node-jv0kuie"></a>
 
 <br>
