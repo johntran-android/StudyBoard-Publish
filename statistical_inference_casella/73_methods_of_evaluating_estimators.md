@@ -14,69 +14,90 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Phương pháp đánh giá Estimator](#node-e9bf7u1) |
-| 2 | [Sai số bình phương trung bình](#node-duqd3ml) |
-| 3 | [Ưu điểm của MSE](#node-55e9imf) |
-| 4 | [Độ lệch và MSE ước lượng](#node-851tuq2) |
-| 5 | [Tính không chệch X̄ S²](#node-dgdrvpi) |
-| 6 | [Ước lượng chệch MSE](#node-iyvngjt) |
-| 7 | [Hạn chế của MSE](#node-3ym8o9h) |
-| 8 | [MSE của p^_mle](#node-evr547s) |
-| 9 | [MSE của ước lượng Bayes](#node-91iu9k3) |
-| 10 | [MSE Bayes hằng số](#node-7ow3v45) |
-| 11 | [Chọn ước lượng Bayes MLE](#node-cm8s96a) |
-| 12 | [Nguyên lý ước lượng tương biến](#node-hp56gbv) |
-| 13 | [MSE ước lượng bất biến](#node-6tq0d74) |
-| 14 | [Ước lượng viên không chệch tốt nhất](#node-z12msux) |
-| 15 | [Ước lượng không chệch tốt nhất](#node-8ya7lh1) |
-| 16 | [Ước lượng không chệch phương sai nhỏ nhất](#node-oexdyyk) |
-| 17 | [Ước lượng không chệch Poisson](#node-0ecqsqo) |
-| 18 | [Ước lượng không chệch tối ưu](#node-m43gtj6) |
-| 19 | [Bất đẳng thức Cramer-Rao](#node-1qs416c) |
-| 20 | [Bất đẳng thức Cauchy-Schwarz](#node-puo4qgq) |
-| 21 | [Chứng minh Cramer-Rao từ Cauchy-Schwarz](#node-bevjtm7) |
-| 22 | [Bất đẳng thức Cramer-Rao iid](#node-6hjlvs1) |
-| 23 | [Giới hạn dưới Cramer-Rao](#node-ihoar4m) |
-| 24 | [Bổ đề Tính toán Hàm mũ](#node-sttybm4) |
-| 25 | [Cramer-Rao ước lượng Poisson](#node-ter8ib4) |
-| 26 | [Cramer-Rao: Vi phạm giả định](#node-i0n08jh) |
-| 27 | [Giới hạn Định lý Cramer-Rao](#node-6bzkk7p) |
-| 28 | [Hạn chế Cramer-Rao Bound](#node-xr3p7cn) |
-| 29 | [Giới hạn Cramer-Rao phương sai chuẩn](#node-87ia248) |
-| 30 | [Dấu bằng Cramer-Rao](#node-7lcj64c) |
-| 31 | [Ước lượng σ² tốt nhất](#node-6cu0ju6) |
-| 32 | [Tiêu chí Sufficiency](#node-msu36fl) |
-| 33 | [Đủ và không chệch](#node-yc3l550) |
-| 34 | [Định lý Rao-Blackwell](#node-aixo4xg) |
-| 35 | [Định lý Rao-Blackwell](#node-batro2q) |
-| 36 | [Rao-Blackwell và thống kê đủ](#node-cst7ebf) |
-| 37 | [Điều kiện hóa thống kê không đủ](#node-bmys9rc) |
-| 38 | [Ước lượng không chệch duy nhất](#node-093ai45) |
-| 39 | [Ước lượng không chệch tốt nhất duy nhất](#node-01on741) |
-| 40 | [Đánh giá Ước lượng Không Chệch Tốt nhất](#node-3xk2w90) |
-| 41 | [Ước lượng không chệch tốt nhất](#node-xsdsv1d) |
-| 42 | [Đặc điểm ước lượng không chệch tốt nhất](#node-c2oqhq4) |
-| 43 | [Ước lượng không chệch của 0](#node-dvlz38u) |
-| 44 | [Tính đầy đủ và ước lượng](#node-8bbly0i) |
-| 45 | [Thống kê đủ & Ước lượng tốt nhất](#node-7mgmpeq) |
-| 46 | [Ước lượng không chệch tốt nhất](#node-0igldl9) |
-| 47 | [Tìm ước lượng không chệch tốt nhất](#node-kj1uy1d) |
-| 48 | [Ước lượng không chệch tốt nhất Binomial](#node-brmf2r9) |
-| 49 | [Thống kê đủ loại bỏ θ](#node-ap81sh3) |
-| 50 | [Tối ưu hàm mất mát](#node-k2onxtg) |
-| 51 | [Hàm rủi ro ước lượng](#node-qschovu) |
-| 52 | [Risk function: MSE](#node-m0ppuk5) |
-| 53 | [Ước lượng Tốt: Phương sai, Độ chệch](#node-behoipa) |
-| 54 | [So sánh Risk Function Estimator](#node-0afaavz) |
-| 55 | [Rủi ro phương sai chuẩn](#node-49hnht1) |
-| 56 | [Ước lượng phương sai tối ưu](#node-wfnyjqz) |
-| 57 | [Ước lượng phương sai: Stein Loss](#node-66qvgc7) |
-| 58 | [Rủi ro Bayes và Quy tắc Bayes](#node-v9yu5x2) |
-| 59 | [Tìm quy tắc quyết định Bayes](#node-h9jb5t8) |
-| 60 | [Xây dựng Quy tắc Bayes](#node-xatzdyv) |
-| 61 | [Ước lượng Bayes và Hàm mất mát](#node-ingp49m) |
-| 62 | [Ước lượng Bayes chuẩn](#node-vscj9eh) |
-| 63 | [Ước lượng Bayes Loss Tuyệt đối](#node-w61d148) |
+| | **Section 7.3 — Methods of evaluating estimators** · Mục 7.3 — Phương pháp đánh giá ước lượng |
+| 1 | [Section 7.3 — motivation: evaluating estimators and decision theory](#node-e9bf7u1)<br><sub>Mục 7.3 — động lực: đánh giá ước lượng và lý thuyết quyết định</sub> |
+| | **Definitions 7.3.1 & 7.3.2 — Mean squared error and bias** · Định nghĩa 7.3.1 & 7.3.2 — Sai số bình phương trung bình và độ chệch |
+| 2 | [MSE & bias — definition: mean squared error of an estimator](#node-duqd3ml)<br><sub>MSE & độ chệch — định nghĩa: sai số bình phương trung bình của ước lượng</sub> |
+| 3 | [MSE & bias — identity: decomposition of MSE into variance and bias](#node-55e9imf)<br><sub>MSE & độ chệch — đồng nhất thức: phân rã MSE thành phương sai và độ chệch</sub> |
+| 4 | [MSE & bias — definition: bias and unbiased estimator](#node-851tuq2)<br><sub>MSE & độ chệch — định nghĩa: độ chệch và ước lượng không chệch</sub> |
+| 5 | [MSE & bias — example: unbiasedness of X̄ and S² for normal sample](#node-dgdrvpi)<br><sub>MSE & độ chệch — ví dụ: tính không chệch của X̄ và S² cho mẫu chuẩn</sub> |
+| 6 | [MSE & bias — example: biased MLE of σ² has smaller MSE](#node-iyvngjt)<br><sub>MSE & độ chệch — ví dụ: MLE chệch của σ² có MSE nhỏ hơn</sub> |
+| 7 | [MSE & bias — limitation: asymmetric penalties for scale parameters](#node-3ym8o9h)<br><sub>MSE & độ chệch — hạn chế: phạt bất đối xứng đối với tham số tỉ lệ</sub> |
+| | **Example 7.3.4 — MSE of Bernoulli MLE and Bayes estimators** · Ví dụ 7.3.4 — MSE của ước lượng MLE và Bayes cho phân phối Bernoulli |
+| 8 | [Example 7.3.4 — calculation: MSE of the MLE for Bernoulli parameter](#node-evr547s)<br><sub>Ví dụ 7.3.4 — tính toán: MSE của MLE cho tham số Bernoulli</sub> |
+| 9 | [Example 7.3.4 — derivation: MSE of the Bayes estimator](#node-91iu9k3)<br><sub>Ví dụ 7.3.4 — dẫn giải: MSE của ước lượng Bayes</sub> |
+| 10 | [Example 7.3.4 — derivation: choosing prior hyper-parameters for constant MSE](#node-7ow3v45)<br><sub>Ví dụ 7.3.4 — dẫn giải: chọn siêu tham số tiên nghiệm để có MSE hằng</sub> |
+| 11 | [Example 7.3.4 — comparison: risk comparison between Bayes and MLE estimators](#node-cm8s96a)<br><sub>Ví dụ 7.3.4 — so sánh: so sánh rủi ro giữa ước lượng Bayes và MLE</sub> |
+| | **Equivariant estimators and MSE** · Ước lượng tương biến và MSE |
+| 12 | [Equivariance — motivation: finding best estimator in equivariant class](#node-hp56gbv)<br><sub>Tính tương biến — động lực: tìm ước lượng tốt nhất trong lớp tương biến</sub> |
+| 13 | [Equivariance — example: equivariant estimators in location families](#node-6tq0d74)<br><sub>Tính tương biến — ví dụ: ước lượng tương biến trong họ vị trí</sub> |
+| | **Definition 7.3.7 — Best unbiased estimators and UMVUE** · Định nghĩa 7.3.7 — Ước lượng không chệch tốt nhất và UMVUE |
+| 14 | [Definition 7.3.7 — motivation: why no uniformly best estimator exists globally](#node-z12msux)<br><sub>Định nghĩa 7.3.7 — động lực: tại sao không tồn tại ước lượng tốt nhất toàn cục</sub> |
+| 15 | [Definition 7.3.7 — idea: restricting search to unbiased estimators](#node-8ya7lh1)<br><sub>Định nghĩa 7.3.7 — Ý tưởng: giới hạn tìm kiếm trong các ước lượng không chệch</sub> |
+| 16 | [Definition 7.3.7 — definition: uniformly minimum variance unbiased estimator](#node-oexdyyk)<br><sub>Định nghĩa 7.3.7 — định nghĩa: ước lượng không chệch có phương sai cực tiểu đều</sub> |
+| | **Example 7.3.8 — Unbiased estimators for Poisson** · Ví dụ 7.3.8 — Ước lượng không chệch cho phân phối Poisson |
+| 17 | [Example 7.3.8 — statement: X̄ and S² as unbiased Poisson estimators](#node-0ecqsqo)<br><sub>Ví dụ 7.3.8 — phát biểu: X̄ và S² là ước lượng không chệch Poisson</sub> |
+| 18 | [Example 7.3.8 — motivation: combining unbiased estimators and need for bounds](#node-m43gtj6)<br><sub>Ví dụ 7.3.8 — động lực: tổ hợp ước lượng không chệch và nhu cầu cận dưới</sub> |
+| | **Theorem 7.3.9 — Cramér-Rao inequality** · Định lý 7.3.9 — Bất đẳng thức Cramér-Rao |
+| 19 | [Theorem 7.3.9 — statement: cramér-Rao lower bound inequality](#node-1qs416c)<br><sub>Định lý 7.3.9 — phát biểu: bất đẳng thức chặn dưới Cramér-Rao</sub> |
+| 20 | [Theorem 7.3.9 — proof (1/2): cauchy-Schwarz inequality for random variables](#node-puo4qgq)<br><sub>Định lý 7.3.9 — chứng minh (1/2): bất đẳng thức Cauchy-Schwarz cho biến ngẫu nhiên</sub> |
+| 21 | [Theorem 7.3.9 — proof (2/2): deriving Cramér-Rao bound using Cauchy-Schwarz](#node-bevjtm7)<br><sub>Định lý 7.3.9 — chứng minh (2/2): dẫn xuất chặn Cramér-Rao qua Cauchy-Schwarz</sub> |
+| | **Lemmas 7.3.10 & 7.3.11 — Fisher information and Poisson CRLB** · Bổ đề 7.3.10 & 7.3.11 — Thông tin Fisher và CRLB cho Poisson |
+| 22 | [CRLB calculation — lemma 7.3.10: cramér-Rao bound under iid sampling](#node-6hjlvs1)<br><sub>Tính toán CRLB — bổ đề 7.3.10: chặn Cramér-Rao với mẫu iid</sub> |
+| 23 | [CRLB calculation — meaning: fisher information and information inequality](#node-ihoar4m)<br><sub>Tính toán CRLB — Ý nghĩa: thông tin Fisher và bất đẳng thức thông tin</sub> |
+| 24 | [CRLB calculation — lemma 7.3.11: second derivative form of Fisher information](#node-sttybm4)<br><sub>Tính toán CRLB — bổ đề 7.3.11: dạng đạo hàm bậc hai của thông tin Fisher</sub> |
+| 25 | [CRLB calculation — example 7.3.12: applying CRLB to Poisson sample](#node-ter8ib4)<br><sub>Tính toán CRLB — ví dụ 7.3.12: áp dụng CRLB cho mẫu Poisson</sub> |
+| | **Example 7.3.13 — Limitations and regularity of CRLB** · Ví dụ 7.3.13 — Hạn chế và tính trơn của CRLB |
+| 26 | [Example 7.3.13 — statement: uniform distribution violating Cramér-Rao conditions](#node-i0n08jh)<br><sub>Ví dụ 7.3.13 — phát biểu: phân phối đều vi phạm điều kiện Cramér-Rao</sub> |
+| 27 | [Example 7.3.13 — meaning: failure of differentiation under parameter-dependent support](#node-6bzkk7p)<br><sub>Ví dụ 7.3.13 — Ý nghĩa: sự thất bại khi đạo hàm với miền phụ thuộc tham số</sub> |
+| 28 | [Example 7.3.13 — discussion: unattainable bounds in non-exponential families](#node-xr3p7cn)<br><sub>Ví dụ 7.3.13 — thảo luận: các chặn không đạt được ngoài họ hàm mũ</sub> |
+| | **Corollary 7.3.15 — Attainment of Cramér-Rao bound** · Hệ quả 7.3.15 — Điều kiện đạt chặn dưới Cramér-Rao |
+| 29 | [Corollary 7.3.15 — example 7.3.14: CRLB for normal variance](#node-87ia248)<br><sub>Hệ quả 7.3.15 — ví dụ 7.3.14: CRLB cho phương sai chuẩn</sub> |
+| 30 | [Corollary 7.3.15 — statement: condition for equality in Cramér-Rao bound](#node-7lcj64c)<br><sub>Hệ quả 7.3.15 — phát biểu: điều kiện xảy ra dấu bằng của chặn Cramér-Rao</sub> |
+| 31 | [Corollary 7.3.15 — example 7.3.14: best unbiased estimator when μ is known](#node-6cu0ju6)<br><sub>Hệ quả 7.3.15 — ví dụ 7.3.14: ước lượng không chệch tốt nhất khi biết μ</sub> |
+| | **Theorem 7.3.17 — Rao-Blackwell theorem** · Định lý 7.3.17 — Định lý Rao-Blackwell |
+| 32 | [Theorem 7.3.17 — motivation: transitioning from CRLB to sufficiency](#node-msu36fl)<br><sub>Định lý 7.3.17 — động lực: chuyển hướng từ CRLB sang tiêu chí đủ</sub> |
+| 33 | [Theorem 7.3.17 — tool: iterated expectation and conditional variance identities](#node-yc3l550)<br><sub>Định lý 7.3.17 — công cụ: các đồng nhất thức kỳ vọng lặp và phương sai điều kiện</sub> |
+| 34 | [Theorem 7.3.17 — statement: conditioning on a sufficient statistic](#node-aixo4xg)<br><sub>Định lý 7.3.17 — phát biểu: điều kiện hóa trên thống kê đủ</sub> |
+| 35 | [Theorem 7.3.17 — proof: unbiasedness and variance reduction](#node-batro2q)<br><sub>Định lý 7.3.17 — chứng minh: tính không chệch và giảm phương sai</sub> |
+| 36 | [Theorem 7.3.17 — meaning: why sufficiency is crucial for estimator validity](#node-cst7ebf)<br><sub>Định lý 7.3.17 — Ý nghĩa: vì sao tính đủ là cốt lõi để làm ước lượng hợp lệ</sub> |
+| 37 | [Theorem 7.3.17 — example: conditioning on a non-sufficient statistic](#node-bmys9rc)<br><sub>Định lý 7.3.17 — ví dụ: điều kiện hóa trên thống kê không đủ</sub> |
+| | **Theorem 7.3.19 — Uniqueness of UMVUE** · Định lý 7.3.19 — Tính duy nhất của UMVUE |
+| 38 | [Theorem 7.3.19 — motivation: idempotence of conditioning on sufficient statistic](#node-093ai45)<br><sub>Định lý 7.3.19 — động lực: tính lũy đẳng khi điều kiện hóa trên thống kê đủ</sub> |
+| 39 | [Theorem 7.3.19 — proof: uniqueness of UMVUE via Cauchy-Schwarz](#node-01on741)<br><sub>Định lý 7.3.19 — chứng minh: tính duy nhất của UMVUE qua Cauchy-Schwarz</sub> |
+| | **Theorem 7.3.20 — UMVUE characterization via zero estimators** · Định lý 7.3.20 — Đặc trưng UMVUE qua ước lượng của 0 |
+| 40 | [Theorem 7.3.20 — motivation: perturbing estimators with unbiased estimators of 0](#node-3xk2w90)<br><sub>Định lý 7.3.20 — động lực: nhiễu loạn ước lượng bằng ước lượng không chệch của 0</sub> |
+| 41 | [Theorem 7.3.20 — statement & proof: zero covariance characterization of UMVUE](#node-xsdsv1d)<br><sub>Định lý 7.3.20 — phát biểu & chứng minh: đặc trưng hiệp phương sai triệt tiêu của UMVUE</sub> |
+| 42 | [Theorem 7.3.20 — meaning: unbiased estimators of zero as pure noise](#node-c2oqhq4)<br><sub>Định lý 7.3.20 — Ý nghĩa: ước lượng không chệch của không như nhiễu thuần túy</sub> |
+| 43 | [Theorem 7.3.20 — example 7.3.22: unbiased estimator of zero in Uniform distribution](#node-dvlz38u)<br><sub>Định lý 7.3.20 — ví dụ 7.3.22: ước lượng không chệch của không ở phân phối đều</sub> |
+| | **Theorem 7.3.23 — Lehmann-Scheffé theorem** · Định lý 7.3.23 — Định lý Lehmann-Scheffé |
+| 44 | [Theorem 7.3.23 — motivation: complete statistics eliminate non-zero estimators of 0](#node-8bbly0i)<br><sub>Định lý 7.3.23 — động lực: thống kê đầy đủ loại bỏ ước lượng khác 0 của 0</sub> |
+| 45 | [Theorem 7.3.23 — idea: connecting sufficiency, completeness, and UMVUE](#node-7mgmpeq)<br><sub>Định lý 7.3.23 — Ý tưởng: kết nối tính đủ, tính đầy đủ và UMVUE</sub> |
+| 46 | [Theorem 7.3.23 — statement & proof: functions of complete sufficient statistics](#node-0igldl9)<br><sub>Định lý 7.3.23 — phát biểu & chứng minh: hàm của thống kê đủ đầy đủ</sub> |
+| 47 | [Theorem 7.3.23 — recipe: finding UMVUE using complete sufficient statistics](#node-kj1uy1d)<br><sub>Định lý 7.3.23 — quy trình: tìm UMVUE bằng thống kê đủ đầy đủ</sub> |
+| | **Example 7.3.24 — UMVUE for Binomial parameter** · Ví dụ 7.3.24 — UMVUE cho tham số nhị thức |
+| 48 | [Example 7.3.24 — setup: estimating probability of exactly one success](#node-brmf2r9)<br><sub>Ví dụ 7.3.24 — thiết lập: ước lượng xác suất của đúng một thành công</sub> |
+| 49 | [Example 7.3.24 — calculation: conditioning on complete sufficient statistic](#node-ap81sh3)<br><sub>Ví dụ 7.3.24 — tính toán: điều kiện hóa trên thống kê đủ đầy đủ</sub> |
+| | **Section 7.3.4 — Loss function optimality and risk** · Mục 7.3.4 — Tối ưu hóa hàm tổn thất và hàm rủi ro |
+| 50 | [Risk & loss — motivation: decision theory, action space, and loss functions](#node-k2onxtg)<br><sub>Rủi ro & mất mát — động lực: lý thuyết quyết định, không gian hành động và hàm mất mát</sub> |
+| 51 | [Risk & loss — definition: risk function as expected loss](#node-qschovu)<br><sub>Rủi ro & mất mát — định nghĩa: hàm rủi ro là kỳ vọng tổn thất</sub> |
+| 52 | [Risk & loss — identity: squared error loss risk equals MSE](#node-m0ppuk5)<br><sub>Rủi ro & mất mát — đồng nhất thức: rủi ro tổn thất bình phương bằng MSE</sub> |
+| 53 | [Risk & loss — meaning: evaluating bias-variance trade-off in decision theory](#node-behoipa)<br><sub>Rủi ro & mất mát — Ý nghĩa: đánh giá đánh đổi phương sai - độ chệch trong quyết định</sub> |
+| 54 | [Risk & loss — example 7.3.27: comparing risk functions in Bernoulli model](#node-0afaavz)<br><sub>Rủi ro & mất mát — ví dụ 7.3.27: so sánh hàm rủi ro trong mô hình Bernoulli</sub> |
+| | **Example 7.3.28 — Normal variance under squared error loss** · Ví dụ 7.3.28 — Phương sai chuẩn dưới mất mát bình phương |
+| 55 | [Example 7.3.28 — derivation: risk of scaled sample variance bS²](#node-49hnht1)<br><sub>Ví dụ 7.3.28 — dẫn giải: rủi ro của phương sai mẫu tỉ lệ bS²</sub> |
+| 56 | [Example 7.3.28 — optimization: minimizing quadratic risk to find optimal scale b](#node-wfnyjqz)<br><sub>Ví dụ 7.3.28 — tối ưu hóa: cực tiểu rủi ro toàn phương tìm b tối ưu</sub> |
+| | **Example 7.3.29 — Normal variance under Stein loss** · Ví dụ 7.3.29 — Phương sai chuẩn dưới mất mát Stein |
+| 57 | [Example 7.3.29 — statement: evaluating scaled variance estimator under Stein loss](#node-66qvgc7)<br><sub>Ví dụ 7.3.29 — phát biểu: đánh giá ước lượng phương sai dưới mất mát Stein</sub> |
+| | **Theorem 7.3.31 — Bayes risk and Bayes estimators** · Định lý 7.3.31 — Rủi ro Bayes và quy tắc Bayes |
+| 58 | [Theorem 7.3.31 — motivation: bayes risk and Bayesian decision theory setup](#node-v9yu5x2)<br><sub>Định lý 7.3.31 — động lực: rủi ro Bayes và thiết lập lý thuyết quyết định Bayes</sub> |
+| 59 | [Theorem 7.3.31 — derivation: reformulating Bayes risk using joint distribution](#node-h9jb5t8)<br><sub>Định lý 7.3.31 — dẫn giải: biến đổi rủi ro Bayes qua phân phối đồng thời</sub> |
+| 60 | [Theorem 7.3.31 — statement & recipe: minimizing posterior expected loss](#node-xatzdyv)<br><sub>Định lý 7.3.31 — phát biểu & quy trình: cực tiểu hóa tổn thất kỳ vọng hậu nghiệm</sub> |
+| 61 | [Theorem 7.3.31 — meaning: posterior mean as Bayes estimator under squared error](#node-ingp49m)<br><sub>Định lý 7.3.31 — Ý nghĩa: trung bình hậu nghiệm là ước lượng Bayes dưới sai số bình phương</sub> |
+| | **Example 7.3.32 — Normal Bayes estimator** · Ví dụ 7.3.32 — Ước lượng Bayes cho phân phối chuẩn |
+| 62 | [Example 7.3.32 — calculation: normal posterior distribution and Bayes estimator](#node-vscj9eh)<br><sub>Ví dụ 7.3.32 — tính toán: phân phối hậu nghiệm chuẩn và ước lượng Bayes</sub> |
+| | **Example 7.3.33 — Bayes estimator under absolute error loss** · Ví dụ 7.3.33 — Ước lượng Bayes dưới tổn thất tuyệt đối |
+| 63 | [Example 7.3.33 — statement: posterior median for Beta-Binomial under absolute loss](#node-w61d148)<br><sub>Ví dụ 7.3.33 — phát biểu: trung vị hậu nghiệm cho Beta-Binomial dưới tổn thất tuyệt đối</sub> |
 
 </details>
 
@@ -88,7 +109,8 @@
 
 <a id="node-e9bf7u1"></a>
 
-## Phương pháp đánh giá Estimator
+## Section 7.3 — motivation: evaluating estimators and decision theory
+<sub>Mục 7.3 — động lực: đánh giá ước lượng và lý thuyết quyết định</sub>
 
 <p align="center"><kbd><img src="assets/huk6vjvm55d.png" width="80%"></kbd></p>
 
@@ -106,7 +128,8 @@
 
 <a id="node-duqd3ml"></a>
 
-### Sai số bình phương trung bình
+### MSE & bias — definition: mean squared error of an estimator
+<sub>MSE & độ chệch — định nghĩa: sai số bình phương trung bình của ước lượng</sub>
 
 <p align="center"><kbd><img src="assets/wlw4v8g12zi.png" width="80%"></kbd></p>
 
@@ -185,7 +208,8 @@
 
 <a id="node-55e9imf"></a>
 
-#### Ưu điểm của MSE
+#### MSE & bias — identity: decomposition of MSE into variance and bias
+<sub>MSE & độ chệch — đồng nhất thức: phân rã MSE thành phương sai và độ chệch</sub>
 
 <p align="center"><kbd><img src="assets/lztd9h3ao.png" width="80%"></kbd></p>
 
@@ -259,13 +283,14 @@
 > **💡 Deeper notes**
 > - Trong thống kê tần suất (frequentist), tham số θ được xem là một hằng số cố định (chưa biết), do đó Var(W - θ) = Var(W) và E(θ) = θ là hoàn toàn chính xác.
 
-**🔗 See also:** [Kiểm định, ước lượng và MSE](./83_methods_of_evaluating_test.md#node-2p2a5ur)
+**🔗 See also:** [Nonexistence of UMP — limitations and restriction to subclasses](./83_methods_of_evaluating_test.md#node-2p2a5ur)
 
 <br>
 
 <a id="node-851tuq2"></a>
 
-##### Độ lệch và MSE ước lượng
+##### MSE & bias — definition: bias and unbiased estimator
+<sub>MSE & độ chệch — định nghĩa: độ chệch và ước lượng không chệch</sub>
 
 <p align="center"><kbd><img src="assets/hiye5pkcoao.png" width="80%"></kbd></p>
 
@@ -310,7 +335,8 @@
 
 <a id="node-dgdrvpi"></a>
 
-###### Tính không chệch X̄ S²
+###### MSE & bias — example: unbiasedness of X̄ and S² for normal sample
+<sub>MSE & độ chệch — ví dụ: tính không chệch của X̄ và S² cho mẫu chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/yhaa1q92nw.png" width="80%"></kbd></p>
 
@@ -390,13 +416,14 @@
 >
 > VarS² = 2σ⁴/(n-1) chỉ với normal, với distribution khác thì sẽ khác.
 
-**🔗 See also:** [Tính chất trung bình phương sai mẫu](./52_of_random_variables_from_a_random_sample.md#node-411jdqg) · [Example 10.1.22 Parametric Bootstrap](./101_point_estimation.md#node-s9n2ly7) · [Degrees of freedom — interpretation of N - γ in variance formula *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/353_effective_number_of_parameters.md#node-tdezntx)
+**🔗 See also:** [Theorem 5.2.6 — statement: mean and variance of X̄ and S²](./52_of_random_variables_from_a_random_sample.md#node-411jdqg) · [Example 10.1.22 — parametric bootstrap calculation from sample](./101_point_estimation.md#node-s9n2ly7) · [Degrees of freedom — interpretation of N - γ in variance formula *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/353_effective_number_of_parameters.md#node-tdezntx)
 
 <br>
 
 <a id="node-iyvngjt"></a>
 
-###### Ước lượng chệch MSE
+###### MSE & bias — example: biased MLE of σ² has smaller MSE
+<sub>MSE & độ chệch — ví dụ: MLE chệch của σ² có MSE nhỏ hơn</sub>
 
 <p align="center"><kbd><img src="assets/0fimnrp1ku1d.png" width="80%"></kbd></p>
 
@@ -771,13 +798,14 @@
 > **💡 Deeper notes**
 > - Công thức Var(S^2) = 2σ^4/(n-1) phụ thuộc chặt chẽ vào giả định phân phối chuẩn (sử dụng tính chất phân phối Chi-bình phương (n-1)S^2/σ^2 ~ χ^2(n-1)); đối với các phân phối không chuẩn, công thức phương sai của S^2 sẽ phụ thuộc thêm vào hệ số nhọn (kurtosis) của tổng thể.
 
-**🔗 See also:** [Hessian log likelihood chuẩn](./72_method_of_finding_estimators.md#node-19nyc96)
+**🔗 See also:** [Example 7.2.11 — checking Hessian for normal log-likelihood](./72_method_of_finding_estimators.md#node-19nyc96)
 
 <br>
 
 <a id="node-3ym8o9h"></a>
 
-###### Hạn chế của MSE
+###### MSE & bias — limitation: asymmetric penalties for scale parameters
+<sub>MSE & độ chệch — hạn chế: phạt bất đối xứng đối với tham số tỉ lệ</sub>
 
 <p align="center"><kbd><img src="assets/s0u6dt3cmw.png" width="80%"></kbd></p>
 
@@ -820,7 +848,8 @@
 
 <a id="node-evr547s"></a>
 
-###### MSE của p^_mle
+###### Example 7.3.4 — calculation: MSE of the MLE for Bernoulli parameter
+<sub>Ví dụ 7.3.4 — tính toán: MSE của MLE cho tham số Bernoulli</sub>
 
 <p align="center"><kbd><img src="assets/0yt1eef423bc.png" width="80%"></kbd></p>
 
@@ -1016,7 +1045,8 @@
 
 <a id="node-91iu9k3"></a>
 
-###### MSE của ước lượng Bayes
+###### Example 7.3.4 — derivation: MSE of the Bayes estimator
+<sub>Ví dụ 7.3.4 — dẫn giải: MSE của ước lượng Bayes</sub>
 
 <p align="center"><kbd><img src="assets/qcu2dg2wmdj.png" width="80%"></kbd></p>
 
@@ -1147,7 +1177,8 @@
 
 <a id="node-7ow3v45"></a>
 
-###### MSE Bayes hằng số
+###### Example 7.3.4 — derivation: choosing prior hyper-parameters for constant MSE
+<sub>Ví dụ 7.3.4 — dẫn giải: chọn siêu tham số tiên nghiệm để có MSE hằng</sub>
 
 <p align="center"><kbd><img src="assets/oavevdteqcc.png" width="80%"></kbd></p>
 
@@ -1225,7 +1256,8 @@
 
 <a id="node-cm8s96a"></a>
 
-###### Chọn ước lượng Bayes MLE
+###### Example 7.3.4 — comparison: risk comparison between Bayes and MLE estimators
+<sub>Ví dụ 7.3.4 — so sánh: so sánh rủi ro giữa ước lượng Bayes và MLE</sub>
 
 <p align="center"><kbd><img src="assets/cp9ulns2sqt.png" width="80%"></kbd></p>
 
@@ -1262,7 +1294,8 @@
 
 <a id="node-hp56gbv"></a>
 
-###### Nguyên lý ước lượng tương biến
+###### Equivariance — motivation: finding best estimator in equivariant class
+<sub>Tính tương biến — động lực: tìm ước lượng tốt nhất trong lớp tương biến</sub>
 
 <p align="center"><kbd><img src="assets/ab1h3ti793m.png" width="80%"></kbd></p>
 
@@ -1409,7 +1442,8 @@
 
 <a id="node-6tq0d74"></a>
 
-###### MSE ước lượng bất biến
+###### Equivariance — example: equivariant estimators in location families
+<sub>Tính tương biến — ví dụ: ước lượng tương biến trong họ vị trí</sub>
 
 <p align="center"><kbd><img src="assets/pmkrg4ahb6d.png" width="80%"></kbd></p>
 
@@ -1786,7 +1820,8 @@
 
 <a id="node-z12msux"></a>
 
-###### Ước lượng viên không chệch tốt nhất
+###### Definition 7.3.7 — motivation: why no uniformly best estimator exists globally
+<sub>Định nghĩa 7.3.7 — động lực: tại sao không tồn tại ước lượng tốt nhất toàn cục</sub>
 
 <p align="center"><kbd><img src="assets/w0fzsnz357t.png" width="80%"></kbd></p>
 
@@ -1826,7 +1861,8 @@
 
 <a id="node-8ya7lh1"></a>
 
-###### Ước lượng không chệch tốt nhất
+###### Definition 7.3.7 — idea: restricting search to unbiased estimators
+<sub>Định nghĩa 7.3.7 — Ý tưởng: giới hạn tìm kiếm trong các ước lượng không chệch</sub>
 
 <p align="center"><kbd><img src="assets/10qet338lg5r.png" width="80%"></kbd></p>
 
@@ -1877,7 +1913,8 @@
 
 <a id="node-oexdyyk"></a>
 
-###### Ước lượng không chệch phương sai nhỏ nhất
+###### Definition 7.3.7 — definition: uniformly minimum variance unbiased estimator
+<sub>Định nghĩa 7.3.7 — định nghĩa: ước lượng không chệch có phương sai cực tiểu đều</sub>
 
 <p align="center"><kbd><img src="assets/xbjqa7f428.png" width="80%"></kbd></p>
 
@@ -1901,7 +1938,8 @@
 
 <a id="node-0ecqsqo"></a>
 
-###### Ước lượng không chệch Poisson
+###### Example 7.3.8 — statement: X̄ and S² as unbiased Poisson estimators
+<sub>Ví dụ 7.3.8 — phát biểu: X̄ và S² là ước lượng không chệch Poisson</sub>
 
 <p align="center"><kbd><img src="assets/qsarlh6u28f.png" width="80%"></kbd></p>
 
@@ -1945,13 +1983,14 @@
 >
 > Bạn đã giải thích rất chính xác và chi tiết các khái niệm, đồng thời kết nối lý thuyết với ví dụ trong hình ảnh một cách rõ ràng. Để bài viết cô đọng hơn, bạn có thể lược bỏ các câu hỏi hoặc ghi chú cá nhân như "Chỗ này là sao nhỉ" khi trình bày.
 
-**🔗 See also:** [Tính chất trung bình phương sai mẫu](./52_of_random_variables_from_a_random_sample.md#node-411jdqg)
+**🔗 See also:** [Theorem 5.2.6 — statement: mean and variance of X̄ and S²](./52_of_random_variables_from_a_random_sample.md#node-411jdqg)
 
 <br>
 
 <a id="node-m43gtj6"></a>
 
-###### Ước lượng không chệch tối ưu
+###### Example 7.3.8 — motivation: combining unbiased estimators and need for bounds
+<sub>Ví dụ 7.3.8 — động lực: tổ hợp ước lượng không chệch và nhu cầu cận dưới</sub>
 
 <p align="center"><kbd><img src="assets/jj7irlu8v3h.png" width="80%"></kbd></p>
 
@@ -2009,7 +2048,8 @@
 
 <a id="node-1qs416c"></a>
 
-###### Bất đẳng thức Cramer-Rao
+###### Theorem 7.3.9 — statement: cramér-Rao lower bound inequality
+<sub>Định lý 7.3.9 — phát biểu: bất đẳng thức chặn dưới Cramér-Rao</sub>
 
 <p align="center"><kbd><img src="assets/8o8pvitfgzi.png" width="80%"></kbd></p>
 
@@ -2048,13 +2088,14 @@
 > - Mẫu số chính là Thông tin Fisher của mẫu (Fisher Information) I_n(θ) = E_θ[((∂/∂θ) log f(X|θ))^2].
 > - Trong trường hợp W(X) là ước lượng không chệch cho θ (tức E_θ W(X) = θ), tử số sẽ là (d/dθ(θ))^2 = 1, đưa về dạng cận dưới Cramér-Rao quen thuộc 1/I_n(θ).
 
-**🔗 See also:** [Definition 10.1.11 Asymptotic Efficiency](./101_point_estimation.md#node-bgijdqy) · [Giới hạn dưới Cramer-Rao](#node-ihoar4m) · [10.1.3 Calculations and Comparisons](./101_point_estimation.md#node-iwgmm5t) · [Robustness of the Sample Mean](./102_robustness.md#node-3pctii6) · [Asymptotic Normality of MLE](./103_hypothesis_testing.md#node-l86tt7u)
+**🔗 See also:** [Definition 10.1.11 — attaining the Cramér-Rao lower bound](./101_point_estimation.md#node-bgijdqy) · [CRLB calculation — meaning: fisher information and information inequality](#node-ihoar4m) · [Variance of MLEs — overview of estimation via Fisher information](./101_point_estimation.md#node-iwgmm5t) · [Example 10.2.1 — criterion 1: efficiency under normality](./102_robustness.md#node-3pctii6) · [Section 10.3.2 — role of asymptotic normality of MLE](./103_hypothesis_testing.md#node-l86tt7u)
 
 <br>
 
 <a id="node-puo4qgq"></a>
 
-###### Bất đẳng thức Cauchy-Schwarz
+###### Theorem 7.3.9 — proof (1/2): cauchy-Schwarz inequality for random variables
+<sub>Định lý 7.3.9 — chứng minh (1/2): bất đẳng thức Cauchy-Schwarz cho biến ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/p2gue37clnp.png" width="80%"></kbd></p>
 
@@ -2181,7 +2222,8 @@
 
 <a id="node-bevjtm7"></a>
 
-###### Chứng minh Cramer-Rao từ Cauchy-Schwarz
+###### Theorem 7.3.9 — proof (2/2): deriving Cramér-Rao bound using Cauchy-Schwarz
+<sub>Định lý 7.3.9 — chứng minh (2/2): dẫn xuất chặn Cramér-Rao qua Cauchy-Schwarz</sub>
 
 <p align="center"><kbd><img src="assets/30zehffwxrx.png" width="80%"></kbd></p>
 
@@ -2423,13 +2465,14 @@
 >
 > Ghi chú của bạn cực kỳ chi tiết, chính xác và cung cấp cái nhìn sâu sắc hơn đáng kể so với tài liệu gốc, đặc biệt trong việc giải thích cặn kẽ từng bước. Để hoàn thiện, hãy lưu ý đến việc giải thích rõ hơn lý do W(X)=1 là một ước lượng hợp lệ khi áp dụng tính chất của đạo hàm.
 
-**🔗 See also:** [Approximate Maximum Likelihood Intervals](./104_interval_estimation.md#node-tsuffya)
+**🔗 See also:** [Approximate MLE intervals — asymptotic distribution of MLE and variance](./104_interval_estimation.md#node-tsuffya)
 
 <br>
 
 <a id="node-6hjlvs1"></a>
 
-###### Bất đẳng thức Cramer-Rao iid
+###### CRLB calculation — lemma 7.3.10: cramér-Rao bound under iid sampling
+<sub>Tính toán CRLB — bổ đề 7.3.10: chặn Cramér-Rao với mẫu iid</sub>
 
 <p align="center"><kbd><img src="assets/5wrp50izsy8.png" width="80%"></kbd></p>
 
@@ -2539,7 +2582,8 @@
 
 <a id="node-ihoar4m"></a>
 
-###### Giới hạn dưới Cramer-Rao
+###### CRLB calculation — meaning: fisher information and information inequality
+<sub>Tính toán CRLB — Ý nghĩa: thông tin Fisher và bất đẳng thức thông tin</sub>
 
 <p align="center"><kbd><img src="assets/1cun9hlm3bo.png" width="80%"></kbd></p>
 
@@ -2562,13 +2606,14 @@
 >
 > Với mọi hàm khả vi τ(θ), thì ta đã có chặn dưới về variance của bất kì estimator W thỏa 7.3.4 và E\_θ(W) = τ(θ). Và cái bound chỉ phụ thuộc τ(θ) và f(x|θ). Mọi candidate estimator thỏa E\_θ(W) = τ(θ) (tức là unbiased estimator của τ(θ)) và có variance đạt mức này đều sẽ là BEST UNBIASED ESTIMATOR
 
-**🔗 See also:** [Bất đẳng thức Cramer-Rao](#node-1qs416c) · [Theorem 10.1.12 (Asymptotic efficiency of MLEs)](./101_point_estimation.md#node-n1mqtrr) · [Chứng minh Hiệu quả Ước lượng MLE](./101_point_estimation.md#node-ucl78tu) · [Delta Method Variance Approximation](./101_point_estimation.md#node-2mwxabg) · [Asymptotic Efficiency of Estimator p̂](./101_point_estimation.md#node-ct81g3i) · [Robustness of the Sample Mean](./102_robustness.md#node-3pctii6) · [Score Statistic Confidence Intervals](./104_interval_estimation.md#node-k8b5j5h)
+**🔗 See also:** [Theorem 7.3.9 — statement: cramér-Rao lower bound inequality](#node-1qs416c) · [Theorem 10.1.12 — statement and asymptotic normality](./101_point_estimation.md#node-n1mqtrr) · [Theorem 10.1.12 — proof via Taylor expansion of score](./101_point_estimation.md#node-ucl78tu) · [Variance of MLEs — delta method variance approximation](./101_point_estimation.md#node-2mwxabg) · [Variance of MLEs — application to binomial sample proportion](./101_point_estimation.md#node-ct81g3i) · [Example 10.2.1 — criterion 1: efficiency under normality](./102_robustness.md#node-3pctii6) · [Score intervals — definition and asymptotic normality](./104_interval_estimation.md#node-k8b5j5h)
 
 <br>
 
 <a id="node-sttybm4"></a>
 
-###### Bổ đề Tính toán Hàm mũ
+###### CRLB calculation — lemma 7.3.11: second derivative form of Fisher information
+<sub>Tính toán CRLB — bổ đề 7.3.11: dạng đạo hàm bậc hai của thông tin Fisher</sub>
 
 <p align="center"><kbd><img src="assets/l9etumf177j.png" width="80%"></kbd></p>
 
@@ -2603,13 +2648,14 @@
 > **💡 Deeper notes**
 > - Điều kiện hoán đổi d/dθ E_θ[...] = ∫ ∂/∂θ [...] dx thực chất là điều kiện trơn (regularity condition) cho phép đạo hàm dưới dấu tích phân (hoặc dấu tổng trong trường hợp rời rạc), thường thất bại khi miền giá trị của X phụ thuộc vào tham số θ (ví dụ: phân phối đều Uniform(0, θ)).
 
-**🔗 See also:** [Delta Method Variance Approximation](./101_point_estimation.md#node-2mwxabg) · [Chứng minh Hiệu quả Ước lượng MLE](./101_point_estimation.md#node-ucl78tu) · [Asymptotic Variance of M-Estimators](./102_robustness.md#node-wzfdc2h) · [Asymptotic Distribution of the LRT](./103_hypothesis_testing.md#node-d1so0li) · [Kỳ vọng của Score Statistic](./103_hypothesis_testing.md#node-wzyceag) · [The Score Test Statistic](./103_hypothesis_testing.md#node-xudioev) · [Approximate Maximum Likelihood Intervals](./104_interval_estimation.md#node-tsuffya) · [Score Statistic Confidence Intervals](./104_interval_estimation.md#node-k8b5j5h)
+**🔗 See also:** [Variance of MLEs — delta method variance approximation](./101_point_estimation.md#node-2mwxabg) · [Theorem 10.1.12 — proof via Taylor expansion of score](./101_point_estimation.md#node-ucl78tu) · [Asymptotics of M-estimators — efficiency tradeoff: ARE vs MLE](./102_robustness.md#node-wzfdc2h) · [Theorem 10.3.1 — statement and Taylor expansion proof](./103_hypothesis_testing.md#node-d1so0li) · [Score test — definition and zero mean of score statistic](./103_hypothesis_testing.md#node-wzyceag) · [Score test — variance and asymptotic normality of score statistic](./103_hypothesis_testing.md#node-xudioev) · [Approximate MLE intervals — asymptotic distribution of MLE and variance](./104_interval_estimation.md#node-tsuffya) · [Score intervals — definition and asymptotic normality](./104_interval_estimation.md#node-k8b5j5h)
 
 <br>
 
 <a id="node-ter8ib4"></a>
 
-###### Cramer-Rao ước lượng Poisson
+###### CRLB calculation — example 7.3.12: applying CRLB to Poisson sample
+<sub>Tính toán CRLB — ví dụ 7.3.12: áp dụng CRLB cho mẫu Poisson</sub>
 
 <p align="center"><kbd><img src="assets/7x0n396z6ed.png" width="80%"></kbd></p>
 
@@ -2756,7 +2802,8 @@
 
 <a id="node-i0n08jh"></a>
 
-###### Cramer-Rao: Vi phạm giả định
+###### Example 7.3.13 — statement: uniform distribution violating Cramér-Rao conditions
+<sub>Ví dụ 7.3.13 — phát biểu: phân phối đều vi phạm điều kiện Cramér-Rao</sub>
 
 <p align="center"><kbd><img src="assets/9vh800ga5u4.png" width="80%"></kbd></p>
 
@@ -2927,13 +2974,14 @@
 > NHƯ VẬY LÀ. TRONG CASE NÀY, CRAMER RAO INEQUALTY
 > KHÔNG ÁP DỤNG ĐƯỢC
 
-**🔗 See also:** [Thống kê đủ & Ước lượng tốt nhất](#node-7mgmpeq)
+**🔗 See also:** [Theorem 7.3.23 — idea: connecting sufficiency, completeness, and UMVUE](#node-7mgmpeq)
 
 <br>
 
 <a id="node-6bzkk7p"></a>
 
-###### Giới hạn Định lý Cramer-Rao
+###### Example 7.3.13 — meaning: failure of differentiation under parameter-dependent support
+<sub>Ví dụ 7.3.13 — Ý nghĩa: sự thất bại khi đạo hàm với miền phụ thuộc tham số</sub>
 
 <p align="center"><kbd><img src="assets/kpkbvszrwjh.png" width="80%"></kbd></p>
 
@@ -2960,7 +3008,8 @@
 
 <a id="node-xr3p7cn"></a>
 
-###### Hạn chế Cramer-Rao Bound
+###### Example 7.3.13 — discussion: unattainable bounds in non-exponential families
+<sub>Ví dụ 7.3.13 — thảo luận: các chặn không đạt được ngoài họ hàm mũ</sub>
 
 <p align="center"><kbd><img src="assets/6vfe2ws3wt.png" width="80%"></kbd></p>
 
@@ -2995,7 +3044,8 @@
 
 <a id="node-87ia248"></a>
 
-###### Giới hạn Cramer-Rao phương sai chuẩn
+###### Corollary 7.3.15 — example 7.3.14: CRLB for normal variance
+<sub>Hệ quả 7.3.15 — ví dụ 7.3.14: CRLB cho phương sai chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/mt93nlzh2kc.png" width="80%"></kbd></p>
 
@@ -3120,7 +3170,8 @@
 
 <a id="node-7lcj64c"></a>
 
-###### Dấu bằng Cramer-Rao
+###### Corollary 7.3.15 — statement: condition for equality in Cramér-Rao bound
+<sub>Hệ quả 7.3.15 — phát biểu: điều kiện xảy ra dấu bằng của chặn Cramér-Rao</sub>
 
 <p align="center"><kbd><img src="assets/e7zguu8x5al.png" width="80%"></kbd></p>
 
@@ -3161,7 +3212,8 @@
 
 <a id="node-6cu0ju6"></a>
 
-###### Ước lượng σ² tốt nhất
+###### Corollary 7.3.15 — example 7.3.14: best unbiased estimator when μ is known
+<sub>Hệ quả 7.3.15 — ví dụ 7.3.14: ước lượng không chệch tốt nhất khi biết μ</sub>
 
 <p align="center"><kbd><img src="assets/b6w5w2soocv.png" width="80%"></kbd></p>
 
@@ -3214,7 +3266,8 @@
 
 <a id="node-msu36fl"></a>
 
-###### Tiêu chí Sufficiency
+###### Theorem 7.3.17 — motivation: transitioning from CRLB to sufficiency
+<sub>Định lý 7.3.17 — động lực: chuyển hướng từ CRLB sang tiêu chí đủ</sub>
 
 <p align="center"><kbd><img src="assets/l3fh01yl2x.png" width="80%"></kbd></p>
 
@@ -3249,7 +3302,8 @@
 
 <a id="node-yc3l550"></a>
 
-###### Đủ và không chệch
+###### Theorem 7.3.17 — tool: iterated expectation and conditional variance identities
+<sub>Định lý 7.3.17 — công cụ: các đồng nhất thức kỳ vọng lặp và phương sai điều kiện</sub>
 
 <p align="center"><kbd><img src="assets/cf8agvdlhp.png" width="80%"></kbd></p>
 
@@ -3425,7 +3479,8 @@
 
 <a id="node-aixo4xg"></a>
 
-###### Định lý Rao-Blackwell
+###### Theorem 7.3.17 — statement: conditioning on a sufficient statistic
+<sub>Định lý 7.3.17 — phát biểu: điều kiện hóa trên thống kê đủ</sub>
 
 <p align="center"><kbd><img src="assets/yukkq8ruam.png" width="80%"></kbd></p>
 
@@ -3520,13 +3575,14 @@
 > và nếu Var_θ [Φ(T)] ≤ Var_θ W với mọi θ thì rõ ràng Φ(T) chính là cái có MSE
 > nhỏ  nhất SO VỚI ĐÁM W.
 
-**🔗 See also:** [Định lý phương sai toàn phần](./44_hierarchical_model_mixture_distribution.md#node-ivmktz5)
+**🔗 See also:** [Theorem 4.4.7 — statement and proof](./44_hierarchical_model_mixture_distribution.md#node-ivmktz5)
 
 <br>
 
 <a id="node-batro2q"></a>
 
-###### Định lý Rao-Blackwell
+###### Theorem 7.3.17 — proof: unbiasedness and variance reduction
+<sub>Định lý 7.3.17 — chứng minh: tính không chệch và giảm phương sai</sub>
 
 <p align="center"><kbd><img src="assets/3g0ud20nhdg.png" width="80%"></kbd></p>
 
@@ -3592,7 +3648,8 @@
 
 <a id="node-cst7ebf"></a>
 
-###### Rao-Blackwell và thống kê đủ
+###### Theorem 7.3.17 — meaning: why sufficiency is crucial for estimator validity
+<sub>Định lý 7.3.17 — Ý nghĩa: vì sao tính đủ là cốt lõi để làm ước lượng hợp lệ</sub>
 
 <p align="center"><kbd><img src="assets/bx9ujiemy4.png" width="80%"></kbd></p>
 
@@ -3634,7 +3691,8 @@
 
 <a id="node-bmys9rc"></a>
 
-###### Điều kiện hóa thống kê không đủ
+###### Theorem 7.3.17 — example: conditioning on a non-sufficient statistic
+<sub>Định lý 7.3.17 — ví dụ: điều kiện hóa trên thống kê không đủ</sub>
 
 <p align="center"><kbd><img src="assets/76b6b7dbhcr.png" width="80%"></kbd></p>
 
@@ -3775,7 +3833,8 @@
 
 <a id="node-093ai45"></a>
 
-###### Ước lượng không chệch duy nhất
+###### Theorem 7.3.19 — motivation: idempotence of conditioning on sufficient statistic
+<sub>Định lý 7.3.19 — động lực: tính lũy đẳng khi điều kiện hóa trên thống kê đủ</sub>
 
 <p align="center"><kbd><img src="assets/8bjeffmf00c.png" width="80%"></kbd></p>
 
@@ -3852,7 +3911,8 @@
 
 <a id="node-01on741"></a>
 
-###### Ước lượng không chệch tốt nhất duy nhất
+###### Theorem 7.3.19 — proof: uniqueness of UMVUE via Cauchy-Schwarz
+<sub>Định lý 7.3.19 — chứng minh: tính duy nhất của UMVUE qua Cauchy-Schwarz</sub>
 
 <p align="center"><kbd><img src="assets/2bba248ke8s.png" width="80%"></kbd></p>
 
@@ -4197,7 +4257,8 @@
 
 <a id="node-3xk2w90"></a>
 
-###### Đánh giá Ước lượng Không Chệch Tốt nhất
+###### Theorem 7.3.20 — motivation: perturbing estimators with unbiased estimators of 0
+<sub>Định lý 7.3.20 — động lực: nhiễu loạn ước lượng bằng ước lượng không chệch của 0</sub>
 
 <p align="center"><kbd><img src="assets/2cxavmbpzh5.png" width="80%"></kbd></p>
 
@@ -4308,7 +4369,8 @@
 
 <a id="node-xsdsv1d"></a>
 
-###### Ước lượng không chệch tốt nhất
+###### Theorem 7.3.20 — statement & proof: zero covariance characterization of UMVUE
+<sub>Định lý 7.3.20 — phát biểu & chứng minh: đặc trưng hiệp phương sai triệt tiêu của UMVUE</sub>
 
 <p align="center"><kbd><img src="assets/ssrhebsij3.png" width="80%"></kbd></p>
 
@@ -4388,7 +4450,8 @@
 
 <a id="node-c2oqhq4"></a>
 
-###### Đặc điểm ước lượng không chệch tốt nhất
+###### Theorem 7.3.20 — meaning: unbiased estimators of zero as pure noise
+<sub>Định lý 7.3.20 — Ý nghĩa: ước lượng không chệch của không như nhiễu thuần túy</sub>
 
 <p align="center"><kbd><img src="assets/0jwj3arvmof9.png" width="80%"></kbd></p>
 
@@ -4447,7 +4510,8 @@
 
 <a id="node-dvlz38u"></a>
 
-###### Ước lượng không chệch của 0
+###### Theorem 7.3.20 — example 7.3.22: unbiased estimator of zero in Uniform distribution
+<sub>Định lý 7.3.20 — ví dụ 7.3.22: ước lượng không chệch của không ở phân phối đều</sub>
 
 <p align="center"><kbd><img src="assets/o6e0am8p83.png" width="80%"></kbd></p>
 
@@ -4530,7 +4594,8 @@
 
 <a id="node-8bbly0i"></a>
 
-###### Tính đầy đủ và ước lượng
+###### Theorem 7.3.23 — motivation: complete statistics eliminate non-zero estimators of 0
+<sub>Định lý 7.3.23 — động lực: thống kê đầy đủ loại bỏ ước lượng khác 0 của 0</sub>
 
 <p align="center"><kbd><img src="assets/tu9lv2mtvs.png" width="80%"></kbd></p>
 
@@ -4582,13 +4647,14 @@
 > Và theo tác giả thì DỰA VÀO TÍNH CHẤT **COMPLETENESS**, ta sẽ có được
 > tình huống này
 
-**🔗 See also:** [Định nghĩa Tính đủ](./62_the_sufficient_principle.md#node-jcf9e90)
+**🔗 See also:** [Definition 6.2.21 — formal definition of completeness](./62_the_sufficient_principle.md#node-jcf9e90)
 
 <br>
 
 <a id="node-7mgmpeq"></a>
 
-###### Thống kê đủ & Ước lượng tốt nhất
+###### Theorem 7.3.23 — idea: connecting sufficiency, completeness, and UMVUE
+<sub>Định lý 7.3.23 — Ý tưởng: kết nối tính đủ, tính đầy đủ và UMVUE</sub>
 
 <p align="center"><kbd><img src="assets/s52phfdwckl.png" width="80%"></kbd></p>
 
@@ -4698,13 +4764,14 @@
 > Và như trên đã nói, với việc Y là complete statistic, và như vừa nói ở trên
 > g(Y) = [(n+1)/n]Y sẽ là best estimator của E_θ[g(Y)], tức là θ.
 
-**🔗 See also:** [Cramer-Rao: Vi phạm giả định](#node-i0n08jh)
+**🔗 See also:** [Example 7.3.13 — statement: uniform distribution violating Cramér-Rao conditions](#node-i0n08jh)
 
 <br>
 
 <a id="node-0igldl9"></a>
 
-###### Ước lượng không chệch tốt nhất
+###### Theorem 7.3.23 — statement & proof: functions of complete sufficient statistics
+<sub>Định lý 7.3.23 — phát biểu & chứng minh: hàm của thống kê đủ đầy đủ</sub>
 
 <p align="center"><kbd><img src="assets/ug5po53fen.png" width="80%"></kbd></p>
 
@@ -4839,7 +4906,8 @@
 
 <a id="node-kj1uy1d"></a>
 
-###### Tìm ước lượng không chệch tốt nhất
+###### Theorem 7.3.23 — recipe: finding UMVUE using complete sufficient statistics
+<sub>Định lý 7.3.23 — quy trình: tìm UMVUE bằng thống kê đủ đầy đủ</sub>
 
 <p align="center"><kbd><img src="assets/sctdd7ctgm.png" width="80%"></kbd></p>
 
@@ -4869,7 +4937,8 @@
 
 <a id="node-brmf2r9"></a>
 
-###### Ước lượng không chệch tốt nhất Binomial
+###### Example 7.3.24 — setup: estimating probability of exactly one success
+<sub>Ví dụ 7.3.24 — thiết lập: ước lượng xác suất của đúng một thành công</sub>
 
 <p align="center"><kbd><img src="assets/jsr25w49a9.png" width="80%"></kbd></p>
 
@@ -5018,13 +5087,14 @@
 >
 > E_θ[E[h(𝐗) | Σi Xi]] = E[h(𝐗)] = τ(θ)
 
-**🔗 See also:** [Thống kê đủ nhị thức](./62_the_sufficient_principle.md#node-ubmvdfc)
+**🔗 See also:** [Example 6.2.3 — sufficiency of Bernoulli sample sum](./62_the_sufficient_principle.md#node-ubmvdfc)
 
 <br>
 
 <a id="node-ap81sh3"></a>
 
-###### Thống kê đủ loại bỏ θ
+###### Example 7.3.24 — calculation: conditioning on complete sufficient statistic
+<sub>Ví dụ 7.3.24 — tính toán: điều kiện hóa trên thống kê đủ đầy đủ</sub>
 
 <p align="center"><kbd><img src="assets/vum5t5furzh.png" width="80%"></kbd></p>
 
@@ -5116,13 +5186,14 @@
 > Thì đây, rõ ràng cái mà ta vừa tính chính là P(X1=1|T=t), chính là conditional
 > distribution của sample đấy, Nên nó phải không còn phụ thuộc θ vì ý vừa nói.
 
-**🔗 See also:** [Định nghĩa Thống kê đủ](./62_the_sufficient_principle.md#node-aog81op)
+**🔗 See also:** [Definition 6.2.1 — formal statement](./62_the_sufficient_principle.md#node-aog81op)
 
 <br>
 
 <a id="node-k2onxtg"></a>
 
-###### Tối ưu hàm mất mát
+###### Risk & loss — motivation: decision theory, action space, and loss functions
+<sub>Rủi ro & mất mát — động lực: lý thuyết quyết định, không gian hành động và hàm mất mát</sub>
 
 <p align="center"><kbd><img src="assets/h98hpdu2hkw.png" width="80%"></kbd></p>
 
@@ -5194,7 +5265,8 @@
 
 <a id="node-qschovu"></a>
 
-###### Hàm rủi ro ước lượng
+###### Risk & loss — definition: risk function as expected loss
+<sub>Rủi ro & mất mát — định nghĩa: hàm rủi ro là kỳ vọng tổn thất</sub>
 
 <p align="center"><kbd><img src="assets/3rinkwrpxuh.png" width="80%"></kbd></p>
 
@@ -5235,13 +5307,14 @@
 > Nhưng gs nói thêm, cũng có khi có tình trạng cross, tức là trong một số θ thì 
 > risk của δ1 nhỏ hơn nhưng ở một số θ khác thì risk δ2 nhỏ hơn
 
-**🔗 See also:** [Hàm mất mát và rủi ro](./93_methods_of_evaluating_interval_estimators.md#node-9qgprpf)
+**🔗 See also:** [Loss function optimality — risk function derivation](./93_methods_of_evaluating_interval_estimators.md#node-9qgprpf)
 
 <br>
 
 <a id="node-m0ppuk5"></a>
 
-###### Risk function: MSE
+###### Risk & loss — identity: squared error loss risk equals MSE
+<sub>Rủi ro & mất mát — đồng nhất thức: rủi ro tổn thất bình phương bằng MSE</sub>
 
 <p align="center"><kbd><img src="assets/mjw61dp2uyi.png" width="80%"></kbd></p>
 
@@ -5279,7 +5352,8 @@
 
 <a id="node-behoipa"></a>
 
-###### Ước lượng Tốt: Phương sai, Độ chệch
+###### Risk & loss — meaning: evaluating bias-variance trade-off in decision theory
+<sub>Rủi ro & mất mát — Ý nghĩa: đánh giá đánh đổi phương sai - độ chệch trong quyết định</sub>
 
 <p align="center"><kbd><img src="assets/dxxk1w7sehw.png" width="80%"></kbd></p>
 
@@ -5321,7 +5395,8 @@
 
 <a id="node-0afaavz"></a>
 
-###### So sánh Risk Function Estimator
+###### Risk & loss — example 7.3.27: comparing risk functions in Bernoulli model
+<sub>Rủi ro & mất mát — ví dụ 7.3.27: so sánh hàm rủi ro trong mô hình Bernoulli</sub>
 
 <p align="center"><kbd><img src="assets/nsfhp73i4c.png" width="80%"></kbd></p>
 
@@ -5353,7 +5428,8 @@
 
 <a id="node-49hnht1"></a>
 
-###### Rủi ro phương sai chuẩn
+###### Example 7.3.28 — derivation: risk of scaled sample variance bS²
+<sub>Ví dụ 7.3.28 — dẫn giải: rủi ro của phương sai mẫu tỉ lệ bS²</sub>
 
 <p align="center"><kbd><img src="assets/7snpx7aet1x.png" width="80%"></kbd></p>
 
@@ -5417,7 +5493,8 @@
 
 <a id="node-wfnyjqz"></a>
 
-###### Ước lượng phương sai tối ưu
+###### Example 7.3.28 — optimization: minimizing quadratic risk to find optimal scale b
+<sub>Ví dụ 7.3.28 — tối ưu hóa: cực tiểu rủi ro toàn phương tìm b tối ưu</sub>
 
 <p align="center"><kbd><img src="assets/9odl4yoy5a.png" width="80%"></kbd></p>
 
@@ -5506,7 +5583,8 @@
 
 <a id="node-66qvgc7"></a>
 
-###### Ước lượng phương sai: Stein Loss
+###### Example 7.3.29 — statement: evaluating scaled variance estimator under Stein loss
+<sub>Ví dụ 7.3.29 — phát biểu: đánh giá ước lượng phương sai dưới mất mát Stein</sub>
 
 <p align="center"><kbd><img src="assets/zxakw87cgkp.png" width="80%"></kbd></p>
 
@@ -5637,7 +5715,8 @@
 
 <a id="node-v9yu5x2"></a>
 
-###### Rủi ro Bayes và Quy tắc Bayes
+###### Theorem 7.3.31 — motivation: bayes risk and Bayesian decision theory setup
+<sub>Định lý 7.3.31 — động lực: rủi ro Bayes và thiết lập lý thuyết quyết định Bayes</sub>
 
 <p align="center"><kbd><img src="assets/tni2dij6o18.png" width="80%"></kbd></p>
 
@@ -5729,7 +5808,8 @@
 
 <a id="node-h9jb5t8"></a>
 
-###### Tìm quy tắc quyết định Bayes
+###### Theorem 7.3.31 — derivation: reformulating Bayes risk using joint distribution
+<sub>Định lý 7.3.31 — dẫn giải: biến đổi rủi ro Bayes qua phân phối đồng thời</sub>
 
 <p align="center"><kbd><img src="assets/65ar2we9bep.png" width="80%"></kbd></p>
 
@@ -5812,7 +5892,8 @@
 
 <a id="node-xatzdyv"></a>
 
-###### Xây dựng Quy tắc Bayes
+###### Theorem 7.3.31 — statement & recipe: minimizing posterior expected loss
+<sub>Định lý 7.3.31 — phát biểu & quy trình: cực tiểu hóa tổn thất kỳ vọng hậu nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/9gfxwoa902p.png" width="80%"></kbd></p>
 
@@ -5867,13 +5948,14 @@
 > Và ngay cả khi bài toán này không có closed form solution, thì vẫn có thể
 > giải nó theo lối numerically (ám chỉ các thuật toán tối ưu như đã học)
 
-**🔗 See also:** [EX: Giá trị dự đoán tốt nhất](./22_expected_value.md#node-0loinmk)
+**🔗 See also:** [Best predictor — minimizing E[(X - b)²] via calculus](./22_expected_value.md#node-0loinmk)
 
 <br>
 
 <a id="node-ingp49m"></a>
 
-###### Ước lượng Bayes và Hàm mất mát
+###### Theorem 7.3.31 — meaning: posterior mean as Bayes estimator under squared error
+<sub>Định lý 7.3.31 — Ý nghĩa: trung bình hậu nghiệm là ước lượng Bayes dưới sai số bình phương</sub>
 
 <p align="center"><kbd><img src="assets/76kxaz34rea.png" width="80%"></kbd></p>
 
@@ -6019,7 +6101,8 @@
 
 <a id="node-vscj9eh"></a>
 
-###### Ước lượng Bayes chuẩn
+###### Example 7.3.32 — calculation: normal posterior distribution and Bayes estimator
+<sub>Ví dụ 7.3.32 — tính toán: phân phối hậu nghiệm chuẩn và ước lượng Bayes</sub>
 
 <p align="center"><kbd><img src="assets/1r40a3x8e7t.png" width="80%"></kbd></p>
 
@@ -6328,13 +6411,14 @@
 > Do đó, **khi dùng absolute error loss**, thì **Bayes rule given prior π**, **CŨNG
 > LÀ BAYES ESTIMATOR LUÔN.**
 
-**🔗 See also:** [Ước lượng Bayes phân phối chuẩn](./72_method_of_finding_estimators.md#node-5ldrh78) · [Luật quyết định kiểm định Bayesian](./82_method_of_finding_tests.md#node-zk8yeue)
+**🔗 See also:** [Example 7.2.16 — normal model with Normal prior setup](./72_method_of_finding_estimators.md#node-5ldrh78) · [Example 8.2.7 — derivation of decision rule](./82_method_of_finding_tests.md#node-zk8yeue)
 
 <br>
 
 <a id="node-w61d148"></a>
 
-###### Ước lượng Bayes Loss Tuyệt đối
+###### Example 7.3.33 — statement: posterior median for Beta-Binomial under absolute loss
+<sub>Ví dụ 7.3.33 — phát biểu: trung vị hậu nghiệm cho Beta-Binomial dưới tổn thất tuyệt đối</sub>
 
 <p align="center"><kbd><img src="assets/qmv9ux1j6w9.png" width="80%"></kbd></p>
 
@@ -6421,7 +6505,7 @@
 > chỉ ≈ 0 chứ nhất định không = 0, dù n có lớn cỡ nào. Ý nói, prior belief luôn
 > ảnh hưởng nhất định
 
-**🔗 See also:** [Ước lượng Bayes Binomial](./72_method_of_finding_estimators.md#node-c7vhpqt)
+**🔗 See also:** [Example 7.2.13 — binomial model with Beta prior derivation](./72_method_of_finding_estimators.md#node-c7vhpqt)
 
 <br>
 
