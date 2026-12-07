@@ -861,7 +861,7 @@
 >
 >
 >
-> Đã gặp cái này ở mấy chương trước có nghĩa là nếu biết giá trị của Wn (= wn) thì Yn là normal mean 0 có variance wn + (1-wn) σn². Và bản thân Wn thì là một rn \~ Bern(pn).
+> Đã gặp cái này ở mấy chương trước có nghĩa là nếu biết giá trị của Wn (= wn) thì Yn là normal mean 0 có variance wn + (1-wn) σn². Và bản thân Wn thì là một rv \~ Bern(pn).
 >
 >
 >
@@ -869,7 +869,7 @@
 >
 >
 >
-> Khái niệm mixture model, trong sách này (Casella) cho đến giờ chưa được nghe. Nhưng, quachapter 2 của PRML của C.Bishop đã biết khái niệm mixture model, cũng đơn giản, đại khái như sau: f(x) = convex combination của các fi(x): ∑i αi fi(x). với fi(x) là các pdf của distribution. Ví dụ f(x|**μ**, **σ²**) = αi fi(x|μi, σi²) với fi là pdf của Normal(μi, σi²), và αi ≥ 0 ∀i, và ∑i αi = 1, thì ta sẽ có một Gaussian (normal) mixture.
+> Khái niệm mixture model, trong sách này (Casella) cho đến giờ chưa được nghe. Nhưng, qua chapter 2 của PRML của C.Bishop đã biết khái niệm mixture model, cũng đơn giản, đại khái như sau: f(x) = convex combination của các fi(x): ∑i αi fi(x). với fi(x) là các pdf của distribution. Ví dụ f(x|μ, σ²) = αi fi(x|μi, σi²) với fi là pdf của Normal(μi, σi²), và αi ≥ 0 ∀i, và ∑i αi = 1, thì ta sẽ có một Gaussian (normal) mixture.
 >
 >
 >
@@ -881,7 +881,15 @@
 >
 >
 >
+> ---
+>
+>
+>
 > Dùng công thức 4.4.7 (xem link) ta có thể có công thức của Var(Yn) = pn + (1 - pn)σn², để rồi ta sẽ nhận định rằng cái này tại limit (tức limiting variance) chỉ hữu hạn nếu giá trị tại limit của (1 - pn)σn² cũng hữu hạn.
+>
+>
+>
+> ---
 >
 >
 >
@@ -889,11 +897,11 @@
 >
 >
 >
-> P(Yn < a) = pnP(Z < a) + (1-pn) P(Z < a/σn), dòng này là sao?
+> P(Yn &lt; a) = pnP(Z &lt; a) + (1-pn) P(Z &lt; a/σn), dòng này là sao?
 >
 >
 >
-> P(Yn < a) tức là FYn(a) (cdf của Yn tại a)
+> P(Yn &lt; a) tức là FYn(a) (cdf của Yn tại a)
 >
 >
 >
@@ -925,19 +933,19 @@
 >
 >
 >
-> ∫-inf:a N(t|0,1) dt chính là cdf tại a của Z \~ normal(0,1), tức FZ(a), cũng là P(Z < a)
+> ∫-inf:a N(t|0,1) dt chính là cdf tại a của Z \~ normal(0,1), tức FZ(a), cũng là P(Z &lt; a)
 >
 >
 >
-> còn ∫-inf:a N(t|0, σn²) dt chính là cdf tại a của W \~ normal(0, σn²), tức FW(a), và cũng là P(W < a)
+> còn ∫-inf:a N(t|0, σn²) dt chính là cdf tại a của W \~ normal(0, σn²), tức FW(a), và cũng là P(W &lt; a)
 >
 >
 >
-> Mà theo location scale theorem ta cũng biết W chính là Zσn, nên P(W < a) = P(Zσn < a) = P(Z < a/σn)
+> Mà theo location scale theorem ta cũng biết W chính là Zσn, nên P(W &lt; a) = P(Zσn &lt; a) = P(Z &lt; a/σn)
 >
 >
 >
-> Vậy ta có P(Yn < a) = pn P(Z < a) + (1-pn) P(Z < a/σn).
+> Vậy ta có P(Yn &lt; a) = pn P(Z &lt; a) + (1-pn) P(Z &lt; a/σn).
 >
 >
 >
@@ -953,11 +961,11 @@
 >
 >
 >
-> P(Yn < a) = pn P(Z < a) + (1-pn) P(Z < a/σn) sẽ → 1 × P(Z < a) + 0 × P(Z < 0) = P(Z < a)
+> P(Yn &lt; a) = pn P(Z &lt; a) + (1-pn) P(Z &lt; a/σn) sẽ → 1 × P(Z &lt; a) + 0 × P(Z &lt; 0) = P(Z &lt; a)
 >
 >
 >
-> Mà P(Yn < a) → P(Z < a) tức là FYn(a) → FZ(a), theo định nghĩa cuả hội tụ phân phối (converge in distribution), đây chính là nói Yn → (d) Z. Và theo định nghĩa của asysmtotic variance, là variance của limiting distribution, thì ta có asymtotic variance của Yn = Var(Z) = 1.
+> Mà P(Yn &lt; a) → P(Z &lt; a) tức là FYn(a) → FZ(a), theo định nghĩa cuả hội tụ phân phối (converge in distribution), đây chính là nói Yn → (d) Z. Và theo định nghĩa của asysmtotic variance, là variance của limiting distribution, thì ta có asymtotic variance của Yn = Var(Z) = 1.
 >
 >
 >
@@ -1659,9 +1667,33 @@
 > √n(θ^ - θ0) → n(0, 1/\[I1(θ0)\]), giúp kết luận: phương sai tiệm cận của θ^ là CRLB.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
 >
-> Bài viết cực kỳ xuất sắc, giải thích rất chi tiết từng bước biến đổi toán học và bổ sung đầy đủ các cơ sở lý thuyết (CLT, WLLN, Slutsky, Leibniz rule) mà sách giáo khoa lược bớt. Bạn chỉ cần lưu ý ký hiệu đồng nhất giữa thông tin Fisher của 1 quan sát $I_1(\theta_0)$ và của cả mẫu để hoàn thiện hơn.
+> Ghi chú rất xuất sắc, bạn đã tự mình hoàn thành trọn vẹn các bước chứng minh chi tiết mà sách để lại trong Bài tập 10.8 (tính kỳ vọng và phương sai của hàm score, dùng CLT, WLLN và bổ đề thông tin). Chỉ có một vài lỗi đánh máy/viết nhầm nhỏ không ảnh hưởng đến bản chất suy luận.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"E[Y1] = E_θ[∂/∂θ log f(X1|θ)], như vừa nói ở trên, = I1(θ0). Và cái này bằng 0."*
+>
+> Lỗi viết nhầm: kỳ vọng của score bằng 0 chứ không bằng I1(θ0). Ngay phía dưới bạn đã tính đúng Var(Y1) mới chính là I1(θ0), nên đây rõ ràng là nhầm lẫn khi ghi chép.
+>
+> **2.** *"l''(θ|𝐗) = ∂/∂θ [∂/∂θ l'(θ|𝐗)]"*
+>
+> Lỗi gõ thừa một dấu đạo hàm bên trong ngoặc (dư ký hiệu l'), dù ở dòng tiếp theo bạn đã viết lại đúng là 2 lần đạo hàm của log f.
+>
+> **3.** *"vế phải chính là một normal(0, 1(θ0))"*
+>
+> Lỗi gõ thiếu ký tự I, đúng ra phải là N(0, I1(θ0)).
+>
+>
+> **✓ Strengths**
+> - Tự triển khai rất chi tiết và chính xác hai kết quả cốt lõi của Bài tập 10.8: kỳ vọng của hàm score bằng 0 và phương sai bằng Fisher information.
+> - Hiểu rất rõ việc áp dụng CLT cho đạo hàm bậc nhất (score function) và WLLN kết hợp định lý đồng nhất thức thông tin (Information Identity) cho đạo hàm bậc hai.
+> - Vận dụng thành thạo định lý Slutsky và các tính chất biến đổi tuyến tính của biến ngẫu nhiên chuẩn để thu được phân phối tiệm cận của MLE.
+>
+> **💡 Deeper notes**
+> - Về câu hỏi tự đặt ra 'liệu θ^ có ≈ θ0 không': Điều này được đảm bảo bởi tính vững (consistency) của MLE, tức θ^ hội tụ theo xác suất về θ0 khi n → ∞, cho phép khai triển Taylor quanh θ0 và bỏ qua phần dư bậc cao.
+> - Trong sách Casella & Berger, dòng (10.1.6) có một lỗi in ấn cố hữu khi viết (1/n) l''(θ0|X) → I(θ0) thay vì -I(θ0); bạn đã xử lý rất chuẩn xác dấu âm này nhờ bổ đề E[l''] = -E[(l')²] = -I(θ0).
 
 **🔗 See also:** [Giới hạn dưới Cramer-Rao](./73_methods_of_evaluating_estimators.md#node-ihoar4m) · [Stronger Central Limit Theorem](./55_convergence_concepts.md#node-yngnkwh) · [Luật số lớn yếu WLLN](./55_convergence_concepts.md#node-j5m3pa1) · [Bổ đề Tính toán Hàm mũ](./73_methods_of_evaluating_estimators.md#node-sttybm4)
 
