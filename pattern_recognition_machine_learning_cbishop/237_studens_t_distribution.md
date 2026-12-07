@@ -3,6 +3,20 @@
 📊 **Progress:** `4` Notes | `9` Screenshots | `4` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**4 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Phân phối Student t](#node-uji4ipq)
+2. [Student's t: Tính vững ngoại lai](#node-hjg66r6)
+3. [Ưu điểm Robust của Student t](#node-68fv2mj)
+4. [Phân phối Student T Đa biến](#node-oj5ujby)
+
+---
+
 <a id="node-twxs20e"></a>
 
 <br>
