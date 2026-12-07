@@ -12,31 +12,39 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Tối ưu không ràng buộc quy mô lớn](#node-pvuqi1m) |
-| 2 | [Thuật toán tối ưu quy mô lớn](#node-sijdcir) |
-| 3 | [Phân rã thưa trong Newton](#node-no4xt3p) |
-| 4 | [In-exact Newton](#node-ornbsjg) |
-| 5 | [L-BFGS và Hessian thưa](#node-em8ep7s) |
-| 6 | [Phương pháp Newton không chính xác](#node-n0cbr8d) |
-| 7 | [Local Convergence of Inexact Newtons](#node-ts4mvv1) |
-| 8 | [Line-Search Newton-CG Method](#node-zb201bp) |
-| 9 | [Vòng lặp trong CG Newton](#node-x4092kb) |
-| 10 | [Thuật toán Newton-CG](#node-rwy213p) |
-| 11 | [Newton-CG Hessian gần suy biến](#node-8vcwotc) |
-| 12 | [Phương pháp Newton không Hessian](#node-5hnsref) |
-| 13 | [Phương pháp Trust-Region Newton CG](#node-8tkd9oh) |
-| 14 | [Trust Region Newton CG](#node-4fbrszp) |
-| 15 | [Trust Region & Inexact Newton](#node-ngzc1r1) |
-| 16 | [Điểm Cauchy và hội tụ](#node-lqxn0xz) |
-| 17 | [Trust Region Newton CG](#node-iw5i5g4) |
-| 18 | [Định lý 7.3: Tính chất dãy](#node-imxeywh) |
-| 19 | [Chứng minh norm zj tăng](#node-q78yfdt) |
-| 20 | [So sánh Dogleg và 7.2](#node-c21ufur) |
-| 21 | [Đường Dogleg Newton](#node-z1vw0a9) |
-| 22 | [Tiền xử lí Trust-Region Newton-CG](#node-llp166r) |
-| 23 | [Tiền điều kiện Cholesky không hoàn chỉnh](#node-yl8no1o) |
-| 24 | [Cholesky sửa đổi không chính xác](#node-8qeqega) |
-| 25 | [Phương pháp Newton-Lanczos Vùng Tin Cậy](#node-b24vre7) |
+| | **Large-scale unconstrained optimization** · Tối ưu không ràng buộc quy mô lớn |
+| 1 | [Large-scale optimization — chapter overview](#node-pvuqi1m)<br><sub>Tối ưu quy mô lớn — tổng quan chương</sub> |
+| 2 | [Large-scale optimization — motivation and storage challenges](#node-sijdcir)<br><sub>Tối ưu quy mô lớn — động lực và thách thức lưu trữ</sub> |
+| 3 | [Large-scale optimization — sparse Hessian factorization approach](#node-no4xt3p)<br><sub>Tối ưu quy mô lớn — tiếp cận bằng phân rã Hessian thưa</sub> |
+| 4 | [Large-scale optimization — inexact Newton iterative concept](#node-ornbsjg)<br><sub>Tối ưu quy mô lớn — ý tưởng lặp của Newton không chính xác</sub> |
+| 5 | [Large-scale optimization — quasi-Newton versus inexact Newton](#node-em8ep7s)<br><sub>Tối ưu quy mô lớn — so sánh quasi-Newton và Newton không chính xác</sub> |
+| | **Local convergence of inexact Newton methods** · Hội tụ cục bộ của phương pháp Newton không chính xác |
+| 6 | [Inexact Newton — residual tolerance and framework](#node-n0cbr8d)<br><sub>Newton không chính xác — dung sai phần dư và khung thuật toán</sub> |
+| 7 | [Inexact Newton — forcing sequence and convergence rate](#node-ts4mvv1)<br><sub>Newton không chính xác — dãy ép và tốc độ hội tụ</sub> |
+| | **Line search Newton-CG method** · Phương pháp Newton-CG tìm kiếm theo đường |
+| 8 | [Algorithm 7.1 — motivation for CG inner iterations](#node-zb201bp)<br><sub>Thuật toán 7.1 — động lực dùng vòng lặp trong CG</sub> |
+| 9 | [Algorithm 7.1 — outer and inner loop notation](#node-x4092kb)<br><sub>Thuật toán 7.1 — cấu trúc vòng lặp ngoài và trong</sub> |
+| 10 | [Algorithm 7.1 — specification and negative curvature check](#node-rwy213p)<br><sub>Thuật toán 7.1 — mô tả thuật toán và kiểm tra độ cong âm</sub> |
+| 11 | [Algorithm 7.1 — drawback when Hessian is near-singular](#node-8vcwotc)<br><sub>Thuật toán 7.1 — nhược điểm khi Hessian gần suy biến</sub> |
+| 12 | [Algorithm 7.1 — hessian-free implementation via differences](#node-5hnsref)<br><sub>Thuật toán 7.1 — cài đặt không Hessian qua sai phân hữu hạn</sub> |
+| | **Trust-region Newton-CG method** · Phương pháp Newton-CG vùng tin cậy |
+| 13 | [Algorithm 7.2 — review of trust-region subproblem](#node-8tkd9oh)<br><sub>Thuật toán 7.2 — ôn lại bài toán con vùng tin cậy</sub> |
+| 14 | [Algorithm 7.2 — steihaug's modified CG idea](#node-4fbrszp)<br><sub>Thuật toán 7.2 — ý tưởng CG sửa đổi của Steihaug</sub> |
+| 15 | [Algorithm 7.2 — boundary intersections and asymptotic behavior](#node-ngzc1r1)<br><sub>Thuật toán 7.2 — giao điểm biên và hành vi tiệm cận</sub> |
+| 16 | [Algorithm 7.2 — cauchy point reduction and global convergence](#node-lqxn0xz)<br><sub>Thuật toán 7.2 — mức giảm điểm Cauchy và hội tụ toàn cục</sub> |
+| 17 | [Algorithm 7.2 — recap of subproblem iterations](#node-iw5i5g4)<br><sub>Thuật toán 7.2 — tóm tắt các bước giải bài toán con</sub> |
+| | **Theorem 7.3 — properties of Steihaug's iterates** · Định lý 7.3 — tính chất các bước lặp Steihaug |
+| 18 | [Theorem 7.3 — statement: monotonic norm and model reduction](#node-imxeywh)<br><sub>Định lý 7.3 — phát biểu: chuẩn tăng đơn điệu và mức giảm mô hình</sub> |
+| 19 | [Theorem 7.3 — proof: monotonic increase of \|\|zj\|\|](#node-q78yfdt)<br><sub>Định lý 7.3 — chứng minh: chuẩn \|\|zj\|\| tăng đơn điệu</sub> |
+| | **Comparison of dogleg and Steihaug's CG paths** · So sánh đường đi của dogleg và CG Steihaug |
+| 20 | [Dogleg vs CG — trajectory comparison across trust radii](#node-c21ufur)<br><sub>Dogleg và CG — so sánh quỹ đạo qua các bán kính tin cậy</sub> |
+| 21 | [Dogleg vs CG — geometric illustration of the path](#node-z1vw0a9)<br><sub>Dogleg và CG — hình minh họa hình học quỹ đạo đường đi</sub> |
+| | **Preconditioning trust-region Newton-CG** · Tiền điều kiện cho Newton-CG vùng tin cậy |
+| 22 | [Preconditioning — motivation and change of variables](#node-llp166r)<br><sub>Tiền điều kiện — động lực và phép đổi biến</sub> |
+| 23 | [Preconditioning — incomplete Cholesky factorization](#node-yl8no1o)<br><sub>Tiền điều kiện — phân rã Cholesky không hoàn chỉnh</sub> |
+| 24 | [Preconditioning — modified Cholesky and matrix equilibration](#node-8qeqega)<br><sub>Tiền điều kiện — cholesky sửa đổi và cân bằng ma trận</sub> |
+| | **Trust-region Newton-Lanczos method** · Phương pháp Newton-Lanczos vùng tin cậy |
+| 25 | [Newton-Lanczos — motivation for indefinite subproblems](#node-b24vre7)<br><sub>Newton-Lanczos — động lực xử lý bài toán con không xác định dấu</sub> |
 
 ---
 
@@ -46,7 +54,8 @@
 
 <a id="node-pvuqi1m"></a>
 
-## Tối ưu không ràng buộc quy mô lớn
+## Large-scale optimization — chapter overview
+<sub>Tối ưu quy mô lớn — tổng quan chương</sub>
 
 <p align="center"><kbd><img src="assets/spvlbk4ucoj.png" width="80%"></kbd></p>
 
@@ -54,7 +63,8 @@
 
 <a id="node-sijdcir"></a>
 
-### Thuật toán tối ưu quy mô lớn
+### Large-scale optimization — motivation and storage challenges
+<sub>Tối ưu quy mô lớn — động lực và thách thức lưu trữ</sub>
 
 <p align="center"><kbd><img src="assets/03ikoie2jiuk.png" width="80%"></kbd></p>
 
@@ -72,7 +82,8 @@
 
 <a id="node-no4xt3p"></a>
 
-#### Phân rã thưa trong Newton
+#### Large-scale optimization — sparse Hessian factorization approach
+<sub>Tối ưu quy mô lớn — tiếp cận bằng phân rã Hessian thưa</sub>
 
 <p align="center"><kbd><img src="assets/smqwab684o.png" width="80%"></kbd></p>
 
@@ -98,7 +109,8 @@
 
 <a id="node-ornbsjg"></a>
 
-##### In-exact Newton
+##### Large-scale optimization — inexact Newton iterative concept
+<sub>Tối ưu quy mô lớn — ý tưởng lặp của Newton không chính xác</sub>
 
 <p align="center"><kbd><img src="assets/apftriq6r8i.png" width="80%"></kbd></p>
 
@@ -142,7 +154,8 @@
 
 <a id="node-em8ep7s"></a>
 
-###### L-BFGS và Hessian thưa
+###### Large-scale optimization — quasi-Newton versus inexact Newton
+<sub>Tối ưu quy mô lớn — so sánh quasi-Newton và Newton không chính xác</sub>
 
 <p align="center"><kbd><img src="assets/n80r1gazaxk.png" width="80%"></kbd></p>
 
@@ -166,7 +179,8 @@
 
 <a id="node-n0cbr8d"></a>
 
-###### Phương pháp Newton không chính xác
+###### Inexact Newton — residual tolerance and framework
+<sub>Newton không chính xác — dung sai phần dư và khung thuật toán</sub>
 
 <p align="center"><kbd><img src="assets/5f1psdt1wjj.png" width="80%"></kbd></p>
 
@@ -188,7 +202,8 @@
 
 <a id="node-ts4mvv1"></a>
 
-###### Local Convergence of Inexact Newtons
+###### Inexact Newton — forcing sequence and convergence rate
+<sub>Newton không chính xác — dãy ép và tốc độ hội tụ</sub>
 
 <p align="center"><kbd><img src="assets/wxf1pxmnxnk.png" width="80%"></kbd></p>
 
@@ -223,13 +238,14 @@
 >
 > Và phần này người ta muốn chứng minh rằng: chỉ cần độ lớn của chuỗi ηk tránh ra số 1 thì thuật toán inexact-Newton chắc chắn sẽ hội tụ
 
-**🔗 See also:** [5.1 The Linear Conjugate Gradient Method](./51_linear_conjugate_gradient.md#node-hpdy8sw)
+**🔗 See also:** [Introduction — equivalence of linear system to quadratic minimization](./51_linear_conjugate_gradient.md#node-hpdy8sw)
 
 <br>
 
 <a id="node-zb201bp"></a>
 
-###### Line-Search Newton-CG Method
+###### Algorithm 7.1 — motivation for CG inner iterations
+<sub>Thuật toán 7.1 — động lực dùng vòng lặp trong CG</sub>
 
 <p align="center"><kbd><img src="assets/x33shbc05n.png" width="80%"></kbd></p>
 
@@ -253,7 +269,8 @@
 
 <a id="node-x4092kb"></a>
 
-###### Vòng lặp trong CG Newton
+###### Algorithm 7.1 — outer and inner loop notation
+<sub>Thuật toán 7.1 — cấu trúc vòng lặp ngoài và trong</sub>
 
 <p align="center"><kbd><img src="assets/99t0q5ifgh.png" width="80%"></kbd></p>
 
@@ -281,7 +298,8 @@
 
 <a id="node-rwy213p"></a>
 
-###### Thuật toán Newton-CG
+###### Algorithm 7.1 — specification and negative curvature check
+<sub>Thuật toán 7.1 — mô tả thuật toán và kiểm tra độ cong âm</sub>
 
 <p align="center"><kbd><img src="assets/q4z06dnp36.png" width="80%"></kbd></p>
 
@@ -317,13 +335,14 @@
 >
 > Bài phân tích rất sâu sắc và chính xác, đặc biệt là các giải thích về lý do thay đổi so với thuật toán CG chuẩn. Tuy nhiên, công thức định nghĩa εk có một lỗi nhỏ, thiếu căn bậc hai của ||∇fk||.
 
-**🔗 See also:** [A Practical Form Of The Conjugate Gradient Method.](./51_linear_conjugate_gradient.md#node-jdgssae)
+**🔗 See also:** [Theorem 5.3 — practical implementation algorithm of conjugate gradient](./51_linear_conjugate_gradient.md#node-jdgssae)
 
 <br>
 
 <a id="node-8vcwotc"></a>
 
-###### Newton-CG Hessian gần suy biến
+###### Algorithm 7.1 — drawback when Hessian is near-singular
+<sub>Thuật toán 7.1 — nhược điểm khi Hessian gần suy biến</sub>
 
 <p align="center"><kbd><img src="assets/mmbgorzi3h.png" width="80%"></kbd></p>
 
@@ -397,7 +416,8 @@
 
 <a id="node-5hnsref"></a>
 
-###### Phương pháp Newton không Hessian
+###### Algorithm 7.1 — hessian-free implementation via differences
+<sub>Thuật toán 7.1 — cài đặt không Hessian qua sai phân hữu hạn</sub>
 
 <p align="center"><kbd><img src="assets/s0kb6omu88j.png" width="80%"></kbd></p>
 
@@ -449,7 +469,8 @@
 
 <a id="node-8tkd9oh"></a>
 
-###### Phương pháp Trust-Region Newton CG
+###### Algorithm 7.2 — review of trust-region subproblem
+<sub>Thuật toán 7.2 — ôn lại bài toán con vùng tin cậy</sub>
 
 <p align="center"><kbd><img src="assets/gzces7q1tzd.png" width="80%"></kbd></p>
 
@@ -475,13 +496,14 @@
 >
 > Bài viết đã nắm bắt chính xác ý chính của đoạn văn, đặc biệt là phần giới thiệu về việc tìm kiếm giải pháp xấp xỉ và cải thiện điểm Cauchy. Tuy nhiên, nó bỏ qua một số chi tiết cụ thể như tên tác giả (Steihaug) và số hiệu thuật toán (7.2 và 4.1) được đề cập trong văn bản gốc.
 
-**🔗 See also:** [Algorithm 4.1 (Trust Region)](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-c4gu30d) · [Nói sơ về nội dung sắp tới](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-4u120q2)
+**🔗 See also:** [Algorithm 4.1 — statement and step-acceptance mechanism](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-c4gu30d) · [Roadmap — overview of Sections 4.1 to 4.3](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-4u120q2)
 
 <br>
 
 <a id="node-4fbrszp"></a>
 
-###### Trust Region Newton CG
+###### Algorithm 7.2 — steihaug's modified CG idea
+<sub>Thuật toán 7.2 — ý tưởng CG sửa đổi của Steihaug</sub>
 
 <p align="center"><kbd><img src="assets/492m9lfwl72.png" width="80%"></kbd></p>
 
@@ -549,13 +571,14 @@
 >
 > Bài phân tích của bạn thể hiện sự hiểu biết sâu sắc và toàn diện về thuật toán Steihaug-CG và vai trò của nó trong phương pháp Trust-Region. Bạn đã nắm vững các điểm cốt lõi về việc điều chỉnh CG để đối phó với ma trận Hessian không xác định dương và ràng buộc vùng tin cậy, đồng thời kết nối tốt với các phương pháp tối ưu khác. Tuy nhiên, cần chú ý đến độ chính xác tuyệt đối trong các chi tiết: giải thích ban đầu về r0 là r0 = -(-∇fk là không cần thiết và có thể gây nhầm lẫn; chỉ cần nói r0 = ∇fk như trong thuật toán. Dù kết quả cuối cùng là đúng, cách diễn đạt cần phải trực tiếp và rõ ràng hơn.
 
-**🔗 See also:** [Nói sơ về nội dung sắp tới](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-4u120q2)
+**🔗 See also:** [Roadmap — overview of Sections 4.1 to 4.3](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-4u120q2)
 
 <br>
 
 <a id="node-ngzc1r1"></a>
 
-###### Trust Region & Inexact Newton
+###### Algorithm 7.2 — boundary intersections and asymptotic behavior
+<sub>Thuật toán 7.2 — giao điểm biên và hành vi tiệm cận</sub>
 
 <p align="center"><kbd><img src="assets/w29o9lnpwa.png" width="80%"></kbd></p>
 
@@ -575,7 +598,8 @@
 
 <a id="node-lqxn0xz"></a>
 
-###### Điểm Cauchy và hội tụ
+###### Algorithm 7.2 — cauchy point reduction and global convergence
+<sub>Thuật toán 7.2 — mức giảm điểm Cauchy và hội tụ toàn cục</sub>
 
 <p align="center"><kbd><img src="assets/e2wbos8i5dk.png" width="80%"></kbd></p>
 
@@ -679,13 +703,14 @@
 >
 > Bài làm xuất sắc. Bạn đã phân tích chi tiết và chính xác mối liên hệ giữa các điều kiện của thuật toán 7.2 với khái niệm điểm Cauchy, đồng thời giải thích sâu sắc nguyên lý đảm bảo hội tụ toàn cục. Sự hiểu biết về đạo hàm điểm Cauchy cũng rất ấn tượng, mặc dù việc tham chiếu chương có thể chính xác hơn.
 
-**🔗 See also:** [Công thức Cauchy point](./41_trust_region_methods_algorithms_based_on_the_cauchy_point.md#node-06f2kv1)
+**🔗 See also:** [Cauchy point — derivation of optimal scalar τ and final formula](./41_trust_region_methods_algorithms_based_on_the_cauchy_point.md#node-06f2kv1)
 
 <br>
 
 <a id="node-iw5i5g4"></a>
 
-###### Trust Region Newton CG
+###### Algorithm 7.2 — recap of subproblem iterations
+<sub>Thuật toán 7.2 — tóm tắt các bước giải bài toán con</sub>
 
 <p align="center"><kbd><img src="assets/d1rd661ckhm.png" width="80%"></kbd></p>
 
@@ -864,7 +889,8 @@
 
 <a id="node-imxeywh"></a>
 
-###### Định lý 7.3: Tính chất dãy
+###### Theorem 7.3 — statement: monotonic norm and model reduction
+<sub>Định lý 7.3 — phát biểu: chuẩn tăng đơn điệu và mức giảm mô hình</sub>
 
 <p align="center"><kbd><img src="assets/0z1ozskz5om.png" width="80%"></kbd></p>
 
@@ -872,7 +898,8 @@
 
 <a id="node-q78yfdt"></a>
 
-###### Chứng minh norm zj tăng
+###### Theorem 7.3 — proof: monotonic increase of ||zj||
+<sub>Định lý 7.3 — chứng minh: chuẩn ||zj|| tăng đơn điệu</sub>
 
 <p align="center"><kbd><img src="assets/zz9c2hqdw2g.png" width="80%"></kbd></p>
 
@@ -948,7 +975,8 @@
 
 <a id="node-c21ufur"></a>
 
-###### So sánh Dogleg và 7.2
+###### Dogleg vs CG — trajectory comparison across trust radii
+<sub>Dogleg và CG — so sánh quỹ đạo qua các bán kính tin cậy</sub>
 
 <p align="center"><kbd><img src="assets/5v4l9wkf4ef.png" width="80%"></kbd></p>
 
@@ -1010,7 +1038,8 @@
 
 <a id="node-z1vw0a9"></a>
 
-###### Đường Dogleg Newton
+###### Dogleg vs CG — geometric illustration of the path
+<sub>Dogleg và CG — hình minh họa hình học quỹ đạo đường đi</sub>
 
 <p align="center"><kbd><img src="assets/i7v24jttt3o.png" width="80%"></kbd></p>
 
@@ -1018,7 +1047,8 @@
 
 <a id="node-llp166r"></a>
 
-###### Tiền xử lí Trust-Region Newton-CG
+###### Preconditioning — motivation and change of variables
+<sub>Tiền điều kiện — động lực và phép đổi biến</sub>
 
 <p align="center"><kbd><img src="assets/g6or5owfo4o.png" width="80%"></kbd></p>
 
@@ -1464,7 +1494,8 @@
 
 <a id="node-yl8no1o"></a>
 
-###### Tiền điều kiện Cholesky không hoàn chỉnh
+###### Preconditioning — incomplete Cholesky factorization
+<sub>Tiền điều kiện — phân rã Cholesky không hoàn chỉnh</sub>
 
 <p align="center"><kbd><img src="assets/v21bjropgmh.png" width="80%"></kbd></p>
 
@@ -1510,7 +1541,8 @@
 
 <a id="node-8qeqega"></a>
 
-###### Cholesky sửa đổi không chính xác
+###### Preconditioning — modified Cholesky and matrix equilibration
+<sub>Tiền điều kiện — cholesky sửa đổi và cân bằng ma trận</sub>
 
 <p align="center"><kbd><img src="assets/9re3izbu2mi.png" width="80%"></kbd></p>
 
@@ -1562,7 +1594,8 @@
 
 <a id="node-b24vre7"></a>
 
-###### Phương pháp Newton-Lanczos Vùng Tin Cậy
+###### Newton-Lanczos — motivation for indefinite subproblems
+<sub>Newton-Lanczos — động lực xử lý bài toán con không xác định dấu</sub>
 
 <p align="center"><kbd><img src="assets/698rrfyzef6.png" width="80%"></kbd></p>
 
