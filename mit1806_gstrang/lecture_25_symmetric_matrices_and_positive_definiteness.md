@@ -3,6 +3,25 @@
 📊 **Progress:** `28` Notes | `30` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**7 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Diagonalization of Symmetric Matrices](#node-by156v3) |
+| 2 | [Factorization of Symmetric Matrices](#node-jeo4tcj) |
+| 3 | [Proof of Real Eigenvalues](#node-tlpoiae) |
+| 4 | [Real Eigenvalues of Symmetric Matrices](#node-5tsdqv5) |
+| 5 | [Spectral Decomposition of Symmetric Matrices](#node-jjn8o5a) |
+| 6 | [Spectral Decomposition of Symmetric Matrix](#node-9mqrs37) |
+| 7 | [Spectral Theorem for Symmetric Matrices](#node-p41rf2c) |
+
+---
+
 <a id="node-wp5txiq"></a>
 
 <br>
