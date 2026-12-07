@@ -12,28 +12,39 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Section 10.3 Hypothesis Testing](#node-zkjc4fc) |  |
-| 2 | [Section 10.3.1 Asymptotic Distribution of LRTs](#node-br8m56p) |  |
-| 3 | [Level Alpha Test Definition](#node-frcfkif) |  |
-| 4 | [Asymptotic Distribution of the LRT](#node-d1so0li) |  |
-| 5 | [Poisson Likelihood Ratio Test](#node-zvfelb6) |  |
-| 6 | [Asymptotics of Poisson LRT Statistic](#node-goitpzx) |  |
-| 7 | [Theorem 10.3.3 Likelihood Ratio Test](#node-pa8m0ub) |  |
-| 8 | [Degrees of Freedom for Test Statistic](#node-dtu02mz) |  |
-| 9 | [Example 10.3.4 Multinomial LRT](#node-geri9d1) |  |
-| 10 | [Section 10.3.2 Other Large-Sample Tests](#node-22q15ch) |  |
-| 11 | [Asymptotic Normality of MLE](#node-l86tt7u) |  |
-| 12 | [Kiểm định giả thuyết thống kê](#node-sh74ft0) |  |
-| 13 | [Kiểm định một phía](#node-viv57fg) |  |
-| 14 | [The Wald Test Statistic](#node-2zkyopq) |  |
-| 15 | [Large-Sample Binomial Tests](#node-8xsav7v) | [▶ Video 1](https://www.youtube.com/watch?v=UmyowzIGpGE) |
-| 16 | [Kiểm định hai phía](#node-c96epf4) |  |
-| 17 | [Continuity Correction in Approximate Tests](#node-ebeglx6) |  |
-| 18 | [Kỳ vọng của Score Statistic](#node-wzyceag) | [▶ Video 2](https://www.youtube.com/watch?v=RBcsZYaHM-Q) |
-| 19 | [The Score Test Statistic](#node-xudioev) |  |
-| 20 | [Binomial Score Test](#node-3qjyz3i) |  |
-| 21 | [Robust Tests with M-Estimators](#node-h69718k) | [▶ Video 3](https://www.youtube.com/watch?v=Z_OW_2fvLbE) |
-| 22 | [Tests Based on Huber Estimator](#node-sza0hhp) |  |
+| | **Section 10.3 — Asymptotic hypothesis testing** · Mục 10.3 — Kiểm định giả thuyết tiệm cận | |
+| 1 | [Section 10.3 — motivation and active recall of hypothesis testing](#node-zkjc4fc)<br><sub>Mục 10.3 — động lực và gợi nhớ bài toán kiểm định giả thuyết</sub> |  |
+| | **Section 10.3.1 — Asymptotic distribution of LRTs** · Mục 10.3.1 — Phân phối tiệm cận của LRT | |
+| 2 | [Section 10.3.1 — definition of likelihood ratio test statistic](#node-br8m56p)<br><sub>Mục 10.3.1 — định nghĩa thống kê kiểm định tỉ số hợp lý</sub> |  |
+| 3 | [Section 10.3.1 — review of level-α test and error probabilities](#node-frcfkif)<br><sub>Mục 10.3.1 — ôn lại kiểm định mức α và xác suất sai lầm</sub> |  |
+| | **Theorem 10.3.1 — Asymptotic distribution of LRT** · Định lý 10.3.1 — Phân phối tiệm cận của LRT | |
+| 4 | [Theorem 10.3.1 — statement and Taylor expansion proof](#node-d1so0li)<br><sub>Định lý 10.3.1 — phát biểu và chứng minh bằng khai triển Taylor</sub> |  |
+| | **Example 10.3.2 — Poisson LRT** · Ví dụ 10.3.2 — LRT cho phân phối Poisson | |
+| 5 | [Example 10.3.2 — derivation of rejection region](#node-zvfelb6)<br><sub>Ví dụ 10.3.2 — xác định miền bác bỏ</sub> |  |
+| 6 | [Example 10.3.2 — simulation of test statistic distribution](#node-goitpzx)<br><sub>Ví dụ 10.3.2 — mô phỏng phân phối của thống kê kiểm định</sub> |  |
+| | **Theorem 10.3.3 — General asymptotic distribution of LRT** · Định lý 10.3.3 — Phân phối tiệm cận tổng quát của LRT | |
+| 7 | [Theorem 10.3.3 — statement and degrees of freedom](#node-pa8m0ub)<br><sub>Định lý 10.3.3 — phát biểu và bậc tự do</sub> |  |
+| 8 | [Theorem 10.3.3 — practical application and intuition](#node-dtu02mz)<br><sub>Định lý 10.3.3 — Ý nghĩa thực tế và trực giác</sub> |  |
+| | **Example 10.3.4 — Multinomial LRT** · Ví dụ 10.3.4 — LRT cho phân phối đa thức | |
+| 9 | [Example 10.3.4 — likelihood function and test setup](#node-geri9d1)<br><sub>Ví dụ 10.3.4 — hàm hợp lý và thiết lập kiểm định</sub> |  |
+| | **Section 10.3.2 — Other large-sample tests** · Mục 10.3.2 — Các kiểm định mẫu lớn khác | |
+| 10 | [Section 10.3.2 — motivation and general idea](#node-22q15ch)<br><sub>Mục 10.3.2 — động lực và ý tưởng tổng quát</sub> |  |
+| 11 | [Section 10.3.2 — role of asymptotic normality of MLE](#node-l86tt7u)<br><sub>Mục 10.3.2 — vai trò tính chuẩn tiệm cận của MLE</sub> |  |
+| 12 | [Section 10.3.2 — construction of two-sided tests](#node-sh74ft0)<br><sub>Mục 10.3.2 — xây dựng kiểm định hai phía</sub> |  |
+| 13 | [Section 10.3.2 — construction of one-sided tests](#node-viv57fg)<br><sub>Mục 10.3.2 — xây dựng kiểm định một phía</sub> |  |
+| | **The Wald test** · Kiểm định Wald | |
+| 14 | [Wald test — definition of the Wald test statistic](#node-2zkyopq)<br><sub>Kiểm định Wald — định nghĩa thống kê kiểm định Wald</sub> |  |
+| | **Large-sample binomial tests** · Kiểm định mẫu lớn cho phân phối nhị thức | |
+| 15 | [Binomial tests — one-sided Wald test for proportion](#node-8xsav7v)<br><sub>Kiểm định nhị thức — kiểm định Wald một phía cho tỉ lệ</sub> | [▶ Video 1](https://www.youtube.com/watch?v=UmyowzIGpGE)<br><sub>Large-Sample Binomial Tests — Statistical Inference - Casella</sub> |
+| 16 | [Binomial tests — two-sided test and standard error choices](#node-c96epf4)<br><sub>Kiểm định nhị thức — kiểm định hai phía và lựa chọn sai số chuẩn</sub> |  |
+| 17 | [Binomial tests — role of continuity correction](#node-ebeglx6)<br><sub>Kiểm định nhị thức — vai trò của hiệu chỉnh liên tục</sub> |  |
+| | **The score test** · Kiểm định điểm (Score test) | |
+| 18 | [Score test — definition and zero mean of score statistic](#node-wzyceag)<br><sub>Kiểm định Score — định nghĩa và kỳ vọng bằng không của hàm điểm</sub> | [▶ Video 2](https://www.youtube.com/watch?v=RBcsZYaHM-Q)<br><sub>Kỳ vọng của Score Statistic — Statistical Inference - Casella</sub> |
+| 19 | [Score test — variance and asymptotic normality of score statistic](#node-xudioev)<br><sub>Kiểm định Score — phương sai và tính chuẩn tiệm cận của hàm điểm</sub> |  |
+| 20 | [Score test — application to binomial proportion](#node-3qjyz3i)<br><sub>Kiểm định Score — áp dụng kiểm định điểm cho tham số nhị thức</sub> |  |
+| | **Robust tests with M-estimators** · Kiểm định vững dựa trên M-ước lượng | |
+| 21 | [Robust tests — background and motivation of M-estimators](#node-h69718k)<br><sub>Kiểm định vững — khái niệm và động lực của M-ước lượng</sub> | [▶ Video 3](https://www.youtube.com/watch?v=Z_OW_2fvLbE)<br><sub>Robust Tests with M-Estimators — Statistical Inference - Casella</sub> |
+| 22 | [Robust tests — first-order expansion for asymptotic distribution](#node-sza0hhp)<br><sub>Kiểm định vững — khai triển bậc nhất cho phân phối tiệm cận</sub> |  |
 
 ---
 
@@ -43,7 +54,8 @@
 
 <a id="node-zkjc4fc"></a>
 
-## Section 10.3 Hypothesis Testing
+## Section 10.3 — motivation and active recall of hypothesis testing
+<sub>Mục 10.3 — động lực và gợi nhớ bài toán kiểm định giả thuyết</sub>
 
 <p align="center"><kbd><img src="assets/ukpfs7zs7x.png" width="80%"></kbd></p>
 
@@ -87,7 +99,8 @@
 
 <a id="node-br8m56p"></a>
 
-### Section 10.3.1 Asymptotic Distribution of LRTs
+### Section 10.3.1 — definition of likelihood ratio test statistic
+<sub>Mục 10.3.1 — định nghĩa thống kê kiểm định tỉ số hợp lý</sub>
 
 <p align="center"><kbd><img src="assets/tjl268i007c.png" width="80%"></kbd></p>
 
@@ -148,7 +161,8 @@
 
 <a id="node-frcfkif"></a>
 
-#### Level Alpha Test Definition
+#### Section 10.3.1 — review of level-α test and error probabilities
+<sub>Mục 10.3.1 — ôn lại kiểm định mức α và xác suất sai lầm</sub>
 
 <p align="center"><kbd><img src="assets/oj3bpuwdtl9.png" width="80%"></kbd></p>
 
@@ -180,7 +194,8 @@
 
 <a id="node-d1so0li"></a>
 
-##### Asymptotic Distribution of the LRT
+##### Theorem 10.3.1 — statement and Taylor expansion proof
+<sub>Định lý 10.3.1 — phát biểu và chứng minh bằng khai triển Taylor</sub>
 
 <p align="center"><kbd><img src="assets/wgkr53q5a7q.png" width="80%"></kbd></p>
 
@@ -418,13 +433,14 @@
 >
 > Bài viết rất xuất sắc, trình bày cực kỳ chi tiết và chính xác từng bước chứng minh toán học của định lý, đặc biệt là việc phát hiện ra lỗi in ấn ở mẫu số trong sách giáo khoa và giải thích tường tận cách áp dụng Định lý Slutsky.
 
-**🔗 See also:** [Bổ đề Tính toán Hàm mũ](./73_methods_of_evaluating_estimators.md#node-sttybm4) · [Delta Method Variance Approximation](./101_point_estimation.md#node-2mwxabg) · [Theorem 10.1.12 (Asymptotic efficiency of MLEs)](./101_point_estimation.md#node-n1mqtrr) · [Likelihood Ratio Confidence Interval](./104_interval_estimation.md#node-025zirs)
+**🔗 See also:** [CRLB calculation — lemma 7.3.11: second derivative form of Fisher information](./73_methods_of_evaluating_estimators.md#node-sttybm4) · [Variance of MLEs — delta method variance approximation](./101_point_estimation.md#node-2mwxabg) · [Theorem 10.1.12 — statement and asymptotic normality](./101_point_estimation.md#node-n1mqtrr) · [LRT intervals — construction by inverting the likelihood ratio test](./104_interval_estimation.md#node-025zirs)
 
 <br>
 
 <a id="node-zvfelb6"></a>
 
-###### Poisson Likelihood Ratio Test
+###### Example 10.3.2 — derivation of rejection region
+<sub>Ví dụ 10.3.2 — xác định miền bác bỏ</sub>
 
 <p align="center"><kbd><img src="assets/4l3usqy1ydq.png" width="80%"></kbd></p>
 
@@ -476,7 +492,8 @@
 
 <a id="node-goitpzx"></a>
 
-###### Asymptotics of Poisson LRT Statistic
+###### Example 10.3.2 — simulation of test statistic distribution
+<sub>Ví dụ 10.3.2 — mô phỏng phân phối của thống kê kiểm định</sub>
 
 <p align="center"><kbd><img src="assets/7ccqr1glt2f.png" width="80%"></kbd></p>
 
@@ -572,13 +589,14 @@
 >
 > Ghi chú giải thích rất xuất sắc, chính xác và trực quan cả về lý thuyết thống kê (định lý Wilks) lẫn cách dựng histogram thực nghiệm. Một điểm lưu ý nhỏ là định nghĩa phân vị nên diễn đạt chặt chẽ hơn một chút (80% số quan sát nhỏ hơn hoặc bằng giá trị đó), nhưng tổng thể tài liệu cực kỳ chất lượng.
 
-**🔗 See also:** [Quy ước làm tròn phân vị mẫu](./54_order_statistic.md#node-87bnmo9) · [Chứng minh P(X=x)=0](./16_pdf_pmf.md#node-29g5dq1)
+**🔗 See also:** [Sample statistics — sample percentile formula](./54_order_statistic.md#node-87bnmo9) · [Continuous random variables — proof that P(X = x) = 0](./16_pdf_pmf.md#node-29g5dq1)
 
 <br>
 
 <a id="node-pa8m0ub"></a>
 
-###### Theorem 10.3.3 Likelihood Ratio Test
+###### Theorem 10.3.3 — statement and degrees of freedom
+<sub>Định lý 10.3.3 — phát biểu và bậc tự do</sub>
 
 <p align="center"><kbd><img src="assets/ap3adni0r8c.png" width="80%"></kbd></p>
 
@@ -695,7 +713,8 @@
 
 <a id="node-dtu02mz"></a>
 
-###### Degrees of Freedom for Test Statistic
+###### Theorem 10.3.3 — practical application and intuition
+<sub>Định lý 10.3.3 — Ý nghĩa thực tế và trực giác</sub>
 
 <p align="center"><kbd><img src="assets/53z1x6iz3t.png" width="80%"></kbd></p>
 
@@ -867,7 +886,8 @@
 
 <a id="node-geri9d1"></a>
 
-###### Example 10.3.4 Multinomial LRT
+###### Example 10.3.4 — likelihood function and test setup
+<sub>Ví dụ 10.3.4 — hàm hợp lý và thiết lập kiểm định</sub>
 
 <p align="center"><kbd><img src="assets/hru3qhfusyd.png" width="80%"></kbd></p>
 
@@ -1272,7 +1292,8 @@
 
 <a id="node-22q15ch"></a>
 
-###### Section 10.3.2 Other Large-Sample Tests
+###### Section 10.3.2 — motivation and general idea
+<sub>Mục 10.3.2 — động lực và ý tưởng tổng quát</sub>
 
 <p align="center"><kbd><img src="assets/dzkuykkvx9u.png" width="80%"></kbd></p>
 
@@ -1310,7 +1331,8 @@
 
 <a id="node-l86tt7u"></a>
 
-###### Asymptotic Normality of MLE
+###### Section 10.3.2 — role of asymptotic normality of MLE
+<sub>Mục 10.3.2 — vai trò tính chuẩn tiệm cận của MLE</sub>
 
 <p align="center"><kbd><img src="assets/5m7h2iqy1li.png" width="80%"></kbd></p>
 
@@ -1614,13 +1636,14 @@
 >
 > Ghi chú của bạn cực kỳ xuất sắc, thể hiện sự hiểu biết sâu sắc và chính xác về toán thống kê từ tính hiệu quả tiệm cận của MLE đến việc xây dựng kiểm định giả thuyết. Việc giải thích chi tiết ý nghĩa của việc cố định theta dưới H0 để tính toán sigma_n là hoàn toàn chính xác.
 
-**🔗 See also:** [Theorem 10.1.12 (Asymptotic efficiency of MLEs)](./101_point_estimation.md#node-n1mqtrr) · [Bất đẳng thức Cramer-Rao](./73_methods_of_evaluating_estimators.md#node-1qs416c) · [Definition 10.1.11 Asymptotic Efficiency](./101_point_estimation.md#node-bgijdqy) · [Kiểm định tỉ số khả dĩ cỡ α](./83_methods_of_evaluating_test.md#node-8t9g9rt)
+**🔗 See also:** [Theorem 10.1.12 — statement and asymptotic normality](./101_point_estimation.md#node-n1mqtrr) · [Theorem 7.3.9 — statement: cramér-Rao lower bound inequality](./73_methods_of_evaluating_estimators.md#node-1qs416c) · [Definition 10.1.11 — attaining the Cramér-Rao lower bound](./101_point_estimation.md#node-bgijdqy) · [Example 8.3.6 — constructing a size α LRT](./83_methods_of_evaluating_test.md#node-8t9g9rt)
 
 <br>
 
 <a id="node-sh74ft0"></a>
 
-###### Kiểm định giả thuyết thống kê
+###### Section 10.3.2 — construction of two-sided tests
+<sub>Mục 10.3.2 — xây dựng kiểm định hai phía</sub>
 
 <p align="center"><kbd><img src="assets/kvlbgt4hbt.png" width="80%"></kbd></p>
 
@@ -1826,13 +1849,14 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 > - Để so sánh chất lượng giữa các kiểm định đều có power tiến về 1 khi n -> ∞ (đều consistent), thống kê tiệm cận thường phải dùng khái niệm đối thuyết cục bộ Pitman (local alternatives θ_n = θ_0 + h/√n) thay vì một θ cố định.
 > - Điều kiện để (θ - θ0)/Sn phân kỳ ra ±∞ yêu cầu Sn là đại lượng dương và hội tụ về 0 theo xác suất (thường thỏa mãn vì Sn ước lượng cho độ lệch chuẩn σn).
 
-**🔗 See also:** [Kiểm định giả thuyết tối ưu](./83_methods_of_evaluating_test.md#node-i8kwc7p) · [Khái niệm hàm công suất kiểm định](./83_methods_of_evaluating_test.md#node-bksfmes)
+**🔗 See also:** [UMP introduction — concept of uniformly most powerful tests](./83_methods_of_evaluating_test.md#node-i8kwc7p) · [Definition 8.3.1 — definition and ideal behavior of power function](./83_methods_of_evaluating_test.md#node-bksfmes)
 
 <br>
 
 <a id="node-viv57fg"></a>
 
-###### Kiểm định một phía
+###### Section 10.3.2 — construction of one-sided tests
+<sub>Mục 10.3.2 — xây dựng kiểm định một phía</sub>
 
 <p align="center"><kbd><img src="assets/tgl0sszgzjg.png" width="80%"></kbd></p>
 
@@ -1960,7 +1984,8 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 
 <a id="node-2zkyopq"></a>
 
-###### The Wald Test Statistic
+###### Wald test — definition of the Wald test statistic
+<sub>Kiểm định Wald — định nghĩa thống kê kiểm định Wald</sub>
 
 <p align="center"><kbd><img src="assets/351uvpxtvj2.png" width="80%"></kbd></p>
 
@@ -2262,13 +2287,14 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 > - Định lý 10.1.12 đòi hỏi các điều kiện chính quy (regularity conditions) như miền xác định của mẫu không phụ thuộc tham số θ, θ0 nằm trong phần trong của không gian tham số, và hàm log-likelihood khả vi bậc ba.
 > - Trong kiểm định Wald, sai số chuẩn Sn được ước lượng tại Wn (MLE không ràng buộc), khác với Score test (kiểm định Rao) ước lượng thông tin Fisher tại chính giá trị giả thiết θ0.
 
-**🔗 See also:** [10.1.3 Calculations and Comparisons](./101_point_estimation.md#node-iwgmm5t) · [CLT - Định lý giới hạn trung tâm](./55_convergence_concepts.md#node-32vkewg) · [Definition 10.1.11 Asymptotic Efficiency](./101_point_estimation.md#node-bgijdqy) · [Theorem 10.1.12 (Asymptotic efficiency of MLEs)](./101_point_estimation.md#node-n1mqtrr) · [Delta Method Variance Approximation](./101_point_estimation.md#node-2mwxabg) · [Theorem 10.1.6 on Consistent Estimators](./101_point_estimation.md#node-cpdjv2x)
+**🔗 See also:** [Variance of MLEs — overview of estimation via Fisher information](./101_point_estimation.md#node-iwgmm5t) · [Theorem 5.5.14 — statement](./55_convergence_concepts.md#node-32vkewg) · [Definition 10.1.11 — attaining the Cramér-Rao lower bound](./101_point_estimation.md#node-bgijdqy) · [Theorem 10.1.12 — statement and asymptotic normality](./101_point_estimation.md#node-n1mqtrr) · [Variance of MLEs — delta method variance approximation](./101_point_estimation.md#node-2mwxabg) · [Variance of MLEs — consistency of observed Fisher information](./101_point_estimation.md#node-cpdjv2x)
 
 <br>
 
 <a id="node-8xsav7v"></a>
 
-###### Large-Sample Binomial Tests
+###### Binomial tests — one-sided Wald test for proportion
+<sub>Kiểm định nhị thức — kiểm định Wald một phía cho tỉ lệ</sub>
 
 > ▶ **Video 1/3** bắt đầu ở note này (note 15/22) · [Video 2 ↓](#node-wzyceag) · [🗺️ Bản đồ](#ban-do)
 
@@ -2514,13 +2540,14 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 > **💡 Deeper notes**
 > - Trong kiểm định tỷ lệ Bernoulli (large-sample binomial test), ngoài Wald test dùng Sn = √[p̂n(1 - p̂n)/n], người ta còn thường dùng Score test (hoặc Rao test) thay Sn bằng σ0 = √[p0(1 - p0)/n] dưới giả thuyết H0; sách có nhắc đến 'alternative estimate of σn' ở câu cuối chính là hướng đi này.
 
-**🔗 See also:** [CLT - Định lý giới hạn trung tâm](./55_convergence_concepts.md#node-32vkewg) · [Binomial Score Test](#node-3qjyz3i) · [Khoảng Score nhị thức](./104_interval_estimation.md#node-67eu3ou)
+**🔗 See also:** [Theorem 5.5.14 — statement](./55_convergence_concepts.md#node-32vkewg) · [Score test — application to binomial proportion](#node-3qjyz3i) · [Binomial comparison — wald interval versus score interval](./104_interval_estimation.md#node-67eu3ou)
 
 <br>
 
 <a id="node-c96epf4"></a>
 
-###### Kiểm định hai phía
+###### Binomial tests — two-sided test and standard error choices
+<sub>Kiểm định nhị thức — kiểm định hai phía và lựa chọn sai số chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/5uy6vmgzv96.png" width="80%"></kbd></p>
 
@@ -2672,13 +2699,14 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 > - Cách 1 (dùng p_hat ở mẫu số) chính là Wald test, còn Cách 2 (dùng p0 ở mẫu số) thực chất là Rao's Score test (hoặc LM test) cho phân phối Bernoulli.
 > - Trong thống kê thực hành cho bài toán 1-sample proportion test, Cách 2 thường được ưu tiên hơn (cho kiểm định giả thuyết) vì kiểm soát sai lầm loại I tốt hơn ở cỡ mẫu vừa và nhỏ, trong khi Cách 1 thường dùng để lập khoảng tin cậy (Wald confidence interval).
 
-**🔗 See also:** [CLT - Định lý giới hạn trung tâm](./55_convergence_concepts.md#node-32vkewg)
+**🔗 See also:** [Theorem 5.5.14 — statement](./55_convergence_concepts.md#node-32vkewg)
 
 <br>
 
 <a id="node-ebeglx6"></a>
 
-###### Continuity Correction in Approximate Tests
+###### Binomial tests — role of continuity correction
+<sub>Kiểm định nhị thức — vai trò của hiệu chỉnh liên tục</sub>
 
 <p align="center"><kbd><img src="assets/5v0abomn2fc.png" width="80%"></kbd></p>
 
@@ -2689,7 +2717,8 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 
 <a id="node-wzyceag"></a>
 
-###### Kỳ vọng của Score Statistic
+###### Score test — definition and zero mean of score statistic
+<sub>Kiểm định Score — định nghĩa và kỳ vọng bằng không của hàm điểm</sub>
 
 > ▶ **Video 2/3** bắt đầu ở note này (note 18/22) · [↑ Video 1](#node-8xsav7v) · [Video 3 ↓](#node-h69718k) · [🗺️ Bản đồ](#ban-do)
 
@@ -2887,13 +2916,14 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 > - Khẳng định 'mean của S(10) = 0 khi và chỉ khi $\theta = 10$' về mặt toán học đòi hỏi thêm điều kiện mô hình định danh được (identifiable) và hàm score đơn ánh theo kỳ vọng; tuy nhiên trong ngữ cảnh trực giác thống kê thông thường, cách hiểu này là hoàn toàn hợp lý.
 > - Hoán đổi đạo hàm và tích phân $\int \frac{\partial}{\partial \theta} f(\mathbf{x}|\theta) d\mathbf{x} = \frac{\partial}{\partial \theta} \int f(\mathbf{x}|\theta) d\mathbf{x}$ là một trong những điều kiện chính quy Cramér-Rao cốt lõi, không áp dụng được cho các phân phối có support phụ thuộc tham số như Uniform$(0, \theta)$.
 
-**🔗 See also:** [Giá trị kỳ vọng và LOTUS](./22_expected_value.md#node-p3585vu) · [Bổ đề Tính toán Hàm mũ](./73_methods_of_evaluating_estimators.md#node-sttybm4) · [Score Statistic Confidence Intervals](./104_interval_estimation.md#node-k8b5j5h)
+**🔗 See also:** [Definition 2.2.1 — definition and LOTUS formula](./22_expected_value.md#node-p3585vu) · [CRLB calculation — lemma 7.3.11: second derivative form of Fisher information](./73_methods_of_evaluating_estimators.md#node-sttybm4) · [Score intervals — definition and asymptotic normality](./104_interval_estimation.md#node-k8b5j5h)
 
 <br>
 
 <a id="node-xudioev"></a>
 
-###### The Score Test Statistic
+###### Score test — variance and asymptotic normality of score statistic
+<sub>Kiểm định Score — phương sai và tính chuẩn tiệm cận của hàm điểm</sub>
 
 <p align="center"><kbd><img src="assets/6qqwq5kgn66.png" width="80%"></kbd></p>
 
@@ -3220,13 +3250,14 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 > - Lưu ý rằng thông tin Fisher In(θ) = n * I1(θ) chỉ áp dụng trực tiếp khi mẫu X1, ..., Xn là độc lập và cùng phân phối (i.i.d).
 > - Khi H0 là giả thuyết phức hợp (composite hypothesis), θ0 sẽ được thay bằng ước lượng hợp lý cực đại có điều kiện (restricted MLE), khi đó việc phân tích tiệm cận sẽ cần thêm các khai triển Taylor bậc cao.
 
-**🔗 See also:** [Bổ đề Tính toán Hàm mũ](./73_methods_of_evaluating_estimators.md#node-sttybm4) · [Theorem 10.1.12 (Asymptotic efficiency of MLEs)](./101_point_estimation.md#node-n1mqtrr)
+**🔗 See also:** [CRLB calculation — lemma 7.3.11: second derivative form of Fisher information](./73_methods_of_evaluating_estimators.md#node-sttybm4) · [Theorem 10.1.12 — statement and asymptotic normality](./101_point_estimation.md#node-n1mqtrr)
 
 <br>
 
 <a id="node-3qjyz3i"></a>
 
-###### Binomial Score Test
+###### Score test — application to binomial proportion
+<sub>Kiểm định Score — áp dụng kiểm định điểm cho tham số nhị thức</sub>
 
 <p align="center"><kbd><img src="assets/bgwgt7f58xj.png" width="80%"></kbd></p>
 
@@ -3409,13 +3440,14 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 > **💡 Deeper notes**
 > - Việc hoán đổi thứ tự đạo hàm và tích phân $\int \frac{\partial}{\partial \theta} f d\mathbf{x} = \frac{\partial}{\partial \theta} \int f d\mathbf{x}$ đòi hỏi các điều kiện chính quy (regularity conditions), cụ thể là miền giá trị (support) của $X$ không được phụ thuộc vào tham số $\theta$.
 
-**🔗 See also:** [Large-Sample Binomial Tests](#node-8xsav7v) · [Inverting the Score Statistic](./104_interval_estimation.md#node-9xoyatw)
+**🔗 See also:** [Binomial tests — one-sided Wald test for proportion](#node-8xsav7v) · [Example 10.4.2 — inverting the score test to obtain the interval](./104_interval_estimation.md#node-9xoyatw)
 
 <br>
 
 <a id="node-h69718k"></a>
 
-###### Robust Tests with M-Estimators
+###### Robust tests — background and motivation of M-estimators
+<sub>Kiểm định vững — khái niệm và động lực của M-ước lượng</sub>
 
 > ▶ **Video 3/3** bắt đầu ở note này (note 21/22) · [↑ Video 2](#node-wzyceag) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -3759,13 +3791,14 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 > - Kết nối M-estimator với các trường hợp đặc biệt như sample mean (bình phương cực tiểu), sample median (độ lệch tuyệt đối) và hàm mất mát kết hợp Huber.
 > - Sử dụng đại số tuyến tính dạng vector để chứng minh sample mean là nghiệm bài toán tối ưu OLS.
 
-**🔗 See also:** [Section 10.2.2 M-Estimators](./102_robustness.md#node-wq8irqn) · [Taylor Expansion for M-Estimators](./102_robustness.md#node-qm1tb5s)
+**🔗 See also:** [M-estimators — motivation: estimators as optimization solutions](./102_robustness.md#node-wq8irqn) · [Asymptotics of M-estimators — derivation via Taylor expansion](./102_robustness.md#node-qm1tb5s)
 
 <br>
 
 <a id="node-sza0hhp"></a>
 
-###### Tests Based on Huber Estimator
+###### Robust tests — first-order expansion for asymptotic distribution
+<sub>Kiểm định vững — khai triển bậc nhất cho phân phối tiệm cận</sub>
 
 <p align="center"><kbd><img src="assets/zalet2qjr57.png" width="80%"></kbd></p>
 
@@ -4330,7 +4363,7 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 > **💡 Deeper notes**
 > - Hàm ψ của Huber không khả vi tại 2 điểm x = ±k; trong lý thuyết M-estimator chuẩn, điều kiện kỳ vọng E[ψ'(X - θ)] được hiểu dưới dạng đạo hàm yếu hoặc hoán đổi đạo hàm tích phân theo phân phối liên tục của X.
 
-**🔗 See also:** [Example 10.2.5 Huber Estimator](./102_robustness.md#node-xv75rqm) · [Section 10.2.2 M-Estimators](./102_robustness.md#node-wq8irqn)
+**🔗 See also:** [M-estimators — example 10.2.5: huber estimator](./102_robustness.md#node-xv75rqm) · [M-estimators — motivation: estimators as optimization solutions](./102_robustness.md#node-wq8irqn)
 
 <br>
 
