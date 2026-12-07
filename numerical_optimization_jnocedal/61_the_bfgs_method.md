@@ -12,27 +12,32 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [6.1: Quasi-Newton Method](#node-27tqfbe) |
-| 2 | [Vài lời nhận xét về quasi-Newton](#node-jve22v2) |
-| 3 | [Ôn lại chút về khái quát các phương pháp](#node-tige277) |
-| 4 | [Secant equation](#node-wazjxky) |
-| 5 | [Curvature condition](#node-na1ftse) |
-| 6 | [Liên hệ với Wolfe conditions](#node-zk38kse) |
-| 7 | [Quasi-Newton bất biến tỉ lệ](#node-j54km63) |
-| 8 | [Ôn lại Taylor's theorem](#node-qy13j57) |
-| 9 | [Nghiệm duy nhất Bk+1](#node-tu6c71d) |
-| 10 | [Công thức DFP](#node-vykqpaa) |
-| 11 | [Công thức BFGS](#node-9vkdjwo) |
-| 12 | [Lựa chọn H0 trong BFGS](#node-fzcv0wd) |
-| 13 | [Thuật toán BFGS](#node-vbixkam) |
-| 14 | [BFGS: Hiệu quả tính toán](#node-af7o6pq) |
-| 15 | [Properties of the BFGS methods](#node-n50a0yw) |
-| 16 | [Tính bất biến Quasi-Newton](#node-xhffg00) |
-| 17 | [BFGS tự sửa lỗi Hessian](#node-7a6zeqc) |
-| 18 | [Implementation](#node-xsumq1w) |
-| 19 | [Chiến lược chọn H0](#node-n0cj5j5) |
-| 20 | [BFGS phân rã Cholesky](#node-bxxfjnk) |
-| 21 | [BFGS và điều kiện Wolfe](#node-fh2uzxo) |
+| | **Introduction to quasi-Newton methods** · Giới thiệu về phương pháp quasi-Newton |
+| 1 | [Introduction — overview of quasi-Newton methods](#node-27tqfbe)<br><sub>Mở đầu — tổng quan về các phương pháp quasi-Newton</sub> |
+| 2 | [Introduction — motivation and historical background](#node-jve22v2)<br><sub>Mở đầu — động lực và bối cảnh lịch sử</sub> |
+| 3 | [Introduction — review of iterative quadratic approximation framework](#node-tige277)<br><sub>Mở đầu — ôn lại khuôn khổ xấp xỉ bậc hai dạng lặp</sub> |
+| | **The secant equation and curvature condition** · Phương trình secant và điều kiện độ cong |
+| 4 | [Secant equation — motivation and formulation of Bk+1 sk = yk](#node-wazjxky)<br><sub>Phương trình secant — động lực và thiết lập Bk+1 sk = yk</sub> |
+| 5 | [Secant equation — derivation of the curvature condition skᵀ yk 0](#node-na1ftse)<br><sub>Phương trình secant — thiết lập điều kiện độ cong skᵀ yk 0</sub> |
+| 6 | [Secant equation — connection with Wolfe line search conditions](#node-zk38kse)<br><sub>Phương trình secant — liên hệ với điều kiện dò đường Wolfe</sub> |
+| 7 | [Secant equation — rationale for matching gradients at adjacent iterates](#node-j54km63)<br><sub>Phương trình secant — lập luận khớp gradient tại hai điểm lặp kề nhau</sub> |
+| 8 | [Secant equation — derivation from Taylor's theorem](#node-qy13j57)<br><sub>Phương trình secant — dẫn xuất từ định lý Taylor</sub> |
+| | **Derivation of DFP and BFGS updates** · Thiết lập công thức cập nhật DFP và BFGS |
+| 9 | [DFP and BFGS updates — weighted Frobenius norm minimization problem](#node-tu6c71d)<br><sub>Cập nhật DFP và BFGS — bài toán cực tiểu hóa chuẩn Frobenius trọng số</sub> |
+| 10 | [DFP and BFGS updates — derivation of the DFP update formula](#node-vykqpaa)<br><sub>Cập nhật DFP và BFGS — thiết lập công thức cập nhật DFP</sub> |
+| 11 | [DFP and BFGS updates — formulation of the BFGS update formula (6.17)](#node-9vkdjwo)<br><sub>Cập nhật DFP và BFGS — thiết lập công thức cập nhật BFGS (6.17)</sub> |
+| | **Algorithm and properties of the BFGS method** · Thuật toán và tính chất của phương pháp BFGS |
+| 12 | [BFGS properties — choice of the initial inverse Hessian H0](#node-fzcv0wd)<br><sub>Tính chất BFGS — lựa chọn nghịch đảo Hessian khởi tạo H0</sub> |
+| 13 | [BFGS properties — statement of Algorithm 6.1 (BFGS method)](#node-vbixkam)<br><sub>Tính chất BFGS — phát biểu Thuật toán 6.1 (phương pháp BFGS)</sub> |
+| 14 | [BFGS properties — computational efficiency and superlinear convergence rate](#node-af7o6pq)<br><sub>Tính chất BFGS — hiệu quả tính toán và tốc độ hội tụ siêu tuyến tính</sub> |
+| 15 | [BFGS properties — preservation of positive definiteness under curvature condition](#node-n50a0yw)<br><sub>Tính chất BFGS — tính bảo toàn xác định dương theo điều kiện độ cong</sub> |
+| 16 | [BFGS properties — invariance under affine coordinate transformations](#node-xhffg00)<br><sub>Tính chất BFGS — tính bất biến dưới phép biến đổi tọa độ affine</sub> |
+| 17 | [BFGS properties — self-correcting property for inaccurate Hessian estimates](#node-7a6zeqc)<br><sub>Tính chất BFGS — tính chất tự sửa lỗi khi xấp xỉ Hessian kém</sub> |
+| | **Implementation of the BFGS method** · Cài đặt phương pháp BFGS |
+| 18 | [BFGS implementation — unit step length and Wolfe conditions](#node-xsumq1w)<br><sub>Cài đặt BFGS — bước thử đơn vị và các điều kiện Wolfe</sub> |
+| 19 | [BFGS implementation — heuristic scaling of initial inverse Hessian H0](#node-n0cj5j5)<br><sub>Cài đặt BFGS — kỹ thuật điều chỉnh tỉ lệ nghịch đảo Hessian khởi tạo H0</sub> |
+| 20 | [BFGS implementation — updating the Cholesky factorization of Bk](#node-bxxfjnk)<br><sub>Cài đặt BFGS — cập nhật phân rã Cholesky của ma trận Bk</sub> |
+| 21 | [BFGS implementation — failure of line search lacking curvature condition](#node-fh2uzxo)<br><sub>Cài đặt BFGS — sự cố khi dò đường thiếu điều kiện độ cong</sub> |
 
 ---
 
@@ -42,7 +47,8 @@
 
 <a id="node-27tqfbe"></a>
 
-## 6.1: Quasi-Newton Method
+## Introduction — overview of quasi-Newton methods
+<sub>Mở đầu — tổng quan về các phương pháp quasi-Newton</sub>
 
 <p align="center"><kbd><img src="assets/6esdgs5w5by.png" width="80%"></kbd></p>
 
@@ -50,7 +56,8 @@
 
 <a id="node-jve22v2"></a>
 
-### Vài lời nhận xét về quasi-Newton
+### Introduction — motivation and historical background
+<sub>Mở đầu — động lực và bối cảnh lịch sử</sub>
 
 <p align="center"><kbd><img src="assets/vd1rd5iupk.png" width="80%"></kbd></p>
 
@@ -81,7 +88,8 @@
 
 <a id="node-tige277"></a>
 
-#### Ôn lại chút về khái quát các phương pháp
+#### Introduction — review of iterative quadratic approximation framework
+<sub>Mở đầu — ôn lại khuôn khổ xấp xỉ bậc hai dạng lặp</sub>
 
 <p align="center"><kbd><img src="assets/z84xsi2xy3.png" width="80%"></kbd></p>
 
@@ -132,7 +140,8 @@
 
 <a id="node-wazjxky"></a>
 
-##### Secant equation
+##### Secant equation — motivation and formulation of Bk+1 sk = yk
+<sub>Phương trình secant — động lực và thiết lập Bk+1 sk = yk</sub>
 
 <p align="center"><kbd><img src="assets/f4hsj5umrd.png" width="80%"></kbd></p>
 
@@ -222,7 +231,8 @@
 
 <a id="node-na1ftse"></a>
 
-###### Curvature condition
+###### Secant equation — derivation of the curvature condition skᵀ yk 0
+<sub>Phương trình secant — thiết lập điều kiện độ cong skᵀ yk 0</sub>
 
 <p align="center"><kbd><img src="assets/dotfwfnrowl.png" width="80%"></kbd></p>
 
@@ -290,7 +300,8 @@
 
 <a id="node-zk38kse"></a>
 
-###### Liên hệ với Wolfe conditions
+###### Secant equation — connection with Wolfe line search conditions
+<sub>Phương trình secant — liên hệ với điều kiện dò đường Wolfe</sub>
 
 <p align="center"><kbd><img src="assets/ob49lt0wbn.png" width="80%"></kbd></p>
 
@@ -342,13 +353,14 @@
 >
 > Phân tích rất sâu sắc, chính xác, và đi thẳng vào cốt lõi vấn đề về điều kiện cần cho phương trình secant có nghiệm xác định dương. Lý giải logic chặt chẽ, từ lý thuyết đến chứng minh đều hoàn hảo.
 
-**🔗 See also:** [Định lượng tốc độ hội tụ](./33_line_search_method_rate_of_convergence.md#node-ms2did5) · [Properties of the BFGS methods](#node-n50a0yw)
+**🔗 See also:** [Theorem 3.3 — error decrease in weighted norm](./33_line_search_method_rate_of_convergence.md#node-ms2did5) · [BFGS properties — preservation of positive definiteness under curvature condition](#node-n50a0yw)
 
 <br>
 
 <a id="node-j54km63"></a>
 
-###### Quasi-Newton bất biến tỉ lệ
+###### Secant equation — rationale for matching gradients at adjacent iterates
+<sub>Phương trình secant — lập luận khớp gradient tại hai điểm lặp kề nhau</sub>
 
 <p align="center"><kbd><img src="assets/1edc4rnb5wii.png" width="80%"></kbd></p>
 
@@ -441,13 +453,14 @@
 >
 > Bạn đã nắm bắt rất chính xác và sâu sắc các khái niệm từ văn bản, đặc biệt là việc mở rộng giải thích về điều kiện secant, điều kiện độ cong, và minh chứng toán học chi tiết cho Gk là Hessian trung bình cũng như mối quan hệ yk = Gksk. Phân tích về tính bất biến theo tỷ lệ (scale-invariant) thông qua phân tích thứ nguyên cũng rất ấn tượng, cho thấy sự hiểu biết vượt trội.
 
-**🔗 See also:** [Theorem 2.1 Taylor's theorem, Taylor theorem](./21_funds_of_unconstrained_optim_whats_solution.md#node-zekxi9u) · [Tính bất biến Quasi-Newton](#node-xhffg00) · [Công cụ hội tụ Quasi-Newton](./64_convergence_analysis.md#node-tyeym11)
+**🔗 See also:** [Theorem 2.1 — multivariate mean value theorem derivation](./21_funds_of_unconstrained_optim_whats_solution.md#node-zekxi9u) · [BFGS properties — invariance under affine coordinate transformations](#node-xhffg00) · [Theorem 6.5 — proof (1/3): curvature bounds from average Hessian](./64_convergence_analysis.md#node-tyeym11)
 
 <br>
 
 <a id="node-qy13j57"></a>
 
-###### Ôn lại Taylor's theorem
+###### Secant equation — derivation from Taylor's theorem
+<sub>Phương trình secant — dẫn xuất từ định lý Taylor</sub>
 
 > [!NOTE]
 > Chỗ này ta sẽ cần ôn lại chút về Taylor's theorem đã học trong chap 2:
@@ -575,13 +588,14 @@
 >
 > Bài phân tích của bạn rất sâu sắc và mạch lạc, thể hiện sự nắm vững các định lý cơ bản như MVT và FTC, cũng như cách mở rộng chúng cho hàm đa biến một cách hiệu quả. Tuy nhiên, phần chứng minh đạo hàm cấp hai g''(t) cho định lý 2.6 có thể được trình bày trực tiếp hơn bằng quy tắc chuỗi, tránh các bước xấp xỉ nhỏ để đảm bảo tính chặt chẽ hoàn toàn.
 
-**🔗 See also:** [Theorem 2.1 Taylor's theorem, Taylor theorem](./21_funds_of_unconstrained_optim_whats_solution.md#node-zekxi9u)
+**🔗 See also:** [Theorem 2.1 — multivariate mean value theorem derivation](./21_funds_of_unconstrained_optim_whats_solution.md#node-zekxi9u)
 
 <br>
 
 <a id="node-tu6c71d"></a>
 
-###### Nghiệm duy nhất Bk+1
+###### DFP and BFGS updates — weighted Frobenius norm minimization problem
+<sub>Cập nhật DFP và BFGS — bài toán cực tiểu hóa chuẩn Frobenius trọng số</sub>
 
 <p align="center"><kbd><img src="assets/xb30pmmxzmh.png" width="80%"></kbd></p>
 
@@ -707,13 +721,14 @@
 >
 > Điểm mạnh của ghi chú là cung cấp một bản giải thích rất sâu sắc và chi tiết về cách dẫn ra công thức cập nhật DFP, vượt xa nội dung trình bày trong ảnh gốc và thể hiện sự hiểu biết chuyên sâu. Tuy nhiên, ghi chú có thể bổ sung thêm thông tin về tác giả (Davidon) và năm phát minh được đề cập trong hình ảnh gốc.
 
-**🔗 See also:** [Properties of the BFGS methods](#node-n50a0yw)
+**🔗 See also:** [BFGS properties — preservation of positive definiteness under curvature condition](#node-n50a0yw)
 
 <br>
 
 <a id="node-vykqpaa"></a>
 
-###### Công thức DFP
+###### DFP and BFGS updates — derivation of the DFP update formula
+<sub>Cập nhật DFP và BFGS — thiết lập công thức cập nhật DFP</sub>
 
 <p align="center"><kbd><img src="assets/owm8qym22s.png" width="80%"></kbd></p>
 
@@ -809,7 +824,8 @@
 
 <a id="node-9vkdjwo"></a>
 
-###### Công thức BFGS
+###### DFP and BFGS updates — formulation of the BFGS update formula (6.17)
+<sub>Cập nhật DFP và BFGS — thiết lập công thức cập nhật BFGS (6.17)</sub>
 
 <p align="center"><kbd><img src="assets/e79v97w1v6u.png" width="80%"></kbd></p>
 
@@ -825,13 +841,14 @@
 >
 > Bạn đã nắm bắt rất tốt sự khác biệt cốt lõi giữa DFP và BFGS, cũng như các điều kiện chính (phương trình cát tuyến và chuẩn có trọng số) dẫn đến công thức BFGS. Để hoàn thiện hơn, bạn có thể bổ sung thêm điều kiện "xác định dương" cho Hk+1 và chi tiết hơn về cách "trọng số" được xác định trong chuẩn Frobenius.
 
-**🔗 See also:** [Properties of the BFGS methods](#node-n50a0yw)
+**🔗 See also:** [BFGS properties — preservation of positive definiteness under curvature condition](#node-n50a0yw)
 
 <br>
 
 <a id="node-fzcv0wd"></a>
 
-###### Lựa chọn H0 trong BFGS
+###### BFGS properties — choice of the initial inverse Hessian H0
+<sub>Tính chất BFGS — lựa chọn nghịch đảo Hessian khởi tạo H0</sub>
 
 <p align="center"><kbd><img src="assets/1avyfk50j3u.png" width="80%"></kbd></p>
 
@@ -849,7 +866,8 @@
 
 <a id="node-vbixkam"></a>
 
-###### Thuật toán BFGS
+###### BFGS properties — statement of Algorithm 6.1 (BFGS method)
+<sub>Tính chất BFGS — phát biểu Thuật toán 6.1 (phương pháp BFGS)</sub>
 
 <p align="center"><kbd><img src="assets/i3p1yiu7jw.png" width="80%"></kbd></p>
 
@@ -860,7 +878,8 @@
 
 <a id="node-af7o6pq"></a>
 
-###### BFGS: Hiệu quả tính toán
+###### BFGS properties — computational efficiency and superlinear convergence rate
+<sub>Tính chất BFGS — hiệu quả tính toán và tốc độ hội tụ siêu tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/x2oxm9g8bm.png" width="80%"></kbd></p>
 
@@ -892,13 +911,14 @@
 > - Nắm được cơ sở lý thuyết của BFGS là phương trình secant và điều kiện minimize weight norm.
 > - Đề cập đến DFP như một phương pháp quasi-Newton tương tự.
 
-**🔗 See also:** [Tính trace cập nhật BFGS](./64_convergence_analysis.md#node-gt8mtjy)
+**🔗 See also:** [Theorem 6.5 — proof (2/3): trace formula for the BFGS update](./64_convergence_analysis.md#node-gt8mtjy)
 
 <br>
 
 <a id="node-n50a0yw"></a>
 
-###### Properties of the BFGS methods
+###### BFGS properties — preservation of positive definiteness under curvature condition
+<sub>Tính chất BFGS — tính bảo toàn xác định dương theo điều kiện độ cong</sub>
 
 <p align="center"><kbd><img src="assets/1r6h5bwxd52.png" width="80%"></kbd></p>
 
@@ -954,13 +974,14 @@
 >
 > Phân tích rất sâu sắc và chính xác, đặc biệt là phần chứng minh tính xác định dương của ma trận Hessian cập nhật (Hk+1). Bạn đã không chỉ tóm tắt mà còn tái hiện lại lập luận một cách logic, thể hiện sự hiểu biết vững chắc về lý thuyết.
 
-**🔗 See also:** [Công thức BFGS](#node-9vkdjwo) · [Liên hệ với Wolfe conditions](#node-zk38kse) · [Nghiệm duy nhất Bk+1](#node-tu6c71d)
+**🔗 See also:** [DFP and BFGS updates — formulation of the BFGS update formula (6.17)](#node-9vkdjwo) · [Secant equation — connection with Wolfe line search conditions](#node-zk38kse) · [DFP and BFGS updates — weighted Frobenius norm minimization problem](#node-tu6c71d)
 
 <br>
 
 <a id="node-xhffg00"></a>
 
-###### Tính bất biến Quasi-Newton
+###### BFGS properties — invariance under affine coordinate transformations
+<sub>Tính chất BFGS — tính bất biến dưới phép biến đổi tọa độ affine</sub>
 
 <p align="center"><kbd><img src="assets/qmw7itkgan.png" width="80%"></kbd></p>
 
@@ -972,13 +993,14 @@
 >
 > Ghi chú tóm tắt rất chính xác các điểm cốt lõi về tính bất biến và vai trò của ma trận W, đồng thời nắm bắt được kết luận về hiệu quả của BFGS. Để hoàn thiện hơn, hãy tránh thêm các câu diễn giải chủ quan và tập trung hoàn toàn vào nội dung của văn bản gốc.
 
-**🔗 See also:** [Quasi-Newton bất biến tỉ lệ](#node-j54km63)
+**🔗 See also:** [Secant equation — rationale for matching gradients at adjacent iterates](#node-j54km63)
 
 <br>
 
 <a id="node-7a6zeqc"></a>
 
-###### BFGS tự sửa lỗi Hessian
+###### BFGS properties — self-correcting property for inaccurate Hessian estimates
+<sub>Tính chất BFGS — tính chất tự sửa lỗi khi xấp xỉ Hessian kém</sub>
 
 <p align="center"><kbd><img src="assets/hzz76xydbh.png" width="80%"></kbd></p>
 
@@ -1006,7 +1028,8 @@
 
 <a id="node-xsumq1w"></a>
 
-###### Implementation
+###### BFGS implementation — unit step length and Wolfe conditions
+<sub>Cài đặt BFGS — bước thử đơn vị và các điều kiện Wolfe</sub>
 
 <p align="center"><kbd><img src="assets/1w2bj8yek7h.png" width="80%"></kbd></p>
 
@@ -1026,7 +1049,8 @@
 
 <a id="node-n0cj5j5"></a>
 
-###### Chiến lược chọn H0
+###### BFGS implementation — heuristic scaling of initial inverse Hessian H0
+<sub>Cài đặt BFGS — kỹ thuật điều chỉnh tỉ lệ nghịch đảo Hessian khởi tạo H0</sub>
 
 <p align="center"><kbd><img src="assets/s0u0xnmgggr.png" width="80%"></kbd></p>
 
@@ -1050,7 +1074,8 @@
 
 <a id="node-bxxfjnk"></a>
 
-###### BFGS phân rã Cholesky
+###### BFGS implementation — updating the Cholesky factorization of Bk
+<sub>Cài đặt BFGS — cập nhật phân rã Cholesky của ma trận Bk</sub>
 
 <p align="center"><kbd><img src="assets/d9fxm4j6vp.png" width="80%"></kbd></p>
 
@@ -1082,7 +1107,8 @@
 
 <a id="node-fh2uzxo"></a>
 
-###### BFGS và điều kiện Wolfe
+###### BFGS implementation — failure of line search lacking curvature condition
+<sub>Cài đặt BFGS — sự cố khi dò đường thiếu điều kiện độ cong</sub>
 
 <p align="center"><kbd><img src="assets/8abd0x5c2ix.png" width="80%"></kbd></p>
 
