@@ -8,11 +8,13 @@
 
 ### 🗺️ Bản đồ mục này
 
-**3 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**3 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Phân phối Gaussian biên](#node-h2xysxl)
-2. [Hiệp phương sai phân phối biên Σaa](#node-tmn4pn3)
-3. [Phân phối Gaussian phân tách có điều kiện](#node-qwpga8o)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Phân phối Gaussian biên](#node-h2xysxl) |
+| 2 | [Hiệp phương sai phân phối biên Σaa](#node-tmn4pn3) |
+| 3 | [Phân phối Gaussian phân tách có điều kiện](#node-qwpga8o) |
 
 ---
 
