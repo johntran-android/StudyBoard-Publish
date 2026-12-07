@@ -3,6 +3,36 @@
 📊 **Progress:** `18` Notes | `26` Screenshots | `7` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**18 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Biến Thống Kê Từ Mẫu](#node-qor4jdy) |
+| 2 | [Phân phối lấy mẫu](#node-cnykxmw) |
+| 3 | [Statistic và phân phối lấy mẫu](#node-138bli1) |
+| 4 | [Thống kê mẫu cơ bản](#node-8bhfv8j) |
+| 5 | [Tính chất trung bình phương sai mẫu](#node-jhe69j5) |
+| 6 | [Kỳ vọng và Phương sai Tổng Mẫu](#node-ii0ww7t) |
+| 7 | [Phương sai tổng hàm độc lập](#node-j3jux7k) |
+| 8 | [Tính chất trung bình phương sai mẫu](#node-411jdqg) |
+| 9 | [Ước lượng không chệch](#node-p3l84lw) |
+| 10 | [Chứng minh PDF Sample Mean](#node-vvlk5d8) |
+| 11 | [Phân phối lấy mẫu X̄](#node-lm7jg65) |
+| 12 | [Phân phối trung bình mẫu](#node-c034x4w) |
+| 13 | [Công thức tích chập Z=X+Y](#node-8ukvs63) |
+| 14 | [Giới hạn tích phân chập](#node-5ol3wjb) |
+| 15 | [Trung bình mẫu Cauchy](#node-29xhnzg) |
+| 16 | [Phân phối TB mẫu Location-Scale](#node-4qucutj) |
+| 17 | [Trung bình mẫu Location Scale](#node-put8ifc) |
+| 18 | [Phân phối thống kê hàm mũ](#node-h84h2nr) |
+
+---
+
 <a id="node-ii9obi5"></a>
 
 <br>
