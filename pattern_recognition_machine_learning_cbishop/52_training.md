@@ -3,6 +3,27 @@
 📊 **Progress:** `10` Notes | `24` Screenshots | `10` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**11 note · 9 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Section 5.2 Network Training](#node-sk6e97t)
+2. [Error Function for Regression](#node-y877d09) · ▶ [Video 1: Error Function for Regression](https://www.youtube.com/watch?v=LfNYAOHXklE)
+3. [Maximum Likelihood Noise Precision](#node-8uvuv10) · ▶ [Video 2: Maximum Likelihood Noise Precision](https://www.youtube.com/watch?v=COfLYidpH6w)
+4. [Error Function Derivative for Regression](#node-f2ydksp)
+5. [Binary Classification and Logistic Sigmoid](#node-esrera4) · ▶ [Video 3: Binary Classification and Logistic Sigmoid](https://www.youtube.com/watch?v=KaRfsb0rGJA)
+6. [Multiple Binary Classification Error](#node-dqy3yyv) · ▶ [Video 4: Multiple Binary Classification Error](https://www.youtube.com/watch?v=qBtQHf2RkQ4)
+7. [Multiple Binary Classification Error Function](#node-jcm94hf) · ▶ [Video 5: Multiple Binary Classification Error Function](https://www.youtube.com/watch?v=SCVs2NRRo7s)
+8. [Feature Sharing in Neural Networks](#node-avgsj97) · ▶ [Video 6: Tại sao đạo hàm ∂E/∂a_k lại bằng y_k - t_k?](https://www.youtube.com/watch?v=kbQmbgK_CTY) · ▶ [Video 7: So sánh logistic regression và neural network](https://www.youtube.com/watch?v=_ny2GNFdhfo)
+9. [Multiclass Classification Error Function](#node-m0zazid) · ▶ [Video 8: Multiclass Classification Error Function](https://www.youtube.com/watch?v=56_O8qpinzE)
+10. [Exercise 5.7 Softmax Derivative](#node-5kuxlzr) · ▶ [Video 9: Exercise 5.7 Softmax Derivative](https://www.youtube.com/watch?v=x2nqrx_1N-g)
+11. [Output Activation and Error Functions](#node-u8iarjb)
+
+---
+
 <a id="node-90vy3g2"></a>
 
 <br>
@@ -54,6 +75,8 @@
 <a id="node-y877d09"></a>
 
 ### Error Function for Regression
+
+> ▶ **Video 1/9** bắt đầu ở note này (note 2/11) · [Video 2 ↓](#node-8uvuv10) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/ofqhw2h3y7h.png" width="80%"></kbd></p>
 
@@ -310,6 +333,8 @@
 <a id="node-8uvuv10"></a>
 
 #### Maximum Likelihood Noise Precision
+
+> ▶ **Video 2/9** bắt đầu ở note này (note 3/11) · [↑ Video 1](#node-y877d09) · [Video 3 ↓](#node-esrera4) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/0ghj2h3g13lp.png" width="80%"></kbd></p>
 
@@ -804,6 +829,8 @@
 
 ###### Binary Classification and Logistic Sigmoid
 
+> ▶ **Video 3/9** bắt đầu ở note này (note 5/11) · [↑ Video 2](#node-8uvuv10) · [Video 4 ↓](#node-dqy3yyv) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/rc4ircpqqxk.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/714rwfxcszk.png" width="80%"></kbd></p>
@@ -993,6 +1020,8 @@
 <a id="node-dqy3yyv"></a>
 
 ###### Multiple Binary Classification Error
+
+> ▶ **Video 4/9** bắt đầu ở note này (note 6/11) · [↑ Video 3](#node-esrera4) · [Video 5 ↓](#node-jcm94hf) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/tr07boxics.png" width="80%"></kbd></p>
 
@@ -1254,6 +1283,8 @@
 
 ###### Multiple Binary Classification Error Function
 
+> ▶ **Video 5/9** bắt đầu ở note này (note 7/11) · [↑ Video 4](#node-dqy3yyv) · [Video 6 ↓](#node-avgsj97) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/88o35llcx08.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -1425,6 +1456,8 @@
 
 ###### Feature Sharing in Neural Networks
 
+> ▶ **Video 6–7/9** bắt đầu ở note này (note 8/11) · [↑ Video 5](#node-jcm94hf) · [Video 8 ↓](#node-m0zazid) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/5ml76eogja8.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/0q2q8wl0t21.png" width="80%"></kbd></p>
@@ -1545,6 +1578,8 @@
 <a id="node-m0zazid"></a>
 
 ###### Multiclass Classification Error Function
+
+> ▶ **Video 8/9** bắt đầu ở note này (note 9/11) · [↑ Video 6](#node-avgsj97) · [Video 9 ↓](#node-5kuxlzr) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/va7se1wd9c.png" width="80%"></kbd></p>
 
@@ -1739,6 +1774,8 @@
 <a id="node-5kuxlzr"></a>
 
 ###### Exercise 5.7 Softmax Derivative
+
+> ▶ **Video 9/9** bắt đầu ở note này (note 10/11) · [↑ Video 8](#node-m0zazid) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/ibpk1xf4de.png" width="80%"></kbd></p>
 
