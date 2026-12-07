@@ -12,22 +12,28 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Phân phối Bernoulli và tính chất](#node-vj69379) | [▶ Video 1](https://www.youtube.com/watch?v=92V18SjUb00) |
-| 2 | [Ước lượng Maximum Likelihood Bayes](#node-6ibllcz) | [▶ Video 2](https://www.youtube.com/watch?v=LyNb3hLs4Rg) |
-| 3 | [Thống kê đủ và MLE](#node-75s4i1j) |  |
-| 4 | [Phân phối nhị thức và chứng minh](#node-g9e6klg) | [▶ Video 3](https://www.youtube.com/watch?v=hY_5sPoMfWE)<br><sub>Làm sao suy ra công thức PMF của phân phối nhị thức Binomial(n, p)?</sub> |
-| 5 | [Ưu tiên liên hợp Beta-Nhị thức](#node-ixw17hk) | [▶ Video 4](https://www.youtube.com/watch?v=3p7bkNSwRJc) · [▶ Video 5](https://www.youtube.com/watch?v=bbf8qVhzBL8)<br><sub>Vì sao dùng phân phối Beta liên hợp để ước lượng tham số mu?</sub><br><sub>Tại sao phân phối hậu nghiệm của Bernoulli lại ra Beta?</sub> |
-| 6 | [Kỳ vọng phân phối Beta](#node-c0yn0on) |  |
-| 7 | [Các dạng phân phối Beta](#node-e2awcz9) |  |
-| 8 | [Hậu nghiệm Beta](#node-aa12fia) |  |
-| 9 | [Tham số Beta: Quan sát hiệu quả](#node-uifqmjg) |  |
-| 10 | [Học tuần tự Bayesian](#node-8tz9iz5) |  |
-| 11 | [Phân phối dự đoán Bayesian](#node-qdnf5ck) |  |
-| 12 | [Hội tụ Ước lượng Bayes và ML](#node-odl8u2x) |  |
-| 13 | [Giảm phương sai hậu nghiệm](#node-e6oik6z) |  |
-| 14 | [Luật Adam và Bayes](#node-uj4v7gz) |  |
-| 15 | [Định luật Adam](#node-s6dn0fp) |  |
-| 16 | [Mối quan hệ phương sai Bayes](#node-gcen5bo) |  |
+| | **Bernoulli distribution** · Phân phối Bernoulli | |
+| 1 | [Bernoulli distribution — definition and basic properties](#node-vj69379)<br><sub>Phân phối Bernoulli — định nghĩa và các tính chất cơ bản</sub> | [▶ Video 1](https://www.youtube.com/watch?v=92V18SjUb00)<br><sub>Phân phối Bernoulli và tính chất — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Likelihood and the binomial distribution** · Hàm hợp lý và phân phối nhị thức | |
+| 2 | [Likelihood and binomial — likelihood function for binary data](#node-6ibllcz)<br><sub>Hợp lý và nhị thức — hàm hợp lý cho dữ liệu nhị phân</sub> | [▶ Video 2](https://www.youtube.com/watch?v=LyNb3hLs4Rg)<br><sub>Ước lượng Maximum Likelihood Bayes — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 3 | [Likelihood and binomial — log-likelihood and sufficient statistics](#node-75s4i1j)<br><sub>Hợp lý và nhị thức — hàm log-hợp lý và thống kê đủ</sub> |  |
+| 4 | [Likelihood and binomial — derivation of the binomial distribution](#node-g9e6klg)<br><sub>Hợp lý và nhị thức — xây dựng phân phối nhị thức</sub> | [▶ Video 3](https://www.youtube.com/watch?v=hY_5sPoMfWE)<br><sub>Làm sao suy ra công thức PMF của phân phối nhị thức Binomial(n, p)?</sub> |
+| | **The beta distribution** · Phân phối Beta | |
+| 5 | [Beta distribution — motivation as conjugate prior](#node-ixw17hk)<br><sub>Phân phối Beta — động lực làm tiên nghiệm liên hợp</sub> | [▶ Video 4](https://www.youtube.com/watch?v=3p7bkNSwRJc) · [▶ Video 5](https://www.youtube.com/watch?v=bbf8qVhzBL8)<br><sub>Vì sao dùng phân phối Beta liên hợp để ước lượng tham số mu?</sub><br><sub>Tại sao phân phối hậu nghiệm của Bernoulli lại ra Beta?</sub> |
+| 6 | [Beta distribution — derivation of moments and expectation](#node-c0yn0on)<br><sub>Phân phối Beta — tính các mô-men và kỳ vọng</sub> |  |
+| 7 | [Beta distribution — shapes for different parameter values](#node-e2awcz9)<br><sub>Phân phối Beta — hình dạng với các giá trị tham số khác nhau</sub> |  |
+| | **Posterior distribution and sequential learning** · Phân phối hậu nghiệm và học tuần tự | |
+| 8 | [Posterior and sequential — derivation of the Beta posterior](#node-aa12fia)<br><sub>Hậu nghiệm và tuần tự — xác định hậu nghiệm Beta</sub> |  |
+| 9 | [Posterior and sequential — interpretation as effective observations](#node-uifqmjg)<br><sub>Hậu nghiệm và tuần tự — diễn giải số quan sát hiệu quả</sub> |  |
+| 10 | [Posterior and sequential — sequential Bayesian updating](#node-8tz9iz5)<br><sub>Hậu nghiệm và tuần tự — cập nhật Bayes tuần tự</sub> |  |
+| | **Bayesian prediction and asymptotics** · Dự đoán Bayes và tính chất tiệm cận | |
+| 11 | [Bayesian prediction — predictive distribution for new observations](#node-qdnf5ck)<br><sub>Dự đoán Bayes — phân phối dự đoán cho quan sát mới</sub> |  |
+| 12 | [Bayesian prediction — convergence to maximum likelihood estimate](#node-odl8u2x)<br><sub>Dự đoán Bayes — sự hội tụ về ước lượng hợp lý cực đại</sub> |  |
+| 13 | [Bayesian prediction — reduction of posterior variance](#node-e6oik6z)<br><sub>Dự đoán Bayes — sự thu hẹp phương sai hậu nghiệm</sub> |  |
+| | **Frequentist properties of Bayesian estimators** · Tính chất tần suất của ước lượng Bayes | |
+| 14 | [Frequentist properties — law of total expectation](#node-uj4v7gz)<br><sub>Tính chất tần suất — luật kỳ vọng toàn phần</sub> |  |
+| 15 | [Frequentist properties — prior mean as expectation of posterior mean](#node-s6dn0fp)<br><sub>Tính chất tần suất — trung bình hậu nghiệm có kỳ vọng bằng tiên nghiệm</sub> |  |
+| 16 | [Frequentist properties — law of total variance and variance reduction](#node-gcen5bo)<br><sub>Tính chất tần suất — luật phương sai toàn phần và giảm phương sai</sub> |  |
 
 ---
 
@@ -37,7 +43,8 @@
 
 <a id="node-vj69379"></a>
 
-## Phân phối Bernoulli và tính chất
+## Bernoulli distribution — definition and basic properties
+<sub>Phân phối Bernoulli — định nghĩa và các tính chất cơ bản</sub>
 
 > ▶ **Video 1/5** bắt đầu ở note này (note 1/16) · [Video 2 ↓](#node-6ibllcz) · [🗺️ Bản đồ](#ban-do)
 
@@ -278,7 +285,8 @@ Deeper notes:
 
 <a id="node-6ibllcz"></a>
 
-### Ước lượng Maximum Likelihood Bayes
+### Likelihood and binomial — likelihood function for binary data
+<sub>Hợp lý và nhị thức — hàm hợp lý cho dữ liệu nhị phân</sub>
 
 > ▶ **Video 2/5** bắt đầu ở note này (note 2/16) · [↑ Video 1](#node-vj69379) · [Video 3 ↓](#node-g9e6klg) · [🗺️ Bản đồ](#ban-do)
 
@@ -556,13 +564,14 @@ Deeper notes:
 > **💡 Deeper notes**
 > - Khi chuyển bài toán tối ưu từ hàm hợp lý sang log-hợp lý, cần lưu ý giả định ln là hàm đơn điệu tăng ngặt (strictly increasing) và likelihood phải strictly positive (0 < μ < 1 với bài toán Bernoulli để ln xác định).
 
-**🔗 See also:** [Ưu tiên liên hợp Beta-Nhị thức](#node-ixw17hk)
+**🔗 See also:** [Beta distribution — motivation as conjugate prior](#node-ixw17hk)
 
 <br>
 
 <a id="node-75s4i1j"></a>
 
-#### Thống kê đủ và MLE
+#### Likelihood and binomial — log-likelihood and sufficient statistics
+<sub>Hợp lý và nhị thức — hàm log-hợp lý và thống kê đủ</sub>
 
 <p align="center"><kbd><img src="assets/j4xq77anab.png" width="80%"></kbd></p>
 
@@ -840,7 +849,8 @@ Deeper notes:
 
 <a id="node-g9e6klg"></a>
 
-##### Phân phối nhị thức và chứng minh
+##### Likelihood and binomial — derivation of the binomial distribution
+<sub>Hợp lý và nhị thức — xây dựng phân phối nhị thức</sub>
 
 > ▶ **Video 3/5** bắt đầu ở note này (note 4/16) · [↑ Video 2](#node-6ibllcz) · [Video 4 ↓](#node-ixw17hk) · [🗺️ Bản đồ](#ban-do)
 
@@ -1119,7 +1129,8 @@ Deeper notes:
 
 <a id="node-ixw17hk"></a>
 
-###### Ưu tiên liên hợp Beta-Nhị thức
+###### Beta distribution — motivation as conjugate prior
+<sub>Phân phối Beta — động lực làm tiên nghiệm liên hợp</sub>
 
 > ▶ **Video 4–5/5** bắt đầu ở note này (note 5/16) · [↑ Video 3](#node-g9e6klg) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -1253,13 +1264,14 @@ Deeper notes:
 > **💡 Deeper notes**
 > - Ở ví dụ mở rộng về phân phối chuẩn (Normal), việc prior Normal dẫn đến posterior Normal chỉ đúng trực tiếp khi tham số cần ước lượng là kỳ vọng (mean) và phương sai (variance) đã biết. Nếu phương sai cũng là biến ngẫu nhiên thì conjugate prior sẽ là phân phối Normal-Inverse-Gamma (hoặc Normal-Gamma).
 
-**🔗 See also:** [Ước lượng Maximum Likelihood Bayes](#node-6ibllcz)
+**🔗 See also:** [Likelihood and binomial — likelihood function for binary data](#node-6ibllcz)
 
 <br>
 
 <a id="node-c0yn0on"></a>
 
-###### Kỳ vọng phân phối Beta
+###### Beta distribution — derivation of moments and expectation
+<sub>Phân phối Beta — tính các mô-men và kỳ vọng</sub>
 
 <p align="center"><kbd><img src="assets/7z29vddk8kg.png" width="80%"></kbd></p>
 
@@ -1396,7 +1408,8 @@ Deeper notes:
 
 <a id="node-e2awcz9"></a>
 
-###### Các dạng phân phối Beta
+###### Beta distribution — shapes for different parameter values
+<sub>Phân phối Beta — hình dạng với các giá trị tham số khác nhau</sub>
 
 <p align="center"><kbd><img src="assets/0k2k9rjosu59.png" width="80%"></kbd></p>
 
@@ -1424,7 +1437,8 @@ Deeper notes:
 
 <a id="node-aa12fia"></a>
 
-###### Hậu nghiệm Beta
+###### Posterior and sequential — derivation of the Beta posterior
+<sub>Hậu nghiệm và tuần tự — xác định hậu nghiệm Beta</sub>
 
 <p align="center"><kbd><img src="assets/tyx5ibgh3a.png" width="80%"></kbd></p>
 
@@ -1458,7 +1472,8 @@ Deeper notes:
 
 <a id="node-uifqmjg"></a>
 
-###### Tham số Beta: Quan sát hiệu quả
+###### Posterior and sequential — interpretation as effective observations
+<sub>Hậu nghiệm và tuần tự — diễn giải số quan sát hiệu quả</sub>
 
 <p align="center"><kbd><img src="assets/knhcqy2swfr.png" width="80%"></kbd></p>
 
@@ -1502,7 +1517,8 @@ Deeper notes:
 
 <a id="node-8tz9iz5"></a>
 
-###### Học tuần tự Bayesian
+###### Posterior and sequential — sequential Bayesian updating
+<sub>Hậu nghiệm và tuần tự — cập nhật Bayes tuần tự</sub>
 
 <p align="center"><kbd><img src="assets/ri1npdd5alk.png" width="80%"></kbd></p>
 
@@ -1558,7 +1574,8 @@ Deeper notes:
 
 <a id="node-qdnf5ck"></a>
 
-###### Phân phối dự đoán Bayesian
+###### Bayesian prediction — predictive distribution for new observations
+<sub>Dự đoán Bayes — phân phối dự đoán cho quan sát mới</sub>
 
 <p align="center"><kbd><img src="assets/isznezyxn6.png" width="80%"></kbd></p>
 
@@ -1733,7 +1750,8 @@ Deeper notes:
 
 <a id="node-odl8u2x"></a>
 
-###### Hội tụ Ước lượng Bayes và ML
+###### Bayesian prediction — convergence to maximum likelihood estimate
+<sub>Dự đoán Bayes — sự hội tụ về ước lượng hợp lý cực đại</sub>
 
 <p align="center"><kbd><img src="assets/8hcojb24aob.png" width="80%"></kbd></p>
 
@@ -1803,7 +1821,8 @@ Deeper notes:
 
 <a id="node-e6oik6z"></a>
 
-###### Giảm phương sai hậu nghiệm
+###### Bayesian prediction — reduction of posterior variance
+<sub>Dự đoán Bayes — sự thu hẹp phương sai hậu nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/gfom81hu6do.png" width="80%"></kbd></p>
 
@@ -1868,7 +1887,8 @@ Deeper notes:
 
 <a id="node-uj4v7gz"></a>
 
-###### Luật Adam và Bayes
+###### Frequentist properties — law of total expectation
+<sub>Tính chất tần suất — luật kỳ vọng toàn phần</sub>
 
 <p align="center"><kbd><img src="assets/fagmx97j6jf.png" width="80%"></kbd></p>
 
@@ -2151,7 +2171,8 @@ Deeper notes:
 
 <a id="node-s6dn0fp"></a>
 
-###### Định luật Adam
+###### Frequentist properties — prior mean as expectation of posterior mean
+<sub>Tính chất tần suất — trung bình hậu nghiệm có kỳ vọng bằng tiên nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/5ag5oygy24b.png" width="80%"></kbd></p>
 
@@ -2164,7 +2185,8 @@ Deeper notes:
 
 <a id="node-gcen5bo"></a>
 
-###### Mối quan hệ phương sai Bayes
+###### Frequentist properties — law of total variance and variance reduction
+<sub>Tính chất tần suất — luật phương sai toàn phần và giảm phương sai</sub>
 
 <p align="center"><kbd><img src="assets/o1ogkamytz8.png" width="80%"></kbd></p>
 
