@@ -12,12 +12,18 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Tangent Cone and Constraint Qualifications](#node-ufwcvo7) |
-| 2 | [Definition 12.2 Tangent Cone](#node-kddnt8v) |
-| 3 | [Linearized Feasible Directions](#node-anrr1g3) |
-| 4 | [Example 12.4 Tangent Cone Feasible Sequence](#node-l7wyf7c) |
-| 5 | [Example 12.5 Feasible Sequences](#node-mspvi75) |
-| 6 | [Constraint Qualifications and Tangent Cone](#node-eebhm2j) |
+| | **Section 12.2 overview — tangent cone and constraint qualifications** · Tổng quan mục 12.2 — nón tiếp tuyến và điều kiện chuẩn tắc ràng buộc |
+| 1 | [Section 12.2 overview — motivation for linearizing constraints](#node-ufwcvo7)<br><sub>Tổng quan mục 12.2 — động lực tuyến tính hóa ràng buộc</sub> |
+| | **Definition 12.2 — tangent cone** · Định nghĩa 12.2 — nón tiếp tuyến |
+| 2 | [Definition 12.2 — definition and geometric intuition](#node-kddnt8v)<br><sub>Định nghĩa 12.2 — định nghĩa và trực giác hình học</sub> |
+| | **Definition 12.3 — linearized feasible directions** · Định nghĩa 12.3 — tập hướng khả thi tuyến tính hóa |
+| 3 | [Definition 12.3 — definition](#node-anrr1g3)<br><sub>Định nghĩa 12.3 — định nghĩa</sub> |
+| | **Example 12.4 — tangent cone for circle constraint** · Ví dụ 12.4 — nón tiếp tuyến cho ràng buộc đường tròn |
+| 4 | [Example 12.4 — example](#node-l7wyf7c)<br><sub>Ví dụ 12.4 — ví dụ</sub> |
+| | **Example 12.5 — feasible sequences and constraint qualifications** · Ví dụ 12.5 — dãy khả thi và điều kiện chuẩn tắc ràng buộc |
+| 5 | [Example 12.5 — example](#node-mspvi75)<br><sub>Ví dụ 12.5 — ví dụ</sub> |
+| | **Definition 12.4 — LICQ** · Định nghĩa 12.4 — LICQ |
+| 6 | [Definition 12.4 — definition and motivation](#node-eebhm2j)<br><sub>Định nghĩa 12.4 — định nghĩa và động lực</sub> |
 
 ---
 
@@ -27,7 +33,8 @@
 
 <a id="node-ufwcvo7"></a>
 
-## Tangent Cone and Constraint Qualifications
+## Section 12.2 overview — motivation for linearizing constraints
+<sub>Tổng quan mục 12.2 — động lực tuyến tính hóa ràng buộc</sub>
 
 <p align="center"><kbd><img src="assets/le9hnl8oy78.png" width="80%"></kbd></p>
 
@@ -131,7 +138,8 @@
 
 <a id="node-kddnt8v"></a>
 
-### Definition 12.2 Tangent Cone
+### Definition 12.2 — definition and geometric intuition
+<sub>Định nghĩa 12.2 — định nghĩa và trực giác hình học</sub>
 
 <p align="center"><kbd><img src="assets/ducdeme0wgu.png" width="80%"></kbd></p>
 
@@ -208,7 +216,8 @@
 
 <a id="node-anrr1g3"></a>
 
-#### Linearized Feasible Directions
+#### Definition 12.3 — definition
+<sub>Định nghĩa 12.3 — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/i0cm0jtrdo.png" width="80%"></kbd></p>
 
@@ -283,7 +292,8 @@
 
 <a id="node-l7wyf7c"></a>
 
-##### Example 12.4 Tangent Cone Feasible Sequence
+##### Example 12.4 — example
+<sub>Ví dụ 12.4 — ví dụ</sub>
 
 <p align="center"><kbd><img src="assets/y2hvs4ezrr.png" width="80%"></kbd></p>
 
@@ -394,7 +404,8 @@
 
 <a id="node-mspvi75"></a>
 
-###### Example 12.5 Feasible Sequences
+###### Example 12.5 — example
+<sub>Ví dụ 12.5 — ví dụ</sub>
 
 <p align="center"><kbd><img src="assets/kkj0m4cbnwr.png" width="80%"></kbd></p>
 
@@ -419,7 +430,8 @@
 
 <a id="node-eebhm2j"></a>
 
-###### Constraint Qualifications and Tangent Cone
+###### Definition 12.4 — definition and motivation
+<sub>Định nghĩa 12.4 — định nghĩa và động lực</sub>
 
 <p align="center"><kbd><img src="assets/chffuoc0oco.png" width="80%"></kbd></p>
 
