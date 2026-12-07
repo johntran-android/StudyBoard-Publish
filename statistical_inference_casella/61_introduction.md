@@ -3,6 +3,21 @@
 📊 **Progress:** `3` Notes | `4` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**3 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Thống kê Mẫu Ngẫu nhiên](#node-y0ojemq) |
+| 2 | [Thống kê: Giảm lược Dữ liệu](#node-hi3q1rq) |
+| 3 | [Nguyên lý giảm thiểu dữ liệu](#node-hlkebgm) |
+
+---
+
 <a id="node-ex3u4vb"></a>
 
 <br>
