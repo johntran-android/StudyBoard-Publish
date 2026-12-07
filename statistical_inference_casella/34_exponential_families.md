@@ -12,16 +12,23 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Họ Phân phối Exponential](#node-vx6ku00) |
-| 2 | [Binomial thuộc exponential family](#node-327dwlx) |
-| 3 | [Định lý Họ mũ](#node-zfho9z1) |
-| 4 | [Kì vọng phân phối nhị thức](#node-o1w51w2) |
-| 5 | [Phân Phối Normal Họ Hàm Mũ](#node-7eyobyz) |
-| 6 | [Tập hỗ trợ gia đình mũ](#node-iid8zor) |
-| 7 | [Không gian tham số tự nhiên](#node-rieim5a) |
-| 8 | [Hội tụ tích phân Normal](#node-xlswd6l) |
-| 9 | [Full và Curved Exponent Family](#node-c354uly) |
-| 10 | [Xấp xỉ Chuẩn Poisson](#node-k4w282h) |
+| | **Definition 3.4.1 — Exponential family** · Định nghĩa 3.4.1 — Họ hàm mũ |
+| 1 | [Definition 3.4.1 — definition](#node-vx6ku00)<br><sub>Định nghĩa 3.4.1 — định nghĩa</sub> |
+| | **Binomial distribution as exponential family** · Phân phối nhị thức thuộc họ hàm mũ |
+| 2 | [Binomial family — derivation into exponential family form](#node-327dwlx)<br><sub>Họ nhị thức — biến đổi về dạng họ hàm mũ</sub> |
+| | **Theorem 3.4.2 — Expected values in exponential families** · Định lý 3.4.2 — Kỳ vọng trong họ hàm mũ |
+| 3 | [Theorem 3.4.2 — statement and differentiation identity](#node-zfho9z1)<br><sub>Định lý 3.4.2 — phát biểu và đồng nhất thức đạo hàm</sub> |
+| 4 | [Theorem 3.4.2 — example: expected value of binomial](#node-o1w51w2)<br><sub>Định lý 3.4.2 — ví dụ: kỳ vọng của phân phối nhị thức</sub> |
+| | **Normal distribution as exponential family** · Phân phối chuẩn thuộc họ hàm mũ |
+| 5 | [Normal family — derivation into exponential family form](#node-7eyobyz)<br><sub>Họ chuẩn — biến đổi về dạng họ hàm mũ</sub> |
+| | **Support of exponential families** · Giá của họ hàm mũ |
+| 6 | [Support of family — independence from parameter θ](#node-iid8zor)<br><sub>Giá của họ mũ — tính độc lập với tham số θ</sub> |
+| | **Natural parameterization of exponential families** · Tham số hóa tự nhiên của họ hàm mũ |
+| 7 | [Natural parameterization — concept and natural parameter space](#node-rieim5a)<br><sub>Tham số hóa tự nhiên — khái niệm và không gian tham số tự nhiên</sub> |
+| 8 | [Natural parameterization — example: normal distribution form](#node-xlswd6l)<br><sub>Tham số hóa tự nhiên — ví dụ: dạng tham số của phân phối chuẩn</sub> |
+| | **Curved exponential families** · Họ hàm mũ cong |
+| 9 | [Curved families — full versus curved exponential families](#node-c354uly)<br><sub>Họ cong — phân biệt họ hàm mũ đầy đủ và họ cong</sub> |
+| 10 | [Curved families — example: normal approximation to Poisson](#node-k4w282h)<br><sub>Họ cong — ví dụ: xấp xỉ chuẩn cho Poisson</sub> |
 
 ---
 
@@ -31,7 +38,8 @@
 
 <a id="node-vx6ku00"></a>
 
-## Họ Phân phối Exponential
+## Definition 3.4.1 — definition
+<sub>Định nghĩa 3.4.1 — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/sqtauhgiagd.png" width="80%"></kbd></p>
 
@@ -87,7 +95,8 @@
 
 <a id="node-327dwlx"></a>
 
-### Binomial thuộc exponential family
+### Binomial family — derivation into exponential family form
+<sub>Họ nhị thức — biến đổi về dạng họ hàm mũ</sub>
 
 <p align="center"><kbd><img src="assets/hiyt969a18k.png" width="80%"></kbd></p>
 
@@ -156,7 +165,8 @@
 
 <a id="node-zfho9z1"></a>
 
-#### Định lý Họ mũ
+#### Theorem 3.4.2 — statement and differentiation identity
+<sub>Định lý 3.4.2 — phát biểu và đồng nhất thức đạo hàm</sub>
 
 <p align="center"><kbd><img src="assets/n8ne27hrb6p.png" width="80%"></kbd></p>
 
@@ -167,7 +177,8 @@
 
 <a id="node-o1w51w2"></a>
 
-##### Kì vọng phân phối nhị thức
+##### Theorem 3.4.2 — example: expected value of binomial
+<sub>Định lý 3.4.2 — ví dụ: kỳ vọng của phân phối nhị thức</sub>
 
 <p align="center"><kbd><img src="assets/vqaq2uxaujg.png" width="80%"></kbd></p>
 
@@ -316,7 +327,8 @@
 
 <a id="node-7eyobyz"></a>
 
-###### Phân Phối Normal Họ Hàm Mũ
+###### Normal family — derivation into exponential family form
+<sub>Họ chuẩn — biến đổi về dạng họ hàm mũ</sub>
 
 <p align="center"><kbd><img src="assets/h1c8s9424v9.png" width="80%"></kbd></p>
 
@@ -463,7 +475,8 @@
 
 <a id="node-iid8zor"></a>
 
-###### Tập hỗ trợ gia đình mũ
+###### Support of family — independence from parameter θ
+<sub>Giá của họ mũ — tính độc lập với tham số θ</sub>
 
 <p align="center"><kbd><img src="assets/qx1jp97sl6.png" width="80%"></kbd></p>
 
@@ -498,7 +511,8 @@
 
 <a id="node-rieim5a"></a>
 
-###### Không gian tham số tự nhiên
+###### Natural parameterization — concept and natural parameter space
+<sub>Tham số hóa tự nhiên — khái niệm và không gian tham số tự nhiên</sub>
 
 <p align="center"><kbd><img src="assets/oonncusmvo.png" width="80%"></kbd></p>
 
@@ -510,7 +524,8 @@
 
 <a id="node-xlswd6l"></a>
 
-###### Hội tụ tích phân Normal
+###### Natural parameterization — example: normal distribution form
+<sub>Tham số hóa tự nhiên — ví dụ: dạng tham số của phân phối chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/p7mml9voj78.png" width="80%"></kbd></p>
 
@@ -655,7 +670,8 @@
 
 <a id="node-c354uly"></a>
 
-###### Full và Curved Exponent Family
+###### Curved families — full versus curved exponential families
+<sub>Họ cong — phân biệt họ hàm mũ đầy đủ và họ cong</sub>
 
 <p align="center"><kbd><img src="assets/x8xl9ttwagi.png" width="80%"></kbd></p>
 
@@ -683,7 +699,8 @@
 
 <a id="node-k4w282h"></a>
 
-###### Xấp xỉ Chuẩn Poisson
+###### Curved families — example: normal approximation to Poisson
+<sub>Họ cong — ví dụ: xấp xỉ chuẩn cho Poisson</sub>
 
 <p align="center"><kbd><img src="assets/x3vh9avk8r.png" width="80%"></kbd></p>
 
