@@ -12,15 +12,19 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Phân tách ma trận và hoán vị](#node-849jazn) |
-| 2 | [Khử Gauss và phân tích PA=LU](#node-urjdyzl) |
-| 3 | [Khử Gauss: Hoán vị và Khử](#node-jystblw) |
-| 4 | [Ưu điểm xoay cột ma trận thưa](#node-bjwjvof) |
-| 5 | [Phân tích LU matrix chữ nhật](#node-6eq73rc) |
-| 6 | [Phân tích Cholesky và công thức](#node-xbi82tp) |
-| 7 | [Hoán vị ma trận trong Cholesky](#node-dqryyvr) |
-| 8 | [Ứng dụng phân tách Cholesky](#node-3z2h35t) |
-| 9 | [Phân tích QR và Gram-Schmidt](#node-1eq3gxk) |
+| | **Introduction to matrix factorizations** · Mở đầu về phân tách ma trận |
+| 1 | [Introduction — permutation matrices and basic concepts](#node-849jazn)<br><sub>Mở đầu — ma trận hoán vị và các khái niệm cơ bản</sub> |
+| | **LU factorization** · Phân tích LU |
+| 2 | [LU factorization — linear system solving via PA = LU](#node-urjdyzl)<br><sub>Phân tích LU — giải hệ phương trình tuyến tính qua PA = LU</sub> |
+| 3 | [LU factorization — gaussian elimination algorithm with row pivoting](#node-jystblw)<br><sub>Phân tích LU — thuật toán khử Gauss với phép xoay hàng</sub> |
+| 4 | [LU factorization — column pivoting for sparse matrices](#node-bjwjvof)<br><sub>Phân tích LU — xoay cột đối với ma trận thưa</sub> |
+| 5 | [LU factorization — generalization to rectangular matrices](#node-6eq73rc)<br><sub>Phân tích LU — mở rộng cho ma trận chữ nhật</sub> |
+| | **Cholesky factorization** · Phân tích Cholesky |
+| 6 | [Cholesky factorization — definition, formula, and Algorithm A.2](#node-xbi82tp)<br><sub>Phân tích Cholesky — định nghĩa, công thức và Thuật toán A.2</sub> |
+| 7 | [Cholesky factorization — symmetric permutation for sparsity](#node-dqryyvr)<br><sub>Phân tích Cholesky — hoán vị đối xứng để bảo toàn độ thưa</sub> |
+| 8 | [Cholesky factorization — solving linear systems and testing positive definiteness](#node-3z2h35t)<br><sub>Phân tích Cholesky — giải hệ phương trình và kiểm tra tính xác định dương</sub> |
+| | **QR factorization** · Phân tích QR |
+| 9 | [QR factorization — derivation via Gram-Schmidt orthogonalization](#node-1eq3gxk)<br><sub>Phân tích QR — xây dựng qua trực giao hóa Gram-Schmidt</sub> |
 
 ---
 
@@ -30,7 +34,8 @@
 
 <a id="node-849jazn"></a>
 
-## Phân tách ma trận và hoán vị
+## Introduction — permutation matrices and basic concepts
+<sub>Mở đầu — ma trận hoán vị và các khái niệm cơ bản</sub>
 
 <p align="center"><kbd><img src="assets/amtd1mbwq6s.png" width="80%"></kbd></p>
 
@@ -46,7 +51,8 @@
 
 <a id="node-urjdyzl"></a>
 
-### Khử Gauss và phân tích PA=LU
+### LU factorization — linear system solving via PA = LU
+<sub>Phân tích LU — giải hệ phương trình tuyến tính qua PA = LU</sub>
 
 <p align="center"><kbd><img src="assets/pcvkarhbna.png" width="80%"></kbd></p>
 
@@ -116,7 +122,8 @@
 
 <a id="node-jystblw"></a>
 
-#### Khử Gauss: Hoán vị và Khử
+#### LU factorization — gaussian elimination algorithm with row pivoting
+<sub>Phân tích LU — thuật toán khử Gauss với phép xoay hàng</sub>
 
 <p align="center"><kbd><img src="assets/z6mmho0rr1b.png" width="80%"></kbd></p>
 
@@ -176,7 +183,8 @@
 
 <a id="node-bjwjvof"></a>
 
-##### Ưu điểm xoay cột ma trận thưa
+##### LU factorization — column pivoting for sparse matrices
+<sub>Phân tích LU — xoay cột đối với ma trận thưa</sub>
 
 <p align="center"><kbd><img src="assets/1nvs2n6p01i.png" width="80%"></kbd></p>
 
@@ -196,7 +204,8 @@
 
 <a id="node-6eq73rc"></a>
 
-###### Phân tích LU matrix chữ nhật
+###### LU factorization — generalization to rectangular matrices
+<sub>Phân tích LU — mở rộng cho ma trận chữ nhật</sub>
 
 <p align="center"><kbd><img src="assets/b6sax56fku7.png" width="80%"></kbd></p>
 
@@ -293,7 +302,8 @@
 
 <a id="node-xbi82tp"></a>
 
-###### Phân tích Cholesky và công thức
+###### Cholesky factorization — definition, formula, and Algorithm A.2
+<sub>Phân tích Cholesky — định nghĩa, công thức và Thuật toán A.2</sub>
 
 <p align="center"><kbd><img src="assets/989i20hitic.png" width="80%"></kbd></p>
 
@@ -461,7 +471,8 @@
 
 <a id="node-dqryyvr"></a>
 
-###### Hoán vị ma trận trong Cholesky
+###### Cholesky factorization — symmetric permutation for sparsity
+<sub>Phân tích Cholesky — hoán vị đối xứng để bảo toàn độ thưa</sub>
 
 <p align="center"><kbd><img src="assets/3i6d2a4cy3s.png" width="80%"></kbd></p>
 
@@ -472,7 +483,8 @@
 
 <a id="node-3z2h35t"></a>
 
-###### Ứng dụng phân tách Cholesky
+###### Cholesky factorization — solving linear systems and testing positive definiteness
+<sub>Phân tích Cholesky — giải hệ phương trình và kiểm tra tính xác định dương</sub>
 
 <p align="center"><kbd><img src="assets/m9uinmlk3ln.png" width="80%"></kbd></p>
 
@@ -496,7 +508,8 @@
 
 <a id="node-1eq3gxk"></a>
 
-###### Phân tích QR và Gram-Schmidt
+###### QR factorization — derivation via Gram-Schmidt orthogonalization
+<sub>Phân tích QR — xây dựng qua trực giao hóa Gram-Schmidt</sub>
 
 <p align="center"><kbd><img src="assets/veqzn9m7c3s.png" width="80%"></kbd></p>
 
@@ -710,7 +723,7 @@
 > - Quá trình Gram-Schmidt trực tiếp tạo ra 'thin QR' (Q có kích thước m x n với các cột trực chuẩn). Trong khi đó, tài liệu gốc đang mô tả 'full QR' với Q là ma trận trực giao vuông m x m (các cột từ n+1 đến m là cơ sở trực chuẩn bổ sung cho không gian bù vuông góc / left nullspace, tương ứng với các hàng 0 ở dưới của R).
 > - Phép phân rã AP = QR (QR factorization with column pivoting) thường chọn ma trận hoán vị P bằng cách ưu tiên chọn cột có chuẩn phần dư lớn nhất ở mỗi bước nhằm tăng độ ổn định số học và phát hiện hạng (rank-revealing QR).
 
-**🔗 See also:** [Optimal x* Solution](./102_linear_least_square_problem.md#node-4qw5hsw)
+**🔗 See also:** [QR factorization — derivation of optimal solution](./102_linear_least_square_problem.md#node-4qw5hsw)
 
 <br>
 
