@@ -3,6 +3,20 @@
 📊 **Progress:** `4` Notes | `4` Screenshots | `2` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**4 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Ước lượng MLE Normal đa biến](#node-elojjdn)
+2. [Ước lượng trung bình Max Likelihood](#node-53j0a1h)
+3. [Tối ưu ma trận Σ^mle](#node-wr2lmcm)
+4. [Tính chệch của ước lượng MLE](#node-q7ai715)
+
+---
+
 <a id="node-hddmpl9"></a>
 
 <br>
