@@ -3,6 +3,32 @@
 📊 **Progress:** `15` Notes | `21` Screenshots | `11` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**14 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Tối ưu không ràng buộc](#node-azejzbf) |
+| 2 | [Bài toán khớp đường cong](#node-uw3qu1k) |
+| 3 | [Giải pháp: Toàn cục và Cục bộ](#node-hthgns2) |
+| 4 | [Cực tiểu địa phương và toàn cục](#node-54tf956) |
+| 5 | [Cực tiểu cục bộ: Gradient, Hessian](#node-slr4bzx) |
+| 6 | [Theorem 2.1 Taylor's theorem, Taylor theorem](#node-zekxi9u) |
+| 7 | [Điều kiện cần bậc nhất](#node-v0zxbya) |
+| 8 | [Điều kiện cần bậc hai](#node-lvmdfpg) |
+| 9 | [Chứng minh điều kiện đủ cấp hai](#node-4x41639) |
+| 10 | [Chứng minh điều kiện đủ bậc hai](#node-e5vd9lq) |
+| 11 | [Cực tiểu: cần, đủ, chặt](#node-qb85dvq) |
+| 12 | [Hàm lồi: Local minimizer là global](#node-9dw0mi9) |
+| 13 | [Điểm dừng và tối ưu toàn cục](#node-iqziy0r) |
+| 14 | [Minimizer hàm không trơn](#node-n5yeozz) |
+
+---
+
 <a id="node-neaamfs"></a>
 
 > [!NOTE]
