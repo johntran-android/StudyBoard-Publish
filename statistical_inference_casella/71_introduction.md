@@ -3,6 +3,21 @@
 📊 **Progress:** `3` Notes | `3` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**3 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Ước lượng điểm và đánh giá](#node-sxfmwm2) |
+| 2 | [Định nghĩa điểm ước lượng](#node-c0xbdri) |
+| 3 | [Khái niệm và đánh giá Estimator](#node-x5zhf0j) |
+
+---
+
 <a id="node-a3di5y4"></a>
 
 <br>
