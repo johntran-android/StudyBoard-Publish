@@ -8,12 +8,14 @@
 
 ### 🗺️ Bản đồ mục này
 
-**4 note · 3 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**4 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [Section 4.3.6 Canonical Link Functions](#node-tn8x82z)
-2. [Conditional Mean in Exponential Family](#node-tp0pbj6) · ▶ [Video 1: Conditional Mean in Exponential Family](https://www.youtube.com/watch?v=IGptJPe9ENw)
-3. [Generalized Linear Models Likelihood](#node-94u51hz) · ▶ [Video 2: Generalized Linear Models Likelihood](https://www.youtube.com/watch?v=4_PShg7dBDo)
-4. [Canonical Link Function Gradient](#node-17q6goh) · ▶ [Video 3: Canonical Link Function Gradient](https://www.youtube.com/watch?v=K9QxrW2g1z4)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Section 4.3.6 Canonical Link Functions](#node-tn8x82z) |  |
+| 2 | [Conditional Mean in Exponential Family](#node-tp0pbj6) | [▶ Video 1](https://www.youtube.com/watch?v=IGptJPe9ENw) |
+| 3 | [Generalized Linear Models Likelihood](#node-94u51hz) | [▶ Video 2](https://www.youtube.com/watch?v=4_PShg7dBDo) |
+| 4 | [Canonical Link Function Gradient](#node-17q6goh) | [▶ Video 3](https://www.youtube.com/watch?v=K9QxrW2g1z4) |
 
 ---
 
