@@ -3,6 +3,27 @@
 📊 **Progress:** `9` Notes | `17` Screenshots | `6` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**9 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Definition 12.1: The Active Set](#node-ukukd7b) |
+| 2 | [Equality Constrained Optimization Example](#node-wamf4mj) |
+| 3 | [First-Order Optimality Condition](#node-7fdsp9e) |
+| 4 | [First-Order Feasible Step Derivation](#node-98w7rek) |
+| 5 | [Lagrangian Function and Lagrange Multipliers](#node-eq84j6p) |
+| 6 | [Single Inequality Constraint Optimization](#node-l2m5qfg) |
+| 7 | [First-Order Feasible Step Conditions](#node-i0gcjhq) |
+| 8 | [Example 12.3 Two Inequality Constraints](#node-jyp1xyk) |
+| 9 | [Lagrangian Properties at Feasible Points](#node-r2pl3pb) |
+
+---
+
 <a id="node-frx2ram"></a>
 
 <br>
