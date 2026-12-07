@@ -12,15 +12,20 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Curve Fitting Góc Nhìn Xác Suất](#node-21cf3yh) |
-| 2 | [Mô hình xác suất khớp đường cong](#node-2pnnmnh) |
-| 3 | [Phân phối chuẩn điều kiện](#node-ia6n6nm) |
-| 4 | [Phân phối chung và Likelihood](#node-8u1p4w9) |
-| 5 | [Ước lượng hợp lí cực đại](#node-r1gqc9l) |
-| 6 | [Ước lượng ML w và β](#node-pbdo1sz) |
-| 7 | [Ước lượng ML, Phân phối tiên đoán](#node-iw7c6u7) |
-| 8 | [Phân phối Bayesian của w](#node-20mqbje) |
-| 9 | [Ước lượng Bayes và MAP](#node-8z48xwr) |
+| | **Introduction to probabilistic curve fitting** · Mở đầu về khớp đường cong theo xác suất |
+| 1 | [Introduction — motivation for probabilistic and Bayesian perspective](#node-21cf3yh)<br><sub>Mở đầu — động lực cho góc nhìn xác suất và Bayes</sub> |
+| | **Conditional distribution of target variable** · Phân phối điều kiện của biến mục tiêu |
+| 2 | [Conditional distribution — modeling target uncertainty with Gaussian noise](#node-2pnnmnh)<br><sub>Phân phối điều kiện — mô hình hóa tính bất định bằng nhiễu Gauss</sub> |
+| 3 | [Conditional distribution — formulation of p(t\|x, w, β)](#node-ia6n6nm)<br><sub>Phân phối điều kiện — dạng phân phối p(t\|x, w, β)</sub> |
+| | **Maximum likelihood estimation** · Ước lượng hợp lý cực đại |
+| 4 | [Maximum likelihood — joint distribution and likelihood function](#node-8u1p4w9)<br><sub>Hợp lý cực đại — phân phối đồng thời và hàm hợp lý</sub> |
+| 5 | [Maximum likelihood — connection to point estimation and sum-of-squares error](#node-r1gqc9l)<br><sub>Hợp lý cực đại — liên hệ ước lượng điểm và tổng bình phương sai số</sub> |
+| 6 | [Maximum likelihood — deriving closed-form solution for w_ML](#node-pbdo1sz)<br><sub>Hợp lý cực đại — tìm nghiệm giải tích cho w_ML</sub> |
+| | **Predictive distribution** · Phân phối dự đoán |
+| 7 | [Predictive distribution — formulation using maximum likelihood parameters](#node-iw7c6u7)<br><sub>Phân phối dự đoán — thiết lập qua tham số hợp lý cực đại</sub> |
+| | **Bayesian curve fitting and MAP** · Khớp đường cong Bayes và MAP |
+| 8 | [Bayesian curve fitting — introducing a Gaussian prior on w](#node-20mqbje)<br><sub>Khớp đường cong Bayes — đưa vào phân phối tiên nghiệm Gauss cho w</sub> |
+| 9 | [Bayesian curve fitting — posterior distribution and MAP estimation](#node-8z48xwr)<br><sub>Khớp đường cong Bayes — phân phối hậu nghiệm và ước lượng MAP</sub> |
 
 ---
 
@@ -30,7 +35,8 @@
 
 <a id="node-21cf3yh"></a>
 
-## Curve Fitting Góc Nhìn Xác Suất
+## Introduction — motivation for probabilistic and Bayesian perspective
+<sub>Mở đầu — động lực cho góc nhìn xác suất và Bayes</sub>
 
 <p align="center"><kbd><img src="assets/nma4ep8w7hp.png" width="80%"></kbd></p>
 
@@ -50,13 +56,14 @@
 > Bayesian (như đã nói, sách này của mr Bishop sẽ chuyên về giải bài toán
 > học máy theo góc nhìn Bayesian)
 
-**🔗 See also:** [Khớp đường cong hàm đa thức](./11_example_polynomial_curve_fitting.md#node-79h9mtc)
+**🔗 See also:** [Polynomial fitting — definition of the polynomial model](./11_example_polynomial_curve_fitting.md#node-79h9mtc)
 
 <br>
 
 <a id="node-2pnnmnh"></a>
 
-### Mô hình xác suất khớp đường cong
+### Conditional distribution — modeling target uncertainty with Gaussian noise
+<sub>Phân phối điều kiện — mô hình hóa tính bất định bằng nhiễu Gauss</sub>
 
 <p align="center"><kbd><img src="assets/tnzkq2iuz9.png" width="80%"></kbd></p>
 
@@ -107,7 +114,8 @@
 
 <a id="node-ia6n6nm"></a>
 
-#### Phân phối chuẩn điều kiện
+#### Conditional distribution — formulation of p(t|x, w, β)
+<sub>Phân phối điều kiện — dạng phân phối p(t|x, w, β)</sub>
 
 <p align="center"><kbd><img src="assets/6ce6qsztfyk.png" width="80%"></kbd></p>
 
@@ -121,7 +129,8 @@
 
 <a id="node-8u1p4w9"></a>
 
-##### Phân phối chung và Likelihood
+##### Maximum likelihood — joint distribution and likelihood function
+<sub>Hợp lý cực đại — phân phối đồng thời và hàm hợp lý</sub>
 
 <p align="center"><kbd><img src="assets/81im1ohwcl7.png" width="80%"></kbd></p>
 
@@ -235,13 +244,14 @@
 >
 > L((𝐰,β)|**t,x**) = f𝐓(𝐭|𝐱,𝐰,β) = Πi=1:n f(ti| y(xi, 𝐰), 1/β)
 
-**🔗 See also:** [Phân phối hậu nghiệm Normal](./126_bayesian_curve_fitting.md#node-6vqfvyl)
+**🔗 See also:** [Weight posterior — form: gaussian conjugacy](./126_bayesian_curve_fitting.md#node-6vqfvyl)
 
 <br>
 
 <a id="node-r1gqc9l"></a>
 
-###### Ước lượng hợp lí cực đại
+###### Maximum likelihood — connection to point estimation and sum-of-squares error
+<sub>Hợp lý cực đại — liên hệ ước lượng điểm và tổng bình phương sai số</sub>
 
 <p align="center"><kbd><img src="assets/ncvn51248xa.png" width="80%"></kbd></p>
 
@@ -400,13 +410,14 @@
 >
 > Như vậy với giả định Ti \~ Normal(y(xi, w), 1/β), **CŨNG CHÍNH LÀ TA ĐANG GIẢ ĐỊNH RẰNG SAI SỐ CỦA DỰ ĐOÁN SẼ CÓ PHÂN PHỐI NORMAL(0, 1/β)** Đó chính là ý "under the assumption of a Gaussian noise" của thầy Bishop.
 
-**🔗 See also:** [MLE phân phối chuẩn](./124_the_gaussian_distribution.md#node-alwk6lh)
+**🔗 See also:** [Gaussian MLE — parameter estimation problem setup](./124_the_gaussian_distribution.md#node-alwk6lh)
 
 <br>
 
 <a id="node-pbdo1sz"></a>
 
-###### Ước lượng ML w và β
+###### Maximum likelihood — deriving closed-form solution for w_ML
+<sub>Hợp lý cực đại — tìm nghiệm giải tích cho w_ML</sub>
 
 <p align="center"><kbd><img src="assets/papslfupags.png" width="80%"></kbd></p>
 
@@ -607,7 +618,8 @@
 
 <a id="node-iw7c6u7"></a>
 
-###### Ước lượng ML, Phân phối tiên đoán
+###### Predictive distribution — formulation using maximum likelihood parameters
+<sub>Phân phối dự đoán — thiết lập qua tham số hợp lý cực đại</sub>
 
 <p align="center"><kbd><img src="assets/407bokzgphh.png" width="80%"></kbd></p>
 
@@ -738,13 +750,14 @@
 >
 > Các mô hình ngôn ngữ lớn hiện nay (lõi transformer) vẫn là có cái lõi này.
 
-**🔗 See also:** [Thành phần phương sai dự đoán](./126_bayesian_curve_fitting.md#node-ejt1ih6)
+**🔗 See also:** [Predictive properties — meaning: variance decomposition](./126_bayesian_curve_fitting.md#node-ejt1ih6)
 
 <br>
 
 <a id="node-20mqbje"></a>
 
-###### Phân phối Bayesian của w
+###### Bayesian curve fitting — introducing a Gaussian prior on w
+<sub>Khớp đường cong Bayes — đưa vào phân phối tiên nghiệm Gauss cho w</sub>
 
 <p align="center"><kbd><img src="assets/sgbuy6um7us.png" width="80%"></kbd></p>
 
@@ -889,7 +902,8 @@
 
 <a id="node-8z48xwr"></a>
 
-###### Ước lượng Bayes và MAP
+###### Bayesian curve fitting — posterior distribution and MAP estimation
+<sub>Khớp đường cong Bayes — phân phối hậu nghiệm và ước lượng MAP</sub>
 
 <p align="center"><kbd><img src="assets/g9o488zi7x9.png" width="80%"></kbd></p>
 
@@ -1015,7 +1029,7 @@
 > thì thật ra ta đang giải bài toán maximizing posterior distribution với prior được chọn là
 > Normal
 
-**🔗 See also:** [Kỹ thuật Regularization và Shrinkage](./11_example_polynomial_curve_fitting.md#node-bwb4qwy) · [Iterative Estimation of Alpha](./352_maximizing_the_evidence_function.md#node-vstyyq2)
+**🔗 See also:** [Regularization — definition of the regularized error function](./11_example_polynomial_curve_fitting.md#node-bwb4qwy) · [Maximizing for α — iterative update formula](./352_maximizing_the_evidence_function.md#node-vstyyq2)
 
 <br>
 
