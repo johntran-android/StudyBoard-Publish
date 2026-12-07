@@ -14,60 +14,100 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Đánh giá chất lượng kiểm định giả thuyết](#node-htj9wfs) |
-| 2 | [Sai lầm và vùng bác bỏ](#node-qbi9ma9) |
-| 3 | [Khái niệm hàm công suất kiểm định](#node-bksfmes) |
-| 4 | [Kiểm định giả thuyết nhị thức](#node-qxpdaeg) |
-| 5 | [Kiểm định LRT Phân phối Chuẩn](#node-23bm9zy) |
-| 6 | [Hàm lực β(θ) phân phối chuẩn](#node-55xkcix) |
-| 7 | [Xác định cỡ mẫu bằng hàm lực](#node-xi0y2b7) |
-| 8 | [Kiểm soát sai lầm kiểm định giả thuyết](#node-twddvnv) |
-| 9 | [Quy tắc tra bảng Z](#node-rbze5n3) |
-| 10 | [Size và Level α test](#node-zxo9ogt) |
-| 11 | [Ưu tiên tránh lỗi loại I](#node-njf27mc) |
-| 12 | [Kiểm định tỉ số khả dĩ cỡ α](#node-8t9g9rt) |
-| 13 | [Ảnh hưởng Θ0 trong kiểm định](#node-csqvj7r) |
-| 14 | [Điểm cắt phân phối xác suất](#node-ib3olsc) |
-| 15 | [Kiểm định hợp-giao cỡ α](#node-aruspge) |
-| 16 | [Đặc điểm kiểm định giả thuyết](#node-21ae20z) |
-| 17 | [Kiểm định LRT không chệch](#node-gca38ub) |
-| 18 | [Kiểm định giả thuyết tối ưu](#node-i8kwc7p) |
-| 19 | [Định lý Neyman-Pearson](#node-00oute9) |
-| 20 | [Chứng minh định lý Neyman-Pearson](#node-jagupr6) |
-| 21 | [Độc nhất UMP level α test](#node-lw0vn5b) |
-| 22 | [Kiểm định UMP với thống kê đủ](#node-qawk1aq) |
-| 23 | [Chứng minh kiểm định UMP α](#node-de2hwk8) |
-| 24 | [Kiểm định UMP nhị thức](#node-u1a707d) |
-| 25 | [Kiểm định UMP tham số trung bình](#node-kd3nfb2) |
-| 26 | [Kiểm định UMP giả thuyết phức hợp](#node-ibjxbz4) |
-| 27 | [Định nghĩa Tỉ số Khả năng Đơn điệu](#node-czw18og) |
-| 28 | [Kiểm định UMP bằng MLR](#node-r9it3lg) |
-| 29 | [Kiểm định UMP theo Karlin-Rubin](#node-5yjxrsb) |
-| 30 | [Kiểm định, ước lượng và MSE](#node-2p2a5ur) |
-| 31 | [Test mức alpha và kích thước](#node-2k0efzk) |
-| 32 | [Không tồn tại UMP test](#node-66jeahy) |
-| 33 | [Kiểm định Hợp-Giao và Giao-Hợp](#node-ajkikjr) |
-| 34 | [Quan hệ T(x) và λ(x)](#node-oaiy187) |
-| 35 | [Quan hệ UIT-LRT hai phía](#node-27dn67w) |
-| 36 | [Lợi ích kiểm định giao liên hiệp](#node-ie7qjx1) |
-| 37 | [Định lý cỡ của IUT](#node-ao26tgd) |
-| 38 | [Cấp độ kiểm định UIT, IUT](#node-h45l6rn) |
-| 39 | [Kích thước kiểm định IUT](#node-1te0ejj) |
-| 40 | [Kiểm định giao-hợp](#node-9tj4tij) |
-| 41 | [Kích thước test và p-value](#node-mlq6voe) |
-| 42 | [Định nghĩa và tính chất p-value](#node-ymx7htu) |
-| 43 | [Định nghĩa p-value hợp lệ](#node-hqaq0hw) |
-| 44 | [P-value và phân phối Uniform](#node-aax4fpl) |
-| 45 | [P-value kiểm định hai phía](#node-yn1ggv1) |
-| 46 | [P-value một phía của LRT](#node-678mezi) |
-| 47 | [P-value qua thống kê đủ](#node-e7v2aj1) |
-| 48 | [Kiểm định chính xác Fisher](#node-29b2q27) |
-| 49 | [Loss Function Optimality](#node-7n5m9pk) |
-| 50 | [Hàm loss 0-1 tổng quát](#node-wm8y6m7) |
-| 51 | [Cách tính hàm rủi ro](#node-zzb4ycu) |
-| 52 | [Rủi ro kiểm định UMP](#node-o7dx7qm) |
-| 53 | [Hàm rủi ro của kiểm định](#node-n8tzfeq) |
-| 54 | [Hàm tổn thất kiểm định](#node-9giw7k8) |
+| | **Introduction to evaluating tests** · Mở đầu về đánh giá kiểm định |
+| 1 | [Introduction — motivation for evaluating test procedures](#node-htj9wfs)<br><sub>Mở đầu — động lực đánh giá các thủ tục kiểm định</sub> |
+| | **Error probabilities and rejection regions** · Xác suất sai lầm và miền bác bỏ |
+| 2 | [Error probabilities — type I and Type II errors via rejection regions](#node-qbi9ma9)<br><sub>Xác suất sai lầm — sai lầm loại I và loại II qua miền bác bỏ</sub> |
+| | **Definition 8.3.1 — Power function** · Định nghĩa 8.3.1 — Hàm lực |
+| 3 | [Definition 8.3.1 — definition and ideal behavior of power function](#node-bksfmes)<br><sub>Định nghĩa 8.3.1 — định nghĩa và dáng điệu lý tưởng của hàm lực</sub> |
+| | **Example 8.3.2 — Binomial test power function** · Ví dụ 8.3.2 — Hàm lực kiểm định nhị thức |
+| 4 | [Example 8.3.2 — power function for binomial testing](#node-qxpdaeg)<br><sub>Ví dụ 8.3.2 — hàm lực cho bài toán kiểm định nhị thức</sub> |
+| | **Example 8.3.3 — Normal LRT power function** · Ví dụ 8.3.3 — Hàm lực của LRT phân phối chuẩn |
+| 5 | [Example 8.3.3 — derivation of normal LRT statistic](#node-23bm9zy)<br><sub>Ví dụ 8.3.3 — thiết lập thống kê kiểm định LRT chuẩn</sub> |
+| 6 | [Example 8.3.3 — deriving the power function using standard normal](#node-55xkcix)<br><sub>Ví dụ 8.3.3 — rút ra hàm lực dựa trên chuẩn tắc</sub> |
+| | **Example 8.3.4 — Sample size determination** · Ví dụ 8.3.4 — Xác định cỡ mẫu |
+| 7 | [Example 8.3.4 — motivation for choosing sample size via power](#node-xi0y2b7)<br><sub>Ví dụ 8.3.4 — động lực chọn cỡ mẫu qua hàm lực</sub> |
+| 8 | [Example 8.3.4 — solving for threshold and sample size](#node-twddvnv)<br><sub>Ví dụ 8.3.4 — giải tìm ngưỡng c và cỡ mẫu n</sub> |
+| 9 | [Example 8.3.4 — reading the standard normal Z-table](#node-rbze5n3)<br><sub>Ví dụ 8.3.4 — tra bảng giá trị phân phối chuẩn tắc Z</sub> |
+| | **Definition 8.3.5 — Size and level of a test** · Định nghĩa 8.3.5 — Kích thước và mức kiểm định |
+| 10 | [Definition 8.3.5 — definition of size α and level α tests](#node-zxo9ogt)<br><sub>Định nghĩa 8.3.5 — định nghĩa kiểm định kích thước α và mức α</sub> |
+| 11 | [Definition 8.3.5 — rationale for prioritizing Type I error control](#node-njf27mc)<br><sub>Định nghĩa 8.3.5 — cơ sở ưu tiên kiểm soát sai lầm loại I</sub> |
+| | **Example 8.3.6 — Size of normal LRT** · Ví dụ 8.3.6 — Kích thước của LRT chuẩn |
+| 12 | [Example 8.3.6 — constructing a size α LRT](#node-8t9g9rt)<br><sub>Ví dụ 8.3.6 — xây dựng LRT có kích thước α</sub> |
+| 13 | [Example 8.3.6 — simplification when null space is a singleton](#node-csqvj7r)<br><sub>Ví dụ 8.3.6 — sự đơn giản khi không gian giả thuyết không có một điểm</sub> |
+| | **Cutoff points of distributions** · Điểm cắt của các phân phối |
+| 14 | [Cutoff points — notation for standard critical values](#node-ib3olsc)<br><sub>Điểm cắt — ký hiệu các giá trị tới hạn chuẩn</sub> |
+| | **Example 8.3.8 — Size of union-intersection test** · Ví dụ 8.3.8 — Kích thước kiểm định hợp-giao |
+| 15 | [Example 8.3.8 — evaluating size for union-intersection test](#node-aruspge)<br><sub>Ví dụ 8.3.8 — đánh giá kích thước cho kiểm định hợp-giao</sub> |
+| | **Definition 8.3.7 — Unbiased test** · Định nghĩa 8.3.7 — Kiểm định không chệch |
+| 16 | [Definition 8.3.7 — definition of an unbiased test](#node-21ae20z)<br><sub>Định nghĩa 8.3.7 — định nghĩa kiểm định không chệch</sub> |
+| | **Example 8.3.10 — Unbiased normal LRT** · Ví dụ 8.3.10 — LRT chuẩn không chệch |
+| 17 | [Example 8.3.10 — proving the one-sided normal LRT is unbiased](#node-gca38ub)<br><sub>Ví dụ 8.3.10 — chứng minh LRT chuẩn một phía là không chệch</sub> |
+| | **Most powerful tests introduction** · Mở đầu về kiểm định mạnh nhất |
+| 18 | [UMP introduction — concept of uniformly most powerful tests](#node-i8kwc7p)<br><sub>Mở đầu UMP — khái niệm kiểm định mạnh nhất đều</sub> |
+| | **Theorem 8.3.12 — Neyman-Pearson lemma** · Định lý 8.3.12 — Bổ đề Neyman-Pearson |
+| 19 | [Theorem 8.3.12 — statement of Neyman-Pearson lemma](#node-00oute9)<br><sub>Định lý 8.3.12 — phát biểu bổ đề Neyman-Pearson</sub> |
+| 20 | [Theorem 8.3.12 — proof (a): sufficiency of likelihood ratio rule](#node-jagupr6)<br><sub>Định lý 8.3.12 — chứng minh (a): tính đủ của quy tắc tỉ số khả năng</sub> |
+| 21 | [Theorem 8.3.12 — proof (b): uniqueness of the UMP test](#node-lw0vn5b)<br><sub>Định lý 8.3.12 — chứng minh (b): tính duy nhất của kiểm định UMP</sub> |
+| | **Corollary 8.3.13 — UMP test via sufficient statistic** · Hệ quả 8.3.13 — Kiểm định UMP qua thống kê đủ |
+| 22 | [Corollary 8.3.13 — statement on tests based on sufficient statistics](#node-qawk1aq)<br><sub>Hệ quả 8.3.13 — phát biểu về kiểm định dựa trên thống kê đủ</sub> |
+| 23 | [Corollary 8.3.13 — proof using Neyman factorization theorem](#node-de2hwk8)<br><sub>Hệ quả 8.3.13 — chứng minh bằng định lý phân rã Neyman</sub> |
+| | **Example 8.3.14 — UMP binomial test** · Ví dụ 8.3.14 — Kiểm định UMP nhị thức |
+| 24 | [Example 8.3.14 — applying Neyman-Pearson lemma to binomial model](#node-u1a707d)<br><sub>Ví dụ 8.3.14 — áp dụng bổ đề Neyman-Pearson cho mô hình nhị thức</sub> |
+| | **Example 8.3.15 — UMP test for normal mean** · Ví dụ 8.3.15 — Kiểm định UMP cho trung bình chuẩn |
+| 25 | [Example 8.3.15 — finding the UMP test for normal means](#node-kd3nfb2)<br><sub>Ví dụ 8.3.15 — tìm kiểm định UMP cho giá trị trung bình chuẩn</sub> |
+| | **Composite hypotheses and UMP tests** · Giả thuyết phức hợp và kiểm định UMP |
+| 26 | [Composite hypotheses — extension beyond simple hypotheses](#node-ibjxbz4)<br><sub>Giả thuyết phức hợp — mở rộng ra ngoài giả thuyết đơn</sub> |
+| | **Definition 8.3.16 — Monotone likelihood ratio** · Định nghĩa 8.3.16 — Tỉ số hợp lý đơn điệu |
+| 27 | [Definition 8.3.16 — definition of monotone likelihood ratio property](#node-czw18og)<br><sub>Định nghĩa 8.3.16 — định nghĩa tính chất tỉ số hợp lý đơn điệu</sub> |
+| | **Theorem 8.3.17 — Karlin-Rubin theorem** · Định lý 8.3.17 — Định lý Karlin-Rubin |
+| 28 | [Theorem 8.3.17 — proof sketch via Neyman-Pearson lemma](#node-r9it3lg)<br><sub>Định lý 8.3.17 — phác thảo chứng minh qua bổ đề Neyman-Pearson</sub> |
+| | **Example 8.3.18 — Karlin-Rubin test for normal mean** · Ví dụ 8.3.18 — Kiểm định Karlin-Rubin cho trung bình chuẩn |
+| 29 | [Example 8.3.18 — one-sided composite test for normal mean](#node-5yjxrsb)<br><sub>Ví dụ 8.3.18 — kiểm định phức hợp một phía cho trung bình chuẩn</sub> |
+| | **Nonexistence of UMP tests** · Sự không tồn tại của kiểm định UMP |
+| 30 | [Nonexistence of UMP — limitations and restriction to subclasses](#node-2p2a5ur)<br><sub>Không tồn tại UMP — giới hạn và việc thu hẹp lớp kiểm định</sub> |
+| | **Example 8.3.19 — Two-sided normal test nonexistence** · Ví dụ 8.3.19 — Không tồn tại UMP chuẩn hai phía |
+| 31 | [Example 8.3.19 — setup for two-sided hypothesis testing](#node-2k0efzk)<br><sub>Ví dụ 8.3.19 — thiết lập bài toán kiểm định giả thuyết hai phía</sub> |
+| 32 | [Example 8.3.19 — proving no UMP level α test exists](#node-66jeahy)<br><sub>Ví dụ 8.3.19 — chứng minh không tồn tại kiểm định UMP mức α</sub> |
+| | **Sizes of UIT and IUT introduction** · Mở đầu về kích thước UIT và IUT |
+| 33 | [UIT and IUT sizes — motivation for bounding sizes](#node-ajkikjr)<br><sub>Kích thước UIT và IUT — động lực tìm chặn trên cho kích thước</sub> |
+| | **Theorem 8.3.21 — Size and power of UIT** · Định lý 8.3.21 — Kích thước và lực của UIT |
+| 34 | [Theorem 8.3.21 — rejection region of UIT based on LRTs](#node-oaiy187)<br><sub>Định lý 8.3.21 — miền bác bỏ của UIT xây dựng từ LRT</sub> |
+| | **Example 8.3.22 — Two-sided LRT as a UIT** · Ví dụ 8.3.22 — LRT hai phía dưới dạng UIT |
+| 35 | [Example 8.3.22 — equivalence of two one-sided t-tests to LRT](#node-27dn67w)<br><sub>Ví dụ 8.3.22 — sự tương đương giữa hai t-test một phía và LRT</sub> |
+| | **Theorem 8.3.21 — Size and power of UIT** · Định lý 8.3.21 — Kích thước và lực của UIT |
+| 36 | [Theorem 8.3.21 — comparing power of LRT and UIT](#node-ie7qjx1)<br><sub>Định lý 8.3.21 — so sánh hàm lực giữa LRT và UIT</sub> |
+| | **Theorem 8.3.23 — Level of IUT** · Định lý 8.3.23 — Mức của IUT |
+| 37 | [Theorem 8.3.23 — statement and proof of level upper bound](#node-ao26tgd)<br><sub>Định lý 8.3.23 — phát biểu và chứng minh chặn trên mức IUT</sub> |
+| 38 | [Theorem 8.3.23 — practical comparison between UIT and IUT bounds](#node-h45l6rn)<br><sub>Định lý 8.3.23 — so sánh thực tiễn giữa các chặn của UIT và IUT</sub> |
+| | **Theorem 8.3.24 — Size of IUT** · Định lý 8.3.24 — Kích thước của IUT |
+| 39 | [Theorem 8.3.24 — conditions for an IUT to be size α](#node-1te0ejj)<br><sub>Định lý 8.3.24 — điều kiện để kiểm định IUT đạt kích thước α</sub> |
+| | **Example 8.3.25 — Intersection-union bioequivalence test** · Ví dụ 8.3.25 — Kiểm định giao-hợp tương đương sinh học |
+| 40 | [Example 8.3.25 — application of IUT in bioequivalence testing](#node-9tj4tij)<br><sub>Ví dụ 8.3.25 — áp dụng kiểm định IUT trong tương đương sinh học</sub> |
+| | **Reporting test results and p-values** · Báo cáo kết quả kiểm định và p-value |
+| 41 | [Reporting tests — fixed level reporting versus p-values](#node-mlq6voe)<br><sub>Báo cáo kiểm định — báo cáo theo mức cố định so với p-value</sub> |
+| | **Definition 8.3.25 — Valid p-value** · Định nghĩa 8.3.25 — p-value hợp lệ |
+| 42 | [Definition 8.3.25 — definition of test statistic p(X) and validity](#node-ymx7htu)<br><sub>Định nghĩa 8.3.25 — định nghĩa thống kê kiểm định p(X) và tính hợp lệ</sub> |
+| | **Theorem 8.3.27 — Constructing valid p-values** · Định lý 8.3.27 — Xây dựng p-value hợp lệ |
+| 43 | [Theorem 8.3.27 — statement on constructing valid p-values](#node-hqaq0hw)<br><sub>Định lý 8.3.27 — phát biểu phương pháp tạo p-value hợp lệ</sub> |
+| 44 | [Theorem 8.3.27 — proof using probability integral transform](#node-aax4fpl)<br><sub>Định lý 8.3.27 — chứng minh bằng phép biến đổi tích phân xác suất</sub> |
+| | **Example 8.3.28 — Two-sided normal test p-value** · Ví dụ 8.3.28 — p-value cho kiểm định chuẩn hai phía |
+| 45 | [Example 8.3.28 — computing two-sided p-value for normal mean](#node-yn1ggv1)<br><sub>Ví dụ 8.3.28 — tính p-value hai phía cho trung bình chuẩn</sub> |
+| | **Example 8.3.29 — One-sided normal test p-value** · Ví dụ 8.3.29 — p-value cho kiểm định chuẩn một phía |
+| 46 | [Example 8.3.29 — LRT statistic and p-value for one-sided test](#node-678mezi)<br><sub>Ví dụ 8.3.29 — thống kê LRT và p-value cho kiểm định một phía</sub> |
+| | **Conditioning on sufficient statistics for p-values** · Điều kiện hóa trên thống kê đủ để tìm p-value |
+| 47 | [Conditional p-values — constructing p-values given a sufficient statistic](#node-e7v2aj1)<br><sub>p-value điều kiện — xây dựng p-value khi có thống kê đủ</sub> |
+| | **Example 8.3.31 — Fisher's exact test** · Ví dụ 8.3.31 — Kiểm định chính xác Fisher |
+| 48 | [Example 8.3.31 — formulating Fisher's exact test via conditioning](#node-29b2q27)<br><sub>Ví dụ 8.3.31 — thiết lập kiểm định chính xác Fisher qua điều kiện hóa</sub> |
+| | **Loss function optimality in testing** · Tính tối ưu hàm tổn thất trong kiểm định |
+| 49 | [Loss optimality — decision-theoretic framework for hypothesis testing](#node-7n5m9pk)<br><sub>Tối ưu tổn thất — khung lý thuyết quyết định cho kiểm định giả thuyết</sub> |
+| 50 | [Loss optimality — definition of generalized 0-1 loss](#node-wm8y6m7)<br><sub>Tối ưu tổn thất — định nghĩa hàm tổn thất 0-1 tổng quát</sub> |
+| 51 | [Loss optimality — calculating the risk function under 0-1 loss](#node-zzb4ycu)<br><sub>Tối ưu tổn thất — tính hàm rủi ro dưới hàm tổn thất 0-1</sub> |
+| | **Example 8.3.32 — Risk function of normal UMP test** · Ví dụ 8.3.32 — Hàm rủi ro của kiểm định UMP chuẩn |
+| 52 | [Example 8.3.32 — power derivation for the one-sided UMP test](#node-o7dx7qm)<br><sub>Ví dụ 8.3.32 — thiết lập lực cho kiểm định UMP một phía</sub> |
+| 53 | [Example 8.3.32 — graph and behavior of the risk function](#node-n8tzfeq)<br><sub>Ví dụ 8.3.32 — đồ thị và đặc tính của hàm rủi ro</sub> |
+| | **Distance-dependent loss functions** · Hàm tổn thất phụ thuộc khoảng cách |
+| 54 | [Distance loss — accounting for magnitude of parameter discrepancy](#node-9giw7k8)<br><sub>Tổn thất khoảng cách — xét đến độ lệch tham số so với giả thuyết</sub> |
 
 </details>
 
@@ -79,7 +119,8 @@
 
 <a id="node-htj9wfs"></a>
 
-## Đánh giá chất lượng kiểm định giả thuyết
+## Introduction — motivation for evaluating test procedures
+<sub>Mở đầu — động lực đánh giá các thủ tục kiểm định</sub>
 
 <p align="center"><kbd><img src="assets/95h8tms6mxt.png" width="80%"></kbd></p>
 
@@ -113,7 +154,8 @@
 
 <a id="node-qbi9ma9"></a>
 
-### Sai lầm và vùng bác bỏ
+### Error probabilities — type I and Type II errors via rejection regions
+<sub>Xác suất sai lầm — sai lầm loại I và loại II qua miền bác bỏ</sub>
 
 <p align="center"><kbd><img src="assets/3zs2scx37g4.png" width="80%"></kbd></p>
 
@@ -171,7 +213,8 @@
 
 <a id="node-bksfmes"></a>
 
-#### Khái niệm hàm công suất kiểm định
+#### Definition 8.3.1 — definition and ideal behavior of power function
+<sub>Định nghĩa 8.3.1 — định nghĩa và dáng điệu lý tưởng của hàm lực</sub>
 
 <p align="center"><kbd><img src="assets/rrfjmun8ju8.png" width="80%"></kbd></p>
 
@@ -203,13 +246,14 @@
 >
 > β(θ) = 0 ∀ θ ∈ Θ0 và β(θ) = 1 ∀ θ ∈ Θ0c. Thì đó là hàm β lí tưởng.
 
-**🔗 See also:** [Kiểm định giả thuyết thống kê](./103_hypothesis_testing.md#node-sh74ft0)
+**🔗 See also:** [Section 10.3.2 — construction of two-sided tests](./103_hypothesis_testing.md#node-sh74ft0)
 
 <br>
 
 <a id="node-qxpdaeg"></a>
 
-##### Kiểm định giả thuyết nhị thức
+##### Example 8.3.2 — power function for binomial testing
+<sub>Ví dụ 8.3.2 — hàm lực cho bài toán kiểm định nhị thức</sub>
 
 <p align="center"><kbd><img src="assets/0fmbrn8xdcq4.png" width="80%"></kbd></p>
 
@@ -355,7 +399,8 @@
 
 <a id="node-23bm9zy"></a>
 
-###### Kiểm định LRT Phân phối Chuẩn
+###### Example 8.3.3 — derivation of normal LRT statistic
+<sub>Ví dụ 8.3.3 — thiết lập thống kê kiểm định LRT chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/2fkquudhknn.png" width="80%"></kbd></p>
 
@@ -605,13 +650,14 @@
 > sách. (chú ý, c trong sách, là c' của mình, nên dĩ nhiên nó là số dương bất kì, không phải 
 > là ∈ [0,1])
 
-**🔗 See also:** [Kiểm soát sai lầm kiểm định giả thuyết](#node-twddvnv)
+**🔗 See also:** [Example 8.3.4 — solving for threshold and sample size](#node-twddvnv)
 
 <br>
 
 <a id="node-55xkcix"></a>
 
-###### Hàm lực β(θ) phân phối chuẩn
+###### Example 8.3.3 — deriving the power function using standard normal
+<sub>Ví dụ 8.3.3 — rút ra hàm lực dựa trên chuẩn tắc</sub>
 
 <p align="center"><kbd><img src="assets/v8dwh0ik3re.png" width="80%"></kbd></p>
 
@@ -815,13 +861,14 @@
 >
 > Vậy β(θ) là hàm increasing
 
-**🔗 See also:** [Biến đổi PDF Location-Scale](./35_location_and_scale_families.md#node-cs2rm3i) · [Phân phối trung bình mẫu](./52_of_random_variables_from_a_random_sample.md#node-c034x4w) · [Họ phân phối Location-Scale](./35_location_and_scale_families.md#node-zmiosz0) · [Kiểm định LRT không chệch](#node-gca38ub)
+**🔗 See also:** [Theorem 3.5.6 — statement and proof via variable transformation](./35_location_and_scale_families.md#node-cs2rm3i) · [Theorem 5.2.7 — statement: MGF formula for sample mean](./52_of_random_variables_from_a_random_sample.md#node-c034x4w) · [Definition 3.5.5 — definition and combined geometric effect](./35_location_and_scale_families.md#node-zmiosz0) · [Example 8.3.10 — proving the one-sided normal LRT is unbiased](#node-gca38ub)
 
 <br>
 
 <a id="node-xi0y2b7"></a>
 
-###### Xác định cỡ mẫu bằng hàm lực
+###### Example 8.3.4 — motivation for choosing sample size via power
+<sub>Ví dụ 8.3.4 — động lực chọn cỡ mẫu qua hàm lực</sub>
 
 <p align="center"><kbd><img src="assets/6kqd3g45j19.png" width="80%"></kbd></p>
 
@@ -834,7 +881,8 @@
 
 <a id="node-twddvnv"></a>
 
-###### Kiểm soát sai lầm kiểm định giả thuyết
+###### Example 8.3.4 — solving for threshold and sample size
+<sub>Ví dụ 8.3.4 — giải tìm ngưỡng c và cỡ mẫu n</sub>
 
 <p align="center"><kbd><img src="assets/u5sbim4uoe9.png" width="80%"></kbd></p>
 
@@ -1148,13 +1196,14 @@
 > Vậy c = 1.28, n = 5 cho ra một test rule đạt yêu cầu về xác suất của error như mong
 > muốn.
 
-**🔗 See also:** [Kiểm định LRT Phân phối Chuẩn](#node-23bm9zy)
+**🔗 See also:** [Example 8.3.3 — derivation of normal LRT statistic](#node-23bm9zy)
 
 <br>
 
 <a id="node-rbze5n3"></a>
 
-###### Quy tắc tra bảng Z
+###### Example 8.3.4 — reading the standard normal Z-table
+<sub>Ví dụ 8.3.4 — tra bảng giá trị phân phối chuẩn tắc Z</sub>
 
 <p align="center"><kbd><img src="assets/qotv4r48bkd.png" width="80%"></kbd></p>
 
@@ -1169,7 +1218,8 @@
 
 <a id="node-zxo9ogt"></a>
 
-###### Size và Level α test
+###### Definition 8.3.5 — definition of size α and level α tests
+<sub>Định nghĩa 8.3.5 — định nghĩa kiểm định kích thước α và mức α</sub>
 
 <p align="center"><kbd><img src="assets/zt6d7vg3jwg.png" width="80%"></kbd></p>
 
@@ -1288,7 +1338,8 @@
 
 <a id="node-njf27mc"></a>
 
-###### Ưu tiên tránh lỗi loại I
+###### Definition 8.3.5 — rationale for prioritizing Type I error control
+<sub>Định nghĩa 8.3.5 — cơ sở ưu tiên kiểm soát sai lầm loại I</sub>
 
 <p align="center"><kbd><img src="assets/4orftegunjs.png" width="80%"></kbd></p>
 
@@ -1368,7 +1419,8 @@
 
 <a id="node-8t9g9rt"></a>
 
-###### Kiểm định tỉ số khả dĩ cỡ α
+###### Example 8.3.6 — constructing a size α LRT
+<sub>Ví dụ 8.3.6 — xây dựng LRT có kích thước α</sub>
 
 <p align="center"><kbd><img src="assets/2encuqk25kh.png" width="80%"></kbd></p>
 
@@ -1535,13 +1587,14 @@
 > define cái rule theo Z: Reject H0 nếu |X̄-θ0| ≥ (z_α/2)/√n (z_α/2 là thứ có thể tra
 > bảng được, thì ta sẽ có một size α LRT)
 
-**🔗 See also:** [Kiểm định LRT Phân phối Chuẩn](./82_method_of_finding_tests.md#node-kbapjux) · [Asymptotic Normality of MLE](./103_hypothesis_testing.md#node-l86tt7u)
+**🔗 See also:** [Example 8.2.2 — setup](./82_method_of_finding_tests.md#node-kbapjux) · [Section 10.3.2 — role of asymptotic normality of MLE](./103_hypothesis_testing.md#node-l86tt7u)
 
 <br>
 
 <a id="node-csqvj7r"></a>
 
-###### Ảnh hưởng Θ0 trong kiểm định
+###### Example 8.3.6 — simplification when null space is a singleton
+<sub>Ví dụ 8.3.6 — sự đơn giản khi không gian giả thuyết không có một điểm</sub>
 
 <p align="center"><kbd><img src="assets/pcrp06lo81.png" width="80%"></kbd></p>
 
@@ -1858,13 +1911,14 @@
 > c (trong sách)  khiến có size α test chính là cái a khiến có size α test, và a đó =
 > θ0 - log(α)/n
 
-**🔗 See also:** [Hàm hợp lí Exponential](./82_method_of_finding_tests.md#node-nl8sk1y) · [Chứng minh PDF thống kê thứ tự](./54_order_statistic.md#node-1zc19ro)
+**🔗 See also:** [Example 8.2.3 — likelihood function](./82_method_of_finding_tests.md#node-nl8sk1y) · [Theorem 5.4.4 — statement and proof via CDF](./54_order_statistic.md#node-1zc19ro)
 
 <br>
 
 <a id="node-ib3olsc"></a>
 
-###### Điểm cắt phân phối xác suất
+###### Cutoff points — notation for standard critical values
+<sub>Điểm cắt — ký hiệu các giá trị tới hạn chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/37676qtd3dk.png" width="80%"></kbd></p>
 
@@ -1901,7 +1955,8 @@
 
 <a id="node-aruspge"></a>
 
-###### Kiểm định hợp-giao cỡ α
+###### Example 8.3.8 — evaluating size for union-intersection test
+<sub>Ví dụ 8.3.8 — đánh giá kích thước cho kiểm định hợp-giao</sub>
 
 <p align="center"><kbd><img src="assets/s9p2acb6gm.png" width="80%"></kbd></p>
 
@@ -2135,13 +2190,14 @@
 >
 > Và thường thường người ta chọn tL = -tU = t_n-1, α/2
 
-**🔗 See also:** [Kiểm định t hai phía](./82_method_of_finding_tests.md#node-qo5rly2) · [Phân phối t của Student](./53_sampling_from_the_normal_distribution.md#node-isdevob) · [Kiểm định LRT cho trung bình](./82_method_of_finding_tests.md#node-ouhenhy) · [Giới hạn momen phân phối t](./53_sampling_from_the_normal_distribution.md#node-ouu5cht)
+**🔗 See also:** [Example 8.2.8 — combining tests and LRT equivalence](./82_method_of_finding_tests.md#node-qo5rly2) · [t distribution — definition and PDF of Student's t distribution](./53_sampling_from_the_normal_distribution.md#node-isdevob) · [Example 8.2.8 — one-sided component test](./82_method_of_finding_tests.md#node-ouhenhy) · [t distribution — moments and non-existence of MGF](./53_sampling_from_the_normal_distribution.md#node-ouu5cht)
 
 <br>
 
 <a id="node-21ae20z"></a>
 
-###### Đặc điểm kiểm định giả thuyết
+###### Definition 8.3.7 — definition of an unbiased test
+<sub>Định nghĩa 8.3.7 — định nghĩa kiểm định không chệch</sub>
 
 <p align="center"><kbd><img src="assets/ixwaj4i2tkj.png" width="80%"></kbd></p>
 
@@ -2282,13 +2338,14 @@
 > có bệnh (β lớn). Như vậy mới là unbiased. Ngược lại, biased là khi có bệnh hay
 > không có bệnh cũng cho β nhỏ hết.
 
-**🔗 See also:** [Đảo ngược test statistic](./92_methods_of_finding_interval_estimators.md#node-qofmyhz)
+**🔗 See also:** [Theorem 9.2.2 — duality between testing and interval estimation](./92_methods_of_finding_interval_estimators.md#node-qofmyhz)
 
 <br>
 
 <a id="node-gca38ub"></a>
 
-###### Kiểm định LRT không chệch
+###### Example 8.3.10 — proving the one-sided normal LRT is unbiased
+<sub>Ví dụ 8.3.10 — chứng minh LRT chuẩn một phía là không chệch</sub>
 
 <p align="center"><kbd><img src="assets/co4yil0kekb.png" width="80%"></kbd></p>
 
@@ -2339,13 +2396,14 @@
 > nhiên luôn nhỏ hơn tại θ' ∈ (θ0, inf) = Θ0c → thỏa định nghĩa của unbiased
 > test
 
-**🔗 See also:** [Hàm lực β(θ) phân phối chuẩn](#node-55xkcix)
+**🔗 See also:** [Example 8.3.3 — deriving the power function using standard normal](#node-55xkcix)
 
 <br>
 
 <a id="node-i8kwc7p"></a>
 
-###### Kiểm định giả thuyết tối ưu
+###### UMP introduction — concept of uniformly most powerful tests
+<sub>Mở đầu UMP — khái niệm kiểm định mạnh nhất đều</sub>
 
 <p align="center"><kbd><img src="assets/59zcba057bt.png" width="80%"></kbd></p>
 
@@ -2399,13 +2457,14 @@
 > đó Uniformly Most Powerfull (thằng có xác suất Type II Error thấp nhất) thì
 > nó được gọi là **UMP level α test.**
 
-**🔗 See also:** [Rủi ro kiểm định UMP](#node-o7dx7qm) · [Kiểm định giả thuyết thống kê](./103_hypothesis_testing.md#node-sh74ft0)
+**🔗 See also:** [Example 8.3.32 — power derivation for the one-sided UMP test](#node-o7dx7qm) · [Section 10.3.2 — construction of two-sided tests](./103_hypothesis_testing.md#node-sh74ft0)
 
 <br>
 
 <a id="node-00oute9"></a>
 
-###### Định lý Neyman-Pearson
+###### Theorem 8.3.12 — statement of Neyman-Pearson lemma
+<sub>Định lý 8.3.12 — phát biểu bổ đề Neyman-Pearson</sub>
 
 <p align="center"><kbd><img src="assets/ronb8nvg2mh.png" width="80%"></kbd></p>
 
@@ -2552,7 +2611,8 @@
 
 <a id="node-jagupr6"></a>
 
-###### Chứng minh định lý Neyman-Pearson
+###### Theorem 8.3.12 — proof (a): sufficiency of likelihood ratio rule
+<sub>Định lý 8.3.12 — chứng minh (a): tính đủ của quy tắc tỉ số khả năng</sub>
 
 <p align="center"><kbd><img src="assets/5wfjfnl5dy2.png" width="80%"></kbd></p>
 
@@ -2791,7 +2851,8 @@
 
 <a id="node-lw0vn5b"></a>
 
-###### Độc nhất UMP level α test
+###### Theorem 8.3.12 — proof (b): uniqueness of the UMP test
+<sub>Định lý 8.3.12 — chứng minh (b): tính duy nhất của kiểm định UMP</sub>
 
 <p align="center"><kbd><img src="assets/wo2c3o10xf.png" width="80%"></kbd></p>
 
@@ -2942,7 +3003,8 @@
 
 <a id="node-qawk1aq"></a>
 
-###### Kiểm định UMP với thống kê đủ
+###### Corollary 8.3.13 — statement on tests based on sufficient statistics
+<sub>Hệ quả 8.3.13 — phát biểu về kiểm định dựa trên thống kê đủ</sub>
 
 <p align="center"><kbd><img src="assets/igl290n2x9g.png" width="80%"></kbd></p>
 
@@ -2997,13 +3059,14 @@
 > rule tuân theo 8.3.1 và thỏa 8.3.2 = là một size α test thì nó sẽ chính là một
 > UMP level α test, và là duy nhất.
 
-**🔗 See also:** [Kiểm định UMP tham số trung bình](#node-kd3nfb2)
+**🔗 See also:** [Example 8.3.15 — finding the UMP test for normal means](#node-kd3nfb2)
 
 <br>
 
 <a id="node-de2hwk8"></a>
 
-###### Chứng minh kiểm định UMP α
+###### Corollary 8.3.13 — proof using Neyman factorization theorem
+<sub>Hệ quả 8.3.13 — chứng minh bằng định lý phân rã Neyman</sub>
 
 <p align="center"><kbd><img src="assets/81j8iq4vong.png" width="80%"></kbd></p>
 
@@ -3085,7 +3148,8 @@
 
 <a id="node-u1a707d"></a>
 
-###### Kiểm định UMP nhị thức
+###### Example 8.3.14 — applying Neyman-Pearson lemma to binomial model
+<sub>Ví dụ 8.3.14 — áp dụng bổ đề Neyman-Pearson cho mô hình nhị thức</sub>
 
 <p align="center"><kbd><img src="assets/oircqkeh7sa.png" width="80%"></kbd></p>
 
@@ -3371,7 +3435,8 @@
 
 <a id="node-kd3nfb2"></a>
 
-###### Kiểm định UMP tham số trung bình
+###### Example 8.3.15 — finding the UMP test for normal means
+<sub>Ví dụ 8.3.15 — tìm kiểm định UMP cho giá trị trung bình chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/u3m9jgzb22e.png" width="80%"></kbd></p>
 
@@ -3644,13 +3709,14 @@
 > Và có nghĩa là, cái test UMP level α test sẽ là cái mà có rule là reject H0 nếu x̄
 > < c  với c = -z_α(σ/√n) + θ0
 
-**🔗 See also:** [Biến đổi PDF Location-Scale](./35_location_and_scale_families.md#node-cs2rm3i) · [Kiểm định UMP với thống kê đủ](#node-qawk1aq) · [UMA từ Test UMP](./93_methods_of_evaluating_interval_estimators.md#node-xumc7wb)
+**🔗 See also:** [Theorem 3.5.6 — statement and proof via variable transformation](./35_location_and_scale_families.md#node-cs2rm3i) · [Corollary 8.3.13 — statement on tests based on sufficient statistics](#node-qawk1aq) · [Theorem 9.3.5 — example: UMA lower bound for normal mean](./93_methods_of_evaluating_interval_estimators.md#node-xumc7wb)
 
 <br>
 
 <a id="node-ibjxbz4"></a>
 
-###### Kiểm định UMP giả thuyết phức hợp
+###### Composite hypotheses — extension beyond simple hypotheses
+<sub>Giả thuyết phức hợp — mở rộng ra ngoài giả thuyết đơn</sub>
 
 <p align="center"><kbd><img src="assets/civzfkewmoo.png" width="80%"></kbd></p>
 
@@ -3711,7 +3777,8 @@
 
 <a id="node-czw18og"></a>
 
-###### Định nghĩa Tỉ số Khả năng Đơn điệu
+###### Definition 8.3.16 — definition of monotone likelihood ratio property
+<sub>Định nghĩa 8.3.16 — định nghĩa tính chất tỉ số hợp lý đơn điệu</sub>
 
 <p align="center"><kbd><img src="assets/uxcwxihnj6c.png" width="80%"></kbd></p>
 
@@ -3748,7 +3815,8 @@
 
 <a id="node-r9it3lg"></a>
 
-###### Kiểm định UMP bằng MLR
+###### Theorem 8.3.17 — proof sketch via Neyman-Pearson lemma
+<sub>Định lý 8.3.17 — phác thảo chứng minh qua bổ đề Neyman-Pearson</sub>
 
 <p align="center"><kbd><img src="assets/2yj2tu41x9c.png" width="80%"></kbd></p>
 
@@ -3944,13 +4012,14 @@
 >
 > Chứng minh xong Karlin Rubin
 
-**🔗 See also:** [Thống kê đủ và kiểm định UMP](./92_methods_of_finding_interval_estimators.md#node-lbufvmo)
+**🔗 See also:** [Example 9.2.5 — UMP test based on sufficient statistic T](./92_methods_of_finding_interval_estimators.md#node-lbufvmo)
 
 <br>
 
 <a id="node-5yjxrsb"></a>
 
-###### Kiểm định UMP theo Karlin-Rubin
+###### Example 8.3.18 — one-sided composite test for normal mean
+<sub>Ví dụ 8.3.18 — kiểm định phức hợp một phía cho trung bình chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/h81szfjplz.png" width="80%"></kbd></p>
 
@@ -4135,7 +4204,8 @@
 
 <a id="node-2p2a5ur"></a>
 
-###### Kiểm định, ước lượng và MSE
+###### Nonexistence of UMP — limitations and restriction to subclasses
+<sub>Không tồn tại UMP — giới hạn và việc thu hẹp lớp kiểm định</sub>
 
 <p align="center"><kbd><img src="assets/ng90fhxdx1c.png" width="80%"></kbd></p>
 
@@ -4219,13 +4289,14 @@
 > subset **CÁC UNBIASED TEST**. Và sẽ cho thấy là có khi cách làm này sẽ
 > dẫn đến best test.
 
-**🔗 See also:** [Ưu điểm của MSE](./73_methods_of_evaluating_estimators.md#node-55e9imf)
+**🔗 See also:** [MSE & bias — identity: decomposition of MSE into variance and bias](./73_methods_of_evaluating_estimators.md#node-55e9imf)
 
 <br>
 
 <a id="node-2k0efzk"></a>
 
-###### Test mức alpha và kích thước
+###### Example 8.3.19 — setup for two-sided hypothesis testing
+<sub>Ví dụ 8.3.19 — thiết lập bài toán kiểm định giả thuyết hai phía</sub>
 
 <p align="center"><kbd><img src="assets/uxtlhwbhmn.png" width="80%"></kbd></p>
 
@@ -4648,7 +4719,8 @@
 
 <a id="node-66jeahy"></a>
 
-###### Không tồn tại UMP test
+###### Example 8.3.19 — proving no UMP level α test exists
+<sub>Ví dụ 8.3.19 — chứng minh không tồn tại kiểm định UMP mức α</sub>
 
 <p align="center"><kbd><img src="assets/ndqrlln8b1.png" width="80%"></kbd></p>
 
@@ -4766,13 +4838,14 @@
 >
 > = α/2 + α/2 = α
 
-**🔗 See also:** [Khoảng tin cậy không chệch](./93_methods_of_evaluating_interval_estimators.md#node-d8pc9jk)
+**🔗 See also:** [Unbiased confidence sets — example for normal mean](./93_methods_of_evaluating_interval_estimators.md#node-d8pc9jk)
 
 <br>
 
 <a id="node-ajkikjr"></a>
 
-###### Kiểm định Hợp-Giao và Giao-Hợp
+###### UIT and IUT sizes — motivation for bounding sizes
+<sub>Kích thước UIT và IUT — động lực tìm chặn trên cho kích thước</sub>
 
 <p align="center"><kbd><img src="assets/34irc6lwbvs.png" width="80%"></kbd></p>
 
@@ -4877,7 +4950,8 @@
 
 <a id="node-oaiy187"></a>
 
-###### Quan hệ T(x) và λ(x)
+###### Theorem 8.3.21 — rejection region of UIT based on LRTs
+<sub>Định lý 8.3.21 — miền bác bỏ của UIT xây dựng từ LRT</sub>
 
 <p align="center"><kbd><img src="assets/rpzqj7jbljp.png" width="80%"></kbd></p>
 
@@ -5106,13 +5180,14 @@
 > Kết quả này đủ kết luận test có rule reject H0 nếu T(𝐗) < c chính là level α
 > test
 
-**🔗 See also:** [Kiểm định Tỷ số Hợp lý](./82_method_of_finding_tests.md#node-b3cjkf1)
+**🔗 See also:** [Definition 8.2.1 — definition](./82_method_of_finding_tests.md#node-b3cjkf1)
 
 <br>
 
 <a id="node-27dn67w"></a>
 
-###### Quan hệ UIT-LRT hai phía
+###### Example 8.3.22 — equivalence of two one-sided t-tests to LRT
+<sub>Ví dụ 8.3.22 — sự tương đương giữa hai t-test một phía và LRT</sub>
 
 <p align="center"><kbd><img src="assets/rssyqb7qnl.png" width="80%"></kbd></p>
 
@@ -5131,13 +5206,14 @@
 >
 > Xem phần note của ví dụ 8.3.28, mình đã tự tay xây dựng two-side LRT
 
-**🔗 See also:** [Kiểm định LRT cho trung bình](./82_method_of_finding_tests.md#node-ouhenhy) · [P-value kiểm định hai phía](#node-yn1ggv1)
+**🔗 See also:** [Example 8.2.8 — one-sided component test](./82_method_of_finding_tests.md#node-ouhenhy) · [Example 8.3.28 — computing two-sided p-value for normal mean](#node-yn1ggv1)
 
 <br>
 
 <a id="node-ie7qjx1"></a>
 
-###### Lợi ích kiểm định giao liên hiệp
+###### Theorem 8.3.21 — comparing power of LRT and UIT
+<sub>Định lý 8.3.21 — so sánh hàm lực giữa LRT và UIT</sub>
 
 <p align="center"><kbd><img src="assets/mank77sms4s.png" width="80%"></kbd></p>
 
@@ -5190,7 +5266,8 @@
 
 <a id="node-ao26tgd"></a>
 
-###### Định lý cỡ của IUT
+###### Theorem 8.3.23 — statement and proof of level upper bound
+<sub>Định lý 8.3.23 — phát biểu và chứng minh chặn trên mức IUT</sub>
 
 <p align="center"><kbd><img src="assets/im465bxwzs.png" width="80%"></kbd></p>
 
@@ -5277,7 +5354,8 @@
 
 <a id="node-h45l6rn"></a>
 
-###### Cấp độ kiểm định UIT, IUT
+###### Theorem 8.3.23 — practical comparison between UIT and IUT bounds
+<sub>Định lý 8.3.23 — so sánh thực tiễn giữa các chặn của UIT và IUT</sub>
 
 <p align="center"><kbd><img src="assets/x6wqv7xkcu.png" width="80%"></kbd></p>
 
@@ -5342,7 +5420,8 @@
 
 <a id="node-1te0ejj"></a>
 
-###### Kích thước kiểm định IUT
+###### Theorem 8.3.24 — conditions for an IUT to be size α
+<sub>Định lý 8.3.24 — điều kiện để kiểm định IUT đạt kích thước α</sub>
 
 <p align="center"><kbd><img src="assets/fg2esotmdav.png" width="80%"></kbd></p>
 
@@ -5353,7 +5432,8 @@
 
 <a id="node-9tj4tij"></a>
 
-###### Kiểm định giao-hợp
+###### Example 8.3.25 — application of IUT in bioequivalence testing
+<sub>Ví dụ 8.3.25 — áp dụng kiểm định IUT trong tương đương sinh học</sub>
 
 <p align="center"><kbd><img src="assets/ka1zzifw36.png" width="80%"></kbd></p>
 
@@ -5364,7 +5444,8 @@
 
 <a id="node-mlq6voe"></a>
 
-###### Kích thước test và p-value
+###### Reporting tests — fixed level reporting versus p-values
+<sub>Báo cáo kiểm định — báo cáo theo mức cố định so với p-value</sub>
 
 <p align="center"><kbd><img src="assets/d6vlxp39m2.png" width="80%"></kbd></p>
 
@@ -5401,7 +5482,8 @@
 
 <a id="node-ymx7htu"></a>
 
-###### Định nghĩa và tính chất p-value
+###### Definition 8.3.25 — definition of test statistic p(X) and validity
+<sub>Định nghĩa 8.3.25 — định nghĩa thống kê kiểm định p(X) và tính hợp lệ</sub>
 
 <p align="center"><kbd><img src="assets/5j82nayxmrs.png" width="80%"></kbd></p>
 
@@ -5500,7 +5582,8 @@
 
 <a id="node-hqaq0hw"></a>
 
-###### Định nghĩa p-value hợp lệ
+###### Theorem 8.3.27 — statement on constructing valid p-values
+<sub>Định lý 8.3.27 — phát biểu phương pháp tạo p-value hợp lệ</sub>
 
 <p align="center"><kbd><img src="assets/ijciwxghjp.png" width="80%"></kbd></p>
 
@@ -5618,7 +5701,8 @@
 
 <a id="node-aax4fpl"></a>
 
-###### P-value và phân phối Uniform
+###### Theorem 8.3.27 — proof using probability integral transform
+<sub>Định lý 8.3.27 — chứng minh bằng phép biến đổi tích phân xác suất</sub>
 
 <p align="center"><kbd><img src="assets/06ygjmxc6yo2.png" width="80%"></kbd></p>
 
@@ -5829,7 +5913,8 @@
 
 <a id="node-yn1ggv1"></a>
 
-###### P-value kiểm định hai phía
+###### Example 8.3.28 — computing two-sided p-value for normal mean
+<sub>Ví dụ 8.3.28 — tính p-value hai phía cho trung bình chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/mxmsg14fxbr.png" width="80%"></kbd></p>
 
@@ -6331,13 +6416,14 @@
 >
 > Hay p(𝐗) = 2P_(μ0, σ²)(Tn-1 ≥ |(X̄-μ0) / (S/√n)|)
 
-**🔗 See also:** [Quan hệ UIT-LRT hai phía](#node-27dn67w) · [Kiểm định t hai phía](./82_method_of_finding_tests.md#node-qo5rly2)
+**🔗 See also:** [Example 8.3.22 — equivalence of two one-sided t-tests to LRT](#node-27dn67w) · [Example 8.2.8 — combining tests and LRT equivalence](./82_method_of_finding_tests.md#node-qo5rly2)
 
 <br>
 
 <a id="node-678mezi"></a>
 
-###### P-value một phía của LRT
+###### Example 8.3.29 — LRT statistic and p-value for one-sided test
+<sub>Ví dụ 8.3.29 — thống kê LRT và p-value cho kiểm định một phía</sub>
 
 <p align="center"><kbd><img src="assets/escjbgjeid5.png" width="80%"></kbd></p>
 
@@ -6769,7 +6855,8 @@
 
 <a id="node-e7v2aj1"></a>
 
-###### P-value qua thống kê đủ
+###### Conditional p-values — constructing p-values given a sufficient statistic
+<sub>p-value điều kiện — xây dựng p-value khi có thống kê đủ</sub>
 
 <p align="center"><kbd><img src="assets/ka1ajflr28g.png" width="80%"></kbd></p>
 
@@ -7097,13 +7184,14 @@
 >
 > nên X²/ θ HOÀN TOÀN KHÁC X²)
 
-**🔗 See also:** [Định nghĩa Thống kê đủ](./62_the_sufficient_principle.md#node-aog81op)
+**🔗 See also:** [Definition 6.2.1 — formal statement](./62_the_sufficient_principle.md#node-aog81op)
 
 <br>
 
 <a id="node-29b2q27"></a>
 
-###### Kiểm định chính xác Fisher
+###### Example 8.3.31 — formulating Fisher's exact test via conditioning
+<sub>Ví dụ 8.3.31 — thiết lập kiểm định chính xác Fisher qua điều kiện hóa</sub>
 
 <p align="center"><kbd><img src="assets/5sz5kd8ia6r.png" width="80%"></kbd></p>
 
@@ -7333,13 +7421,14 @@
 >
 > đây chính là **p-value Statistic**: p(S1,S2) = Σ{u ∈ range S1, u ≥ S1} f(u|T=S1+S2),
 
-**🔗 See also:** [Định lý Factorization](./62_the_sufficient_principle.md#node-dyi91g8)
+**🔗 See also:** [Theorem 6.2.6 — statement and necessary condition proof](./62_the_sufficient_principle.md#node-dyi91g8)
 
 <br>
 
 <a id="node-7n5m9pk"></a>
 
-###### Loss Function Optimality
+###### Loss optimality — decision-theoretic framework for hypothesis testing
+<sub>Tối ưu tổn thất — khung lý thuyết quyết định cho kiểm định giả thuyết</sub>
 
 <p align="center"><kbd><img src="assets/z6ij0ou3erp.png" width="80%"></kbd></p>
 
@@ -7435,7 +7524,8 @@
 
 <a id="node-wm8y6m7"></a>
 
-###### Hàm loss 0-1 tổng quát
+###### Loss optimality — definition of generalized 0-1 loss
+<sub>Tối ưu tổn thất — định nghĩa hàm tổn thất 0-1 tổng quát</sub>
 
 <p align="center"><kbd><img src="assets/oazgcvfcvdr.png" width="80%"></kbd></p>
 
@@ -7462,7 +7552,8 @@
 
 <a id="node-zzb4ycu"></a>
 
-###### Cách tính hàm rủi ro
+###### Loss optimality — calculating the risk function under 0-1 loss
+<sub>Tối ưu tổn thất — tính hàm rủi ro dưới hàm tổn thất 0-1</sub>
 
 <p align="center"><kbd><img src="assets/phaomwh7qyf.png" width="80%"></kbd></p>
 
@@ -7552,7 +7643,8 @@
 
 <a id="node-o7dx7qm"></a>
 
-###### Rủi ro kiểm định UMP
+###### Example 8.3.32 — power derivation for the one-sided UMP test
+<sub>Ví dụ 8.3.32 — thiết lập lực cho kiểm định UMP một phía</sub>
 
 <p align="center"><kbd><img src="assets/6githtales9.png" width="80%"></kbd></p>
 
@@ -7682,13 +7774,14 @@
 >
 > Và bước nhảy tại 0 là do chêch lệch giữa cII(1 - α) và cI α
 
-**🔗 See also:** [Kiểm định giả thuyết tối ưu](#node-i8kwc7p)
+**🔗 See also:** [UMP introduction — concept of uniformly most powerful tests](#node-i8kwc7p)
 
 <br>
 
 <a id="node-n8tzfeq"></a>
 
-###### Hàm rủi ro của kiểm định
+###### Example 8.3.32 — graph and behavior of the risk function
+<sub>Ví dụ 8.3.32 — đồ thị và đặc tính của hàm rủi ro</sub>
 
 <p align="center"><kbd><img src="assets/flanwb1rv0v.png" width="80%"></kbd></p>
 
@@ -7696,7 +7789,8 @@
 
 <a id="node-9giw7k8"></a>
 
-###### Hàm tổn thất kiểm định
+###### Distance loss — accounting for magnitude of parameter discrepancy
+<sub>Tổn thất khoảng cách — xét đến độ lệch tham số so với giả thuyết</sub>
 
 <p align="center"><kbd><img src="assets/zzrf9bb45ea.png" width="80%"></kbd></p>
 
