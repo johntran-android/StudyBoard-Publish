@@ -3,6 +3,41 @@
 📊 **Progress:** `23` Notes | `25` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**23 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Nghịch đảo tích ma trận](#node-mucx15u) |
+| 2 | [Nghịch đảo tích ma trận](#node-hoh4tph) |
+| 3 | [Nghịch đảo tích ma trận](#node-e6gf99i) |
+| 4 | [Transpose of an Inverse Matrix](#node-d1uoihy) |
+| 5 | [Inverse of Transpose Matrix](#node-h1jebsw) |
+| 6 | [Ma trận khử E21](#node-46g4o54) |
+| 7 | [Nghịch đảo ma trận khử](#node-v1t9ron) |
+| 8 | [Ma trận tam giác LU](#node-lgkwott) |
+| 9 | [Phân tích ma trận LDU](#node-p7d5pv5) |
+| 10 | [Phép khử ma trận 3x3](#node-4uvnf3v) |
+| 11 | [Ma trận L cỡ 3x3](#node-nxeypno) |
+| 12 | [Xây dựng ma trận L](#node-fx6m8tb) |
+| 13 | [Nghịch đảo ma trận E](#node-1cd08mx) |
+| 14 | [Chi phí phép khử Gauss](#node-igiuj79) |
+| 15 | [Số phép tính khử cột](#node-3a24uc8) |
+| 16 | [Operation Count in Gaussian Elimination](#node-tw056b1) |
+| 17 | [Gaussian Elimination Operation Count](#node-q0hdmo1) |
+| 18 | [Operation Count in Gaussian Elimination](#node-as80yh1) |
+| 19 | [Ước lượng tổng bình phương](#node-qly18l3) |
+| 20 | [Elimination Operation Count](#node-qhc9zhe) |
+| 21 | [Ma trận hoán vị hàng](#node-echzbau) |
+| 22 | [3x3 Permutation Matrices](#node-82ectl5) |
+| 23 | [Ma trận hoán vị](#node-gbf4mgt) |
+
+---
+
 <a id="node-0cpgc9q"></a>
 
 <br>
