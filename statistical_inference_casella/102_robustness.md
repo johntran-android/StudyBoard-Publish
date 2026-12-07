@@ -12,22 +12,28 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Tính robust của ước lượng](#node-wah0nty) |
-| 2 | [Huber's Criteria for Robustness](#node-xdhfotf) |
-| 3 | [Robustness of the Sample Mean](#node-3pctii6) |
-| 4 | [Delta-Contamination Model](#node-bazw9hn) |
-| 5 | [Definition 10.2.2 Breakdown Value](#node-6rvo106) |
-| 6 | [Breakdown Value of Mean and Median](#node-q8d1j0e) |
-| 7 | [Asymptotic Relative Efficiency](#node-kysvqun) |
-| 8 | [Asymptotic Normality of the Median](#node-zvthtrd) |
-| 9 | [AREs of the Median to the Mean](#node-8ww4qv1) |
-| 10 | [Section 10.2.2 M-Estimators](#node-wq8irqn) |
-| 11 | [Example 10.2.5 Huber Estimator](#node-xv75rqm) |
-| 12 | [Introduction to M-Estimators](#node-o9kk9tp) |
-| 13 | [Taylor Expansion for M-Estimators](#node-qm1tb5s) |
-| 14 | [Limit Distribution of Huber Estimator](#node-y9tl2rv) |
-| 15 | [ARE of the Huber Estimator](#node-58hmrw7) |
-| 16 | [Asymptotic Variance of M-Estimators](#node-wzfdc2h) |
+| | **Huber's criteria for robustness** · Các tiêu chí Huber cho tính vững chắc |
+| 1 | [Huber's criteria — motivation: sensitivity to model assumptions](#node-wah0nty)<br><sub>Tiêu chí Huber — động lực: tính nhạy cảm với giả định mô hình</sub> |
+| 2 | [Huber's criteria — definition of the three robustness criteria](#node-xdhfotf)<br><sub>Tiêu chí Huber — định nghĩa ba tiêu chí vững chắc</sub> |
+| | **Example 10.2.1 — Robustness of the sample mean** · Ví dụ 10.2.1 — Tính vững chắc của trung bình mẫu |
+| 3 | [Example 10.2.1 — criterion 1: efficiency under normality](#node-3pctii6)<br><sub>Ví dụ 10.2.1 — tiêu chí 1: độ hiệu quả dưới phân phối chuẩn</sub> |
+| 4 | [Example 10.2.1 — criterion 2: δ-contamination model](#node-bazw9hn)<br><sub>Ví dụ 10.2.1 — tiêu chí 2: mô hình nhiễm bẩn δ</sub> |
+| | **Definition 10.2.2 — Breakdown value** · Định nghĩa 10.2.2 — Điểm đổ vỡ |
+| 5 | [Definition 10.2.2 — definition of breakdown value](#node-6rvo106)<br><sub>Định nghĩa 10.2.2 — định nghĩa điểm đổ vỡ</sub> |
+| 6 | [Definition 10.2.2 — breakdown value of sample mean and median](#node-q8d1j0e)<br><sub>Định nghĩa 10.2.2 — điểm đổ vỡ của trung bình và trung vị mẫu</sub> |
+| | **ARE of the sample median to the mean** · Hiệu quả tiệm cận tương đối giữa trung vị và trung bình |
+| 7 | [ARE of median to mean — motivation: trading optimality for robustness](#node-kysvqun)<br><sub>ARE trung vị và trung bình — động lực: đánh đổi tối ưu lấy tính vững chắc</sub> |
+| 8 | [ARE of median to mean — asymptotic normality of the median](#node-zvthtrd)<br><sub>ARE trung vị và trung bình — phân phối chuẩn tiệm cận của trung vị</sub> |
+| 9 | [ARE of median to mean — ARE across different distributions](#node-8ww4qv1)<br><sub>ARE trung vị và trung bình — ARE qua các phân phối khác nhau</sub> |
+| | **M-estimators and Huber's estimator** · M-ước lượng và ước lượng Huber |
+| 10 | [M-estimators — motivation: estimators as optimization solutions](#node-wq8irqn)<br><sub>M-ước lượng — động lực: ước lượng như nghiệm bài toán tối ưu</sub> |
+| 11 | [M-estimators — example 10.2.5: huber estimator](#node-xv75rqm)<br><sub>M-ước lượng — ví dụ 10.2.5: ước lượng Huber</sub> |
+| 12 | [M-estimators — general definition and connection to MLE](#node-o9kk9tp)<br><sub>M-ước lượng — định nghĩa tổng quát và liên hệ với MLE</sub> |
+| | **Asymptotic distribution and efficiency of M-estimators** · Phân phối tiệm cận và độ hiệu quả của M-ước lượng |
+| 13 | [Asymptotics of M-estimators — derivation via Taylor expansion](#node-qm1tb5s)<br><sub>Tiệm cận của M-ước lượng — dẫn xuất qua khai triển Taylor</sub> |
+| 14 | [Asymptotics of M-estimators — limiting distribution of Huber estimator](#node-y9tl2rv)<br><sub>Tiệm cận của M-ước lượng — phân phối giới hạn của ước lượng Huber</sub> |
+| 15 | [Asymptotics of M-estimators — ARE performance of Huber estimator](#node-58hmrw7)<br><sub>Tiệm cận của M-ước lượng — đánh giá ARE của ước lượng Huber</sub> |
+| 16 | [Asymptotics of M-estimators — efficiency tradeoff: ARE vs MLE](#node-wzfdc2h)<br><sub>Tiệm cận của M-ước lượng — đánh đổi hiệu quả: ARE so với MLE</sub> |
 
 ---
 
@@ -37,7 +43,8 @@
 
 <a id="node-wah0nty"></a>
 
-## Tính robust của ước lượng
+## Huber's criteria — motivation: sensitivity to model assumptions
+<sub>Tiêu chí Huber — động lực: tính nhạy cảm với giả định mô hình</sub>
 
 <p align="center"><kbd><img src="assets/kmefret33e.png" width="80%"></kbd></p>
 
@@ -69,7 +76,8 @@
 
 <a id="node-xdhfotf"></a>
 
-### Huber's Criteria for Robustness
+### Huber's criteria — definition of the three robustness criteria
+<sub>Tiêu chí Huber — định nghĩa ba tiêu chí vững chắc</sub>
 
 <p align="center"><kbd><img src="assets/bkhgj3ek6x.png" width="80%"></kbd></p>
 
@@ -97,7 +105,8 @@
 
 <a id="node-3pctii6"></a>
 
-#### Robustness of the Sample Mean
+#### Example 10.2.1 — criterion 1: efficiency under normality
+<sub>Ví dụ 10.2.1 — tiêu chí 1: độ hiệu quả dưới phân phối chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/8286i3qtyc3.png" width="80%"></kbd></p>
 
@@ -213,13 +222,14 @@
 >
 > Ghi chú rất xuất sắc và chi tiết khi bạn đã chủ động tự chứng minh lại định lý Cramer-Rao Lower Bound để làm rõ ví dụ trong sách. Có một lỗi nhỏ về dấu ở bước trung gian khi lấy đạo hàm theo $\mu$, nhưng kết quả biến đổi cuối cùng vẫn hoàn toàn chính xác.
 
-**🔗 See also:** [Bất đẳng thức Cramer-Rao](./73_methods_of_evaluating_estimators.md#node-1qs416c) · [Giới hạn dưới Cramer-Rao](./73_methods_of_evaluating_estimators.md#node-ihoar4m)
+**🔗 See also:** [Theorem 7.3.9 — statement: cramér-Rao lower bound inequality](./73_methods_of_evaluating_estimators.md#node-1qs416c) · [CRLB calculation — meaning: fisher information and information inequality](./73_methods_of_evaluating_estimators.md#node-ihoar4m)
 
 <br>
 
 <a id="node-bazw9hn"></a>
 
-##### Delta-Contamination Model
+##### Example 10.2.1 — criterion 2: δ-contamination model
+<sub>Ví dụ 10.2.1 — tiêu chí 2: mô hình nhiễm bẩn δ</sub>
 
 <p align="center"><kbd><img src="assets/sjxoau8i8xb.png" width="80%"></kbd></p>
 
@@ -429,13 +439,14 @@
 >
 > Ghi chú của bạn cực kỳ xuất sắc và chính xác, đặc biệt là phần tự chứng minh chi tiết công thức bằng Luật phương sai toàn phần vốn không có sẵn trong sách. Cách bạn giải thích ý nghĩa thực tế khi mô hình bị nhiễu bởi phân phối Cauchy cũng rất trực quan và rõ ràng.
 
-**🔗 See also:** [Định lý phương sai toàn phần](./44_hierarchical_model_mixture_distribution.md#node-ivmktz5) · [Eve's Law of Total Variance *(STAT110_Havard)*](../stat110_havard/lec_27_conditional_expectation_given_an_rv.md#node-qtzyzjc)
+**🔗 See also:** [Theorem 4.4.7 — statement and proof](./44_hierarchical_model_mixture_distribution.md#node-ivmktz5) · [Eve's Law of Total Variance *(STAT110_Havard)*](../stat110_havard/lec_27_conditional_expectation_given_an_rv.md#node-qtzyzjc)
 
 <br>
 
 <a id="node-6rvo106"></a>
 
-###### Definition 10.2.2 Breakdown Value
+###### Definition 10.2.2 — definition of breakdown value
+<sub>Định nghĩa 10.2.2 — định nghĩa điểm đổ vỡ</sub>
 
 <p align="center"><kbd><img src="assets/7szolja24zi.png" width="80%"></kbd></p>
 
@@ -491,13 +502,14 @@
 >
 > Ghi chú giải thích rất trực quan, chính xác bản chất toán học của breakdown value và sử dụng hình ảnh so sánh sinh động (con lừa gánh nặng). Để hoàn thiện hơn, bạn có thể nhấn mạnh thêm rằng b đại diện cho tỷ lệ phần trăm dữ liệu bị lỗi tối đa mà statistic có thể chịu đựng.
 
-**🔗 See also:** [Quy ước làm tròn phân vị mẫu](./54_order_statistic.md#node-87bnmo9)
+**🔗 See also:** [Sample statistics — sample percentile formula](./54_order_statistic.md#node-87bnmo9)
 
 <br>
 
 <a id="node-q8d1j0e"></a>
 
-###### Breakdown Value of Mean and Median
+###### Definition 10.2.2 — breakdown value of sample mean and median
+<sub>Định nghĩa 10.2.2 — điểm đổ vỡ của trung bình và trung vị mẫu</sub>
 
 <p align="center"><kbd><img src="assets/urgujq7swlm.png" width="80%"></kbd></p>
 
@@ -521,7 +533,8 @@
 
 <a id="node-kysvqun"></a>
 
-###### Asymptotic Relative Efficiency
+###### ARE of median to mean — motivation: trading optimality for robustness
+<sub>ARE trung vị và trung bình — động lực: đánh đổi tối ưu lấy tính vững chắc</sub>
 
 <p align="center"><kbd><img src="assets/yl9ifsti5yb.png" width="80%"></kbd></p>
 
@@ -545,13 +558,14 @@
 >
 > Ghi chú của bạn thể hiện sự hiểu biết sâu sắc và chính xác về sự đánh đổi giữa tính vững (robustness) và tính tối ưu (optimality) thông qua công cụ ARE. Bạn chỉ cần lưu ý sửa một vài lỗi chính tả nhỏ như 'roburst' (robust) hay 'công cụL' để ghi chú thêm phần hoàn hảo.
 
-**🔗 See also:** [Asymptotic Relative Efficiency](./101_point_estimation.md#node-2y7vyqf)
+**🔗 See also:** [Definition 10.1.16 — definition and role in comparing estimators](./101_point_estimation.md#node-2y7vyqf)
 
 <br>
 
 <a id="node-zvthtrd"></a>
 
-###### Asymptotic Normality of the Median
+###### ARE of median to mean — asymptotic normality of the median
+<sub>ARE trung vị và trung bình — phân phối chuẩn tiệm cận của trung vị</sub>
 
 <p align="center"><kbd><img src="assets/nhofcqwoj0p.png" width="80%"></kbd></p>
 
@@ -749,13 +763,14 @@
 >
 > Ghi chú vô cùng chi tiết và chính xác, đặc biệt là phần tự khai triển xấp xỉ Taylor rất trực quan mà sách giáo khoa đã bỏ qua. Điểm trừ duy nhất là một lỗi ký hiệu nhỏ ở mẫu số vế trái trong bước biến đổi trung gian, nhưng không ảnh hưởng đến tính đúng đắn của toàn bộ bài viết.
 
-**🔗 See also:** [Xác suất thống kê thứ tự rời rạc](./54_order_statistic.md#node-rdrmu3r) · [Stronger Central Limit Theorem](./55_convergence_concepts.md#node-yngnkwh) · [Phương sai tiệm cận và giới hạn](./101_point_estimation.md#node-62aug4x)
+**🔗 See also:** [Theorem 5.4.3 — statement for discrete sample](./54_order_statistic.md#node-rdrmu3r) · [Theorem 5.5.15 — statement and comparison](./55_convergence_concepts.md#node-yngnkwh) · [Limiting variance — definition and comparison with variance](./101_point_estimation.md#node-62aug4x)
 
 <br>
 
 <a id="node-8ww4qv1"></a>
 
-###### AREs of the Median to the Mean
+###### ARE of median to mean — ARE across different distributions
+<sub>ARE trung vị và trung bình — ARE qua các phân phối khác nhau</sub>
 
 <p align="center"><kbd><img src="assets/uxey1bhs0hc.png" width="80%"></kbd></p>
 
@@ -795,13 +810,14 @@
 >
 > Ghi chú rất chính xác và chi tiết, giải thích rõ ràng công thức ARE cũng như ý nghĩa thực tế đối với phân phối đuôi nặng dựa trên tài liệu. Bạn chỉ cần viết rõ hơn ký hiệu toán học ở mẫu số [1/(2f(μ))]^2 để tránh hiểu nhầm về mặt toán học.
 
-**🔗 See also:** [Asymptotic Relative Efficiency](./101_point_estimation.md#node-2y7vyqf)
+**🔗 See also:** [Definition 10.1.16 — definition and role in comparing estimators](./101_point_estimation.md#node-2y7vyqf)
 
 <br>
 
 <a id="node-wq8irqn"></a>
 
-###### Section 10.2.2 M-Estimators
+###### M-estimators — motivation: estimators as optimization solutions
+<sub>M-ước lượng — động lực: ước lượng như nghiệm bài toán tối ưu</sub>
 
 <p align="center"><kbd><img src="assets/jdaby4q3h8i.png" width="80%"></kbd></p>
 
@@ -863,13 +879,14 @@
 >
 > Ghi chú của bạn rất xuất sắc, chính xác và có chiều sâu khi tự chứng minh bài toán tối ưu cho sample mean và liên hệ tốt với Huber loss trong Machine Learning. Để hoàn thiện hơn, bạn nên chú ý viết đầy đủ ký hiệu tổng cho trường hợp median và rà soát một vài lỗi chính tả nhỏ như 'roburst estmator'.
 
-**🔗 See also:** [Robust Tests with M-Estimators](./103_hypothesis_testing.md#node-h69718k) · [Tests Based on Huber Estimator](./103_hypothesis_testing.md#node-sza0hhp)
+**🔗 See also:** [Robust tests — background and motivation of M-estimators](./103_hypothesis_testing.md#node-h69718k) · [Robust tests — first-order expansion for asymptotic distribution](./103_hypothesis_testing.md#node-sza0hhp)
 
 <br>
 
 <a id="node-xv75rqm"></a>
 
-###### Example 10.2.5 Huber Estimator
+###### M-estimators — example 10.2.5: huber estimator
+<sub>M-ước lượng — ví dụ 10.2.5: ước lượng Huber</sub>
 
 <p align="center"><kbd><img src="assets/2krlvv34k8x.png" width="80%"></kbd></p>
 
@@ -925,13 +942,14 @@
 >
 > Note giải thích rất chi tiết và chính xác bản chất toán học của các estimator dưới dạng bài toán tối ưu, cũng như giải nghĩa rõ ràng về tính chất robust đối với outlier khi k thay đổi. Để hoàn thiện hơn, bạn có thể giải thích ngắn gọn cách Huber loss chuyển hóa về L1-loss khi k tiến về 0 và L2-loss khi k tiến ra vô cùng.
 
-**🔗 See also:** [Tests Based on Huber Estimator](./103_hypothesis_testing.md#node-sza0hhp)
+**🔗 See also:** [Robust tests — first-order expansion for asymptotic distribution](./103_hypothesis_testing.md#node-sza0hhp)
 
 <br>
 
 <a id="node-o9kk9tp"></a>
 
-###### Introduction to M-Estimators
+###### M-estimators — general definition and connection to MLE
+<sub>M-ước lượng — định nghĩa tổng quát và liên hệ với MLE</sub>
 
 <p align="center"><kbd><img src="assets/mztyzb1eta.png" width="80%"></kbd></p>
 
@@ -971,7 +989,8 @@
 
 <a id="node-qm1tb5s"></a>
 
-###### Taylor Expansion for M-Estimators
+###### Asymptotics of M-estimators — derivation via Taylor expansion
+<sub>Tiệm cận của M-ước lượng — dẫn xuất qua khai triển Taylor</sub>
 
 <p align="center"><kbd><img src="assets/2zho0qchyh4.png" width="80%"></kbd></p>
 
@@ -1412,13 +1431,14 @@
 >
 > Ghi chú giải thích cực kỳ chi tiết, chính xác từng bước biến đổi toán học từ khai triển Taylor đến việc áp dụng các định lý giới hạn (CLT, WLLN, Slutsky). Cách viết rất sư phạm, mạch lạc và giúp người đọc hiểu sâu bản chất thống kê của từng đại lượng.
 
-**🔗 See also:** [Theorem 10.1.12 (Asymptotic efficiency of MLEs)](./101_point_estimation.md#node-n1mqtrr) · [Định lý Slutsky](./55_convergence_concepts.md#node-uwbmbt7) · [CLT - Định lý giới hạn trung tâm](./55_convergence_concepts.md#node-32vkewg) · [Luật số lớn yếu WLLN](./55_convergence_concepts.md#node-j5m3pa1) · [Robust Tests with M-Estimators](./103_hypothesis_testing.md#node-h69718k)
+**🔗 See also:** [Theorem 10.1.12 — statement and asymptotic normality](./101_point_estimation.md#node-n1mqtrr) · [Theorem 5.5.17 — statement](./55_convergence_concepts.md#node-uwbmbt7) · [Theorem 5.5.14 — statement](./55_convergence_concepts.md#node-32vkewg) · [Theorem 5.5.2 — statement and Chebyshev proof](./55_convergence_concepts.md#node-j5m3pa1) · [Robust tests — background and motivation of M-estimators](./103_hypothesis_testing.md#node-h69718k)
 
 <br>
 
 <a id="node-y9tl2rv"></a>
 
-###### Limit Distribution of Huber Estimator
+###### Asymptotics of M-estimators — limiting distribution of Huber estimator
+<sub>Tiệm cận của M-ước lượng — phân phối giới hạn của ước lượng Huber</sub>
 
 <p align="center"><kbd><img src="assets/5bfwyk4mfkx.png" width="80%"></kbd></p>
 
@@ -1468,7 +1488,8 @@
 
 <a id="node-58hmrw7"></a>
 
-###### ARE of the Huber Estimator
+###### Asymptotics of M-estimators — ARE performance of Huber estimator
+<sub>Tiệm cận của M-ước lượng — đánh giá ARE của ước lượng Huber</sub>
 
 <p align="center"><kbd><img src="assets/cxk19gyg8x5.png" width="80%"></kbd></p>
 
@@ -1500,7 +1521,8 @@
 
 <a id="node-wzfdc2h"></a>
 
-###### Asymptotic Variance of M-Estimators
+###### Asymptotics of M-estimators — efficiency tradeoff: ARE vs MLE
+<sub>Tiệm cận của M-ước lượng — đánh đổi hiệu quả: ARE so với MLE</sub>
 
 <p align="center"><kbd><img src="assets/cz64k83t5fn.png" width="80%"></kbd></p>
 
@@ -1730,7 +1752,7 @@
 > - Việc tráo đổi đạo hàm dưới dấu tích phân (quy tắc Leibniz) trên thực tế đòi hỏi các điều kiện chính quy (regularity conditions), như giá của biến ngẫu nhiên không phụ thuộc vào θ và hàm dưới dấu tích phân có đạo hàm bị chặn bởi một hàm khả tích.
 > - Dấu bằng của bất đẳng thức Cauchy-Schwarz đạt được khi ψ(X - θ) tỉ lệ tuyến tính với l'(θ|X), điều này giải thích tại sao M-estimator chỉ đạt hiệu quả tối đa khi nó trùng (hoặc tương đương) với MLE.
 
-**🔗 See also:** [Bổ đề Tính toán Hàm mũ](./73_methods_of_evaluating_estimators.md#node-sttybm4) · [Giá trị kỳ vọng và LOTUS](./22_expected_value.md#node-p3585vu) · [Đạo hàm dưới dấu tích phân](./24_differentiating_under_integral.md#node-817xtmo)
+**🔗 See also:** [CRLB calculation — lemma 7.3.11: second derivative form of Fisher information](./73_methods_of_evaluating_estimators.md#node-sttybm4) · [Definition 2.2.1 — definition and LOTUS formula](./22_expected_value.md#node-p3585vu) · [Introduction — motivation and fundamental theorem of calculus](./24_differentiating_under_integral.md#node-817xtmo)
 
 <br>
 
