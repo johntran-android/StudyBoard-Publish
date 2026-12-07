@@ -3,6 +3,26 @@
 📊 **Progress:** `8` Notes | `10` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**8 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Phân tích sai số dấu phẩy động](#node-jyibbkg) |
+| 2 | [Sai số tuyệt đối và tương đối](#node-xccy5or) |
+| 3 | [Biểu diễn số thực double](#node-15g4bvl) |
+| 4 | [Sai số làm tròn đơn vị](#node-psfpedx) |
+| 5 | [Phạm vi số dấu phẩy động](#node-tgd8g2b) |
+| 6 | [Độ chính xác 15 chữ số](#node-hbttfye) |
+| 7 | [Sai số làm tròn Floating Point](#node-hfxqoqn) |
+| 8 | [Sai số hủy bỏ](#node-0dvsaq0) |
+
+---
+
 <a id="node-y3oqxrx"></a>
 
 <br>
