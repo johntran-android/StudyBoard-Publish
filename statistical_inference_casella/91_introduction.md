@@ -3,6 +3,27 @@
 📊 **Progress:** `9` Notes | `9` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**9 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Ước lượng khoảng](#node-s53gfpp) |
+| 2 | [Định nghĩa ước lượng khoảng](#node-022z82u) |
+| 3 | [Quy ước ước lượng khoảng](#node-dfd3ikv) |
+| 4 | [Ý nghĩa ước lượng khoảng](#node-7p0tk9f) |
+| 5 | [Ý nghĩa ước lượng khoảng](#node-29tu1ye) |
+| 6 | [Coverage Probability và Confidence Coefficient](#node-hs10f26) |
+| 7 | [Khoảng và tập tin cậy](#node-ts452ay) |
+| 8 | [Ước lượng khoảng Uniform](#node-bmbbuwh) |
+| 9 | [Hệ số tin cậy ước lượng](#node-001wrsz) |
+
+---
+
 <a id="node-be1qumf"></a>
 
 <br>
