@@ -3,6 +3,30 @@
 📊 **Progress:** `13` Notes | `20` Screenshots | `10` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**12 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Hướng tìm kiếm và sải bước](#node-kq099iv) |
+| 2 | [Đánh đổi trong độ dài bước](#node-g271n8m) |
+| 3 | [Line Search: Điều kiện Giảm Đủ](#node-th2emo8) |
+| 4 | [Điều kiện giảm đủ Armijo](#node-c14ii57) |
+| 5 | [Điều kiện cong và ý nghĩa](#node-a2xp2eh) |
+| 6 | [Minh họa điều kiện đường cong](#node-tmtgy6j) |
+| 7 | [Điều kiện Wolfe và Wolfe mạnh](#node-7kgcs2p) |
+| 8 | [Điều kiện Wolfe](#node-rf79ndq) |
+| 9 | [Chứng minh tồn tại độ dài bước Wolfe](#node-7p4nmz2) |
+| 10 | [Các điều kiện Goldstein](#node-yhc1w7l) |
+| 11 | [Sufficient Decrease And Bacᵀracking](#node-sf5t6wa) |
+| 12 | [Backtracking: Chiều dài bước nhảy](#node-rj5oln3) |
+
+---
+
 <a id="node-jeztztd"></a>
 
 > [!NOTE]
