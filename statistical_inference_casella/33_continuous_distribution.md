@@ -12,30 +12,39 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Tính toán Phân phối Đều](#node-nnwane6) |
-| 2 | [Hàm Gamma và Tính chất](#node-4frhl19) |
-| 3 | [Hàm Gamma và Phân phối Gamma](#node-xt1ypib) |
-| 4 | [Giá trị kỳ vọng phân phối Gamma](#node-9u6kuo2) |
-| 5 | [Tính toán Phương sai Gamma](#node-h9282yg) |
-| 6 | [Tích phân từng phần CDF Gamma](#node-ip8ufue) |
-| 7 | [Trường hợp Gamma đặc biệt](#node-cvm81t8) |
-| 8 | [Tính không trí nhớ của Expo](#node-wczjqf6) |
-| 9 | [Phân phối Weibull](#node-sa5jpw2) |
-| 10 | [Tích phân Hàm mật độ Chuẩn](#node-ywzzzkr) |
-| 11 | [Chuẩn hóa biến ngẫu nhiên chuẩn](#node-uuez1ye) |
-| 12 | [Kỳ vọng và Phương sai Z](#node-4aid3je) |
-| 13 | [Tích phân Gauss](#node-55oplgl) |
-| 14 | [Chứng minh Γ(1/2) = √π](#node-jzl2jlk) |
-| 15 | [Cực đại hàm mật độ Normal](#node-fcytb5c) |
-| 16 | [Phân phối chuẩn xấp xỉ phân phối](#node-0u3hc39) |
-| 17 | [Xấp xỉ Normal Binomial](#node-r4qgnhh) |
-| 18 | [Phân phối Beta: Định nghĩa, ứng dụng](#node-s8cq0wf) |
-| 19 | [Tính moment phân phối Beta](#node-6jnyj9e) |
-| 20 | [Phân phối Beta và F](#node-4d2xe12) |
-| 21 | [Phân phối Cauchy](#node-sy5tj8j) |
-| 22 | [Phân phối Cauchy: Median θ](#node-0d2kmfl) |
-| 23 | [Đạo hàm PDF Log-normal](#node-07niffa) |
-| 24 | [Phân phối mũ kép](#node-wumf3cm) |
+| | **Uniform distribution** · Phân phối đều |
+| 1 | [Uniform distribution — pdf, expectation, and variance](#node-nnwane6)<br><sub>Phân phối đều — pdf, kỳ vọng và phương sai</sub> |
+| | **Gamma distribution** · Phân phối gamma |
+| 2 | [Gamma distribution — gamma function and recursion identity](#node-4frhl19)<br><sub>Phân phối gamma — hàm Gamma và hệ thức truy hồi</sub> |
+| 3 | [Gamma distribution — pdf and scale parameter transformation](#node-xt1ypib)<br><sub>Phân phối gamma — pdf và biến đổi tham số tỉ lệ</sub> |
+| 4 | [Gamma distribution — expectation derivation](#node-9u6kuo2)<br><sub>Phân phối gamma — tính giá trị kỳ vọng</sub> |
+| 5 | [Gamma distribution — variance derivation](#node-h9282yg)<br><sub>Phân phối gamma — tính phương sai</sub> |
+| 6 | [Gamma distribution — cdf derivation and Poisson relation](#node-ip8ufue)<br><sub>Phân phối gamma — tính cdf và liên hệ phân phối Poisson</sub> |
+| 7 | [Gamma distribution — chi-squared and exponential special cases](#node-cvm81t8)<br><sub>Phân phối gamma — trường hợp đặc biệt khi bình phương và mũ</sub> |
+| | **Exponential distribution** · Phân phối mũ |
+| 8 | [Exponential distribution — memoryless property](#node-wczjqf6)<br><sub>Phân phối mũ — tính không trí nhớ</sub> |
+| | **Weibull distribution** · Phân phối Weibull |
+| 9 | [Weibull distribution — definition](#node-sa5jpw2)<br><sub>Phân phối Weibull — định nghĩa</sub> |
+| | **Normal distribution** · Phân phối chuẩn |
+| 10 | [Normal distribution — motivation and standard normal pdf](#node-ywzzzkr)<br><sub>Phân phối chuẩn — động lực và pdf chuẩn tiêu chuẩn</sub> |
+| 11 | [Normal distribution — standardization to standard normal](#node-uuez1ye)<br><sub>Phân phối chuẩn — chuẩn hóa về phân phối chuẩn tiêu chuẩn</sub> |
+| 12 | [Normal distribution — mean and variance of standard normal](#node-4aid3je)<br><sub>Phân phối chuẩn — kỳ vọng và phương sai của chuẩn tiêu chuẩn</sub> |
+| 13 | [Normal distribution — gaussian integral and pdf validity](#node-55oplgl)<br><sub>Phân phối chuẩn — tích phân Gauss và tính hợp lệ của pdf</sub> |
+| 14 | [Normal distribution — proof that Γ(1/2) equals √π](#node-jzl2jlk)<br><sub>Phân phối chuẩn — chứng minh Γ(1/2) bằng √π</sub> |
+| 15 | [Normal distribution — mode and maximum of the pdf](#node-fcytb5c)<br><sub>Phân phối chuẩn — mốt và giá trị cực đại của pdf</sub> |
+| 16 | [Normal distribution — approximation to binomial distribution](#node-0u3hc39)<br><sub>Phân phối chuẩn — xấp xỉ cho phân phối nhị thức</sub> |
+| 17 | [Normal distribution — continuity correction in binomial approximation](#node-r4qgnhh)<br><sub>Phân phối chuẩn — hiệu chỉnh liên tục trong xấp xỉ nhị thức</sub> |
+| | **Beta distribution** · Phân phối beta |
+| 18 | [Beta distribution — definition, pdf, and Beta function](#node-s8cq0wf)<br><sub>Phân phối beta — định nghĩa, pdf và hàm Beta</sub> |
+| 19 | [Beta distribution — moment derivation](#node-6jnyj9e)<br><sub>Phân phối beta — tính các moment</sub> |
+| 20 | [Beta distribution — pdf shapes and relation to F distribution](#node-4d2xe12)<br><sub>Phân phối beta — các dạng hình học và liên hệ phân phối F</sub> |
+| | **Cauchy distribution** · Phân phối Cauchy |
+| 21 | [Cauchy distribution — pdf validity and nonexistence of mean](#node-sy5tj8j)<br><sub>Phân phối Cauchy — tính hợp lệ của pdf và sự không tồn tại kỳ vọng</sub> |
+| 22 | [Cauchy distribution — median and percentiles](#node-0d2kmfl)<br><sub>Phân phối Cauchy — trung vị và các phân vị</sub> |
+| | **Lognormal distribution** · Phân phối log-normal |
+| 23 | [Lognormal distribution — derivation of pdf via transformation](#node-07niffa)<br><sub>Phân phối log-normal — tìm pdf qua phép biến đổi biến ngẫu nhiên</sub> |
+| | **Double exponential distribution** · Phân phối mũ kép |
+| 24 | [Double exponential distribution — definition](#node-wumf3cm)<br><sub>Phân phối mũ kép — định nghĩa</sub> |
 
 ---
 
@@ -45,7 +54,8 @@
 
 <a id="node-nnwane6"></a>
 
-## Tính toán Phân phối Đều
+## Uniform distribution — pdf, expectation, and variance
+<sub>Phân phối đều — pdf, kỳ vọng và phương sai</sub>
 
 <p align="center"><kbd><img src="assets/wtxwu5p4.png" width="80%"></kbd></p>
 
@@ -202,7 +212,8 @@
 
 <a id="node-4frhl19"></a>
 
-### Hàm Gamma và Tính chất
+### Gamma distribution — gamma function and recursion identity
+<sub>Phân phối gamma — hàm Gamma và hệ thức truy hồi</sub>
 
 <p align="center"><kbd><img src="assets/id78f7c29kf.png" width="80%"></kbd></p>
 
@@ -421,13 +432,14 @@
 >
 > Một công thức hữu ích khác sẽ gặp lại trong 3.3.15
 
-**🔗 See also:** [Bổ đề Chi-square](./53_sampling_from_the_normal_distribution.md#node-udtt0nq)
+**🔗 See also:** [Theorem 5.3.1 — lemma 5.3.2: properties of chi-squared distribution](./53_sampling_from_the_normal_distribution.md#node-udtt0nq)
 
 <br>
 
 <a id="node-xt1ypib"></a>
 
-#### Hàm Gamma và Phân phối Gamma
+#### Gamma distribution — pdf and scale parameter transformation
+<sub>Phân phối gamma — pdf và biến đổi tham số tỉ lệ</sub>
 
 <p align="center"><kbd><img src="assets/mqbws8q4b1p.png" width="80%"></kbd></p>
 
@@ -518,13 +530,14 @@
 > Với α sẽ ảnh hưởng đến hình dạng của distribution còn β ảnh hưởng đến độ
 > phân tán của distribution
 
-**🔗 See also:** [Bổ đề Chi-square](./53_sampling_from_the_normal_distribution.md#node-udtt0nq) · [Derive pdf của phân phối t-Student](./53_sampling_from_the_normal_distribution.md#node-5eltn4g)
+**🔗 See also:** [Theorem 5.3.1 — lemma 5.3.2: properties of chi-squared distribution](./53_sampling_from_the_normal_distribution.md#node-udtt0nq) · [t distribution — derivation of the PDF via bivariate transformation](./53_sampling_from_the_normal_distribution.md#node-5eltn4g)
 
 <br>
 
 <a id="node-9u6kuo2"></a>
 
-##### Giá trị kỳ vọng phân phối Gamma
+##### Gamma distribution — expectation derivation
+<sub>Phân phối gamma — tính giá trị kỳ vọng</sub>
 
 <p align="center"><kbd><img src="assets/76mfef8pc44.png" width="80%"></kbd></p>
 
@@ -626,7 +639,8 @@
 
 <a id="node-h9282yg"></a>
 
-###### Tính toán Phương sai Gamma
+###### Gamma distribution — variance derivation
+<sub>Phân phối gamma — tính phương sai</sub>
 
 <p align="center"><kbd><img src="assets/x5s7wqfxtp.png" width="80%"></kbd></p>
 
@@ -757,7 +771,8 @@
 
 <a id="node-ip8ufue"></a>
 
-###### Tích phân từng phần CDF Gamma
+###### Gamma distribution — cdf derivation and Poisson relation
+<sub>Phân phối gamma — tính cdf và liên hệ phân phối Poisson</sub>
 
 <p align="center"><kbd><img src="assets/czm14x0warc.png" width="80%"></kbd></p>
 
@@ -916,13 +931,14 @@
 >
 > QUAY LẠI SAU
 
-**🔗 See also:** [Khoảng tin cậy Poisson Chi-square](./92_methods_of_finding_interval_estimators.md#node-s6r23qr)
+**🔗 See also:** [Theorem 9.2.14 — example 9.2.15: connecting Poisson CDF to χ²](./92_methods_of_finding_interval_estimators.md#node-s6r23qr)
 
 <br>
 
 <a id="node-cvm81t8"></a>
 
-###### Trường hợp Gamma đặc biệt
+###### Gamma distribution — chi-squared and exponential special cases
+<sub>Phân phối gamma — trường hợp đặc biệt khi bình phương và mũ</sub>
 
 <p align="center"><kbd><img src="assets/ws20vpa3spb.png" width="80%"></kbd></p>
 
@@ -949,13 +965,14 @@
 >
 > Ở stat110 Expo(λ) pdf = **λ e^- λx**
 
-**🔗 See also:** [Chứng minh đẳng thức Gamma](./36_inequalities.md#node-pc1n71r)
+**🔗 See also:** [Theorem 3.6.4 — statement and proof](./36_inequalities.md#node-pc1n71r)
 
 <br>
 
 <a id="node-wczjqf6"></a>
 
-###### Tính không trí nhớ của Expo
+###### Exponential distribution — memoryless property
+<sub>Phân phối mũ — tính không trí nhớ</sub>
 
 <p align="center"><kbd><img src="assets/m8cav9hn3x.png" width="80%"></kbd></p>
 
@@ -1169,7 +1186,8 @@
 
 <a id="node-sa5jpw2"></a>
 
-###### Phân phối Weibull
+###### Weibull distribution — definition
+<sub>Phân phối Weibull — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/4d007hcm2pu.png" width="80%"></kbd></p>
 
@@ -1180,7 +1198,8 @@
 
 <a id="node-ywzzzkr"></a>
 
-###### Tích phân Hàm mật độ Chuẩn
+###### Normal distribution — motivation and standard normal pdf
+<sub>Phân phối chuẩn — động lực và pdf chuẩn tiêu chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/gc6a7bpijol.png" width="80%"></kbd></p>
 
@@ -1477,7 +1496,8 @@
 
 <a id="node-uuez1ye"></a>
 
-###### Chuẩn hóa biến ngẫu nhiên chuẩn
+###### Normal distribution — standardization to standard normal
+<sub>Phân phối chuẩn — chuẩn hóa về phân phối chuẩn tiêu chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/009x9q4zcq4pw.png" width="80%"></kbd></p>
 
@@ -1604,7 +1624,8 @@
 
 <a id="node-4aid3je"></a>
 
-###### Kỳ vọng và Phương sai Z
+###### Normal distribution — mean and variance of standard normal
+<sub>Phân phối chuẩn — kỳ vọng và phương sai của chuẩn tiêu chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/hi6ek6mxm8g.png" width="80%"></kbd></p>
 
@@ -1741,7 +1762,8 @@
 
 <a id="node-55oplgl"></a>
 
-###### Tích phân Gauss
+###### Normal distribution — gaussian integral and pdf validity
+<sub>Phân phối chuẩn — tích phân Gauss và tính hợp lệ của pdf</sub>
 
 <p align="center"><kbd><img src="assets/xbp72pyll3l.png" width="80%"></kbd></p>
 
@@ -1773,7 +1795,8 @@
 
 <a id="node-jzl2jlk"></a>
 
-###### Chứng minh Γ(1/2) = √π
+###### Normal distribution — proof that Γ(1/2) equals √π
+<sub>Phân phối chuẩn — chứng minh Γ(1/2) bằng √π</sub>
 
 <p align="center"><kbd><img src="assets/pcv287vfx2l.png" width="80%"></kbd></p>
 
@@ -1860,7 +1883,8 @@
 
 <a id="node-fcytb5c"></a>
 
-###### Cực đại hàm mật độ Normal
+###### Normal distribution — mode and maximum of the pdf
+<sub>Phân phối chuẩn — mốt và giá trị cực đại của pdf</sub>
 
 <p align="center"><kbd><img src="assets/fu9igbvdun.png" width="80%"></kbd></p>
 
@@ -2027,7 +2051,8 @@
 
 <a id="node-0u3hc39"></a>
 
-###### Phân phối chuẩn xấp xỉ phân phối
+###### Normal distribution — approximation to binomial distribution
+<sub>Phân phối chuẩn — xấp xỉ cho phân phối nhị thức</sub>
 
 <p align="center"><kbd><img src="assets/hu2ir5r05j.png" width="80%"></kbd></p>
 
@@ -2046,7 +2071,8 @@
 
 <a id="node-r4qgnhh"></a>
 
-###### Xấp xỉ Normal Binomial
+###### Normal distribution — continuity correction in binomial approximation
+<sub>Phân phối chuẩn — hiệu chỉnh liên tục trong xấp xỉ nhị thức</sub>
 
 <p align="center"><kbd><img src="assets/8vw5fblunl8.png" width="80%"></kbd></p>
 
@@ -2070,7 +2096,8 @@
 
 <a id="node-s8cq0wf"></a>
 
-###### Phân phối Beta: Định nghĩa, ứng dụng
+###### Beta distribution — definition, pdf, and Beta function
+<sub>Phân phối beta — định nghĩa, pdf và hàm Beta</sub>
 
 <p align="center"><kbd><img src="assets/46ws43atn4t.png" width="80%"></kbd></p>
 
@@ -2098,7 +2125,8 @@
 
 <a id="node-6jnyj9e"></a>
 
-###### Tính moment phân phối Beta
+###### Beta distribution — moment derivation
+<sub>Phân phối beta — tính các moment</sub>
 
 <p align="center"><kbd><img src="assets/hz4lv9tcrf.png" width="80%"></kbd></p>
 
@@ -2220,7 +2248,8 @@
 
 <a id="node-4d2xe12"></a>
 
-###### Phân phối Beta và F
+###### Beta distribution — pdf shapes and relation to F distribution
+<sub>Phân phối beta — các dạng hình học và liên hệ phân phối F</sub>
 
 <p align="center"><kbd><img src="assets/dyz8qi2o4hc.png" width="80%"></kbd></p>
 
@@ -2238,7 +2267,8 @@
 
 <a id="node-sy5tj8j"></a>
 
-###### Phân phối Cauchy
+###### Cauchy distribution — pdf validity and nonexistence of mean
+<sub>Phân phối Cauchy — tính hợp lệ của pdf và sự không tồn tại kỳ vọng</sub>
 
 <p align="center"><kbd><img src="assets/5e4fz8846gw.png" width="80%"></kbd></p>
 
@@ -2321,13 +2351,14 @@
 >
 > ⇨ kết quả = (1/π) (π/2 - (- π/2)) = 1
 
-**🔗 See also:** [Phân phối t của Student](./53_sampling_from_the_normal_distribution.md#node-isdevob)
+**🔗 See also:** [t distribution — definition and PDF of Student's t distribution](./53_sampling_from_the_normal_distribution.md#node-isdevob)
 
 <br>
 
 <a id="node-0d2kmfl"></a>
 
-###### Phân phối Cauchy: Median θ
+###### Cauchy distribution — median and percentiles
+<sub>Phân phối Cauchy — trung vị và các phân vị</sub>
 
 <p align="center"><kbd><img src="assets/sbttuwa8fu.png" width="80%"></kbd></p>
 
@@ -2439,7 +2470,8 @@
 
 <a id="node-07niffa"></a>
 
-###### Đạo hàm PDF Log-normal
+###### Lognormal distribution — derivation of pdf via transformation
+<sub>Phân phối log-normal — tìm pdf qua phép biến đổi biến ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/1fe519hp02a.png" width="80%"></kbd></p>
 
@@ -2622,7 +2654,8 @@
 
 <a id="node-wumf3cm"></a>
 
-###### Phân phối mũ kép
+###### Double exponential distribution — definition
+<sub>Phân phối mũ kép — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/4a7r8j5zpx7.png" width="80%"></kbd></p>
 
