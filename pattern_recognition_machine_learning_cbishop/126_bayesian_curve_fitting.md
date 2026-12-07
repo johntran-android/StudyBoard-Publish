@@ -12,12 +12,16 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Xử lý Bayesian đầy đủ](#node-ti0uy3l) |
-| 2 | [Phân phối dự đoán Bayes](#node-xay851g) |
-| 3 | [Phân phối hậu nghiệm Normal](#node-6vqfvyl) |
-| 4 | [Đạo hàm phân phối dự đoán Bayesian](#node-ug53f6v) |
-| 5 | [Thành phần phương sai dự đoán](#node-ejt1ih6) |
-| 6 | [Phân phối dự đoán](#node-enjiwzp) |
+| | **Bayesian predictive distribution formulation** · Thiết lập phân phối dự đoán Bayes |
+| 1 | [Predictive distribution — motivation: full Bayesian treatment](#node-ti0uy3l)<br><sub>Phân phối dự đoán — động lực: xử lý Bayesian đầy đủ</sub> |
+| 2 | [Predictive distribution — definition: marginalising over w](#node-xay851g)<br><sub>Phân phối dự đoán — định nghĩa: lấy biên duyên theo w</sub> |
+| | **Posterior distribution of weights** · Phân phối hậu nghiệm của vector trọng số |
+| 3 | [Weight posterior — form: gaussian conjugacy](#node-6vqfvyl)<br><sub>Hậu nghiệm trọng số — dạng: tính liên hợp Gauss</sub> |
+| | **Equation (1.68) — Evaluation of predictive distribution** · Phương trình (1.68) — Tính tích phân phân phối dự đoán |
+| 4 | [Equation (1.68) — method 2: random variable decomposition](#node-ug53f6v)<br><sub>Phương trình (1.68) — cách 2: phân rã biến ngẫu nhiên</sub> |
+| | **Properties of the predictive distribution** · Các đặc trưng của phân phối dự đoán |
+| 5 | [Predictive properties — meaning: variance decomposition](#node-ejt1ih6)<br><sub>Đặc trưng dự đoán — ý nghĩa: phân tích thành phần phương sai</sub> |
+| 6 | [Predictive properties — illustration: predictive mean and variance](#node-enjiwzp)<br><sub>Đặc trưng dự đoán — minh họa: kỳ vọng và phương sai dự đoán</sub> |
 
 ---
 
@@ -27,7 +31,8 @@
 
 <a id="node-ti0uy3l"></a>
 
-## Xử lý Bayesian đầy đủ
+## Predictive distribution — motivation: full Bayesian treatment
+<sub>Phân phối dự đoán — động lực: xử lý Bayesian đầy đủ</sub>
 
 <p align="center"><kbd><img src="assets/y1a88gne7j.png" width="80%"></kbd></p>
 
@@ -48,7 +53,8 @@
 
 <a id="node-xay851g"></a>
 
-### Phân phối dự đoán Bayes
+### Predictive distribution — definition: marginalising over w
+<sub>Phân phối dự đoán — định nghĩa: lấy biên duyên theo w</sub>
 
 <p align="center"><kbd><img src="assets/xjrn32psbfd.png" width="80%"></kbd></p>
 
@@ -193,7 +199,8 @@
 
 <a id="node-6vqfvyl"></a>
 
-#### Phân phối hậu nghiệm Normal
+#### Weight posterior — form: gaussian conjugacy
+<sub>Hậu nghiệm trọng số — dạng: tính liên hợp Gauss</sub>
 
 <p align="center"><kbd><img src="assets/sulk7qhxq.png" width="80%"></kbd></p>
 
@@ -359,13 +366,14 @@
 >
 > Posterior π(𝐰|𝐱,𝐭) là Normal((β𝐗ᵀ𝐗 + α𝐈)⁻¹β𝐗ᵀ𝐭,  (β𝐗ᵀ𝐗 + α𝐈)⁻¹)
 
-**🔗 See also:** [Phân phối chung và Likelihood](./125_curve_fitting_re_visited.md#node-8u1p4w9)
+**🔗 See also:** [Maximum likelihood — joint distribution and likelihood function](./125_curve_fitting_re_visited.md#node-8u1p4w9)
 
 <br>
 
 <a id="node-ug53f6v"></a>
 
-##### Đạo hàm phân phối dự đoán Bayesian
+##### Equation (1.68) — method 2: random variable decomposition
+<sub>Phương trình (1.68) — cách 2: phân rã biến ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/nevoswj1xjc.png" width="80%"></kbd></p>
 
@@ -684,7 +692,8 @@
 
 <a id="node-ejt1ih6"></a>
 
-###### Thành phần phương sai dự đoán
+###### Predictive properties — meaning: variance decomposition
+<sub>Đặc trưng dự đoán — ý nghĩa: phân tích thành phần phương sai</sub>
 
 <p align="center"><kbd><img src="assets/dq2q72ju7ml.png" width="80%"></kbd></p>
 
@@ -719,13 +728,14 @@
 > variance của Ti phản ánh điều này, quả thật, nó là một term liên quan đến
 > covariance variance của posterior distribution của 𝐖
 
-**🔗 See also:** [Ước lượng ML, Phân phối tiên đoán](./125_curve_fitting_re_visited.md#node-iw7c6u7)
+**🔗 See also:** [Predictive distribution — formulation using maximum likelihood parameters](./125_curve_fitting_re_visited.md#node-iw7c6u7)
 
 <br>
 
 <a id="node-enjiwzp"></a>
 
-###### Phân phối dự đoán
+###### Predictive properties — illustration: predictive mean and variance
+<sub>Đặc trưng dự đoán — minh họa: kỳ vọng và phương sai dự đoán</sub>
 
 <p align="center"><kbd><img src="assets/l92qod0f5fb.png" width="80%"></kbd></p>
 
