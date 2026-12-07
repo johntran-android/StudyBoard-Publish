@@ -8,14 +8,16 @@
 
 ### 🗺️ Bản đồ mục này
 
-**6 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**6 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Lời nguyền của chiều không gian](#node-8ds74z9)
-2. [Lời nguyền chiều dữ liệu](#node-86tcmuu)
-3. [Khớp Đa Thức Kích Thước Cao](#node-970g36f)
-4. [Trực giác hình học đa chiều](#node-ktbezdn)
-5. [Phân phối Gaussian không gian D](#node-bu0rxl1)
-6. [Ràng buộc không gian trong học máy](#node-9vzhnuc)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Lời nguyền của chiều không gian](#node-8ds74z9) |
+| 2 | [Lời nguyền chiều dữ liệu](#node-86tcmuu) |
+| 3 | [Khớp Đa Thức Kích Thước Cao](#node-970g36f) |
+| 4 | [Trực giác hình học đa chiều](#node-ktbezdn) |
+| 5 | [Phân phối Gaussian không gian D](#node-bu0rxl1) |
+| 6 | [Ràng buộc không gian trong học máy](#node-9vzhnuc) |
 
 ---
 
