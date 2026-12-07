@@ -12,8 +12,10 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Section 12.6 Other Constraint Qualifications](#node-jw8hz4k) |
-| 2 | [Definition 12.6 MFCQ](#node-prpr63d) |
+| | **Linearity condition** · Điều kiện tuyến tính |
+| 1 | [Linearity condition — linear constraints as a constraint qualification](#node-jw8hz4k)<br><sub>Điều kiện tuyến tính — ràng buộc tuyến tính là điều kiện chuẩn độ</sub> |
+| | **Definition 12.6 — Mangasarian-Fromovitz constraint qualification (MFCQ)** · Định nghĩa 12.6 — Điều kiện ràng buộc Mangasarian-Fromovitz (MFCQ) |
+| 2 | [Definition 12.6 — definition and overview](#node-prpr63d)<br><sub>Định nghĩa 12.6 — định nghĩa và tổng quan</sub> |
 
 ---
 
@@ -23,7 +25,8 @@
 
 <a id="node-jw8hz4k"></a>
 
-## Section 12.6 Other Constraint Qualifications
+## Linearity condition — linear constraints as a constraint qualification
+<sub>Điều kiện tuyến tính — ràng buộc tuyến tính là điều kiện chuẩn độ</sub>
 
 <p align="center"><kbd><img src="assets/2sqwc7ygx74.png" width="80%"></kbd></p>
 
@@ -52,7 +55,8 @@
 
 <a id="node-prpr63d"></a>
 
-### Definition 12.6 MFCQ
+### Definition 12.6 — definition and overview
+<sub>Định nghĩa 12.6 — định nghĩa và tổng quan</sub>
 
 <p align="center"><kbd><img src="assets/573g9st07hx.png" width="80%"></kbd></p>
 
