@@ -3,6 +3,39 @@
 📊 **Progress:** `21` Notes | `31` Screenshots | `20` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**21 note · 7 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Lấy mẫu từ phân phối chuẩn](#node-fw0jsmz) |  |
+| 2 | [Tính chất Trung bình & Phương sai mẫu](#node-aytwme7) | [▶ Video 1](https://www.youtube.com/watch?v=8oEGxDhqdME) |
+| 3 | [MGF trung bình mẫu](#node-dg373v9) |  |
+| 4 | [X̄ và S² độc lập](#node-z2xp2q0) |  |
+| 5 | [Bổ đề Chi-square](#node-udtt0nq) |  |
+| 6 | [Chứng minh S² Chi-square](#node-nh8m52t) | [▶ Video 2](https://www.youtube.com/watch?v=V4s75gq78PI) · [▶ Video 3](https://www.youtube.com/watch?v=4QKRIw9ZxL8) · [▶ Video 4](https://www.youtube.com/watch?v=ZqHWCkV8iG0)<br><sub>Ôn nhanh location scale family.</sub><br><sub>Chứng minh X,Y ~ normal độc lập thì X+Y cũng là normal</sub> |
+| 7 | [Độc lập trung bình phương sai](#node-qx3kch2) | [▶ Video 5](https://www.youtube.com/watch?v=VUCJsx5AnYs)<br><sub>Khi nào Cov(Ui, Vr) = 0 tương đương tính độc lập?</sub> |
+| 8 | [Điều kiện độc lập tổ hợp Normal](#node-91dxhtz) |  |
+| 9 | [Độc lập biến chuẩn](#node-l2y727n) |  |
+| 10 | [Độc lập vector qua PDF chung](#node-25t5b1y) |  |
+| 11 | [Hiệp phương sai Độc lập Biến Chuẩn](#node-1d7jfyb) |  |
+| 12 | [Chứng minh độc lập S² X̄](#node-jkt5q0l) |  |
+| 13 | [Phân phối và biến động trung bình mẫu](#node-153vzn2) |  |
+| 14 | [Suy diễn phân phối t](#node-iwzyu9l) |  |
+| 15 | [Phân phối t của Student](#node-isdevob) |  |
+| 16 | [Derive pdf của phân phối t-Student](#node-5eltn4g) | [▶ Video 6](https://www.youtube.com/watch?v=rrOrZFTeyVE) · [▶ Video 7](https://www.youtube.com/watch?v=MRIIRaMOWAs)<br><sub>Làm sao suy ra pdf Student's t từ tỉ số U/√(V/p) (cont)?</sub> |
+| 17 | [Giới hạn momen phân phối t](#node-ouu5cht) |  |
+| 18 | [Phân phối F: Tỉ lệ phương sai](#node-dl1mlxm) |  |
+| 19 | [Phân phối F và Đối xứng Cầu](#node-hd9jnpj) |  |
+| 20 | [Phân phối F và phương sai](#node-ydb31kk) |  |
+| 21 | [Tính chất phân phối F và t](#node-85e946b) |  |
+
+---
+
 <a id="node-lmu32b0"></a>
 
 <br>
@@ -29,6 +62,8 @@
 <a id="node-aytwme7"></a>
 
 ### Tính chất Trung bình & Phương sai mẫu
+
+> ▶ **Video 1/7** bắt đầu ở note này (note 2/21) · [Video 2 ↓](#node-nh8m52t) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/s7hlqf53e8.png" width="80%"></kbd></p>
 
@@ -842,6 +877,8 @@
 
 ###### Chứng minh S² Chi-square
 
+> ▶ **Video 2–4/7** bắt đầu ở note này (note 6/21) · [↑ Video 1](#node-aytwme7) · [Video 5 ↓](#node-qx3kch2) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/ozwzrjiuv89.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/d32ijmy0cdd.png" width="80%"></kbd></p>
@@ -1243,6 +1280,8 @@
 <a id="node-qx3kch2"></a>
 
 ###### Độc lập trung bình phương sai
+
+> ▶ **Video 5/7** bắt đầu ở note này (note 7/21) · [↑ Video 2](#node-nh8m52t) · [Video 6 ↓](#node-5eltn4g) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/900tplcxb4.png" width="80%"></kbd></p>
 
@@ -2337,6 +2376,8 @@
 <a id="node-5eltn4g"></a>
 
 ###### Derive pdf của phân phối t-Student
+
+> ▶ **Video 6–7/7** bắt đầu ở note này (note 16/21) · [↑ Video 5](#node-qx3kch2) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/oweb6o4iaa.png" width="80%"></kbd></p>
 
