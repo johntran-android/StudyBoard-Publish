@@ -8,21 +8,27 @@
 
 ### 🗺️ Bản đồ mục này
 
-**11 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**12 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Thuật toán chọn độ dài bước](#node-1lvaz9p) |
-| 2 | [Thuật toán lặp đạo hàm cấp 1](#node-5f1twtg) |
-| 3 | [Quy trình tìm kiếm đường thẳng](#node-z2ai4wg) |
-| 4 | [Interpolation](#node-0wgi08b) |
-| 5 | [Phương pháp nội suy tìm α](#node-ih52es1) |
-| 6 | [Cubic interpolation](#node-qjezt4u) |
-| 7 | [Initial Step Length](#node-u0gi9ob) |
-| 8 | [A line search algorithm for Wolfe condition](#node-umkxucl) |
-| 9 | [Thuật toán tìm alpha giúp thỏa strong Wolfe conditions](#node-tvwgggg) |
-| 10 | [Zoom algorithm](#node-mfis7p5) |
-| 11 | [Một Số Ghi Chú Về Line Search, Quay Lại Sau](#node-ssfpcl4) |
+| | **Overview of step-length selection algorithms** · Tổng quan về thuật toán chọn độ dài bước |
+| 1 | [Step-length overview — 1D function reduction and descent property](#node-1lvaz9p)<br><sub>Tổng quan độ dài bước — quy về hàm một biến và tính giảm</sub> |
+| 2 | [Step-length overview — iterative approach and derivative orders](#node-5f1twtg)<br><sub>Tổng quan độ dài bước — tiếp cận lặp và bậc đạo hàm</sub> |
+| 3 | [Step-length overview — two-phase procedure: bracketing and selection](#node-z2ai4wg)<br><sub>Tổng quan độ dài bước — quy trình hai giai đoạn: bao vây và chọn</sub> |
+| | **Interpolation methods for step length** · Các phương pháp nội suy chọn độ dài bước |
+| 4 | [Interpolation — quadratic model satisfying the Armijo condition](#node-0wgi08b)<br><sub>Nội suy — mô hình bậc hai thỏa điều kiện Armijo</sub> |
+| 5 | [Interpolation — cubic model using function values at two points](#node-ih52es1)<br><sub>Nội suy — mô hình bậc ba dùng giá trị hàm tại hai điểm</sub> |
+| 6 | [Interpolation — cubic model using directional derivative values](#node-qjezt4u)<br><sub>Nội suy — mô hình bậc ba dùng giá trị đạo hàm theo hướng</sub> |
+| | **Initial step length selection** · Lựa chọn độ dài bước ban đầu |
+| 7 | [Initial step length — selection rules for Newton and other methods](#node-u0gi9ob)<br><sub>Độ dài bước ban đầu — quy tắc chọn cho phương pháp Newton và các phương pháp khác</sub> |
+| | **Algorithms 3.5 & 3.6 — Line search for Wolfe conditions** · Thuật toán 3.5 & 3.6 — Tìm kiếm đường thẳng cho điều kiện Wolfe |
+| 8 | [Algorithms 3.5 & 3.6 — overview and Wolfe conditions](#node-umkxucl)<br><sub>Thuật toán 3.5 & 3.6 — tổng quan và các điều kiện Wolfe</sub> |
+| 9 | [Algorithms 3.5 & 3.6 — algorithm 3.5: bracketing phase](#node-tvwgggg)<br><sub>Thuật toán 3.5 & 3.6 — thuật toán 3.5: giai đoạn bao vây</sub> |
+| 10 | [Algorithms 3.5 & 3.6 — algorithm 3.6: zoom algorithm](#node-mfis7p5)<br><sub>Thuật toán 3.5 & 3.6 — thuật toán 3.6: thuật toán zoom</sub> |
+| | **Practical remarks on line search** · Các lưu ý thực tế về tìm kiếm đường thẳng |
+| 11 | [Line search remarks — supplementary notes on implementation (1/2)](#node-ssfpcl4)<br><sub>Lưu ý tìm kiếm đường thẳng — ghi chú bổ sung khi cài đặt (1/2)</sub> |
+| 12 | [Line search remarks — supplementary notes on implementation (2/2)](#node-ih9txzp)<br><sub>Lưu ý tìm kiếm đường thẳng — ghi chú bổ sung khi cài đặt (2/2)</sub> |
 
 ---
 
@@ -35,7 +41,8 @@
 
 <a id="node-1lvaz9p"></a>
 
-## Thuật toán chọn độ dài bước
+## Step-length overview — 1D function reduction and descent property
+<sub>Tổng quan độ dài bước — quy về hàm một biến và tính giảm</sub>
 
 <p align="center"><kbd><img src="assets/9tsliw6pwrg.png" width="80%"></kbd></p>
 
@@ -100,7 +107,8 @@
 
 <a id="node-5f1twtg"></a>
 
-### Thuật toán lặp đạo hàm cấp 1
+### Step-length overview — iterative approach and derivative orders
+<sub>Tổng quan độ dài bước — tiếp cận lặp và bậc đạo hàm</sub>
 
 <p align="center"><kbd><img src="assets/gac3zg85ao.png" width="80%"></kbd></p>
 
@@ -124,7 +132,8 @@
 
 <a id="node-z2ai4wg"></a>
 
-#### Quy trình tìm kiếm đường thẳng
+#### Step-length overview — two-phase procedure: bracketing and selection
+<sub>Tổng quan độ dài bước — quy trình hai giai đoạn: bao vây và chọn</sub>
 
 <p align="center"><kbd><img src="assets/cr0jly42wwq.png" width="80%"></kbd></p>
 
@@ -142,7 +151,8 @@
 
 <a id="node-0wgi08b"></a>
 
-##### Interpolation
+##### Interpolation — quadratic model satisfying the Armijo condition
+<sub>Nội suy — mô hình bậc hai thỏa điều kiện Armijo</sub>
 
 <p align="center"><kbd><img src="assets/ehkihh1h7n9.png" width="80%"></kbd></p>
 
@@ -218,13 +228,14 @@
 >
 > Bài viết của bạn thể hiện sự hiểu biết vượt trội, với các giải thích sâu sắc và đạo hàm chi tiết, thể hiện rõ ràng sự nắm vững kiến thức. Tuy nhiên, bạn đã bỏ sót một điểm quan trọng mà tác giả nhấn mạnh là mục tiêu "hiệu quả" của thuật toán trong việc giảm thiểu tính toán đạo hàm.
 
-**🔗 See also:** [Điều kiện giảm đủ Armijo](./31_line_search_method_step_length.md#node-c14ii57) · [Điều kiện Wolfe và Wolfe mạnh](./31_line_search_method_step_length.md#node-7kgcs2p)
+**🔗 See also:** [Sufficient decrease — armijo condition definition and meaning](./31_line_search_method_step_length.md#node-c14ii57) · [Wolfe conditions — strong Wolfe conditions definition](./31_line_search_method_step_length.md#node-7kgcs2p)
 
 <br>
 
 <a id="node-ih52es1"></a>
 
-###### Phương pháp nội suy tìm α
+###### Interpolation — cubic model using function values at two points
+<sub>Nội suy — mô hình bậc ba dùng giá trị hàm tại hai điểm</sub>
 
 <p align="center"><kbd><img src="assets/hakrq019h5g.png" width="80%"></kbd></p>
 
@@ -270,7 +281,8 @@
 
 <a id="node-qjezt4u"></a>
 
-###### Cubic interpolation
+###### Interpolation — cubic model using directional derivative values
+<sub>Nội suy — mô hình bậc ba dùng giá trị đạo hàm theo hướng</sub>
 
 <p align="center"><kbd><img src="assets/rxjlnppx5n.png" width="80%"></kbd></p>
 
@@ -323,7 +335,8 @@
 
 <a id="node-u0gi9ob"></a>
 
-###### Initial Step Length
+###### Initial step length — selection rules for Newton and other methods
+<sub>Độ dài bước ban đầu — quy tắc chọn cho phương pháp Newton và các phương pháp khác</sub>
 
 <p align="center"><kbd><img src="assets/1136ianc1vsq.png" width="80%"></kbd></p>
 
@@ -457,7 +470,8 @@
 
 <a id="node-umkxucl"></a>
 
-###### A line search algorithm for Wolfe condition
+###### Algorithms 3.5 & 3.6 — overview and Wolfe conditions
+<sub>Thuật toán 3.5 & 3.6 — tổng quan và các điều kiện Wolfe</sub>
 
 <p align="center"><kbd><img src="assets/v52auk7v299.png" width="80%"></kbd></p>
 
@@ -496,13 +510,14 @@
 >
 > Ghi chú của bạn giải thích rất chi tiết và chính xác về các điều kiện Wolfe, cung cấp nền tảng vững chắc cho thuật toán. Tuy nhiên, mô tả về giai đoạn "zoom" thứ hai còn thiếu một chi tiết quan trọng: thuật toán giảm dần kích thước của khoảng tìm kiếm để xác định độ dài bước chấp nhận được.
 
-**🔗 See also:** [Điều kiện Wolfe và Wolfe mạnh](./31_line_search_method_step_length.md#node-7kgcs2p)
+**🔗 See also:** [Wolfe conditions — strong Wolfe conditions definition](./31_line_search_method_step_length.md#node-7kgcs2p)
 
 <br>
 
 <a id="node-tvwgggg"></a>
 
-###### Thuật toán tìm alpha giúp thỏa strong Wolfe conditions
+###### Algorithms 3.5 & 3.6 — algorithm 3.5: bracketing phase
+<sub>Thuật toán 3.5 & 3.6 — thuật toán 3.5: giai đoạn bao vây</sub>
 
 <p align="center"><kbd><img src="assets/qsjjd8sd5.png" width="80%"></kbd></p>
 
@@ -553,7 +568,8 @@
 
 <a id="node-mfis7p5"></a>
 
-###### Zoom algorithm
+###### Algorithms 3.5 & 3.6 — algorithm 3.6: zoom algorithm
+<sub>Thuật toán 3.5 & 3.6 — thuật toán 3.6: thuật toán zoom</sub>
 
 <p align="center"><kbd><img src="assets/sz9obfr7li.png" width="80%"></kbd></p>
 
@@ -603,7 +619,8 @@
 
 <a id="node-ssfpcl4"></a>
 
-###### Một Số Ghi Chú Về Line Search, Quay Lại Sau
+###### Line search remarks — supplementary notes on implementation (1/2)
+<sub>Lưu ý tìm kiếm đường thẳng — ghi chú bổ sung khi cài đặt (1/2)</sub>
 
 <p align="center"><kbd><img src="assets/ms72z6c4sm.png" width="80%"></kbd></p>
 
@@ -613,6 +630,9 @@
 <br>
 
 <a id="node-ih9txzp"></a>
+
+###### Line search remarks — supplementary notes on implementation (2/2)
+<sub>Lưu ý tìm kiếm đường thẳng — ghi chú bổ sung khi cài đặt (2/2)</sub>
 
 <p align="center"><kbd><img src="assets/2txlz11m7n9.png" width="80%"></kbd></p>
 
