@@ -94,7 +94,7 @@
 > - Giả định W >> số unit áp dụng cho các mạng đầy đủ (dense) hoặc có độ kết nối cao; sách gốc có ghi chú một ngoại lệ nhỏ là với các mạng có liên kết cực kỳ thưa (very sparse connections), chi phí tính toán có thể không hoàn toàn bị thống trị bởi W.
 > - Với sai phân trung tâm (central differences), sai số cắt cụt giảm theo O(ε²) thay vì O(ε) như sai phân tiến, nên độ chính xác tăng nhanh hơn đáng kể với cùng một độ lớn của ε.
 
-**🔗 See also:** [Feed-Forward Network Unit Activation](./531_evaluation_of_error_function_derivatives.md#node-krbtnm2) · [Weight Derivative Evaluation](./531_evaluation_of_error_function_derivatives.md#node-noaxia8)
+**🔗 See also:** [General backpropagation — forward activation formulas](./531_evaluation_of_error_function_derivatives.md#node-krbtnm2) · [General backpropagation — derivation of the backpropagation formula](./531_evaluation_of_error_function_derivatives.md#node-noaxia8)
 
 <br>
 
