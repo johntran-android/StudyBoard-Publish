@@ -12,11 +12,15 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Variance of the Predictive Distribution](#node-w88dcdy) |
-| 2 | [Figure 3.8 Predictive Distribution](#node-caeueak) |
-| 3 | [Covariance of Predictive Distributions](#node-yslp52z) |
-| 4 | [Localized Basis Functions and Gaussian Processes](#node-mj6gazr) |
-| 5 | [Suy luận w và beta](#node-z7uy925) |
+| | **Decomposition of predictive variance** · Phân tách phương sai dự đoán |
+| 1 | [Predictive variance — noise and parameter uncertainty components](#node-w88dcdy)<br><sub>Phương sai dự đoán — thành phần nhiễu và độ bất định tham số</sub> |
+| | **Example — predictive distribution for sinusoidal data** · Ví dụ — phân phối dự đoán cho dữ liệu hàm sin |
+| 2 | [Sinusoidal example — pointwise mean and variance (Figure 3.8)](#node-caeueak)<br><sub>Ví dụ hàm sin — kỳ vọng và phương sai từng điểm (Hình 3.8)</sub> |
+| 3 | [Sinusoidal example — covariance across inputs and function samples](#node-yslp52z)<br><sub>Ví dụ hàm sin — hiệp phương sai giữa các điểm và mẫu hàm</sub> |
+| | **Limitations of localized basis functions** · Hạn chế của các hàm cơ sở cục bộ |
+| 4 | [Localized basis functions — unwarranted confidence far from data](#node-mj6gazr)<br><sub>Hàm cơ sở cục bộ — sự tự tin thiếu căn cứ xa dữ liệu</sub> |
+| | **Unknown noise precision** · Độ chính xác nhiễu chưa biết |
+| 5 | [Unknown precision — joint inference for w and β via normal-gamma prior](#node-z7uy925)<br><sub>Độ chính xác chưa biết — suy luận w và β qua tiên nghiệm chuẩn-gamma</sub> |
 
 ---
 
@@ -260,13 +264,14 @@
 >
 > Ghi chú cực kỳ chất lượng, thể hiện tư duy sâu sắc khi liên hệ hệ thống giữa thống kê cổ điển (Casella) và trường phái Bayes để tự chứng minh chi tiết công thức (3.59). Bạn có thể làm rõ thêm rằng việc tìm phân phối dự báo (predictive distribution) vượt trội hơn chỉ tính kỳ vọng E[y(w,x)] ở chỗ nó định lượng được cả độ bất định (variance) của dự báo.
 
-**🔗 See also:** [Optimal Prediction with Gaussian Noise](./311_maximum_likelihood_and_least_squares.md#node-wsglxqn) · [Bayesian Linear Regression Posterior Update](./331_bayesian_linear_regression.md#node-fv65lte) · [Phân bố tiên nghiệm và hậu nghiệm](./233_bayess_theorem_for_gaussian_variables.md#node-zswmsts) · [Predictive Distribution with Hyperpriors](./35_evidence_approximation.md#node-0sy5yof) · [Bayesian Logistic Regression](./45_bayesian_logistic_regression.md#node-1plrjxe)
+**🔗 See also:** [Gaussian noise — optimal prediction under squared loss](./311_maximum_likelihood_and_least_squares.md#node-wsglxqn) · [Posterior distribution — derivation: conjugate Gaussian update](./331_bayesian_linear_regression.md#node-fv65lte) · [Bayes' theorem — prior to posterior summary](./233_bayess_theorem_for_gaussian_variables.md#node-zswmsts) · [Evidence framework — step (1/3): fully Bayesian predictive distribution](./35_evidence_approximation.md#node-0sy5yof) · [Section 4.5 — motivation: intractability of exact inference](./45_bayesian_logistic_regression.md#node-1plrjxe)
 
 <br>
 
 <a id="node-w88dcdy"></a>
 
-## Variance of the Predictive Distribution
+## Predictive variance — noise and parameter uncertainty components
+<sub>Phương sai dự đoán — thành phần nhiễu và độ bất định tham số</sub>
 
 <p align="center"><kbd><img src="assets/fw0rljvk7ng.png" width="80%"></kbd></p>
 
@@ -297,13 +302,14 @@
 >
 > Và gs cho biết đại ý là, khi data size (N) tăng lên thì cái cục này (variance của posteriori) luôn giảm. Do đó, khi N → ∞ thì variance của predictive distribution của còn là do variance của noise thôi.
 
-**🔗 See also:** [Convolution hai Gaussian](./233_bayess_theorem_for_gaussian_variables.md#node-15ryxvq)
+**🔗 See also:** [Marginal distribution p(y) — convolution interpretation when A = I](./233_bayess_theorem_for_gaussian_variables.md#node-15ryxvq)
 
 <br>
 
 <a id="node-caeueak"></a>
 
-### Figure 3.8 Predictive Distribution
+### Sinusoidal example — pointwise mean and variance (Figure 3.8)
+<sub>Ví dụ hàm sin — kỳ vọng và phương sai từng điểm (Hình 3.8)</sub>
 
 <p align="center"><kbd><img src="assets/2f02hs8ehvy.png" width="80%"></kbd></p>
 
@@ -565,7 +571,8 @@
 
 <a id="node-yslp52z"></a>
 
-#### Covariance of Predictive Distributions
+#### Sinusoidal example — covariance across inputs and function samples
+<sub>Ví dụ hàm sin — hiệp phương sai giữa các điểm và mẫu hàm</sub>
 
 <p align="center"><kbd><img src="assets/oeqagrldmv.png" width="80%"></kbd></p>
 
@@ -819,13 +826,14 @@
 >
 > Excellent note with exceptionally clear intuition and rigorous mathematical derivation of the covariance between predictions. To make it even better, you could explicitly mention that the smoothness also depends on the choice of continuous basis functions, such as Gaussians.
 
-**🔗 See also:** [Ma trận Hiệp Phương Sai](./1212_probability_densities_expectations_covariances.md#node-jrsj465) · [Covariance and the Equivalent Kernel](./333_equivalent_kernel.md#node-fpm5jlu)
+**🔗 See also:** [Variance and covariance — covariance matrix for random vectors](./1212_probability_densities_expectations_covariances.md#node-jrsj465) · [Predictive covariance — connection to the equivalent kernel](./333_equivalent_kernel.md#node-fpm5jlu)
 
 <br>
 
 <a id="node-mj6gazr"></a>
 
-##### Localized Basis Functions and Gaussian Processes
+##### Localized basis functions — unwarranted confidence far from data
+<sub>Hàm cơ sở cục bộ — sự tự tin thiếu căn cứ xa dữ liệu</sub>
 
 <p align="center"><kbd><img src="assets/nr1fs0rjdv.png" width="80%"></kbd></p>
 
@@ -849,7 +857,8 @@
 
 <a id="node-z7uy925"></a>
 
-###### Suy luận w và beta
+###### Unknown precision — joint inference for w and β via normal-gamma prior
+<sub>Độ chính xác chưa biết — suy luận w và β qua tiên nghiệm chuẩn-gamma</sub>
 
 <p align="center"><kbd><img src="assets/hcotn64jjo.png" width="80%"></kbd></p>
 
