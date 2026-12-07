@@ -12,16 +12,21 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Bài toán Least-Squares](#node-ot9v1dc) |
-| 2 | [Đạo hàm bình phương tối thiểu](#node-woorrym) |
-| 3 | [Gradient và Hessian của f(x)](#node-rhbo48g) |
-| 4 | [Hessian miễn phí Least-square](#node-4tij0lf) |
-| 5 | [Các thuật toán Least-Square](#node-eia5ld9) |
-| 6 | [Tối ưu tham số mô hình thuốc](#node-j9mpkfv) |
-| 7 | [Bài toán bình phương nhỏ nhất](#node-b2j64k7) |
-| 8 | [Mô hình hồi quy cố định và chuẩn](#node-c4csdge) |
-| 9 | [Cơ sở thống kê Bình phương nhỏ nhất](#node-c5vpak7) |
-| 10 | [MLE và Bình phương tối thiểu](#node-i4dullp) |
+| | **Least-squares problem formulation** · Dạng bài toán bình phương cực tiểu |
+| 1 | [Problem formulation — definition and objective function](#node-ot9v1dc)<br><sub>Dạng bài toán — định nghĩa và hàm mục tiêu</sub> |
+| | **Derivatives of the least-squares objective** · Đạo hàm của hàm mục tiêu bình phương cực tiểu |
+| 2 | [Derivatives of f(x) — residual vector and Jacobian matrix](#node-woorrym)<br><sub>Đạo hàm của f(x) — vector phần dư và ma trận Jacobian</sub> |
+| 3 | [Derivatives of f(x) — gradient and Hessian formulas (10.4)–(10.5)](#node-rhbo48g)<br><sub>Đạo hàm của f(x) — công thức gradient và Hessian (10.4)–(10.5)</sub> |
+| 4 | [Derivatives of f(x) — structure and cost of the Hessian](#node-4tij0lf)<br><sub>Đạo hàm của f(x) — cấu trúc và chi phí tính Hessian</sub> |
+| | **Overview of least-squares algorithms** · Tổng quan các thuật toán bình phương cực tiểu |
+| 5 | [Algorithmic overview — line search, trust region, and quasi-Newton](#node-eia5ld9)<br><sub>Tổng quan thuật toán — line search, trust region và quasi-Newton</sub> |
+| | **Data fitting and fixed regressor model** · Khớp dữ liệu và mô hình hồi quy cố định |
+| 6 | [Data fitting — example: drug concentration parameter estimation](#node-j9mpkfv)<br><sub>Khớp dữ liệu — ví dụ: ước lượng tham số nồng độ thuốc</sub> |
+| 7 | [Data fitting — curve fitting formulation and Figure 10.1](#node-b2j64k7)<br><sub>Khớp dữ liệu — đặt bài toán khớp đường cong và Hình 10.1</sub> |
+| 8 | [Data fitting — fixed regressor model and noise assumptions](#node-c4csdge)<br><sub>Khớp dữ liệu — mô hình hồi quy cố định và giả định nhiễu</sub> |
+| | **Statistical foundation via maximum likelihood estimation** · Cơ sở thống kê qua ước lượng hợp lý cực đại |
+| 9 | [MLE foundation — error formulation and i.i.d. assumption](#node-c5vpak7)<br><sub>Cơ sở MLE — thiết lập sai số và giả định i.i.d.</sub> |
+| 10 | [MLE foundation — deriving least squares under Gaussian noise](#node-i4dullp)<br><sub>Cơ sở MLE — suy biến ra bình phương cực tiểu dưới nhiễu Gauss</sub> |
 
 ---
 
@@ -34,7 +39,8 @@
 
 <a id="node-ot9v1dc"></a>
 
-## Bài toán Least-Squares
+## Problem formulation — definition and objective function
+<sub>Dạng bài toán — định nghĩa và hàm mục tiêu</sub>
 
 <p align="center"><kbd><img src="assets/d9ezqpnr52o.png" width="80%"></kbd></p>
 
@@ -51,13 +57,14 @@
 >
 > Và chương này mình sẽ học các thuật toán mạnh mẽ để giải bài toán này
 
-**🔗 See also:** [The Gauss-Newton Method](./103_algorithms_for_nonlinear_least_squares_problem.md#node-76os6gb)
+**🔗 See also:** [Gauss-Newton — motivation: linear versus nonlinear least-squares](./103_algorithms_for_nonlinear_least_squares_problem.md#node-76os6gb)
 
 <br>
 
 <a id="node-woorrym"></a>
 
-### Đạo hàm bình phương tối thiểu
+### Derivatives of f(x) — residual vector and Jacobian matrix
+<sub>Đạo hàm của f(x) — vector phần dư và ma trận Jacobian</sub>
 
 <p align="center"><kbd><img src="assets/492tqs433sg.png" width="80%"></kbd></p>
 
@@ -101,13 +108,14 @@
 >
 > Bài làm thể hiện sự hiểu biết sâu sắc về mối quan hệ giữa hàm mục tiêu least-squares, vector dư và ma trận Jacobian. Tuy nhiên, cần chú ý hơn đến tính chính xác trong ký hiệu, đặc biệt là khi định nghĩa các hàng của Jacobian liên quan đến chuyển vị của vector gradient.
 
-**🔗 See also:** [Optimal x* Solution](./102_linear_least_square_problem.md#node-4qw5hsw)
+**🔗 See also:** [QR factorization — derivation of optimal solution](./102_linear_least_square_problem.md#node-4qw5hsw)
 
 <br>
 
 <a id="node-rhbo48g"></a>
 
-#### Gradient và Hessian của f(x)
+#### Derivatives of f(x) — gradient and Hessian formulas (10.4)–(10.5)
+<sub>Đạo hàm của f(x) — công thức gradient và Hessian (10.4)–(10.5)</sub>
 
 <p align="center"><kbd><img src="assets/rrqbxllnbwf.png" width="80%"></kbd></p>
 
@@ -243,13 +251,14 @@
 > - Sử dụng phương pháp vi phân (differential method) từ khóa học MIT 18s096 để chứng minh ∇(xTx) = 2x.
 > - Nhận định J(x)TJ(x) là tổng của các ma trận hạng 1 Σi {∇ri(x) ∇ri(x)T}.
 
-**🔗 See also:** [Optimal x* Solution](./102_linear_least_square_problem.md#node-4qw5hsw)
+**🔗 See also:** [QR factorization — derivation of optimal solution](./102_linear_least_square_problem.md#node-4qw5hsw)
 
 <br>
 
 <a id="node-4tij0lf"></a>
 
-##### Hessian miễn phí Least-square
+##### Derivatives of f(x) — structure and cost of the Hessian
+<sub>Đạo hàm của f(x) — cấu trúc và chi phí tính Hessian</sub>
 
 <p align="center"><kbd><img src="assets/d1le3t0879d.png" width="80%"></kbd></p>
 
@@ -269,13 +278,14 @@
 >
 > Bạn đã nắm bắt rất tốt điểm mấu chốt về việc tính toán phần Hessian "miễn phí" trong bài toán least-squares và ý nghĩa của nó trong các thuật toán tối ưu. Phần giải thích mối liên hệ với phương pháp Newton và quasi-Newton rất sâu sắc và chính xác.
 
-**🔗 See also:** [The Gauss-Newton Method](./103_algorithms_for_nonlinear_least_squares_problem.md#node-76os6gb) · [Gauss-Newton Method Approximation](./103_algorithms_for_nonlinear_least_squares_problem.md#node-2yk17h9)
+**🔗 See also:** [Gauss-Newton — motivation: linear versus nonlinear least-squares](./103_algorithms_for_nonlinear_least_squares_problem.md#node-76os6gb) · [Gauss-Newton — derivation: hessian approximation](./103_algorithms_for_nonlinear_least_squares_problem.md#node-2yk17h9)
 
 <br>
 
 <a id="node-eia5ld9"></a>
 
-###### Các thuật toán Least-Square
+###### Algorithmic overview — line search, trust region, and quasi-Newton
+<sub>Tổng quan thuật toán — line search, trust region và quasi-Newton</sub>
 
 <p align="center"><kbd><img src="assets/u8ise2jgvf.png" width="80%"></kbd></p>
 
@@ -295,7 +305,8 @@
 
 <a id="node-j9mpkfv"></a>
 
-###### Tối ưu tham số mô hình thuốc
+###### Data fitting — example: drug concentration parameter estimation
+<sub>Khớp dữ liệu — ví dụ: ước lượng tham số nồng độ thuốc</sub>
 
 <p align="center"><kbd><img src="assets/zu3idaurjnb.png" width="80%"></kbd></p>
 
@@ -327,7 +338,8 @@
 
 <a id="node-b2j64k7"></a>
 
-###### Bài toán bình phương nhỏ nhất
+###### Data fitting — curve fitting formulation and Figure 10.1
+<sub>Khớp dữ liệu — đặt bài toán khớp đường cong và Hình 10.1</sub>
 
 <p align="center"><kbd><img src="assets/urziyx0picq.png" width="80%"></kbd></p>
 
@@ -359,7 +371,8 @@
 
 <a id="node-c4csdge"></a>
 
-###### Mô hình hồi quy cố định và chuẩn
+###### Data fitting — fixed regressor model and noise assumptions
+<sub>Khớp dữ liệu — mô hình hồi quy cố định và giả định nhiễu</sub>
 
 <p align="center"><kbd><img src="assets/fmuzzcyct1b.png" width="80%"></kbd></p>
 
@@ -409,7 +422,8 @@
 
 <a id="node-c5vpak7"></a>
 
-###### Cơ sở thống kê Bình phương nhỏ nhất
+###### MLE foundation — error formulation and i.i.d. assumption
+<sub>Cơ sở MLE — thiết lập sai số và giả định i.i.d.</sub>
 
 <p align="center"><kbd><img src="assets/qrfswdcrsh.png" width="80%"></kbd></p>
 
@@ -523,7 +537,8 @@
 
 <a id="node-i4dullp"></a>
 
-###### MLE và Bình phương tối thiểu
+###### MLE foundation — deriving least squares under Gaussian noise
+<sub>Cơ sở MLE — suy biến ra bình phương cực tiểu dưới nhiễu Gauss</sub>
 
 <p align="center"><kbd><img src="assets/pwckl8v5vva.png" width="80%"></kbd></p>
 
