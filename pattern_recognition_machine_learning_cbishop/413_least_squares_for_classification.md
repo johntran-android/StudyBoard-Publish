@@ -3,6 +3,23 @@
 📊 **Progress:** `7` Notes | `13` Screenshots | `7` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**7 note · 5 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Least Squares for Classification](#node-x9x7ogh) · ▶ [Video 1: Least Squares for Classification](https://www.youtube.com/watch?v=PN_OLQMByOU)
+2. [Multi-Class Linear Discriminant Functions](#node-he440qv)
+3. [Sum-of-Squares Error Matrix Form](#node-qd3bhn2) · ▶ [Video 2: Sum-of-Squares Error Matrix Form](https://www.youtube.com/watch?v=AvNmmtQ7ZiA)
+4. [Least Squares Discriminant Function](#node-uez5xzu) · ▶ [Video 3: Cách tính đạo hàm ma trận để tìm nghiệm W̃ = X̃⁺T?](https://www.youtube.com/watch?v=CsOAZYm9BHE)
+5. [Linear Constraints in Least-Squares](#node-rcpu27f)
+6. [Least Squares for Classification](#node-juvn8qj) · ▶ [Video 4: Dự đoán "Quá đúng" lại bị SSE phạt nặng, hạn chế của mô hình phân loại tuyến tính theo least square](https://www.youtube.com/watch?v=D1LgZ77Hxgs)
+7. [Limitations of Least Squares Classification](#node-axnutml) · ▶ [Video 5: Limitations of Least Squares Classification](https://www.youtube.com/watch?v=TSv9sh-O1Os)
+
+---
+
 <a id="node-f00j3uu"></a>
 
 <br>
@@ -10,6 +27,8 @@
 <a id="node-x9x7ogh"></a>
 
 ## Least Squares for Classification
+
+> ▶ **Video 1/5** bắt đầu ở note này (note 1/7) · [Video 2 ↓](#node-qd3bhn2) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/9h4ptfhdxbi.png" width="80%"></kbd></p>
 
@@ -211,6 +230,8 @@
 
 #### Sum-of-Squares Error Matrix Form
 
+> ▶ **Video 2/5** bắt đầu ở note này (note 3/7) · [↑ Video 1](#node-x9x7ogh) · [Video 3 ↓](#node-uez5xzu) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/3mxhdb46h4v.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/bjzi5x0dkpr.png" width="80%"></kbd></p>
@@ -344,6 +365,8 @@
 <a id="node-uez5xzu"></a>
 
 ##### Least Squares Discriminant Function
+
+> ▶ **Video 3/5** bắt đầu ở note này (note 4/7) · [↑ Video 2](#node-qd3bhn2) · [Video 4 ↓](#node-juvn8qj) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/brg555p8hnb.png" width="80%"></kbd></p>
 
@@ -551,6 +574,8 @@
 
 ###### Least Squares for Classification
 
+> ▶ **Video 4/5** bắt đầu ở note này (note 6/7) · [↑ Video 3](#node-uez5xzu) · [Video 5 ↓](#node-axnutml) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/sui8zy6p7ha.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/l4mhg86g6b.png" width="80%"></kbd></p>
@@ -646,6 +671,8 @@
 <a id="node-axnutml"></a>
 
 ###### Limitations of Least Squares Classification
+
+> ▶ **Video 5/5** bắt đầu ở note này (note 7/7) · [↑ Video 4](#node-juvn8qj) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/blrzsb1wp19.png" width="80%"></kbd></p>
 
