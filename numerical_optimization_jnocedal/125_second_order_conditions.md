@@ -3,6 +3,32 @@
 📊 **Progress:** `14` Notes | `26` Screenshots | `14` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**14 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Tập linearized feasible direction](#node-169mbi2) |  |
+| 2 | [Điều kiện tối ưu bậc hai](#node-g3ykkko) |  |
+| 3 | [Definition of the Critical Cone](#node-jebihq1) |  |
+| 4 | [Điều kiện bậc hai (bản sao) (bản sao)](#node-yaiknjh) |  |
+| 5 | [The Critical Cone in Constrained Optimization](#node-d7g2kxg) |  |
+| 6 | [Second-Order Necessary Conditions](#node-65rewas) |  |
+| 7 | [Second-Order Sufficient Conditions](#node-dxoyw3c) |  |
+| 8 | [Second-Order Sufficient Condition Proof](#node-o77d3vi) |  |
+| 9 | [Quadratic Growth Proof by Contradiction](#node-tn1n933) |  |
+| 10 | [Lagrangian Function and Taylor Approximation](#node-g5d51xq) |  |
+| 11 | [Điều kiện tối ưu KKT](#node-hl4nx39) |  |
+| 12 | [Example 12.9 Nonconvex Constrained Optimization](#node-em6wh1p) |  |
+| 13 | [Second-Order Conditions and Projected Hessians](#node-fe62xya) | [▶ Video 1](https://youtu.be/oS8uhtEOI9w) |
+| 14 | [Bản chất phân rã QR](#node-cok7zlx) |  |
+
+---
+
 <a id="node-8arnxqj"></a>
 
 <br>
@@ -1826,6 +1852,8 @@ abla c_i(x^*)^T w$ và nó chỉ triệt tiêu khi nhân với $\lambda_i^*$ tro
 <a id="node-fe62xya"></a>
 
 ###### Second-Order Conditions and Projected Hessians
+
+> ▶ **Video 1/1** bắt đầu ở note này (note 13/14) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/y0ni60kah9a.png" width="80%"></kbd></p>
 
