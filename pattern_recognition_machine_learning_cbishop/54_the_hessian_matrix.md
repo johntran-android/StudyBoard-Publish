@@ -12,9 +12,11 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [5.4 The Hessian Matrix](#node-ncnn80q) |  |
-| 2 | [5.4.1 Diagonal Approximation](#node-oap5h48) |  |
-| 3 | [5.4.1 Diagonal Approximation (bản sao)](#node-3pv5vv4) | [▶ Video 1](https://www.youtube.com/watch?v=0ZCEjdG0CXs)<br><sub>Làm sao tính xấp xỉ đường chéo ma trận Hessian bằng backprop?</sub> |
+| | **Section 5.4 — The Hessian matrix** · Mục 5.4 — Ma trận Hessian | |
+| 1 | [Section 5.4 — role and computational complexity](#node-ncnn80q)<br><sub>Mục 5.4 — vai trò và độ phức tạp tính toán</sub> |  |
+| | **Section 5.4.1 — Diagonal approximation** · Mục 5.4.1 — Xấp xỉ đường chéo | |
+| 2 | [Section 5.4.1 — second derivatives with respect to weights](#node-oap5h48)<br><sub>Mục 5.4.1 — đạo hàm bậc hai theo trọng số</sub> |  |
+| 3 | [Section 5.4.1 — multivariable chain rule for diagonal elements](#node-3pv5vv4)<br><sub>Mục 5.4.1 — quy tắc chuỗi nhiều biến cho các phần tử đường chéo</sub> | [▶ Video 1](https://www.youtube.com/watch?v=0ZCEjdG0CXs)<br><sub>Làm sao tính xấp xỉ đường chéo ma trận Hessian bằng backprop?</sub> |
 
 ---
 
@@ -24,7 +26,8 @@
 
 <a id="node-ncnn80q"></a>
 
-## 5.4 The Hessian Matrix
+## Section 5.4 — role and computational complexity
+<sub>Mục 5.4 — vai trò và độ phức tạp tính toán</sub>
 
 <p align="center"><kbd><img src="assets/bwmt6e9iu4.png" width="80%"></kbd></p>
 
@@ -60,7 +63,8 @@
 
 <a id="node-oap5h48"></a>
 
-### 5.4.1 Diagonal Approximation
+### Section 5.4.1 — second derivatives with respect to weights
+<sub>Mục 5.4.1 — đạo hàm bậc hai theo trọng số</sub>
 
 <p align="center"><kbd><img src="assets/vis49nchcxg.png" width="80%"></kbd></p>
 
@@ -457,13 +461,14 @@
 > **💡 Deeper notes**
 > - Để đi từ (5.80) sang (5.81) (xấp xỉ đường chéo của LeCun), người ta giả định bỏ qua các phần tử ngoài đường chéo ∂²En/(∂a_k ∂a_k') khi k ≠ k', khi đó tổng kép Σ_k Σ_k' rút gọn chỉ còn tổng đơn Σ_k với w_kj².
 
-**🔗 See also:** [Feed-Forward Network Unit Activation](./531_evaluation_of_error_function_derivatives.md#node-krbtnm2) · [Weight Derivative Evaluation](./531_evaluation_of_error_function_derivatives.md#node-noaxia8)
+**🔗 See also:** [General backpropagation — forward activation formulas](./531_evaluation_of_error_function_derivatives.md#node-krbtnm2) · [General backpropagation — derivation of the backpropagation formula](./531_evaluation_of_error_function_derivatives.md#node-noaxia8)
 
 <br>
 
 <a id="node-3pv5vv4"></a>
 
-#### 5.4.1 Diagonal Approximation (bản sao)
+#### Section 5.4.1 — multivariable chain rule for diagonal elements
+<sub>Mục 5.4.1 — quy tắc chuỗi nhiều biến cho các phần tử đường chéo</sub>
 
 > ▶ **Video 1/1** bắt đầu ở note này (note 3/3) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
