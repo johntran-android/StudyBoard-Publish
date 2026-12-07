@@ -3,6 +3,61 @@
 📊 **Progress:** `42` Notes | `46` Screenshots | `6` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**39 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 39 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Phép biến đổi tuyến tính](#node-2ifu2ab) |
+| 2 | [Phép chiếu tuyến tính](#node-17j28cf) |
+| 3 | [Definition of Linear Transformation](#node-n59g2fq) |
+| 4 | [Phép chiếu tuyến tính](#node-2ewq5i7) |
+| 5 | [Linear Transformation Definition](#node-5ktt0ak) |
+| 6 | [Shifting the Plane by Vector](#node-w1s2trw) |
+| 7 | [Điều kiện T(0) = 0](#node-8mv83on) |
+| 8 | [Linear Transformations Definition and Examples](#node-zkwc39d) |
+| 9 | [Tính tuyến tính phép quay](#node-qb4rg1x) |
+| 10 | [Phép quay tuyến tính](#node-ddjs2et) |
+| 11 | [Biến đổi tuyến tính T(v)=Av](#node-4edxf5b) |
+| 12 | [Matrix as a Linear Transformation](#node-yyj98pn) |
+| 13 | [Phép biến đổi ma trận](#node-qni03lt) |
+| 14 | [Phép đối xứng trục x1](#node-x1h1ipi) |
+| 15 | [Linear Transformation và Ma trận A](#node-mmmf0ry) |
+| 16 | [Biến đổi tuyến tính R³-R²](#node-hq77v9o) |
+| 17 | [Thông tin xác định T(v)](#node-9m549zv) |
+| 18 | [Ánh xạ trên hệ cơ sở](#node-k383lp9) |
+| 19 | [Xác định T(v) từ cơ sở](#node-ejwe87r) |
+| 20 | [Bản chất tọa độ vector](#node-jwydmmm) |
+| 21 | [Tọa độ và cơ sở](#node-1xr0jg6) |
+| 22 | [Tọa độ theo cơ sở](#node-ha6l1ts) |
+| 23 | [Matrix of a Linear Transformation](#node-202axmm) |
+| 24 | [Ma trận biến đổi tuyến tính](#node-qq4gawx) |
+| 25 | [Ma trận phép chiếu](#node-tmk2dxd) |
+| 26 | [Ma trận biến đổi tọa độ](#node-obcha20) |
+| 27 | [Diagonal Matrix from Eigenvector Basis](#node-bq2tfnb) |
+| 28 | [Ma trận chiếu dạng chéo](#node-gpobtjy) |
+| 29 | [Ma trận chiếu Standard Basis](#node-qeuh56q) |
+| 30 | [Ma trận phép chiếu](#node-y66rkbv) |
+| 31 | [Cơ sở ma trận chiếu](#node-vfxfgb7) |
+| 32 | [Quy tắc tìm ma trận A](#node-pcg8p5q) |
+| 33 | [Cột của ma trận biến đổi](#node-91jmcck) |
+| 34 | [Ma trận biến đổi A](#node-b8webyn) |
+| 35 | [Ma trận phép chiếu](#node-yqgkqso) |
+| 36 | [Differentiation as a Linear Transformation](#node-k8fprb0) |
+| 37 | [Phép đạo hàm tuyến tính](#node-op1ny9h) |
+| 38 | [Matrix Representation of Differentiation](#node-4l7ui60) |
+| 39 | [Ma trận ánh xạ tuyến tính](#node-pqb9b9a) |
+
+</details>
+
+---
+
 <a id="node-4lvk0vf"></a>
 
 <br>
