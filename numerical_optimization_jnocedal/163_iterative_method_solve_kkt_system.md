@@ -3,6 +3,20 @@
 📊 **Progress:** `2` Notes | `5` Screenshots | `2` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**2 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Section 16.3 Iterative Solution of the KKT System](#node-fyrr63y) |  |
+| 2 | [CG Applied to Reduced System](#node-3dvcjcc) | [▶ Video 1](https://www.youtube.com/watch?v=tsJJKkj2SoU)<br><sub>Làm sao dùng thuật toán CG giải hệ thu gọn của QP?</sub> |
+
+---
+
 <a id="node-6st1h4j"></a>
 
 <br>
@@ -42,6 +56,8 @@
 <a id="node-3dvcjcc"></a>
 
 ### CG Applied to Reduced System
+
+> ▶ **Video 1/1** bắt đầu ở note này (note 2/2) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/3eyrevo0caa.png" width="80%"></kbd></p>
 
