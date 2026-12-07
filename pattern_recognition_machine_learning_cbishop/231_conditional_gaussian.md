@@ -12,12 +12,15 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Chia tách vector ngẫu nhiên Gaussian](#node-1xniye5) |
-| 2 | [Ma trận độ chính xác phân hoạch](#node-dlkfo98) |
-| 3 | [Chứng minh Gaussian điều kiện](#node-r2n5k6m) |
-| 4 | [Hiệp phương sai Gaussian điều kiện](#node-mm664xt) |
-| 5 | [Schur complement: Biến đổi hiệp phương sai](#node-su2e8a4) |
-| 6 | [Mô hình Gaussian tuyến tính](#node-usyapsm) |
+| | **Partitioned Gaussian representation** · Biểu diễn Gaussian phân hoạch |
+| 1 | [Partitioned Gaussian — partitioning mean and covariance](#node-1xniye5)<br><sub>Gaussian phân hoạch — phân hoạch kỳ vọng và hiệp phương sai</sub> |
+| 2 | [Partitioned Gaussian — partitioned precision matrix](#node-dlkfo98)<br><sub>Gaussian phân hoạch — ma trận độ chính xác phân hoạch</sub> |
+| | **Conditional Gaussian via precision matrix** · Gaussian điều kiện theo ma trận độ chính xác |
+| 3 | [Conditional Gaussian (precision) — proof (1/2): conditioning setup](#node-r2n5k6m)<br><sub>Gaussian điều kiện (độ chính xác) — chứng minh (1/2): thiết lập điều kiện</sub> |
+| 4 | [Conditional Gaussian (precision) — proof (2/2): expanding quadratic exponent](#node-mm664xt)<br><sub>Gaussian điều kiện (độ chính xác) — chứng minh (2/2): khai triển số mũ bậc hai</sub> |
+| | **Conditional Gaussian via covariance matrix** · Gaussian điều kiện theo ma trận hiệp phương sai |
+| 5 | [Conditional Gaussian (covariance) — motivation: schur complement transformation](#node-su2e8a4)<br><sub>Gaussian điều kiện (hiệp phương sai) — động lực: biến đổi phần bù Schur</sub> |
+| 6 | [Conditional Gaussian (covariance) — final parameters and linear properties](#node-usyapsm)<br><sub>Gaussian điều kiện (hiệp phương sai) — tham số sau cùng và tính chất tuyến tính</sub> |
 
 ---
 
@@ -27,7 +30,8 @@
 
 <a id="node-1xniye5"></a>
 
-## Chia tách vector ngẫu nhiên Gaussian
+## Partitioned Gaussian — partitioning mean and covariance
+<sub>Gaussian phân hoạch — phân hoạch kỳ vọng và hiệp phương sai</sub>
 
 <p align="center"><kbd><img src="assets/o58pp3q8s3.png" width="80%"></kbd></p>
 
@@ -85,7 +89,8 @@
 
 <a id="node-dlkfo98"></a>
 
-### Ma trận độ chính xác phân hoạch
+### Partitioned Gaussian — partitioned precision matrix
+<sub>Gaussian phân hoạch — ma trận độ chính xác phân hoạch</sub>
 
 <p align="center"><kbd><img src="assets/9murfka4f98.png" width="80%"></kbd></p>
 
@@ -104,7 +109,8 @@
 
 <a id="node-r2n5k6m"></a>
 
-#### Chứng minh Gaussian điều kiện
+#### Conditional Gaussian (precision) — proof (1/2): conditioning setup
+<sub>Gaussian điều kiện (độ chính xác) — chứng minh (1/2): thiết lập điều kiện</sub>
 
 <p align="center"><kbd><img src="assets/ervbp1q35y.png" width="80%"></kbd></p>
 
@@ -168,7 +174,8 @@
 
 <a id="node-mm664xt"></a>
 
-##### Hiệp phương sai Gaussian điều kiện
+##### Conditional Gaussian (precision) — proof (2/2): expanding quadratic exponent
+<sub>Gaussian điều kiện (độ chính xác) — chứng minh (2/2): khai triển số mũ bậc hai</sub>
 
 <p align="center"><kbd><img src="assets/2ukmkl8ok24.png" width="80%"></kbd></p>
 
@@ -314,13 +321,14 @@
 >
 > Ghi chú của bạn cực kỳ chi tiết và chính xác, làm rõ hoàn toàn quá trình suy luận để đạt được các kết quả (2.73) và (2.75) mà sách chỉ trình bày vắn tắt. Việc bạn triển khai từng bước các phép tính ma trận và so sánh với dạng tổng quát của Gaussian là rất xuất sắc, cho thấy sự hiểu biết sâu sắc.
 
-**🔗 See also:** [Phân phối Gaussian có điều kiện](./233_bayess_theorem_for_gaussian_variables.md#node-2d1tmn5)
+**🔗 See also:** [Conditional distribution p(x|y) — derivation of posterior parameters](./233_bayess_theorem_for_gaussian_variables.md#node-2d1tmn5)
 
 <br>
 
 <a id="node-su2e8a4"></a>
 
-###### Schur complement: Biến đổi hiệp phương sai
+###### Conditional Gaussian (covariance) — motivation: schur complement transformation
+<sub>Gaussian điều kiện (hiệp phương sai) — động lực: biến đổi phần bù Schur</sub>
 
 <p align="center"><kbd><img src="assets/yeyvxh0k06.png" width="80%"></kbd></p>
 
@@ -340,7 +348,8 @@
 
 <a id="node-usyapsm"></a>
 
-###### Mô hình Gaussian tuyến tính
+###### Conditional Gaussian (covariance) — final parameters and linear properties
+<sub>Gaussian điều kiện (hiệp phương sai) — tham số sau cùng và tính chất tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/u8vni82mqi.png" width="80%"></kbd></p>
 
@@ -380,7 +389,7 @@
 >
 > Bài làm của bạn rất chính xác và sâu sắc. Bạn không chỉ chép đúng công thức mà còn nắm vững các nhận xét quan trọng về tính chất của mô hình và đưa ra so sánh đúng đắn về độ đơn giản của các dạng biểu diễn. Để bài làm hoàn hảo hơn, bạn nên đảm bảo các tham chiếu số công thức khớp với tài liệu gốc hoặc giải thích rõ ràng hơn về chúng.
 
-**🔗 See also:** [Phân phối Gaussian phân tách có điều kiện](./232_marginal_gaussian.md#node-qwpga8o) · [Mô hình Gaussian Tuyến tính](./233_bayess_theorem_for_gaussian_variables.md#node-x44e412)
+**🔗 See also:** [Partitioned Gaussians — summary of conditional and marginal distributions](./232_marginal_gaussian.md#node-qwpga8o) · [Linear Gaussian model — motivation and definition](./233_bayess_theorem_for_gaussian_variables.md#node-x44e412)
 
 <br>
 
