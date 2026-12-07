@@ -3,6 +3,21 @@
 📊 **Progress:** `5` Notes | `9` Screenshots | `5` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**5 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Mixtures of Gaussians](#node-qhez92p)
+2. [Gaussian Mixture Density Formula](#node-gm8wqi8)
+3. [Mixture Model Mixing Coefficients](#node-2ydfk6w)
+4. [Posterior Probabilities and Responsibilities](#node-81vt7s5)
+5. [MLE cho Mô hình Hỗn hợp Gaussian](#node-ftegw07)
+
+---
+
 <a id="node-z48jvxh"></a>
 
 <br>
