@@ -12,10 +12,13 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Tính toán hàm evidence](#node-u15ayc8) |
-| 2 | [Hessian of Regularized Error Function](#node-vpu7vqs) |
-| 3 | [Log Marginal Likelihood Derivation](#node-ddcs0pi) |
-| 4 | [Figure 3.14 Model Evidence Plot](#node-4tg7rkk) |
+| | **Marginal likelihood formulation** · Thiết lập hàm hợp lý biên |
+| 1 | [Marginal likelihood — definition and integral over parameters](#node-u15ayc8)<br><sub>Hợp lý biên — định nghĩa và dạng tích phân theo tham số</sub> |
+| | **Derivation of the log marginal likelihood** · Khai triển log hợp lý biên |
+| 2 | [Log marginal likelihood — step 1/2: completing square of error function](#node-vpu7vqs)<br><sub>Log hợp lý biên — bước 1/2: hoàn thành bình phương hàm sai số</sub> |
+| 3 | [Log marginal likelihood — step 2/2: gaussian integration](#node-ddcs0pi)<br><sub>Log hợp lý biên — bước 2/2: tính tích phân Gauss</sub> |
+| | **Figure 3.14 — model evidence in polynomial curve fitting** · Hình 3.14 — model evidence trong khớp đường cong đa thức |
+| 4 | [Figure 3.14 — interpretation and variation with polynomial order](#node-4tg7rkk)<br><sub>Hình 3.14 — diễn giải và sự biến thiên theo bậc đa thức</sub> |
 
 ---
 
@@ -25,7 +28,8 @@
 
 <a id="node-u15ayc8"></a>
 
-## Tính toán hàm evidence
+## Marginal likelihood — definition and integral over parameters
+<sub>Hợp lý biên — định nghĩa và dạng tích phân theo tham số</sub>
 
 <p align="center"><kbd><img src="assets/pf71nr2lt7.png" width="80%"></kbd></p>
 
@@ -305,13 +309,14 @@
 > **💡 Deeper notes**
 > - Trong ký hiệu $T_i \sim \mathcal{N}(t_i | \mathbf{w}^T \mathbf{\Phi}(\mathbf{x}), 1/\beta)$, chính xác hơn về chỉ số mẫu nên là $\boldsymbol{\phi}(\mathbf{x}_n)$ ứng với từng điểm dữ liệu trước khi ghép thành ma trận thiết kế $\mathbf{\Phi}$.
 
-**🔗 See also:** [Phân bố tiên nghiệm và hậu nghiệm](./233_bayess_theorem_for_gaussian_variables.md#node-zswmsts) · [Likelihood and Error Functions](./311_maximum_likelihood_and_least_squares.md#node-urnjdcs) · [Gaussian Prior and Posterior Parameters](./331_bayesian_linear_regression.md#node-nt82rck) · [PDF Gaussian Đa Biến](./124_the_gaussian_distribution.md#node-40ke7sj)
+**🔗 See also:** [Bayes' theorem — prior to posterior summary](./233_bayess_theorem_for_gaussian_variables.md#node-zswmsts) · [MLE for w — (1/2): log-likelihood and sum-of-squares error](./311_maximum_likelihood_and_least_squares.md#node-urnjdcs) · [Posterior distribution — meaning: mode and point estimation](./331_bayesian_linear_regression.md#node-nt82rck) · [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj)
 
 <br>
 
 <a id="node-vpu7vqs"></a>
 
-### Hessian of Regularized Error Function
+### Log marginal likelihood — step 1/2: completing square of error function
+<sub>Log hợp lý biên — bước 1/2: hoàn thành bình phương hàm sai số</sub>
 
 <p align="center"><kbd><img src="assets/pl4dcze1369.png" width="80%"></kbd></p>
 
@@ -526,13 +531,14 @@
 > **💡 Deeper notes**
 > - A = αI + βΦᵀΦ luôn là ma trận đối xứng xác định dương (symmetric positive definite) do α > 0 và βΦᵀΦ nửa xác định dương, đảm bảo A luôn khả nghịch và E(w) có cực tiểu toàn cục duy nhất tại w = m_N.
 
-**🔗 See also:** [Gaussian Prior and Posterior Parameters](./331_bayesian_linear_regression.md#node-nt82rck) · [Section 3.5.2 Maximizing the Evidence Function](./352_maximizing_the_evidence_function.md#node-nc5qxnz) · [Ex 3.21 Log Determinant Derivative Identity](./37_exercises.md#node-3ldsqi5) · [Số lượng tham số hiệu dụng](./353_effective_number_of_parameters.md#node-jdgevif)
+**🔗 See also:** [Posterior distribution — meaning: mode and point estimation](./331_bayesian_linear_regression.md#node-nt82rck) · [Maximizing for α — eigenvalue decomposition setup](./352_maximizing_the_evidence_function.md#node-nc5qxnz) · [Exercise 3.21 — proof using eigenvalues and eigenvectors](./37_exercises.md#node-3ldsqi5) · [Effective parameters γ — shrinkage of w_MAP along eigenvectors](./353_effective_number_of_parameters.md#node-jdgevif)
 
 <br>
 
 <a id="node-ddcs0pi"></a>
 
-#### Log Marginal Likelihood Derivation
+#### Log marginal likelihood — step 2/2: gaussian integration
+<sub>Log hợp lý biên — bước 2/2: tính tích phân Gauss</sub>
 
 <p align="center"><kbd><img src="assets/rj6zq21cue.png" width="80%"></kbd></p>
 
@@ -678,13 +684,14 @@
 > **💡 Deeper notes**
 > - Để tích phân Gaussian hội tụ và hằng số chuẩn hóa tồn tại, ma trận Hessian A cần là ma trận đối xứng xác định dương (positive definite).
 
-**🔗 See also:** [PDF Gaussian Đa Biến](./124_the_gaussian_distribution.md#node-40ke7sj) · [Section 3.5.2 Maximizing the Evidence Function](./352_maximizing_the_evidence_function.md#node-nc5qxnz) · [Ex 3.21 Log Determinant Derivative Identity](./37_exercises.md#node-3ldsqi5)
+**🔗 See also:** [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj) · [Maximizing for α — eigenvalue decomposition setup](./352_maximizing_the_evidence_function.md#node-nc5qxnz) · [Exercise 3.21 — proof using eigenvalues and eigenvectors](./37_exercises.md#node-3ldsqi5)
 
 <br>
 
 <a id="node-4tg7rkk"></a>
 
-##### Figure 3.14 Model Evidence Plot
+##### Figure 3.14 — interpretation and variation with polynomial order
+<sub>Hình 3.14 — diễn giải và sự biến thiên theo bậc đa thức</sub>
 
 <p align="center"><kbd><img src="assets/v3ef393hnoa.png" width="80%"></kbd></p>
 
