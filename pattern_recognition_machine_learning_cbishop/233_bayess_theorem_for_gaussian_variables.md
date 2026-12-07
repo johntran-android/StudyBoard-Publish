@@ -8,14 +8,16 @@
 
 ### 🗺️ Bản đồ mục này
 
-**6 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**6 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Mô hình Gaussian Tuyến tính](#node-x44e412)
-2. [Phân phối kết hợp Gaussian](#node-axpsoob)
-3. [Tính chất phân phối biên Gaussian](#node-77d52im)
-4. [Convolution hai Gaussian](#node-15ryxvq)
-5. [Phân phối Gaussian có điều kiện](#node-2d1tmn5)
-6. [Phân bố tiên nghiệm và hậu nghiệm](#node-zswmsts)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Mô hình Gaussian Tuyến tính](#node-x44e412) |
+| 2 | [Phân phối kết hợp Gaussian](#node-axpsoob) |
+| 3 | [Tính chất phân phối biên Gaussian](#node-77d52im) |
+| 4 | [Convolution hai Gaussian](#node-15ryxvq) |
+| 5 | [Phân phối Gaussian có điều kiện](#node-2d1tmn5) |
+| 6 | [Phân bố tiên nghiệm và hậu nghiệm](#node-zswmsts) |
 
 ---
 
