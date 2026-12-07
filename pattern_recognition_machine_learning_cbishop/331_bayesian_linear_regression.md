@@ -12,13 +12,18 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Section 3.3.1 Parameter Distribution](#node-59lqws3) |
-| 2 | [Bayesian Linear Regression Posterior Update](#node-fv65lte) |
-| 3 | [Gaussian Prior and Posterior Parameters](#node-nt82rck) |
-| 4 | [Maximum A Posteriori Estimation](#node-fs2bcmg) |
-| 5 | [Bayesian Linear Regression Example](#node-ek7ydwk) |
-| 6 | [Bayesian Linear Regression](#node-cpf6sek) |
-| 7 | [Generalized Gaussian Prior Distribution](#node-s30ywpk) |
+| | **Section 3.3.1 — Bayesian parameter distribution** · Mục 3.3.1 — Phân phối tham số theo Bayes |
+| 1 | [Section 3.3.1 — motivation: frequentist versus Bayesian approach](#node-59lqws3)<br><sub>Mục 3.3.1 — động lực: tiếp cận thường nghiệm và tiếp cận Bayes</sub> |
+| | **Posterior weight distribution** · Phân phối hậu nghiệm của trọng số |
+| 2 | [Posterior distribution — derivation: conjugate Gaussian update](#node-fv65lte)<br><sub>Phân phối hậu nghiệm — suy diễn: cập nhật Gauss liên hợp</sub> |
+| 3 | [Posterior distribution — meaning: mode and point estimation](#node-nt82rck)<br><sub>Phân phối hậu nghiệm — Ý nghĩa: điểm cực đại và ước lượng điểm</sub> |
+| | **Maximum a posteriori estimation** · Ước lượng hậu nghiệm cực đại |
+| 4 | [MAP estimation — definition: relation to regularized least squares](#node-fs2bcmg)<br><sub>Ước lượng MAP — định nghĩa: liên hệ với bình phương tối thiểu chính quy hóa</sub> |
+| | **Figure 3.7 — Sequential Bayesian learning** · Hình 3.7 — Học tuần tự theo Bayes |
+| 5 | [Figure 3.7 — example setup: synthetic data and model](#node-ek7ydwk)<br><sub>Hình 3.7 — thiết lập ví dụ: dữ liệu nhân tạo và mô hình</sub> |
+| 6 | [Figure 3.7 — meaning: sequential posterior update illustration](#node-cpf6sek)<br><sub>Hình 3.7 — Ý nghĩa: minh họa cập nhật hậu nghiệm tuần tự</sub> |
+| | **Equation (3.56) — Generalized Gaussian prior** · Công thức (3.56) — Tiên nghiệm Gauss tổng quát |
+| 7 | [Equation (3.56) — statement: generalized Gaussian prior and regularization](#node-s30ywpk)<br><sub>Công thức (3.56) — phát biểu: tiên nghiệm Gauss tổng quát và chính quy hóa</sub> |
 
 ---
 
@@ -50,7 +55,8 @@
 
 <a id="node-59lqws3"></a>
 
-## Section 3.3.1 Parameter Distribution
+## Section 3.3.1 — motivation: frequentist versus Bayesian approach
+<sub>Mục 3.3.1 — động lực: tiếp cận thường nghiệm và tiếp cận Bayes</sub>
 
 <p align="center"><kbd><img src="assets/a9dlhrw9zhk.png" width="80%"></kbd></p>
 
@@ -218,13 +224,14 @@
 >
 > Ghi chú cực kỳ chi tiết, chính xác và có chiều sâu khi kết nối từ lý thuyết nền tảng đến các bước biến đổi toán học cụ thể của hàm likelihood. Điểm lưu ý nhỏ duy nhất là bạn viết nhầm ký hiệu vector kỳ vọng của prior thành w0 thay vì m0 như trong sách (phương trình 3.48).
 
-**🔗 See also:** [Likelihood and Error Functions](./311_maximum_likelihood_and_least_squares.md#node-urnjdcs)
+**🔗 See also:** [MLE for w — (1/2): log-likelihood and sum-of-squares error](./311_maximum_likelihood_and_least_squares.md#node-urnjdcs)
 
 <br>
 
 <a id="node-fv65lte"></a>
 
-### Bayesian Linear Regression Posterior Update
+### Posterior distribution — derivation: conjugate Gaussian update
+<sub>Phân phối hậu nghiệm — suy diễn: cập nhật Gauss liên hợp</sub>
 
 <p align="center"><kbd><img src="assets/4ucseett3a4.png" width="80%"></kbd></p>
 
@@ -308,13 +315,14 @@
 >
 > Ghi chú cực kỳ chính xác và chi tiết khi liên kết thành công công thức tổng quát từ Chương 2 để chứng minh công thức Chương 3 một cách tường minh. Để hoàn hảo hơn, bạn có thể bổ sung thêm giải thích ngắn gọn về ý nghĩa vật lý của các tham số đóng vai trò là độ chính xác (precision) trong việc cập nhật phân phối.
 
-**🔗 See also:** [Phân bố tiên nghiệm và hậu nghiệm](./233_bayess_theorem_for_gaussian_variables.md#node-zswmsts) · [3.3.2 Predictive distribution](./332_predictive_distribution.md#node-wdjepxb) · [Ex 3.7 Posterior Distribution in Linear Basis Models](./37_exercises.md#node-97teyoh)
+**🔗 See also:** [Bayes' theorem — prior to posterior summary](./233_bayess_theorem_for_gaussian_variables.md#node-zswmsts) · [3.3.2 Predictive distribution](./332_predictive_distribution.md#node-wdjepxb) · [Exercise 3.7 — derivation via completing the square](./37_exercises.md#node-97teyoh)
 
 <br>
 
 <a id="node-nt82rck"></a>
 
-#### Gaussian Prior and Posterior Parameters
+#### Posterior distribution — meaning: mode and point estimation
+<sub>Phân phối hậu nghiệm — Ý nghĩa: điểm cực đại và ước lượng điểm</sub>
 
 <p align="center"><kbd><img src="assets/00fu18cuswuei.png" width="80%"></kbd></p>
 
@@ -348,13 +356,14 @@
 > - Về mặt triết lý Bayesian, mục tiêu tối thượng không bắt buộc phải là 'ước lượng điểm' (point estimation) như ghi chú đề cập; sức mạnh thực sự của Bayesian thường nằm ở việc giữ nguyên toàn bộ phân phối hậu nghiệm p(w|t) để tính tích phân biên (marginalize) ra phân phối dự đoán p(t_new|x_new, t), MAP chỉ là một lựa chọn thực dụng khi cần một vector tham số cụ thể.
 > - Khi alpha tiến về 0, phân phối prior trở thành 'improper prior' (tích phân trên toàn không gian R^D bằng vô cùng, không chuẩn hóa được thành 1), nhưng phân phối hậu nghiệm tương ứng vẫn là một phân phối chuẩn hợp lệ miễn là ma trận thiết kế khả nghịch/đủ hạng.
 
-**🔗 See also:** [Section 3.3.3 Equivalent Kernel](./333_equivalent_kernel.md#node-qgf9klh) · [Tính toán hàm evidence](./351_evaluation_of_the_evidence_function.md#node-u15ayc8) · [Hessian of Regularized Error Function](./351_evaluation_of_the_evidence_function.md#node-vpu7vqs) · [Iterative Estimation of Alpha](./352_maximizing_the_evidence_function.md#node-vstyyq2) · [Số lượng tham số hiệu dụng](./353_effective_number_of_parameters.md#node-jdgevif)
+**🔗 See also:** [Section 3.3.3 — derivation of the equivalent kernel](./333_equivalent_kernel.md#node-qgf9klh) · [Marginal likelihood — definition and integral over parameters](./351_evaluation_of_the_evidence_function.md#node-u15ayc8) · [Log marginal likelihood — step 1/2: completing square of error function](./351_evaluation_of_the_evidence_function.md#node-vpu7vqs) · [Maximizing for α — iterative update formula](./352_maximizing_the_evidence_function.md#node-vstyyq2) · [Effective parameters γ — shrinkage of w_MAP along eigenvectors](./353_effective_number_of_parameters.md#node-jdgevif)
 
 <br>
 
 <a id="node-fs2bcmg"></a>
 
-##### Maximum A Posteriori Estimation
+##### MAP estimation — definition: relation to regularized least squares
+<sub>Ước lượng MAP — định nghĩa: liên hệ với bình phương tối thiểu chính quy hóa</sub>
 
 <p align="center"><kbd><img src="assets/z5b6x2u043.png" width="80%"></kbd></p>
 
@@ -472,7 +481,8 @@
 
 <a id="node-ek7ydwk"></a>
 
-###### Bayesian Linear Regression Example
+###### Figure 3.7 — example setup: synthetic data and model
+<sub>Hình 3.7 — thiết lập ví dụ: dữ liệu nhân tạo và mô hình</sub>
 
 <p align="center"><kbd><img src="assets/e0lxfmqww39.png" width="80%"></kbd></p>
 
@@ -528,7 +538,8 @@
 
 <a id="node-cpf6sek"></a>
 
-###### Bayesian Linear Regression
+###### Figure 3.7 — meaning: sequential posterior update illustration
+<sub>Hình 3.7 — Ý nghĩa: minh họa cập nhật hậu nghiệm tuần tự</sub>
 
 <p align="center"><kbd><img src="assets/f48m4xtjxra.png" width="80%"></kbd></p>
 
@@ -676,7 +687,8 @@
 
 <a id="node-s30ywpk"></a>
 
-###### Generalized Gaussian Prior Distribution
+###### Equation (3.56) — statement: generalized Gaussian prior and regularization
+<sub>Công thức (3.56) — phát biểu: tiên nghiệm Gauss tổng quát và chính quy hóa</sub>
 
 <p align="center"><kbd><img src="assets/eprp3s513b9.png" width="80%"></kbd></p>
 
