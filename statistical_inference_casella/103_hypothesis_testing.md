@@ -3,6 +3,40 @@
 📊 **Progress:** `22` Notes | `26` Screenshots | `21` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**22 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Section 10.3 Hypothesis Testing](#node-zkjc4fc) |  |
+| 2 | [Section 10.3.1 Asymptotic Distribution of LRTs](#node-br8m56p) |  |
+| 3 | [Level Alpha Test Definition](#node-frcfkif) |  |
+| 4 | [Asymptotic Distribution of the LRT](#node-d1so0li) |  |
+| 5 | [Poisson Likelihood Ratio Test](#node-zvfelb6) |  |
+| 6 | [Asymptotics of Poisson LRT Statistic](#node-goitpzx) |  |
+| 7 | [Theorem 10.3.3 Likelihood Ratio Test](#node-pa8m0ub) |  |
+| 8 | [Degrees of Freedom for Test Statistic](#node-dtu02mz) |  |
+| 9 | [Example 10.3.4 Multinomial LRT](#node-geri9d1) |  |
+| 10 | [Section 10.3.2 Other Large-Sample Tests](#node-22q15ch) |  |
+| 11 | [Asymptotic Normality of MLE](#node-l86tt7u) |  |
+| 12 | [Kiểm định giả thuyết thống kê](#node-sh74ft0) |  |
+| 13 | [Kiểm định một phía](#node-viv57fg) |  |
+| 14 | [The Wald Test Statistic](#node-2zkyopq) |  |
+| 15 | [Large-Sample Binomial Tests](#node-8xsav7v) | [▶ Video 1](https://www.youtube.com/watch?v=UmyowzIGpGE) |
+| 16 | [Kiểm định hai phía](#node-c96epf4) |  |
+| 17 | [Continuity Correction in Approximate Tests](#node-ebeglx6) |  |
+| 18 | [Kỳ vọng của Score Statistic](#node-wzyceag) | [▶ Video 2](https://www.youtube.com/watch?v=RBcsZYaHM-Q) |
+| 19 | [The Score Test Statistic](#node-xudioev) |  |
+| 20 | [Binomial Score Test](#node-3qjyz3i) |  |
+| 21 | [Robust Tests with M-Estimators](#node-h69718k) | [▶ Video 3](https://www.youtube.com/watch?v=Z_OW_2fvLbE) |
+| 22 | [Tests Based on Huber Estimator](#node-sza0hhp) |  |
+
+---
+
 <a id="node-zhfsuqo"></a>
 
 <br>
@@ -2236,6 +2270,8 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 
 ###### Large-Sample Binomial Tests
 
+> ▶ **Video 1/3** bắt đầu ở note này (note 15/22) · [Video 2 ↓](#node-wzyceag) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/7wjci4qox6.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -2654,6 +2690,8 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 <a id="node-wzyceag"></a>
 
 ###### Kỳ vọng của Score Statistic
+
+> ▶ **Video 2/3** bắt đầu ở note này (note 18/22) · [↑ Video 1](#node-8xsav7v) · [Video 3 ↓](#node-h69718k) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/kh6h6brsed9.png" width="80%"></kbd></p>
 
@@ -3378,6 +3416,8 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 <a id="node-h69718k"></a>
 
 ###### Robust Tests with M-Estimators
+
+> ▶ **Video 3/3** bắt đầu ở note này (note 21/22) · [↑ Video 2](#node-wzyceag) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/iex06pzbt1.png" width="80%"></kbd></p>
 
