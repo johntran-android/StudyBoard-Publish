@@ -12,13 +12,17 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Vector hóa biến rời rạc](#node-8bncfkc) |
-| 2 | [Chuẩn hóa và Kỳ vọng có điều kiện](#node-03t5s9m) |
-| 3 | [Hàm likelihood và thống kê đủ](#node-eqafv7v) |
-| 4 | [Ước lượng ML Lagrange](#node-59xj2rn) |
-| 5 | [Giải thích Phân phối Đa thức](#node-z10rtol) |
-| 6 | [Phân phối Dirichlet](#node-mtuvvxg) |
-| 7 | [Prior liên hợp Dirichlet](#node-t1l9a4m) |
+| | **1-of-K representation** · Biểu diễn 1-trên-K |
+| 1 | [1-of-K scheme — representation of discrete variables](#node-8bncfkc)<br><sub>Biểu diễn 1-trên-K — biểu diễn biến rời rạc</sub> |
+| 2 | [1-of-K scheme — normalization and expectation](#node-03t5s9m)<br><sub>Biểu diễn 1-trên-K — chuẩn hóa và kỳ vọng</sub> |
+| | **Maximum likelihood for multinomial variables** · Hợp lý cực đại cho biến đa thức |
+| 3 | [Maximum likelihood — likelihood function and sufficient statistics](#node-eqafv7v)<br><sub>Hợp lý cực đại — hàm likelihood và thống kê đủ</sub> |
+| 4 | [Maximum likelihood — optimization via Lagrange multipliers](#node-59xj2rn)<br><sub>Hợp lý cực đại — tối ưu hóa bằng nhân tử Lagrange</sub> |
+| | **Multinomial distribution** · Phân phối đa thức |
+| 5 | [Multinomial distribution — joint distribution of count variables](#node-z10rtol)<br><sub>Phân phối đa thức — phân phối đồng thời của biến đếm</sub> |
+| | **Dirichlet distribution** · Phân phối Dirichlet |
+| 6 | [Dirichlet distribution — conjugate prior for multinomial variables](#node-mtuvvxg)<br><sub>Phân phối Dirichlet — tiên nghiệm liên hợp cho biến đa thức</sub> |
+| 7 | [Dirichlet distribution — posterior distribution and updating](#node-t1l9a4m)<br><sub>Phân phối Dirichlet — phân phối hậu nghiệm và cập nhật</sub> |
 
 ---
 
@@ -28,7 +32,8 @@
 
 <a id="node-8bncfkc"></a>
 
-## Vector hóa biến rời rạc
+## 1-of-K scheme — representation of discrete variables
+<sub>Biểu diễn 1-trên-K — biểu diễn biến rời rạc</sub>
 
 <p align="center"><kbd><img src="assets/llgasimclro.png" width="80%"></kbd></p>
 
@@ -117,7 +122,8 @@
 
 <a id="node-03t5s9m"></a>
 
-### Chuẩn hóa và Kỳ vọng có điều kiện
+### 1-of-K scheme — normalization and expectation
+<sub>Biểu diễn 1-trên-K — chuẩn hóa và kỳ vọng</sub>
 
 <p align="center"><kbd><img src="assets/7gkdts626nc.png" width="80%"></kbd></p>
 
@@ -156,7 +162,8 @@
 
 <a id="node-eqafv7v"></a>
 
-#### Hàm likelihood và thống kê đủ
+#### Maximum likelihood — likelihood function and sufficient statistics
+<sub>Hợp lý cực đại — hàm likelihood và thống kê đủ</sub>
 
 <p align="center"><kbd><img src="assets/42uvvtzw56m.png" width="80%"></kbd></p>
 
@@ -294,7 +301,8 @@
 
 <a id="node-59xj2rn"></a>
 
-##### Ước lượng ML Lagrange
+##### Maximum likelihood — optimization via Lagrange multipliers
+<sub>Hợp lý cực đại — tối ưu hóa bằng nhân tử Lagrange</sub>
 
 <p align="center"><kbd><img src="assets/eb5r0i80fj.png" width="80%"></kbd></p>
 
@@ -546,7 +554,8 @@
 
 <a id="node-z10rtol"></a>
 
-###### Giải thích Phân phối Đa thức
+###### Multinomial distribution — joint distribution of count variables
+<sub>Phân phối đa thức — phân phối đồng thời của biến đếm</sub>
 
 <p align="center"><kbd><img src="assets/7hmyco8fal8.png" width="80%"></kbd></p>
 
@@ -814,7 +823,8 @@
 
 <a id="node-mtuvvxg"></a>
 
-###### Phân phối Dirichlet
+###### Dirichlet distribution — conjugate prior for multinomial variables
+<sub>Phân phối Dirichlet — tiên nghiệm liên hợp cho biến đa thức</sub>
 
 <p align="center"><kbd><img src="assets/wifcz7huwxc.png" width="80%"></kbd></p>
 
@@ -890,7 +900,8 @@
 
 <a id="node-t1l9a4m"></a>
 
-###### Prior liên hợp Dirichlet
+###### Dirichlet distribution — posterior distribution and updating
+<sub>Phân phối Dirichlet — phân phối hậu nghiệm và cập nhật</sub>
 
 <p align="center"><kbd><img src="assets/af9ic9x2mhf.png" width="80%"></kbd></p>
 
