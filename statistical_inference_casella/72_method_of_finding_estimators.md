@@ -3,6 +3,64 @@
 📊 **Progress:** `42` Notes | `52` Screenshots | `2` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**42 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 42 note (bấm để mở)</summary>
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Phương pháp tìm Estimator](#node-zsuc7bv) |  |
+| 2 | [Phương pháp Moment](#node-8qfp0vx) |  |
+| 3 | [Phương pháp moment phân phối chuẩn](#node-bn68hte) |  |
+| 4 | [Phương pháp moment nhị thức](#node-3tj98mt) |  |
+| 5 | [Ước lượng Satterthwaite](#node-fosb15b) |  |
+| 6 | [Ước lượng bậc tự do Satterthwaite](#node-cm80dbi) |  |
+| 7 | [Ước lượng Satterthwaite dương](#node-z0ze1t9) |  |
+| 8 | [Ước lượng Hợp lý Tối đa](#node-wxp53go) | [▶ Video 1](https://www.youtube.com/watch?v=iy-3owjYDYI)<br><sub>Tại sao hàm likelihood là hàm của theta chứ không phải x?</sub> |
+| 9 | [Maximum Likelihood Estimator](#node-jkdovk5) |  |
+| 10 | [Khái niệm và nhược điểm MLE](#node-nhpym6g) |  |
+| 11 | [Điều kiện tìm MLE](#node-l9ary6g) |  |
+| 12 | [MLE Phân phối Chuẩn](#node-qe4w7u6) |  |
+| 13 | [Tìm MLE không đạo hàm](#node-276or8r) |  |
+| 14 | [Ước lượng hợp lý cực đại Bernoulli](#node-x4jgau5) |  |
+| 15 | [MLE có ràng buộc](#node-ochksqx) |  |
+| 16 | [Binomial MLE K chưa biết](#node-ejujagz) |  |
+| 17 | [Chứng minh tính bất biến MLE](#node-6d46egj) |  |
+| 18 | [Hàm hợp lý cảm ứng](#node-90k73p1) |  |
+| 19 | [Tính bất biến của MLE](#node-5fmoqr8) |  |
+| 20 | [Tính bất biến của MLE đa biến](#node-i829lwu) |  |
+| 21 | [MLEs phân phối chuẩn](#node-6nhtwtp) |  |
+| 22 | [Điều kiện đủ cực đại](#node-auqb0ls) |  |
+| 23 | [Hessian log likelihood chuẩn](#node-19nyc96) |  |
+| 24 | [Bất ổn định của ước lượng MLE](#node-tvdry6j) |  |
+| 25 | [Phương pháp Bayesian](#node-1zrz6du) |  |
+| 26 | [Phân phối hậu nghiệm](#node-pkhjlso) |  |
+| 27 | [Ước lượng Bayes Binomial](#node-c7vhpqt) |  |
+| 28 | [Ước lượng Bayes và Họ liên hợp](#node-tofw262) |  |
+| 29 | [Gia đình liên hợp](#node-ezdw2sh) |  |
+| 30 | [Ước lượng Bayes phân phối chuẩn](#node-5ldrh78) |  |
+| 31 | [Ước lượng Bayes và trọng số](#node-houeudi) |  |
+| 32 | [Thuật toán EM](#node-1mb63f8) |  |
+| 33 | [Tỷ lệ Poisson đa](#node-bgfmx4q) |  |
+| 34 | [MLE Tham số β, τ](#node-6yw5xf0) |  |
+| 35 | [Hàm likelihood không đầy đủ](#node-qi1xp1x) |  |
+| 36 | [Likelihood Dữ liệu Thiếu/Đủ](#node-5vtypth) |  |
+| 37 | [Hàm khả dĩ dữ liệu khuyết](#node-tkdapiz) |  |
+| 38 | [Thuật toán EM](#node-2vjmewo) |  |
+| 39 | [Tính toán E-step EM](#node-5xvjzb0) |  |
+| 40 | [Tối đa hóa hàm likelihood](#node-ryq60uz) |  |
+| 41 | [EM: Thay thế X1](#node-y9vv1u6) |  |
+| 42 | [Hội tụ thuật toán EM](#node-mkv4q7h) |  |
+
+</details>
+
+---
+
 <a id="node-po2ayci"></a>
 
 <br>
@@ -750,6 +808,8 @@
 <a id="node-wxp53go"></a>
 
 ###### Ước lượng Hợp lý Tối đa
+
+> ▶ **Video 1/1** bắt đầu ở note này (note 8/42) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/23g8mn1z5sd.png" width="80%"></kbd></p>
 
