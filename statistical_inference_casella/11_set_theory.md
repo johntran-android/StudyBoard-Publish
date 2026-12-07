@@ -12,12 +12,18 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Khái niệm không gian mẫu](#node-sa4wls9) |
-| 2 | [Sự kiện và Phép toán Tập hợp](#node-2pf0neq) |
-| 3 | [Không gian mẫu, biến cố, phép toán](#node-x8iv2mk) |
-| 4 | [Chứng minh tính phân phối tập hợp](#node-hoxwyxs) |
-| 5 | [Phép toán trên tập con vô hạn](#node-wa0salz) |
-| 6 | [Sự kiện rời rạc, Phân hoạch](#node-c55r2gt) |
+| | **Definition 1.1.1 — Sample space** · Định nghĩa 1.1.1 — Không gian mẫu |
+| 1 | [Definition 1.1.1 — definition and examples](#node-sa4wls9)<br><sub>Định nghĩa 1.1.1 — định nghĩa và ví dụ</sub> |
+| | **Definition 1.1.2 — Event** · Định nghĩa 1.1.2 — Biến cố |
+| 2 | [Definition 1.1.2 — definition and subset properties](#node-2pf0neq)<br><sub>Định nghĩa 1.1.2 — định nghĩa và tính chất tập con</sub> |
+| | **Example 1.1.3 — Operations on events** · Ví dụ 1.1.3 — Phép toán trên biến cố |
+| 3 | [Example 1.1.3 — card suit experiment](#node-x8iv2mk)<br><sub>Ví dụ 1.1.3 — phép thử rút lá bài theo chất</sub> |
+| | **Theorem 1.1.4 — Properties of set operations** · Định lý 1.1.4 — Tính chất của phép toán tập hợp |
+| 4 | [Theorem 1.1.4 — proof of distributive law](#node-hoxwyxs)<br><sub>Định lý 1.1.4 — chứng minh luật phân phối</sub> |
+| | **Infinite set operations** · Phép toán trên họ tập hợp vô hạn |
+| 5 | [Infinite operations — extension to infinite collections](#node-wa0salz)<br><sub>Phép toán vô hạn — mở rộng cho họ tập hợp vô hạn</sub> |
+| | **Definition 1.1.5 — Disjoint sets and partition** · Định nghĩa 1.1.5 — Tập rời nhau và phân hoạch |
+| 6 | [Definition 1.1.5 — disjoint events and partition](#node-c55r2gt)<br><sub>Định nghĩa 1.1.5 — biến cố rời nhau và phân hoạch</sub> |
 
 ---
 
@@ -27,7 +33,8 @@
 
 <a id="node-sa4wls9"></a>
 
-## Khái niệm không gian mẫu
+## Definition 1.1.1 — definition and examples
+<sub>Định nghĩa 1.1.1 — định nghĩa và ví dụ</sub>
 
 <p align="center"><kbd><img src="assets/hnbu0m39xm.png" width="80%"></kbd></p>
 
@@ -55,7 +62,8 @@
 
 <a id="node-2pf0neq"></a>
 
-### Sự kiện và Phép toán Tập hợp
+### Definition 1.1.2 — definition and subset properties
+<sub>Định nghĩa 1.1.2 — định nghĩa và tính chất tập con</sub>
 
 <p align="center"><kbd><img src="assets/nkd8zf56fbd.png" width="80%"></kbd></p>
 
@@ -108,7 +116,8 @@
 
 <a id="node-x8iv2mk"></a>
 
-#### Không gian mẫu, biến cố, phép toán
+#### Example 1.1.3 — card suit experiment
+<sub>Ví dụ 1.1.3 — phép thử rút lá bài theo chất</sub>
 
 <p align="center"><kbd><img src="assets/4ww1ttkr7eg.png" width="80%"></kbd></p>
 
@@ -158,7 +167,8 @@
 
 <a id="node-hoxwyxs"></a>
 
-##### Chứng minh tính phân phối tập hợp
+##### Theorem 1.1.4 — proof of distributive law
+<sub>Định lý 1.1.4 — chứng minh luật phân phối</sub>
 
 <p align="center"><kbd><img src="assets/05t1etgw4rkg.png" width="80%"></kbd></p>
 
@@ -193,7 +203,8 @@
 
 <a id="node-wa0salz"></a>
 
-###### Phép toán trên tập con vô hạn
+###### Infinite operations — extension to infinite collections
+<sub>Phép toán vô hạn — mở rộng cho họ tập hợp vô hạn</sub>
 
 <p align="center"><kbd><img src="assets/odzjw27vrss.png" width="80%"></kbd></p>
 
@@ -205,7 +216,8 @@
 
 <a id="node-c55r2gt"></a>
 
-###### Sự kiện rời rạc, Phân hoạch
+###### Definition 1.1.5 — disjoint events and partition
+<sub>Định nghĩa 1.1.5 — biến cố rời nhau và phân hoạch</sub>
 
 <p align="center"><kbd><img src="assets/f0ljxhd0hnc.png" width="80%"></kbd></p>
 
@@ -213,7 +225,7 @@
 > định nghĩa **DISJOINT EVENTS** (là khi **intersection** của chúng bằng ∅) và
 > **PARTITION** (là khi chúng **disjoint** và **union của chúng bằng S**)
 
-**🔗 See also:** [Xác suất rút 4 lá Ách](./13_conditional_probability_independence.md#node-z4ilf15)
+**🔗 See also:** [Definition 1.3.1 — motivation: four aces example (unconditional)](./13_conditional_probability_independence.md#node-z4ilf15)
 
 <br>
 
