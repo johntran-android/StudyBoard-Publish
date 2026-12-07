@@ -3,6 +3,30 @@
 📊 **Progress:** `12` Notes | `16` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**12 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Thống kê thứ tự và định nghĩa](#node-dk2jmpe) |
+| 2 | [Miền mẫu và Trung vị mẫu](#node-7bwzokw) |
+| 3 | [Các thước đo trung tâm](#node-nxkdiyt) |
+| 4 | [Quy ước làm tròn phân vị mẫu](#node-87bnmo9) |
+| 5 | [Tứ phân vị và thống kê thứ tự](#node-jp0yztu) |
+| 6 | [Xác suất thống kê thứ tự rời rạc](#node-rdrmu3r) |
+| 7 | [Biến ngẫu nhiên nhị thức Y](#node-4fy6f74) |
+| 8 | [Thứ tự thống kê biến liên tục](#node-6g7a7bo) |
+| 9 | [Chứng minh PDF thống kê thứ tự](#node-1zc19ro) |
+| 10 | [Thống kê thứ tự mẫu Uniform](#node-ybdravy) |
+| 11 | [PDF đồng thời thống kê thứ tự](#node-xnvn76c) |
+| 12 | [Khoảng và trung vị mẫu](#node-tshz3wp) |
+
+---
+
 <a id="node-mownx2l"></a>
 
 <br>
