@@ -12,8 +12,9 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Maximum Likelihood Regression Solution](#node-n01dmjr) |
-| 2 | [Maximum Likelihood for Gaussian Mean](#node-ecayn6k) |
+| | **Section 3.1.5 — Multiple outputs** · Mục 3.1.5 — Nhiều biến mục tiêu |
+| 1 | [Section 3.1.5 — derivation (1/2): matrix form of squared error objective](#node-n01dmjr)<br><sub>Mục 3.1.5 — biến đổi (1/2): dạng ma trận của hàm mục tiêu sai số bình phương</sub> |
+| 2 | [Section 3.1.5 — extension: general noise covariance and decoupling](#node-ecayn6k)<br><sub>Mục 3.1.5 — mở rộng: ma trận hiệp phương sai tổng quát và sự tách rời</sub> |
 
 ---
 
@@ -189,13 +190,14 @@
 >
 > Bài giải thích của bạn cực kỳ chi tiết và chính xác, đặc biệt là các bước suy luận toán học để đi đến công thức (3.32) và (3.33) đều rất rõ ràng và dễ hiểu. Độ sâu phân tích này thể hiện sự nắm vững kiến thức đáng kinh ngạc, rất tốt!
 
-**🔗 See also:** [Phân phối Gaussian](./230_gaussian_distribution.md#node-arii2cl)
+**🔗 See also:** [Gaussian motivation — maximum entropy property](./230_gaussian_distribution.md#node-arii2cl)
 
 <br>
 
 <a id="node-n01dmjr"></a>
 
-## Maximum Likelihood Regression Solution
+## Section 3.1.5 — derivation (1/2): matrix form of squared error objective
+<sub>Mục 3.1.5 — biến đổi (1/2): dạng ma trận của hàm mục tiêu sai số bình phương</sub>
 
 <p align="center"><kbd><img src="assets/ettqsr41g9f.png" width="80%"></kbd></p>
 
@@ -319,7 +321,8 @@
 
 <a id="node-ecayn6k"></a>
 
-### Maximum Likelihood for Gaussian Mean
+### Section 3.1.5 — extension: general noise covariance and decoupling
+<sub>Mục 3.1.5 — mở rộng: ma trận hiệp phương sai tổng quát và sự tách rời</sub>
 
 <p align="center"><kbd><img src="assets/tbjqombfp8n.png" width="80%"></kbd></p>
 
