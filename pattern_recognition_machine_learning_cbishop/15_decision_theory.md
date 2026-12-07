@@ -14,36 +14,42 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Lý thuyết Quyết định và Bất định](#node-ugcaq47) |  |
-| 2 | [Suy diễn thống kê](#node-keqwbdj) | [▶ Video 1](https://www.youtube.com/watch?v=DW22LgJKcKM) |
-| 3 | [Lý thuyết quyết định y khoa](#node-pnlj8xg) | [▶ Video 2](https://www.youtube.com/watch?v=Y4YG0TJQ-tA) |
-| 4 | [Quyết định dựa trên Xác suất](#node-mnh7wrs) | [▶ Video 3](https://www.youtube.com/watch?v=cs2g9gIdUpU) |
-| 5 | [Giảm thiểu tỉ lệ phân loại nhầm](#node-xhvr2pu) | [▶ Video 4](https://www.youtube.com/watch?v=EdO4zFFBwpI) |
-| 6 | [Tối ưu hóa vùng quyết định](#node-6papqg6) | [▶ Video 5](https://www.youtube.com/watch?v=L_0FU59P6Ts) |
-| 7 | [Giảm thiểu lỗi phân loại](#node-oaenu4z) | [▶ Video 6](https://www.youtube.com/watch?v=w2H10rAb_XM) |
-| 8 | [Phân loại Bayes K lớp](#node-11mro6g) | [▶ Video 7](https://www.youtube.com/watch?v=0DIv7EViwmk) |
-| 9 | [Phân loại và ưu tiên lỗi](#node-1uqmzls) |  |
-| 10 | [Hàm mất mát và rủi ro Bayes](#node-b12udmg) |  |
-| 11 | [Cấu trúc hàm mất mát](#node-jfiv67u) | [▶ Video 8](https://www.youtube.com/watch?v=Rdn5CyR1QgI) |
-| 12 | [Bayes risk và ước lượng Bayes](#node-wfazk8i) |  |
-| 13 | [Luật quyết định Bayes tối ưu](#node-ym5yp89) |  |
-| 14 | [Tuỳ chọn từ chối](#node-vgqxms7) |  |
-| 15 | [Lựa chọn từ chối phân loại](#node-qyo3xob) |  |
-| 16 | [Inference và Decision](#node-zxhy7ux) |  |
-| 17 | [Mô hình Generative](#node-dlnliou) |  |
-| 18 | [Mô hình phân biệt](#node-o0cwsv1) |  |
-| 19 | [Hàm phân biệt](#node-odscyh7) |  |
-| 20 | [Ưu điểm Cách 1: Phát hiện bất thường](#node-3xzksfu) |  |
-| 21 | [Hiệu quả phương pháp phân loại](#node-fks3wq7) |  |
-| 22 | [Lợi ích của Posterior](#node-ir8w5wg) |  |
-| 23 | [Điều chỉnh phân phối hậu nghiệm](#node-1ps2hou) |  |
-| 24 | [Naive Bayes và độc lập điều kiện](#node-lm3a6ad) |  |
-| 25 | [Loss functions for regression](#node-pgy5or6) |  |
-| 26 | [Loss Functions for Regression](#node-bv9ovhb) | [▶ Video 9](https://www.youtube.com/watch?v=bn50Fk9l3-8) · [▶ Video 10](https://www.youtube.com/watch?v=qpbXwm7Wsy8) · [▶ Video 11](https://www.youtube.com/watch?v=9RZ7m6mqCDc)<br><sub>Tại sao lại dùng wᵀx làm prediction trong Linear Regression?</sub><br><sub>Tại sao Linear Regression lại dùng wᵀx làm prediction? (cont)</sub> |
-| 27 | [Minimizing Squared Loss Function](#node-hh6bwri) |  |
-| 28 | [Optimal Least Squares Predictor](#node-3ve6hfk) |  |
-| 29 | [Các Phương Pháp Ước Lượng](#node-nfr9orb) |  |
-| 30 | [Hàm mất mát Minkowski và q](#node-ip8foqy) |  |
+| | **Section 1.5 — Foundations of decision theory** · Mục 1.5 — Cơ sở của lý thuyết quyết định | |
+| 1 | [Section 1.5 — decision theory under uncertainty: motivation](#node-ugcaq47)<br><sub>Mục 1.5 — động lực: lý thuyết quyết định trong điều kiện bất định</sub> |  |
+| 2 | [Section 1.5 — statistical inference vs decision stage](#node-keqwbdj)<br><sub>Mục 1.5 — suy diễn thống kê so với giai đoạn ra quyết định</sub> | [▶ Video 1](https://www.youtube.com/watch?v=DW22LgJKcKM)<br><sub>Suy diễn thống kê — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 3 | [Section 1.5 — medical diagnosis example](#node-pnlj8xg)<br><sub>Mục 1.5 — ví dụ chẩn đoán y khoa</sub> | [▶ Video 2](https://www.youtube.com/watch?v=Y4YG0TJQ-tA)<br><sub>Lý thuyết quyết định y khoa — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 4 | [Section 1.5 — prior and posterior probabilities in decisions](#node-mnh7wrs)<br><sub>Mục 1.5 — xác suất tiên nghiệm và hậu nghiệm trong quyết định</sub> | [▶ Video 3](https://www.youtube.com/watch?v=cs2g9gIdUpU)<br><sub>Quyết định dựa trên Xác suất — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Section 1.5.1 — Minimizing the misclassification rate** · Mục 1.5.1 — Tối thiểu hóa tỷ lệ phân loại nhầm | |
+| 5 | [Section 1.5.1 — decision regions and decision boundaries](#node-xhvr2pu)<br><sub>Mục 1.5.1 — vùng quyết định và ranh giới quyết định</sub> | [▶ Video 4](https://www.youtube.com/watch?v=EdO4zFFBwpI)<br><sub>Giảm thiểu tỉ lệ phân loại nhầm — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 6 | [Section 1.5.1 — optimal decision rule for two classes](#node-6papqg6)<br><sub>Mục 1.5.1 — quy tắc quyết định tối ưu cho hai lớp</sub> | [▶ Video 5](https://www.youtube.com/watch?v=L_0FU59P6Ts)<br><sub>Tối ưu hóa vùng quyết định — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 7 | [Section 1.5.1 — geometric illustration of misclassification error](#node-oaenu4z)<br><sub>Mục 1.5.1 — minh họa hình học của lỗi phân loại sai</sub> | [▶ Video 6](https://www.youtube.com/watch?v=w2H10rAb_XM)<br><sub>Giảm thiểu lỗi phân loại — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 8 | [Section 1.5.1 — extension to K classes: maximizing correct classification](#node-11mro6g)<br><sub>Mục 1.5.1 — mở rộng cho K lớp: tối đa hóa phân loại đúng</sub> | [▶ Video 7](https://www.youtube.com/watch?v=0DIv7EViwmk)<br><sub>Phân loại Bayes K lớp — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Section 1.5.2 — Minimizing the expected loss** · Mục 1.5.2 — Tối thiểu hóa tổn thất kỳ vọng | |
+| 9 | [Section 1.5.2 — asymmetric error costs and motivation for loss functions](#node-1uqmzls)<br><sub>Mục 1.5.2 — tổn hại bất đối xứng và động lực cho hàm mất mát</sub> |  |
+| 10 | [Section 1.5.2 — loss matrix definition for K classes](#node-b12udmg)<br><sub>Mục 1.5.2 — định nghĩa ma trận mất mát cho K lớp</sub> |  |
+| 11 | [Section 1.5.2 — expected loss formula (Eq. 1.80)](#node-jfiv67u)<br><sub>Mục 1.5.2 — công thức tổn thất kỳ vọng (CT. 1.80)</sub> | [▶ Video 8](https://www.youtube.com/watch?v=Rdn5CyR1QgI)<br><sub>Cấu trúc hàm mất mát — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 12 | [Section 1.5.2 — connection to Bayes risk in decision theory](#node-wfazk8i)<br><sub>Mục 1.5.2 — liên hệ với rủi ro Bayes trong lý thuyết quyết định</sub> |  |
+| 13 | [Section 1.5.2 — optimal decision rule minimizing expected loss](#node-ym5yp89)<br><sub>Mục 1.5.2 — quy tắc quyết định tối ưu tối thiểu hóa tổn thất kỳ vọng</sub> |  |
+| | **Section 1.5.3 — The reject option** · Mục 1.5.3 — Tùy chọn từ chối | |
+| 14 | [Section 1.5.3 — motivation for the reject option](#node-vgqxms7)<br><sub>Mục 1.5.3 — động lực cho tùy chọn từ chối</sub> |  |
+| 15 | [Section 1.5.3 — rejection threshold and visual illustration](#node-qyo3xob)<br><sub>Mục 1.5.3 — ngưỡng từ chối và minh họa trực quan</sub> |  |
+| | **Section 1.5.4 — Inference and decision** · Mục 1.5.4 — Suy diễn và quyết định | |
+| 16 | [Section 1.5.4 — decoupling inference and decision stages](#node-zxhy7ux)<br><sub>Mục 1.5.4 — tách bạch giai đoạn suy diễn và quyết định</sub> |  |
+| 17 | [Section 1.5.4 — approach 1: generative models](#node-dlnliou)<br><sub>Mục 1.5.4 — cách tiếp cận 1: mô hình tạo sinh</sub> |  |
+| 18 | [Section 1.5.4 — approach 2: discriminative models](#node-o0cwsv1)<br><sub>Mục 1.5.4 — cách tiếp cận 2: mô hình phân biệt</sub> |  |
+| 19 | [Section 1.5.4 — approach 3: discriminant functions](#node-odscyh7)<br><sub>Mục 1.5.4 — cách tiếp cận 3: hàm phân biệt</sub> |  |
+| 20 | [Section 1.5.4 — generative models benefit: outlier detection](#node-3xzksfu)<br><sub>Mục 1.5.4 — lợi ích mô hình tạo sinh: phát hiện ngoại lai</sub> |  |
+| 21 | [Section 1.5.4 — computational trade-offs among the three approaches](#node-fks3wq7)<br><sub>Mục 1.5.4 — so sánh tính hiệu quả giữa ba cách tiếp cận</sub> |  |
+| 22 | [Section 1.5.4 — value of posterior probabilities under changing loss](#node-ir8w5wg)<br><sub>Mục 1.5.4 — lợi ích của xác suất hậu nghiệm khi đổi tổn thất</sub> |  |
+| 23 | [Section 1.5.4 — adjusting posterior probabilities for skewed datasets](#node-1ps2hou)<br><sub>Mục 1.5.4 — hiệu chỉnh phân phối hậu nghiệm cho dữ liệu lệch</sub> |  |
+| 24 | [Section 1.5.4 — combining independent features via conditional independence](#node-lm3a6ad)<br><sub>Mục 1.5.4 — kết hợp đặc trưng qua tính độc lập có điều kiện</sub> |  |
+| | **Section 1.5.5 — Loss functions for regression** · Mục 1.5.5 — Các hàm mất mát cho hồi quy | |
+| 25 | [Section 1.5.5 — expected loss formulation in regression (Eq. 1.86)](#node-pgy5or6)<br><sub>Mục 1.5.5 — thiết lập tổn thất kỳ vọng trong hồi quy (CT. 1.86)</sub> |  |
+| 26 | [Section 1.5.5 — regression context and optimal predictor problem](#node-bv9ovhb)<br><sub>Mục 1.5.5 — bối cảnh hồi quy và bài toán dự đoán tối ưu</sub> | [▶ Video 9](https://www.youtube.com/watch?v=bn50Fk9l3-8) · [▶ Video 10](https://www.youtube.com/watch?v=qpbXwm7Wsy8) · [▶ Video 11](https://www.youtube.com/watch?v=9RZ7m6mqCDc)<br><sub>Loss Functions for Regression — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Tại sao lại dùng wᵀx làm prediction trong Linear Regression?</sub><br><sub>Tại sao Linear Regression lại dùng wᵀx làm prediction? (cont)</sub> |
+| 27 | [Section 1.5.5 — minimizing squared loss: derivative derivation](#node-hh6bwri)<br><sub>Mục 1.5.5 — tối thiểu hóa tổn thất bình phương: đạo hàm tích phân</sub> |  |
+| 28 | [Section 1.5.5 — conditional expectation as the optimal predictor](#node-3ve6hfk)<br><sub>Mục 1.5.5 — kỳ vọng có điều kiện là bộ dự đoán tối ưu</sub> |  |
+| 29 | [Section 1.5.5 — three approaches to regression](#node-nfr9orb)<br><sub>Mục 1.5.5 — ba cách tiếp cận bài toán hồi quy</sub> |  |
+| 30 | [Section 1.5.5 — minkowski loss and exponent q](#node-ip8foqy)<br><sub>Mục 1.5.5 — hàm mất mát Minkowski và số mũ q</sub> |  |
 
 </details>
 
@@ -55,7 +61,8 @@
 
 <a id="node-ugcaq47"></a>
 
-## Lý thuyết Quyết định và Bất định
+## Section 1.5 — decision theory under uncertainty: motivation
+<sub>Mục 1.5 — động lực: lý thuyết quyết định trong điều kiện bất định</sub>
 
 <p align="center"><kbd><img src="assets/js3jr5b4eqq.png" width="80%"></kbd></p>
 
@@ -87,7 +94,8 @@
 
 <a id="node-keqwbdj"></a>
 
-### Suy diễn thống kê
+### Section 1.5 — statistical inference vs decision stage
+<sub>Mục 1.5 — suy diễn thống kê so với giai đoạn ra quyết định</sub>
 
 > ▶ **Video 1/11** bắt đầu ở note này (note 2/30) · [Video 2 ↓](#node-pnlj8xg) · [🗺️ Bản đồ](#ban-do)
 
@@ -147,7 +155,8 @@
 
 <a id="node-pnlj8xg"></a>
 
-#### Lý thuyết quyết định y khoa
+#### Section 1.5 — medical diagnosis example
+<sub>Mục 1.5 — ví dụ chẩn đoán y khoa</sub>
 
 > ▶ **Video 2/11** bắt đầu ở note này (note 3/30) · [↑ Video 1](#node-keqwbdj) · [Video 3 ↓](#node-mnh7wrs) · [🗺️ Bản đồ](#ban-do)
 
@@ -202,7 +211,8 @@
 
 <a id="node-mnh7wrs"></a>
 
-##### Quyết định dựa trên Xác suất
+##### Section 1.5 — prior and posterior probabilities in decisions
+<sub>Mục 1.5 — xác suất tiên nghiệm và hậu nghiệm trong quyết định</sub>
 
 > ▶ **Video 3/11** bắt đầu ở note này (note 4/30) · [↑ Video 2](#node-pnlj8xg) · [Video 4 ↓](#node-xhvr2pu) · [🗺️ Bản đồ](#ban-do)
 
@@ -270,7 +280,8 @@
 
 <a id="node-xhvr2pu"></a>
 
-###### Giảm thiểu tỉ lệ phân loại nhầm
+###### Section 1.5.1 — decision regions and decision boundaries
+<sub>Mục 1.5.1 — vùng quyết định và ranh giới quyết định</sub>
 
 > ▶ **Video 4/11** bắt đầu ở note này (note 5/30) · [↑ Video 3](#node-mnh7wrs) · [Video 5 ↓](#node-6papqg6) · [🗺️ Bản đồ](#ban-do)
 
@@ -486,13 +497,14 @@
 > - Trong kiểm định giả thuyết cổ điển (Neyman-Pearson), ta thường cố định mức sai lầm loại I (size/level α) rồi cực tiểu sai lầm loại II; còn trong bài toán cực tiểu misclassification rate này, hai loại sai lầm được gộp chung lại và tính trọng số thông qua xác suất tiên nghiệm (prior probability) $p(\mathcal{C}_k)$.
 > - Sách gốc có lưu ý thêm rằng mỗi decision region $\mathcal{R}_k$ không nhất thiết phải liên tục (contiguous) mà có thể bao gồm nhiều vùng rời nhau (disjoint sub-regions).
 
-**🔗 See also:** [Generalized Linear Model for K Classes](./421_continuous_inputs.md#node-q8w0jnb)
+**🔗 See also:** [Shared covariance — generalization to K classes via softmax](./421_continuous_inputs.md#node-q8w0jnb)
 
 <br>
 
 <a id="node-6papqg6"></a>
 
-###### Tối ưu hóa vùng quyết định
+###### Section 1.5.1 — optimal decision rule for two classes
+<sub>Mục 1.5.1 — quy tắc quyết định tối ưu cho hai lớp</sub>
 
 > ▶ **Video 5/11** bắt đầu ở note này (note 6/30) · [↑ Video 4](#node-xhvr2pu) · [Video 6 ↓](#node-oaenu4z) · [🗺️ Bản đồ](#ban-do)
 
@@ -692,13 +704,14 @@
 > **💡 Deeper notes**
 > - Trường hợp biên g(x) = 0 (tức f(C1, x) = f(C2, x)): việc gán x vào R1 hay R2 không làm thay đổi giá trị tích phân (trong phân phối liên tục, tập này thường có độ đo Lebesgue bằng 0), nên quy tắc gán tại biên có thể chọn tùy ý (tie-breaking).
 
-**🔗 See also:** [Generalized Linear Model for K Classes](./421_continuous_inputs.md#node-q8w0jnb)
+**🔗 See also:** [Shared covariance — generalization to K classes via softmax](./421_continuous_inputs.md#node-q8w0jnb)
 
 <br>
 
 <a id="node-oaenu4z"></a>
 
-###### Giảm thiểu lỗi phân loại
+###### Section 1.5.1 — geometric illustration of misclassification error
+<sub>Mục 1.5.1 — minh họa hình học của lỗi phân loại sai</sub>
 
 > ▶ **Video 6/11** bắt đầu ở note này (note 7/30) · [↑ Video 5](#node-6papqg6) · [Video 7 ↓](#node-11mro6g) · [🗺️ Bản đồ](#ban-do)
 
@@ -805,7 +818,8 @@
 
 <a id="node-11mro6g"></a>
 
-###### Phân loại Bayes K lớp
+###### Section 1.5.1 — extension to K classes: maximizing correct classification
+<sub>Mục 1.5.1 — mở rộng cho K lớp: tối đa hóa phân loại đúng</sub>
 
 > ▶ **Video 7/11** bắt đầu ở note này (note 8/30) · [↑ Video 6](#node-oaenu4z) · [Video 8 ↓](#node-jfiv67u) · [🗺️ Bản đồ](#ban-do)
 
@@ -901,7 +915,8 @@
 
 <a id="node-1uqmzls"></a>
 
-###### Phân loại và ưu tiên lỗi
+###### Section 1.5.2 — asymmetric error costs and motivation for loss functions
+<sub>Mục 1.5.2 — tổn hại bất đối xứng và động lực cho hàm mất mát</sub>
 
 <p align="center"><kbd><img src="assets/i2en93qrj8n.png" width="80%"></kbd></p>
 
@@ -1197,7 +1212,8 @@
 
 <a id="node-b12udmg"></a>
 
-###### Hàm mất mát và rủi ro Bayes
+###### Section 1.5.2 — loss matrix definition for K classes
+<sub>Mục 1.5.2 — định nghĩa ma trận mất mát cho K lớp</sub>
 
 <p align="center"><kbd><img src="assets/i4bga48z0z.png" width="80%"></kbd></p>
 
@@ -1331,7 +1347,8 @@
 
 <a id="node-jfiv67u"></a>
 
-###### Cấu trúc hàm mất mát
+###### Section 1.5.2 — expected loss formula (Eq. 1.80)
+<sub>Mục 1.5.2 — công thức tổn thất kỳ vọng (CT. 1.80)</sub>
 
 > ▶ **Video 8/11** bắt đầu ở note này (note 11/30) · [↑ Video 7](#node-11mro6g) · [Video 9 ↓](#node-bv9ovhb) · [🗺️ Bản đồ](#ban-do)
 
@@ -1593,7 +1610,8 @@
 
 <a id="node-wfazk8i"></a>
 
-###### Bayes risk và ước lượng Bayes
+###### Section 1.5.2 — connection to Bayes risk in decision theory
+<sub>Mục 1.5.2 — liên hệ với rủi ro Bayes trong lý thuyết quyết định</sub>
 
 <p align="center"><kbd><img src="assets/4pji888h68n.png" width="80%"></kbd></p>
 
@@ -1855,7 +1873,8 @@
 
 <a id="node-ym5yp89"></a>
 
-###### Luật quyết định Bayes tối ưu
+###### Section 1.5.2 — optimal decision rule minimizing expected loss
+<sub>Mục 1.5.2 — quy tắc quyết định tối ưu tối thiểu hóa tổn thất kỳ vọng</sub>
 
 <p align="center"><kbd><img src="assets/i870mw765vb.png" width="80%"></kbd></p>
 
@@ -1927,13 +1946,14 @@
 > **💡 Deeper notes**
 > - Trong trường hợp có nhiều hơn một chỉ số j cùng đạt giá trị cực tiểu (tie), về mặt lý thuyết ta có thể chọn ngẫu nhiên một trong các nhãn đó mà không làm thay đổi rủi ro Bayes.
 
-**🔗 See also:** [K-Nearest Neighbor Classification](./252_nearest_neighbour_methods.md#node-mtmr0qc)
+**🔗 See also:** [KNN classification — decision rule: minimizing Bayes risk](./252_nearest_neighbour_methods.md#node-mtmr0qc)
 
 <br>
 
 <a id="node-vgqxms7"></a>
 
-###### Tuỳ chọn từ chối
+###### Section 1.5.3 — motivation for the reject option
+<sub>Mục 1.5.3 — động lực cho tùy chọn từ chối</sub>
 
 <p align="center"><kbd><img src="assets/jskp9rvfhwj.png" width="80%"></kbd></p>
 
@@ -2030,7 +2050,8 @@
 
 <a id="node-qyo3xob"></a>
 
-###### Lựa chọn từ chối phân loại
+###### Section 1.5.3 — rejection threshold and visual illustration
+<sub>Mục 1.5.3 — ngưỡng từ chối và minh họa trực quan</sub>
 
 <p align="center"><kbd><img src="assets/tl813zhd0c.png" width="80%"></kbd></p>
 
@@ -2063,7 +2084,8 @@
 
 <a id="node-zxhy7ux"></a>
 
-###### Inference và Decision
+###### Section 1.5.4 — decoupling inference and decision stages
+<sub>Mục 1.5.4 — tách bạch giai đoạn suy diễn và quyết định</sub>
 
 <p align="center"><kbd><img src="assets/fgd3dfdfraw.png" width="80%"></kbd></p>
 
@@ -2137,7 +2159,8 @@
 
 <a id="node-dlnliou"></a>
 
-###### Mô hình Generative
+###### Section 1.5.4 — approach 1: generative models
+<sub>Mục 1.5.4 — cách tiếp cận 1: mô hình tạo sinh</sub>
 
 <p align="center"><kbd><img src="assets/7gekk5ortgi.png" width="80%"></kbd></p>
 
@@ -2221,7 +2244,8 @@
 
 <a id="node-o0cwsv1"></a>
 
-###### Mô hình phân biệt
+###### Section 1.5.4 — approach 2: discriminative models
+<sub>Mục 1.5.4 — cách tiếp cận 2: mô hình phân biệt</sub>
 
 <p align="center"><kbd><img src="assets/2ymhk9wtcrz.png" width="80%"></kbd></p>
 
@@ -2254,7 +2278,8 @@
 
 <a id="node-odscyh7"></a>
 
-###### Hàm phân biệt
+###### Section 1.5.4 — approach 3: discriminant functions
+<sub>Mục 1.5.4 — cách tiếp cận 3: hàm phân biệt</sub>
 
 <p align="center"><kbd><img src="assets/zknjsj3iwbq.png" width="80%"></kbd></p>
 
@@ -2279,7 +2304,8 @@
 
 <a id="node-3xzksfu"></a>
 
-###### Ưu điểm Cách 1: Phát hiện bất thường
+###### Section 1.5.4 — generative models benefit: outlier detection
+<sub>Mục 1.5.4 — lợi ích mô hình tạo sinh: phát hiện ngoại lai</sub>
 
 <p align="center"><kbd><img src="assets/qadxk3honq.png" width="80%"></kbd></p>
 
@@ -2337,7 +2363,8 @@
 
 <a id="node-fks3wq7"></a>
 
-###### Hiệu quả phương pháp phân loại
+###### Section 1.5.4 — computational trade-offs among the three approaches
+<sub>Mục 1.5.4 — so sánh tính hiệu quả giữa ba cách tiếp cận</sub>
 
 <p align="center"><kbd><img src="assets/x6a7gktwko.png" width="80%"></kbd></p>
 
@@ -2389,7 +2416,8 @@
 
 <a id="node-ir8w5wg"></a>
 
-###### Lợi ích của Posterior
+###### Section 1.5.4 — value of posterior probabilities under changing loss
+<sub>Mục 1.5.4 — lợi ích của xác suất hậu nghiệm khi đổi tổn thất</sub>
 
 <p align="center"><kbd><img src="assets/rlr5mrbu46k.png" width="80%"></kbd></p>
 
@@ -2434,7 +2462,8 @@
 
 <a id="node-1ps2hou"></a>
 
-###### Điều chỉnh phân phối hậu nghiệm
+###### Section 1.5.4 — adjusting posterior probabilities for skewed datasets
+<sub>Mục 1.5.4 — hiệu chỉnh phân phối hậu nghiệm cho dữ liệu lệch</sub>
 
 <p align="center"><kbd><img src="assets/gw7iqzvzyhs.png" width="80%"></kbd></p>
 
@@ -2520,7 +2549,8 @@
 
 <a id="node-lm3a6ad"></a>
 
-###### Naive Bayes và độc lập điều kiện
+###### Section 1.5.4 — combining independent features via conditional independence
+<sub>Mục 1.5.4 — kết hợp đặc trưng qua tính độc lập có điều kiện</sub>
 
 <p align="center"><kbd><img src="assets/ykjpnie4t4.png" width="80%"></kbd></p>
 
@@ -2586,7 +2616,8 @@
 
 <a id="node-pgy5or6"></a>
 
-###### Loss functions for regression
+###### Section 1.5.5 — expected loss formulation in regression (Eq. 1.86)
+<sub>Mục 1.5.5 — thiết lập tổn thất kỳ vọng trong hồi quy (CT. 1.86)</sub>
 
 <p align="center"><kbd><img src="assets/fdhzp1y5yur.png" width="80%"></kbd></p>
 
@@ -2625,7 +2656,8 @@
 
 <a id="node-bv9ovhb"></a>
 
-###### Loss Functions for Regression
+###### Section 1.5.5 — regression context and optimal predictor problem
+<sub>Mục 1.5.5 — bối cảnh hồi quy và bài toán dự đoán tối ưu</sub>
 
 > ▶ **Video 9–11/11** bắt đầu ở note này (note 26/30) · [↑ Video 8](#node-jfiv67u) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -3634,7 +3666,8 @@
 
 <a id="node-hh6bwri"></a>
 
-###### Minimizing Squared Loss Function
+###### Section 1.5.5 — minimizing squared loss: derivative derivation
+<sub>Mục 1.5.5 — tối thiểu hóa tổn thất bình phương: đạo hàm tích phân</sub>
 
 <p align="center"><kbd><img src="assets/ogib0z5b2sf.png" width="80%"></kbd></p>
 
@@ -3986,13 +4019,14 @@
 > **💡 Deeper notes**
 > - Một cách biến đổi tương đương chặt chẽ mà không cần dùng calculus of variations là áp dụng luật kỳ vọng lặp (tower property): viết E[L] = E_x[E_{t|x}[(y(x) - t)^2 | x]]. Do p(x) >= 0 và y(x) hoàn toàn linh hoạt (không bị ràng buộc dạng hàm), việc cực tiểu hóa tích phân toàn phần tương đương với cực tiểu hóa E_{t|x}[(y(x) - t)^2 | x] độc lập tại từng điểm x.
 
-**🔗 See also:** [Bản chất hàm dự đoán](./542_outer_product_approximation.md#node-zkz6gsj)
+**🔗 See also:** [Section 5.4.2 — probabilistic justification for dropping the residual term](./542_outer_product_approximation.md#node-zkz6gsj)
 
 <br>
 
 <a id="node-3ve6hfk"></a>
 
-###### Optimal Least Squares Predictor
+###### Section 1.5.5 — conditional expectation as the optimal predictor
+<sub>Mục 1.5.5 — kỳ vọng có điều kiện là bộ dự đoán tối ưu</sub>
 
 <p align="center"><kbd><img src="assets/6w9531itl2u.png" width="80%"></kbd></p>
 
@@ -4424,13 +4458,14 @@
 > **💡 Deeper notes**
 > - Trong công thức (1.90) của các bản in đầu sách PRML (Bishop), số hạng thứ hai đúng là có lỗi in ấn errata nổi tiếng: phải là $\iint \{\mathbb{E}[t|\mathbf{x}] - t\}^2 p(\mathbf{x}, t) \mathrm{d}\mathbf{x}\mathrm{d}t$ hoặc viết gọn thành $\int \text{var}[t|\mathbf{x}] p(\mathbf{x}) \mathrm{d}\mathbf{x}$. Nhận định của bạn hoàn toàn khớp với đính chính chính thức của tác giả.
 
-**🔗 See also:** [Expected Squared Loss Decomposition](./320_the_bias_variance_decomposition.md#node-s3i1j2i)
+**🔗 See also:** [Equation 3.37 — derivation of regression and noise terms](./320_the_bias_variance_decomposition.md#node-s3i1j2i)
 
 <br>
 
 <a id="node-nfr9orb"></a>
 
-###### Các Phương Pháp Ước Lượng
+###### Section 1.5.5 — three approaches to regression
+<sub>Mục 1.5.5 — ba cách tiếp cận bài toán hồi quy</sub>
 
 <p align="center"><kbd><img src="assets/8dkw46p60cf.png" width="80%"></kbd></p>
 
@@ -4467,7 +4502,8 @@
 
 <a id="node-ip8foqy"></a>
 
-###### Hàm mất mát Minkowski và q
+###### Section 1.5.5 — minkowski loss and exponent q
+<sub>Mục 1.5.5 — hàm mất mát Minkowski và số mũ q</sub>
 
 <p align="center"><kbd><img src="assets/dqv79e2ntrc.png" width="80%"></kbd></p>
 
