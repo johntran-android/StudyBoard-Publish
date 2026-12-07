@@ -12,11 +12,14 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Tối ưu có ràng buộc](#node-zvou6r4) |
-| 2 | [Local and Global Solutions](#node-egutmfa) |
-| 3 | [Local Solutions in Constrained Optimization](#node-7ant08x) |
-| 4 | [Smoothness in Constrained Optimization](#node-u3tnntf) |
-| 5 | [Nonsmooth to Smooth Constrained Reformulation](#node-erai1kt) |
+| | **Introduction to constrained optimization** · Mở đầu về tối ưu có ràng buộc |
+| 1 | [Introduction — general formulation and chapter goals](#node-zvou6r4)<br><sub>Mở đầu — dạng bài toán tổng quát và mục tiêu</sub> |
+| | **Local and global solutions** · Nghiệm cục bộ và toàn cục |
+| 2 | [Local solutions — comparison of unconstrained and constrained settings](#node-egutmfa)<br><sub>Nghiệm cục bộ — so sánh bài toán không và có ràng buộc</sub> |
+| 3 | [Local solutions — definitions of local, strict, and isolated minimizers](#node-7ant08x)<br><sub>Nghiệm cục bộ — định nghĩa nghiệm cục bộ, ngặt và cô lập</sub> |
+| | **Smoothness in optimization** · Tính trơn trong tối ưu |
+| 4 | [Smoothness — motivation and geometry of the feasible set](#node-u3tnntf)<br><sub>Tính trơn — động lực và hình học của tập khả thi</sub> |
+| 5 | [Smoothness — reformulation of non-smooth problems](#node-erai1kt)<br><sub>Tính trơn — chuyển đổi bài toán không trơn sang bài toán trơn</sub> |
 
 ---
 
@@ -26,7 +29,8 @@
 
 <a id="node-zvou6r4"></a>
 
-## Tối ưu có ràng buộc
+## Introduction — general formulation and chapter goals
+<sub>Mở đầu — dạng bài toán tổng quát và mục tiêu</sub>
 
 <p align="center"><kbd><img src="assets/9h9fsbr5i4m.png" width="80%"></kbd></p>
 
@@ -67,7 +71,8 @@
 
 <a id="node-egutmfa"></a>
 
-### Local and Global Solutions
+### Local solutions — comparison of unconstrained and constrained settings
+<sub>Nghiệm cục bộ — so sánh bài toán không và có ràng buộc</sub>
 
 <p align="center"><kbd><img src="assets/2a862h4tmhy.png" width="80%"></kbd></p>
 
@@ -87,7 +92,8 @@
 
 <a id="node-7ant08x"></a>
 
-#### Local Solutions in Constrained Optimization
+#### Local solutions — definitions of local, strict, and isolated minimizers
+<sub>Nghiệm cục bộ — định nghĩa nghiệm cục bộ, ngặt và cô lập</sub>
 
 <p align="center"><kbd><img src="assets/q48wmnexvl.png" width="80%"></kbd></p>
 
@@ -137,7 +143,8 @@
 
 <a id="node-u3tnntf"></a>
 
-##### Smoothness in Constrained Optimization
+##### Smoothness — motivation and geometry of the feasible set
+<sub>Tính trơn — động lực và hình học của tập khả thi</sub>
 
 <p align="center"><kbd><img src="assets/ry6oizveko.png" width="80%"></kbd></p>
 
@@ -171,7 +178,8 @@
 
 <a id="node-erai1kt"></a>
 
-###### Nonsmooth to Smooth Constrained Reformulation
+###### Smoothness — reformulation of non-smooth problems
+<sub>Tính trơn — chuyển đổi bài toán không trơn sang bài toán trơn</sub>
 
 <p align="center"><kbd><img src="assets/dtdtytg17jq.png" width="80%"></kbd></p>
 
