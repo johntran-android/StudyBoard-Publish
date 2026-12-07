@@ -12,22 +12,27 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Phân phối Gaussian](#node-arii2cl) |
-| 2 | [Định lý giới hạn trung tâm](#node-cp5ac1u) |
-| 3 | [Dạng hình học phân phối Gaussian](#node-ee1i4nk) |
-| 4 | [Tính đối xứng của ma trận Σ](#node-ubkik90) |
-| 5 | [Phân rã Eigen hiệp phương sai](#node-ulmctg7) |
-| 6 | [Chuyển tọa độ eigenvector](#node-c9cpfzj) |
-| 7 | [Đường đồng mức Gaussian](#node-ucnx12w) |
-| 8 | [Eigenvalues Ma trận Hiệp phương sai](#node-1mvawof) |
-| 9 | [Ma trận Jacobian Gaussian](#node-1j3i0ue) |
-| 10 | [Biến đổi Gaussian độc lập](#node-1vavixz) |
-| 11 | [Chứng minh Mean Gaussian](#node-tx5105q) |
-| 12 | [Kì vọng XXᵀ Gaussian](#node-b5enpfj) |
-| 13 | [EXXᵀ Phân tích Eigen](#node-4n8u0a8) |
-| 14 | [Ma trận hiệp phương sai Σ](#node-gig7x9a) |
-| 15 | [Ma trận hiệp phương sai Normal](#node-35ylf7v) |
-| 16 | [Phân phối Gaussian và biến ẩn](#node-56jy7fs) |
+| | **Section 2.3 — Motivation for the Gaussian distribution** · Mục 2.3 — Động lực của phân phối Gaussian |
+| 1 | [Gaussian motivation — maximum entropy property](#node-arii2cl)<br><sub>Động lực Gaussian — tính chất entropy cực đại</sub> |
+| 2 | [Gaussian motivation — central limit theorem](#node-cp5ac1u)<br><sub>Động lực Gaussian — định lý giới hạn trung tâm</sub> |
+| | **Section 2.3 — Geometry of the Gaussian distribution** · Mục 2.3 — Dạng hình học của phân phối Gaussian |
+| 3 | [Gaussian geometry — quadratic form of the density](#node-ee1i4nk)<br><sub>Hình học Gaussian — dạng toàn phương của hàm mật độ</sub> |
+| 4 | [Gaussian geometry — symmetry of the covariance matrix](#node-ubkik90)<br><sub>Hình học Gaussian — tính đối xứng của ma trận hiệp phương sai</sub> |
+| 5 | [Gaussian geometry — eigendecomposition of covariance matrix](#node-ulmctg7)<br><sub>Hình học Gaussian — phân rã riêng của ma trận hiệp phương sai</sub> |
+| 6 | [Gaussian geometry — coordinate transformation into eigenvector basis](#node-c9cpfzj)<br><sub>Hình học Gaussian — đổi tọa độ sang cơ sở vector riêng</sub> |
+| 7 | [Gaussian geometry — elliptical contours of constant density](#node-ucnx12w)<br><sub>Hình học Gaussian — đường đồng mức elip của hàm mật độ</sub> |
+| 8 | [Gaussian geometry — positivity of eigenvalues and positive definiteness](#node-1mvawof)<br><sub>Hình học Gaussian — tính dương của giá trị riêng và tính xác định dương</sub> |
+| | **Section 2.3 — Normalization via coordinate transformation** · Mục 2.3 — Chuẩn hóa qua phép đổi biến tọa độ |
+| 9 | [Gaussian normalization — jacobian of the orthogonal transformation](#node-1j3i0ue)<br><sub>Chuẩn hóa Gaussian — định thức Jacobian của phép đổi biến trực giao</sub> |
+| 10 | [Gaussian normalization — factorization into independent 1D Gaussians](#node-1vavixz)<br><sub>Chuẩn hóa Gaussian — phân tích thành tích các Gaussian 1 chiều độc lập</sub> |
+| | **Section 2.3 — Moments of the Gaussian distribution** · Mục 2.3 — Các moment của phân phối Gaussian |
+| 11 | [Gaussian moments — first moment: expectation Ex = μ](#node-tx5105q)<br><sub>Moment Gaussian — moment bậc một: kỳ vọng Ex = μ</sub> |
+| 12 | [Gaussian moments — second moments: outer product matrix Exxᵀ](#node-b5enpfj)<br><sub>Moment Gaussian — moment bậc hai: ma trận tích ngoài Exxᵀ</sub> |
+| 13 | [Gaussian moments — evaluating Ezzᵀ via symmetry and eigendecomposition](#node-4n8u0a8)<br><sub>Moment Gaussian — tính Ezzᵀ bằng tính đối xứng và phân rã riêng</sub> |
+| 14 | [Gaussian moments — covariance matrix covx = Σ](#node-gig7x9a)<br><sub>Moment Gaussian — ma trận hiệp phương sai covx = Σ</sub> |
+| | **Section 2.3 — Limitations of the Gaussian distribution** · Mục 2.3 — Các hạn chế của phân phối Gaussian |
+| 15 | [Gaussian limitations — quadratic parameter growth and restricted covariances](#node-35ylf7v)<br><sub>Hạn chế Gaussian — số tham số tăng bậc hai và ma trận hiệp phương sai thu gọn</sub> |
+| 16 | [Gaussian limitations — unimodality restriction and need for latent variables](#node-56jy7fs)<br><sub>Hạn chế Gaussian — giới hạn đơn mốt và nhu cầu sử dụng biến ẩn</sub> |
 
 ---
 
@@ -37,7 +42,8 @@
 
 <a id="node-arii2cl"></a>
 
-## Phân phối Gaussian
+## Gaussian motivation — maximum entropy property
+<sub>Động lực Gaussian — tính chất entropy cực đại</sub>
 
 <p align="center"><kbd><img src="assets/ska6rlgua1s.png" width="80%"></kbd></p>
 
@@ -53,13 +59,14 @@
 >
 > Ghi chú đã nắm bắt chính xác các thuộc tính chính của phân phối Gaussian, bao gồm tên gọi khác, ứng dụng rộng rãi và đặc biệt là đặc tính cực đại hóa entropy. Để tăng cường độ sâu, bạn có thể bổ sung các định nghĩa về tham số (như μ, σ², Σ) và lưu ý về việc phân phối này áp dụng cho "biến liên tục" từ văn bản.
 
-**🔗 See also:** [Tối ưu Entropy và Hàm Lagrangian](./16_information_theory.md#node-hhyh07u) · [Phân phối chuẩn entropy tối đa](./16_information_theory.md#node-71bnwai) · [Biến đổi Gaussian độc lập](#node-1vavixz) · [3.1.5 Multiple outputs](./315_multiple_outputs.md#node-5d9hd8j)
+**🔗 See also:** [Maximum entropy — derivation: lagrange multipliers for uniform distribution](./16_information_theory.md#node-hhyh07u) · [Differential entropy — problem: maximizing differential entropy under constraints](./16_information_theory.md#node-71bnwai) · [Gaussian normalization — factorization into independent 1D Gaussians](#node-1vavixz) · [3.1.5 Multiple outputs](./315_multiple_outputs.md#node-5d9hd8j)
 
 <br>
 
 <a id="node-cp5ac1u"></a>
 
-### Định lý giới hạn trung tâm
+### Gaussian motivation — central limit theorem
+<sub>Động lực Gaussian — định lý giới hạn trung tâm</sub>
 
 <p align="center"><kbd><img src="assets/rs45bp77mq8.png" width="80%"></kbd></p>
 
@@ -103,13 +110,14 @@
 >
 > Ghi chú của bạn giải thích rất chính xác và chi tiết về Định lý Giới hạn Trung tâm, bao gồm cả công thức cụ thể cho phân phối của trung bình mẫu. Để toàn diện hơn, bạn có thể bổ sung thêm về sự hội tụ của phân phối nhị thức đã được đề cập.
 
-**🔗 See also:** [Histogram Density Estimation](./25_non_parametric_model.md#node-qmfgqko)
+**🔗 See also:** [Section 2.5.1 — definition and normalisation of histogram estimator](./25_non_parametric_model.md#node-qmfgqko)
 
 <br>
 
 <a id="node-ee1i4nk"></a>
 
-#### Dạng hình học phân phối Gaussian
+#### Gaussian geometry — quadratic form of the density
+<sub>Hình học Gaussian — dạng toàn phương của hàm mật độ</sub>
 
 <p align="center"><kbd><img src="assets/2m5fz68d47f.png" width="80%"></kbd></p>
 
@@ -143,7 +151,8 @@
 
 <a id="node-ubkik90"></a>
 
-##### Tính đối xứng của ma trận Σ
+##### Gaussian geometry — symmetry of the covariance matrix
+<sub>Hình học Gaussian — tính đối xứng của ma trận hiệp phương sai</sub>
 
 <p align="center"><kbd><img src="assets/cdbd2fg9wmk.png" width="80%"></kbd></p>
 
@@ -255,7 +264,8 @@
 
 <a id="node-ulmctg7"></a>
 
-###### Phân rã Eigen hiệp phương sai
+###### Gaussian geometry — eigendecomposition of covariance matrix
+<sub>Hình học Gaussian — phân rã riêng của ma trận hiệp phương sai</sub>
 
 <p align="center"><kbd><img src="assets/efqvqjj52w5.png" width="80%"></kbd></p>
 
@@ -341,7 +351,8 @@
 
 <a id="node-c9cpfzj"></a>
 
-###### Chuyển tọa độ eigenvector
+###### Gaussian geometry — coordinate transformation into eigenvector basis
+<sub>Hình học Gaussian — đổi tọa độ sang cơ sở vector riêng</sub>
 
 <p align="center"><kbd><img src="assets/tpqdysnql6.png" width="80%"></kbd></p>
 
@@ -563,13 +574,14 @@
 >
 > Bạn đã thể hiện sự hiểu biết sâu sắc về đại số tuyến tính qua việc phân tích chuyển đổi dạng toàn phương và khái niệm thay đổi cơ sở. Tuy nhiên, kết luận về lỗi của công thức (2.52) trong sách là không chính xác do bạn đã bỏ qua định nghĩa tường minh của tác giả Bishop về ma trận U (các hàng của U là u_i^T).
 
-**🔗 See also:** [Section 3.5.3 Effective Number of Parameters](./353_effective_number_of_parameters.md#node-2wanjgv)
+**🔗 See also:** [Effective parameters γ — likelihood contours in eigenvector coordinates](./353_effective_number_of_parameters.md#node-2wanjgv)
 
 <br>
 
 <a id="node-ucnx12w"></a>
 
-###### Đường đồng mức Gaussian
+###### Gaussian geometry — elliptical contours of constant density
+<sub>Hình học Gaussian — đường đồng mức elip của hàm mật độ</sub>
 
 <p align="center"><kbd><img src="assets/74bjy2kdpz.png" width="80%"></kbd></p>
 
@@ -656,7 +668,8 @@
 
 <a id="node-1mvawof"></a>
 
-###### Eigenvalues Ma trận Hiệp phương sai
+###### Gaussian geometry — positivity of eigenvalues and positive definiteness
+<sub>Hình học Gaussian — tính dương của giá trị riêng và tính xác định dương</sub>
 
 <p align="center"><kbd><img src="assets/ubfq8ck4isc.png" width="80%"></kbd></p>
 
@@ -783,7 +796,8 @@
 
 <a id="node-1j3i0ue"></a>
 
-###### Ma trận Jacobian Gaussian
+###### Gaussian normalization — jacobian of the orthogonal transformation
+<sub>Chuẩn hóa Gaussian — định thức Jacobian của phép đổi biến trực giao</sub>
 
 <p align="center"><kbd><img src="assets/brcb013iryt.png" width="80%"></kbd></p>
 
@@ -879,7 +893,8 @@
 
 <a id="node-1vavixz"></a>
 
-###### Biến đổi Gaussian độc lập
+###### Gaussian normalization — factorization into independent 1D Gaussians
+<sub>Chuẩn hóa Gaussian — phân tích thành tích các Gaussian 1 chiều độc lập</sub>
 
 <p align="center"><kbd><img src="assets/bpuuihrupy7.png" width="80%"></kbd></p>
 
@@ -1080,13 +1095,14 @@
 >
 > Bạn đã thể hiện sự hiểu biết sâu sắc và toàn diện về chủ đề này. Các bước chứng minh chi tiết và logic, đặc biệt là việc sử dụng hai phương pháp để đơn giản hóa số mũ và liên hệ kết quả với ý nghĩa về sự độc lập của các biến ngẫu nhiên là rất xuất sắc. Việc bạn kết nối trực tiếp các công thức toán học với các phát biểu lý thuyết của Bishop cho thấy một sự nắm vững kiến thức vững chắc.
 
-**🔗 See also:** [Phân phối Gaussian](#node-arii2cl)
+**🔗 See also:** [Gaussian motivation — maximum entropy property](#node-arii2cl)
 
 <br>
 
 <a id="node-tx5105q"></a>
 
-###### Chứng minh Mean Gaussian
+###### Gaussian moments — first moment: expectation E[x] = μ
+<sub>Moment Gaussian — moment bậc một: kỳ vọng E[x] = μ</sub>
 
 <p align="center"><kbd><img src="assets/nfec6grlboc.png" width="80%"></kbd></p>
 
@@ -1252,7 +1268,8 @@
 
 <a id="node-b5enpfj"></a>
 
-###### Kì vọng XXᵀ Gaussian
+###### Gaussian moments — second moments: outer product matrix E[xxᵀ]
+<sub>Moment Gaussian — moment bậc hai: ma trận tích ngoài E[xxᵀ]</sub>
 
 <p align="center"><kbd><img src="assets/wfu7ulrdn68.png" width="80%"></kbd></p>
 
@@ -1356,7 +1373,8 @@
 
 <a id="node-4n8u0a8"></a>
 
-###### E[XXᵀ] Phân tích Eigen
+###### Gaussian moments — evaluating E[zzᵀ] via symmetry and eigendecomposition
+<sub>Moment Gaussian — tính E[zzᵀ] bằng tính đối xứng và phân rã riêng</sub>
 
 <p align="center"><kbd><img src="assets/ovdcek71dg9.png" width="80%"></kbd></p>
 
@@ -1674,7 +1692,8 @@
 
 <a id="node-gig7x9a"></a>
 
-###### Ma trận hiệp phương sai Σ
+###### Gaussian moments — covariance matrix cov[x] = Σ
+<sub>Moment Gaussian — ma trận hiệp phương sai cov[x] = Σ</sub>
 
 <p align="center"><kbd><img src="assets/h92028te82g.png" width="80%"></kbd></p>
 
@@ -1758,7 +1777,8 @@
 
 <a id="node-35ylf7v"></a>
 
-###### Ma trận hiệp phương sai Normal
+###### Gaussian limitations — quadratic parameter growth and restricted covariances
+<sub>Hạn chế Gaussian — số tham số tăng bậc hai và ma trận hiệp phương sai thu gọn</sub>
 
 <p align="center"><kbd><img src="assets/di2wfqqwwxg.png" width="80%"></kbd></p>
 
@@ -1830,7 +1850,8 @@
 
 <a id="node-56jy7fs"></a>
 
-###### Phân phối Gaussian và biến ẩn
+###### Gaussian limitations — unimodality restriction and need for latent variables
+<sub>Hạn chế Gaussian — giới hạn đơn mốt và nhu cầu sử dụng biến ẩn</sub>
 
 <p align="center"><kbd><img src="assets/nuj3d99mpwt.png" width="80%"></kbd></p>
 
