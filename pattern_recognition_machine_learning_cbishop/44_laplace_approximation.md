@@ -12,11 +12,14 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [The Laplace Approximation](#node-8chgnke) | [▶ Video 1](https://www.youtube.com/watch?v=K9yDgHwWRc0) |
-| 2 | [Laplace Approximation Framework](#node-wkngu8h) | [▶ Video 2](https://www.youtube.com/watch?v=0uDZAp4dJl4) |
-| 3 | [Multivariate Laplace Approximation](#node-x9ndslg) | [▶ Video 3](https://www.youtube.com/watch?v=7rFrudmIrBk) |
-| 4 | [Applying the Laplace Approximation](#node-4n7dhij) |  |
-| 5 | [Limitations of Laplace Approximation](#node-4ieoq0j) |  |
+| | **Section 4.4 — Motivation for the Laplace approximation** · Mục 4.4 — Động lực của phương pháp xấp xỉ Laplace | |
+| 1 | [Motivation — intractable posterior in Bayesian classification](#node-8chgnke)<br><sub>Động lực — phân phối hậu nghiệm bất khả tích trong phân loại Bayesian</sub> | [▶ Video 1](https://www.youtube.com/watch?v=K9yDgHwWRc0)<br><sub>The Laplace Approximation — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Laplace approximation derivation** · Xây dựng phương pháp xấp xỉ Laplace | |
+| 2 | [Laplace derivation — derivation (1/2): one-dimensional case](#node-wkngu8h)<br><sub>Xây dựng xấp xỉ Laplace — xây dựng (1/2): trường hợp một chiều</sub> | [▶ Video 2](https://www.youtube.com/watch?v=0uDZAp4dJl4)<br><sub>Laplace Approximation Framework — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 3 | [Laplace derivation — derivation (2/2): multivariate extension](#node-x9ndslg)<br><sub>Xây dựng xấp xỉ Laplace — xây dựng (2/2): mở rộng đa biến</sub> | [▶ Video 3](https://www.youtube.com/watch?v=7rFrudmIrBk)<br><sub>Multivariate Laplace Approximation — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Properties and limitations of Laplace approximation** · Đặc điểm và hạn chế của xấp xỉ Laplace | |
+| 4 | [Properties & limitations — normalization bypass and CLT justification](#node-4n7dhij)<br><sub>Đặc điểm và hạn chế — bỏ qua tính chuẩn hóa và cơ sở CLT</sub> |  |
+| 5 | [Properties & limitations — locality and support restrictions](#node-4ieoq0j)<br><sub>Đặc điểm và hạn chế — hạn chế về tính cục bộ và miền xác định</sub> |  |
 
 ---
 
@@ -26,7 +29,8 @@
 
 <a id="node-8chgnke"></a>
 
-## The Laplace Approximation
+## Motivation — intractable posterior in Bayesian classification
+<sub>Động lực — phân phối hậu nghiệm bất khả tích trong phân loại Bayesian</sub>
 
 > ▶ **Video 1/3** bắt đầu ở note này (note 1/5) · [Video 2 ↓](#node-wkngu8h) · [🗺️ Bản đồ](#ban-do)
 
@@ -130,7 +134,8 @@
 
 <a id="node-wkngu8h"></a>
 
-### Laplace Approximation Framework
+### Laplace derivation — derivation (1/2): one-dimensional case
+<sub>Xây dựng xấp xỉ Laplace — xây dựng (1/2): trường hợp một chiều</sub>
 
 > ▶ **Video 2/3** bắt đầu ở note này (note 2/5) · [↑ Video 1](#node-8chgnke) · [Video 3 ↓](#node-x9ndslg) · [🗺️ Bản đồ](#ban-do)
 
@@ -252,7 +257,8 @@
 
 <a id="node-x9ndslg"></a>
 
-#### Multivariate Laplace Approximation
+#### Laplace derivation — derivation (2/2): multivariate extension
+<sub>Xây dựng xấp xỉ Laplace — xây dựng (2/2): mở rộng đa biến</sub>
 
 > ▶ **Video 3/3** bắt đầu ở note này (note 3/5) · [↑ Video 2](#node-wkngu8h) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -374,13 +380,14 @@
 > **💡 Deeper notes**
 > - Số hạng đạo hàm bậc nhất triệt tiêu vì theo quy tắc chuỗi ∇ ln f(z₀) = ∇f(z₀)/f(z₀) = 0 khi ∇f(z₀) = 0.
 
-**🔗 See also:** [PDF Gaussian Đa Biến](./124_the_gaussian_distribution.md#node-40ke7sj) · [Section 4.4.1 Model Comparison and BIC](./441_model_comparison_and_bic.md#node-lln8f53)
+**🔗 See also:** [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj) · [Normalizing constant — derivation via Laplace approximation](./441_model_comparison_and_bic.md#node-lln8f53)
 
 <br>
 
 <a id="node-4n7dhij"></a>
 
-##### Applying the Laplace Approximation
+##### Properties & limitations — normalization bypass and CLT justification
+<sub>Đặc điểm và hạn chế — bỏ qua tính chuẩn hóa và cơ sở CLT</sub>
 
 <p align="center"><kbd><img src="assets/xbh2euisnz.png" width="80%"></kbd></p>
 
@@ -424,7 +431,8 @@
 
 <a id="node-4ieoq0j"></a>
 
-###### Limitations of Laplace Approximation
+###### Properties & limitations — locality and support restrictions
+<sub>Đặc điểm và hạn chế — hạn chế về tính cục bộ và miền xác định</sub>
 
 <p align="center"><kbd><img src="assets/bx6yy8s95g.png" width="80%"></kbd></p>
 
