@@ -12,29 +12,35 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [5.1 Linear Conjugate Gradient](#node-5lfpgbu) |  |
-| 2 | [5.1 The Linear Conjugate Gradient Method](#node-hpdy8sw) |  |
-| 3 | [Conjugate Direction Method](#node-0lu7h6i) | [▶ Video 1](https://youtu.be/dWWDrFxObGg) · [▶ Video 2](https://www.youtube.com/watch?v=wgdR-pmFiBM)<br><sub>Tại sao các vectơ liên hợp luôn độc lập tuyến tính?</sub><br><sub>Làm sao tính bước nhảy alpha trong phương pháp hướng liên hợp?</sub> |
-| 4 | [Theorem 5.1](#node-g0algzt) | [▶ Video 3](https://youtu.be/V3qSJFNY3HM)<br><sub>Vì sao phương pháp hướng liên hợp hội tụ sau tối đa n bước?</sub> |
-| 5 | [Góc nhìn hình học lí giải tính chất của conjugate direction](#node-aads1j4) |  |
-| 6 | [Chuyển đổi A thành diagonal](#node-tikzhc4) | [▶ Video 4](https://youtu.be/zYeJv7A0Hns) · [▶ Video 5](https://www.youtube.com/watch?v=LdqakqsyBRY)<br><sub>Vì sao ma trận SᵀAS là ma trận đường chéo?</sub><br><sub>Làm sao xây dựng ma trận chuyển cơ sở S⁻¹V?</sub> |
-| 7 | [Tối ưu hóa tọa độ Hessian chéo](#node-b04ox8f) |  |
-| 8 | [Vài suy nghĩ về bản chất của Conjugate Gradient method](#node-6z4orxx) |  |
-| 9 | [Một lập luận khác, sẽ cho thuật toán khác](#node-0dwz0wg) |  |
-| 10 | [Theorem 5.2 (Expanding Subspace Minimization)](#node-v8xtih8) | [▶ Video 6](https://www.youtube.com/watch?v=QpNTm5otibM)<br><sub>Tại sao cực tiểu hóa phi tương đương r_x vuông góc p_i?</sub> |
-| 11 | [Chứng minh eigenvector conjugate + ôn lại Gram-Smidth](#node-q9vjuhz) |  |
-| 12 | [Basic properties of conjugate gradient method](#node-p6jzgvh) | [▶ Video 7](https://www.youtube.com/watch?v=rdfTaWa_d8w)<br><sub>Thuật toán CG sơ bộ.</sub> |
-| 13 | [Theorem 5.3](#node-e7cob1z) | [▶ Video 8](https://www.youtube.com/watch?v=LqnLjjuFg2k)<br><sub>Chứng minh theorem 5.3 (Conjugate Gradient)</sub> |
-| 14 | [Cái tên Conjugate Gradient Method gây hiểu sai, gradient không conjugate](#node-h5xdpvv) |  |
-| 15 | [A Practical Form Of The Conjugate Gradient Method.](#node-jdgssae) | [▶ Video 9](https://www.youtube.com/watch?v=fuxN3Abpx2M)<br><sub>Thuật toán 5.2 Practical Conjugate Gradient</sub> |
-| 16 | [Rate of Convergence](#node-3zg5huu) | [▶ Video 10](https://www.youtube.com/watch?v=c6gBFtYkgSk)<br><sub>Làm sao biểu diễn sai số conjugate gradient qua các trị riêng?</sub> |
-| 17 | [Theorem 5.4](#node-ji36w8z) | [▶ Video 11](https://www.youtube.com/watch?v=0ANvAfw43UE)<br><sub>Vì sao conjugate gradient chỉ mất r bước với r trị riêng?</sub> |
-| 18 | [Theorem 5.5](#node-66uzm1b) | [▶ Video 12](https://www.youtube.com/watch?v=oXPpOjqmydk)<br><sub>Tại sao conjugate gradient hội tụ nhanh khi trị riêng co cụm? (phần 1)</sub> |
-| 19 | [Hội tụ CG: Trị riêng cụm](#node-du3xr2h) |  |
-| 20 | [Thể hiện tính hội tụ theo condition number, và ôn lại condition number một chút.](#node-seub1zs) | [▶ Video 13](https://www.youtube.com/watch?v=h9LjOsBxP8s)<br><sub>Ôn lại condition number và tỷ số (√κ - 1)/(√κ + 1) đánh giá sai số conjugate gradient thế nào?</sub> |
-| 21 | [Preconditioning](#node-30ches9) |  |
-| 22 | [Thuật toán PCG](#node-f79h1dw) | [▶ Video 14](https://www.youtube.com/watch?v=y32g58ig4uE)<br><sub>Thuật toán Preconditioned CG</sub> |
-| 23 | [Practical Preconditioners](#node-hu6jp00) |  |
+| | **Introduction and quadratic formulation** · Mở đầu và bài toán tối ưu toàn phương | |
+| 1 | [Introduction — overview and advantages of linear conjugate gradient](#node-5lfpgbu)<br><sub>Mở đầu — tổng quan và ưu điểm của phương pháp linear conjugate gradient</sub> |  |
+| 2 | [Introduction — equivalence of linear system to quadratic minimization](#node-hpdy8sw)<br><sub>Mở đầu — tương đương giữa hệ tuyến tính và cực tiểu hóa toàn phương</sub> |  |
+| | **Theorem 5.1 — Conjugate direction method** · Định lý 5.1 — Phương pháp hướng liên hợp | |
+| 3 | [Theorem 5.1 — definition of conjugacy and linear independence](#node-0lu7h6i)<br><sub>Định lý 5.1 — định nghĩa tính liên hợp và độc lập tuyến tính</sub> | [▶ Video 1](https://youtu.be/dWWDrFxObGg) · [▶ Video 2](https://www.youtube.com/watch?v=wgdR-pmFiBM)<br><sub>Tại sao các vectơ liên hợp luôn độc lập tuyến tính?</sub><br><sub>Làm sao tính bước nhảy alpha trong phương pháp hướng liên hợp?</sub> |
+| 4 | [Theorem 5.1 — statement and proof of finite termination](#node-g0algzt)<br><sub>Định lý 5.1 — phát biểu và chứng minh kết thúc hữu hạn</sub> | [▶ Video 3](https://youtu.be/V3qSJFNY3HM)<br><sub>Vì sao phương pháp hướng liên hợp hội tụ sau tối đa n bước?</sub> |
+| 5 | [Theorem 5.1 — geometric interpretation in two dimensions](#node-aads1j4)<br><sub>Định lý 5.1 — Ý nghĩa hình học trong không gian hai chiều</sub> |  |
+| 6 | [Theorem 5.1 — equivalence to coordinate change and diagonalisation](#node-tikzhc4)<br><sub>Định lý 5.1 — tương đương với đổi biến tọa độ và chéo hóa</sub> | [▶ Video 4](https://youtu.be/zYeJv7A0Hns) · [▶ Video 5](https://www.youtube.com/watch?v=LdqakqsyBRY)<br><sub>Vì sao ma trận SᵀAS là ma trận đường chéo?</sub><br><sub>Làm sao xây dựng ma trận chuyển cơ sở S⁻¹V?</sub> |
+| | **Theorem 5.2 — Expanding subspace minimization** · Định lý 5.2 — Cực tiểu hóa trên không gian con mở rộng | |
+| 7 | [Theorem 5.2 — motivation via diagonal Hessian coordinate search](#node-b04ox8f)<br><sub>Định lý 5.2 — động lực qua tìm kiếm tọa độ với Hessian đường chéo</sub> |  |
+| 8 | [Theorem 5.2 — statement and context of subspace minimization](#node-6z4orxx)<br><sub>Định lý 5.2 — phát biểu và bối cảnh cực tiểu hóa trên không gian con</sub> |  |
+| 9 | [Theorem 5.2 — perspective via orthogonal projection onto subspaces](#node-0dwz0wg)<br><sub>Định lý 5.2 — góc nhìn qua phép chiếu trực giao lên không gian con</sub> |  |
+| 10 | [Theorem 5.2 — proof of optimality condition on subspace](#node-v8xtih8)<br><sub>Định lý 5.2 — chứng minh điều kiện tối ưu trên không gian con</sub> | [▶ Video 6](https://www.youtube.com/watch?v=QpNTm5otibM)<br><sub>Tại sao cực tiểu hóa phi tương đương r_x vuông góc p_i?</sub> |
+| | **Conjugate gradient method and Theorem 5.3** · Phương pháp conjugate gradient và Định lý 5.3 | |
+| 11 | [Theorem 5.3 — motivation: generating conjugate directions efficiently](#node-q9vjuhz)<br><sub>Định lý 5.3 — động lực: sinh tập hướng liên hợp hiệu quả</sub> |  |
+| 12 | [Theorem 5.3 — direction update via negative residual vector](#node-p6jzgvh)<br><sub>Định lý 5.3 — cập nhật hướng đi từ vector đối phần dư</sub> | [▶ Video 7](https://www.youtube.com/watch?v=rdfTaWa_d8w)<br><sub>Thuật toán CG sơ bộ.</sub> |
+| 13 | [Theorem 5.3 — induction proof of Krylov subspace properties](#node-e7cob1z)<br><sub>Định lý 5.3 — chứng minh quy nạp tính chất không gian con Krylov</sub> | [▶ Video 8](https://www.youtube.com/watch?v=LqnLjjuFg2k)<br><sub>Chứng minh theorem 5.3 (Conjugate Gradient)</sub> |
+| 14 | [Theorem 5.3 — meaning: orthogonal residuals and conjugate directions](#node-h5xdpvv)<br><sub>Định lý 5.3 — Ý nghĩa: gradient trực giao và hướng liên hợp</sub> |  |
+| 15 | [Theorem 5.3 — practical implementation algorithm of conjugate gradient](#node-jdgssae)<br><sub>Định lý 5.3 — thuật toán thực tế của phương pháp conjugate gradient</sub> | [▶ Video 9](https://www.youtube.com/watch?v=fuxN3Abpx2M)<br><sub>Thuật toán 5.2 Practical Conjugate Gradient</sub> |
+| | **Rate of convergence of linear CG** · Tốc độ hội tụ của linear CG | |
+| 16 | [Rate of convergence — polynomial representation of the iterate error](#node-3zg5huu)<br><sub>Tốc độ hội tụ — biểu diễn sai số lặp qua đa thức</sub> | [▶ Video 10](https://www.youtube.com/watch?v=c6gBFtYkgSk)<br><sub>Làm sao biểu diễn sai số conjugate gradient qua các trị riêng?</sub> |
+| 17 | [Rate of convergence — theorem 5.4: termination with r distinct eigenvalues](#node-ji36w8z)<br><sub>Tốc độ hội tụ — định lý 5.4: dừng sau r trị riêng phân biệt</sub> | [▶ Video 11](https://www.youtube.com/watch?v=0ANvAfw43UE)<br><sub>Vì sao conjugate gradient chỉ mất r bước với r trị riêng?</sub> |
+| 18 | [Rate of convergence — theorem 5.5: bound with clustered eigenvalues](#node-66uzm1b)<br><sub>Tốc độ hội tụ — định lý 5.5: chặn sai số khi trị riêng co cụm</sub> | [▶ Video 12](https://www.youtube.com/watch?v=oXPpOjqmydk)<br><sub>Tại sao conjugate gradient hội tụ nhanh khi trị riêng co cụm? (phần 1)</sub> |
+| 19 | [Rate of convergence — example of clustered eigenvalues behavior](#node-du3xr2h)<br><sub>Tốc độ hội tụ — ví dụ minh họa khi các trị riêng co cụm</sub> |  |
+| 20 | [Rate of convergence — error bound in terms of condition number](#node-seub1zs)<br><sub>Tốc độ hội tụ — chặn sai số theo số điều kiện</sub> | [▶ Video 13](https://www.youtube.com/watch?v=h9LjOsBxP8s)<br><sub>Ôn lại condition number và tỷ số (√κ - 1)/(√κ + 1) đánh giá sai số conjugate gradient thế nào?</sub> |
+| | **Preconditioned conjugate gradient** · Phương pháp conjugate gradient có tiền điều kiện | |
+| 21 | [Preconditioning — motivation and linear system transformation](#node-30ches9)<br><sub>Tiền điều kiện — động lực và biến đổi hệ phương trình</sub> |  |
+| 22 | [Preconditioning — derivation of the preconditioned CG algorithm](#node-f79h1dw)<br><sub>Tiền điều kiện — xây dựng thuật toán CG tiền điều kiện</sub> | [▶ Video 14](https://www.youtube.com/watch?v=y32g58ig4uE)<br><sub>Thuật toán Preconditioned CG</sub> |
+| 23 | [Preconditioning — overview of practical preconditioners](#node-hu6jp00)<br><sub>Tiền điều kiện — tổng quan về các ma trận tiền điều kiện thực tế</sub> |  |
 
 ---
 
@@ -44,7 +50,8 @@
 
 <a id="node-5lfpgbu"></a>
 
-## 5.1 Linear Conjugate Gradient
+## Introduction — overview and advantages of linear conjugate gradient
+<sub>Mở đầu — tổng quan và ưu điểm của phương pháp linear conjugate gradient</sub>
 
 <p align="center"><kbd><img src="assets/y5svkpntrhn.png" width="80%"></kbd></p>
 
@@ -77,7 +84,8 @@
 
 <a id="node-hpdy8sw"></a>
 
-### 5.1 The Linear Conjugate Gradient Method
+### Introduction — equivalence of linear system to quadratic minimization
+<sub>Mở đầu — tương đương giữa hệ tuyến tính và cực tiểu hóa toàn phương</sub>
 
 <p align="center"><kbd><img src="assets/jat3pfy18g.png" width="80%"></kbd></p>
 
@@ -177,13 +185,14 @@
 > **💡 Deeper notes**
 > - Sự tương đương giữa việc giải hệ phương trình và tối ưu hàm $\phi(x)$ trong phương pháp Conjugate Gradient phụ thuộc mật thiết vào tính chất đối xứng và xác định dương (Symmetric Positive Definite - SPD) của ma trận $A$; nếu $A$ không đối xứng hoặc không xác định dương thì hàm toàn phương không bị chặn dưới hoặc không lồi.
 
-**🔗 See also:** [Tối ưu hóa tọa độ Hessian chéo](#node-b04ox8f) · [Vài suy nghĩ về bản chất của Conjugate Gradient method](#node-6z4orxx) · [Basic properties of conjugate gradient method](#node-p6jzgvh) · [Rate of Convergence](#node-3zg5huu) · [Local Convergence of Inexact Newtons](./71_inexact_newton_methods.md#node-ts4mvv1)
+**🔗 See also:** [Theorem 5.2 — motivation via diagonal Hessian coordinate search](#node-b04ox8f) · [Theorem 5.2 — statement and context of subspace minimization](#node-6z4orxx) · [Theorem 5.3 — direction update via negative residual vector](#node-p6jzgvh) · [Rate of convergence — polynomial representation of the iterate error](#node-3zg5huu) · [Inexact Newton — forcing sequence and convergence rate](./71_inexact_newton_methods.md#node-ts4mvv1)
 
 <br>
 
 <a id="node-0lu7h6i"></a>
 
-#### Conjugate Direction Method
+#### Theorem 5.1 — definition of conjugacy and linear independence
+<sub>Định lý 5.1 — định nghĩa tính liên hợp và độc lập tuyến tính</sub>
 
 > ▶ **Video 1–2/14** bắt đầu ở note này (note 3/23) · [Video 3 ↓](#node-g0algzt) · [🗺️ Bản đồ](#ban-do)
 
@@ -431,13 +440,14 @@
 > - Trong công thức gradient phi(x) = Ax - b, cần lưu ý giả định A là ma trận đối xứng (A = Aᵀ) để đạo hàm bậc nhất của (1/2)xᵀAx chính xác là Ax.
 > - Ở bước biến đổi (rk + Aαpk)ᵀpk = rkᵀpk + αpkᵀApk, đã ngầm sử dụng tính chất đối xứng của ma trận A (pkᵀAᵀ = pkᵀA).
 
-**🔗 See also:** [Chuyển đổi A thành diagonal](#node-tikzhc4) · [Tối ưu hóa tọa độ Hessian chéo](#node-b04ox8f) · [Vài suy nghĩ về bản chất của Conjugate Gradient method](#node-6z4orxx) · [Basic properties of conjugate gradient method](#node-p6jzgvh)
+**🔗 See also:** [Theorem 5.1 — equivalence to coordinate change and diagonalisation](#node-tikzhc4) · [Theorem 5.2 — motivation via diagonal Hessian coordinate search](#node-b04ox8f) · [Theorem 5.2 — statement and context of subspace minimization](#node-6z4orxx) · [Theorem 5.3 — direction update via negative residual vector](#node-p6jzgvh)
 
 <br>
 
 <a id="node-g0algzt"></a>
 
-##### Theorem 5.1
+##### Theorem 5.1 — statement and proof of finite termination
+<sub>Định lý 5.1 — phát biểu và chứng minh kết thúc hữu hạn</sub>
 
 > ▶ **Video 3/14** bắt đầu ở note này (note 4/23) · [↑ Video 1](#node-0lu7h6i) · [Video 4 ↓](#node-tikzhc4) · [🗺️ Bản đồ](#ban-do)
 
@@ -575,13 +585,14 @@
 > - Định lý phát biểu hội tụ trong 'nhiều nhất n bước' (at most n steps) vì nếu ban đầu x0 đã nằm trong không gian con chứa nghiệm hoặc một số hệ số alpha_k = 0 (tức r_k = 0), thuật toán có thể tìm ra nghiệm x* trước khi chạm mốc n bước.
 > - Chứng minh này ngầm định ma trận A là đối xứng xác định dương (SPD), đảm bảo mẫu số p_k^T A p_k > 0 và các hướng liên hợp khác không độc lập tuyến tính.
 
-**🔗 See also:** [Chuyển đổi A thành diagonal](#node-tikzhc4)
+**🔗 See also:** [Theorem 5.1 — equivalence to coordinate change and diagonalisation](#node-tikzhc4)
 
 <br>
 
 <a id="node-aads1j4"></a>
 
-###### Góc nhìn hình học lí giải tính chất của conjugate direction
+###### Theorem 5.1 — geometric interpretation in two dimensions
+<sub>Định lý 5.1 — Ý nghĩa hình học trong không gian hai chiều</sub>
 
 <p align="center"><kbd><img src="assets/yn0e42muu6.png" width="80%"></kbd></p>
 
@@ -842,13 +853,14 @@
 > **💡 Deeper notes**
 > - Trong không gian x̂, các trục tọa độ trực giao theo tích vô hướng Euclid thông thường, tương ứng với việc các hướng tìm kiếm p_i trực giao với nhau theo tích vô hướng có trọng số A (tức p_i^T A p_j = 0). Phép biến đổi này chính là biến ellipsoid xiên thành ellipsoid thẳng trục (hoặc hình cầu nếu chuẩn hóa độ dài theo A).
 
-**🔗 See also:** [Tối ưu hóa tọa độ Hessian chéo](#node-b04ox8f) · [5.2.4 Gradient Descent Optimization *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/524_gradient_descent_optimization.md#node-n86no7e)
+**🔗 See also:** [Theorem 5.2 — motivation via diagonal Hessian coordinate search](#node-b04ox8f) · [Batch gradient descent — formulation and limitations *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/524_gradient_descent_optimization.md#node-n86no7e)
 
 <br>
 
 <a id="node-tikzhc4"></a>
 
-###### Chuyển đổi A thành diagonal
+###### Theorem 5.1 — equivalence to coordinate change and diagonalisation
+<sub>Định lý 5.1 — tương đương với đổi biến tọa độ và chéo hóa</sub>
 
 > ▶ **Video 4–5/14** bắt đầu ở note này (note 6/23) · [↑ Video 3](#node-g0algzt) · [Video 6 ↓](#node-v8xtih8) · [🗺️ Bản đồ](#ban-do)
 
@@ -1227,13 +1239,14 @@
 > - Để S khả nghịch và các hướng pi tạo thành một cơ sở đầy đủ của không gian n chiều, các vector conjugate này phải độc lập tuyến tính, điều này luôn được đảm bảo khi A là ma trận đối xứng xác định dương (Symmetric Positive Definite - SPD).
 > - Hình dạng contour của hàm mục tiêu là elip/elipsoid thực chất dựa trên giả định A là ma trận đối xứng xác định dương (A > 0), đảm bảo hàm lồi ngặt và có cực tiểu toàn cục duy nhất.
 
-**🔗 See also:** [Theorem 5.1](#node-g0algzt) · [Conjugate Direction Method](#node-0lu7h6i)
+**🔗 See also:** [Theorem 5.1 — statement and proof of finite termination](#node-g0algzt) · [Theorem 5.1 — definition of conjugacy and linear independence](#node-0lu7h6i)
 
 <br>
 
 <a id="node-b04ox8f"></a>
 
-###### Tối ưu hóa tọa độ Hessian chéo
+###### Theorem 5.2 — motivation via diagonal Hessian coordinate search
+<sub>Định lý 5.2 — động lực qua tìm kiếm tọa độ với Hessian đường chéo</sub>
 
 <p align="center"><kbd><img src="assets/ro5lzponre.png" width="80%"></kbd></p>
 
@@ -1292,13 +1305,14 @@
 > **💡 Deeper notes**
 > - Về mặt chuẩn xác hình học, miền tối ưu sau k bước thực chất là một affine subspace (không gian con afin) dạng x_0 + span{e_1, ..., e_k} chứ không hẳn đi qua gốc tọa độ trừ khi điểm xuất phát x_0 = 0.
 
-**🔗 See also:** [Conjugate Direction Method](#node-0lu7h6i) · [5.1 The Linear Conjugate Gradient Method](#node-hpdy8sw) · [Góc nhìn hình học lí giải tính chất của conjugate direction](#node-aads1j4) · [Theorem 5.3](#node-e7cob1z)
+**🔗 See also:** [Theorem 5.1 — definition of conjugacy and linear independence](#node-0lu7h6i) · [Introduction — equivalence of linear system to quadratic minimization](#node-hpdy8sw) · [Theorem 5.1 — geometric interpretation in two dimensions](#node-aads1j4) · [Theorem 5.3 — induction proof of Krylov subspace properties](#node-e7cob1z)
 
 <br>
 
 <a id="node-6z4orxx"></a>
 
-###### Vài suy nghĩ về bản chất của Conjugate Gradient method
+###### Theorem 5.2 — statement and context of subspace minimization
+<sub>Định lý 5.2 — phát biểu và bối cảnh cực tiểu hóa trên không gian con</sub>
 
 <p align="center"><kbd><img src="assets/gy9iril5ua.png" width="80%"></kbd></p>
 
@@ -1601,13 +1615,14 @@
 > **💡 Deeper notes**
 > - Ghi chú mới phân tích trực giác chi tiết cho trường hợp 1 hướng (k=1); khi mở rộng lên không gian con k chiều x0 + span{p0, ..., pk-1}, tính liên hợp p_i^T A p_j = 0 (với i != j) chính là tính trực giao đôi một trong chuẩn A, cho phép tối ưu hóa độc lập trên từng hướng mà không làm hỏng kết quả tối ưu của các hướng trước đó.
 
-**🔗 See also:** [5.1 The Linear Conjugate Gradient Method](#node-hpdy8sw) · [Conjugate Direction Method](#node-0lu7h6i) · [A Practical Form Of The Conjugate Gradient Method.](#node-jdgssae) · [Rate of Convergence](#node-3zg5huu)
+**🔗 See also:** [Introduction — equivalence of linear system to quadratic minimization](#node-hpdy8sw) · [Theorem 5.1 — definition of conjugacy and linear independence](#node-0lu7h6i) · [Theorem 5.3 — practical implementation algorithm of conjugate gradient](#node-jdgssae) · [Rate of convergence — polynomial representation of the iterate error](#node-3zg5huu)
 
 <br>
 
 <a id="node-0dwz0wg"></a>
 
-###### Một lập luận khác, sẽ cho thuật toán khác
+###### Theorem 5.2 — perspective via orthogonal projection onto subspaces
+<sub>Định lý 5.2 — góc nhìn qua phép chiếu trực giao lên không gian con</sub>
 
 > [!NOTE]
 > Một lập luận khác, sẽ cho thuật toán khác:
@@ -1669,7 +1684,8 @@
 
 <a id="node-v8xtih8"></a>
 
-###### Theorem 5.2 (Expanding Subspace Minimization)
+###### Theorem 5.2 — proof of optimality condition on subspace
+<sub>Định lý 5.2 — chứng minh điều kiện tối ưu trên không gian con</sub>
 
 > ▶ **Video 6/14** bắt đầu ở note này (note 10/23) · [↑ Video 4](#node-tikzhc4) · [Video 7 ↓](#node-p6jzgvh) · [🗺️ Bản đồ](#ban-do)
 
@@ -2231,7 +2247,8 @@
 
 <a id="node-q9vjuhz"></a>
 
-###### Chứng minh eigenvector conjugate + ôn lại Gram-Smidth
+###### Theorem 5.3 — motivation: generating conjugate directions efficiently
+<sub>Định lý 5.3 — động lực: sinh tập hướng liên hợp hiệu quả</sub>
 
 <p align="center"><kbd><img src="assets/4x5i9c0xwcv.png" width="80%"></kbd></p>
 
@@ -2388,7 +2405,8 @@
 
 <a id="node-p6jzgvh"></a>
 
-###### Basic properties of conjugate gradient method
+###### Theorem 5.3 — direction update via negative residual vector
+<sub>Định lý 5.3 — cập nhật hướng đi từ vector đối phần dư</sub>
 
 > ▶ **Video 7/14** bắt đầu ở note này (note 12/23) · [↑ Video 6](#node-v8xtih8) · [Video 8 ↓](#node-e7cob1z) · [🗺️ Bản đồ](#ban-do)
 
@@ -2502,13 +2520,14 @@
 > **💡 Deeper notes**
 > - Trong phép biến đổi beta_k = p_{k-1}^T A r_k / (p_{k-1}^T A p_{k-1}), biểu thức ở tử số khớp với công thức (5.14d) là r_k^T A p_{k-1} nhờ vào tính đối xứng của ma trận A (A = A^T trong bài toán CG chuẩn). Nên ghi chú thêm điều kiện A đối xứng xác định dương (SPD).
 
-**🔗 See also:** [5.1 The Linear Conjugate Gradient Method](#node-hpdy8sw) · [Conjugate Direction Method](#node-0lu7h6i) · [A Practical Form Of The Conjugate Gradient Method.](#node-jdgssae)
+**🔗 See also:** [Introduction — equivalence of linear system to quadratic minimization](#node-hpdy8sw) · [Theorem 5.1 — definition of conjugacy and linear independence](#node-0lu7h6i) · [Theorem 5.3 — practical implementation algorithm of conjugate gradient](#node-jdgssae)
 
 <br>
 
 <a id="node-e7cob1z"></a>
 
-###### Theorem 5.3
+###### Theorem 5.3 — induction proof of Krylov subspace properties
+<sub>Định lý 5.3 — chứng minh quy nạp tính chất không gian con Krylov</sub>
 
 > ▶ **Video 8/14** bắt đầu ở note này (note 13/23) · [↑ Video 7](#node-p6jzgvh) · [Video 9 ↓](#node-jdgssae) · [🗺️ Bản đồ](#ban-do)
 
@@ -3320,13 +3339,14 @@
 > **💡 Deeper notes**
 > - Định lý 5.3 có giả thiết quan trọng ở đầu: 'iterate thứ k chưa phải là nghiệm x*'. Điều này đảm bảo r_k ≠ 0 và mẫu số α_k ≠ 0, nhờ đó các phép chia cho α_i trong bước chứng minh không bị suy biến.
 
-**🔗 See also:** [Tối ưu hóa tọa độ Hessian chéo](#node-b04ox8f) · [A Practical Form Of The Conjugate Gradient Method.](#node-jdgssae) · [Rate of Convergence](#node-3zg5huu)
+**🔗 See also:** [Theorem 5.2 — motivation via diagonal Hessian coordinate search](#node-b04ox8f) · [Theorem 5.3 — practical implementation algorithm of conjugate gradient](#node-jdgssae) · [Rate of convergence — polynomial representation of the iterate error](#node-3zg5huu)
 
 <br>
 
 <a id="node-h5xdpvv"></a>
 
-###### Cái tên Conjugate Gradient Method gây hiểu sai, gradient không conjugate
+###### Theorem 5.3 — meaning: orthogonal residuals and conjugate directions
+<sub>Định lý 5.3 — Ý nghĩa: gradient trực giao và hướng liên hợp</sub>
 
 <p align="center"><kbd><img src="assets/crffcr2mbh.png" width="80%"></kbd></p>
 
@@ -3368,7 +3388,8 @@
 
 <a id="node-jdgssae"></a>
 
-###### A Practical Form Of The Conjugate Gradient Method.
+###### Theorem 5.3 — practical implementation algorithm of conjugate gradient
+<sub>Định lý 5.3 — thuật toán thực tế của phương pháp conjugate gradient</sub>
 
 > ▶ **Video 9/14** bắt đầu ở note này (note 15/23) · [↑ Video 8](#node-e7cob1z) · [Video 10 ↓](#node-3zg5huu) · [🗺️ Bản đồ](#ban-do)
 
@@ -3703,13 +3724,14 @@
 > - Về chi phí nhân ma trận - vector: CG đặc biệt vượt trội với 'large problems' khi ma trận A là ma trận thưa (sparse matrix). Khi đó, phép nhân A p_k chỉ tốn O(nnz) (số phần tử khác 0, thường xấp xỉ O(n)) thay vì O(n²).
 > - Hiện tượng 'fill-in': Đoạn trích có nhắc tới ưu điểm 'does not produce fill in the arrays'. Khi dùng phân rã ma trận (như Cholesky hay LU) trên ma trận thưa, các vị trí số 0 ban đầu có thể bị điền đầy bởi các giá trị khác 0 ('fill-in'), làm bùng nổ bộ nhớ; CG khắc phục triệt để điều này vì ma trận A được giữ nguyên.
 
-**🔗 See also:** [Theorem 5.3](#node-e7cob1z) · [Vài suy nghĩ về bản chất của Conjugate Gradient method](#node-6z4orxx) · [Basic properties of conjugate gradient method](#node-p6jzgvh) · [Thuật toán Newton-CG](./71_inexact_newton_methods.md#node-rwy213p) · [Conjugate Gradient Method Iterations](./102_linear_least_square_problem.md#node-x7aktmm)
+**🔗 See also:** [Theorem 5.3 — induction proof of Krylov subspace properties](#node-e7cob1z) · [Theorem 5.2 — statement and context of subspace minimization](#node-6z4orxx) · [Theorem 5.3 — direction update via negative residual vector](#node-p6jzgvh) · [Algorithm 7.1 — specification and negative curvature check](./71_inexact_newton_methods.md#node-rwy213p) · [Iterative methods — conjugate gradient framework for large systems](./102_linear_least_square_problem.md#node-x7aktmm)
 
 <br>
 
 <a id="node-3zg5huu"></a>
 
-###### Rate of Convergence
+###### Rate of convergence — polynomial representation of the iterate error
+<sub>Tốc độ hội tụ — biểu diễn sai số lặp qua đa thức</sub>
 
 > ▶ **Video 10/14** bắt đầu ở note này (note 16/23) · [↑ Video 9](#node-jdgssae) · [Video 11 ↓](#node-ji36w8z) · [🗺️ Bản đồ](#ban-do)
 
@@ -4446,13 +4468,14 @@
 > - Về bản chất, biểu thức $R_{k+1}(\lambda) = 1 + \lambda P_k(\lambda)$ chính là một đa thức bậc $k+1$ thỏa mãn điều kiện ràng buộc $R_{k+1}(0) = 1$ (thường gọi là residual polynomial trong tài liệu giải tích số).
 > - Tập $x_0 + \operatorname{span}\{r_0, Ar_0, \dots, A^k r_0\}$ về mặt hình học là một không gian afin (affine space) chứ không phải không gian con tuyến tính (linear subspace) đi qua gốc tọa độ.
 
-**🔗 See also:** [Theorem 5.3](#node-e7cob1z) · [5.1 The Linear Conjugate Gradient Method](#node-hpdy8sw) · [Vài suy nghĩ về bản chất của Conjugate Gradient method](#node-6z4orxx) · [Theorem 5.5](#node-66uzm1b)
+**🔗 See also:** [Theorem 5.3 — induction proof of Krylov subspace properties](#node-e7cob1z) · [Introduction — equivalence of linear system to quadratic minimization](#node-hpdy8sw) · [Theorem 5.2 — statement and context of subspace minimization](#node-6z4orxx) · [Rate of convergence — theorem 5.5: bound with clustered eigenvalues](#node-66uzm1b)
 
 <br>
 
 <a id="node-ji36w8z"></a>
 
-###### Theorem 5.4
+###### Rate of convergence — theorem 5.4: termination with r distinct eigenvalues
+<sub>Tốc độ hội tụ — định lý 5.4: dừng sau r trị riêng phân biệt</sub>
 
 > ▶ **Video 11/14** bắt đầu ở note này (note 17/23) · [↑ Video 10](#node-3zg5huu) · [Video 12 ↓](#node-66uzm1b) · [🗺️ Bản đồ](#ban-do)
 
@@ -4690,7 +4713,8 @@
 
 <a id="node-66uzm1b"></a>
 
-###### Theorem 5.5
+###### Rate of convergence — theorem 5.5: bound with clustered eigenvalues
+<sub>Tốc độ hội tụ — định lý 5.5: chặn sai số khi trị riêng co cụm</sub>
 
 > ▶ **Video 12/14** bắt đầu ở note này (note 18/23) · [↑ Video 11](#node-ji36w8z) · [Video 13 ↓](#node-seub1zs) · [🗺️ Bản đồ](#ban-do)
 
@@ -4743,13 +4767,14 @@
 > **💡 Deeper notes**
 > - Vì các trị riêng nhỏ co cụm quanh 1 nên mẫu số (λ_{n-m} + λ_1) xấp xỉ bằng 2, do đó hệ số co sai số thực tế xấp xỉ bằng (ε / 2)^2, thậm chí còn nhỏ hơn ε^2.
 
-**🔗 See also:** [Rate of Convergence](#node-3zg5huu)
+**🔗 See also:** [Rate of convergence — polynomial representation of the iterate error](#node-3zg5huu)
 
 <br>
 
 <a id="node-du3xr2h"></a>
 
-###### Hội tụ CG: Trị riêng cụm
+###### Rate of convergence — example of clustered eigenvalues behavior
+<sub>Tốc độ hội tụ — ví dụ minh họa khi các trị riêng co cụm</sub>
 
 <p align="center"><kbd><img src="assets/i528f94763.png" width="80%"></kbd></p>
 
@@ -4835,7 +4860,8 @@
 
 <a id="node-seub1zs"></a>
 
-###### Thể hiện tính hội tụ theo condition number, và ôn lại condition number một chút.
+###### Rate of convergence — error bound in terms of condition number
+<sub>Tốc độ hội tụ — chặn sai số theo số điều kiện</sub>
 
 > ▶ **Video 13/14** bắt đầu ở note này (note 20/23) · [↑ Video 12](#node-66uzm1b) · [Video 14 ↓](#node-f79h1dw) · [🗺️ Bản đồ](#ban-do)
 
@@ -5126,7 +5152,8 @@
 
 <a id="node-30ches9"></a>
 
-###### Preconditioning
+###### Preconditioning — motivation and linear system transformation
+<sub>Tiền điều kiện — động lực và biến đổi hệ phương trình</sub>
 
 <p align="center"><kbd><img src="assets/cbymibtj98l.png" width="80%"></kbd></p>
 
@@ -5209,7 +5236,8 @@
 
 <a id="node-f79h1dw"></a>
 
-###### Thuật toán PCG
+###### Preconditioning — derivation of the preconditioned CG algorithm
+<sub>Tiền điều kiện — xây dựng thuật toán CG tiền điều kiện</sub>
 
 > ▶ **Video 14/14** bắt đầu ở note này (note 22/23) · [↑ Video 13](#node-seub1zs) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -5532,13 +5560,14 @@
 > - Trong thực tế triển khai, hệ My = r thường được giải bằng phép phân rã Cholesky không đầy đủ (Incomplete Cholesky) hoặc các phương pháp lặp/đa lưới (multigrid) thay vì tính nghịch đảo ma trận M, đảm bảo chi phí mỗi vòng lặp xấp xỉ O(n).
 > - Có một lỗi gõ nhỏ ở đoạn biểu diễn tọa độ: bạn viết '[x̂*]_c = C [x̂*]_e' (đúng ra là '[x*]_c = C [x*]_e' hoặc x̂* = C x*), tuy nhiên ngữ cảnh giải thích vẫn hoàn toàn chính xác.
 
-**🔗 See also:** [CG Applied to Reduced System](./163_iterative_method_solve_kkt_system.md#node-3dvcjcc)
+**🔗 See also:** [Reduced CG — derivation: null-space formulation for x_z](./163_iterative_method_solve_kkt_system.md#node-3dvcjcc)
 
 <br>
 
 <a id="node-hu6jp00"></a>
 
-###### Practical Preconditioners
+###### Preconditioning — overview of practical preconditioners
+<sub>Tiền điều kiện — tổng quan về các ma trận tiền điều kiện thực tế</sub>
 
 <p align="center"><kbd><img src="assets/6p0qhqgu22b.png" width="80%"></kbd></p>
 
