@@ -3,6 +3,57 @@
 📊 **Progress:** `35` Notes | `37` Screenshots | `1` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**35 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 35 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Nghiệm của hệ Ax=b](#node-8unweix) |
+| 2 | [Điều kiện có nghiệm Ax=b](#node-sd3c1e2) |
+| 3 | [Ma trận mở rộng](#node-66x1yvg) |
+| 4 | [Augmented Matrix Elimination](#node-ysv9ink) |
+| 5 | [Pivot Columns in Augmented Matrix](#node-raeeebj) |
+| 6 | [Điều kiện hệ có nghiệm](#node-094qe4a) |
+| 7 | [Quá trình khử vector b](#node-949m5av) |
+| 8 | [Điều kiện tồn tại nghiệm](#node-52p1yud) |
+| 9 | [Quy trình tìm nghiệm riêng](#node-mqrqyr9) |
+| 10 | [Tập nghiệm tổng quát](#node-vh926d0) |
+| 11 | [Nghiệm hoàn chỉnh của Ax=b](#node-9vdh965) |
+| 12 | [Cấu trúc nghiệm hệ Ax=b](#node-f3zb5ut) |
+| 13 | [Phương pháp tìm nullspace](#node-2zircqy) |
+| 14 | [Lời giải hoàn chỉnh](#node-scvtmo7) |
+| 15 | [Hệ số nhân nghiệm riêng](#node-xmqvmub) |
+| 16 | [Tính chất nghiệm Nullspace](#node-786nqdg) |
+| 17 | [Không gian nghiệm R4](#node-998obru) |
+| 18 | [Particular and Nullspace Solutions](#node-zekg2z1) |
+| 19 | [Rank và nghiệm hệ Ax=b](#node-pmidnne) |
+| 20 | [Rank tối đa của ma trận](#node-3ytq3kz) |
+| 21 | [Full column rank và Nullspace](#node-tijjtka) |
+| 22 | [Nullspace không có biến tự do](#node-37ysmvr) |
+| 23 | [Số nghiệm của hệ Ax=b](#node-v6cs9bu) |
+| 24 | [Dạng RREF full column rank](#node-e4hajzm) |
+| 25 | [Nghiệm hệ full column rank](#node-w7e4lkq) |
+| 26 | [Nghiệm Ax=b Full Row Rank](#node-sl7h47a) |
+| 27 | [Số biến tự do](#node-dz08r51) |
+| 28 | [Full Row Rank Properties](#node-0gyei7q) |
+| 29 | [Hạng và cột pivot](#node-8xblyk9) |
+| 30 | [Dạng I F của RREF](#node-3ekzie8) |
+| 31 | [Ma trận vuông khả nghịch](#node-i0hzrgh) |
+| 32 | [Nullspace chỉ chứa vector không](#node-hft4gxj) |
+| 33 | [Điều kiện nghiệm hệ Ax=b](#node-ckb838t) |
+| 34 | [Four Cases of Matrix Rank](#node-t0v2ovx) |
+| 35 | [Hạng ma trận và nghiệm](#node-mk79kq7) |
+
+</details>
+
+---
+
 <a id="node-lqdrk5u"></a>
 
 <br>
