@@ -8,12 +8,14 @@
 
 ### 🗺️ Bản đồ mục này
 
-**4 note · 1 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**4 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [2.4.1 Maximum likelihood & sufficient statistic](#node-niekuox) · ▶ [Video 1: 2.4.1 Maximum likelihood & sufficient statistic](https://www.youtube.com/watch?v=87DFX_8wgPE)
-2. [Moments by Differentiation](#node-z1b3dzz)
-3. [Maximum Likelihood Estimator Condition](#node-fm5kia1)
-4. [Sufficient Statistic Property](#node-5ny151v)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [2.4.1 Maximum likelihood & sufficient statistic](#node-niekuox) | [▶ Video 1](https://www.youtube.com/watch?v=87DFX_8wgPE) |
+| 2 | [Moments by Differentiation](#node-z1b3dzz) |  |
+| 3 | [Maximum Likelihood Estimator Condition](#node-fm5kia1) |  |
+| 4 | [Sufficient Statistic Property](#node-5ny151v) |  |
 
 ---
 
