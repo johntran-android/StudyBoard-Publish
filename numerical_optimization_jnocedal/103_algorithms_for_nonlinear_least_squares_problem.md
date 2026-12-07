@@ -12,24 +12,31 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [The Gauss-Newton Method](#node-76os6gb) |
-| 2 | [Gauss-Newton Method Approximation](#node-2yk17h9) |
-| 3 | [Gauss-Newton Descent Direction](#node-ztr7qli) |
-| 4 | [Gauss-Newton and Least-Squares](#node-fwg1upb) |
-| 5 | [Gauss-Newton steps accumulation](#node-xco4cxp) |
-| 6 | [Gauss-Newton Search Direction Motivation](#node-z30uszf) |
-| 7 | [Convergence of the Gauss–Newton Method](#node-2f8rzim) |
-| 8 | [Theorem 10.1](#node-p7l4kri) |
-| 9 | [Algorithms for Nonlinear Least-Squares](#node-yq2hekh) |
-| 10 | [Phương pháp Levenberg-Marquardt](#node-fj4b7z2) |
-| 11 | [Lemma 10.2: Trust-Region Solution](#node-za3zjv6) |
-| 12 | [Solving Least-Squares Subproblem](#node-1z7vmo9) |
-| 13 | [Triển khai Levenberg-Marquardt](#node-gb1ww4r) |
-| 14 | [Implementation of the Levenberg-Marquardt Method](#node-yf11h74) |
-| 15 | [Ellipsoidal Trust-Region Subproblem](#node-pbz00ng) |
-| 16 | [CG-Steihaug with Gauss-Newton Approximation](#node-9nrimbz) |
-| 17 | [Convergence of the Levenberg-Marquardt Method](#node-mqcb3ri) |
-| 18 | [Methods for Large-Residual Problems](#node-ggaazzm) |
+| | **The Gauss-Newton method** · Phương pháp Gauss-Newton |
+| 1 | [Gauss-Newton — motivation: linear versus nonlinear least-squares](#node-76os6gb)<br><sub>Gauss-Newton — động lực: bình phương tối thiểu tuyến tính và phi tuyến</sub> |
+| 2 | [Gauss-Newton — derivation: hessian approximation](#node-2yk17h9)<br><sub>Gauss-Newton — dẫn xuất: xấp xỉ ma trận Hessian</sub> |
+| 3 | [Gauss-Newton — property: descent direction](#node-ztr7qli)<br><sub>Gauss-Newton — tính chất: hướng giảm</sub> |
+| 4 | [Gauss-Newton — definition: step as a linear least-squares problem](#node-fwg1upb)<br><sub>Gauss-Newton — định nghĩa: bước lặp dưới dạng bài toán bình phương tối thiểu tuyến tính</sub> |
+| 5 | [Gauss-Newton — method: efficient accumulation for m n](#node-xco4cxp)<br><sub>Gauss-Newton — cách tính: cộng dồn hiệu quả khi m n</sub> |
+| 6 | [Gauss-Newton — motivation: minimizing the linearized residual model](#node-z30uszf)<br><sub>Gauss-Newton — động lực: cực tiểu hóa mô hình phần dư tuyến tính hóa</sub> |
+| | **Theorem 10.1 — Convergence of the Gauss-Newton method** · Định lý 10.1 — Sự hội tụ của phương pháp Gauss-Newton |
+| 7 | [Theorem 10.1 — context: convergence behavior of Gauss-Newton](#node-2f8rzim)<br><sub>Định lý 10.1 — bối cảnh: đặc tính hội tụ của Gauss-Newton</sub> |
+| 8 | [Theorem 10.1 — statement: rate of convergence](#node-p7l4kri)<br><sub>Định lý 10.1 — phát biểu: tốc độ hội tụ</sub> |
+| 9 | [Theorem 10.1 — algorithm: line search Gauss-Newton method](#node-yq2hekh)<br><sub>Định lý 10.1 — thuật toán: phương pháp Gauss-Newton tìm kiếm theo đường</sub> |
+| | **Lemma 10.2 — Levenberg-Marquardt subproblem** · Bổ đề 10.2 — Bài toán con Levenberg-Marquardt |
+| 10 | [Lemma 10.2 — motivation: handling rank-deficient Jacobians](#node-fj4b7z2)<br><sub>Bổ đề 10.2 — động lực: xử lý ma trận Jacobi thiếu hạng</sub> |
+| 11 | [Lemma 10.2 — statement: trust-region subproblem optimality conditions](#node-za3zjv6)<br><sub>Bổ đề 10.2 — phát biểu: điều kiện tối ưu bài toán con vùng tin cậy</sub> |
+| 12 | [Lemma 10.2 — proof: application of Theorem 4.1](#node-1z7vmo9)<br><sub>Bổ đề 10.2 — chứng minh: áp dụng Định lý 4.1</sub> |
+| | **Implementation of the Levenberg-Marquardt method** · Triển khai phương pháp Levenberg-Marquardt |
+| 13 | [LM implementation — method: root-finding Newton for parameter λ](#node-gb1ww4r)<br><sub>Triển khai LM — phương pháp: tìm nghiệm Newton cho tham số λ</sub> |
+| 14 | [LM implementation — computation: QR factorization approach](#node-yf11h74)<br><sub>Triển khai LM — tính toán: tiếp cận bằng phân tích QR</sub> |
+| 15 | [LM implementation — extension: ellipsoidal trust region and scaling](#node-pbz00ng)<br><sub>Triển khai LM — mở rộng: vùng tin cậy ellipsoid và định cỡ</sub> |
+| | **Large-scale nonlinear least-squares** · Bài toán bình phương tối thiểu phi tuyến quy mô lớn |
+| 16 | [Large-scale problems — algorithm: CG-Steihaug with Gauss-Newton approximation](#node-9nrimbz)<br><sub>Bài toán quy mô lớn — thuật toán: CG-Steihaug với xấp xỉ Gauss-Newton</sub> |
+| | **Convergence of the Levenberg-Marquardt method** · Sự hội tụ của phương pháp Levenberg-Marquardt |
+| 17 | [LM convergence — overview: global and local convergence properties](#node-mqcb3ri)<br><sub>Sự hội tụ LM — tổng quan: tính chất hội tụ toàn cục và cục bộ</sub> |
+| | **Methods for large-residual problems** · Phương pháp cho bài toán phần dư lớn |
+| 18 | [Large-residual problems — introduction: motivation and alternative methods](#node-ggaazzm)<br><sub>Bài toán phần dư lớn — mở đầu: động lực và các phương pháp thay thế</sub> |
 
 ---
 
@@ -39,7 +46,8 @@
 
 <a id="node-76os6gb"></a>
 
-## The Gauss-Newton Method
+## Gauss-Newton — motivation: linear versus nonlinear least-squares
+<sub>Gauss-Newton — động lực: bình phương tối thiểu tuyến tính và phi tuyến</sub>
 
 <p align="center"><kbd><img src="assets/pzzx6l3uiv9.png" width="80%"></kbd></p>
 
@@ -76,13 +84,14 @@
 > - Theo quy ước chuẩn trong giáo trình Nocedal & Wright, hàm mục tiêu thường có thêm hệ số 1/2: f(x) = 1/2 * Σ r_i(x)^2 để triệt tiêu số 2 khi lấy gradient.
 > - Thuật ngữ 'free Hessian' là một cách hiểu trực quan rất hay cho Gauss–Newton: ta xấp xỉ Hessian xấp xỉ bằng J(x)^T J(x), tức là có được thông tin độ cong bậc hai mà hoàn toàn không cần tính các ma trận đạo hàm bậc hai ∇^2 r_i(x).
 
-**🔗 See also:** [Bài toán Least-Squares](./101_least_square_problem.md#node-ot9v1dc) · [Hessian miễn phí Least-square](./101_least_square_problem.md#node-4tij0lf)
+**🔗 See also:** [Problem formulation — definition and objective function](./101_least_square_problem.md#node-ot9v1dc) · [Derivatives of f(x) — structure and cost of the Hessian](./101_least_square_problem.md#node-4tij0lf)
 
 <br>
 
 <a id="node-2yk17h9"></a>
 
-### Gauss-Newton Method Approximation
+### Gauss-Newton — derivation: hessian approximation
+<sub>Gauss-Newton — dẫn xuất: xấp xỉ ma trận Hessian</sub>
 
 <p align="center"><kbd><img src="assets/70f36icox8w.png" width="80%"></kbd></p>
 
@@ -185,13 +194,14 @@
 > - Sách gốc nhấn mạnh Gauss–Newton thường được kết hợp với line search (hoặc trust-region) để đảm bảo tính hội tụ toàn cục khi bước khởi tạo còn xa nghiệm tối ưu.
 > - Tốc độ hội tụ của Gauss–Newton phụ thuộc vào độ lớn của phần dư tại nghiệm: nếu r(x*) = 0 (zero-residual), tốc độ hội tụ là bậc hai (quadratic) giống hệt Newton; nếu r(x*) ≠ 0 nhưng nhỏ, tốc độ hội tụ là tuyến tính (linear) với hệ số co nhỏ.
 
-**🔗 See also:** [Hessian miễn phí Least-square](./101_least_square_problem.md#node-4tij0lf)
+**🔗 See also:** [Derivatives of f(x) — structure and cost of the Hessian](./101_least_square_problem.md#node-4tij0lf)
 
 <br>
 
 <a id="node-ztr7qli"></a>
 
-#### Gauss-Newton Descent Direction
+#### Gauss-Newton — property: descent direction
+<sub>Gauss-Newton — tính chất: hướng giảm</sub>
 
 <p align="center"><kbd><img src="assets/z8or3vouf7s.png" width="80%"></kbd></p>
 
@@ -268,7 +278,8 @@
 
 <a id="node-fwg1upb"></a>
 
-##### Gauss-Newton and Least-Squares
+##### Gauss-Newton — definition: step as a linear least-squares problem
+<sub>Gauss-Newton — định nghĩa: bước lặp dưới dạng bài toán bình phương tối thiểu tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/k5tk99f3q6g.png" width="80%"></kbd></p>
 
@@ -321,7 +332,8 @@
 
 <a id="node-xco4cxp"></a>
 
-###### Gauss-Newton steps accumulation
+###### Gauss-Newton — method: efficient accumulation for m n
+<sub>Gauss-Newton — cách tính: cộng dồn hiệu quả khi m n</sub>
 
 <p align="center"><kbd><img src="assets/o2nfcubz7yd.png" width="80%"></kbd></p>
 
@@ -362,7 +374,8 @@
 
 <a id="node-z30uszf"></a>
 
-###### Gauss-Newton Search Direction Motivation
+###### Gauss-Newton — motivation: minimizing the linearized residual model
+<sub>Gauss-Newton — động lực: cực tiểu hóa mô hình phần dư tuyến tính hóa</sub>
 
 <p align="center"><kbd><img src="assets/vv323iv2jda.png" width="80%"></kbd></p>
 
@@ -399,7 +412,8 @@
 
 <a id="node-2f8rzim"></a>
 
-###### Convergence of the Gauss–Newton Method
+###### Theorem 10.1 — context: convergence behavior of Gauss-Newton
+<sub>Định lý 10.1 — bối cảnh: đặc tính hội tụ của Gauss-Newton</sub>
 
 <p align="center"><kbd><img src="assets/ex7z6vl63or.png" width="80%"></kbd></p>
 
@@ -407,7 +421,8 @@
 
 <a id="node-p7l4kri"></a>
 
-###### Theorem 10.1
+###### Theorem 10.1 — statement: rate of convergence
+<sub>Định lý 10.1 — phát biểu: tốc độ hội tụ</sub>
 
 <p align="center"><kbd><img src="assets/x62bhlf48p.png" width="80%"></kbd></p>
 
@@ -415,7 +430,8 @@
 
 <a id="node-yq2hekh"></a>
 
-###### Algorithms for Nonlinear Least-Squares
+###### Theorem 10.1 — algorithm: line search Gauss-Newton method
+<sub>Định lý 10.1 — thuật toán: phương pháp Gauss-Newton tìm kiếm theo đường</sub>
 
 <p align="center"><kbd><img src="assets/ue330300jqk.png" width="80%"></kbd></p>
 
@@ -423,13 +439,14 @@
 
 <p align="center"><kbd><img src="assets/ecbur3odqbs.png" width="80%"></kbd></p>
 
-**🔗 See also:** [Conjugate Gradient Method Iterations](./102_linear_least_square_problem.md#node-x7aktmm)
+**🔗 See also:** [Iterative methods — conjugate gradient framework for large systems](./102_linear_least_square_problem.md#node-x7aktmm)
 
 <br>
 
 <a id="node-fj4b7z2"></a>
 
-###### Phương pháp Levenberg-Marquardt
+###### Lemma 10.2 — motivation: handling rank-deficient Jacobians
+<sub>Bổ đề 10.2 — động lực: xử lý ma trận Jacobi thiếu hạng</sub>
 
 <p align="center"><kbd><img src="assets/vwnfq8vvx57.png" width="80%"></kbd></p>
 
@@ -527,7 +544,8 @@
 
 <a id="node-za3zjv6"></a>
 
-###### Lemma 10.2: Trust-Region Solution
+###### Lemma 10.2 — statement: trust-region subproblem optimality conditions
+<sub>Bổ đề 10.2 — phát biểu: điều kiện tối ưu bài toán con vùng tin cậy</sub>
 
 <p align="center"><kbd><img src="assets/2ssl2no9dw4.png" width="80%"></kbd></p>
 
@@ -863,13 +881,14 @@
 >
 > Tuyệt vời. Bạn đã trình bày một cách chi tiết và chính xác mối liên hệ giữa điều kiện KKT và Lemma 10.2, với các bước suy luận toán học rõ ràng và dễ hiểu, thể hiện sự nắm vững kiến thức vững chắc.
 
-**🔗 See also:** [Theorem 4.1](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-6p1mgzb) · [Triển khai Levenberg-Marquardt](#node-gb1ww4r)
+**🔗 See also:** [Theorem 4.1 — statement and complementary slackness analysis](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-6p1mgzb) · [LM implementation — method: root-finding Newton for parameter λ](#node-gb1ww4r)
 
 <br>
 
 <a id="node-1z7vmo9"></a>
 
-###### Solving Least-Squares Subproblem
+###### Lemma 10.2 — proof: application of Theorem 4.1
+<sub>Bổ đề 10.2 — chứng minh: áp dụng Định lý 4.1</sub>
 
 <p align="center"><kbd><img src="assets/8ezvxa04l96.png" width="80%"></kbd></p>
 
@@ -983,13 +1002,14 @@
 >
 > Bài phân tích của bạn rất sâu sắc, đặc biệt là phần chứng minh chi tiết việc phương trình (10.33) là phương trình chuẩn (normal equation) của bài toán bình phương tối thiểu (10.35). Cách bạn diễn giải và dẫn ra công thức là rất chính xác, thể hiện sự hiểu biết vững chắc về lý thuyết, mặc dù có thể làm rõ hơn một chút các bước trung gian khi lấy đạo hàm của biểu thức ||Ax - b||^2 để đạt độ chặt chẽ tuyệt đối.
 
-**🔗 See also:** [Theorem 4.1](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-6p1mgzb)
+**🔗 See also:** [Theorem 4.1 — statement and complementary slackness analysis](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-6p1mgzb)
 
 <br>
 
 <a id="node-gb1ww4r"></a>
 
-###### Triển khai Levenberg-Marquardt
+###### LM implementation — method: root-finding Newton for parameter λ
+<sub>Triển khai LM — phương pháp: tìm nghiệm Newton cho tham số λ</sub>
 
 <p align="center"><kbd><img src="assets/i80shtmymeq.png" width="80%"></kbd></p>
 
@@ -1123,13 +1143,14 @@
 >
 > Ghi chú rất xuất sắc, thể hiện sự hiểu biết sâu sắc và chính xác về mặt toán học lẫn thuật toán, đặc biệt là phần giải thích về Givens rotations và cơ chế safeguard. Điểm nhỏ cần lưu ý là thuật ngữ chính xác là phép xoay Givens (Givens rotations) chứ không phải Given.
 
-**🔗 See also:** [Algorithm 4.1 (Trust Region)](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-c4gu30d) · [Lemma 10.2: Trust-Region Solution](#node-za3zjv6) · [The Hard Case: Khi q1Tg = 0](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-ty435bj)
+**🔗 See also:** [Algorithm 4.1 — statement and step-acceptance mechanism](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-c4gu30d) · [Lemma 10.2 — statement: trust-region subproblem optimality conditions](#node-za3zjv6) · [The hard case — analysis when q₁ᵀg = 0](./43_trust_region_methods_iterative_solution_of_the_subproblem.md#node-ty435bj)
 
 <br>
 
 <a id="node-yf11h74"></a>
 
-###### Implementation of the Levenberg-Marquardt Method
+###### LM implementation — computation: QR factorization approach
+<sub>Triển khai LM — tính toán: tiếp cận bằng phân tích QR</sub>
 
 <p align="center"><kbd><img src="assets/5t6ozcj6qrw.png" width="80%"></kbd></p>
 
@@ -1335,7 +1356,8 @@
 
 <a id="node-pbz00ng"></a>
 
-###### Ellipsoidal Trust-Region Subproblem
+###### LM implementation — extension: ellipsoidal trust region and scaling
+<sub>Triển khai LM — mở rộng: vùng tin cậy ellipsoid và định cỡ</sub>
 
 <p align="center"><kbd><img src="assets/spd3w870hm.png" width="80%"></kbd></p>
 
@@ -1376,13 +1398,14 @@
 >
 > Khúc dưới hiểu sơ sơ. Quay lại sau.
 
-**🔗 See also:** [Scaling (cont)](./45_trust_region_methods_other_enhancements.md#node-nzffto7)
+**🔗 See also:** [Scaling — elliptical trust region with diagonal matrix D](./45_trust_region_methods_other_enhancements.md#node-nzffto7)
 
 <br>
 
 <a id="node-9nrimbz"></a>
 
-###### CG-Steihaug with Gauss-Newton Approximation
+###### Large-scale problems — algorithm: CG-Steihaug with Gauss-Newton approximation
+<sub>Bài toán quy mô lớn — thuật toán: CG-Steihaug với xấp xỉ Gauss-Newton</sub>
 
 <p align="center"><kbd><img src="assets/kgz30pugc7r.png" width="80%"></kbd></p>
 
@@ -1397,7 +1420,8 @@
 
 <a id="node-mqcb3ri"></a>
 
-###### Convergence of the Levenberg-Marquardt Method
+###### LM convergence — overview: global and local convergence properties
+<sub>Sự hội tụ LM — tổng quan: tính chất hội tụ toàn cục và cục bộ</sub>
 
 <p align="center"><kbd><img src="assets/9cada89y3rk.png" width="80%"></kbd></p>
 
@@ -1408,7 +1432,8 @@
 
 <a id="node-ggaazzm"></a>
 
-###### Methods for Large-Residual Problems
+###### Large-residual problems — introduction: motivation and alternative methods
+<sub>Bài toán phần dư lớn — mở đầu: động lực và các phương pháp thay thế</sub>
 
 <p align="center"><kbd><img src="assets/it3wqofppq.png" width="80%"></kbd></p>
 
