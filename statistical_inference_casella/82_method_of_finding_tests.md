@@ -3,6 +3,39 @@
 📊 **Progress:** `21` Notes | `26` Screenshots | `7` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**21 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Kiểm định tỉ số khả dĩ](#node-sec6vtb) |
+| 2 | [Kiểm định Tỷ số Hợp lý](#node-b3cjkf1) |
+| 3 | [Nguyên lý Kiểm định tỉ số hợp lý](#node-eg90igs) |
+| 4 | [Kiểm định LRT Phân phối Chuẩn](#node-kbapjux) |
+| 5 | [Ngưỡng bác bỏ LRT](#node-326k3hu) |
+| 6 | [Hàm hợp lí Exponential](#node-nl8sk1y) |
+| 7 | [Tỷ số Hợp lý λ(x)](#node-hdo1xts) |
+| 8 | [Miền bác bỏ kiểm định tỉ số khả dĩ](#node-efq5sem) |
+| 9 | [Thống kê đủ và kiểm định LRT](#node-decrd99) |
+| 10 | [Định lý LRT Thống kê đủ](#node-gfm4olm) |
+| 11 | [Thống kê đủ và LRT](#node-8hiqyvn) |
+| 12 | [LRT với tham số gây nhiễu](#node-elajwsz) |
+| 13 | [Kiểm định giả thuyết Bayesian](#node-zi3rdod) |
+| 14 | [Xác suất H0/H1 trong Bayesian](#node-y2elxyy) |
+| 15 | [Kiểm định giả thuyết Bayesian](#node-40sn9pl) |
+| 16 | [Luật quyết định kiểm định Bayesian](#node-zk8yeue) |
+| 17 | [Kiểm định giả thuyết thống kê](#node-hyypk0c) |
+| 18 | [Kiểm định LRT cho trung bình](#node-ouhenhy) |
+| 19 | [Kiểm định t hai phía](#node-qo5rly2) |
+| 20 | [Phương pháp hợp-giao và giao-hợp](#node-3ebhe5o) |
+| 21 | [Example 8.2.9 Acceptance Sampling](#node-x3ah7f9) |
+
+---
+
 <a id="node-ddu990f"></a>
 
 <br>
