@@ -3,6 +3,24 @@
 📊 **Progress:** `8` Notes | `20` Screenshots | `7` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**8 note · 3 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Feed-forward Network Functions](#node-ks8plop) · ▶ [Video 1: Feed-forward Network Functions](https://www.youtube.com/watch?v=t2-pF0WzwD0)
+2. [Figure 5.1 Two-Layer Neural Network](#node-fum466c)
+3. [Multilayer Perceptron Network Function](#node-ulxmich)
+4. [Networks of Linear Hidden Units](#node-uzyru4g) · ▶ [Video 2: Vì sao mạng nơ-ron nhiều tầng tuyến tính chỉ là linear model?](https://www.youtube.com/watch?v=ue09Y3gKJVI)
+5. [Counting Layers in Neural Networks](#node-wo5a8sb)
+6. [General Feed-Forward Network Architecture](#node-j2qvqft)
+7. [Universal Approximation of Neural Networks](#node-flxqmj6)
+8. [5.1.1 Weight-Space Symmetries](#node-vz6c0nx) · ▶ [Video 3: 5.1.1 Weight-Space Symmetries](https://www.youtube.com/watch?v=OjExYWYwgbQ)
+
+---
+
 <a id="node-hb0d5sh"></a>
 
 <br>
@@ -10,6 +28,8 @@
 <a id="node-ks8plop"></a>
 
 ## Feed-forward Network Functions
+
+> ▶ **Video 1/3** bắt đầu ở note này (note 1/8) · [Video 2 ↓](#node-uzyru4g) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/wkfi849uc5a.png" width="80%"></kbd></p>
 
@@ -291,6 +311,8 @@
 
 ##### Networks of Linear Hidden Units
 
+> ▶ **Video 2/3** bắt đầu ở note này (note 4/8) · [↑ Video 1](#node-ks8plop) · [Video 3 ↓](#node-vz6c0nx) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/uuyi97lcrdj.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/zfunkx0m6dh.png" width="80%"></kbd></p>
@@ -499,6 +521,8 @@
 <a id="node-vz6c0nx"></a>
 
 ###### 5.1.1 Weight-Space Symmetries
+
+> ▶ **Video 3/3** bắt đầu ở note này (note 8/8) · [↑ Video 2](#node-uzyru4g) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/smd59b7xzdq.png" width="80%"></kbd></p>
 
