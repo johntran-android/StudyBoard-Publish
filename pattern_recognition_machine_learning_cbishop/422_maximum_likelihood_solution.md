@@ -8,12 +8,14 @@
 
 ### 🗺️ Bản đồ mục này
 
-**4 note · 4 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**4 note · 4 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [4.2.2 Maximum Likelihood Solution](#node-18gm3s7)
-2. [MLE for Class Mean Vectors](#node-71dks0j) · ▶ [Video 1: MLE for Class Mean Vectors](https://www.youtube.com/watch?v=ZI3dek5QaCc)
-3. [MLE for Shared Covariance Matrix](#node-ruxkjon) · ▶ [Video 2: MLE for Shared Covariance Matrix](https://www.youtube.com/watch?v=STiYw1o_W1E) · ▶ [Video 3: Vì sao ma trận hiệp phương sai chung Σ bằng S?](https://www.youtube.com/watch?v=2Dy41xan6xg)
-4. [Vì sao giáo sư Bishop gọi S1, S2 là covariance matrix](#node-3kjbcbk) · ▶ [Video 4: Vì sao giáo sư Bishop gọi S1, S2 là covariance matrix](https://www.youtube.com/watch?v=E55dfUAdwjE)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [4.2.2 Maximum Likelihood Solution](#node-18gm3s7) |  |
+| 2 | [MLE for Class Mean Vectors](#node-71dks0j) | [▶ Video 1](https://www.youtube.com/watch?v=ZI3dek5QaCc) |
+| 3 | [MLE for Shared Covariance Matrix](#node-ruxkjon) | [▶ Video 2](https://www.youtube.com/watch?v=STiYw1o_W1E) · [▶ Video 3](https://www.youtube.com/watch?v=2Dy41xan6xg)<br><sub>Vì sao ma trận hiệp phương sai chung Σ bằng S?</sub> |
+| 4 | [Vì sao giáo sư Bishop gọi S1, S2 là covariance matrix](#node-3kjbcbk) | [▶ Video 4](https://www.youtube.com/watch?v=E55dfUAdwjE) |
 
 ---
 
