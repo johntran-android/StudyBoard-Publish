@@ -12,9 +12,11 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Section 4.2.1 Continuous Inputs](#node-gsbsdud) |
-| 2 | [Generalized Linear Model for K Classes](#node-q8w0jnb) |
-| 3 | [Quadratic Discriminant Functions](#node-dbjj9g6) |
+| | **Section 4.2.1 — Continuous inputs with shared covariance** · Mục 4.2.1 — Đầu vào liên tục với hiệp phương sai chung |
+| 1 | [Shared covariance — two-class linear boundary derivation](#node-gsbsdud)<br><sub>Hiệp phương sai chung — dẫn xuất biên tuyến tính cho hai lớp</sub> |
+| 2 | [Shared covariance — generalization to K classes via softmax](#node-q8w0jnb)<br><sub>Hiệp phương sai chung — tổng quát hóa cho K lớp qua softmax</sub> |
+| | **Section 4.2.1 — Quadratic discriminant functions** · Mục 4.2.1 — Hàm phân biệt bậc hai |
+| 3 | [Quadratic discriminant — consequences of unequal covariance matrices](#node-dbjj9g6)<br><sub>Hàm phân biệt bậc hai — hệ quả khi ma trận hiệp phương sai khác nhau</sub> |
 
 ---
 
@@ -24,7 +26,8 @@
 
 <a id="node-gsbsdud"></a>
 
-## Section 4.2.1 Continuous Inputs
+## Shared covariance — two-class linear boundary derivation
+<sub>Hiệp phương sai chung — dẫn xuất biên tuyến tính cho hai lớp</sub>
 
 <p align="center"><kbd><img src="assets/6iczyb70t1.png" width="80%"></kbd></p>
 
@@ -233,13 +236,14 @@
 > **💡 Deeper notes**
 > - Nếu hai lớp không dùng chung ma trận hiệp phương sai (𝚺1 ≠ 𝚺2), các số hạng bậc hai xᵀ𝚺⁻¹x sẽ không bị triệt tiêu, dẫn đến hàm bậc hai theo x trong sigmoid và ta thu được Quadratic Discriminant Analysis (QDA) với biên phân chia phi tuyến (quadratic boundary).
 
-**🔗 See also:** [Section 4.2 Probabilistic Generative Models](./42_probabilistic_generative_model.md#node-dutlk1o) · [PDF Gaussian Đa Biến](./124_the_gaussian_distribution.md#node-40ke7sj)
+**🔗 See also:** [Section 4.2 intro — generative vs discriminative approach](./42_probabilistic_generative_model.md#node-dutlk1o) · [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj)
 
 <br>
 
 <a id="node-q8w0jnb"></a>
 
-### Generalized Linear Model for K Classes
+### Shared covariance — generalization to K classes via softmax
+<sub>Hiệp phương sai chung — tổng quát hóa cho K lớp qua softmax</sub>
 
 <p align="center"><kbd><img src="assets/fmbq2sq79us.png" width="80%"></kbd></p>
 
@@ -514,13 +518,14 @@
 > **💡 Deeper notes**
 > - Với K > 2, ranh giới quyết định giữa hai lớp có xác suất hậu nghiệm lớn nhất Ck và Cj đạt được khi ak(x) = aj(x), dẫn đến (wk - wj)ᵀx + (wk0 - wj0) = 0; đây chính là một siêu phẳng tuyến tính trong không gian x.
 
-**🔗 See also:** [Logistic Sigmoid and Logit Function](./42_probabilistic_generative_model.md#node-0mccuff) · [Giảm thiểu tỉ lệ phân loại nhầm](./15_decision_theory.md#node-xhvr2pu) · [Tối ưu hóa vùng quyết định](./15_decision_theory.md#node-6papqg6)
+**🔗 See also:** [Sigmoid and softmax — definitions and properties](./42_probabilistic_generative_model.md#node-0mccuff) · [Section 1.5.1 — decision regions and decision boundaries](./15_decision_theory.md#node-xhvr2pu) · [Section 1.5.1 — optimal decision rule for two classes](./15_decision_theory.md#node-6papqg6)
 
 <br>
 
 <a id="node-dbjj9g6"></a>
 
-#### Quadratic Discriminant Functions
+#### Quadratic discriminant — consequences of unequal covariance matrices
+<sub>Hàm phân biệt bậc hai — hệ quả khi ma trận hiệp phương sai khác nhau</sub>
 
 <p align="center"><kbd><img src="assets/41tiupy7vze.png" width="80%"></kbd></p>
 
