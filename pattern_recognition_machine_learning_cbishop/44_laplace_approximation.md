@@ -3,6 +3,21 @@
 📊 **Progress:** `5` Notes | `7` Screenshots | `5` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**5 note · 3 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [The Laplace Approximation](#node-8chgnke) · ▶ [Video 1: The Laplace Approximation](https://www.youtube.com/watch?v=K9yDgHwWRc0)
+2. [Laplace Approximation Framework](#node-wkngu8h) · ▶ [Video 2: Laplace Approximation Framework](https://www.youtube.com/watch?v=0uDZAp4dJl4)
+3. [Multivariate Laplace Approximation](#node-x9ndslg) · ▶ [Video 3: Multivariate Laplace Approximation](https://www.youtube.com/watch?v=7rFrudmIrBk)
+4. [Applying the Laplace Approximation](#node-4n7dhij)
+5. [Limitations of Laplace Approximation](#node-4ieoq0j)
+
+---
+
 <a id="node-a3mgg0s"></a>
 
 <br>
@@ -10,6 +25,8 @@
 <a id="node-8chgnke"></a>
 
 ## The Laplace Approximation
+
+> ▶ **Video 1/3** bắt đầu ở note này (note 1/5) · [Video 2 ↓](#node-wkngu8h) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/uiydbnmkwr.png" width="80%"></kbd></p>
 
@@ -112,6 +129,8 @@
 <a id="node-wkngu8h"></a>
 
 ### Laplace Approximation Framework
+
+> ▶ **Video 2/3** bắt đầu ở note này (note 2/5) · [↑ Video 1](#node-8chgnke) · [Video 3 ↓](#node-x9ndslg) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/ty4865f6mb.png" width="80%"></kbd></p>
 
@@ -232,6 +251,8 @@
 <a id="node-x9ndslg"></a>
 
 #### Multivariate Laplace Approximation
+
+> ▶ **Video 3/3** bắt đầu ở note này (note 3/5) · [↑ Video 2](#node-wkngu8h) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/u0gdmcrtus.png" width="80%"></kbd></p>
 
