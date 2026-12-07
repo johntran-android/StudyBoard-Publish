@@ -12,8 +12,10 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Section 4.4.1 Model Comparison and BIC](#node-lln8f53) | [▶ Video 1](https://www.youtube.com/watch?v=_IFymiaGRCQ) |
-| 2 | [Model Evidence and Occam Factor](#node-vwb8lk4) | [▶ Video 2](https://www.youtube.com/watch?v=zhoOSzo1jv4) · [▶ Video 3](https://www.youtube.com/watch?v=k8p6u6uWNU8)<br><sub>Vì sao Occam Factor xấp xỉ thành -(1/2)M ln N trong BIC?</sub><br><sub>Tại sao Occam Factor phạt mô hình bằng -(1/2)M ln N?</sub> |
+| | **Section 4.4.1 — Normalizing constant approximation** · Mục 4.4.1 — Xấp xỉ hằng số chuẩn hóa | |
+| 1 | [Normalizing constant — derivation via Laplace approximation](#node-lln8f53)<br><sub>Hằng số chuẩn hóa — dẫn xuất xấp xỉ qua phương pháp Laplace</sub> | [▶ Video 1](https://www.youtube.com/watch?v=_IFymiaGRCQ)<br><sub>Section 4.4.1 Model Comparison and BIC — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Section 4.4.1 — Model evidence and likelihood** · Mục 4.4.1 — Model evidence và hàm hợp lý | |
+| 2 | [Model evidence — likelihood formulation and notation](#node-vwb8lk4)<br><sub>Model evidence — định nghĩa và ký hiệu hàm hợp lý</sub> | [▶ Video 2](https://www.youtube.com/watch?v=zhoOSzo1jv4) · [▶ Video 3](https://www.youtube.com/watch?v=k8p6u6uWNU8)<br><sub>Vì sao Occam Factor xấp xỉ thành -(1/2)M ln N trong BIC?</sub><br><sub>Tại sao Occam Factor phạt mô hình bằng -(1/2)M ln N?</sub> |
 
 ---
 
@@ -23,7 +25,8 @@
 
 <a id="node-lln8f53"></a>
 
-## Section 4.4.1 Model Comparison and BIC
+## Normalizing constant — derivation via Laplace approximation
+<sub>Hằng số chuẩn hóa — dẫn xuất xấp xỉ qua phương pháp Laplace</sub>
 
 > ▶ **Video 1/3** bắt đầu ở note này (note 1/2) · [Video 2 ↓](#node-vwb8lk4) · [🗺️ Bản đồ](#ban-do)
 
@@ -183,13 +186,14 @@
 > **💡 Deeper notes**
 > - Để tích phân Gauss hội tụ và xấp xỉ có nghĩa, ma trận Hessian A tại điểm cực đại z0 phải là ma trận xác định dương (positive definite), đảm bảo z0 thực sự là điểm cực đại địa phương (local mode) chứ không phải điểm yên ngựa hay cực tiểu.
 
-**🔗 See also:** [Multivariate Laplace Approximation](./44_laplace_approximation.md#node-x9ndslg) · [PDF Gaussian Đa Biến](./124_the_gaussian_distribution.md#node-40ke7sj)
+**🔗 See also:** [Laplace derivation — derivation (2/2): multivariate extension](./44_laplace_approximation.md#node-x9ndslg) · [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj)
 
 <br>
 
 <a id="node-vwb8lk4"></a>
 
-### Model Evidence and Occam Factor
+### Model evidence — likelihood formulation and notation
+<sub>Model evidence — định nghĩa và ký hiệu hàm hợp lý</sub>
 
 > ▶ **Video 2–3/3** bắt đầu ở note này (note 2/2) · [↑ Video 1](#node-lln8f53) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -658,7 +662,7 @@
 > **💡 Deeper notes**
 > - Để số hạng $\ln|\mathbf{B}|$ bị chặn và đóng vai trò như một hằng số $O(1)$ khi so với $M\ln N$, sách có đưa ra giả định rằng ma trận Hessian phải có hạng đầy đủ (full rank), tức $|\mathbf{B}| > 0$ và khả nghịch.
 
-**🔗 See also:** [Model Evidence and Complexity](./34_bayesian_model_comparison.md#node-l55vqkg) · [Marginal Likelihood Approximation](./34_bayesian_model_comparison.md#node-3bm8r68) · [linked note *(Mit 18.06)*](../mit1806_gstrang/lecture_18_properties_of_determinants.md#node-0f0k4hm) · [Định nghĩa điểm ước lượng *(Statistical Inference - Casella)*](../statistical_inference_casella/71_introduction.md#node-c0xbdri)
+**🔗 See also:** [Occam's razor — evidence distribution over datasets](./34_bayesian_model_comparison.md#node-l55vqkg) · [Occam factor — evidence approximation (2/2): complexity penalty interpretation](./34_bayesian_model_comparison.md#node-3bm8r68) · [linked note *(Mit 18.06)*](../mit1806_gstrang/lecture_18_properties_of_determinants.md#node-0f0k4hm) · [Định nghĩa điểm ước lượng *(Statistical Inference - Casella)*](../statistical_inference_casella/71_introduction.md#node-c0xbdri)
 
 <br>
 
