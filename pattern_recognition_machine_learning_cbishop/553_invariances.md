@@ -12,9 +12,11 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Section 5.5.3 Invariances](#node-bkadfn5) |
-| 2 | [Training Set Data Augmentation](#node-qtlimd3) |
-| 3 | [Data Augmentation for Invariance](#node-zmc48uc) |
+| | **Section 5.5.3 — Invariances** · Mục 5.5.3 — Tính bất biến |
+| 1 | [Section 5.5.3 — motivation and definition of invariance](#node-bkadfn5)<br><sub>Mục 5.5.3 — động lực và định nghĩa tính bất biến</sub> |
+| | **Four approaches to invariance** · Bốn phương pháp tạo tính bất biến |
+| 2 | [Approaches to invariance — overview of four techniques](#node-qtlimd3)<br><sub>Các phương pháp bất biến — tổng quan bốn kỹ thuật</sub> |
+| 3 | [Approaches to invariance — details of augmentation and preprocessing](#node-zmc48uc)<br><sub>Các phương pháp bất biến — chi tiết tăng cường dữ liệu và tiền xử lý</sub> |
 
 ---
 
@@ -24,7 +26,8 @@
 
 <a id="node-bkadfn5"></a>
 
-## Section 5.5.3 Invariances
+## Section 5.5.3 — motivation and definition of invariance
+<sub>Mục 5.5.3 — động lực và định nghĩa tính bất biến</sub>
 
 <p align="center"><kbd><img src="assets/phwdjt2x1l.png" width="80%"></kbd></p>
 
@@ -72,7 +75,8 @@
 
 <a id="node-qtlimd3"></a>
 
-### Training Set Data Augmentation
+### Approaches to invariance — overview of four techniques
+<sub>Các phương pháp bất biến — tổng quan bốn kỹ thuật</sub>
 
 <p align="center"><kbd><img src="assets/5pjn7arju7l.png" width="80%"></kbd></p>
 
@@ -110,7 +114,8 @@
 
 <a id="node-zmc48uc"></a>
 
-#### Data Augmentation for Invariance
+#### Approaches to invariance — details of augmentation and preprocessing
+<sub>Các phương pháp bất biến — chi tiết tăng cường dữ liệu và tiền xử lý</sub>
 
 <p align="center"><kbd><img src="assets/tgtgkmv0zqo.png" width="80%"></kbd></p>
 
