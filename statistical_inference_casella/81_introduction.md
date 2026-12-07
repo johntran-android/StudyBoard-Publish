@@ -3,6 +3,23 @@
 📊 **Progress:** `5` Notes | `5` Screenshots | `1` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**5 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Sống còn với Kiểm định giả thuyết](#node-vgua6or) |
+| 2 | [Kiểm định giả thuyết thống kê](#node-gr3mhf6) |
+| 3 | [Giả thuyết không và đối thuyết](#node-8a7jzag) |
+| 4 | [Định nghĩa kiểm định giả thuyết](#node-ae7hz64) |
+| 5 | [Kiểm định giả thuyết: Khái niệm cơ bản](#node-2cgk98m) |
+
+---
+
 <a id="node-30ukzo4"></a>
 
 <br>
