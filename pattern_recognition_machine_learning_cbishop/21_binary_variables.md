@@ -8,24 +8,26 @@
 
 ### 🗺️ Bản đồ mục này
 
-**16 note · 5 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**16 note · 5 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [Phân phối Bernoulli và tính chất](#node-vj69379) · ▶ [Video 1: Phân phối Bernoulli và tính chất](https://www.youtube.com/watch?v=92V18SjUb00)
-2. [Ước lượng Maximum Likelihood Bayes](#node-6ibllcz) · ▶ [Video 2: Ước lượng Maximum Likelihood Bayes](https://www.youtube.com/watch?v=LyNb3hLs4Rg)
-3. [Thống kê đủ và MLE](#node-75s4i1j)
-4. [Phân phối nhị thức và chứng minh](#node-g9e6klg) · ▶ [Video 3: Làm sao suy ra công thức PMF của phân phối nhị thức Binomial(n, p)?](https://www.youtube.com/watch?v=hY_5sPoMfWE)
-5. [Ưu tiên liên hợp Beta-Nhị thức](#node-ixw17hk) · ▶ [Video 4: Vì sao dùng phân phối Beta liên hợp để ước lượng tham số mu?](https://www.youtube.com/watch?v=3p7bkNSwRJc) · ▶ [Video 5: Tại sao phân phối hậu nghiệm của Bernoulli lại ra Beta?](https://www.youtube.com/watch?v=bbf8qVhzBL8)
-6. [Kỳ vọng phân phối Beta](#node-c0yn0on)
-7. [Các dạng phân phối Beta](#node-e2awcz9)
-8. [Hậu nghiệm Beta](#node-aa12fia)
-9. [Tham số Beta: Quan sát hiệu quả](#node-uifqmjg)
-10. [Học tuần tự Bayesian](#node-8tz9iz5)
-11. [Phân phối dự đoán Bayesian](#node-qdnf5ck)
-12. [Hội tụ Ước lượng Bayes và ML](#node-odl8u2x)
-13. [Giảm phương sai hậu nghiệm](#node-e6oik6z)
-14. [Luật Adam và Bayes](#node-uj4v7gz)
-15. [Định luật Adam](#node-s6dn0fp)
-16. [Mối quan hệ phương sai Bayes](#node-gcen5bo)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Phân phối Bernoulli và tính chất](#node-vj69379) | [▶ Video 1](https://www.youtube.com/watch?v=92V18SjUb00) |
+| 2 | [Ước lượng Maximum Likelihood Bayes](#node-6ibllcz) | [▶ Video 2](https://www.youtube.com/watch?v=LyNb3hLs4Rg) |
+| 3 | [Thống kê đủ và MLE](#node-75s4i1j) |  |
+| 4 | [Phân phối nhị thức và chứng minh](#node-g9e6klg) | [▶ Video 3](https://www.youtube.com/watch?v=hY_5sPoMfWE)<br><sub>Làm sao suy ra công thức PMF của phân phối nhị thức Binomial(n, p)?</sub> |
+| 5 | [Ưu tiên liên hợp Beta-Nhị thức](#node-ixw17hk) | [▶ Video 4](https://www.youtube.com/watch?v=3p7bkNSwRJc) · [▶ Video 5](https://www.youtube.com/watch?v=bbf8qVhzBL8)<br><sub>Vì sao dùng phân phối Beta liên hợp để ước lượng tham số mu?</sub><br><sub>Tại sao phân phối hậu nghiệm của Bernoulli lại ra Beta?</sub> |
+| 6 | [Kỳ vọng phân phối Beta](#node-c0yn0on) |  |
+| 7 | [Các dạng phân phối Beta](#node-e2awcz9) |  |
+| 8 | [Hậu nghiệm Beta](#node-aa12fia) |  |
+| 9 | [Tham số Beta: Quan sát hiệu quả](#node-uifqmjg) |  |
+| 10 | [Học tuần tự Bayesian](#node-8tz9iz5) |  |
+| 11 | [Phân phối dự đoán Bayesian](#node-qdnf5ck) |  |
+| 12 | [Hội tụ Ước lượng Bayes và ML](#node-odl8u2x) |  |
+| 13 | [Giảm phương sai hậu nghiệm](#node-e6oik6z) |  |
+| 14 | [Luật Adam và Bayes](#node-uj4v7gz) |  |
+| 15 | [Định luật Adam](#node-s6dn0fp) |  |
+| 16 | [Mối quan hệ phương sai Bayes](#node-gcen5bo) |  |
 
 ---
 
