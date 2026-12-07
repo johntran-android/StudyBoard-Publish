@@ -12,10 +12,13 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [4.5 Trust-Region Method: Other Enhancements - Scaling](#node-13h9yi0) |
-| 2 | [Scaling (cont)](#node-nzffto7) |
-| 3 | [Algorithm 4.4 (Generalized Cauchy Point Calculation)](#node-elmxe1e) |
-| 4 | [Trust Region In Other Norms (quay Lại Sau)](#node-zxn8eqb) |
+| | **Scaling** · Co giãn tỉ lệ |
+| 1 | [Scaling — motivation and quadratic subproblem](#node-13h9yi0)<br><sub>Co giãn — động lực và bài toán con bậc hai</sub> |
+| 2 | [Scaling — elliptical trust region with diagonal matrix D](#node-nzffto7)<br><sub>Co giãn — vùng tin cậy hình elip với ma trận đường chéo D</sub> |
+| | **Algorithm 4.4 — generalized Cauchy point calculation** · Thuật toán 4.4 — tính điểm Cauchy tổng quát |
+| 3 | [Algorithm 4.4 — motivation and Cauchy point review](#node-elmxe1e)<br><sub>Thuật toán 4.4 — động lực và ôn tập điểm Cauchy</sub> |
+| | **Trust regions in other norms** · Vùng tin cậy theo các chuẩn khác |
+| 4 | [Other norms — introduction](#node-zxn8eqb)<br><sub>Các chuẩn khác — mở đầu</sub> |
 
 ---
 
@@ -28,7 +31,8 @@
 
 <a id="node-13h9yi0"></a>
 
-## 4.5 Trust-Region Method: Other Enhancements - Scaling
+## Scaling — motivation and quadratic subproblem
+<sub>Co giãn — động lực và bài toán con bậc hai</sub>
 
 <p align="center"><kbd><img src="assets/5xk4ijstogw.png" width="80%"></kbd></p>
 
@@ -62,7 +66,8 @@
 
 <a id="node-nzffto7"></a>
 
-### Scaling (cont)
+### Scaling — elliptical trust region with diagonal matrix D
+<sub>Co giãn — vùng tin cậy hình elip với ma trận đường chéo D</sub>
 
 <p align="center"><kbd><img src="assets/544y8ffne1m.png" width="80%"></kbd></p>
 
@@ -108,13 +113,14 @@
 >
 > Bài làm rất xuất sắc. Sinh viên đã diễn giải rõ ràng cơ chế tạo vùng tin cậy elip bằng toán học và liên hệ chính xác với độ nhạy của hàm mục tiêu, thể hiện sự thấu hiểu sâu sắc. Tuy nhiên, có một lỗi đánh máy nhỏ ở cuối phần ghi chú (đihp[) cần được sửa chữa.
 
-**🔗 See also:** [Ellipsoidal Trust-Region Subproblem](./103_algorithms_for_nonlinear_least_squares_problem.md#node-pbz00ng)
+**🔗 See also:** [LM implementation — extension: ellipsoidal trust region and scaling](./103_algorithms_for_nonlinear_least_squares_problem.md#node-pbz00ng)
 
 <br>
 
 <a id="node-elmxe1e"></a>
 
-#### Algorithm 4.4 (Generalized Cauchy Point Calculation)
+#### Algorithm 4.4 — motivation and Cauchy point review
+<sub>Thuật toán 4.4 — động lực và ôn tập điểm Cauchy</sub>
 
 <p align="center"><kbd><img src="assets/vub6wbfz6p.png" width="80%"></kbd></p>
 
@@ -236,13 +242,14 @@
 >
 > Phần lớn các bước đạo hàm cho p_k^s (phương trình 4.60) là chính xác và có chiều sâu đáng khen ngợi. Tuy nhiên, bài phân tích của bạn chưa hoàn chỉnh vì bạn đã bỏ qua hoàn toàn việc đạo hàm cho bước nhảy \tau_k (phương trình 4.61), đây là một phần cốt yếu của Thuật toán 4.4.
 
-**🔗 See also:** [Công thức Cauchy point](./41_trust_region_methods_algorithms_based_on_the_cauchy_point.md#node-06f2kv1)
+**🔗 See also:** [Cauchy point — derivation of optimal scalar τ and final formula](./41_trust_region_methods_algorithms_based_on_the_cauchy_point.md#node-06f2kv1)
 
 <br>
 
 <a id="node-zxn8eqb"></a>
 
-##### Trust Region In Other Norms (quay Lại Sau)
+##### Other norms — introduction
+<sub>Các chuẩn khác — mở đầu</sub>
 
 <p align="center"><kbd><img src="assets/6ft6d7cf04j.png" width="80%"></kbd></p>
 
