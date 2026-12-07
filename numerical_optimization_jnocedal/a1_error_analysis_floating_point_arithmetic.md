@@ -12,14 +12,19 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Phân tích sai số dấu phẩy động](#node-jyibbkg) |
-| 2 | [Sai số tuyệt đối và tương đối](#node-xccy5or) |
-| 3 | [Biểu diễn số thực double](#node-15g4bvl) |
-| 4 | [Sai số làm tròn đơn vị](#node-psfpedx) |
-| 5 | [Phạm vi số dấu phẩy động](#node-tgd8g2b) |
-| 6 | [Độ chính xác 15 chữ số](#node-hbttfye) |
-| 7 | [Sai số làm tròn Floating Point](#node-hfxqoqn) |
-| 8 | [Sai số hủy bỏ](#node-0dvsaq0) |
+| | **Introduction to floating-point arithmetic** · Mở đầu về số học dấu phẩy động |
+| 1 | [Introduction — motivation and floating-point approximation](#node-jyibbkg)<br><sub>Mở đầu — động lực và xấp xỉ dấu phẩy động</sub> |
+| | **Absolute and relative errors** · Sai số tuyệt đối và tương đối |
+| 2 | [Errors — definitions of absolute and relative error](#node-xccy5or)<br><sub>Sai số — định nghĩa sai số tuyệt đối và tương đối</sub> |
+| | **Floating-point representation and precision** · Biểu diễn dấu phẩy động và độ chính xác |
+| 3 | [Floating-point representation — double-precision 64-bit IEEE format](#node-15g4bvl)<br><sub>Biểu diễn dấu phẩy động — định dạng IEEE 64-bit độ chính xác kép</sub> |
+| 4 | [Floating-point representation — definition of unit roundoff u](#node-psfpedx)<br><sub>Biểu diễn dấu phẩy động — định nghĩa sai số làm tròn đơn vị u</sub> |
+| 5 | [Floating-point representation — dynamic range of numbers](#node-tgd8g2b)<br><sub>Biểu diễn dấu phẩy động — phạm vi giá trị biểu diễn</sub> |
+| 6 | [Floating-point representation — bound on fl(x) and 15-digit precision](#node-hbttfye)<br><sub>Biểu diễn dấu phẩy động — chặn fl(x) và độ chính xác 15 chữ số</sub> |
+| | **Floating-point arithmetic error (A.31)** · Sai số phép toán dấu phẩy động (A.31) |
+| 7 | [Equation (A.31) — error bound for basic operations](#node-hfxqoqn)<br><sub>Công thức (A.31) — chặn sai số cho các phép toán cơ bản</sub> |
+| | **Cancellation error** · Sai số hủy bỏ |
+| 8 | [Cancellation — loss of significance when subtracting close numbers](#node-0dvsaq0)<br><sub>Hủy bỏ — mất chữ số có nghĩa khi trừ hai số gần nhau</sub> |
 
 ---
 
@@ -29,7 +34,8 @@
 
 <a id="node-jyibbkg"></a>
 
-## Phân tích sai số dấu phẩy động
+## Introduction — motivation and floating-point approximation
+<sub>Mở đầu — động lực và xấp xỉ dấu phẩy động</sub>
 
 <p align="center"><kbd><img src="assets/74lv2qfc768.png" width="80%"></kbd></p>
 
@@ -68,7 +74,8 @@
 
 <a id="node-xccy5or"></a>
 
-### Sai số tuyệt đối và tương đối
+### Errors — definitions of absolute and relative error
+<sub>Sai số — định nghĩa sai số tuyệt đối và tương đối</sub>
 
 <p align="center"><kbd><img src="assets/lu67wns1kle.png" width="80%"></kbd></p>
 
@@ -87,7 +94,8 @@
 
 <a id="node-15g4bvl"></a>
 
-#### Biểu diễn số thực double
+#### Floating-point representation — double-precision 64-bit IEEE format
+<sub>Biểu diễn dấu phẩy động — định dạng IEEE 64-bit độ chính xác kép</sub>
 
 <p align="center"><kbd><img src="assets/wzdkbtt60f.png" width="80%"></kbd></p>
 
@@ -311,7 +319,8 @@
 
 <a id="node-psfpedx"></a>
 
-##### Sai số làm tròn đơn vị
+##### Floating-point representation — definition of unit roundoff u
+<sub>Biểu diễn dấu phẩy động — định nghĩa sai số làm tròn đơn vị u</sub>
 
 <p align="center"><kbd><img src="assets/qoed8ildzfq.png" width="80%"></kbd></p>
 
@@ -517,7 +526,8 @@
 
 <a id="node-tgd8g2b"></a>
 
-###### Phạm vi số dấu phẩy động
+###### Floating-point representation — dynamic range of numbers
+<sub>Biểu diễn dấu phẩy động — phạm vi giá trị biểu diễn</sub>
 
 <p align="center"><kbd><img src="assets/g4xh8qawxyu.png" width="80%"></kbd></p>
 
@@ -685,7 +695,8 @@
 
 <a id="node-hbttfye"></a>
 
-###### Độ chính xác 15 chữ số
+###### Floating-point representation — bound on fl(x) and 15-digit precision
+<sub>Biểu diễn dấu phẩy động — chặn fl(x) và độ chính xác 15 chữ số</sub>
 
 <p align="center"><kbd><img src="assets/uos2z7uykoc.png" width="80%"></kbd></p>
 
@@ -737,7 +748,8 @@
 
 <a id="node-hfxqoqn"></a>
 
-###### Sai số làm tròn Floating Point
+###### Equation (A.31) — error bound for basic operations
+<sub>Công thức (A.31) — chặn sai số cho các phép toán cơ bản</sub>
 
 <p align="center"><kbd><img src="assets/u1nmpbiy4z.png" width="80%"></kbd></p>
 
@@ -772,7 +784,8 @@
 
 <a id="node-0dvsaq0"></a>
 
-###### Sai số hủy bỏ
+###### Cancellation — loss of significance when subtracting close numbers
+<sub>Hủy bỏ — mất chữ số có nghĩa khi trừ hai số gần nhau</sub>
 
 <p align="center"><kbd><img src="assets/su99nq17eyl.png" width="80%"></kbd></p>
 
