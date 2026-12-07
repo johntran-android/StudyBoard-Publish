@@ -12,26 +12,33 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Tính đạo hàm hàm phức tạp](#node-ijrj2ea) |
-| 2 | [Finite Differencing](#node-x3a9e8d) |
-| 3 | [Đạo hàm: Phương pháp và ứng dụng](#node-xatz9si) |
-| 4 | [Xấp xỉ đạo hàm vi phân hữu hạn](#node-24m1sl0) |
-| 5 | [Xấp xỉ Gradient](#node-a19cmwl) |
-| 6 | [Chứng minh sai phân tiến](#node-ufte9ep) |
-| 7 | [Lỗi làm tròn máy tính](#node-xfsgagf) |
-| 8 | [Ước lượng sai số đạo hàm](#node-phg1xjy) |
-| 9 | [Tối ưu sai số đạo hàm](#node-vkn2nl4) |
-| 10 | [Sai phân trung tâm](#node-9dxfe49) |
-| 11 | [Sai số đạo hàm Central Difference](#node-1pkg9ki) |
-| 12 | [Xấp xỉ Jacobian thưa](#node-0hk8mak) |
-| 13 | [Sai số Taylor Jacobian](#node-viyg7u2) |
-| 14 | [Xấp xỉ tích Jacobian-vector](#node-uv0qt75) |
-| 15 | [Tính Jacobian thưa hiệu quả](#node-hownvpu) |
-| 16 | [Tô màu đồ thị Jacobian](#node-kh08ww8) |
-| 17 | [Xấp xỉ Hessian](#node-f5vk967) |
-| 18 | [Công thức xấp xỉ Hessian-vector](#node-tnspmvs) |
-| 19 | [Xấp xỉ Hessian giá trị hàm](#node-v2rge35) |
-| 20 | [Xấp xỉ Hessian thưa](#node-h162y4s) |
+| | **Introduction to derivative approximation** · Mở đầu về xấp xỉ đạo hàm |
+| 1 | [Introduction — motivation: why derivative approximations are needed](#node-ijrj2ea)<br><sub>Mở đầu — động lực: vì sao cần các phương pháp xấp xỉ đạo hàm</sub> |
+| 2 | [Introduction — taylor series basis for finite differencing](#node-x3a9e8d)<br><sub>Mở đầu — cơ sở chuỗi Taylor cho sai phân hữu hạn</sub> |
+| 3 | [Introduction — overview of symbolic, automatic, and finite differentiation](#node-xatz9si)<br><sub>Mở đầu — tổng quan về vi phân ký hiệu, tự động và sai phân</sub> |
+| | **Forward-difference gradient approximation** · Xấp xỉ gradient bằng sai phân tiến |
+| 4 | [Forward difference — definition and intuition from limits](#node-24m1sl0)<br><sub>Sai phân tiến — định nghĩa và trực giác từ giới hạn đạo hàm</sub> |
+| 5 | [Forward difference — method: approximating the gradient vector](#node-a19cmwl)<br><sub>Sai phân tiến — phương pháp: xấp xỉ vector gradient</sub> |
+| 6 | [Forward difference — proof: truncation error bound O(ε)](#node-ufte9ep)<br><sub>Sai phân tiến — chứng minh: chặn sai số cắt cụt bậc O(ε)</sub> |
+| | **Step-size selection and roundoff error** · Chọn bước sai phân và sai số làm tròn |
+| 7 | [Step-size selection — floating-point representation and roundoff error](#node-xfsgagf)<br><sub>Chọn bước sai phân — biểu diễn dấu phẩy động và sai số làm tròn</sub> |
+| 8 | [Step-size selection — total error: balancing truncation and roundoff](#node-phg1xjy)<br><sub>Chọn bước sai phân — sai số tổng: cân bằng giữa cắt cụt và làm tròn</sub> |
+| 9 | [Step-size selection — optimal interval choice ε ≈ √u](#node-vkn2nl4)<br><sub>Chọn bước sai phân — lựa chọn bước sai phân tối ưu ε ≈ √u</sub> |
+| | **Central-difference approximation** · Xấp xỉ bằng sai phân trung tâm |
+| 10 | [Central difference — definition and computational cost](#node-9dxfe49)<br><sub>Sai phân trung tâm — định nghĩa và chi phí tính toán</sub> |
+| 11 | [Central difference — truncation error bound O(ε²)](#node-1pkg9ki)<br><sub>Sai phân trung tâm — chặn sai số cắt cụt bậc O(ε²)</sub> |
+| | **Approximating Jacobians and Jacobian-vector products** · Xấp xỉ Jacobian và tích Jacobian-vector |
+| 12 | [Jacobian approximation — definition and linear operator perspective](#node-0hk8mak)<br><sub>Xấp xỉ Jacobian — định nghĩa và góc nhìn toán tử tuyến tính</sub> |
+| 13 | [Jacobian approximation — proof: taylor error bound for vector functions](#node-viyg7u2)<br><sub>Xấp xỉ Jacobian — chứng minh: sai số Taylor cho hàm vector</sub> |
+| 14 | [Jacobian approximation — approximating Jacobian-vector products J(x)d](#node-uv0qt75)<br><sub>Xấp xỉ Jacobian — xấp xỉ tích Jacobian-vector J(x)d</sub> |
+| | **Approximating sparse Jacobians** · Xấp xỉ Jacobian thưa |
+| 15 | [Sparse Jacobian — motivation: structural sparsity across components](#node-hownvpu)<br><sub>Jacobian thưa — động lực: cấu trúc thưa giữa các thành phần hàm</sub> |
+| 16 | [Sparse Jacobian — method: graph coloring for column compression](#node-kh08ww8)<br><sub>Jacobian thưa — phương pháp: tô màu đồ thị để nén các cột</sub> |
+| | **Approximating Hessians** · Xấp xỉ Hessian |
+| 17 | [Hessian approximation — approximating Hessian via gradient differences](#node-f5vk967)<br><sub>Xấp xỉ Hessian — xấp xỉ Hessian qua sai phân của gradient</sub> |
+| 18 | [Hessian approximation — approximating Hessian-vector products ∇²f(x)d](#node-tnspmvs)<br><sub>Xấp xỉ Hessian — xấp xỉ tích Hessian-vector ∇²f(x)d</sub> |
+| 19 | [Hessian approximation — method: using only function values](#node-v2rge35)<br><sub>Xấp xỉ Hessian — phương pháp: chỉ dùng giá trị hàm mục tiêu</sub> |
+| 20 | [Hessian approximation — idea: sparse Hessian estimation](#node-h162y4s)<br><sub>Xấp xỉ Hessian — Ý tưởng: ước lượng ma trận Hessian thưa</sub> |
 
 ---
 
@@ -41,7 +48,8 @@
 
 <a id="node-ijrj2ea"></a>
 
-## Tính đạo hàm hàm phức tạp
+## Introduction — motivation: why derivative approximations are needed
+<sub>Mở đầu — động lực: vì sao cần các phương pháp xấp xỉ đạo hàm</sub>
 
 <p align="center"><kbd><img src="assets/jtjqd1mx9f.png" width="80%"></kbd></p>
 
@@ -57,7 +65,8 @@
 
 <a id="node-x3a9e8d"></a>
 
-### Finite Differencing
+### Introduction — taylor series basis for finite differencing
+<sub>Mở đầu — cơ sở chuỗi Taylor cho sai phân hữu hạn</sub>
 
 <p align="center"><kbd><img src="assets/zwx6f0h6z1e.png" width="80%"></kbd></p>
 
@@ -174,7 +183,8 @@
 
 <a id="node-xatz9si"></a>
 
-#### Đạo hàm: Phương pháp và ứng dụng
+#### Introduction — overview of symbolic, automatic, and finite differentiation
+<sub>Mở đầu — tổng quan về vi phân ký hiệu, tự động và sai phân</sub>
 
 <p align="center"><kbd><img src="assets/a945hkhu46.png" width="80%"></kbd></p>
 
@@ -187,7 +197,8 @@
 
 <a id="node-24m1sl0"></a>
 
-##### Xấp xỉ đạo hàm vi phân hữu hạn
+##### Forward difference — definition and intuition from limits
+<sub>Sai phân tiến — định nghĩa và trực giác từ giới hạn đạo hàm</sub>
 
 <p align="center"><kbd><img src="assets/mvjtma7qpko.png" width="80%"></kbd></p>
 
@@ -225,7 +236,8 @@
 
 <a id="node-a19cmwl"></a>
 
-###### Xấp xỉ Gradient
+###### Forward difference — method: approximating the gradient vector
+<sub>Sai phân tiến — phương pháp: xấp xỉ vector gradient</sub>
 
 <p align="center"><kbd><img src="assets/3rh4rhyhf5h.png" width="80%"></kbd></p>
 
@@ -240,7 +252,8 @@
 
 <a id="node-ufte9ep"></a>
 
-###### Chứng minh sai phân tiến
+###### Forward difference — proof: truncation error bound O(ε)
+<sub>Sai phân tiến — chứng minh: chặn sai số cắt cụt bậc O(ε)</sub>
 
 <p align="center"><kbd><img src="assets/3kd9b81r9nb.png" width="80%"></kbd></p>
 
@@ -309,7 +322,8 @@
 
 <a id="node-xfsgagf"></a>
 
-###### Lỗi làm tròn máy tính
+###### Step-size selection — floating-point representation and roundoff error
+<sub>Chọn bước sai phân — biểu diễn dấu phẩy động và sai số làm tròn</sub>
 
 <p align="center"><kbd><img src="assets/vdeo023di7.png" width="80%"></kbd></p>
 
@@ -438,7 +452,8 @@
 
 <a id="node-phg1xjy"></a>
 
-###### Ước lượng sai số đạo hàm
+###### Step-size selection — total error: balancing truncation and roundoff
+<sub>Chọn bước sai phân — sai số tổng: cân bằng giữa cắt cụt và làm tròn</sub>
 
 <p align="center"><kbd><img src="assets/oo7d1arm9nj.png" width="80%"></kbd></p>
 
@@ -509,7 +524,8 @@
 
 <a id="node-vkn2nl4"></a>
 
-###### Tối ưu sai số đạo hàm
+###### Step-size selection — optimal interval choice ε ≈ √u
+<sub>Chọn bước sai phân — lựa chọn bước sai phân tối ưu ε ≈ √u</sub>
 
 <p align="center"><kbd><img src="assets/sbj434pbiid.png" width="80%"></kbd></p>
 
@@ -573,7 +589,8 @@
 
 <a id="node-9dxfe49"></a>
 
-###### Sai phân trung tâm
+###### Central difference — definition and computational cost
+<sub>Sai phân trung tâm — định nghĩa và chi phí tính toán</sub>
 
 <p align="center"><kbd><img src="assets/xcx7f4bzo7.png" width="80%"></kbd></p>
 
@@ -588,7 +605,8 @@
 
 <a id="node-1pkg9ki"></a>
 
-###### Sai số đạo hàm Central Difference
+###### Central difference — truncation error bound O(ε²)
+<sub>Sai phân trung tâm — chặn sai số cắt cụt bậc O(ε²)</sub>
 
 <p align="center"><kbd><img src="assets/1eboun1go2q.png" width="80%"></kbd></p>
 
@@ -692,7 +710,8 @@
 
 <a id="node-0hk8mak"></a>
 
-###### Xấp xỉ Jacobian thưa
+###### Jacobian approximation — definition and linear operator perspective
+<sub>Xấp xỉ Jacobian — định nghĩa và góc nhìn toán tử tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/ummjyxgh0w.png" width="80%"></kbd></p>
 
@@ -754,7 +773,8 @@
 
 <a id="node-viyg7u2"></a>
 
-###### Sai số Taylor Jacobian
+###### Jacobian approximation — proof: taylor error bound for vector functions
+<sub>Xấp xỉ Jacobian — chứng minh: sai số Taylor cho hàm vector</sub>
 
 <p align="center"><kbd><img src="assets/cayourppoom.png" width="80%"></kbd></p>
 
@@ -831,7 +851,8 @@
 
 <a id="node-uv0qt75"></a>
 
-###### Xấp xỉ tích Jacobian-vector
+###### Jacobian approximation — approximating Jacobian-vector products J(x)d
+<sub>Xấp xỉ Jacobian — xấp xỉ tích Jacobian-vector J(x)d</sub>
 
 <p align="center"><kbd><img src="assets/fsyfgoz0i1t.png" width="80%"></kbd></p>
 
@@ -865,13 +886,14 @@
 > một  vector d nào đó. Vì đây là thứ mà trong thực tế ta cần, chứ ko phải là bản thân
 > cái Jacobian.
 
-**🔗 See also:** [Công thức xấp xỉ Hessian-vector](#node-tnspmvs)
+**🔗 See also:** [Hessian approximation — approximating Hessian-vector products ∇²f(x)d](#node-tnspmvs)
 
 <br>
 
 <a id="node-hownvpu"></a>
 
-###### Tính Jacobian thưa hiệu quả
+###### Sparse Jacobian — motivation: structural sparsity across components
+<sub>Jacobian thưa — động lực: cấu trúc thưa giữa các thành phần hàm</sub>
 
 <p align="center"><kbd><img src="assets/30hcr0sp3gb.png" width="80%"></kbd></p>
 
@@ -987,7 +1009,8 @@
 
 <a id="node-kh08ww8"></a>
 
-###### Tô màu đồ thị Jacobian
+###### Sparse Jacobian — method: graph coloring for column compression
+<sub>Jacobian thưa — phương pháp: tô màu đồ thị để nén các cột</sub>
 
 <p align="center"><kbd><img src="assets/savaf81a39i.png" width="80%"></kbd></p>
 
@@ -1026,7 +1049,8 @@
 
 <a id="node-f5vk967"></a>
 
-###### Xấp xỉ Hessian
+###### Hessian approximation — approximating Hessian via gradient differences
+<sub>Xấp xỉ Hessian — xấp xỉ Hessian qua sai phân của gradient</sub>
 
 <p align="center"><kbd><img src="assets/67e4oxq8ztw.png" width="80%"></kbd></p>
 
@@ -1053,7 +1077,8 @@
 
 <a id="node-tnspmvs"></a>
 
-###### Công thức xấp xỉ Hessian-vector
+###### Hessian approximation — approximating Hessian-vector products ∇²f(x)d
+<sub>Xấp xỉ Hessian — xấp xỉ tích Hessian-vector ∇²f(x)d</sub>
 
 <p align="center"><kbd><img src="assets/gsqz9fwe4z.png" width="80%"></kbd></p>
 
@@ -1085,13 +1110,14 @@
 > Là tương tự như những phần trước ta sẽ có công thức xấp xỉ Hessian theo
 > central difference có sai số nhỏ hơn, O(ε²)
 
-**🔗 See also:** [Xấp xỉ tích Jacobian-vector](#node-uv0qt75)
+**🔗 See also:** [Jacobian approximation — approximating Jacobian-vector products J(x)d](#node-uv0qt75)
 
 <br>
 
 <a id="node-v2rge35"></a>
 
-###### Xấp xỉ Hessian giá trị hàm
+###### Hessian approximation — method: using only function values
+<sub>Xấp xỉ Hessian — phương pháp: chỉ dùng giá trị hàm mục tiêu</sub>
 
 <p align="center"><kbd><img src="assets/wzk4dzf3h7f.png" width="80%"></kbd></p>
 
@@ -1105,7 +1131,8 @@
 
 <a id="node-h162y4s"></a>
 
-###### Xấp xỉ Hessian thưa
+###### Hessian approximation — idea: sparse Hessian estimation
+<sub>Xấp xỉ Hessian — Ý tưởng: ước lượng ma trận Hessian thưa</sub>
 
 <p align="center"><kbd><img src="assets/3z6x9y05rj5.png" width="80%"></kbd></p>
 
