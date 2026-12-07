@@ -12,11 +12,13 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Nonparametric Methods](#node-eh32du2) |
-| 2 | [Histogram Density Estimation](#node-qmfgqko) |
-| 3 | [Figure 2.24 Histogram Density Estimation](#node-5hc2uov) |
-| 4 | [Histogram and Curse of Dimensionality](#node-s4k3w6a) |
-| 5 | [Bài học về bề rộng bin histogram](#node-81wvgz2) |
+| | **Section 2.5 — Nonparametric methods overview** · Mục 2.5 — Tổng quan các phương pháp phi tham số |
+| 1 | [Section 2.5 — motivation: parametric vs. non-parametric approaches](#node-eh32du2)<br><sub>Mục 2.5 — động lực: tiếp cận tham số và phi tham số</sub> |
+| | **Section 2.5.1 — Histogram density estimation** · Mục 2.5.1 — Ước lượng mật độ bằng biểu đồ tần số |
+| 2 | [Section 2.5.1 — definition and normalisation of histogram estimator](#node-qmfgqko)<br><sub>Mục 2.5.1 — định nghĩa và chuẩn hoá ước lượng histogram</sub> |
+| 3 | [Section 2.5.1 — figure 2.24: effect of bin width](#node-5hc2uov)<br><sub>Mục 2.5.1 — hình 2.24: ảnh hưởng của bề rộng bin</sub> |
+| 4 | [Section 2.5.1 — properties and the curse of dimensionality](#node-s4k3w6a)<br><sub>Mục 2.5.1 — ưu nhược điểm và lời nguyền số chiều</sub> |
+| 5 | [Section 2.5.1 — two key lessons from histogram approach](#node-81wvgz2)<br><sub>Mục 2.5.1 — hai bài học then chốt từ phương pháp histogram</sub> |
 
 ---
 
@@ -26,7 +28,8 @@
 
 <a id="node-eh32du2"></a>
 
-## Nonparametric Methods
+## Section 2.5 — motivation: parametric vs. non-parametric approaches
+<sub>Mục 2.5 — động lực: tiếp cận tham số và phi tham số</sub>
 
 <p align="center"><kbd><img src="assets/rv8oerrk4f9.png" width="80%"></kbd></p>
 
@@ -45,7 +48,8 @@
 
 <a id="node-qmfgqko"></a>
 
-### Histogram Density Estimation
+### Section 2.5.1 — definition and normalisation of histogram estimator
+<sub>Mục 2.5.1 — định nghĩa và chuẩn hoá ước lượng histogram</sub>
 
 <p align="center"><kbd><img src="assets/nkbkcpyqa2s.png" width="80%"></kbd></p>
 
@@ -94,13 +98,14 @@
 >
 >  (cái hàm này nói nôm na là nó sẽ quy định ví dụ như trong khoảng từ x=1 tới x=2, thì f(x) = 0.1, từ x=2 tới x=3 thì f(x)=0.2 ví dụ vậy)
 
-**🔗 See also:** [Mô hình hóa phân phối dữ liệu](./120_probability_theory.md#node-jfoiqx1) · [Định lý giới hạn trung tâm](./230_gaussian_distribution.md#node-cp5ac1u)
+**🔗 See also:** [Modeling distributions — empirical distributions and density estimation](./120_probability_theory.md#node-jfoiqx1) · [Gaussian motivation — central limit theorem](./230_gaussian_distribution.md#node-cp5ac1u)
 
 <br>
 
 <a id="node-5hc2uov"></a>
 
-#### Figure 2.24 Histogram Density Estimation
+#### Section 2.5.1 — figure 2.24: effect of bin width
+<sub>Mục 2.5.1 — hình 2.24: ảnh hưởng của bề rộng bin</sub>
 
 <p align="center"><kbd><img src="assets/wzufi3rg7s.png" width="80%"></kbd></p>
 
@@ -140,7 +145,8 @@
 
 <a id="node-s4k3w6a"></a>
 
-##### Histogram and Curse of Dimensionality
+##### Section 2.5.1 — properties and the curse of dimensionality
+<sub>Mục 2.5.1 — ưu nhược điểm và lời nguyền số chiều</sub>
 
 <p align="center"><kbd><img src="assets/h42m09rzlg6.png" width="80%"></kbd></p>
 
@@ -168,7 +174,8 @@
 
 <a id="node-81wvgz2"></a>
 
-###### Bài học về bề rộng bin histogram
+###### Section 2.5.1 — two key lessons from histogram approach
+<sub>Mục 2.5.1 — hai bài học then chốt từ phương pháp histogram</sub>
 
 <p align="center"><kbd><img src="assets/35ahwxffxn9.png" width="80%"></kbd></p>
 
