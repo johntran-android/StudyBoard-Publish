@@ -12,22 +12,28 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Hồi quy đường cong đa thức](#node-fa2patq) |
-| 2 | [Xác suất và quyết định học máy](#node-0ji8r20) |
-| 3 | [Khớp đường cong hàm đa thức](#node-79h9mtc) |
-| 4 | [Giải pháp bình phương tối thiểu](#node-7gck8b3) |
-| 5 | [Tối ưu hóa và lựa chọn mô hình](#node-6d73heg) |
-| 6 | [Khớp đa thức các bậc](#node-wd4j4t4) |
-| 7 | [Lỗi mô hình và độ phức tạp](#node-cubopx0) |
-| 8 | [Sai số và Overfitting](#node-gosr077) |
-| 9 | [Nghịch lý bậc đa thức](#node-lp33fl9) |
-| 10 | [M và Độ lớn Hệ số](#node-xu6fhy7) |
-| 11 | [Overfitting và Phương pháp Bayesian](#node-dsmf55e) |
-| 12 | [Kỹ thuật Regularization và Shrinkage](#node-bwb4qwy) |
-| 13 | [Ảnh hưởng của λ](#node-52s00hc) |
-| 14 | [Khớp đa thức chính quy hóa](#node-eby1ek9) |
-| 15 | [Tác động của λ](#node-a0ug1y4) |
-| 16 | [Tối ưu độ phức tạp mô hình](#node-4siqx81) |
+| | **Section 1.1 — Problem formulation and synthetic data** · Mục 1.1 — Đặt bài toán và dữ liệu nhân tạo |
+| 1 | [Section 1.1 formulation — synthetic regression data generation](#node-fa2patq)<br><sub>Đặt bài toán mục 1.1 — tạo tập dữ liệu hồi quy nhân tạo</sub> |
+| 2 | [Section 1.1 formulation — goal of generalization and theoretical roles](#node-0ji8r20)<br><sub>Đặt bài toán mục 1.1 — mục tiêu tổng quát hóa và vai trò lý thuyết</sub> |
+| | **Polynomial curve fitting and least squares** · Khớp đường cong đa thức và bình phương tối thiểu |
+| 3 | [Polynomial fitting — definition of the polynomial model](#node-79h9mtc)<br><sub>Khớp đa thức — định nghĩa mô hình đa thức</sub> |
+| 4 | [Polynomial fitting — sum-of-squares error function](#node-7gck8b3)<br><sub>Khớp đa thức — hàm sai số tổng bình phương</sub> |
+| 5 | [Polynomial fitting — closed-form solution and model order choice](#node-6d73heg)<br><sub>Khớp đa thức — nghiệm dạng giải tích và lựa chọn bậc mô hình</sub> |
+| | **Model complexity and generalization error** · Độ phức tạp mô hình và sai số tổng quát hóa |
+| 6 | [Generalization error — fitting results across different degrees M](#node-wd4j4t4)<br><sub>Sai số tổng quát hóa — kết quả khớp đa thức qua các bậc M</sub> |
+| 7 | [Generalization error — definition of root-mean-square error](#node-cubopx0)<br><sub>Sai số tổng quát hóa — định nghĩa sai số căn bậc hai trung bình</sub> |
+| 8 | [Generalization error — training versus test error curves](#node-gosr077)<br><sub>Sai số tổng quát hóa — đồ thị sai số trên tập huấn luyện và kiểm tra</sub> |
+| | **Analysis of overfitting and coefficient behavior** · Phân tích hiện tượng quá khớp và hành vi trọng số |
+| 9 | [Overfitting analysis — paradox of higher-order polynomial capacity](#node-lp33fl9)<br><sub>Phân tích quá khớp — nghịch lý về năng lực biểu diễn của bậc cao</sub> |
+| 10 | [Overfitting analysis — magnitude explosion of polynomial coefficients](#node-xu6fhy7)<br><sub>Phân tích quá khớp — sự bùng nổ độ lớn của các hệ số đa thức</sub> |
+| 11 | [Overfitting analysis — impact of dataset size and Bayesian perspective](#node-dsmf55e)<br><sub>Phân tích quá khớp — tác động của kích thước dữ liệu và góc nhìn Bayes</sub> |
+| | **Regularization and weight decay** · Chính quy hóa và suy giảm trọng số |
+| 12 | [Regularization — definition of the regularized error function](#node-bwb4qwy)<br><sub>Chính quy hóa — định nghĩa hàm sai số chính quy hóa</sub> |
+| 13 | [Regularization — role and behavior of parameter λ](#node-52s00hc)<br><sub>Chính quy hóa — vai trò và tác động của tham số λ</sub> |
+| 14 | [Regularization — visualizing regularized fits for various λ](#node-eby1ek9)<br><sub>Chính quy hóa — đồ thị đường cong khớp khi thay đổi λ</sub> |
+| 15 | [Regularization — trade-off between underfitting and overfitting across λ](#node-a0ug1y4)<br><sub>Chính quy hóa — đánh đổi giữa dưới khớp và quá khớp theo λ</sub> |
+| | **Model selection and validation** · Lựa chọn mô hình và tập kiểm định |
+| 16 | [Model selection — validation set approach for complexity tuning](#node-4siqx81)<br><sub>Lựa chọn mô hình — tiếp cận bằng tập kiểm định để tinh chỉnh độ phức tạp</sub> |
 
 ---
 
@@ -37,7 +43,8 @@
 
 <a id="node-fa2patq"></a>
 
-## Hồi quy đường cong đa thức
+## Section 1.1 formulation — synthetic regression data generation
+<sub>Đặt bài toán mục 1.1 — tạo tập dữ liệu hồi quy nhân tạo</sub>
 
 <p align="center"><kbd><img src="assets/v7h0vkwaobp.png" width="80%"></kbd></p>
 
@@ -71,7 +78,8 @@
 
 <a id="node-0ji8r20"></a>
 
-### Xác suất và quyết định học máy
+### Section 1.1 formulation — goal of generalization and theoretical roles
+<sub>Đặt bài toán mục 1.1 — mục tiêu tổng quát hóa và vai trò lý thuyết</sub>
 
 <p align="center"><kbd><img src="assets/8cudjzazuso.png" width="80%"></kbd></p>
 
@@ -91,7 +99,8 @@
 
 <a id="node-79h9mtc"></a>
 
-#### Khớp đường cong hàm đa thức
+#### Polynomial fitting — definition of the polynomial model
+<sub>Khớp đa thức — định nghĩa mô hình đa thức</sub>
 
 <p align="center"><kbd><img src="assets/ap5eypf4xh.png" width="80%"></kbd></p>
 
@@ -120,13 +129,14 @@
 > theo wj. Cũng dễ hiểu, ta có thể thể hiện ở dạng y(x, 𝐰) = 𝐰ᵀ[1, x, x²,...,x^M]
 > Và ông đây là một function thuộc họ linear models, sẽ bàn kĩ ở chap 4
 
-**🔗 See also:** [Curve Fitting Góc Nhìn Xác Suất](./125_curve_fitting_re_visited.md#node-21cf3yh) · [Gaussian Basis Functions](./310_linear_regression_and_basis_functions.md#node-2e9r7fm)
+**🔗 See also:** [Introduction — motivation for probabilistic and Bayesian perspective](./125_curve_fitting_re_visited.md#node-21cf3yh) · [Basis functions — polynomial and Gaussian basis functions](./310_linear_regression_and_basis_functions.md#node-2e9r7fm)
 
 <br>
 
 <a id="node-7gck8b3"></a>
 
-##### Giải pháp bình phương tối thiểu
+##### Polynomial fitting — sum-of-squares error function
+<sub>Khớp đa thức — hàm sai số tổng bình phương</sub>
 
 <p align="center"><kbd><img src="assets/l6mj3fyxv1.png" width="80%"></kbd></p>
 
@@ -449,7 +459,8 @@
 
 <a id="node-6d73heg"></a>
 
-###### Tối ưu hóa và lựa chọn mô hình
+###### Polynomial fitting — closed-form solution and model order choice
+<sub>Khớp đa thức — nghiệm dạng giải tích và lựa chọn bậc mô hình</sub>
 
 <p align="center"><kbd><img src="assets/xo3ql20876i.png" width="80%"></kbd></p>
 
@@ -482,7 +493,8 @@
 
 <a id="node-wd4j4t4"></a>
 
-###### Khớp đa thức các bậc
+###### Generalization error — fitting results across different degrees M
+<sub>Sai số tổng quát hóa — kết quả khớp đa thức qua các bậc M</sub>
 
 <p align="center"><kbd><img src="assets/4k2ztlnpw7c.png" width="80%"></kbd></p>
 
@@ -490,7 +502,8 @@
 
 <a id="node-cubopx0"></a>
 
-###### Lỗi mô hình và độ phức tạp
+###### Generalization error — definition of root-mean-square error
+<sub>Sai số tổng quát hóa — định nghĩa sai số căn bậc hai trung bình</sub>
 
 <p align="center"><kbd><img src="assets/jkwd8un1imr.png" width="80%"></kbd></p>
 
@@ -592,7 +605,8 @@
 
 <a id="node-gosr077"></a>
 
-###### Sai số và Overfitting
+###### Generalization error — training versus test error curves
+<sub>Sai số tổng quát hóa — đồ thị sai số trên tập huấn luyện và kiểm tra</sub>
 
 <p align="center"><kbd><img src="assets/u5mksqr4rzf.png" width="80%"></kbd></p>
 
@@ -600,7 +614,8 @@
 
 <a id="node-lp33fl9"></a>
 
-###### Nghịch lý bậc đa thức
+###### Overfitting analysis — paradox of higher-order polynomial capacity
+<sub>Phân tích quá khớp — nghịch lý về năng lực biểu diễn của bậc cao</sub>
 
 <p align="center"><kbd><img src="assets/vv83ic8ode.png" width="80%"></kbd></p>
 
@@ -615,7 +630,8 @@
 
 <a id="node-xu6fhy7"></a>
 
-###### M và Độ lớn Hệ số
+###### Overfitting analysis — magnitude explosion of polynomial coefficients
+<sub>Phân tích quá khớp — sự bùng nổ độ lớn của các hệ số đa thức</sub>
 
 <p align="center"><kbd><img src="assets/n0t31nzb3v.png" width="80%"></kbd></p>
 
@@ -643,7 +659,8 @@
 
 <a id="node-dsmf55e"></a>
 
-###### Overfitting và Phương pháp Bayesian
+###### Overfitting analysis — impact of dataset size and Bayesian perspective
+<sub>Phân tích quá khớp — tác động của kích thước dữ liệu và góc nhìn Bayes</sub>
 
 <p align="center"><kbd><img src="assets/r2z83iz675c.png" width="80%"></kbd></p>
 
@@ -755,7 +772,8 @@
 
 <a id="node-bwb4qwy"></a>
 
-###### Kỹ thuật Regularization và Shrinkage
+###### Regularization — definition of the regularized error function
+<sub>Chính quy hóa — định nghĩa hàm sai số chính quy hóa</sub>
 
 <p align="center"><kbd><img src="assets/f6x6us5fy46.png" width="80%"></kbd></p>
 
@@ -807,13 +825,14 @@
 > khi ta dùng hàm bậc hai của các weight như này thì ta gọi nó là RIDGE
 > REGRESSION. Trong neural network thì gọi là WEIGHT DECAY,
 
-**🔗 See also:** [Ước lượng Bayes và MAP](./125_curve_fitting_re_visited.md#node-8z48xwr)
+**🔗 See also:** [Bayesian curve fitting — posterior distribution and MAP estimation](./125_curve_fitting_re_visited.md#node-8z48xwr)
 
 <br>
 
 <a id="node-52s00hc"></a>
 
-###### Ảnh hưởng của λ
+###### Regularization — role and behavior of parameter λ
+<sub>Chính quy hóa — vai trò và tác động của tham số λ</sub>
 
 <p align="center"><kbd><img src="assets/on2ptyd7thl.png" width="80%"></kbd></p>
 
@@ -842,7 +861,8 @@
 
 <a id="node-eby1ek9"></a>
 
-###### Khớp đa thức chính quy hóa
+###### Regularization — visualizing regularized fits for various λ
+<sub>Chính quy hóa — đồ thị đường cong khớp khi thay đổi λ</sub>
 
 <p align="center"><kbd><img src="assets/whjk0yt7if.png" width="80%"></kbd></p>
 
@@ -850,7 +870,8 @@
 
 <a id="node-a0ug1y4"></a>
 
-###### Tác động của λ
+###### Regularization — trade-off between underfitting and overfitting across λ
+<sub>Chính quy hóa — đánh đổi giữa dưới khớp và quá khớp theo λ</sub>
 
 <p align="center"><kbd><img src="assets/2n18vdorfra.png" width="80%"></kbd></p>
 
@@ -870,7 +891,8 @@
 
 <a id="node-4siqx81"></a>
 
-###### Tối ưu độ phức tạp mô hình
+###### Model selection — validation set approach for complexity tuning
+<sub>Lựa chọn mô hình — tiếp cận bằng tập kiểm định để tinh chỉnh độ phức tạp</sub>
 
 <p align="center"><kbd><img src="assets/g2j9x104gfu.png" width="80%"></kbd></p>
 
