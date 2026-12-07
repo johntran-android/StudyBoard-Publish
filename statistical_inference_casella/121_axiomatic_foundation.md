@@ -3,6 +3,27 @@
 📊 **Progress:** `9` Notes | `10` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**9 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Miền xác định hàm xác suất](#node-nhnusyx) |
+| 2 | [Sigma Algebra và Borel Field](#node-7ptao93) |
+| 3 | [Tính chất không gian mẫu đếm được](#node-glfx3pg) |
+| 4 | [Không gian mẫu vô hạn](#node-hl3zdu0) |
+| 5 | [Ba tiên đề xác suất](#node-wovlwib) |
+| 6 | [Lựa chọn hàm xác suất đồng xu](#node-487lgel) |
+| 7 | [Hàm xác suất rời rạc](#node-rjy0v56) |
+| 8 | [Mô hình xác suất ném phi tiêu](#node-6c1v6jg) |
+| 9 | [Quan điểm về Axiom 3](#node-o3vg7q2) |
+
+---
+
 <a id="node-m1hx49b"></a>
 
 <br>
