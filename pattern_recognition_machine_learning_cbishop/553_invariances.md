@@ -3,6 +3,19 @@
 📊 **Progress:** `3` Notes | `5` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**3 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Section 5.5.3 Invariances](#node-bkadfn5)
+2. [Training Set Data Augmentation](#node-qtlimd3)
+3. [Data Augmentation for Invariance](#node-zmc48uc)
+
+---
+
 <a id="node-ur5xzug"></a>
 
 <br>
