@@ -12,9 +12,11 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Quadratic Programming Definition](#node-2xunn6m) |  |
-| 2 | [Example 16.1 Portfolio Optimization](#node-7glkjzs) |  |
-| 3 | [Portfolio Investment Constraints](#node-uy30xgt) | [▶ Video 1](https://www.youtube.com/watch?v=t6pKTKzIX_o) |
+| | **Quadratic programming formulation** · Dạng bài toán quy hoạch bậc hai | |
+| 1 | [QP formulation — definition and motivation](#node-2xunn6m)<br><sub>Dạng bài toán QP — định nghĩa và động lực</sub> |  |
+| | **Example 16.1 — Portfolio optimization** · Ví dụ 16.1 — Tối ưu hóa danh mục đầu tư | |
+| 2 | [Example 16.1 — setup and return rates modeling](#node-7glkjzs)<br><sub>Ví dụ 16.1 — thiết lập và mô hình tỉ suất sinh lời</sub> |  |
+| 3 | [Example 16.1 — portfolio return expectation and variance](#node-uy30xgt)<br><sub>Ví dụ 16.1 — kỳ vọng và phương sai của danh mục</sub> | [▶ Video 1](https://www.youtube.com/watch?v=t6pKTKzIX_o)<br><sub>Portfolio Investment Constraints — Numerical Optimization_J.Nocedal</sub> |
 
 ---
 
@@ -24,7 +26,8 @@
 
 <a id="node-2xunn6m"></a>
 
-## Quadratic Programming Definition
+## QP formulation — definition and motivation
+<sub>Dạng bài toán QP — định nghĩa và động lực</sub>
 
 <p align="center"><kbd><img src="assets/tv5of7bt08q.png" width="80%"></kbd></p>
 
@@ -66,7 +69,8 @@
 
 <a id="node-7glkjzs"></a>
 
-### Example 16.1 Portfolio Optimization
+### Example 16.1 — setup and return rates modeling
+<sub>Ví dụ 16.1 — thiết lập và mô hình tỉ suất sinh lời</sub>
 
 <p align="center"><kbd><img src="assets/iqkbi6ipy1d.png" width="80%"></kbd></p>
 
@@ -109,7 +113,8 @@
 
 <a id="node-uy30xgt"></a>
 
-#### Portfolio Investment Constraints
+#### Example 16.1 — portfolio return expectation and variance
+<sub>Ví dụ 16.1 — kỳ vọng và phương sai của danh mục</sub>
 
 > ▶ **Video 1/1** bắt đầu ở note này (note 3/3) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
