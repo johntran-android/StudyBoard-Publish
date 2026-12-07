@@ -12,16 +12,21 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Phân phối Gaussian](#node-7gzn07s) |
-| 2 | [Kì vọng Phân phối Chuẩn](#node-4gtwvy6) |
-| 3 | [MGF, moment, phương sai Chuẩn](#node-rfebos3) |
-| 4 | [PDF Gaussian Đa Biến](#node-40ke7sj) |
-| 5 | [Ký hiệu vector và mẫu ngẫu nhiên](#node-yyj622u) |
-| 6 | [Hàm hợp lý và phân phối Chuẩn](#node-xm5nidw) |
-| 7 | [Ước lượng Tham số Likelihood](#node-0k0d9g2) |
-| 8 | [MLE phân phối chuẩn](#node-alwk6lh) |
-| 9 | [Sai lệch phương sai MLE](#node-1g51yok) |
-| 10 | [Ước lượng không chệch phương sai](#node-wki4nv2) |
+| | **Univariate Gaussian distribution** · Phân phối Gaussian một biến |
+| 1 | [Univariate Gaussian — definition via location-scale family](#node-7gzn07s)<br><sub>Gaussian một biến — định nghĩa qua họ vị trí tỉ lệ</sub> |
+| 2 | [Univariate Gaussian — calculating the expectation](#node-4gtwvy6)<br><sub>Gaussian một biến — tính kỳ vọng</sub> |
+| 3 | [Univariate Gaussian — calculating the second moment and variance](#node-rfebos3)<br><sub>Gaussian một biến — tính moment bậc hai và phương sai</sub> |
+| | **Multivariate Gaussian distribution** · Phân phối Gaussian đa biến |
+| 4 | [Multivariate Gaussian — derivation from standard normal vector](#node-40ke7sj)<br><sub>Gaussian đa biến — xây dựng từ vector chuẩn tắc</sub> |
+| | **Likelihood function for the Gaussian** · Hàm hợp lý cho phân phối Gaussian |
+| 5 | [Likelihood function — data notation and i.i.d. sample](#node-yyj622u)<br><sub>Hàm hợp lý — ký hiệu dữ liệu và mẫu i.i.d.</sub> |
+| 6 | [Likelihood function — definition and geometric interpretation](#node-xm5nidw)<br><sub>Hàm hợp lý — định nghĩa và diễn giải hình học</sub> |
+| | **Maximum likelihood estimation for Gaussian** · Ước lượng hợp lý cực đại cho Gaussian |
+| 7 | [Gaussian MLE — motivation and connection to Bayesian posterior](#node-0k0d9g2)<br><sub>MLE cho Gaussian — động lực và liên hệ với hậu nghiệm Bayes</sub> |
+| 8 | [Gaussian MLE — parameter estimation problem setup](#node-alwk6lh)<br><sub>MLE cho Gaussian — thiết lập bài toán ước lượng tham số</sub> |
+| | **Bias of maximum likelihood estimators** · Độ chệch của ước lượng hợp lý cực đại |
+| 9 | [MLE bias — evaluating bias of mean and variance estimators](#node-1g51yok)<br><sub>Độ chệch MLE — đánh giá độ chệch của ước lượng trung bình và phương sai</sub> |
+| 10 | [MLE bias — unbiased variance estimator and relation to overfitting](#node-wki4nv2)<br><sub>Độ chệch MLE — ước lượng phương sai không chệch và liên hệ quá khớp</sub> |
 
 ---
 
@@ -31,7 +36,8 @@
 
 <a id="node-7gzn07s"></a>
 
-## Phân phối Gaussian
+## Univariate Gaussian — definition via location-scale family
+<sub>Gaussian một biến — định nghĩa qua họ vị trí tỉ lệ</sub>
 
 <p align="center"><kbd><img src="assets/u1ru4xd7xxq.png" width="80%"></kbd></p>
 
@@ -125,7 +131,8 @@
 
 <a id="node-4gtwvy6"></a>
 
-### Kì vọng Phân phối Chuẩn
+### Univariate Gaussian — calculating the expectation
+<sub>Gaussian một biến — tính kỳ vọng</sub>
 
 <p align="center"><kbd><img src="assets/bn013vjz9fi.png" width="80%"></kbd></p>
 
@@ -217,7 +224,8 @@
 
 <a id="node-rfebos3"></a>
 
-#### MGF, moment, phương sai Chuẩn
+#### Univariate Gaussian — calculating the second moment and variance
+<sub>Gaussian một biến — tính moment bậc hai và phương sai</sub>
 
 <p align="center"><kbd><img src="assets/chadgrr3ic.png" width="80%"></kbd></p>
 
@@ -363,7 +371,8 @@
 
 <a id="node-40ke7sj"></a>
 
-##### PDF Gaussian Đa Biến
+##### Multivariate Gaussian — derivation from standard normal vector
+<sub>Gaussian đa biến — xây dựng từ vector chuẩn tắc</sub>
 
 <p align="center"><kbd><img src="assets/bx1a2il2cy.png" width="80%"></kbd></p>
 
@@ -898,13 +907,14 @@
 > **💡 Deeper notes**
 > - Khi Σ là ma trận hiệp phương sai thực, đối xứng và xác định dương (positive definite), ta luôn tồn tại duy nhất ma trận tam giác dưới A với đường chéo dương sao cho Σ = AAᵀ (đây chính là phân rã Cholesky). Nếu Σ chỉ là nửa xác định dương (positive semi-definite / suy biến), det(Σ) = 0 và phân phối chuẩn nhiều chiều không có dạng hàm mật độ thông thường trên R^D (phân phối suy biến).
 
-**🔗 See also:** [Tính toán hàm evidence](./351_evaluation_of_the_evidence_function.md#node-u15ayc8) · [Log Marginal Likelihood Derivation](./351_evaluation_of_the_evidence_function.md#node-ddcs0pi) · [Section 3.5.3 Effective Number of Parameters](./353_effective_number_of_parameters.md#node-2wanjgv) · [Ex 3.6  MLE Hồi quy Đa biến](./37_exercises.md#node-cq8t94f) · [Ex 3.7 Posterior Distribution in Linear Basis Models](./37_exercises.md#node-97teyoh) · [Section 4.2.1 Continuous Inputs](./421_continuous_inputs.md#node-gsbsdud) · [MLE for Class Mean Vectors](./422_maximum_likelihood_solution.md#node-71dks0j) · [Multiclass Logistic Regression](./434_multiclass_logistic_regression.md#node-fbzfqyw) · [Multivariate Laplace Approximation](./44_laplace_approximation.md#node-x9ndslg) · [Section 4.4.1 Model Comparison and BIC](./441_model_comparison_and_bic.md#node-lln8f53) · [Maximum Likelihood Noise Precision](./52_training.md#node-8uvuv10) · [Mixture Density Network Error Function](./56_mixture_density_networks.md#node-zbmbv9s)
+**🔗 See also:** [Marginal likelihood — definition and integral over parameters](./351_evaluation_of_the_evidence_function.md#node-u15ayc8) · [Log marginal likelihood — step 2/2: gaussian integration](./351_evaluation_of_the_evidence_function.md#node-ddcs0pi) · [Effective parameters γ — likelihood contours in eigenvector coordinates](./353_effective_number_of_parameters.md#node-2wanjgv) · [Exercise 3.6 — MLE derivation for matrix parameter W](./37_exercises.md#node-cq8t94f) · [Exercise 3.7 — derivation via completing the square](./37_exercises.md#node-97teyoh) · [Shared covariance — two-class linear boundary derivation](./421_continuous_inputs.md#node-gsbsdud) · [Class means — derivation: maximizing likelihood for μ1](./422_maximum_likelihood_solution.md#node-71dks0j) · [Multiclass logistic model — generative motivation and softmax posterior](./434_multiclass_logistic_regression.md#node-fbzfqyw) · [Laplace derivation — derivation (2/2): multivariate extension](./44_laplace_approximation.md#node-x9ndslg) · [Normalizing constant — derivation via Laplace approximation](./441_model_comparison_and_bic.md#node-lln8f53) · [Regression error — maximum likelihood estimate of noise precision](./52_training.md#node-8uvuv10) · [Mixture density networks — training: negative log-likelihood error function](./56_mixture_density_networks.md#node-zbmbv9s)
 
 <br>
 
 <a id="node-yyj622u"></a>
 
-###### Ký hiệu vector và mẫu ngẫu nhiên
+###### Likelihood function — data notation and i.i.d. sample
+<sub>Hàm hợp lý — ký hiệu dữ liệu và mẫu i.i.d.</sub>
 
 <p align="center"><kbd><img src="assets/z4ghx6oil9d.png" width="80%"></kbd></p>
 
@@ -1150,7 +1160,8 @@
 
 <a id="node-xm5nidw"></a>
 
-###### Hàm hợp lý và phân phối Chuẩn
+###### Likelihood function — definition and geometric interpretation
+<sub>Hàm hợp lý — định nghĩa và diễn giải hình học</sub>
 
 <p align="center"><kbd><img src="assets/rrlibhsewk.png" width="80%"></kbd></p>
 
@@ -1255,7 +1266,8 @@
 
 <a id="node-0k0d9g2"></a>
 
-###### Ước lượng Tham số Likelihood
+###### Gaussian MLE — motivation and connection to Bayesian posterior
+<sub>MLE cho Gaussian — động lực và liên hệ với hậu nghiệm Bayes</sub>
 
 <p align="center"><kbd><img src="assets/xmicg2sfvxj.png" width="80%"></kbd></p>
 
@@ -1280,7 +1292,8 @@
 
 <a id="node-alwk6lh"></a>
 
-###### MLE phân phối chuẩn
+###### Gaussian MLE — parameter estimation problem setup
+<sub>MLE cho Gaussian — thiết lập bài toán ước lượng tham số</sub>
 
 <p align="center"><kbd><img src="assets/jduciam1g1b.png" width="80%"></kbd></p>
 
@@ -1600,13 +1613,14 @@
 > đó maximize over y: sup_x,y f(x,) = sup_x [sup_y f(x,y)] = sup_y [sup_x f(x,uy)]. Có thể là ông đang 
 > nói đến việc ta có thể giải bài toán maximize over μ  trước rồi giải bài toán maximize over σ² sau.
 
-**🔗 See also:** [Ước lượng hợp lí cực đại](./125_curve_fitting_re_visited.md#node-r1gqc9l)
+**🔗 See also:** [Maximum likelihood — connection to point estimation and sum-of-squares error](./125_curve_fitting_re_visited.md#node-r1gqc9l)
 
 <br>
 
 <a id="node-1g51yok"></a>
 
-###### Sai lệch phương sai MLE
+###### MLE bias — evaluating bias of mean and variance estimators
+<sub>Độ chệch MLE — đánh giá độ chệch của ước lượng trung bình và phương sai</sub>
 
 <p align="center"><kbd><img src="assets/ask2cz14tfa.png" width="80%"></kbd></p>
 
@@ -1844,13 +1858,14 @@
 > Thành ra gs Bishop nói rằng, **trung bình** mà nói thì **maximum likelihood** sẽ cho ta **giá trị
 > đúng của μ** nhưng cho **giá trị underestimate của true variance σ²**.
 
-**🔗 See also:** [Bayesian and Maximum Likelihood Variance](./353_effective_number_of_parameters.md#node-tdezntx)
+**🔗 See also:** [Degrees of freedom — interpretation of N - γ in variance formula](./353_effective_number_of_parameters.md#node-tdezntx)
 
 <br>
 
 <a id="node-wki4nv2"></a>
 
-###### Ước lượng không chệch phương sai
+###### MLE bias — unbiased variance estimator and relation to overfitting
+<sub>Độ chệch MLE — ước lượng phương sai không chệch và liên hệ quá khớp</sub>
 
 <p align="center"><kbd><img src="assets/u7lm7lp7d7i.png" width="80%"></kbd></p>
 
@@ -1873,7 +1888,7 @@
 >
 > Ông cũng nói thêm, ta sẽ thấy, biased này có bản chất là hiện tượng **overfit**mà ta đã gặp trong bài toán polynomial fitting.
 
-**🔗 See also:** [Bayesian and Maximum Likelihood Variance](./353_effective_number_of_parameters.md#node-tdezntx)
+**🔗 See also:** [Degrees of freedom — interpretation of N - γ in variance formula](./353_effective_number_of_parameters.md#node-tdezntx)
 
 <br>
 
