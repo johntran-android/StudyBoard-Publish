@@ -3,6 +3,27 @@
 📊 **Progress:** `10` Notes | `13` Screenshots | `9` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**9 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [3.2 Convergence Of Line Search Method](#node-mki4e3t) |
+| 2 | [Theorem 3.2 về tính hội tụ toàn cục (global convergence)](#node-lo220yk) |
+| 3 | [Chứng minh theorem 3.2](#node-hyrj1r6) |
+| 4 | [Chứng minh theorem 3.2 (tt)](#node-v1jjzmd) |
+| 5 | [Chứng minh theorem 3.2 (tt)](#node-aepjpf5) |
+| 6 | [Ý nghĩa của theorem này: Nếu pk là descent direction thì chắc chắn sẽ hội tụ toàn cục](#node-uvhjcp1) |
+| 7 | [Hội tụ toàn cục và cực tiểu](#node-cihen3y) |
+| 8 | [Chứng minh Theorem 3.2 với Newton / quasi Newton direct](#node-6goo9bw) |
+| 9 | [Chứng minh global convergence với các algo khác](#node-4g13lre) |
+
+---
+
 <a id="node-z8s8xa5"></a>
 
 > [!NOTE]
