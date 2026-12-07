@@ -3,6 +3,21 @@
 📊 **Progress:** `3` Notes | `5` Screenshots | `2` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**3 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [First-Order Optimality Conditions](#node-hvhhcds) |
+| 2 | [Strict Complementarity Definition](#node-r8kpo0n) |
+| 3 | [Example 12.6 KKT Conditions](#node-9xbfq81) |
+
+---
+
 <a id="node-b0m9e17"></a>
 
 <br>
