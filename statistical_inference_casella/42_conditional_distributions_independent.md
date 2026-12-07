@@ -12,24 +12,31 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Phân phối có điều kiện](#node-wo00dbo) |  |
-| 2 | [PMF có điều kiện](#node-fla87ob) |  |
-| 3 | [Tính xác suất có điều kiện](#node-a3ihpix) |  |
-| 4 | [Xác suất có điều kiện biến liên tục](#node-pltt7ab) |  |
-| 5 | [Kỳ vọng và PDF có điều kiện](#node-kwtsuph) |  |
-| 6 | [Tính toán PDF có điều kiện](#node-0ycns54) |  |
-| 7 | [PDF điều kiện và biến đổi](#node-6etzh2e) |  |
-| 8 | [Biến ngẫu nhiên tham số](#node-4d54w5v) |  |
-| 9 | [Kỳ vọng điều kiện biến ngẫu nhiên](#node-wzjnh5i) |  |
-| 10 | [Biến ngẫu nhiên độc lập](#node-cb31d67) |  |
-| 11 | [Kiểm tra tính độc lập](#node-2vfyxqz) |  |
-| 12 | [Tiêu chí độc lập không cần biên](#node-ixljkmi) |  |
-| 13 | [Tiêu chí độc lập qua miền support](#node-4bwxmsd) |  |
-| 14 | [PMF chung từ biến độc lập](#node-pwzadzd) |  |
-| 15 | [Kỳ vọng tích hàm biến độc lập](#node-8f0x6br) |  |
-| 16 | [Kỳ vọng và phương sai Expo(λ)](#node-6pr996h) |  |
-| 17 | [Định lý MGF tổng biến độc lập](#node-hx6s7er) | [▶ Video 1](https://www.youtube.com/watch?v=PWkRReS5oM8)<br><sub>Làm sao dùng LOTUS tính hàm MGF của phân phối chuẩn?</sub> |
-| 18 | [MGF của tổng phân phối chuẩn](#node-tk1wnj7) |  |
+| | **Definition 4.2.1 — Conditional pmf** · Định nghĩa 4.2.1 — PMF có điều kiện | |
+| 1 | [Definition 4.2.1 — motivation](#node-wo00dbo)<br><sub>Định nghĩa 4.2.1 — động lực</sub> |  |
+| 2 | [Definition 4.2.1 — definition and validity](#node-fla87ob)<br><sub>Định nghĩa 4.2.1 — định nghĩa và tính hợp lệ</sub> |  |
+| 3 | [Definition 4.2.1 — example of calculating conditional pmf](#node-a3ihpix)<br><sub>Định nghĩa 4.2.1 — ví dụ tính PMF có điều kiện</sub> |  |
+| | **Definition 4.2.3 — Conditional pdf and expectation** · Định nghĩa 4.2.3 — PDF có điều kiện và kỳ vọng điều kiện | |
+| 4 | [Definition 4.2.3 — motivation and zero probability of continuous points](#node-pltt7ab)<br><sub>Định nghĩa 4.2.3 — động lực và xác suất điểm liên tục</sub> |  |
+| 5 | [Definition 4.2.3 — definition and conditional expectation](#node-kwtsuph)<br><sub>Định nghĩa 4.2.3 — định nghĩa và kỳ vọng có điều kiện</sub> |  |
+| 6 | [Definition 4.2.3 — example 4.2.4: calculating conditional pdf](#node-0ycns54)<br><sub>Định nghĩa 4.2.3 — ví dụ 4.2.4: tính PDF có điều kiện</sub> |  |
+| 7 | [Definition 4.2.3 — example 4.2.4: bulb lifetimes and location family](#node-6etzh2e)<br><sub>Định nghĩa 4.2.3 — ví dụ 4.2.4: tuổi thọ bóng đèn và họ vị trí</sub> |  |
+| | **Conditional distributions with random parameters** · Phân phối có điều kiện với tham số ngẫu nhiên | |
+| 8 | [Random parameters — random variables as distribution parameters](#node-4d54w5v)<br><sub>Tham số ngẫu nhiên — biến ngẫu nhiên làm tham số phân phối</sub> |  |
+| 9 | [Random parameters — conditional expectation as a random variable](#node-wzjnh5i)<br><sub>Tham số ngẫu nhiên — kỳ vọng có điều kiện là biến ngẫu nhiên</sub> |  |
+| | **Definition 4.2.5 — Independent random variables** · Định nghĩa 4.2.5 — Biến ngẫu nhiên độc lập | |
+| 10 | [Definition 4.2.5 — definition and two applications](#node-cb31d67)<br><sub>Định nghĩa 4.2.5 — định nghĩa và hai ứng dụng</sub> |  |
+| 11 | [Definition 4.2.5 — example: checking independence via marginals](#node-2vfyxqz)<br><sub>Định nghĩa 4.2.5 — ví dụ: kiểm tra tính độc lập qua hàm biên</sub> |  |
+| | **Theorem 4.2.7 — Factorization criterion for independence** · Định lý 4.2.7 — Tiêu chuẩn phân tích nhân tử cho tính độc lập | |
+| 12 | [Theorem 4.2.7 — factorization without computing marginals](#node-ixljkmi)<br><sub>Định lý 4.2.7 — phân tích nhân tử không cần tính hàm biên</sub> |  |
+| 13 | [Theorem 4.2.7 — cross-product support criterion](#node-4bwxmsd)<br><sub>Định lý 4.2.7 — tiêu chuẩn miền giá trị tích Descartes</sub> |  |
+| 14 | [Theorem 4.2.7 — example: constructing joint pmf for living parents](#node-pwzadzd)<br><sub>Định lý 4.2.7 — ví dụ: xây dựng PMF đồng thời cho số cha mẹ còn sống</sub> |  |
+| | **Theorem 4.2.10 — Expectations of independent random variables** · Định lý 4.2.10 — Kỳ vọng của các biến ngẫu nhiên độc lập | |
+| 15 | [Theorem 4.2.10 — statement and proof of product expectation](#node-8f0x6br)<br><sub>Định lý 4.2.10 — phát biểu và chứng minh kỳ vọng của tích</sub> |  |
+| 16 | [Theorem 4.2.10 — example 4.2.11: independent exponential expectations](#node-6pr996h)<br><sub>Định lý 4.2.10 — ví dụ 4.2.11: kỳ vọng các biến mũ độc lập</sub> |  |
+| | **Theorem 4.2.12 — MGF of the sum of independent variables** · Định lý 4.2.12 — MGF của tổng các biến ngẫu nhiên độc lập | |
+| 17 | [Theorem 4.2.12 — statement and proof](#node-hx6s7er)<br><sub>Định lý 4.2.12 — phát biểu và chứng minh</sub> | [▶ Video 1](https://www.youtube.com/watch?v=PWkRReS5oM8)<br><sub>Làm sao dùng LOTUS tính hàm MGF của phân phối chuẩn?</sub> |
+| 18 | [Theorem 4.2.12 — application to sum of independent normal variables](#node-tk1wnj7)<br><sub>Định lý 4.2.12 — ứng dụng cho tổng các biến chuẩn độc lập</sub> |  |
 
 ---
 
@@ -39,7 +46,8 @@
 
 <a id="node-wo00dbo"></a>
 
-## Phân phối có điều kiện
+## Definition 4.2.1 — motivation
+<sub>Định nghĩa 4.2.1 — động lực</sub>
 
 <p align="center"><kbd><img src="assets/fj46wijvd6.png" width="80%"></kbd></p>
 
@@ -91,7 +99,8 @@
 
 <a id="node-fla87ob"></a>
 
-### PMF có điều kiện
+### Definition 4.2.1 — definition and validity
+<sub>Định nghĩa 4.2.1 — định nghĩa và tính hợp lệ</sub>
 
 <p align="center"><kbd><img src="assets/hexpwnh4ey.png" width="80%"></kbd></p>
 
@@ -170,7 +179,8 @@
 
 <a id="node-a3ihpix"></a>
 
-#### Tính xác suất có điều kiện
+#### Definition 4.2.1 — example of calculating conditional pmf
+<sub>Định nghĩa 4.2.1 — ví dụ tính PMF có điều kiện</sub>
 
 <p align="center"><kbd><img src="assets/u3yjslx1gb.png" width="80%"></kbd></p>
 
@@ -212,7 +222,8 @@
 
 <a id="node-pltt7ab"></a>
 
-##### Xác suất có điều kiện biến liên tục
+##### Definition 4.2.3 — motivation and zero probability of continuous points
+<sub>Định nghĩa 4.2.3 — động lực và xác suất điểm liên tục</sub>
 
 <p align="center"><kbd><img src="assets/4d1n6uhxenh.png" width="80%"></kbd></p>
 
@@ -336,7 +347,8 @@
 
 <a id="node-kwtsuph"></a>
 
-###### Kỳ vọng và PDF có điều kiện
+###### Definition 4.2.3 — definition and conditional expectation
+<sub>Định nghĩa 4.2.3 — định nghĩa và kỳ vọng có điều kiện</sub>
 
 <p align="center"><kbd><img src="assets/8f8ntakr5gp.png" width="80%"></kbd></p>
 
@@ -376,7 +388,8 @@
 
 <a id="node-0ycns54"></a>
 
-###### Tính toán PDF có điều kiện
+###### Definition 4.2.3 — example 4.2.4: calculating conditional pdf
+<sub>Định nghĩa 4.2.3 — ví dụ 4.2.4: tính PDF có điều kiện</sub>
 
 <p align="center"><kbd><img src="assets/q98ai9civ9.png" width="80%"></kbd></p>
 
@@ -661,7 +674,8 @@
 
 <a id="node-6etzh2e"></a>
 
-###### PDF điều kiện và biến đổi
+###### Definition 4.2.3 — example 4.2.4: bulb lifetimes and location family
+<sub>Định nghĩa 4.2.3 — ví dụ 4.2.4: tuổi thọ bóng đèn và họ vị trí</sub>
 
 <p align="center"><kbd><img src="assets/b61ogvnjnxg.png" width="80%"></kbd></p>
 
@@ -886,7 +900,8 @@
 
 <a id="node-4d54w5v"></a>
 
-###### Biến ngẫu nhiên tham số
+###### Random parameters — random variables as distribution parameters
+<sub>Tham số ngẫu nhiên — biến ngẫu nhiên làm tham số phân phối</sub>
 
 <p align="center"><kbd><img src="assets/wszsyfv3a3b.png" width="80%"></kbd></p>
 
@@ -937,7 +952,8 @@
 
 <a id="node-wzjnh5i"></a>
 
-###### Kỳ vọng điều kiện biến ngẫu nhiên
+###### Random parameters — conditional expectation as a random variable
+<sub>Tham số ngẫu nhiên — kỳ vọng có điều kiện là biến ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/39ak90pwhjq.png" width="80%"></kbd></p>
 
@@ -983,7 +999,8 @@
 
 <a id="node-cb31d67"></a>
 
-###### Biến ngẫu nhiên độc lập
+###### Definition 4.2.5 — definition and two applications
+<sub>Định nghĩa 4.2.5 — định nghĩa và hai ứng dụng</sub>
 
 <p align="center"><kbd><img src="assets/wwd6xfo6jx.png" width="80%"></kbd></p>
 
@@ -1016,7 +1033,8 @@
 
 <a id="node-2vfyxqz"></a>
 
-###### Kiểm tra tính độc lập
+###### Definition 4.2.5 — example: checking independence via marginals
+<sub>Định nghĩa 4.2.5 — ví dụ: kiểm tra tính độc lập qua hàm biên</sub>
 
 <p align="center"><kbd><img src="assets/p7hfccmchc.png" width="80%"></kbd></p>
 
@@ -1032,7 +1050,8 @@
 
 <a id="node-ixljkmi"></a>
 
-###### Tiêu chí độc lập không cần biên
+###### Theorem 4.2.7 — factorization without computing marginals
+<sub>Định lý 4.2.7 — phân tích nhân tử không cần tính hàm biên</sub>
 
 <p align="center"><kbd><img src="assets/89ze68w2rbe.png" width="80%"></kbd></p>
 
@@ -1192,7 +1211,8 @@
 
 <a id="node-4bwxmsd"></a>
 
-###### Tiêu chí độc lập qua miền support
+###### Theorem 4.2.7 — cross-product support criterion
+<sub>Định lý 4.2.7 — tiêu chuẩn miền giá trị tích Descartes</sub>
 
 <p align="center"><kbd><img src="assets/7p8wc9eb4zm.png" width="80%"></kbd></p>
 
@@ -1296,7 +1316,8 @@
 
 <a id="node-pwzadzd"></a>
 
-###### PMF chung từ biến độc lập
+###### Theorem 4.2.7 — example: constructing joint pmf for living parents
+<sub>Định lý 4.2.7 — ví dụ: xây dựng PMF đồng thời cho số cha mẹ còn sống</sub>
 
 <p align="center"><kbd><img src="assets/h86ohbr9ns.png" width="80%"></kbd></p>
 
@@ -1389,7 +1410,8 @@
 
 <a id="node-8f0x6br"></a>
 
-###### Kỳ vọng tích hàm biến độc lập
+###### Theorem 4.2.10 — statement and proof of product expectation
+<sub>Định lý 4.2.10 — phát biểu và chứng minh kỳ vọng của tích</sub>
 
 <p align="center"><kbd><img src="assets/13wuoplbx5io.png" width="80%"></kbd></p>
 
@@ -1655,7 +1677,8 @@
 
 <a id="node-6pr996h"></a>
 
-###### Kỳ vọng và phương sai Expo(λ)
+###### Theorem 4.2.10 — example 4.2.11: independent exponential expectations
+<sub>Định lý 4.2.10 — ví dụ 4.2.11: kỳ vọng các biến mũ độc lập</sub>
 
 <p align="center"><kbd><img src="assets/2u4udvksmhu.png" width="80%"></kbd></p>
 
@@ -1769,7 +1792,8 @@
 
 <a id="node-hx6s7er"></a>
 
-###### Định lý MGF tổng biến độc lập
+###### Theorem 4.2.12 — statement and proof
+<sub>Định lý 4.2.12 — phát biểu và chứng minh</sub>
 
 > ▶ **Video 1/1** bắt đầu ở note này (note 17/18) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -1874,7 +1898,8 @@
 
 <a id="node-tk1wnj7"></a>
 
-###### MGF của tổng phân phối chuẩn
+###### Theorem 4.2.12 — application to sum of independent normal variables
+<sub>Định lý 4.2.12 — ứng dụng cho tổng các biến chuẩn độc lập</sub>
 
 <p align="center"><kbd><img src="assets/rd4a9qgmi8n.png" width="80%"></kbd></p>
 
@@ -2012,7 +2037,7 @@
 > **💡 Deeper notes**
 > - Trong phần giải thích LOTUS, biến phụ Y = g(X) tạm thời trùng ký hiệu với biến ngẫu nhiên Y ~ n(γ, τ²) ở trên; nên dùng một ký hiệu khác (như W hoặc U) để tránh nhầm lẫn khi đọc lại.
 
-**🔗 See also:** [Chứng minh S² Chi-square](./53_sampling_from_the_normal_distribution.md#node-nh8m52t)
+**🔗 See also:** [Theorem 5.3.1 — proof (c): distribution of S² by induction](./53_sampling_from_the_normal_distribution.md#node-nh8m52t)
 
 <br>
 
