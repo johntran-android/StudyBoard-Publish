@@ -12,8 +12,10 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Section 4.2 Probabilistic Generative Models](#node-dutlk1o) |
-| 2 | [Logistic Sigmoid and Logit Function](#node-0mccuff) |
+| | **Introduction to probabilistic generative models** · Mở đầu về mô hình sinh xác suất |
+| 1 | [Section 4.2 intro — generative vs discriminative approach](#node-dutlk1o)<br><sub>Mở đầu mục 4.2 — hướng tiếp cận sinh so với phân biệt</sub> |
+| | **Logistic sigmoid and softmax representations** · Biểu diễn logistic sigmoid và softmax |
+| 2 | [Sigmoid and softmax — definitions and properties](#node-0mccuff)<br><sub>Sigmoid và softmax — định nghĩa và tính chất</sub> |
 
 ---
 
@@ -23,7 +25,8 @@
 
 <a id="node-dutlk1o"></a>
 
-## Section 4.2 Probabilistic Generative Models
+## Section 4.2 intro — generative vs discriminative approach
+<sub>Mở đầu mục 4.2 — hướng tiếp cận sinh so với phân biệt</sub>
 
 <p align="center"><kbd><img src="assets/cp1ljxkgikh.png" width="80%"></kbd></p>
 
@@ -167,13 +170,14 @@
 > **💡 Deeper notes**
 > - Biến $a = \ln \frac{p(\mathbf{x}|\mathcal{C}_1)p(\mathcal{C}_1)}{p(\mathbf{x}|\mathcal{C}_2)p(\mathcal{C}_2)}$ chính là log-odds (logit) của xác suất hậu nghiệm $\ln \frac{p(\mathcal{C}_1|\mathbf{x})}{p(\mathcal{C}_2|\mathbf{x})}$, một khái niệm nền tảng giải thích vì sao hàm logistic sigmoid tự nhiên xuất hiện trong bài toán phân loại nhị phân.
 
-**🔗 See also:** [Section 4.2.1 Continuous Inputs](./421_continuous_inputs.md#node-gsbsdud)
+**🔗 See also:** [Shared covariance — two-class linear boundary derivation](./421_continuous_inputs.md#node-gsbsdud)
 
 <br>
 
 <a id="node-0mccuff"></a>
 
-### Logistic Sigmoid and Logit Function
+### Sigmoid and softmax — definitions and properties
+<sub>Sigmoid và softmax — định nghĩa và tính chất</sub>
 
 <p align="center"><kbd><img src="assets/nna9uogchdn.png" width="80%"></kbd></p>
 
@@ -234,7 +238,7 @@
 > - Thuật ngữ chuẩn trong sách cho hàm nghịch đảo a = ln[σ/(1-σ)] là 'logit function', đại diện cho logit hay 'log odds'.
 > - Trong biểu diễn softmax exp(a_k) / ∑ exp(a_j), việc cộng/trừ một hằng số c vào tất cả a_k không làm thay đổi giá trị xác suất đầu ra (tính bất biến tịnh tiến - translation invariance), đây là kỹ thuật quan trọng giúp tránh tràn số (numerical stability) trong thực tế tính toán.
 
-**🔗 See also:** [Ước lượng Odds và Delta Method *(Statistical Inference - Casella)*](../statistical_inference_casella/55_convergence_concepts.md#node-q6etf0o) · [Generalized Linear Model for K Classes](./421_continuous_inputs.md#node-q8w0jnb) · [Section 4.2.3 Discrete Features](./424_discrete_features.md#node-wx89ufy)
+**🔗 See also:** [Ước lượng Odds và Delta Method *(Statistical Inference - Casella)*](../statistical_inference_casella/55_convergence_concepts.md#node-q6etf0o) · [Shared covariance — generalization to K classes via softmax](./421_continuous_inputs.md#node-q8w0jnb) · [Section 4.2.3 Discrete Features](./424_discrete_features.md#node-wx89ufy)
 
 <br>
 
