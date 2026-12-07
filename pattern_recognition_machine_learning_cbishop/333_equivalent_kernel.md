@@ -12,11 +12,15 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Section 3.3.3 Equivalent Kernel](#node-qgf9klh) |
-| 2 | [Equivalent Kernel and Linear Smoothers](#node-8irf7ds) |
-| 3 | [Covariance and the Equivalent Kernel](#node-fpm5jlu) |
-| 4 | [Introduction to Gaussian Processes](#node-8dlc4x5) |
-| 5 | [Effective Kernel Weights Sum to One](#node-p4bufrd) |
+| | **Section 3.3.3 — Equivalent kernel formulation** · Mục 3.3.3 — Thiết lập kernel tương đương |
+| 1 | [Section 3.3.3 — derivation of the equivalent kernel](#node-qgf9klh)<br><sub>Mục 3.3.3 — dẫn xuất hàm kernel tương đương</sub> |
+| 2 | [Section 3.3.3 — interpretation as a linear smoother](#node-8irf7ds)<br><sub>Mục 3.3.3 — diễn giải dưới dạng linear smoother</sub> |
+| | **Predictive covariance and the kernel** · Hiệp phương sai dự đoán và hàm kernel |
+| 3 | [Predictive covariance — connection to the equivalent kernel](#node-fpm5jlu)<br><sub>Hiệp phương sai dự đoán — liên hệ với kernel tương đương</sub> |
+| | **Kernel perspective and Gaussian processes** · Góc nhìn kernel và quá trình Gaussian |
+| 4 | [Kernel perspective — motivation for direct kernel methods](#node-8dlc4x5)<br><sub>Góc nhìn kernel — động lực cho các phương pháp kernel trực tiếp</sub> |
+| | **Properties of the equivalent kernel** · Tính chất của kernel tương đương |
+| 5 | [Kernel properties — summation to one condition](#node-p4bufrd)<br><sub>Tính chất kernel — điều kiện tổng bằng một</sub> |
 
 ---
 
@@ -26,7 +30,8 @@
 
 <a id="node-qgf9klh"></a>
 
-## Section 3.3.3 Equivalent Kernel
+## Section 3.3.3 — derivation of the equivalent kernel
+<sub>Mục 3.3.3 — dẫn xuất hàm kernel tương đương</sub>
 
 <p align="center"><kbd><img src="assets/obce5vt6q1o.png" width="80%"></kbd></p>
 
@@ -121,13 +126,14 @@
 >
 > y(𝐰, 𝐱) = Σn=1:N {k(𝐱, 𝐱n) tn}
 
-**🔗 See also:** [Gaussian Prior and Posterior Parameters](./331_bayesian_linear_regression.md#node-nt82rck) · [Bias Parameter and Basis Function](./310_linear_regression_and_basis_functions.md#node-6p1u6u8)
+**🔗 See also:** [Posterior distribution — meaning: mode and point estimation](./331_bayesian_linear_regression.md#node-nt82rck) · [Basis models — bias parameter and vector formulation](./310_linear_regression_and_basis_functions.md#node-6p1u6u8)
 
 <br>
 
 <a id="node-8irf7ds"></a>
 
-### Equivalent Kernel and Linear Smoothers
+### Section 3.3.3 — interpretation as a linear smoother
+<sub>Mục 3.3.3 — diễn giải dưới dạng linear smoother</sub>
 
 <p align="center"><kbd><img src="assets/e42pzur1y4.png" width="80%"></kbd></p>
 
@@ -232,7 +238,8 @@
 
 <a id="node-fpm5jlu"></a>
 
-#### Covariance and the Equivalent Kernel
+#### Predictive covariance — connection to the equivalent kernel
+<sub>Hiệp phương sai dự đoán — liên hệ với kernel tương đương</sub>
 
 <p align="center"><kbd><img src="assets/nhgnvrggvqn.png" width="80%"></kbd></p>
 
@@ -264,13 +271,14 @@
 >
 > Your note is exceptionally accurate and demonstrates a deep, intuitive understanding of how the equivalent kernel represents joint uncertainty and smoothness in the sampled functions. To make it perfect, ensure you explicitly define β as the noise precision parameter when relating the kernel to the covariance.
 
-**🔗 See also:** [Covariance of Predictive Distributions](./332_predictive_distribution.md#node-yslp52z)
+**🔗 See also:** [Sinusoidal example — covariance across inputs and function samples](./332_predictive_distribution.md#node-yslp52z)
 
 <br>
 
 <a id="node-8dlc4x5"></a>
 
-##### Introduction to Gaussian Processes
+##### Kernel perspective — motivation for direct kernel methods
+<sub>Góc nhìn kernel — động lực cho các phương pháp kernel trực tiếp</sub>
 
 <p align="center"><kbd><img src="assets/f4h2xb89gbt.png" width="80%"></kbd></p>
 
@@ -294,7 +302,8 @@
 
 <a id="node-p4bufrd"></a>
 
-###### Effective Kernel Weights Sum to One
+###### Kernel properties — summation to one condition
+<sub>Tính chất kernel — điều kiện tổng bằng một</sub>
 
 <p align="center"><kbd><img src="assets/fdub10190ar.png" width="80%"></kbd></p>
 
