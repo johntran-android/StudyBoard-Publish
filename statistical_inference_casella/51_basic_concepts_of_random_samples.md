@@ -12,19 +12,23 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Định nghĩa Lấy mẫu Ngẫu nhiên](#node-nk73jfo) |
-| 2 | [Mô hình Lấy mẫu Ngẫu nhiên](#node-ntgqj4v) |
-| 3 | [Phân phối kết hợp mẫu ngẫu nhiên](#node-f1p1owb) |
-| 4 | [Mẫu ngẫu nhiên phân phối mũ](#node-z96bqg4) |
-| 5 | [Tính xác suất bằng Joint PDF](#node-7lrwn0l) |
-| 6 | [Xác suất mẫu độc lập đồng nhất](#node-bwqbjvi) |
-| 7 | [Giả định độc lập biến ngẫu nhiên](#node-8xmgcot) |
-| 8 | [Lấy mẫu có hoàn lại](#node-kh9sv0g) |
-| 9 | [Phụ thuộc trong lấy mẫu không hoàn lại](#node-qynsxfk) |
-| 10 | [Đồng phân bố nhưng không độc lập](#node-42h00kb) |
-| 11 | [Độc lập gần đúng khi N lớn](#node-723pgub) |
-| 12 | [Xác suất lấy mẫu không hoàn lại](#node-klq6i7n) |
-| 13 | [Phân phối siêu hình học](#node-un8v5j7) |
+| | **Definition 5.1.1 — Random sample** · Định nghĩa 5.1.1 — Mẫu ngẫu nhiên |
+| 1 | [Definition 5.1.1 — definition of random sample](#node-nk73jfo)<br><sub>Định nghĩa 5.1.1 — định nghĩa mẫu ngẫu nhiên</sub> |
+| 2 | [Definition 5.1.1 — meaning of observations as random variables](#node-ntgqj4v)<br><sub>Định nghĩa 5.1.1 — Ý nghĩa việc coi các quan sát là biến ngẫu nhiên</sub> |
+| 3 | [Definition 5.1.1 — joint distribution of a random sample](#node-f1p1owb)<br><sub>Định nghĩa 5.1.1 — phân phối đồng thời của mẫu ngẫu nhiên</sub> |
+| | **Example — Exponential random sample** · Ví dụ — Mẫu ngẫu nhiên phân phối mũ |
+| 4 | [Exponential sample — setup and joint density](#node-z96bqg4)<br><sub>Mẫu phân phối mũ — thiết lập và hàm mật độ đồng thời</sub> |
+| 5 | [Exponential sample — probability calculation via joint pdf](#node-7lrwn0l)<br><sub>Mẫu phân phối mũ — tính xác suất qua hàm mật độ đồng thời</sub> |
+| 6 | [Exponential sample — probability calculation via independence](#node-bwqbjvi)<br><sub>Mẫu phân phối mũ — tính xác suất dựa vào tính độc lập</sub> |
+| | **Sampling from a finite population** · Lấy mẫu từ quần thể hữu hạn |
+| 7 | [Finite population sampling — infinite population and independence](#node-8xmgcot)<br><sub>Lấy mẫu quần thể hữu hạn — quần thể vô hạn và tính độc lập</sub> |
+| 8 | [Finite population sampling — sampling with replacement](#node-kh9sv0g)<br><sub>Lấy mẫu quần thể hữu hạn — lấy mẫu có hoàn lại</sub> |
+| 9 | [Finite population sampling — dependence without replacement](#node-qynsxfk)<br><sub>Lấy mẫu quần thể hữu hạn — tính phụ thuộc khi không hoàn lại</sub> |
+| 10 | [Finite population sampling — proof of identical marginal distributions](#node-42h00kb)<br><sub>Lấy mẫu quần thể hữu hạn — chứng minh đồng nhất phân phối lề</sub> |
+| 11 | [Finite population sampling — near independence when N is large](#node-723pgub)<br><sub>Lấy mẫu quần thể hữu hạn — độc lập gần đúng khi N rất lớn</sub> |
+| | **Example — Sampling without replacement** · Ví dụ — Lấy mẫu không hoàn lại |
+| 12 | [Finite sampling example — setup with large finite population](#node-klq6i7n)<br><sub>Ví dụ lấy mẫu hữu hạn — thiết lập với quần thể hữu hạn lớn</sub> |
+| 13 | [Finite sampling example — exact probability via hypergeometric distribution](#node-un8v5j7)<br><sub>Ví dụ lấy mẫu hữu hạn — tính xác suất chính xác qua phân phối siêu bội</sub> |
 
 ---
 
@@ -34,7 +38,8 @@
 
 <a id="node-nk73jfo"></a>
 
-## Định nghĩa Lấy mẫu Ngẫu nhiên
+## Definition 5.1.1 — definition of random sample
+<sub>Định nghĩa 5.1.1 — định nghĩa mẫu ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/iur0lx1vcuk.png" width="80%"></kbd></p>
 
@@ -99,7 +104,8 @@
 
 <a id="node-ntgqj4v"></a>
 
-### Mô hình Lấy mẫu Ngẫu nhiên
+### Definition 5.1.1 — meaning of observations as random variables
+<sub>Định nghĩa 5.1.1 — Ý nghĩa việc coi các quan sát là biến ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/zkxu6nxbql8.png" width="80%"></kbd></p>
 
@@ -164,7 +170,8 @@
 
 <a id="node-f1p1owb"></a>
 
-#### Phân phối kết hợp mẫu ngẫu nhiên
+#### Definition 5.1.1 — joint distribution of a random sample
+<sub>Định nghĩa 5.1.1 — phân phối đồng thời của mẫu ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/n8rv1944nh.png" width="80%"></kbd></p>
 
@@ -291,7 +298,8 @@
 
 <a id="node-z96bqg4"></a>
 
-##### Mẫu ngẫu nhiên phân phối mũ
+##### Exponential sample — setup and joint density
+<sub>Mẫu phân phối mũ — thiết lập và hàm mật độ đồng thời</sub>
 
 <p align="center"><kbd><img src="assets/seffkys7bp9.png" width="80%"></kbd></p>
 
@@ -361,7 +369,8 @@
 
 <a id="node-7lrwn0l"></a>
 
-###### Tính xác suất bằng Joint PDF
+###### Exponential sample — probability calculation via joint pdf
+<sub>Mẫu phân phối mũ — tính xác suất qua hàm mật độ đồng thời</sub>
 
 <p align="center"><kbd><img src="assets/ekxj17bpbzr.png" width="80%"></kbd></p>
 
@@ -472,7 +481,8 @@
 
 <a id="node-bwqbjvi"></a>
 
-###### Xác suất mẫu độc lập đồng nhất
+###### Exponential sample — probability calculation via independence
+<sub>Mẫu phân phối mũ — tính xác suất dựa vào tính độc lập</sub>
 
 <p align="center"><kbd><img src="assets/ms46drfem2s.png" width="80%"></kbd></p>
 
@@ -513,7 +523,8 @@
 
 <a id="node-8xmgcot"></a>
 
-###### Giả định độc lập biến ngẫu nhiên
+###### Finite population sampling — infinite population and independence
+<sub>Lấy mẫu quần thể hữu hạn — quần thể vô hạn và tính độc lập</sub>
 
 <p align="center"><kbd><img src="assets/610new53pyk.png" width="80%"></kbd></p>
 
@@ -565,7 +576,8 @@
 
 <a id="node-kh9sv0g"></a>
 
-###### Lấy mẫu có hoàn lại
+###### Finite population sampling — sampling with replacement
+<sub>Lấy mẫu quần thể hữu hạn — lấy mẫu có hoàn lại</sub>
 
 <p align="center"><kbd><img src="assets/sikx6k2luzt.png" width="80%"></kbd></p>
 
@@ -628,7 +640,8 @@
 
 <a id="node-qynsxfk"></a>
 
-###### Phụ thuộc trong lấy mẫu không hoàn lại
+###### Finite population sampling — dependence without replacement
+<sub>Lấy mẫu quần thể hữu hạn — tính phụ thuộc khi không hoàn lại</sub>
 
 <p align="center"><kbd><img src="assets/a9354i76fdl.png" width="80%"></kbd></p>
 
@@ -673,7 +686,8 @@
 
 <a id="node-42h00kb"></a>
 
-###### Đồng phân bố nhưng không độc lập
+###### Finite population sampling — proof of identical marginal distributions
+<sub>Lấy mẫu quần thể hữu hạn — chứng minh đồng nhất phân phối lề</sub>
 
 <p align="center"><kbd><img src="assets/e1qgxlvl67j.png" width="80%"></kbd></p>
 
@@ -760,7 +774,8 @@
 
 <a id="node-723pgub"></a>
 
-###### Độc lập gần đúng khi N lớn
+###### Finite population sampling — near independence when N is large
+<sub>Lấy mẫu quần thể hữu hạn — độc lập gần đúng khi N rất lớn</sub>
 
 <p align="center"><kbd><img src="assets/teli8wvt53.png" width="80%"></kbd></p>
 
@@ -798,7 +813,8 @@
 
 <a id="node-klq6i7n"></a>
 
-###### Xác suất lấy mẫu không hoàn lại
+###### Finite sampling example — setup with large finite population
+<sub>Ví dụ lấy mẫu hữu hạn — thiết lập với quần thể hữu hạn lớn</sub>
 
 <p align="center"><kbd><img src="assets/lnouz1bkyye.png" width="80%"></kbd></p>
 
@@ -896,7 +912,8 @@
 
 <a id="node-un8v5j7"></a>
 
-###### Phân phối siêu hình học
+###### Finite sampling example — exact probability via hypergeometric distribution
+<sub>Ví dụ lấy mẫu hữu hạn — tính xác suất chính xác qua phân phối siêu bội</sub>
 
 <p align="center"><kbd><img src="assets/3vc463eqgdn.png" width="80%"></kbd></p>
 
