@@ -8,19 +8,21 @@
 
 ### 🗺️ Bản đồ mục này
 
-**11 note · 9 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**11 note · 9 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [Section 5.2 Network Training](#node-sk6e97t)
-2. [Error Function for Regression](#node-y877d09) · ▶ [Video 1: Error Function for Regression](https://www.youtube.com/watch?v=LfNYAOHXklE)
-3. [Maximum Likelihood Noise Precision](#node-8uvuv10) · ▶ [Video 2: Maximum Likelihood Noise Precision](https://www.youtube.com/watch?v=COfLYidpH6w)
-4. [Error Function Derivative for Regression](#node-f2ydksp)
-5. [Binary Classification and Logistic Sigmoid](#node-esrera4) · ▶ [Video 3: Binary Classification and Logistic Sigmoid](https://www.youtube.com/watch?v=KaRfsb0rGJA)
-6. [Multiple Binary Classification Error](#node-dqy3yyv) · ▶ [Video 4: Multiple Binary Classification Error](https://www.youtube.com/watch?v=qBtQHf2RkQ4)
-7. [Multiple Binary Classification Error Function](#node-jcm94hf) · ▶ [Video 5: Multiple Binary Classification Error Function](https://www.youtube.com/watch?v=SCVs2NRRo7s)
-8. [Feature Sharing in Neural Networks](#node-avgsj97) · ▶ [Video 6: Tại sao đạo hàm ∂E/∂a_k lại bằng y_k - t_k?](https://www.youtube.com/watch?v=kbQmbgK_CTY) · ▶ [Video 7: So sánh logistic regression và neural network](https://www.youtube.com/watch?v=_ny2GNFdhfo)
-9. [Multiclass Classification Error Function](#node-m0zazid) · ▶ [Video 8: Multiclass Classification Error Function](https://www.youtube.com/watch?v=56_O8qpinzE)
-10. [Exercise 5.7 Softmax Derivative](#node-5kuxlzr) · ▶ [Video 9: Exercise 5.7 Softmax Derivative](https://www.youtube.com/watch?v=x2nqrx_1N-g)
-11. [Output Activation and Error Functions](#node-u8iarjb)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Section 5.2 Network Training](#node-sk6e97t) |  |
+| 2 | [Error Function for Regression](#node-y877d09) | [▶ Video 1](https://www.youtube.com/watch?v=LfNYAOHXklE) |
+| 3 | [Maximum Likelihood Noise Precision](#node-8uvuv10) | [▶ Video 2](https://www.youtube.com/watch?v=COfLYidpH6w) |
+| 4 | [Error Function Derivative for Regression](#node-f2ydksp) |  |
+| 5 | [Binary Classification and Logistic Sigmoid](#node-esrera4) | [▶ Video 3](https://www.youtube.com/watch?v=KaRfsb0rGJA) |
+| 6 | [Multiple Binary Classification Error](#node-dqy3yyv) | [▶ Video 4](https://www.youtube.com/watch?v=qBtQHf2RkQ4) |
+| 7 | [Multiple Binary Classification Error Function](#node-jcm94hf) | [▶ Video 5](https://www.youtube.com/watch?v=SCVs2NRRo7s) |
+| 8 | [Feature Sharing in Neural Networks](#node-avgsj97) | [▶ Video 6](https://www.youtube.com/watch?v=kbQmbgK_CTY) · [▶ Video 7](https://www.youtube.com/watch?v=_ny2GNFdhfo)<br><sub>Tại sao đạo hàm ∂E/∂a_k lại bằng y_k - t_k?</sub><br><sub>So sánh logistic regression và neural network</sub> |
+| 9 | [Multiclass Classification Error Function](#node-m0zazid) | [▶ Video 8](https://www.youtube.com/watch?v=56_O8qpinzE) |
+| 10 | [Exercise 5.7 Softmax Derivative](#node-5kuxlzr) | [▶ Video 9](https://www.youtube.com/watch?v=x2nqrx_1N-g) |
+| 11 | [Output Activation and Error Functions](#node-u8iarjb) |  |
 
 ---
 
