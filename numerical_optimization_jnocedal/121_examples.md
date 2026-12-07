@@ -12,15 +12,19 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Definition 12.1: The Active Set](#node-ukukd7b) |
-| 2 | [Equality Constrained Optimization Example](#node-wamf4mj) |
-| 3 | [First-Order Optimality Condition](#node-7fdsp9e) |
-| 4 | [First-Order Feasible Step Derivation](#node-98w7rek) |
-| 5 | [Lagrangian Function and Lagrange Multipliers](#node-eq84j6p) |
-| 6 | [Single Inequality Constraint Optimization](#node-l2m5qfg) |
-| 7 | [First-Order Feasible Step Conditions](#node-i0gcjhq) |
-| 8 | [Example 12.3 Two Inequality Constraints](#node-jyp1xyk) |
-| 9 | [Lagrangian Properties at Feasible Points](#node-r2pl3pb) |
+| | **Definition 12.1 — Active set** · Định nghĩa 12.1 — Tập hoạt động |
+| 1 | [Definition 12.1 — definition of active set](#node-ukukd7b)<br><sub>Định nghĩa 12.1 — định nghĩa tập hoạt động</sub> |
+| | **Example 12.1 — Single equality constraint** · Ví dụ 12.1 — Một ràng buộc đẳng thức |
+| 2 | [Example 12.1 — problem formulation and feasible set](#node-wamf4mj)<br><sub>Ví dụ 12.1 — thiết lập bài toán và tập khả thi</sub> |
+| 3 | [Example 12.1 — geometric optimality condition and multipliers](#node-7fdsp9e)<br><sub>Ví dụ 12.1 — điều kiện tối ưu hình học và nhân tử</sub> |
+| 4 | [Example 12.1 — derivation of feasible descent directions](#node-98w7rek)<br><sub>Ví dụ 12.1 — dẫn xuất các hướng giảm khả thi</sub> |
+| 5 | [Example 12.1 — lagrangian function and first-order condition](#node-eq84j6p)<br><sub>Ví dụ 12.1 — hàm Lagrangian và điều kiện bậc nhất</sub> |
+| | **Example 12.2 — Single inequality constraint** · Ví dụ 12.2 — Một ràng buộc bất đẳng thức |
+| 6 | [Example 12.2 — problem formulation and multiplier sign](#node-l2m5qfg)<br><sub>Ví dụ 12.2 — thiết lập bài toán và dấu của nhân tử</sub> |
+| 7 | [Example 12.2 — first-order feasible step conditions](#node-i0gcjhq)<br><sub>Ví dụ 12.2 — điều kiện bước khả thi bậc nhất</sub> |
+| | **Example 12.3 — Two inequality constraints** · Ví dụ 12.3 — Hai ràng buộc bất đẳng thức |
+| 8 | [Example 12.3 — lagrangian and optimality conditions](#node-jyp1xyk)<br><sub>Ví dụ 12.3 — hàm Lagrangian và điều kiện tối ưu</sub> |
+| 9 | [Example 12.3 — verification of conditions at feasible points](#node-r2pl3pb)<br><sub>Ví dụ 12.3 — kiểm tra các điều kiện tại điểm khả thi</sub> |
 
 ---
 
@@ -30,7 +34,8 @@
 
 <a id="node-ukukd7b"></a>
 
-## Definition 12.1: The Active Set
+## Definition 12.1 — definition of active set
+<sub>Định nghĩa 12.1 — định nghĩa tập hoạt động</sub>
 
 <p align="center"><kbd><img src="assets/d6cagri7evw.png" width="80%"></kbd></p>
 
@@ -114,13 +119,14 @@
 >
 > Ghi chú rất xuất sắc, giải thích chính xác và trực quan định nghĩa về tập hoạt động (active set) kèm ví dụ minh họa rõ ràng và so sánh hệ thống ký hiệu với sách của Stephen Boyd. Bạn chỉ cần lưu ý chỉnh sửa một vài lỗi chính tả nhỏ để bài viết thêm phần hoàn thiện.
 
-**🔗 See also:** [First-Order Optimality Conditions](./123_first_order_optimality_condition.md#node-hvhhcds)
+**🔗 See also:** [Theorem 12.1 — statement of KKT conditions](./123_first_order_optimality_condition.md#node-hvhhcds)
 
 <br>
 
 <a id="node-wamf4mj"></a>
 
-### Equality Constrained Optimization Example
+### Example 12.1 — problem formulation and feasible set
+<sub>Ví dụ 12.1 — thiết lập bài toán và tập khả thi</sub>
 
 <p align="center"><kbd><img src="assets/2u99oxt6qvr.png" width="80%"></kbd></p>
 
@@ -156,7 +162,8 @@
 
 <a id="node-7fdsp9e"></a>
 
-#### First-Order Optimality Condition
+#### Example 12.1 — geometric optimality condition and multipliers
+<sub>Ví dụ 12.1 — điều kiện tối ưu hình học và nhân tử</sub>
 
 <p align="center"><kbd><img src="assets/58thm3fphf8.png" width="80%"></kbd></p>
 
@@ -192,7 +199,8 @@
 
 <a id="node-98w7rek"></a>
 
-##### First-Order Feasible Step Derivation
+##### Example 12.1 — derivation of feasible descent directions
+<sub>Ví dụ 12.1 — dẫn xuất các hướng giảm khả thi</sub>
 
 <p align="center"><kbd><img src="assets/bkxqg20ys4a.png" width="80%"></kbd></p>
 
@@ -368,7 +376,8 @@
 
 <a id="node-eq84j6p"></a>
 
-###### Lagrangian Function and Lagrange Multipliers
+###### Example 12.1 — lagrangian function and first-order condition
+<sub>Ví dụ 12.1 — hàm Lagrangian và điều kiện bậc nhất</sub>
 
 <p align="center"><kbd><img src="assets/zkr2n6pw71d.png" width="80%"></kbd></p>
 
@@ -391,7 +400,8 @@
 
 <a id="node-l2m5qfg"></a>
 
-###### Single Inequality Constraint Optimization
+###### Example 12.2 — problem formulation and multiplier sign
+<sub>Ví dụ 12.2 — thiết lập bài toán và dấu của nhân tử</sub>
 
 <p align="center"><kbd><img src="assets/slkskexsoy.png" width="80%"></kbd></p>
 
@@ -404,7 +414,8 @@
 
 <a id="node-i0gcjhq"></a>
 
-###### First-Order Feasible Step Conditions
+###### Example 12.2 — first-order feasible step conditions
+<sub>Ví dụ 12.2 — điều kiện bước khả thi bậc nhất</sub>
 
 <p align="center"><kbd><img src="assets/s2n7kkh7i2f.png" width="80%"></kbd></p>
 
@@ -564,7 +575,8 @@
 
 <a id="node-jyp1xyk"></a>
 
-###### Example 12.3 Two Inequality Constraints
+###### Example 12.3 — lagrangian and optimality conditions
+<sub>Ví dụ 12.3 — hàm Lagrangian và điều kiện tối ưu</sub>
 
 <p align="center"><kbd><img src="assets/2vj8ghvkeqg.png" width="80%"></kbd></p>
 
@@ -579,7 +591,8 @@
 
 <a id="node-r2pl3pb"></a>
 
-###### Lagrangian Properties at Feasible Points
+###### Example 12.3 — verification of conditions at feasible points
+<sub>Ví dụ 12.3 — kiểm tra các điều kiện tại điểm khả thi</sub>
 
 <p align="center"><kbd><img src="assets/xw6dqe8959j.png" width="80%"></kbd></p>
 
