@@ -3,6 +3,20 @@
 📊 **Progress:** `4` Notes | `4` Screenshots | `4` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**4 note · 4 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Outer Product Approximation](#node-4mv1qsv) · ▶ [Video 1: Làm sao tính ma trận Hessian của hàm lỗi E theo W?](https://www.youtube.com/watch?v=uF2pBk9VPxg)
+2. [Bản chất hàm dự đoán](#node-zkz6gsj) · ▶ [Video 2: Điểm khác nhau giữa linear regression và neural network regression.](https://youtu.be/GJojz_jbdoc) · ▶ [Video 3: Vì sao yn - tn có kỳ vọng bằng 0?](https://www.youtube.com/watch?v=xxcxiTXNEYo)
+3. [Outer Product Hessian Approximation](#node-zi7e7rf)
+4. [Hessian Approximation for Cross-Entropy](#node-mjkv6do) · ▶ [Video 4: Làm sao tính xấp xỉ ma trận Hessian cho hàm cross-entropy?](https://www.youtube.com/watch?v=1qi4xJ1oBss)
+
+---
+
 <a id="node-u0cqcsg"></a>
 
 <br>
@@ -10,6 +24,8 @@
 <a id="node-4mv1qsv"></a>
 
 ## Outer Product Approximation
+
+> ▶ **Video 1/4** bắt đầu ở note này (note 1/4) · [Video 2 ↓](#node-zkz6gsj) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/q4izhcvg4zh.png" width="80%"></kbd></p>
 
@@ -75,6 +91,8 @@
 <a id="node-zkz6gsj"></a>
 
 ### Bản chất hàm dự đoán
+
+> ▶ **Video 2–3/4** bắt đầu ở note này (note 2/4) · [↑ Video 1](#node-4mv1qsv) · [Video 4 ↓](#node-mjkv6do) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/bgydkgz1457.png" width="80%"></kbd></p>
 
@@ -316,6 +334,8 @@
 <a id="node-mjkv6do"></a>
 
 ##### Hessian Approximation for Cross-Entropy
+
+> ▶ **Video 4/4** bắt đầu ở note này (note 4/4) · [↑ Video 2](#node-zkz6gsj) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/vwvseysa77k.png" width="80%"></kbd></p>
 
