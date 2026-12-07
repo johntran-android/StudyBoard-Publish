@@ -3,6 +3,39 @@
 📊 **Progress:** `20` Notes | `27` Screenshots | `18` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**21 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [6.1: Quasi-Newton Method](#node-27tqfbe) |
+| 2 | [Vài lời nhận xét về quasi-Newton](#node-jve22v2) |
+| 3 | [Ôn lại chút về khái quát các phương pháp](#node-tige277) |
+| 4 | [Secant equation](#node-wazjxky) |
+| 5 | [Curvature condition](#node-na1ftse) |
+| 6 | [Liên hệ với Wolfe conditions](#node-zk38kse) |
+| 7 | [Quasi-Newton bất biến tỉ lệ](#node-j54km63) |
+| 8 | [Ôn lại Taylor's theorem](#node-qy13j57) |
+| 9 | [Nghiệm duy nhất Bk+1](#node-tu6c71d) |
+| 10 | [Công thức DFP](#node-vykqpaa) |
+| 11 | [Công thức BFGS](#node-9vkdjwo) |
+| 12 | [Lựa chọn H0 trong BFGS](#node-fzcv0wd) |
+| 13 | [Thuật toán BFGS](#node-vbixkam) |
+| 14 | [BFGS: Hiệu quả tính toán](#node-af7o6pq) |
+| 15 | [Properties of the BFGS methods](#node-n50a0yw) |
+| 16 | [Tính bất biến Quasi-Newton](#node-xhffg00) |
+| 17 | [BFGS tự sửa lỗi Hessian](#node-7a6zeqc) |
+| 18 | [Implementation](#node-xsumq1w) |
+| 19 | [Chiến lược chọn H0](#node-n0cj5j5) |
+| 20 | [BFGS phân rã Cholesky](#node-bxxfjnk) |
+| 21 | [BFGS và điều kiện Wolfe](#node-fh2uzxo) |
+
+---
+
 <a id="node-zktnplz"></a>
 
 <br>
