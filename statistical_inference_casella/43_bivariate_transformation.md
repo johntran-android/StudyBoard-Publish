@@ -3,6 +3,32 @@
 📊 **Progress:** `14` Notes | `24` Screenshots | `1` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**14 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Biến đổi vector biến ngẫu nhiên](#node-ldjkf78) |
+| 2 | [Xác định PMF biến đổi rời rạc](#node-6ewp2ii) |
+| 3 | [Chứng minh tính dương PDF đồng thời](#node-71dmw5o) |
+| 4 | [Phân phối chung và biến đổi Poisson](#node-o1p0j7v) |
+| 5 | [Đạo hàm PMF biên fU(u)](#node-502p4lv) |
+| 6 | [Jacobian trong hàm mật độ](#node-6g2gxiv) |
+| 7 | [Miền hỗ trợ biến đổi Beta](#node-12qoex9) |
+| 8 | [Tích phân biên và phân phối Beta](#node-lg6irvg) |
+| 9 | [Xác định tập support B](#node-bytw46k) |
+| 10 | [Phân phối tổng hiệu biến chuẩn](#node-0lxzfim) |
+| 11 | [Tính độc lập của biến đổi hàm](#node-0p93ngi) |
+| 12 | [Phân phối biến mới qua ánh xạ](#node-xubp2m2) |
+| 13 | [Xử lý ánh xạ không 1-1](#node-tjwlk6s) |
+| 14 | [Biến đổi U=X/Y, V=\|Y\|](#node-993gkil) |
+
+---
+
 <a id="node-mnzjqow"></a>
 
 <br>
