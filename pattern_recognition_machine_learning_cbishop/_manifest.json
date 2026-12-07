@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1796604435498,
+  "publishedAt": 1796671998208,
   "sections": [
     {
       "title": "📋 Overview",
@@ -641,7 +641,6 @@
       "title": "Làm sao tính phương sai có điều kiện s²(x) trong MDN?",
       "uploadedAt": 1796501019973,
       "at": [
-        "Section 5.6 Mixture Density Networks",
         "5.6. Mixture Density Networks"
       ]
     },
@@ -650,7 +649,6 @@
       "title": "How Do MDN Mixing Coefficients and Means Fit Multimodal Data?",
       "uploadedAt": 1796425385872,
       "at": [
-        "Section 5.6 Mixture Density Networks",
         "5.6. Mixture Density Networks"
       ]
     },
@@ -659,7 +657,6 @@
       "title": "Làm sao tính đạo hàm hàm lỗi trong MDN? (part 1)",
       "uploadedAt": 1796325593548,
       "at": [
-        "Section 5.6 Mixture Density Networks",
         "5.6. Mixture Density Networks"
       ]
     },
@@ -668,7 +665,6 @@
       "title": "Tại sao giả định Gaussian thất bại trong bài toán ngược?",
       "uploadedAt": 1796307943057,
       "at": [
-        "Section 5.6 Mixture Density Networks",
         "5.6. Mixture Density Networks"
       ]
     },
@@ -677,7 +673,6 @@
       "title": "Soft weight sharing tự động gom cụm trọng số thế nào? (phần 2)",
       "uploadedAt": 1795645091579,
       "at": [
-        "Section 5.5.7 Soft Weight Sharing",
         "5.5.7 Soft weight sharing"
       ]
     },
@@ -686,7 +681,6 @@
       "title": "Tại sao cần để mạng tự học cách chia sẻ trọng số? — Soft Weight Sharing §5.5.7 (phần 1)",
       "uploadedAt": 1795638687147,
       "at": [
-        "Section 5.5.7 Soft Weight Sharing",
         "5.5.7 Soft weight sharing"
       ]
     },
@@ -695,7 +689,6 @@
       "title": "Convolutional Networks tạo tính bất biến dịch chuyển như thế nào?",
       "uploadedAt": 1795480083728,
       "at": [
-        "Section 5.5.6 Convolutional Networks",
         "5.5.6 Convolutional networks"
       ]
     },
@@ -704,7 +697,6 @@
       "title": "Vì sao data augmentation tương đương tangent propagation?",
       "uploadedAt": 1795226404370,
       "at": [
-        "5.5.5 Training with Transformed Data",
         "5.5.5 Training with transformed data"
       ]
     },
@@ -713,7 +705,6 @@
       "title": "Tangent propagation liên kết Jacobian và vectơ tiếp tuyến thế nào?",
       "uploadedAt": 1795053232109,
       "at": [
-        "Section 5.5.4 Tangent Propagation",
         "5.5.4 Tangent propagation"
       ]
     },
@@ -722,7 +713,6 @@
       "title": "Tại sao early stopping lại tương đương với L2 regularization?",
       "uploadedAt": 1794964311832,
       "at": [
-        "5.5.2 Early Stopping",
         "5.5.2 Early stopping"
       ]
     },
@@ -731,7 +721,6 @@
       "title": "Tại sao λ và α kéo w_MAP về 0 hay w_ML?",
       "uploadedAt": 1794938099276,
       "at": [
-        "Section 3.5.3 Effective Number of Parameters",
         "3.5.3 Effective number of parameters"
       ]
     },
@@ -740,7 +729,6 @@
       "title": "Tại sao đường đồng mức Likelihood là elip và trị riêng λ đo độ cong?",
       "uploadedAt": 1794878759446,
       "at": [
-        "Section 3.5.3 Effective Number of Parameters",
         "3.5.3 Effective number of parameters"
       ]
     },
@@ -749,7 +737,6 @@
       "title": "Tại sao ma trận chuyển cơ sở là A = W^-1 V và Q^T giúp chuyển tọa độ cơ sở e's sang u's",
       "uploadedAt": 1794876414080,
       "at": [
-        "Section 3.5.3 Effective Number of Parameters",
         "3.5.3 Effective number of parameters"
       ]
     },
@@ -758,7 +745,6 @@
       "title": "Hyperparameter của weight và bias định hình hàm số mạng thế nào?",
       "uploadedAt": 1794594019796,
       "at": [
-        "Section 5.5 Regularization in Neural Networks",
         "5.5.1 Consistent Gaussian priors"
       ]
     },
@@ -767,7 +753,6 @@
       "title": "Vì sao không phạt bias dẫn đến tiên nghiệm không hợp lệ?",
       "uploadedAt": 1794458242495,
       "at": [
-        "Section 5.5 Regularization in Neural Networks",
         "5.5.1 Consistent Gaussian priors"
       ]
     },
@@ -792,6 +777,7 @@
       "title": "Vì sao regularization bậc hai tương đương với tiên nghiệm Gaussian?",
       "uploadedAt": 1794348512222,
       "at": [
+        "Section 5.5.1 — L2 regularization and Bayesian MAP interpretation",
         "5.5. Regularization in Neural Networks"
       ]
     },
@@ -824,6 +810,9 @@
       "title": "Làm sao tính xấp xỉ ma trận Hessian cho hàm cross-entropy?",
       "uploadedAt": 1793934320732,
       "at": [
+        "Section 5.4.2 — computational complexity of the approximation",
+        "Section 5.4.2 — probabilistic justification for dropping the residual term",
+        "Section 5.4.2 — derivation of sum-of-squares Hessian",
         "5.4.2 Outer product approximation"
       ]
     },
@@ -832,6 +821,8 @@
       "title": "Vì sao yn - tn có kỳ vọng bằng 0?",
       "uploadedAt": 1793927309462,
       "at": [
+        "Section 5.4.2 — probabilistic justification for dropping the residual term",
+        "Section 5.4.2 — derivation of sum-of-squares Hessian",
         "5.4.2 Outer product approximation"
       ]
     },
@@ -840,6 +831,8 @@
       "title": "Điểm khác nhau giữa linear regression và neural network regression.",
       "uploadedAt": 1793918944595,
       "at": [
+        "Section 5.4.2 — probabilistic justification for dropping the residual term",
+        "Section 5.4.2 — derivation of sum-of-squares Hessian",
         "5.4.2 Outer product approximation"
       ]
     },
@@ -848,6 +841,7 @@
       "title": "Làm sao tính ma trận Hessian của hàm lỗi E theo W?",
       "uploadedAt": 1793839297544,
       "at": [
+        "Section 5.4.2 — derivation of sum-of-squares Hessian",
         "5.4.2 Outer product approximation"
       ]
     },
@@ -856,9 +850,9 @@
       "title": "Làm sao tính xấp xỉ đường chéo ma trận Hessian bằng backprop?",
       "uploadedAt": 1793834142716,
       "at": [
-        "5.4.1 Diagonal Approximation (bản sao)",
-        "5.4.1 Diagonal Approximation",
-        "5.4 The Hessian Matrix",
+        "Section 5.4.1 — multivariable chain rule for diagonal elements",
+        "Section 5.4.1 — second derivatives with respect to weights",
+        "Section 5.4 — role and computational complexity",
         "5.4 The Hessian Matrix"
       ]
     },
@@ -867,7 +861,6 @@
       "title": "Làm sao tính từng hàng ma trận Jacobian của y theo x?",
       "uploadedAt": 1793743590404,
       "at": [
-        "5.3.4 The Jacobian Matrix",
         "5.3.4 The Jacobian matrix"
       ]
     },
@@ -876,7 +869,6 @@
       "title": "Làm Sao Dùng Vi Phân Toàn Phần Tính Ma Trận Jacobian?",
       "uploadedAt": 1793741444468,
       "at": [
-        "5.3.4 The Jacobian Matrix",
         "5.3.4 The Jacobian matrix"
       ]
     },
@@ -885,7 +877,6 @@
       "title": "Tại sao công thức 5.71 chỉ là vi phân toàn phần?",
       "uploadedAt": 1793657931726,
       "at": [
-        "5.3.4 The Jacobian Matrix",
         "5.3.4 The Jacobian matrix"
       ]
     },
@@ -926,8 +917,7 @@
       "title": "Cách Suy Ra Công Thức Backpropagation 5.56 Bằng Vi Phân Toàn Phần?",
       "uploadedAt": 1793327180119,
       "at": [
-        "5.3.1 Evaluation of Error-Function Derivatives",
-        "Section 5.3 Error Backpropagation",
+        "Section 5.3 overview — definition and role in optimization",
         "5.3.1 Evaluation of error-function derivatives"
       ]
     },
@@ -936,7 +926,6 @@
       "title": "Làm sao SGD thoát khỏi local minima và điểm yên ngựa?",
       "uploadedAt": 1793311708161,
       "at": [
-        "5.2.4 Gradient Descent Optimization",
         "5.2.4 Gradient descent optimization"
       ]
     },
@@ -945,7 +934,6 @@
       "title": "Vì sao hướng dốc nhất khiến Gradient Descent đi zíc zắc?",
       "uploadedAt": 1793310390804,
       "at": [
-        "5.2.4 Gradient Descent Optimization",
         "5.2.4 Gradient descent optimization"
       ]
     },
@@ -962,7 +950,8 @@
       "title": "Vì sao trị riêng Hessian H quyết định trục elip hàm lỗi E(w)?",
       "uploadedAt": 1793148735005,
       "at": [
-        "5.2.2 Local Quadratic Approximation",
+        "Section 5.2.2 — taylor expansion of error function",
+        "Section 5.2.2 — overview",
         "5.2.2 Local quadratic approximation"
       ]
     },
@@ -971,7 +960,8 @@
       "title": "Vì sao ma trận chuyển cơ sở lại có dạng U^-1 V?",
       "uploadedAt": 1793140485123,
       "at": [
-        "5.2.2 Local Quadratic Approximation",
+        "Section 5.2.2 — taylor expansion of error function",
+        "Section 5.2.2 — overview",
         "5.2.2 Local quadratic approximation"
       ]
     },
@@ -1004,7 +994,7 @@
       "title": "Tại sao đạo hàm Softmax Cross-Entropy theo ak bằng yk - tk?",
       "uploadedAt": 1792948096043,
       "at": [
-        "Section 5.2 Network Training",
+        "Section 5.2 intro — probabilistic interpretation of network outputs",
         "5.2 Training"
       ]
     },
@@ -1013,7 +1003,7 @@
       "title": "Tại sao hàm lỗi Multi-class có dạng -Σ tk ln yk?",
       "uploadedAt": 1792881156227,
       "at": [
-        "Section 5.2 Network Training",
+        "Section 5.2 intro — probabilistic interpretation of network outputs",
         "5.2 Training"
       ]
     },
@@ -1022,7 +1012,7 @@
       "title": "So sánh logistic regression và neural network",
       "uploadedAt": 1792874991241,
       "at": [
-        "Section 5.2 Network Training",
+        "Section 5.2 intro — probabilistic interpretation of network outputs",
         "5.2 Training"
       ]
     },
@@ -1031,7 +1021,7 @@
       "title": "Tại sao đạo hàm ∂E/∂a_k lại bằng y_k - t_k?",
       "uploadedAt": 1792874521839,
       "at": [
-        "Section 5.2 Network Training",
+        "Section 5.2 intro — probabilistic interpretation of network outputs",
         "5.2 Training"
       ]
     },
@@ -1040,7 +1030,7 @@
       "title": "Cách suy ra hàm Cross-Entropy Multi-Label từ phân phối Bernoulli?",
       "uploadedAt": 1792800866564,
       "at": [
-        "Section 5.2 Network Training",
+        "Section 5.2 intro — probabilistic interpretation of network outputs",
         "5.2 Training"
       ]
     },
@@ -1049,7 +1039,7 @@
       "title": "Hàm Lỗi E(w) Ra Sao Khi Xác Suất Nhãn Sai Là ε?",
       "uploadedAt": 1792794813122,
       "at": [
-        "Section 5.2 Network Training",
+        "Section 5.2 intro — probabilistic interpretation of network outputs",
         "5.2 Training"
       ]
     },
@@ -1058,7 +1048,7 @@
       "title": "Tại sao Binary Cross Entropy thực chất là Negative Log-Likelihood?",
       "uploadedAt": 1792709083694,
       "at": [
-        "Section 5.2 Network Training",
+        "Section 5.2 intro — probabilistic interpretation of network outputs",
         "5.2 Training"
       ]
     },
@@ -1067,7 +1057,7 @@
       "title": "Cách suy ra công thức MLE của 1/β và ma trận Σ?",
       "uploadedAt": 1792623317326,
       "at": [
-        "Section 5.2 Network Training",
+        "Section 5.2 intro — probabilistic interpretation of network outputs",
         "5.2 Training"
       ]
     },
@@ -1076,7 +1066,7 @@
       "title": "Vì sao MLE trong Neural Network tương đương hàm Loss bình phương?",
       "uploadedAt": 1792551316135,
       "at": [
-        "Section 5.2 Network Training",
+        "Section 5.2 intro — probabilistic interpretation of network outputs",
         "5.2 Training"
       ]
     },
@@ -1093,7 +1083,7 @@
       "title": "Vì sao M! × 2^M bộ trọng số lại cho cùng một mapping?",
       "uploadedAt": 1792533895231,
       "at": [
-        "5.1.1 Weight-Space Symmetries",
+        "Section 5.1.1 — equivalent weight configurations",
         "5.1 Feed-forward Network Functions"
       ]
     },
@@ -1134,7 +1124,10 @@
       "title": "Tại sao công thức E[Loss] 1.80 được suy ra từ LOTUS?",
       "uploadedAt": 1792107488465,
       "at": [
-        "1.5 Decision Theory"
+        "Section 1.5.2 — expected loss formula (Eq. 1.80)",
+        "Section 1.5.2 — loss matrix definition for K classes",
+        "Section 1.5.2 — asymmetric error costs and motivation for loss functions",
+        "Section 1.5.1 — extension to K classes: maximizing correct classification"
       ]
     },
     {
@@ -1142,7 +1135,10 @@
       "title": "Vì sao K classes nên maximize P(correct) thay vì minimize P(mistake)?",
       "uploadedAt": 1792098849270,
       "at": [
-        "1.5 Decision Theory"
+        "Section 1.5.1 — extension to K classes: maximizing correct classification",
+        "Section 1.5.1 — geometric illustration of misclassification error",
+        "Section 1.5.1 — optimal decision rule for two classes",
+        "Section 1.5.1 — decision regions and decision boundaries"
       ]
     },
     {
@@ -1150,7 +1146,10 @@
       "title": "Tại sao Decision Boundary tối ưu phải nằm tại giao điểm x0?",
       "uploadedAt": 1792020643905,
       "at": [
-        "1.5 Decision Theory"
+        "Section 1.5.1 — geometric illustration of misclassification error",
+        "Section 1.5.1 — optimal decision rule for two classes",
+        "Section 1.5.1 — decision regions and decision boundaries",
+        "Section 1.5 — prior and posterior probabilities in decisions"
       ]
     },
     {
@@ -1158,7 +1157,10 @@
       "title": "Tại sao f(x,C1) ≥ f(x,C2) giúp tối thiểu hóa p(mistake)?",
       "uploadedAt": 1792017925990,
       "at": [
-        "1.5 Decision Theory"
+        "Section 1.5.1 — optimal decision rule for two classes",
+        "Section 1.5.1 — decision regions and decision boundaries",
+        "Section 1.5 — prior and posterior probabilities in decisions",
+        "Section 1.5 — medical diagnosis example"
       ]
     },
     {
@@ -1166,7 +1168,10 @@
       "title": "Vì sao p(mistake) bằng tích phân f(C, x) trên Decision Regions?",
       "uploadedAt": 1792012621924,
       "at": [
-        "1.5 Decision Theory"
+        "Section 1.5.1 — decision regions and decision boundaries",
+        "Section 1.5 — prior and posterior probabilities in decisions",
+        "Section 1.5 — medical diagnosis example",
+        "Section 1.5 — statistical inference vs decision stage"
       ]
     },
     {
@@ -1174,7 +1179,10 @@
       "title": "Tại Sao Phải Chọn Lớp Có Posterior p(Ck|x) Cao Nhất?",
       "uploadedAt": 1792011971090,
       "at": [
-        "1.5 Decision Theory"
+        "Section 1.5 — prior and posterior probabilities in decisions",
+        "Section 1.5 — medical diagnosis example",
+        "Section 1.5 — statistical inference vs decision stage",
+        "Section 1.5 — decision theory under uncertainty: motivation"
       ]
     },
     {
@@ -1182,6 +1190,9 @@
       "title": "Inference khác Decision thế nào trong chẩn đoán ung thư?",
       "uploadedAt": 1791930582295,
       "at": [
+        "Section 1.5 — medical diagnosis example",
+        "Section 1.5 — statistical inference vs decision stage",
+        "Section 1.5 — decision theory under uncertainty: motivation",
         "1.5 Decision Theory"
       ]
     },
@@ -1190,6 +1201,8 @@
       "title": "Tại Sao Đi Tìm Phân Phối p(x,t) Được Gọi Là Inference?",
       "uploadedAt": 1791929036430,
       "at": [
+        "Section 1.5 — statistical inference vs decision stage",
+        "Section 1.5 — decision theory under uncertainty: motivation",
         "1.5 Decision Theory"
       ]
     },
@@ -1198,7 +1211,6 @@
       "title": "Tại sao Decision Boundary của Predictive Distribution trùng với w_MAP?",
       "uploadedAt": 1791926175951,
       "at": [
-        "Section 4.5.2 Predictive Distribution",
         "4.5.2 Predictive distribution"
       ]
     },
@@ -1207,7 +1219,6 @@
       "title": "Làm sao tính tích chập hàm Probit Φ(λa) và Gaussian bằng P(Z ≤ λA)?",
       "uploadedAt": 1791909797690,
       "at": [
-        "Section 4.5.2 Predictive Distribution",
         "4.5.2 Predictive distribution"
       ]
     },
@@ -1216,7 +1227,6 @@
       "title": "Tại sao λ² = π/8 khi xấp xỉ Sigmoid bằng Probit?",
       "uploadedAt": 1791844365267,
       "at": [
-        "Section 4.5.2 Predictive Distribution",
         "4.5.2 Predictive distribution"
       ]
     },
@@ -1225,7 +1235,10 @@
       "title": "Tại sao Linear Regression lại dùng wᵀx làm dự đoán tối ưu (finish)?",
       "uploadedAt": 1791839085485,
       "at": [
-        "1.5 Decision Theory"
+        "Section 1.5.5 — regression context and optimal predictor problem",
+        "Section 1.5.5 — expected loss formulation in regression (Eq. 1.86)",
+        "Section 1.5.4 — combining independent features via conditional independence",
+        "Section 1.5.4 — adjusting posterior probabilities for skewed datasets"
       ]
     },
     {
@@ -1233,7 +1246,10 @@
       "title": "Tại sao Linear Regression lại dùng wᵀx làm prediction? (cont)",
       "uploadedAt": 1791762526956,
       "at": [
-        "1.5 Decision Theory"
+        "Section 1.5.5 — regression context and optimal predictor problem",
+        "Section 1.5.5 — expected loss formulation in regression (Eq. 1.86)",
+        "Section 1.5.4 — combining independent features via conditional independence",
+        "Section 1.5.4 — adjusting posterior probabilities for skewed datasets"
       ]
     },
     {
@@ -1241,7 +1257,10 @@
       "title": "Tại sao lại dùng wᵀx làm prediction trong Linear Regression?",
       "uploadedAt": 1791761893964,
       "at": [
-        "1.5 Decision Theory"
+        "Section 1.5.5 — regression context and optimal predictor problem",
+        "Section 1.5.5 — expected loss formulation in regression (Eq. 1.86)",
+        "Section 1.5.4 — combining independent features via conditional independence",
+        "Section 1.5.4 — adjusting posterior probabilities for skewed datasets"
       ]
     },
     {
@@ -1249,7 +1268,6 @@
       "title": "Vì sao X là normal thì Y = AX cũng vậy?",
       "uploadedAt": 1791672266066,
       "at": [
-        "Section 4.5.2 Predictive Distribution",
         "4.5.2 Predictive distribution"
       ]
     },
@@ -1258,7 +1276,6 @@
       "title": "Vì sao X là normal thì Y = AX cũng vậy? (Learn with me)",
       "uploadedAt": 1791671525136,
       "at": [
-        "Section 4.5.2 Predictive Distribution",
         "4.5.2 Predictive distribution"
       ]
     },
@@ -1267,7 +1284,6 @@
       "title": "Làm sao rút tích phân M chiều σ(wᵀΦ) về một biến a?",
       "uploadedAt": 1791591461640,
       "at": [
-        "Section 4.5.2 Predictive Distribution",
         "4.5.2 Predictive distribution"
       ]
     },
@@ -1276,7 +1292,6 @@
       "title": "Vì Sao Tích Phân M Chiều σ(wᵀΦ) Tính Được Qua LOTUS?",
       "uploadedAt": 1791589439712,
       "at": [
-        "Section 4.5.2 Predictive Distribution",
         "4.5.2 Predictive distribution"
       ]
     },
@@ -1285,7 +1300,9 @@
       "title": "Derive công thức Sn, covariance của Gaussian xấp xỉ Laplace cho phân phối posterior của w (p2)",
       "uploadedAt": 1791499884880,
       "at": [
-        "4.5.1 Laplace Approximation",
+        "Section 4.5.1 — method (2/2): posterior Gaussian approximation via MAP",
+        "Section 4.5.1 — method (1/2): laplace framework and prior specification",
+        "Section 4.5 — motivation: intractability of exact inference",
         "4.5 Bayesian Logistic Regression"
       ]
     },
@@ -1294,7 +1311,9 @@
       "title": "Derive công thức Sn, covariance của Gaussian xấp xỉ Laplace cho phân phối posterior của w",
       "uploadedAt": 1791499659166,
       "at": [
-        "4.5.1 Laplace Approximation",
+        "Section 4.5.1 — method (2/2): posterior Gaussian approximation via MAP",
+        "Section 4.5.1 — method (1/2): laplace framework and prior specification",
+        "Section 4.5 — motivation: intractability of exact inference",
         "4.5 Bayesian Logistic Regression"
       ]
     },
@@ -1303,7 +1322,8 @@
       "title": "Làm sao dùng Laplace Approximation xấp xỉ Posterior trong Logistic Regression?",
       "uploadedAt": 1791416448429,
       "at": [
-        "4.5.1 Laplace Approximation",
+        "Section 4.5.1 — method (1/2): laplace framework and prior specification",
+        "Section 4.5 — motivation: intractability of exact inference",
         "4.5 Bayesian Logistic Regression"
       ]
     },
@@ -1312,6 +1332,7 @@
       "title": "Tại sao hàm Sigmoid khiến Bayesian Logistic Regression bị intractable?",
       "uploadedAt": 1791413887315,
       "at": [
+        "Section 4.5 — motivation: intractability of exact inference",
         "4.5 Bayesian Logistic Regression"
       ]
     },
@@ -1344,7 +1365,6 @@
       "title": "Tại sao Occam Factor phạt mô hình bằng -(1/2)M ln N?",
       "uploadedAt": 1791392261297,
       "at": [
-        "Section 4.4.1 Model Comparison and BIC",
         "4.4.1 Model comparison and BIC"
       ]
     },
@@ -1353,7 +1373,6 @@
       "title": "Vì sao Occam Factor xấp xỉ thành -(1/2)M ln N trong BIC?",
       "uploadedAt": 1791383060015,
       "at": [
-        "Section 4.4.1 Model Comparison and BIC",
         "4.4.1 Model comparison and BIC"
       ]
     },
@@ -1362,7 +1381,6 @@
       "title": "Giải thích model là gì và so sánh model theo Bayesian là sao?",
       "uploadedAt": 1791321405097,
       "at": [
-        "Section 3.4 Bayesian Model Comparison",
         "3.4 Bayesian Model Comparison"
       ]
     },
@@ -1371,7 +1389,6 @@
       "title": "Làm Sao Xấp Xỉ Model Evidence Từ Normalizing Constant Z?",
       "uploadedAt": 1791236305241,
       "at": [
-        "Section 4.4.1 Model Comparison and BIC",
         "4.4.1 Model comparison and BIC"
       ]
     },
@@ -1404,7 +1421,7 @@
       "title": "Canonical Link Function Gradient",
       "uploadedAt": 1790973977150,
       "at": [
-        "Section 4.3.6 Canonical Link Functions",
+        "Section 4.3.6 — motivation and error gradient pattern",
         "4.3.6 Canonical link function"
       ]
     },
@@ -1413,7 +1430,7 @@
       "title": "Cách biến đổi hàm Log-Likelihood theo tham số η trong GLM?",
       "uploadedAt": 1790958963978,
       "at": [
-        "Section 4.3.6 Canonical Link Functions",
+        "Section 4.3.6 — motivation and error gradient pattern",
         "4.3.6 Canonical link function"
       ]
     },
@@ -1422,7 +1439,7 @@
       "title": "Conditional Mean in Exponential Family",
       "uploadedAt": 1790956154446,
       "at": [
-        "Section 4.3.6 Canonical Link Functions",
+        "Section 4.3.6 — motivation and error gradient pattern",
         "4.3.6 Canonical link function"
       ]
     },
@@ -1439,7 +1456,6 @@
       "title": "Làm sao đưa xác suất gán nhãn sai ε vào P(T=1|a)?",
       "uploadedAt": 1790896523980,
       "at": [
-        "4.3.5 Probit Regression (bản sao)",
         "4.3.5 Probit Regression"
       ]
     },
@@ -1448,7 +1464,6 @@
       "title": "Vì sao Probit Regression nhạy cảm với Outlier hơn Logistic Regression?",
       "uploadedAt": 1790892354795,
       "at": [
-        "4.3.5 Probit Regression (bản sao)",
         "4.3.5 Probit Regression"
       ]
     },
@@ -1457,7 +1472,6 @@
       "title": "Vì sao Gaussian N(μ, σ²) chỉ làm rescale hệ số w trong Probit?",
       "uploadedAt": 1790809152043,
       "at": [
-        "4.3.5 Probit Regression (bản sao)",
         "4.3.5 Probit Regression"
       ]
     },
@@ -1466,7 +1480,6 @@
       "title": "Tại sao Activation Function trong Noisy Threshold Model là CDF của θ?",
       "uploadedAt": 1790809010064,
       "at": [
-        "4.3.5 Probit Regression (bản sao)",
         "4.3.5 Probit Regression"
       ]
     },
@@ -1579,7 +1592,6 @@
       "title": "Tại sao MLE làm norm của W tiến ra vô cực?",
       "uploadedAt": 1790117348534,
       "at": [
-        "4.3.2 Logistic Regression",
         "4.3.2 Logistic regression"
       ]
     },
@@ -1588,7 +1600,6 @@
       "title": "Learning with me: Maximum Likelihood on Linearly Separable Data ",
       "uploadedAt": 1790112160343,
       "at": [
-        "4.3.2 Logistic Regression",
         "4.3.2 Logistic regression"
       ]
     },
@@ -1597,7 +1608,6 @@
       "title": "Tại sao Cross-Entropy Loss thực chất là Negative Log-Likelihood?",
       "uploadedAt": 1790031455474,
       "at": [
-        "4.3.2 Logistic Regression",
         "4.3.2 Logistic regression"
       ]
     },
@@ -1606,7 +1616,6 @@
       "title": "Tại sao đạo hàm hàm Sigmoid lại bằng σ(1 - σ)?",
       "uploadedAt": 1790022243689,
       "at": [
-        "4.3.2 Logistic Regression",
         "4.3.2 Logistic regression"
       ]
     },
@@ -1615,7 +1624,6 @@
       "title": "Tại sao Logistic Regression chỉ tốn M tham số thay vì M(M+5)/2+1?",
       "uploadedAt": 1789775417418,
       "at": [
-        "4.3.2 Logistic Regression",
         "4.3.2 Logistic regression"
       ]
     },
@@ -1624,7 +1632,7 @@
       "title": "Vì Sao Basis Function ϕ(x) Biến Dữ Liệu Thành Linearly Separable?",
       "uploadedAt": 1789771898531,
       "at": [
-        "4.3.1 Fixed Basis Functions",
+        "Section 4.3.1 — feature space transformation and decision boundaries",
         "4.3.1 Fixed basis functions"
       ]
     },
@@ -1651,7 +1659,7 @@
       "title": "Vì sao giáo sư Bishop gọi S1, S2 là covariance matrix",
       "uploadedAt": 1789680661454,
       "at": [
-        "4.2.2 Maximum Likelihood Solution",
+        "Section 4.2.2 — motivation: likelihood function and parameters",
         "4.2.2 Maximum likelihood solution"
       ]
     },
@@ -1669,7 +1677,7 @@
       "title": "Vì sao ma trận hiệp phương sai chung Σ bằng S?",
       "uploadedAt": 1789610153199,
       "at": [
-        "4.2.2 Maximum Likelihood Solution",
+        "Section 4.2.2 — motivation: likelihood function and parameters",
         "4.2.2 Maximum likelihood solution"
       ]
     },
@@ -1678,7 +1686,7 @@
       "title": "Tại sao ma trận hiệp phương sai MLE chung lại bằng S?",
       "uploadedAt": 1789597319502,
       "at": [
-        "4.2.2 Maximum Likelihood Solution",
+        "Section 4.2.2 — motivation: likelihood function and parameters",
         "4.2.2 Maximum likelihood solution"
       ]
     },
@@ -1687,7 +1695,7 @@
       "title": "Tại sao nghiệm MLE của 𝜍1 lại chính là trung bình mẫu?",
       "uploadedAt": 1789592527015,
       "at": [
-        "4.2.2 Maximum Likelihood Solution",
+        "Section 4.2.2 — motivation: likelihood function and parameters",
         "4.2.2 Maximum likelihood solution"
       ]
     },
@@ -1704,7 +1712,7 @@
       "title": "Vì sao Least Squares lại cho cùng nghiệm w với Fisher Criterion?",
       "uploadedAt": 1788988069347,
       "at": [
-        "Section 4.1.5 Relation to Least Squares",
+        "Section 4.1.5 intro — motivation and target coding scheme",
         "4.1.5 Relation to least square"
       ]
     },
@@ -1713,6 +1721,7 @@
       "title": "Làm sao chọn threshold cho Fisher Discriminant nhờ CLT và MLE?",
       "uploadedAt": 1788910581229,
       "at": [
+        "Section 4.1.4 — motivation: classification as dimensionality reduction",
         "4.1.4 Fisher's linear discriminant"
       ]
     },
@@ -1721,6 +1730,7 @@
       "title": "Vì sao hướng tối ưu w của Fisher là Sw⁻¹(m2 - m1)?",
       "uploadedAt": 1788839850967,
       "at": [
+        "Section 4.1.4 — motivation: classification as dimensionality reduction",
         "4.1.4 Fisher's linear discriminant"
       ]
     },
@@ -1729,6 +1739,7 @@
       "title": "Tại sao vectơ chiếu w phải song song với đường nối hai tâm?",
       "uploadedAt": 1788632547156,
       "at": [
+        "Section 4.1.4 — motivation: classification as dimensionality reduction",
         "4.1.4 Fisher's linear discriminant"
       ]
     },
