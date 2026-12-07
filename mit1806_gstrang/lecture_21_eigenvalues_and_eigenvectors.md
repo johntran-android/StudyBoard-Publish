@@ -3,6 +3,25 @@
 📊 **Progress:** `38` Notes | `39` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**7 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Introduction to Eigenvalues and Eigenvectors](#node-ta4khq9) |
+| 2 | [Solving the Eigenvalue Problem](#node-j52xv8w) |
+| 3 | [Characteristic Polynomial and Eigenvalues](#node-pldjw5w) |
+| 4 | [Eigenvalues and Eigenvectors Calculation](#node-9lb7oqk) |
+| 5 | [90-Degree Rotation Matrix Q](#node-tww78p6) |
+| 6 | [Eigenvalues of Rotation Matrix](#node-5h40uce) |
+| 7 | [Finding Eigenvectors Using (A - λI)x = 0](#node-njg5q0s) |
+
+---
+
 <a id="node-aiwkaf3"></a>
 
 **🔗 See also:** [Section 3.5.2 Maximizing the Evidence Function *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/352_maximizing_the_evidence_function.md#node-nc5qxnz)
