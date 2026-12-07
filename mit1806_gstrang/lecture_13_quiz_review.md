@@ -3,6 +3,60 @@
 📊 **Progress:** `36` Notes | `40` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**38 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 38 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Đại số tuyến tính](#node-3owvu21) |
+| 2 | [Subspaces and Dimension in R7](#node-4j8cjvb) |
+| 3 | [Null Space of Matrix U](#node-odvcq7l) |
+| 4 | [Null Space and Pivot Columns](#node-2heql81) |
+| 5 | [Echelon Form of Block Matrix](#node-p1pd0ay) |
+| 6 | [Echelon Form of Block Matrix](#node-u17h6ac) |
+| 7 | [Khử hàng ma trận C](#node-gyv0s61) |
+| 8 | [Phép khử ma trận khối](#node-215zqef) |
+| 9 | [Dạng bậc thang ma trận khối](#node-xpal9an) |
+| 10 | [Dạng bậc thang rút gọn](#node-tn83rxp) |
+| 11 | [Rank of Block Matrices](#node-mhdamh8) |
+| 12 | [Echelon Form of Block Matrices](#node-nif3d4c) |
+| 13 | [Ma trận dạng bậc thang](#node-tcqoecd) |
+| 14 | [Xác định kích thước ma trận](#node-k2tf2ug) |
+| 15 | [Tính Rank từ Nullspace](#node-tex123q) |
+| 16 | [Cột 1 ma trận A](#node-q9kno8g) |
+| 17 | [Tìm ma trận từ Nullspace](#node-y8seenn) |
+| 18 | [Nghiệm tổng quát hệ Ax=b](#node-48eflfw) |
+| 19 | [Conditions for Solving Ax = b](#node-6vl2lxf) |
+| 20 | [Null Space of A Transpose](#node-c2s0kvc) |
+| 21 | [Do They Form a Subspace](#node-imhf1gg) |
+| 22 | [Ma trận lũy linh](#node-9nz47jb) |
+| 23 | [Ma trận lũy linh](#node-fngpm3b) |
+| 24 | [Solvability of Linear Systems Ax = b](#node-xop82on) |
+| 25 | [Nullspace của ma trận tích](#node-ilexr06) |
+| 26 | [Nullspace của tích ma trận](#node-pl0qgd2) |
+| 27 | [Cơ sở của Nullspace](#node-088ce8a) |
+| 28 | [Nghiệm tổng quát của Bx](#node-oziqdlp) |
+| 29 | [Nghiệm riêng phương trình Bx=b](#node-1kyds2t) |
+| 30 | [Nghiệm tổng quát hệ phương trình](#node-nizfj45) |
+| 31 | [Bản chất nghiệm riêng](#node-j9ujlvr) |
+| 32 | [Tính khả nghịch ma trận](#node-vbp8zq3) |
+| 33 | [Subspace của A và -A](#node-k7m88ey) |
+| 34 | [Bốn không gian con cơ bản](#node-iitaxne) |
+| 35 | [Bốn không gian con cơ bản](#node-etkdvgy) |
+| 36 | [Subspace khi đổi hàng](#node-y6pf62i) |
+| 37 | [Trực giao Row và Nullspace](#node-38pnijs) |
+| 38 | [Row Space và Nullspace trực giao](#node-wbomung) |
+
+</details>
+
+---
+
 <a id="node-pxluqi6"></a>
 
 <br>
