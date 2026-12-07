@@ -3,6 +3,31 @@
 📊 **Progress:** `13` Notes | `19` Screenshots | `1` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**13 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Định Nghĩa Biến Ngẫu Nhiên Đa Chiều](#node-ilwp7i2) |
+| 2 | [Bản chất sự kiện vector ngẫu nhiên](#node-yujk9o3) |
+| 3 | [Biến rời rạc, PMF đồng thời](#node-zl7sw97) |
+| 4 | [Hàm khối xác suất đồng thời](#node-73eppl7) |
+| 5 | [Kỳ vọng biến ngẫu nhiên hai chiều](#node-gi1wsle) |
+| 6 | [Chứng minh PMF biên](#node-k9qwll6) |
+| 7 | [Tính toán pmf biên Y](#node-2cndbfd) |
+| 8 | [Tính không đủ của phân phối biên](#node-zjhts02) |
+| 9 | [Giải thích PDF biến liên tục](#node-jprf5jo) |
+| 10 | [Kỳ vọng và phân phối đồng thời](#node-fhuau7v) |
+| 11 | [Tính xác suất PDF đồng thời](#node-0x265ae) |
+| 12 | [Tính xác suất đồng thời](#node-oseaes6) |
+| 13 | [Hàm phân phối tích lũy đồng thời](#node-f4kayb1) |
+
+---
+
 <a id="node-7lw1fvu"></a>
 
 <br>
