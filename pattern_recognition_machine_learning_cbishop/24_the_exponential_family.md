@@ -3,6 +3,21 @@
 📊 **Progress:** `6` Notes | `9` Screenshots | `6` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**5 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Bernoulli Distribution Exponential Family](#node-odjpnlm)
+2. [Multinomial Distribution Representation](#node-0yp7q5f)
+3. [Parameter Constraint and Reduction](#node-rqzjrqx)
+4. [Softmax Function and Multinomial Distribution](#node-r7rx7yg)
+5. [Solving for mu_k](#node-cc9f9ml)
+
+---
+
 <a id="node-1hlelhn"></a>
 
 <p align="center"><kbd><img src="assets/mh8iz7zygv.png" width="80%"></kbd></p>
