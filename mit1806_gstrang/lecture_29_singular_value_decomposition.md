@@ -3,6 +3,23 @@
 📊 **Progress:** `33` Notes | `37` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**5 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Geometry of Singular Value Decomposition](#node-hiqtbrn) |
+| 2 | [SVD and Eigendecomposition of A^T A](#node-45y7iwh) |
+| 3 | [Singular Value Decomposition](#node-t52tipz) |
+| 4 | [Singular Value Decomposition Example](#node-ojog5s8) |
+| 5 | [SVD of Rank One Matrix](#node-snr0nn9) |
+
+---
+
 <a id="node-1jjuteo"></a>
 
 <br>
