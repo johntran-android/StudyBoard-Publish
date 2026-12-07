@@ -12,12 +12,18 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Ex 3.2 Orthogonal Projection and Least Squares](#node-2dv7p1f) |  |
-| 2 | [Ex 3.5 Lagrange Multipliers in Regularization](#node-tu3cct2) |  |
-| 3 | [Ex 3.4 Regularization via Input Noise](#node-y5iamw4) |  |
-| 4 | [Ex 3.6 MLE Hồi quy Đa biến](#node-cq8t94f) |  |
-| 5 | [Ex 3.7 Posterior Distribution in Linear Basis Models](#node-97teyoh) | [▶ Video 1](https://www.youtube.com/watch?v=1oPb9ILEL3I) |
-| 6 | [Ex 3.21 Log Determinant Derivative Identity](#node-3ldsqi5) |  |
+| | **Exercise 3.2 — Orthogonal projection and least squares** · Bài tập 3.2 — Phép chiếu trực giao và bình phương tối thiểu | |
+| 1 | [Exercise 3.2 — geometric derivation via projection matrix](#node-2dv7p1f)<br><sub>Bài tập 3.2 — chứng minh hình học qua ma trận chiếu</sub> |  |
+| | **Exercise 3.5 — Regularization and constrained optimization** · Bài tập 3.5 — Điều chuẩn và tối ưu hóa có ràng buộc | |
+| 2 | [Exercise 3.5 — equivalence via KKT conditions](#node-tu3cct2)<br><sub>Bài tập 3.5 — sự tương đương qua điều kiện KKT</sub> |  |
+| | **Exercise 3.4 — Regularization via input noise** · Bài tập 3.4 — Điều chuẩn thông qua nhiễu đầu vào | |
+| 3 | [Exercise 3.4 — equivalence of input noise to weight decay](#node-y5iamw4)<br><sub>Bài tập 3.4 — sự tương đương giữa nhiễu đầu vào và suy giảm trọng số</sub> |  |
+| | **Exercise 3.6 — Maximum likelihood for multiple outputs** · Bài tập 3.6 — Hợp lý cực đại cho mô hình nhiều đầu ra | |
+| 4 | [Exercise 3.6 — MLE derivation for matrix parameter W](#node-cq8t94f)<br><sub>Bài tập 3.6 — tìm ước lượng MLE cho tham số ma trận W</sub> |  |
+| | **Exercise 3.7 — Posterior distribution in linear regression** · Bài tập 3.7 — Phân phối hậu định trong hồi quy tuyến tính | |
+| 5 | [Exercise 3.7 — derivation via completing the square](#node-97teyoh)<br><sub>Bài tập 3.7 — khai triển bằng phương pháp bù bình phương</sub> | [▶ Video 1](https://www.youtube.com/watch?v=1oPb9ILEL3I)<br><sub>Ex 3.7 Posterior Distribution in Linear Basis Models — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Exercise 3.21 — Derivative of matrix log determinant** · Bài tập 3.21 — Đạo hàm của log định thức ma trận | |
+| 6 | [Exercise 3.21 — proof using eigenvalues and eigenvectors](#node-3ldsqi5)<br><sub>Bài tập 3.21 — chứng minh dùng trị riêng và vector riêng</sub> |  |
 
 ---
 
@@ -27,7 +33,8 @@
 
 <a id="node-2dv7p1f"></a>
 
-## Ex 3.2 Orthogonal Projection and Least Squares
+## Exercise 3.2 — geometric derivation via projection matrix
+<sub>Bài tập 3.2 — chứng minh hình học qua ma trận chiếu</sub>
 
 <p align="center"><kbd><img src="assets/lg2vx7zrt3.png" width="80%"></kbd></p>
 
@@ -115,13 +122,14 @@
 >
 > Ghi chú xuất sắc, kết hợp rất tốt kiến thức Đại số tuyến tính từ MIT 18.06 để giải thích trực quan và chứng minh chặt chẽ cả hai yêu cầu của bài toán. Các bước chứng minh tính chất ma trận hình chiếu và liên hệ với lời giải tối ưu w_ML đều hoàn toàn chính xác.
 
-**🔗 See also:** [3.1.2 Geometry of least squares](./312_geometry_of_least_squares.md#node-6e545fx) · [Maximum Likelihood and Gradient](./311_maximum_likelihood_and_least_squares.md#node-ogc31vz)
+**🔗 See also:** [3.1.2 Geometry of least squares](./312_geometry_of_least_squares.md#node-6e545fx) · [MLE for w — (2/2): gradient and stationary point](./311_maximum_likelihood_and_least_squares.md#node-ogc31vz)
 
 <br>
 
 <a id="node-tu3cct2"></a>
 
-### Ex 3.5 Lagrange Multipliers in Regularization
+### Exercise 3.5 — equivalence via KKT conditions
+<sub>Bài tập 3.5 — sự tương đương qua điều kiện KKT</sub>
 
 <p align="center"><kbd><img src="assets/8np4ha463u5.png" width="80%"></kbd></p>
 
@@ -407,13 +415,14 @@
 >
 > Lời giải rất xuất sắc, không chỉ chứng minh đầy đủ sự tương đương toán học thông qua điều kiện KKT mà còn giải thích trực quan rất sâu sắc về KKT. Phần thảo luận về mối quan hệ nghịch biến giữa ̹Η và ̹Λ cũng hoàn toàn chính xác.
 
-**🔗 See also:** [General Regularizer and Lasso](./314_regularized_least_squares.md#node-1msg8km) · [Likelihood and Error Functions](./311_maximum_likelihood_and_least_squares.md#node-urnjdcs)
+**🔗 See also:** [L_q regularization — definition and sparsity of Lasso](./314_regularized_least_squares.md#node-1msg8km) · [MLE for w — (1/2): log-likelihood and sum-of-squares error](./311_maximum_likelihood_and_least_squares.md#node-urnjdcs)
 
 <br>
 
 <a id="node-y5iamw4"></a>
 
-#### Ex 3.4 Regularization via Input Noise
+#### Exercise 3.4 — equivalence of input noise to weight decay
+<sub>Bài tập 3.4 — sự tương đương giữa nhiễu đầu vào và suy giảm trọng số</sub>
 
 <p align="center"><kbd><img src="assets/xlt2gwx6h2.png" width="80%"></kbd></p>
 
@@ -1005,7 +1014,8 @@
 
 <a id="node-cq8t94f"></a>
 
-##### Ex 3.6  MLE Hồi quy Đa biến
+##### Exercise 3.6 — MLE derivation for matrix parameter W
+<sub>Bài tập 3.6 — tìm ước lượng MLE cho tham số ma trận W</sub>
 
 <p align="center"><kbd><img src="assets/orzwo0hrgqn.png" width="80%"></kbd></p>
 
@@ -1431,13 +1441,14 @@
 >
 > Bài viết rất xuất sắc và chi tiết trong việc giải thích bản chất thống kê cũng như biến đổi vi phân ma trận cực kỳ chuẩn xác để tìm ra W_ML. Tuy nhiên, bạn mới chỉ hoàn thành phần 1 mà chưa giải quyết yêu cầu thứ hai của đề bài là chứng minh công thức ước lượng MLE cho ma trận hiệp biến Γ.
 
-**🔗 See also:** [Maximum Likelihood and Gradient](./311_maximum_likelihood_and_least_squares.md#node-ogc31vz) · [PDF Gaussian Đa Biến](./124_the_gaussian_distribution.md#node-40ke7sj) · [Gradient hàm ma trận *(MIT 18S096 Matrix Calculus for ML)*](../mit_18s096_matrix_calculus_for_ml/lec_4_part_1_gradient_and_inner_products_in_other_vector_spaces.md#node-pkow4ed)
+**🔗 See also:** [MLE for w — (2/2): gradient and stationary point](./311_maximum_likelihood_and_least_squares.md#node-ogc31vz) · [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj) · [Gradient hàm ma trận *(MIT 18S096 Matrix Calculus for ML)*](../mit_18s096_matrix_calculus_for_ml/lec_4_part_1_gradient_and_inner_products_in_other_vector_spaces.md#node-pkow4ed)
 
 <br>
 
 <a id="node-97teyoh"></a>
 
-###### Ex 3.7 Posterior Distribution in Linear Basis Models
+###### Exercise 3.7 — derivation via completing the square
+<sub>Bài tập 3.7 — khai triển bằng phương pháp bù bình phương</sub>
 
 > ▶ **Video 1/1** bắt đầu ở note này (note 5/6) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -1745,13 +1756,14 @@
 > **💡 Deeper notes**
 > - Về mặt thuật ngữ, phương pháp bạn dùng là 'đồng nhất hệ số' (matching coefficients). Kỹ thuật 'completing the square' (hoàn thành bình phương) thực thụ trên số mũ sẽ biến đổi trực tiếp biểu thức 𝐰ᵀ𝐀𝐰 - 2𝐛ᵀ𝐰 thành (𝐰 - 𝐀⁻¹𝐛)ᵀ𝐀(𝐰 - 𝐀⁻¹𝐛) - 𝐛ᵀ𝐀⁻¹𝐛 để đưa thẳng về dạng chuẩn của Gauss mà không cần khai triển biểu thức mẫu trước. Cả hai cách đều cho cùng kết quả.
 
-**🔗 See also:** [Bayesian Linear Regression Posterior Update](./331_bayesian_linear_regression.md#node-fv65lte) · [PDF Gaussian Đa Biến](./124_the_gaussian_distribution.md#node-40ke7sj)
+**🔗 See also:** [Posterior distribution — derivation: conjugate Gaussian update](./331_bayesian_linear_regression.md#node-fv65lte) · [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj)
 
 <br>
 
 <a id="node-3ldsqi5"></a>
 
-###### Ex 3.21 Log Determinant Derivative Identity
+###### Exercise 3.21 — proof using eigenvalues and eigenvectors
+<sub>Bài tập 3.21 — chứng minh dùng trị riêng và vector riêng</sub>
 
 <p align="center"><kbd><img src="assets/xgib8n2vut.png" width="80%"></kbd></p>
 
@@ -2133,7 +2145,7 @@
 > - Để ln|A| xác định trên tập số thực, ta ngầm hiểu ma trận đối xứng A là xác định dương (positive definite, các λi > 0), điều này luôn thỏa mãn trong mô hình hồi quy tuyến tính Bayes với prior Gaussian.
 > - Công thức d/dα λi = 𝐮iᵀ (d/dα A) 𝐮i chính là một trường hợp đặc biệt của Định lý Feynman-Hellmann (hoặc lý thuyết nhiễu loạn bậc nhất) trong đại số tuyến tính và cơ học lượng tử.
 
-**🔗 See also:** [Section 3.5.2 Maximizing the Evidence Function](./352_maximizing_the_evidence_function.md#node-nc5qxnz) · [Hessian of Regularized Error Function](./351_evaluation_of_the_evidence_function.md#node-vpu7vqs) · [linked note *(Mit 18.06)*](../mit1806_gstrang/lecture_25_symmetric_matrices_and_positive_definiteness.md#node-p8lf3i0) · [Log Marginal Likelihood Derivation](./351_evaluation_of_the_evidence_function.md#node-ddcs0pi)
+**🔗 See also:** [Maximizing for α — eigenvalue decomposition setup](./352_maximizing_the_evidence_function.md#node-nc5qxnz) · [Log marginal likelihood — step 1/2: completing square of error function](./351_evaluation_of_the_evidence_function.md#node-vpu7vqs) · [linked note *(Mit 18.06)*](../mit1806_gstrang/lecture_25_symmetric_matrices_and_positive_definiteness.md#node-p8lf3i0) · [Log marginal likelihood — step 2/2: gaussian integration](./351_evaluation_of_the_evidence_function.md#node-ddcs0pi)
 
 <br>
 
