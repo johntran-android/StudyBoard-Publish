@@ -12,9 +12,12 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [First-Order Optimality Conditions](#node-hvhhcds) |
-| 2 | [Strict Complementarity Definition](#node-r8kpo0n) |
-| 3 | [Example 12.6 KKT Conditions](#node-9xbfq81) |
+| | **Theorem 12.1 — First-order necessary conditions (KKT)** · Định lý 12.1 — Điều kiện cần bậc nhất (KKT) |
+| 1 | [Theorem 12.1 — statement of KKT conditions](#node-hvhhcds)<br><sub>Định lý 12.1 — phát biểu các điều kiện KKT</sub> |
+| | **Definition 12.1 — Strict complementarity** · Định nghĩa 12.1 — Bù chặt |
+| 2 | [Definition 12.1 — definition of strict complementarity](#node-r8kpo0n)<br><sub>Định nghĩa 12.1 — định nghĩa điều kiện bù chặt</sub> |
+| | **Example 12.6 — KKT conditions** · Ví dụ 12.6 — Điều kiện KKT |
+| 3 | [Example 12.6 — illustration of KKT conditions](#node-9xbfq81)<br><sub>Ví dụ 12.6 — minh họa các điều kiện KKT</sub> |
 
 ---
 
@@ -24,7 +27,8 @@
 
 <a id="node-hvhhcds"></a>
 
-## First-Order Optimality Conditions
+## Theorem 12.1 — statement of KKT conditions
+<sub>Định lý 12.1 — phát biểu các điều kiện KKT</sub>
 
 <p align="center"><kbd><img src="assets/w9l0tbns288.png" width="80%"></kbd></p>
 
@@ -154,13 +158,14 @@
 > - Trong công thức (12.34e), Nocedal viết λ*i ci(x*) = 0 cho cả i ∈ ℰ ∪ ℐ. Mặc dù với i ∈ ℰ thì ci(x*) = 0 hiển nhiên dẫn đến tích bằng 0 (nên viết cho i ∈ ℐ như bạn vẫn chuẩn xác về mặt thực hành), nhưng việc gộp chung giúp định nghĩa tổng quát hơn.
 > - Trong tối ưu lồi (Boyd), KKT là điều kiện đủ, nhưng để KKT trở thành điều kiện cần và đủ thì bài toán lồi cũng cần thỏa mãn một điều kiện chuẩn tắc ràng buộc nhẹ hơn (Slater's condition).
 
-**🔗 See also:** [linked note *(EE364a, Convex Optim_S.Boyd)*](../ee364a_convex_optim_sboyd/lec_7.md#node-7gcnhz7) · [Definition 12.1: The Active Set](./121_examples.md#node-ukukd7b) · [Definition 12.8 Active Constraints](./128_lagrange_multipliers_and_sensitiviy.md#node-yzk9dz0) · [Đối ngẫu Wolfe](./129_duality.md#node-awruifo)
+**🔗 See also:** [linked note *(EE364a, Convex Optim_S.Boyd)*](../ee364a_convex_optim_sboyd/lec_7.md#node-7gcnhz7) · [Definition 12.1 — definition of active set](./121_examples.md#node-ukukd7b) · [Definition 12.8 — definition and scaling effects](./128_lagrange_multipliers_and_sensitiviy.md#node-yzk9dz0) · [Theorem 12.14 — statement and proof](./129_duality.md#node-awruifo)
 
 <br>
 
 <a id="node-r8kpo0n"></a>
 
-### Strict Complementarity Definition
+### Definition 12.1 — definition of strict complementarity
+<sub>Định nghĩa 12.1 — định nghĩa điều kiện bù chặt</sub>
 
 <p align="center"><kbd><img src="assets/qyl55q7l8ee.png" width="80%"></kbd></p>
 
@@ -188,7 +193,8 @@
 
 <a id="node-9xbfq81"></a>
 
-#### Example 12.6 KKT Conditions
+#### Example 12.6 — illustration of KKT conditions
+<sub>Ví dụ 12.6 — minh họa các điều kiện KKT</sub>
 
 <p align="center"><kbd><img src="assets/8ia5b7c98yk.png" width="80%"></kbd></p>
 
