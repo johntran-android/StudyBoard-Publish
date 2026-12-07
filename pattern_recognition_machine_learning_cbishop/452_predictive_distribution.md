@@ -12,11 +12,15 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Section 4.5.2 Predictive Distribution](#node-qcs0gvs) | [▶ Video 1](https://www.youtube.com/watch?v=pYfey6Xqi14) · [▶ Video 2](https://www.youtube.com/watch?v=Zo8OaL3lIDI)<br><sub>Làm sao rút tích phân M chiều σ(wᵀΦ) về một biến a?</sub> |
-| 2 | [Chứng minh khi linear transform một normal thì cũng được normal](#node-7if4x5p) | [▶ Video 3](https://www.youtube.com/watch?v=8da1j43ayzk) · [▶ Video 4](https://www.youtube.com/watch?v=8K6GOCshz9Q)<br><sub>Untitled — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Vì sao X là normal thì Y = AX cũng vậy?</sub> |
-| 3 | [Probit Approximation to Logistic Sigmoid](#node-t0795j6) | [▶ Video 5](https://www.youtube.com/watch?v=pqzGU1xMTGo) |
-| 4 | [Convolution of Probit and Gaussian](#node-dtpl38s) | [▶ Video 6](https://www.youtube.com/watch?v=uX4Oofuqo1Y) · [▶ Video 7](https://www.youtube.com/watch?v=qOrOKM71YhI)<br><sub>Làm sao tính tích chập hàm Probit Φ(λa) và Gaussian bằng P(Z ≤ λA)?</sub> |
-| 5 | [Approximate Predictive Distribution](#node-ucwxk6n) | [▶ Video 8](https://www.youtube.com/watch?v=E2W9KwyCmy8) |
+| | **Distribution of the activation variable** · Phân phối của biến kích hoạt | |
+| 1 | [Activation distribution — marginalisation and 1D reduction](#node-qcs0gvs)<br><sub>Phân phối kích hoạt — biên duyên hoá và rút gọn về 1 chiều</sub> | [▶ Video 1](https://www.youtube.com/watch?v=pYfey6Xqi14) · [▶ Video 2](https://www.youtube.com/watch?v=Zo8OaL3lIDI)<br><sub>Section 4.5.2 Predictive Distribution — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Làm sao rút tích phân M chiều σ(wᵀΦ) về một biến a?</sub> |
+| 2 | [Activation distribution — linear transformation of Gaussian vector](#node-7if4x5p)<br><sub>Phân phối kích hoạt — biến đổi tuyến tính của vector Gauss</sub> | [▶ Video 3](https://www.youtube.com/watch?v=8da1j43ayzk) · [▶ Video 4](https://www.youtube.com/watch?v=8K6GOCshz9Q)<br><sub>Untitled — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Vì sao X là normal thì Y = AX cũng vậy?</sub> |
+| | **Probit approximation to logistic sigmoid** · Xấp xỉ probit cho logistic sigmoid | |
+| 3 | [Probit approximation — motivation and parameter scaling](#node-t0795j6)<br><sub>Xấp xỉ probit — động lực và tỉ lệ co giãn tham số</sub> | [▶ Video 5](https://www.youtube.com/watch?v=pqzGU1xMTGo)<br><sub>Probit Approximation to Logistic Sigmoid — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Convolution of probit and Gaussian** · Tích chập của probit và phân phối Gauss | |
+| 4 | [Probit convolution — calculation via joint probabilities](#node-dtpl38s)<br><sub>Tích chập probit — tính toán qua xác suất đồng thời</sub> | [▶ Video 6](https://www.youtube.com/watch?v=uX4Oofuqo1Y) · [▶ Video 7](https://www.youtube.com/watch?v=qOrOKM71YhI)<br><sub>Convolution of Probit and Gaussian — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Làm sao tính tích chập hàm Probit Φ(λa) và Gaussian bằng P(Z ≤ λA)?</sub> |
+| | **Approximate predictive distribution** · Phân phối dự báo xấp xỉ | |
+| 5 | [Predictive distribution — final formula and decision boundary](#node-ucwxk6n)<br><sub>Phân phối dự báo — công thức cuối và ranh giới quyết định</sub> | [▶ Video 8](https://www.youtube.com/watch?v=E2W9KwyCmy8)<br><sub>Approximate Predictive Distribution — Pattern Recognition Machine Learning_C.Bishop</sub> |
 
 ---
 
@@ -26,7 +30,8 @@
 
 <a id="node-qcs0gvs"></a>
 
-## Section 4.5.2 Predictive Distribution
+## Activation distribution — marginalisation and 1D reduction
+<sub>Phân phối kích hoạt — biên duyên hoá và rút gọn về 1 chiều</sub>
 
 > ▶ **Video 1–2/8** bắt đầu ở note này (note 1/5) · [Video 3 ↓](#node-7if4x5p) · [🗺️ Bản đồ](#ban-do)
 
@@ -371,7 +376,8 @@
 
 <a id="node-7if4x5p"></a>
 
-### Chứng minh khi linear transform một normal thì cũng được normal
+### Activation distribution — linear transformation of Gaussian vector
+<sub>Phân phối kích hoạt — biến đổi tuyến tính của vector Gauss</sub>
 
 > ▶ **Video 3–4/8** bắt đầu ở note này (note 2/5) · [↑ Video 1](#node-qcs0gvs) · [Video 5 ↓](#node-t0795j6) · [🗺️ Bản đồ](#ban-do)
 
@@ -675,7 +681,8 @@
 
 <a id="node-t0795j6"></a>
 
-#### Probit Approximation to Logistic Sigmoid
+#### Probit approximation — motivation and parameter scaling
+<sub>Xấp xỉ probit — động lực và tỉ lệ co giãn tham số</sub>
 
 > ▶ **Video 5/8** bắt đầu ở note này (note 3/5) · [↑ Video 3](#node-7if4x5p) · [Video 6 ↓](#node-dtpl38s) · [🗺️ Bản đồ](#ban-do)
 
@@ -833,7 +840,8 @@
 
 <a id="node-dtpl38s"></a>
 
-##### Convolution of Probit and Gaussian
+##### Probit convolution — calculation via joint probabilities
+<sub>Tích chập probit — tính toán qua xác suất đồng thời</sub>
 
 > ▶ **Video 6–7/8** bắt đầu ở note này (note 4/5) · [↑ Video 5](#node-t0795j6) · [Video 8 ↓](#node-ucwxk6n) · [🗺️ Bản đồ](#ban-do)
 
@@ -1049,7 +1057,8 @@
 
 <a id="node-ucwxk6n"></a>
 
-###### Approximate Predictive Distribution
+###### Predictive distribution — final formula and decision boundary
+<sub>Phân phối dự báo — công thức cuối và ranh giới quyết định</sub>
 
 > ▶ **Video 8/8** bắt đầu ở note này (note 5/5) · [↑ Video 6](#node-dtpl38s) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
