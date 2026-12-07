@@ -8,27 +8,29 @@
 
 ### 🗺️ Bản đồ mục này
 
-**19 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**19 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Tính chất của ma trận](#node-627u9c0)
-2. [Tính chất Ma trận](#node-pwfrlu1)
-3. [Đồng nhất thức tối ưu tính toán](#node-yb6aowo)
-4. [Độc lập tuyến tính](#node-nfwf4s5)
-5. [Vết và định thức ma trận](#node-lb95zgn)
-6. [Các công thức định thức](#node-gy7eo5n)
-7. [Đạo hàm Vector và Ma trận](#node-wjfa1zt)
-8. [Đạo hàm vector và ma trận](#node-jvke7s6)
-9. [Đạo hàm ma trận nghịch đảo](#node-448zh7o)
-10. [Đạo hàm log det A](#node-hinethk)
-11. [Đạo hàm Trace Ma trận](#node-0oculhd)
-12. [Đạo hàm hàm vết ma trận](#node-f8fc5lg)
-13. [Trị riêng và vector riêng](#node-kmq2pa7)
-14. [Tính chất ma trận đối xứng](#node-v3m7nu4)
-15. [Eigenvector vuông góc ma trận đối xứng](#node-yjtwsh3)
-16. [Điều kiện ma trận trực giao](#node-net3ui9)
-17. [Phân rã giá trị riêng và ma trận trực giao](#node-vq30f8p)
-18. [Chéo hóa và nghịch đảo ma trận](#node-pr02nbl)
-19. [Định nghĩa ma trận xác định](#node-32sy6bh)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Tính chất của ma trận](#node-627u9c0) |
+| 2 | [Tính chất Ma trận](#node-pwfrlu1) |
+| 3 | [Đồng nhất thức tối ưu tính toán](#node-yb6aowo) |
+| 4 | [Độc lập tuyến tính](#node-nfwf4s5) |
+| 5 | [Vết và định thức ma trận](#node-lb95zgn) |
+| 6 | [Các công thức định thức](#node-gy7eo5n) |
+| 7 | [Đạo hàm Vector và Ma trận](#node-wjfa1zt) |
+| 8 | [Đạo hàm vector và ma trận](#node-jvke7s6) |
+| 9 | [Đạo hàm ma trận nghịch đảo](#node-448zh7o) |
+| 10 | [Đạo hàm log det A](#node-hinethk) |
+| 11 | [Đạo hàm Trace Ma trận](#node-0oculhd) |
+| 12 | [Đạo hàm hàm vết ma trận](#node-f8fc5lg) |
+| 13 | [Trị riêng và vector riêng](#node-kmq2pa7) |
+| 14 | [Tính chất ma trận đối xứng](#node-v3m7nu4) |
+| 15 | [Eigenvector vuông góc ma trận đối xứng](#node-yjtwsh3) |
+| 16 | [Điều kiện ma trận trực giao](#node-net3ui9) |
+| 17 | [Phân rã giá trị riêng và ma trận trực giao](#node-vq30f8p) |
+| 18 | [Chéo hóa và nghịch đảo ma trận](#node-pr02nbl) |
+| 19 | [Định nghĩa ma trận xác định](#node-32sy6bh) |
 
 ---
 
