@@ -3,6 +3,34 @@
 📊 **Progress:** `16` Notes | `20` Screenshots | `16` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**16 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Tính robust của ước lượng](#node-wah0nty) |
+| 2 | [Huber's Criteria for Robustness](#node-xdhfotf) |
+| 3 | [Robustness of the Sample Mean](#node-3pctii6) |
+| 4 | [Delta-Contamination Model](#node-bazw9hn) |
+| 5 | [Definition 10.2.2 Breakdown Value](#node-6rvo106) |
+| 6 | [Breakdown Value of Mean and Median](#node-q8d1j0e) |
+| 7 | [Asymptotic Relative Efficiency](#node-kysvqun) |
+| 8 | [Asymptotic Normality of the Median](#node-zvthtrd) |
+| 9 | [AREs of the Median to the Mean](#node-8ww4qv1) |
+| 10 | [Section 10.2.2 M-Estimators](#node-wq8irqn) |
+| 11 | [Example 10.2.5 Huber Estimator](#node-xv75rqm) |
+| 12 | [Introduction to M-Estimators](#node-o9kk9tp) |
+| 13 | [Taylor Expansion for M-Estimators](#node-qm1tb5s) |
+| 14 | [Limit Distribution of Huber Estimator](#node-y9tl2rv) |
+| 15 | [ARE of the Huber Estimator](#node-58hmrw7) |
+| 16 | [Asymptotic Variance of M-Estimators](#node-wzfdc2h) |
+
+---
+
 <a id="node-o8s85wd"></a>
 
 <br>
