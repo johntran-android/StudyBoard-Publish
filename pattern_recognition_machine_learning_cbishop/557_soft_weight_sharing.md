@@ -12,11 +12,14 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Section 5.5.7 Soft Weight Sharing](#node-qpm55s6) | [▶ Video 1](https://www.youtube.com/watch?v=856zuU_VmJg)<br><sub>Tại sao cần để mạng tự học cách chia sẻ trọng số? — Soft Weight Sharing §5.5.7 (phần 1)</sub> |
-| 2 | [Mixture of Gaussians Regularizer](#node-biftuft) |  |
-| 3 | [Error Function Derivatives with Priors](#node-hyin3tw) | [▶ Video 2](https://www.youtube.com/watch?v=2aWLf4m1SxY)<br><sub>Soft weight sharing tự động gom cụm trọng số thế nào? (phần 2)</sub> |
-| 4 | [Soft Weight Sharing Derivatives](#node-co99q0y) |  |
-| 5 | [Softmax Parameterization of Mixture Weights](#node-ivqbtiv) |  |
+| | **Introduction to soft weight sharing** · Mở đầu về chia sẻ trọng số mềm | |
+| 1 | [Introduction — hard versus soft weight sharing](#node-qpm55s6)<br><sub>Mở đầu — chia sẻ trọng số cứng và mềm</sub> | [▶ Video 1](https://www.youtube.com/watch?v=856zuU_VmJg)<br><sub>Tại sao cần để mạng tự học cách chia sẻ trọng số? — Soft Weight Sharing §5.5.7 (phần 1)</sub> |
+| | **Mixture of Gaussians prior** · Tiền nghiệm hỗn hợp Gauss | |
+| 2 | [Mixture prior — weight decay as a Gaussian prior](#node-biftuft)<br><sub>Tiền nghiệm hỗn hợp — suy giảm trọng số dưới dạng tiền nghiệm Gauss</sub> |  |
+| | **Optimization of the regularizer** · Tối ưu hóa số hạng điều hòa | |
+| 3 | [Optimization — derivative with respect to weights](#node-hyin3tw)<br><sub>Tối ưu hóa — đạo hàm theo trọng số</sub> | [▶ Video 2](https://www.youtube.com/watch?v=2aWLf4m1SxY)<br><sub>Soft weight sharing tự động gom cụm trọng số thế nào? (phần 2)</sub> |
+| 4 | [Optimization — derivative with respect to component means](#node-co99q0y)<br><sub>Tối ưu hóa — đạo hàm theo kỳ vọng của thành phần</sub> |  |
+| 5 | [Optimization — softmax parameterization of mixing coefficients](#node-ivqbtiv)<br><sub>Tối ưu hóa — tham số hóa softmax cho các hệ số hỗn hợp</sub> |  |
 
 ---
 
@@ -26,7 +29,8 @@
 
 <a id="node-qpm55s6"></a>
 
-## Section 5.5.7 Soft Weight Sharing
+## Introduction — hard versus soft weight sharing
+<sub>Mở đầu — chia sẻ trọng số cứng và mềm</sub>
 
 > ▶ **Video 1/2** bắt đầu ở note này (note 1/5) · [Video 2 ↓](#node-hyin3tw) · [🗺️ Bản đồ](#ban-do)
 
@@ -78,7 +82,8 @@
 
 <a id="node-biftuft"></a>
 
-### Mixture of Gaussians Regularizer
+### Mixture prior — weight decay as a Gaussian prior
+<sub>Tiền nghiệm hỗn hợp — suy giảm trọng số dưới dạng tiền nghiệm Gauss</sub>
 
 <p align="center"><kbd><img src="assets/p5k8x1csto.png" width="80%"></kbd></p>
 
@@ -331,7 +336,8 @@
 
 <a id="node-hyin3tw"></a>
 
-#### Error Function Derivatives with Priors
+#### Optimization — derivative with respect to weights
+<sub>Tối ưu hóa — đạo hàm theo trọng số</sub>
 
 > ▶ **Video 2/2** bắt đầu ở note này (note 3/5) · [↑ Video 1](#node-qpm55s6) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -561,7 +567,8 @@
 
 <a id="node-co99q0y"></a>
 
-##### Soft Weight Sharing Derivatives
+##### Optimization — derivative with respect to component means
+<sub>Tối ưu hóa — đạo hàm theo kỳ vọng của thành phần</sub>
 
 <p align="center"><kbd><img src="assets/9dghbpi9xl8.png" width="80%"></kbd></p>
 
@@ -855,7 +862,8 @@
 
 <a id="node-ivqbtiv"></a>
 
-###### Softmax Parameterization of Mixture Weights
+###### Optimization — softmax parameterization of mixing coefficients
+<sub>Tối ưu hóa — tham số hóa softmax cho các hệ số hỗn hợp</sub>
 
 <p align="center"><kbd><img src="assets/c4lb8m8jlwg.png" width="80%"></kbd></p>
 
