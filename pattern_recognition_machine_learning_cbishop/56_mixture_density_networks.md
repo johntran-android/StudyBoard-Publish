@@ -12,13 +12,17 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Section 5.6 Mixture Density Networks](#node-tcyi0xm) | [▶ Video 1](https://www.youtube.com/watch?v=aq29nFWtdRM)<br><sub>Mixture Density Network</sub> |
-| 2 | [Multimodality Toy Problem Setup](#node-10j4wrm) |  |
-| 3 | [Mixture Density Networks](#node-nyelv0g) |  |
-| 4 | [Mixture Model Parameter Functions](#node-pcjdr1s) |  |
-| 5 | [Mixture Density Network Error Function](#node-zbmbv9s) | [▶ Video 2](https://www.youtube.com/watch?v=XF-PenyJ0TA)<br><sub>Làm sao tính đạo hàm hàm lỗi trong MDN? (part 1)</sub> |
-| 6 | [Figure 5.21 Mixture Density Network](#node-v8o17zn) | [▶ Video 3](https://www.youtube.com/watch?v=r-wInH289Eg)<br><sub>How Do MDN Mixing Coefficients and Means Fit Multimodal Data?</sub> |
-| 7 | [Mixture Density Network Conditional Mean](#node-rxlmtq8) | [▶ Video 4](https://www.youtube.com/watch?v=kpRtOrq1TBo)<br><sub>Làm sao tính phương sai có điều kiện s²(x) trong MDN?</sub> |
+| | **Inverse problems and multimodality** · Bài toán nghịch đảo và tính đa đỉnh | |
+| 1 | [Inverse problems — motivation: failure of Gaussian assumption in kinematics](#node-tcyi0xm)<br><sub>Bài toán nghịch đảo — động lực: hạn chế của giả định Gauss trong động học robot</sub> | [▶ Video 1](https://www.youtube.com/watch?v=aq29nFWtdRM)<br><sub>Mixture Density Network</sub> |
+| 2 | [Inverse problems — example: toy problem failure with sum-of-squares error](#node-10j4wrm)<br><sub>Bài toán nghịch đảo — ví dụ: bài toán đồ chơi thất bại khi dùng tổng bình phương sai số</sub> |  |
+| | **Mixture density networks** · Mạng mật độ hỗn hợp | |
+| 3 | [Mixture density networks — definition: conditional Gaussian mixture model](#node-nyelv0g)<br><sub>Mạng mật độ hỗn hợp — định nghĩa: mô hình hỗn hợp Gauss có điều kiện</sub> |  |
+| 4 | [Mixture density networks — parameterisation: network output activation functions](#node-pcjdr1s)<br><sub>Mạng mật độ hỗn hợp — tham số hóa: các hàm kích hoạt đầu ra của mạng</sub> |  |
+| 5 | [Mixture density networks — training: negative log-likelihood error function](#node-zbmbv9s)<br><sub>Mạng mật độ hỗn hợp — huấn luyện: hàm lỗi log-likelihood âm</sub> | [▶ Video 2](https://www.youtube.com/watch?v=XF-PenyJ0TA)<br><sub>Làm sao tính đạo hàm hàm lỗi trong MDN? (part 1)</sub> |
+| | **Figure 5.21 — Mixture density network toy problem** · Hình 5.21 — Mạng mật độ hỗn hợp trên bài toán đồ chơi | |
+| 6 | [Figure 5.21 — example: learned parameters and conditional distribution](#node-v8o17zn)<br><sub>Hình 5.21 — ví dụ: các tham số học được và phân phối điều kiện</sub> | [▶ Video 3](https://www.youtube.com/watch?v=r-wInH289Eg)<br><sub>How Do MDN Mixing Coefficients and Means Fit Multimodal Data?</sub> |
+| | **Equation (5.158) — Conditional statistics of MDN** · Công thức (5.158) — Thống kê có điều kiện của MDN | |
+| 7 | [Equation (5.158) — derivation: conditional mean of the mixture](#node-rxlmtq8)<br><sub>Công thức (5.158) — chứng minh: kỳ vọng có điều kiện của phân phối hỗn hợp</sub> | [▶ Video 4](https://www.youtube.com/watch?v=kpRtOrq1TBo)<br><sub>Làm sao tính phương sai có điều kiện s²(x) trong MDN?</sub> |
 
 ---
 
@@ -28,7 +32,8 @@
 
 <a id="node-tcyi0xm"></a>
 
-## Section 5.6 Mixture Density Networks
+## Inverse problems — motivation: failure of Gaussian assumption in kinematics
+<sub>Bài toán nghịch đảo — động lực: hạn chế của giả định Gauss trong động học robot</sub>
 
 > ▶ **Video 1/4** bắt đầu ở note này (note 1/7) · [Video 2 ↓](#node-zbmbv9s) · [🗺️ Bản đồ](#ban-do)
 
@@ -77,7 +82,8 @@
 
 <a id="node-10j4wrm"></a>
 
-### Multimodality Toy Problem Setup
+### Inverse problems — example: toy problem failure with sum-of-squares error
+<sub>Bài toán nghịch đảo — ví dụ: bài toán đồ chơi thất bại khi dùng tổng bình phương sai số</sub>
 
 <p align="center"><kbd><img src="assets/sbydp3ehlq.png" width="80%"></kbd></p>
 
@@ -133,7 +139,8 @@
 
 <a id="node-nyelv0g"></a>
 
-#### Mixture Density Networks
+#### Mixture density networks — definition: conditional Gaussian mixture model
+<sub>Mạng mật độ hỗn hợp — định nghĩa: mô hình hỗn hợp Gauss có điều kiện</sub>
 
 <p align="center"><kbd><img src="assets/qyzqsgw20kh.png" width="80%"></kbd></p>
 
@@ -214,7 +221,8 @@
 
 <a id="node-pcjdr1s"></a>
 
-##### Mixture Model Parameter Functions
+##### Mixture density networks — parameterisation: network output activation functions
+<sub>Mạng mật độ hỗn hợp — tham số hóa: các hàm kích hoạt đầu ra của mạng</sub>
 
 <p align="center"><kbd><img src="assets/562lacjqsse.png" width="80%"></kbd></p>
 
@@ -267,7 +275,8 @@
 
 <a id="node-zbmbv9s"></a>
 
-###### Mixture Density Network Error Function
+###### Mixture density networks — training: negative log-likelihood error function
+<sub>Mạng mật độ hỗn hợp — huấn luyện: hàm lỗi log-likelihood âm</sub>
 
 > ▶ **Video 2/4** bắt đầu ở note này (note 5/7) · [↑ Video 1](#node-tcyi0xm) · [Video 3 ↓](#node-v8o17zn) · [🗺️ Bản đồ](#ban-do)
 
@@ -946,13 +955,14 @@
 > - Trong công thức errata, Bishop dùng ký hiệu L là số chiều của vector đích t (tương đương với D trong bài viết của bạn).
 > - Đối với thành phần mean, bạn ngầm định hàm kích hoạt tuyến tính a_μ = μ (identity activation), đây là quy ước chuẩn trong MDN cho vector trung bình.
 
-**🔗 See also:** [PDF Gaussian Đa Biến](./124_the_gaussian_distribution.md#node-40ke7sj)
+**🔗 See also:** [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj)
 
 <br>
 
 <a id="node-v8o17zn"></a>
 
-###### Figure 5.21 Mixture Density Network
+###### Figure 5.21 — example: learned parameters and conditional distribution
+<sub>Hình 5.21 — ví dụ: các tham số học được và phân phối điều kiện</sub>
 
 > ▶ **Video 3/4** bắt đầu ở note này (note 6/7) · [↑ Video 2](#node-zbmbv9s) · [Video 4 ↓](#node-rxlmtq8) · [🗺️ Bản đồ](#ban-do)
 
@@ -1034,7 +1044,8 @@
 
 <a id="node-rxlmtq8"></a>
 
-###### Mixture Density Network Conditional Mean
+###### Equation (5.158) — derivation: conditional mean of the mixture
+<sub>Công thức (5.158) — chứng minh: kỳ vọng có điều kiện của phân phối hỗn hợp</sub>
 
 > ▶ **Video 4/4** bắt đầu ở note này (note 7/7) · [↑ Video 3](#node-v8o17zn) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
