@@ -12,27 +12,33 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Lấy mẫu từ phân phối chuẩn](#node-fw0jsmz) |  |
-| 2 | [Tính chất Trung bình & Phương sai mẫu](#node-aytwme7) | [▶ Video 1](https://www.youtube.com/watch?v=8oEGxDhqdME) |
-| 3 | [MGF trung bình mẫu](#node-dg373v9) |  |
-| 4 | [X̄ và S² độc lập](#node-z2xp2q0) |  |
-| 5 | [Bổ đề Chi-square](#node-udtt0nq) |  |
-| 6 | [Chứng minh S² Chi-square](#node-nh8m52t) | [▶ Video 2](https://www.youtube.com/watch?v=V4s75gq78PI) · [▶ Video 3](https://www.youtube.com/watch?v=4QKRIw9ZxL8) · [▶ Video 4](https://www.youtube.com/watch?v=ZqHWCkV8iG0)<br><sub>Ôn nhanh location scale family.</sub><br><sub>Chứng minh X,Y ~ normal độc lập thì X+Y cũng là normal</sub> |
-| 7 | [Độc lập trung bình phương sai](#node-qx3kch2) | [▶ Video 5](https://www.youtube.com/watch?v=VUCJsx5AnYs)<br><sub>Khi nào Cov(Ui, Vr) = 0 tương đương tính độc lập?</sub> |
-| 8 | [Điều kiện độc lập tổ hợp Normal](#node-91dxhtz) |  |
-| 9 | [Độc lập biến chuẩn](#node-l2y727n) |  |
-| 10 | [Độc lập vector qua PDF chung](#node-25t5b1y) |  |
-| 11 | [Hiệp phương sai Độc lập Biến Chuẩn](#node-1d7jfyb) |  |
-| 12 | [Chứng minh độc lập S² X̄](#node-jkt5q0l) |  |
-| 13 | [Phân phối và biến động trung bình mẫu](#node-153vzn2) |  |
-| 14 | [Suy diễn phân phối t](#node-iwzyu9l) |  |
-| 15 | [Phân phối t của Student](#node-isdevob) |  |
-| 16 | [Derive pdf của phân phối t-Student](#node-5eltn4g) | [▶ Video 6](https://www.youtube.com/watch?v=rrOrZFTeyVE) · [▶ Video 7](https://www.youtube.com/watch?v=MRIIRaMOWAs)<br><sub>Làm sao suy ra pdf Student's t từ tỉ số U/√(V/p) (cont)?</sub> |
-| 17 | [Giới hạn momen phân phối t](#node-ouu5cht) |  |
-| 18 | [Phân phối F: Tỉ lệ phương sai](#node-dl1mlxm) |  |
-| 19 | [Phân phối F và Đối xứng Cầu](#node-hd9jnpj) |  |
-| 20 | [Phân phối F và phương sai](#node-ydb31kk) |  |
-| 21 | [Tính chất phân phối F và t](#node-85e946b) |  |
+| | **Introduction to normal sampling** · Mở đầu về lấy mẫu từ phân phối chuẩn | |
+| 1 | [Introduction — motivation and overview of normal sampling](#node-fw0jsmz)<br><sub>Mở đầu — động lực và tổng quan về lấy mẫu từ phân phối chuẩn</sub> |  |
+| | **Theorem 5.3.1 — X̄ and S² for a normal sample** · Định lý 5.3.1 — X̄ và S² khi mẫu lấy từ phân phối chuẩn | |
+| 2 | [Theorem 5.3.1 — statement and properties of sample mean and variance](#node-aytwme7)<br><sub>Định lý 5.3.1 — phát biểu và tính chất của trung bình và phương sai mẫu</sub> | [▶ Video 1](https://www.youtube.com/watch?v=8oEGxDhqdME)<br><sub>Tính chất Trung bình & Phương sai mẫu — Statistical Inference - Casella</sub> |
+| 3 | [Theorem 5.3.1 — proof (b): distribution of X̄ using MGF](#node-dg373v9)<br><sub>Định lý 5.3.1 — chứng minh (b): phân phối của X̄ bằng MGF</sub> |  |
+| 4 | [Theorem 5.3.1 — proof (a): independence of X̄ and S²](#node-z2xp2q0)<br><sub>Định lý 5.3.1 — chứng minh (a): tính độc lập của X̄ và S²</sub> |  |
+| 5 | [Theorem 5.3.1 — lemma 5.3.2: properties of chi-squared distribution](#node-udtt0nq)<br><sub>Định lý 5.3.1 — bổ đề 5.3.2: tính chất của phân phối chi-bình phương</sub> |  |
+| 6 | [Theorem 5.3.1 — proof (c): distribution of S² by induction](#node-nh8m52t)<br><sub>Định lý 5.3.1 — chứng minh (c): phân phối của S² bằng quy nạp</sub> | [▶ Video 2](https://www.youtube.com/watch?v=V4s75gq78PI) · [▶ Video 3](https://www.youtube.com/watch?v=4QKRIw9ZxL8) · [▶ Video 4](https://www.youtube.com/watch?v=ZqHWCkV8iG0)<br><sub>Chứng minh S² Chi-square — Statistical Inference - Casella</sub><br><sub>Ôn nhanh location scale family.</sub><br><sub>Chứng minh X,Y ~ normal độc lập thì X+Y cũng là normal</sub> |
+| | **Lemma 5.3.3 — Independence of linear forms of normal variables** · Bổ đề 5.3.3 — Tính độc lập của tổ hợp tuyến tính biến chuẩn | |
+| 7 | [Lemma 5.3.3 — statement: independence of linear combinations via covariance](#node-qx3kch2)<br><sub>Bổ đề 5.3.3 — phát biểu: tính độc lập của tổ hợp tuyến tính qua hiệp phương sai</sub> | [▶ Video 5](https://www.youtube.com/watch?v=VUCJsx5AnYs)<br><sub>Khi nào Cov(Ui, Vr) = 0 tương đương tính độc lập?</sub> |
+| 8 | [Lemma 5.3.3 — proof (1/3): zero covariance condition for independence](#node-91dxhtz)<br><sub>Bổ đề 5.3.3 — chứng minh (1/3): điều kiện hiệp phương sai triệt tiêu để độc lập</sub> |  |
+| 9 | [Lemma 5.3.3 — proof (2/3): bivariate transformation for n = 2](#node-l2y727n)<br><sub>Bổ đề 5.3.3 — chứng minh (2/3): biến đổi hai chiều cho trường hợp n = 2</sub> |  |
+| 10 | [Lemma 5.3.3 — proof (3/3): independence of random vectors via joint PDF](#node-25t5b1y)<br><sub>Bổ đề 5.3.3 — chứng minh (3/3): tính độc lập của vector ngẫu nhiên qua PDF đồng thời</sub> |  |
+| 11 | [Lemma 5.3.3 — meaning: equivalence of zero covariance and independence](#node-1d7jfyb)<br><sub>Bổ đề 5.3.3 — Ý nghĩa: sự tương đương giữa hiệp phương sai triệt tiêu và độc lập</sub> |  |
+| 12 | [Lemma 5.3.3 — application: alternative proof of independence of X̄ and S²](#node-jkt5q0l)<br><sub>Bổ đề 5.3.3 — ứng dụng: cách chứng minh khác cho tính độc lập của X̄ và S²</sub> |  |
+| | **Student's t distribution** · Phân phối t của Student | |
+| 13 | [t distribution — motivation: estimating variance of the sample mean](#node-153vzn2)<br><sub>Phân phối t — động lực: ước lượng phương sai của trung bình mẫu</sub> |  |
+| 14 | [t distribution — derivation of the studentised sample mean statistic](#node-iwzyu9l)<br><sub>Phân phối t — biến đổi thống kê trung bình mẫu chuẩn hóa theo S</sub> |  |
+| 15 | [t distribution — definition and PDF of Student's t distribution](#node-isdevob)<br><sub>Phân phối t — định nghĩa và PDF của phân phối t của Student</sub> |  |
+| 16 | [t distribution — derivation of the PDF via bivariate transformation](#node-5eltn4g)<br><sub>Phân phối t — tìm PDF thông qua phép biến đổi hai chiều</sub> | [▶ Video 6](https://www.youtube.com/watch?v=rrOrZFTeyVE) · [▶ Video 7](https://www.youtube.com/watch?v=MRIIRaMOWAs)<br><sub>Derive pdf của phân phối t-Student — Statistical Inference - Casella</sub><br><sub>Làm sao suy ra pdf Student's t từ tỉ số U/√(V/p) (cont)?</sub> |
+| 17 | [t distribution — moments and non-existence of MGF](#node-ouu5cht)<br><sub>Phân phối t — các mô-men và sự không tồn tại của hàm MGF</sub> |  |
+| | **Snedecor's F distribution** · Phân phối F của Snedecor | |
+| 18 | [F distribution — motivation: comparing population variances via sample variances](#node-dl1mlxm)<br><sub>Phân phối F — động lực: so sánh phương sai tổng thể qua phương sai mẫu</sub> |  |
+| 19 | [F distribution — definition and PDF of Snedecor's F distribution](#node-hd9jnpj)<br><sub>Phân phối F — định nghĩa và PDF của phân phối F của Snedecor</sub> |  |
+| 20 | [F distribution — expectation and estimating the variance ratio](#node-ydb31kk)<br><sub>Phân phối F — kỳ vọng và ước lượng tỉ lệ phương sai</sub> |  |
+| | **Theorem 5.3.8 — Properties of t and F distributions** · Định lý 5.3.8 — Tính chất của phân phối t và F | |
+| 21 | [Theorem 5.3.8 — relations between F, t, and beta distributions](#node-85e946b)<br><sub>Định lý 5.3.8 — mối liên hệ giữa phân phối F, t và beta</sub> |  |
 
 ---
 
@@ -42,7 +48,8 @@
 
 <a id="node-fw0jsmz"></a>
 
-## Lấy mẫu từ phân phối chuẩn
+## Introduction — motivation and overview of normal sampling
+<sub>Mở đầu — động lực và tổng quan về lấy mẫu từ phân phối chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/71t5l8fymzt.png" width="80%"></kbd></p>
 
@@ -61,7 +68,8 @@
 
 <a id="node-aytwme7"></a>
 
-### Tính chất Trung bình & Phương sai mẫu
+### Theorem 5.3.1 — statement and properties of sample mean and variance
+<sub>Định lý 5.3.1 — phát biểu và tính chất của trung bình và phương sai mẫu</sub>
 
 > ▶ **Video 1/7** bắt đầu ở note này (note 2/21) · [Video 2 ↓](#node-nh8m52t) · [🗺️ Bản đồ](#ban-do)
 
@@ -128,13 +136,14 @@
 > **💡 Deeper notes**
 > - Cụm từ 'in general' ở phần đầu bài học có ý nghĩa quan trọng: các kết quả trước đó về kỳ vọng và phương sai (E[X̄]=μ, Var(X̄)=σ²/n, E[S²]=σ²) đúng với mọi phân phối có kỳ vọng và phương sai hữu hạn, không cần giả định chuẩn. Giả định chuẩn ('normality') chỉ cần thiết khi muốn suy ra trọn vẹn dạng phân phối (exact distributions) và tính độc lập giữa X̄ và S².
 
-**🔗 See also:** [Chứng minh S² Chi-square](#node-nh8m52t) · [Suy diễn phân phối t](#node-iwzyu9l) · [Khoảng tin cậy từ đại lượng pivot](./92_methods_of_finding_interval_estimators.md#node-g9mg0da) · [Pooled Estimator and Student t Distribution](./111_2_introduction_one_way_anova.md#node-680r0w1) · [Tính nhất quán của X̄](./101_point_estimation.md#node-yx0vqu9)
+**🔗 See also:** [Theorem 5.3.1 — proof (c): distribution of S² by induction](#node-nh8m52t) · [t distribution — derivation of the studentised sample mean statistic](#node-iwzyu9l) · [Examples 9.2.9 & 9.2.10 — example 9.2.10: normal mean CI with known variance](./92_methods_of_finding_interval_estimators.md#node-g9mg0da) · [Theorem 11.2.6 — pooled variance estimator and Student t distribution](./111_2_introduction_one_way_anova.md#node-680r0w1) · [Example 10.1.2 — direct proof for normal sample mean](./101_point_estimation.md#node-yx0vqu9)
 
 <br>
 
 <a id="node-dg373v9"></a>
 
-#### MGF trung bình mẫu
+#### Theorem 5.3.1 — proof (b): distribution of X̄ using MGF
+<sub>Định lý 5.3.1 — chứng minh (b): phân phối của X̄ bằng MGF</sub>
 
 <p align="center"><kbd><img src="assets/qplkhlwyg79.png" width="80%"></kbd></p>
 
@@ -374,7 +383,8 @@
 
 <a id="node-z2xp2q0"></a>
 
-##### X̄ và S² độc lập
+##### Theorem 5.3.1 — proof (a): independence of X̄ and S²
+<sub>Định lý 5.3.1 — chứng minh (a): tính độc lập của X̄ và S²</sub>
 
 <p align="center"><kbd><img src="assets/pkzk4o7u59g.png" width="80%"></kbd></p>
 
@@ -751,7 +761,8 @@
 
 <a id="node-udtt0nq"></a>
 
-###### Bổ đề Chi-square
+###### Theorem 5.3.1 — lemma 5.3.2: properties of chi-squared distribution
+<sub>Định lý 5.3.1 — bổ đề 5.3.2: tính chất của phân phối chi-bình phương</sub>
 
 <p align="center"><kbd><img src="assets/11d0h51r0h5c.png" width="80%"></kbd></p>
 
@@ -869,13 +880,14 @@
 > **💡 Deeper notes**
 > - Ở phần (b), tính chất cộng của các biến ngẫu nhiên Gamma (tổng các biến Gamma độc lập là một biến Gamma với shape parameter cộng lại) chỉ đúng khi tất cả các biến đó có cùng scale parameter β. Trong trường hợp Chi-bình phương, điều này luôn thỏa mãn vì mọi χ²_p đều có chung β = 2.
 
-**🔗 See also:** [PDF của Y=X²](./21_distribution.md#node-6yi0r3h) · [Tổng biến ngẫu nhiên Gamma](./46_multi_variate_distribution.md#node-08ciur5) · [Ước lượng Satterthwaite](./72_method_of_finding_estimators.md#node-fosb15b) · [Pooled Estimator and Student t Distribution](./111_2_introduction_one_way_anova.md#node-680r0w1) · [Hàm Gamma và Tính chất](./33_continuous_distribution.md#node-4frhl19) · [Phân phối Chi-squared từ Y=X²](./21_distribution.md#node-f14tr9i) · [Hàm Gamma và Phân phối Gamma](./33_continuous_distribution.md#node-xt1ypib)
+**🔗 See also:** [Transformation Y = X² — non-monotone analysis via CDF](./21_distribution.md#node-6yi0r3h) · [MGFs of sums — sum of independent Gamma variables](./46_multi_variate_distribution.md#node-08ciur5) · [Satterthwaite approximation — idea of moment matching](./72_method_of_finding_estimators.md#node-fosb15b) · [Theorem 11.2.6 — pooled variance estimator and Student t distribution](./111_2_introduction_one_way_anova.md#node-680r0w1) · [Gamma distribution — gamma function and recursion identity](./33_continuous_distribution.md#node-4frhl19) · [Theorem 2.1.8 — application to standard normal squared giving χ²₁](./21_distribution.md#node-f14tr9i) · [Gamma distribution — pdf and scale parameter transformation](./33_continuous_distribution.md#node-xt1ypib)
 
 <br>
 
 <a id="node-nh8m52t"></a>
 
-###### Chứng minh S² Chi-square
+###### Theorem 5.3.1 — proof (c): distribution of S² by induction
+<sub>Định lý 5.3.1 — chứng minh (c): phân phối của S² bằng quy nạp</sub>
 
 > ▶ **Video 2–4/7** bắt đầu ở note này (note 6/21) · [↑ Video 1](#node-aytwme7) · [Video 5 ↓](#node-qx3kch2) · [🗺️ Bản đồ](#ban-do)
 
@@ -1273,13 +1285,14 @@
 > **💡 Deeper notes**
 > - Về tính độc lập giữa vector (X_{k+1}, X̄_k) và S_k²: Trong lý thuyết xác suất, A độc lập C và B độc lập C không mặc nhiên suy ra (A, B) độc lập C. Tuy nhiên ở đây tính chất này hoàn toàn đúng vì X_{k+1} độc lập với toàn bộ vector mẫu (X_1, ..., X_k), và bản thân X̄_k độc lập với S_k² (theo định lý 5.3.1a).
 
-**🔗 See also:** [MGF của tổng phân phối chuẩn](./42_conditional_distributions_independent.md#node-tk1wnj7) · [Tính chất Trung bình & Phương sai mẫu](#node-aytwme7)
+**🔗 See also:** [Theorem 4.2.12 — application to sum of independent normal variables](./42_conditional_distributions_independent.md#node-tk1wnj7) · [Theorem 5.3.1 — statement and properties of sample mean and variance](#node-aytwme7)
 
 <br>
 
 <a id="node-qx3kch2"></a>
 
-###### Độc lập trung bình phương sai
+###### Lemma 5.3.3 — statement: independence of linear combinations via covariance
+<sub>Bổ đề 5.3.3 — phát biểu: tính độc lập của tổ hợp tuyến tính qua hiệp phương sai</sub>
 
 > ▶ **Video 5/7** bắt đầu ở note này (note 7/21) · [↑ Video 2](#node-nh8m52t) · [Video 6 ↓](#node-5eltn4g) · [🗺️ Bản đồ](#ban-do)
 
@@ -1393,13 +1406,14 @@
 > **💡 Deeper notes**
 > - Điều kiện k + m ≤ n trong bổ đề xuất phát từ việc bảo đảm không gian số chiều khi xây dựng phép biến đổi tuyến tính trực giao/chính quy (thường dùng biến đổi trực giao để chuyển đổi biến trong chứng minh đầy đủ).
 
-**🔗 See also:** [Lemma 11.3.2 Covariance of Linear Combinations](./113_simple_linear_regression.md#node-26ktgyo) · [Independence of Regression Estimators and S2](./113_simple_linear_regression.md#node-0c21ixk)
+**🔗 See also:** [Lemma 11.3.2 — covariance of linear combinations](./113_simple_linear_regression.md#node-26ktgyo) · [Theorem 11.3.3 — independence of regression estimators and S²](./113_simple_linear_regression.md#node-0c21ixk)
 
 <br>
 
 <a id="node-91dxhtz"></a>
 
-###### Điều kiện độc lập tổ hợp Normal
+###### Lemma 5.3.3 — proof (1/3): zero covariance condition for independence
+<sub>Bổ đề 5.3.3 — chứng minh (1/3): điều kiện hiệp phương sai triệt tiêu để độc lập</sub>
 
 <p align="center"><kbd><img src="assets/c1025ux777n.png" width="80%"></kbd></p>
 
@@ -1631,13 +1645,14 @@
 > **💡 Deeper notes**
 > - Để suy ra 'Cov = 0 kéo theo độc lập' cho biến phân phối chuẩn, điều kiện cần là cặp (Ui, Vr) phải có phân phối chuẩn đồng thời (bivariate/joint normal), chứ không chỉ riêng rẽ từng biến có phân phối chuẩn biên (marginal normal). Ở đây điều này luôn thỏa mãn vì cả Ui và Vr đều là tổ hợp tuyến tính từ cùng một vector các biến độc lập X_j.
 
-**🔗 See also:** [Định lý Độc lập Hiệp phương sai](./45_covariance_correlation.md#node-o2ergsg) · [Chứng minh tổng biến chuẩn](./46_multi_variate_distribution.md#node-uaywczk) · [Independence of Linear Combinations](./57_ex.md#node-vmjgiar)
+**🔗 See also:** [Theorem 4.5.5 — statement and proof via 2D LOTUS](./45_covariance_correlation.md#node-o2ergsg) · [Corollary 4.6.9 — proof that linear combinations of normals are normal](./46_multi_variate_distribution.md#node-uaywczk) · [Independence of Linear Combinations](./57_ex.md#node-vmjgiar)
 
 <br>
 
 <a id="node-l2y727n"></a>
 
-###### Độc lập biến chuẩn
+###### Lemma 5.3.3 — proof (2/3): bivariate transformation for n = 2
+<sub>Bổ đề 5.3.3 — chứng minh (2/3): biến đổi hai chiều cho trường hợp n = 2</sub>
 
 <p align="center"><kbd><img src="assets/vmi5qtu1ufk.png" width="80%"></kbd></p>
 
@@ -1949,7 +1964,8 @@
 
 <a id="node-25t5b1y"></a>
 
-###### Độc lập vector qua PDF chung
+###### Lemma 5.3.3 — proof (3/3): independence of random vectors via joint PDF
+<sub>Bổ đề 5.3.3 — chứng minh (3/3): tính độc lập của vector ngẫu nhiên qua PDF đồng thời</sub>
 
 <p align="center"><kbd><img src="assets/0c7m7lf7hrye.png" width="80%"></kbd></p>
 
@@ -1977,13 +1993,14 @@
 > - Đoạn trích còn có ý kết luận quan trọng cho phân phối chuẩn: tính độc lập giữa hai vector U và V tương đương với việc mọi cặp thành phần Ui và Vr độc lập với nhau (hay hiệp phương sai bằng 0).
 > - Định lý phân tích nhân tử thường kèm điều kiện miền xác định (support) phải là tích Descartes của các miền xác định thành phần (với phân phối chuẩn đa biến thì điều này luôn thỏa do support là toàn không gian thực).
 
-**🔗 See also:** [Khái quát tính độc lập biến ngẫu nhiên](./46_multi_variate_distribution.md#node-hvcrd7p)
+**🔗 See also:** [Independence criteria — factorization theorem and transformations](./46_multi_variate_distribution.md#node-hvcrd7p)
 
 <br>
 
 <a id="node-1d7jfyb"></a>
 
-###### Hiệp phương sai Độc lập Biến Chuẩn
+###### Lemma 5.3.3 — meaning: equivalence of zero covariance and independence
+<sub>Bổ đề 5.3.3 — Ý nghĩa: sự tương đương giữa hiệp phương sai triệt tiêu và độc lập</sub>
 
 <p align="center"><kbd><img src="assets/l5y3sp0oz2i.png" width="80%"></kbd></p>
 
@@ -2040,7 +2057,8 @@
 
 <a id="node-jkt5q0l"></a>
 
-###### Chứng minh độc lập S² X̄
+###### Lemma 5.3.3 — application: alternative proof of independence of X̄ and S²
+<sub>Bổ đề 5.3.3 — ứng dụng: cách chứng minh khác cho tính độc lập của X̄ và S²</sub>
 
 <p align="center"><kbd><img src="assets/hjy1nwe3o2.png" width="80%"></kbd></p>
 
@@ -2114,7 +2132,8 @@
 
 <a id="node-153vzn2"></a>
 
-###### Phân phối và biến động trung bình mẫu
+###### t distribution — motivation: estimating variance of the sample mean
+<sub>Phân phối t — động lực: ước lượng phương sai của trung bình mẫu</sub>
 
 <p align="center"><kbd><img src="assets/h7e5i0wibo.png" width="80%"></kbd></p>
 
@@ -2194,13 +2213,14 @@
 > **💡 Deeper notes**
 > - Khi thay thế hằng số σ bằng độ lệch chuẩn mẫu S, mẫu số trở thành một biến ngẫu nhiên. Vì vậy, phân phối của tỉ số này không còn là phân phối chuẩn nữa mà phụ thuộc vào phân phối của S và tính độc lập giữa X̄ và S² (đặc trưng của mẫu từ phân phối chuẩn), dẫn đến phân phối t với (n - 1) bậc tự do.
 
-**🔗 See also:** [Kiểm định LRT cho trung bình](./82_method_of_finding_tests.md#node-ouhenhy) · [Pooled Estimator and Student t Distribution](./111_2_introduction_one_way_anova.md#node-680r0w1) · [Testing Linear Combinations of Means](./111_2_introduction_one_way_anova.md#node-gjyj05b)
+**🔗 See also:** [Example 8.2.8 — one-sided component test](./82_method_of_finding_tests.md#node-ouhenhy) · [Theorem 11.2.6 — pooled variance estimator and Student t distribution](./111_2_introduction_one_way_anova.md#node-680r0w1) · [Theorem 11.2.6 — deriving the t-test via likelihood ratio test](./111_2_introduction_one_way_anova.md#node-gjyj05b)
 
 <br>
 
 <a id="node-iwzyu9l"></a>
 
-###### Suy diễn phân phối t
+###### t distribution — derivation of the studentised sample mean statistic
+<sub>Phân phối t — biến đổi thống kê trung bình mẫu chuẩn hóa theo S</sub>
 
 <p align="center"><kbd><img src="assets/vcmhn3i47.png" width="80%"></kbd></p>
 
@@ -2312,13 +2332,14 @@
 > **💡 Deeper notes**
 > - Trong bài toán cụ thể này, bậc tự do p của biến ngẫu nhiên Chi-bình phương V ở mẫu số chính là p = n - 1.
 
-**🔗 See also:** [Tính chất Trung bình & Phương sai mẫu](#node-aytwme7)
+**🔗 See also:** [Theorem 5.3.1 — statement and properties of sample mean and variance](#node-aytwme7)
 
 <br>
 
 <a id="node-isdevob"></a>
 
-###### Phân phối t của Student
+###### t distribution — definition and PDF of Student's t distribution
+<sub>Phân phối t — định nghĩa và PDF của phân phối t của Student</sub>
 
 <p align="center"><kbd><img src="assets/r22vor23fbe.png" width="80%"></kbd></p>
 
@@ -2369,13 +2390,14 @@
 > **💡 Deeper notes**
 > - Trường hợp p = 1 chính xác là phân phối Cauchy chuẩn (standard Cauchy) với tham số vị trí θ = 0 và tham số tỉ lệ γ = 1.
 
-**🔗 See also:** [Kiểm định hợp-giao cỡ α](./83_methods_of_evaluating_test.md#node-aruspge) · [Tối ưu hóa kỳ vọng độ dài](./93_methods_of_evaluating_interval_estimators.md#node-cu30bvl) · [Phân phối Cauchy](./33_continuous_distribution.md#node-sy5tj8j)
+**🔗 See also:** [Example 8.3.8 — evaluating size for union-intersection test](./83_methods_of_evaluating_test.md#node-aruspge) · [Pivotal intervals — minimizing expected length with t pivot](./93_methods_of_evaluating_interval_estimators.md#node-cu30bvl) · [Cauchy distribution — pdf validity and nonexistence of mean](./33_continuous_distribution.md#node-sy5tj8j)
 
 <br>
 
 <a id="node-5eltn4g"></a>
 
-###### Derive pdf của phân phối t-Student
+###### t distribution — derivation of the PDF via bivariate transformation
+<sub>Phân phối t — tìm PDF thông qua phép biến đổi hai chiều</sub>
 
 > ▶ **Video 6–7/7** bắt đầu ở note này (note 16/21) · [↑ Video 5](#node-qx3kch2) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -2704,13 +2726,14 @@
 > **💡 Deeper notes**
 > - Nếu rút gọn thêm cụm hằng số (hạ 2^{(p+1)/2} từ tử số của [2/(1+t^2/p)]^{(p+1)/2} xuống triệt tiêu với 2^{1/2} và 2^{p/2} ở mẫu), bạn sẽ thu được trực tiếp dạng rút gọn kinh điển của hàm mật độ Student-t.
 
-**🔗 See also:** [Hàm Gamma và Phân phối Gamma](./33_continuous_distribution.md#node-xt1ypib)
+**🔗 See also:** [Gamma distribution — pdf and scale parameter transformation](./33_continuous_distribution.md#node-xt1ypib)
 
 <br>
 
 <a id="node-ouu5cht"></a>
 
-###### Giới hạn momen phân phối t
+###### t distribution — moments and non-existence of MGF
+<sub>Phân phối t — các mô-men và sự không tồn tại của hàm MGF</sub>
 
 <p align="center"><kbd><img src="assets/rkmoi7hubdh.png" width="80%"></kbd></p>
 
@@ -2752,13 +2775,14 @@
 > **💡 Deeper notes**
 > - Về mặt toán học, hàm mgf M(t) = E[e^(tX)] không tồn tại với t khác 0 vì phân phối t là phân phối đuôi dày (heavy-tailed, mật độ suy giảm theo hàm đa thức bậc âm thay vì hàm mũ âm), khiến e^(tX)f(x) phân kỳ khi tích phân ra vô cùng.
 
-**🔗 See also:** [Kiểm định hợp-giao cỡ α](./83_methods_of_evaluating_test.md#node-aruspge)
+**🔗 See also:** [Example 8.3.8 — evaluating size for union-intersection test](./83_methods_of_evaluating_test.md#node-aruspge)
 
 <br>
 
 <a id="node-dl1mlxm"></a>
 
-###### Phân phối F: Tỉ lệ phương sai
+###### F distribution — motivation: comparing population variances via sample variances
+<sub>Phân phối F — động lực: so sánh phương sai tổng thể qua phương sai mẫu</sub>
 
 <p align="center"><kbd><img src="assets/7tlnh2e8wx5.png" width="80%"></kbd></p>
 
@@ -2807,7 +2831,8 @@
 
 <a id="node-hd9jnpj"></a>
 
-###### Phân phối F và Đối xứng Cầu
+###### F distribution — definition and PDF of Snedecor's F distribution
+<sub>Phân phối F — định nghĩa và PDF của phân phối F của Snedecor</sub>
 
 <p align="center"><kbd><img src="assets/mqv389ctaxp.png" width="80%"></kbd></p>
 
@@ -2842,13 +2867,14 @@
 > - Để dẫn xuất hàm pdf của F, ta quy về tìm phân phối của tỉ số biến dạng (U/p)/(V/q) với U ~ Chi²(p) và V ~ Chi²(q) độc lập (ở đây p = n-1, q = m-1 do (n-1)S_X²/σ_X² ~ Chi²(n-1)).
 > - Trường hợp đặc biệt nhắc tới trong sách là khi bậc tự do tử số p = 1: nếu T ~ t_q thì T² ~ F_{1, q}.
 
-**🔗 See also:** [Section 11.3 Simple Linear Regression](./113_simple_linear_regression.md#node-0czbau8)
+**🔗 See also:** [Inference for β — hypothesis testing that slope equals zero](./113_simple_linear_regression.md#node-0czbau8)
 
 <br>
 
 <a id="node-ydb31kk"></a>
 
-###### Phân phối F và phương sai
+###### F distribution — expectation and estimating the variance ratio
+<sub>Phân phối F — kỳ vọng và ước lượng tỉ lệ phương sai</sub>
 
 <p align="center"><kbd><img src="assets/4j73ps0pq9.png" width="80%"></kbd></p>
 
@@ -3086,7 +3112,8 @@
 
 <a id="node-85e946b"></a>
 
-###### Tính chất phân phối F và t
+###### Theorem 5.3.8 — relations between F, t, and beta distributions
+<sub>Định lý 5.3.8 — mối liên hệ giữa phân phối F, t và beta</sub>
 
 <p align="center"><kbd><img src="assets/bjahnif90f7.png" width="80%"></kbd></p>
 
@@ -3119,7 +3146,7 @@
 > - Các tính chất này bắt nguồn trực tiếp từ định nghĩa F = (U/p) / (V/q) với U ~ χ²_p và V ~ χ²_q độc lập; việc nghịch đảo phép chia hiển nhiên hoán đổi vai trò của hai biến χ² và bậc tự do tương ứng.
 > - Tính chất b suy ra từ định nghĩa t_q = Z / √(V/q), khi bình phương ta có Z² ~ χ²_1 ở tử số, dẫn đến phân phối F_{1,q}.
 
-**🔗 See also:** [Section 11.3 Simple Linear Regression](./113_simple_linear_regression.md#node-0czbau8)
+**🔗 See also:** [Inference for β — hypothesis testing that slope equals zero](./113_simple_linear_regression.md#node-0czbau8)
 
 <br>
 
