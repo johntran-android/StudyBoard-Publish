@@ -12,17 +12,23 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Các nguyên lý nén dữ liệu](#node-3s5h85u) |
-| 2 | [Nguyên lý bất biến thang đo](#node-qhldzcs) |
-| 3 | [Nguyên lý Bất biến Hình thức](#node-mu8r3fm) |
-| 4 | [Equivariance: Phép đo và Hình thức](#node-iabxfgy) |
-| 5 | [Ước lượng tham số p](#node-67429qw) |
-| 6 | [Lợi ích nguyên lí equivariance](#node-dwegalb) |
-| 7 | [Định Nghĩa Nhóm Biến Đổi](#node-j4z5s9s) |
-| 8 | [Xác minh nhóm biến đổi](#node-3qm392m) |
-| 9 | [Nguyên lý Equivariance và Bất biến](#node-m5cxy5p) |
-| 10 | [Bất biến vị trí chuẩn](#node-ciq8wo3) |
-| 11 | [Nguyên lý Equivariance: Bất biến hình thức](#node-a042o1g) |
+| | **The equivariance principle** · Nguyên lý equivariance |
+| 1 | [Equivariance principle — motivation: comparison with sufficiency and likelihood](#node-3s5h85u)<br><sub>Nguyên lý equivariance — động lực: so sánh với tính đủ và hợp lý</sub> |
+| 2 | [Equivariance principle — concept: measurement equivariance](#node-qhldzcs)<br><sub>Nguyên lý equivariance — khái niệm: bất biến thang đo</sub> |
+| 3 | [Equivariance principle — concept: formal invariance](#node-mu8r3fm)<br><sub>Nguyên lý equivariance — khái niệm: bất biến hình thức</sub> |
+| 4 | [Equivariance principle — definition: combining measurement and formal equivariance](#node-iabxfgy)<br><sub>Nguyên lý equivariance — định nghĩa: kết hợp bất biến thang đo và hình thức</sub> |
+| | **Example 6.4.1 — Binomial parameter estimation** · Ví dụ 6.4.1 — Ước lượng tham số nhị thức |
+| 5 | [Example 6.4.1 — setup: estimating p using successes or failures](#node-67429qw)<br><sub>Ví dụ 6.4.1 — thiết lập: ước lượng p dùng số thành công hoặc thất bại</sub> |
+| 6 | [Example 6.4.1 — benefit: restriction on estimator values](#node-dwegalb)<br><sub>Ví dụ 6.4.1 — lợi ích: thu hẹp tập giá trị của ước lượng</sub> |
+| | **Definition 6.4.1 — Group of transformations** · Định nghĩa 6.4.1 — Nhóm các phép biến đổi |
+| 7 | [Definition 6.4.1 — definition: group of transformations on sample space](#node-j4z5s9s)<br><sub>Định nghĩa 6.4.1 — định nghĩa: nhóm các phép biến đổi trên không gian mẫu</sub> |
+| 8 | [Definition 6.4.1 — example: verifying group properties for binomial transformation](#node-3qm392m)<br><sub>Định nghĩa 6.4.1 — ví dụ: kiểm tra tính chất nhóm cho phép biến đổi nhị thức</sub> |
+| | **Definition 6.4.2 — Invariant family of distributions** · Định nghĩa 6.4.2 — Họ phân phối bất biến |
+| 9 | [Definition 6.4.2 — definition: invariance of a family under transformation group](#node-m5cxy5p)<br><sub>Định nghĩa 6.4.2 — định nghĩa: tính bất biến của họ dưới nhóm biến đổi</sub> |
+| | **Example 6.4.2 — Normal location invariance** · Ví dụ 6.4.2 — Tính bất biến vị trí chuẩn |
+| 10 | [Example 6.4.2 — concept: location invariance for normal distribution](#node-ciq8wo3)<br><sub>Ví dụ 6.4.2 — khái niệm: tính bất biến vị trí cho phân phối chuẩn</sub> |
+| | **Formal invariance in data reduction** · Tính bất biến hình thức trong nén dữ liệu |
+| 11 | [Formal invariance — meaning: role in data reduction and inference constraints](#node-a042o1g)<br><sub>Bất biến hình thức — ý nghĩa: vai trò trong nén dữ liệu và ràng buộc suy luận</sub> |
 
 ---
 
@@ -32,7 +38,8 @@
 
 <a id="node-3s5h85u"></a>
 
-## Các nguyên lý nén dữ liệu
+## Equivariance principle — motivation: comparison with sufficiency and likelihood
+<sub>Nguyên lý equivariance — động lực: so sánh với tính đủ và hợp lý</sub>
 
 <p align="center"><kbd><img src="assets/tqmzkoj1pwe.png" width="80%"></kbd></p>
 
@@ -79,7 +86,8 @@
 
 <a id="node-qhldzcs"></a>
 
-### Nguyên lý bất biến thang đo
+### Equivariance principle — concept: measurement equivariance
+<sub>Nguyên lý equivariance — khái niệm: bất biến thang đo</sub>
 
 <p align="center"><kbd><img src="assets/cy71iuzclav.png" width="80%"></kbd></p>
 
@@ -103,7 +111,8 @@
 
 <a id="node-mu8r3fm"></a>
 
-#### Nguyên lý Bất biến Hình thức
+#### Equivariance principle — concept: formal invariance
+<sub>Nguyên lý equivariance — khái niệm: bất biến hình thức</sub>
 
 <p align="center"><kbd><img src="assets/w8viw0vh1xh.png" width="80%"></kbd></p>
 
@@ -138,7 +147,8 @@
 
 <a id="node-iabxfgy"></a>
 
-##### Equivariance: Phép đo và Hình thức
+##### Equivariance principle — definition: combining measurement and formal equivariance
+<sub>Nguyên lý equivariance — định nghĩa: kết hợp bất biến thang đo và hình thức</sub>
 
 <p align="center"><kbd><img src="assets/lqplrt3se0s.png" width="80%"></kbd></p>
 
@@ -152,7 +162,8 @@
 
 <a id="node-67429qw"></a>
 
-###### Ước lượng tham số p
+###### Example 6.4.1 — setup: estimating p using successes or failures
+<sub>Ví dụ 6.4.1 — thiết lập: ước lượng p dùng số thành công hoặc thất bại</sub>
 
 <p align="center"><kbd><img src="assets/0mnj0zo3jwwl.png" width="80%"></kbd></p>
 
@@ -377,7 +388,8 @@
 
 <a id="node-dwegalb"></a>
 
-###### Lợi ích nguyên lí equivariance
+###### Example 6.4.1 — benefit: restriction on estimator values
+<sub>Ví dụ 6.4.1 — lợi ích: thu hẹp tập giá trị của ước lượng</sub>
 
 <p align="center"><kbd><img src="assets/r35822nbp0n.png" width="80%"></kbd></p>
 
@@ -429,7 +441,8 @@
 
 <a id="node-j4z5s9s"></a>
 
-###### Định Nghĩa Nhóm Biến Đổi
+###### Definition 6.4.1 — definition: group of transformations on sample space
+<sub>Định nghĩa 6.4.1 — định nghĩa: nhóm các phép biến đổi trên không gian mẫu</sub>
 
 <p align="center"><kbd><img src="assets/qlzs8k3r35.png" width="80%"></kbd></p>
 
@@ -467,7 +480,8 @@
 
 <a id="node-3qm392m"></a>
 
-###### Xác minh nhóm biến đổi
+###### Definition 6.4.1 — example: verifying group properties for binomial transformation
+<sub>Định nghĩa 6.4.1 — ví dụ: kiểm tra tính chất nhóm cho phép biến đổi nhị thức</sub>
 
 <p align="center"><kbd><img src="assets/c09xl76t6g.png" width="80%"></kbd></p>
 
@@ -520,7 +534,8 @@
 
 <a id="node-m5cxy5p"></a>
 
-###### Nguyên lý Equivariance và Bất biến
+###### Definition 6.4.2 — definition: invariance of a family under transformation group
+<sub>Định nghĩa 6.4.2 — định nghĩa: tính bất biến của họ dưới nhóm biến đổi</sub>
 
 <p align="center"><kbd><img src="assets/brsltf6e59.png" width="80%"></kbd></p>
 
@@ -575,7 +590,8 @@
 
 <a id="node-ciq8wo3"></a>
 
-###### Bất biến vị trí chuẩn
+###### Example 6.4.2 — concept: location invariance for normal distribution
+<sub>Ví dụ 6.4.2 — khái niệm: tính bất biến vị trí cho phân phối chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/7w03f47qogw.png" width="80%"></kbd></p>
 
@@ -588,7 +604,8 @@
 
 <a id="node-a042o1g"></a>
 
-###### Nguyên lý Equivariance: Bất biến hình thức
+###### Formal invariance — meaning: role in data reduction and inference constraints
+<sub>Bất biến hình thức — ý nghĩa: vai trò trong nén dữ liệu và ràng buộc suy luận</sub>
 
 <p align="center"><kbd><img src="assets/ffevc4tv6p8.png" width="80%"></kbd></p>
 
