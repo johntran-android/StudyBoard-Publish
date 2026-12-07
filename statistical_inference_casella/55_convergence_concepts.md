@@ -3,6 +3,64 @@
 📊 **Progress:** `42` Notes | `52` Screenshots | `4` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**42 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 42 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Khái niệm hội tụ](#node-0pl1tf2) |
+| 2 | [Hội tụ xác suất](#node-ybskg1i) |
+| 3 | [Luật số lớn yếu WLLN](#node-j5m3pa1) |
+| 4 | [WLLN và nhất quán](#node-fvhedp5) |
+| 5 | [Tính nhất quán của phương sai mẫu](#node-0qd6k83) |
+| 6 | [Định lý ánh xạ liên tục](#node-4nopzwp) |
+| 7 | [Tính nhất quán và chệch S](#node-5z4hn2f) |
+| 8 | [Hội tụ hầu chắc](#node-jayixv4) |
+| 9 | [Hội tụ hầu chắc](#node-1z9xvgn) |
+| 10 | [Hội tụ xác suất không hầu chắc](#node-58ihfld) |
+| 11 | [Hội tụ hầu chắc chắn](#node-mmaekd6) |
+| 12 | [Định luật số lớn mạnh](#node-vfj18l8) |
+| 13 | [Luật số lớn mạnh](#node-0yeml4r) |
+| 14 | [Hội tụ theo phân phối](#node-ok89lxf) |
+| 15 | [X(n) hội tụ xác suất](#node-4c1bzlu) |
+| 16 | [Hội tụ xác suất và phân phối](#node-dhadrsn) |
+| 17 | [Hội tụ xác suất sang phân phối](#node-f944h0i) |
+| 18 | [Hội tụ xác suất và phân phối](#node-wqcasc6) |
+| 19 | [CLT - Định lý giới hạn trung tâm](#node-32vkewg) |
+| 20 | [Định lý Giới hạn Trung tâm](#node-efueime) |
+| 21 | [Proof of Theorem 5.5.14](#node-yzn3dv1) |
+| 22 | [Khai triển Taylor MGF Moment](#node-o94eaek) |
+| 23 | [Định lý Taylor](#node-pv5v3rp) |
+| 24 | [Stronger Central Limit Theorem](#node-yngnkwh) |
+| 25 | [Xấp xỉ Chuẩn Nhị thức Âm](#node-z9v0fvw) |
+| 26 | [Định lý Slutsky](#node-uwbmbt7) |
+| 27 | [Ước lượng Odds và Delta Method](#node-q6etf0o) |
+| 28 | [Khai triển Taylor](#node-kd4hd37) |
+| 29 | [Xấp xỉ kỳ vọng Taylor](#node-o8nor00) |
+| 30 | [Công thức phương sai hàm](#node-pkuyin2) |
+| 31 | [Phương sai Tỷ lệ Odd](#node-44z7xj9) |
+| 32 | [Xấp xỉ kì vọng phương sai](#node-mpw7a57) |
+| 33 | [Phương pháp Delta](#node-lo99k23) |
+| 34 | [Phương pháp Delta 1/X̄](#node-1zfrnml) |
+| 35 | [Ước lượng Tham số Slutsky](#node-o60d9cf) |
+| 36 | [Chia ước lượng phương sai](#node-01ynaew) |
+| 37 | [Delta method bậc hai](#node-0zbphvb) |
+| 38 | [Mở rộng Delta đa biến](#node-ratw2n8) |
+| 39 | [Đạo hàm riêng tỉ lệ](#node-475o694) |
+| 40 | [Xấp xỉ Mean Variance Tỉ số](#node-oj905vr) |
+| 41 | [CLT ước lượng tỉ số](#node-w9x29p6) |
+| 42 | [Phương pháp Delta Đa biến](#node-7o5yh86) |
+
+</details>
+
+---
+
 <a id="node-tqtc86o"></a>
 
 <br>
