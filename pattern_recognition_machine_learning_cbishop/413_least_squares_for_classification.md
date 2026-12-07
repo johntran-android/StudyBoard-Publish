@@ -12,13 +12,17 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Least Squares for Classification](#node-x9x7ogh) | [▶ Video 1](https://www.youtube.com/watch?v=PN_OLQMByOU) |
-| 2 | [Multi-Class Linear Discriminant Functions](#node-he440qv) |  |
-| 3 | [Sum-of-Squares Error Matrix Form](#node-qd3bhn2) | [▶ Video 2](https://www.youtube.com/watch?v=AvNmmtQ7ZiA) |
-| 4 | [Least Squares Discriminant Function](#node-uez5xzu) | [▶ Video 3](https://www.youtube.com/watch?v=CsOAZYm9BHE)<br><sub>Cách tính đạo hàm ma trận để tìm nghiệm W̃ = X̃⁺T?</sub> |
-| 5 | [Linear Constraints in Least-Squares](#node-rcpu27f) |  |
-| 6 | [Least Squares for Classification](#node-juvn8qj) | [▶ Video 4](https://www.youtube.com/watch?v=D1LgZ77Hxgs)<br><sub>Dự đoán "Quá đúng" lại bị SSE phạt nặng, hạn chế của mô hình phân loại tuyến tính theo least square</sub> |
-| 7 | [Limitations of Least Squares Classification](#node-axnutml) | [▶ Video 5](https://www.youtube.com/watch?v=TSv9sh-O1Os) |
+| | **Section 4.1.3 — Least squares motivation** · Mục 4.1.3 — Động lực áp dụng bình phương tối thiểu | |
+| 1 | [Motivation — analogy with linear regression and decision theory](#node-x9x7ogh)<br><sub>Động lực — tương quan với hồi quy tuyến tính và lý thuyết quyết định</sub> | [▶ Video 1](https://www.youtube.com/watch?v=PN_OLQMByOU)<br><sub>Least Squares for Classification — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Section 4.1.3 — Closed-form parameter solution** · Mục 4.1.3 — Nghiệm tham số dạng đóng | |
+| 2 | [Closed-form solution — vector and matrix formulation](#node-he440qv)<br><sub>Nghiệm dạng đóng — biểu diễn dạng vector và ma trận</sub> |  |
+| 3 | [Closed-form solution — sum-of-squares error matrix form](#node-qd3bhn2)<br><sub>Nghiệm dạng đóng — dạng ma trận hàm sai số tổng bình phương</sub> | [▶ Video 2](https://www.youtube.com/watch?v=AvNmmtQ7ZiA)<br><sub>Sum-of-Squares Error Matrix Form — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 4 | [Closed-form solution — minimisation via matrix differentiation](#node-uez5xzu)<br><sub>Nghiệm dạng đóng — cực tiểu hóa qua đạo hàm ma trận</sub> | [▶ Video 3](https://www.youtube.com/watch?v=CsOAZYm9BHE)<br><sub>Cách tính đạo hàm ma trận để tìm nghiệm W̃ = X̃⁺T?</sub> |
+| | **Section 4.1.3 — Probabilistic interpretation issues** · Mục 4.1.3 — Vấn đề diễn giải xác suất | |
+| 5 | [Probabilistic issues — failure to produce valid probabilities](#node-rcpu27f)<br><sub>Vấn đề xác suất — không tạo ra phân phối xác suất hợp lệ</sub> |  |
+| | **Section 4.1.3 — Limitations of least squares** · Mục 4.1.3 — Hạn chế của bình phương tối thiểu | |
+| 6 | [Limitations (1/2) — sensitivity to outliers](#node-juvn8qj)<br><sub>Hạn chế (1/2) — nhạy cảm với điểm ngoại lai</sub> | [▶ Video 4](https://www.youtube.com/watch?v=D1LgZ77Hxgs)<br><sub>Dự đoán "Quá đúng" lại bị SSE phạt nặng, hạn chế của mô hình phân loại tuyến tính theo least square</sub> |
+| 7 | [Limitations (2/2) — masking problem and lack of robustness](#node-axnutml)<br><sub>Hạn chế (2/2) — hiện tượng che lấp và thiếu tính vững</sub> | [▶ Video 5](https://www.youtube.com/watch?v=TSv9sh-O1Os)<br><sub>Limitations of Least Squares Classification — Pattern Recognition Machine Learning_C.Bishop</sub> |
 
 ---
 
@@ -28,7 +32,8 @@
 
 <a id="node-x9x7ogh"></a>
 
-## Least Squares for Classification
+## Motivation — analogy with linear regression and decision theory
+<sub>Động lực — tương quan với hồi quy tuyến tính và lý thuyết quyết định</sub>
 
 > ▶ **Video 1/5** bắt đầu ở note này (note 1/7) · [Video 2 ↓](#node-qd3bhn2) · [🗺️ Bản đồ](#ban-do)
 
@@ -176,13 +181,14 @@
 > - Trong lý thuyết quyết định (decision theory), nghiệm tối ưu cho hàm mất mát bình phương (squared loss) luôn là kỳ vọng có điều kiện E[t|x] với mọi phân phối, không bắt buộc phải có giả định phân phối chuẩn (phân phối chuẩn chỉ dùng để suy ra bình phương tối thiểu từ góc nhìn Maximum Likelihood).
 > - Một tính chất thú vị được Bishop phân tích ở các dòng tiếp theo trong sách: nếu mô hình tuyến tính có hệ số tự do (bias/intercept), tổng các dự đoán vẫn sẽ luôn bằng 1 với mọi x, nhưng từng giá trị riêng lẻ y_k(x) vẫn có thể bị âm hoặc lớn hơn 1.
 
-**🔗 See also:** [K-Class Linear Discriminant Functions](./412_multiple_class.md#node-yhoheyw)
+**🔗 See also:** [K-class discriminant — definition and decision boundaries](./412_multiple_class.md#node-yhoheyw)
 
 <br>
 
 <a id="node-he440qv"></a>
 
-### Multi-Class Linear Discriminant Functions
+### Closed-form solution — vector and matrix formulation
+<sub>Nghiệm dạng đóng — biểu diễn dạng vector và ma trận</sub>
 
 <p align="center"><kbd><img src="assets/h1syc45w2qs.png" width="80%"></kbd></p>
 
@@ -230,7 +236,8 @@
 
 <a id="node-qd3bhn2"></a>
 
-#### Sum-of-Squares Error Matrix Form
+#### Closed-form solution — sum-of-squares error matrix form
+<sub>Nghiệm dạng đóng — dạng ma trận hàm sai số tổng bình phương</sub>
 
 > ▶ **Video 2/5** bắt đầu ở note này (note 3/7) · [↑ Video 1](#node-x9x7ogh) · [Video 3 ↓](#node-uez5xzu) · [🗺️ Bản đồ](#ban-do)
 
@@ -366,7 +373,8 @@
 
 <a id="node-uez5xzu"></a>
 
-##### Least Squares Discriminant Function
+##### Closed-form solution — minimisation via matrix differentiation
+<sub>Nghiệm dạng đóng — cực tiểu hóa qua đạo hàm ma trận</sub>
 
 > ▶ **Video 3/5** bắt đầu ở note này (note 4/7) · [↑ Video 2](#node-qd3bhn2) · [Video 4 ↓](#node-juvn8qj) · [🗺️ Bản đồ](#ban-do)
 
@@ -552,13 +560,14 @@
 > **💡 Deeper notes**
 > - Ma trận tích $\widetilde{\mathbf{X}}^{\mathrm{T}}\widetilde{\mathbf{X}}$ nói chung luôn là nửa xác định dương (positive semi-definite); nó chỉ xác định dương (positive definite) chặt chẽ khi $\widetilde{\mathbf{X}}$ có các cột độc lập tuyến tính (full column rank) như bạn đã chú thích ở bước khả nghịch.
 
-**🔗 See also:** [Đạo hàm Trace Ma trận](./appendix_c_matrices.md#node-0oculhd) · [Đạo hàm hàm vết ma trận](./appendix_c_matrices.md#node-f8fc5lg)
+**🔗 See also:** [Matrix derivatives — derivative of trace of matrix product](./appendix_c_matrices.md#node-0oculhd) · [Matrix derivatives — derivative of quadratic trace expressions](./appendix_c_matrices.md#node-f8fc5lg)
 
 <br>
 
 <a id="node-rcpu27f"></a>
 
-###### Linear Constraints in Least-Squares
+###### Probabilistic issues — failure to produce valid probabilities
+<sub>Vấn đề xác suất — không tạo ra phân phối xác suất hợp lệ</sub>
 
 <p align="center"><kbd><img src="assets/snutq5x02rc.png" width="80%"></kbd></p>
 
@@ -574,7 +583,8 @@
 
 <a id="node-juvn8qj"></a>
 
-###### Least Squares for Classification
+###### Limitations (1/2) — sensitivity to outliers
+<sub>Hạn chế (1/2) — nhạy cảm với điểm ngoại lai</sub>
 
 > ▶ **Video 4/5** bắt đầu ở note này (note 6/7) · [↑ Video 3](#node-uez5xzu) · [Video 5 ↓](#node-axnutml) · [🗺️ Bản đồ](#ban-do)
 
@@ -672,7 +682,8 @@
 
 <a id="node-axnutml"></a>
 
-###### Limitations of Least Squares Classification
+###### Limitations (2/2) — masking problem and lack of robustness
+<sub>Hạn chế (2/2) — hiện tượng che lấp và thiếu tính vững</sub>
 
 > ▶ **Video 5/5** bắt đầu ở note này (note 7/7) · [↑ Video 4](#node-juvn8qj) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
