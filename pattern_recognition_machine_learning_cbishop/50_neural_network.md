@@ -12,9 +12,11 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Adapting Basis Functions to Data](#node-86zmt42) |
-| 2 | [Multilayer Perceptron and Adaptive Basis Functions](#node-1woqg8x) |
-| 3 | [Neural Network Models Overview](#node-l5has0a) |
+| | **Adaptive basis functions** · Hàm cơ sở thích nghi |
+| 1 | [Adaptive basis functions — motivation and comparison with SVM](#node-86zmt42)<br><sub>Hàm cơ sở thích nghi — động lực và so sánh với SVM</sub> |
+| 2 | [Adaptive basis functions — multilayer perceptron approach and trade-offs](#node-1woqg8x)<br><sub>Hàm cơ sở thích nghi — tiếp cận perceptron đa tầng và các đánh đổi</sub> |
+| | **Chapter 5 overview** · Tổng quan Chương 5 |
+| 3 | [Chapter 5 overview — road map of topics](#node-l5has0a)<br><sub>Tổng quan Chương 5 — lộ trình các chủ đề</sub> |
 
 ---
 
@@ -24,7 +26,8 @@
 
 <a id="node-86zmt42"></a>
 
-## Adapting Basis Functions to Data
+## Adaptive basis functions — motivation and comparison with SVM
+<sub>Hàm cơ sở thích nghi — động lực và so sánh với SVM</sub>
 
 <p align="center"><kbd><img src="assets/654k5xb6s8h.png" width="80%"></kbd></p>
 
@@ -82,7 +85,8 @@
 
 <a id="node-1woqg8x"></a>
 
-### Multilayer Perceptron and Adaptive Basis Functions
+### Adaptive basis functions — multilayer perceptron approach and trade-offs
+<sub>Hàm cơ sở thích nghi — tiếp cận perceptron đa tầng và các đánh đổi</sub>
 
 <p align="center"><kbd><img src="assets/jfo2qroubce.png" width="80%"></kbd></p>
 
@@ -118,7 +122,8 @@
 
 <a id="node-l5has0a"></a>
 
-#### Neural Network Models Overview
+#### Chapter 5 overview — road map of topics
+<sub>Tổng quan Chương 5 — lộ trình các chủ đề</sub>
 
 <p align="center"><kbd><img src="assets/a1qkntnx0v.png" width="80%"></kbd></p>
 
