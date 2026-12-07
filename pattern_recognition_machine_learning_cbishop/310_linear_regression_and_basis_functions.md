@@ -13,12 +13,15 @@
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | 1 | [3.1.0 Linear Regression and Basis Functions](#node-djmqx0o) | [▶ Video 1](https://www.youtube.com/watch?v=N2py3U9LNrY) |
-| 2 | [Predicting Values and Linear Models](#node-btnn2z0) | [▶ Video 2](https://www.youtube.com/watch?v=_xIqFZNeKYE) · [▶ Video 3](https://www.youtube.com/watch?v=jg-WZOiNjuk)<br><sub>Tại sao dự đoán tối ưu với Squared Loss lại là Et\|x?</sub> |
-| 3 | [Linear Basis Function Models](#node-c0z2r6r) |  |
-| 4 | [Bias Parameter and Basis Function](#node-6p1u6u8) |  |
-| 5 | [Gaussian Basis Functions](#node-2e9r7fm) |  |
-| 6 | [Sigmoidal and Tanh Functions](#node-lkqg58h) |  |
-| 7 | [Fourier Basis and Wavelets](#node-4gh1zj2) |  |
+| | **Introduction — Regression and predictive distribution** · Mở đầu — Hồi quy và phân phối dự đoán | |
+| 2 | [Introduction — problem setup and predictive distribution](#node-btnn2z0)<br><sub>Mở đầu — đặt bài toán và phân phối dự đoán</sub> | [▶ Video 2](https://www.youtube.com/watch?v=_xIqFZNeKYE) · [▶ Video 3](https://www.youtube.com/watch?v=jg-WZOiNjuk)<br><sub>Predicting Values and Linear Models — Pattern Recognition Machine Learning_C.Bishop</sub><br><sub>Tại sao dự đoán tối ưu với Squared Loss lại là Et\|x?</sub> |
+| | **Linear basis function models** · Mô hình hàm cơ sở tuyến tính | |
+| 3 | [Basis models — definition and nonlinear extension](#node-c0z2r6r)<br><sub>Mô hình cơ sở — định nghĩa và mở rộng phi tuyến</sub> |  |
+| 4 | [Basis models — bias parameter and vector formulation](#node-6p1u6u8)<br><sub>Mô hình cơ sở — tham số chệch và dạng vector</sub> |  |
+| | **Common basis functions** · Các hàm cơ sở phổ biến | |
+| 5 | [Basis functions — polynomial and Gaussian basis functions](#node-2e9r7fm)<br><sub>Hàm cơ sở — hàm cơ sở đa thức và Gaussian</sub> |  |
+| 6 | [Basis functions — sigmoidal and hyperbolic tangent functions](#node-lkqg58h)<br><sub>Hàm cơ sở — hàm sigmoid và tanh</sub> |  |
+| 7 | [Basis functions — fourier basis and general framework setup](#node-4gh1zj2)<br><sub>Hàm cơ sở — cơ sở Fourier và thiết lập khuôn khổ chung</sub> |  |
 
 ---
 
@@ -69,7 +72,8 @@
 
 <a id="node-btnn2z0"></a>
 
-## Predicting Values and Linear Models
+## Introduction — problem setup and predictive distribution
+<sub>Mở đầu — đặt bài toán và phân phối dự đoán</sub>
 
 > ▶ **Video 2–3/3** bắt đầu ở note này (note 2/7) · [↑ Video 1](#node-djmqx0o) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -357,13 +361,14 @@
 > **💡 Deeper notes**
 > - Cần lưu ý rằng trong Bishop (Mục 1.5.5), kết quả nghiệm tối ưu cho squared loss là conditional expectation E[t|x] là kết quả thuần túy của lý thuyết quyết định xác suất (Decision Theory) trên phân phối đồng thời p(x, t), không bắt buộc phải xuất phát từ góc nhìn Bayesian về tham số. Phân phối p(t|x) có thể thu được bằng Maximum Likelihood (Frequentist) hoặc bằng cách tích phân triệt tiêu tham số (Bayesian predictive distribution) thì nghiệm tối ưu dưới hàm squared loss vẫn luôn là mean của phân phối này.
 
-**🔗 See also:** [Optimal Prediction with Gaussian Noise](./311_maximum_likelihood_and_least_squares.md#node-wsglxqn)
+**🔗 See also:** [Gaussian noise — optimal prediction under squared loss](./311_maximum_likelihood_and_least_squares.md#node-wsglxqn)
 
 <br>
 
 <a id="node-c0z2r6r"></a>
 
-### Linear Basis Function Models
+### Basis models — definition and nonlinear extension
+<sub>Mô hình cơ sở — định nghĩa và mở rộng phi tuyến</sub>
 
 <p align="center"><kbd><img src="assets/wyve7do5ve.png" width="80%"></kbd></p>
 
@@ -407,7 +412,8 @@
 
 <a id="node-6p1u6u8"></a>
 
-#### Bias Parameter and Basis Function
+#### Basis models — bias parameter and vector formulation
+<sub>Mô hình cơ sở — tham số chệch và dạng vector</sub>
 
 <p align="center"><kbd><img src="assets/paqenetxj5.png" width="80%"></kbd></p>
 
@@ -446,13 +452,14 @@
 > **💡 Deeper notes**
 > - Dù mô hình y(x, w) = w^T phi(x) có thể phi tuyến đối với biến đầu vào x thông qua các basis functions phi(x), nó vẫn được gọi là 'Linear Basis Function Model' vì nó hoàn toàn tuyến tính đối với vector trọng số w.
 
-**🔗 See also:** [Likelihood and Error Functions](./311_maximum_likelihood_and_least_squares.md#node-urnjdcs) · [Section 3.3.3 Equivalent Kernel](./333_equivalent_kernel.md#node-qgf9klh)
+**🔗 See also:** [MLE for w — (1/2): log-likelihood and sum-of-squares error](./311_maximum_likelihood_and_least_squares.md#node-urnjdcs) · [Section 3.3.3 — derivation of the equivalent kernel](./333_equivalent_kernel.md#node-qgf9klh)
 
 <br>
 
 <a id="node-2e9r7fm"></a>
 
-##### Gaussian Basis Functions
+##### Basis functions — polynomial and Gaussian basis functions
+<sub>Hàm cơ sở — hàm cơ sở đa thức và Gaussian</sub>
 
 <p align="center"><kbd><img src="assets/12ucbwibcnm.png" width="80%"></kbd></p>
 
@@ -490,13 +497,14 @@
 > **💡 Deeper notes**
 > - Về 'spatial scale s' mà bạn thắc mắc: s đóng vai trò giống độ lệch chuẩn sigma trong phân phối chuẩn. Nó chi phối 'độ rộng' (bán kính ảnh hưởng) của hình chuông; s càng lớn thì hàm trải rộng và bao phủ một vùng không gian lớn hơn, s càng nhỏ thì hàm càng nhọn và phạm vi tác động càng cục bộ.
 
-**🔗 See also:** [Khớp đường cong hàm đa thức](./11_example_polynomial_curve_fitting.md#node-79h9mtc)
+**🔗 See also:** [Polynomial fitting — definition of the polynomial model](./11_example_polynomial_curve_fitting.md#node-79h9mtc)
 
 <br>
 
 <a id="node-lkqg58h"></a>
 
-###### Sigmoidal and Tanh Functions
+###### Basis functions — sigmoidal and hyperbolic tangent functions
+<sub>Hàm cơ sở — hàm sigmoid và tanh</sub>
 
 <p align="center"><kbd><img src="assets/70liydxof18.png" width="80%"></kbd></p>
 
@@ -534,7 +542,8 @@
 
 <a id="node-4gh1zj2"></a>
 
-###### Fourier Basis and Wavelets
+###### Basis functions — fourier basis and general framework setup
+<sub>Hàm cơ sở — cơ sở Fourier và thiết lập khuôn khổ chung</sub>
 
 <p align="center"><kbd><img src="assets/rwynkz58c0j.png" width="80%"></kbd></p>
 
