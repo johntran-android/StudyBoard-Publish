@@ -3,6 +3,30 @@
 📊 **Progress:** `13` Notes | `16` Screenshots | `7` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**12 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Hội tụ toàn cục điểm Cauchy](#node-edr7lqw) |
+| 2 | [Mức giảm Dogleg và Wolfe, (4.20)](#node-flrtdwa) |
+| 3 | [Lemma 4.3: Cauchy point thỏa điều kiện giảm đủ](#node-csq4ymh) |
+| 4 | [Theorem 4.4 về điều kiện giảm đủ của pk khi tương quan với Cauchy point](#node-1evgr39) |
+| 5 | [Đại ý là dogleg và 2D subspace method thỏa.](#node-29hd8yy) |
+| 6 | [Convergence to Stationary Points](#node-k0era47) |
+| 7 | [Một số giả định trước khi đi vào phân tích](#node-5e0rp1k) |
+| 8 | [Theorem 4.5](#node-fg12jtm) |
+| 9 | [Chứng minh theorem 4.5](#node-oli585n) |
+| 10 | [Chứng minh theorem 4.5 (cont 1)](#node-c4u2j3o) |
+| 11 | [Chứng minh theorem 4.5 (cont 2)](#node-ke89jtq) |
+| 12 | [Theorem 4.6 #QUAY LẠI SAU](#node-i5wiv3l) |
+
+---
+
 <a id="node-rj8tic5"></a>
 
 > [!NOTE]
