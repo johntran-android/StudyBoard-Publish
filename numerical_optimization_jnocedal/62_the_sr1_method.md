@@ -12,12 +12,17 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [6.2 The SR1 Method](#node-i86qemm) |
-| 2 | [Tính xác định dương của SR1](#node-xzbxj9e) |
-| 3 | [Nhược điểm cập nhật SR1](#node-igdze6q) |
-| 4 | [SR1: Bỏ qua cập nhật](#node-xntmpve) |
-| 5 | [Thuật toán SR1 Vùng tin cậy](#node-fsif7wv) |
-| 6 | [Tính chất của SR1 trong việc xấp xỉ Hessian tốt hơn BFGS](#node-bei9w43) |
+| | **Derivation of the SR1 update** · Dẫn xuất phép cập nhật SR1 |
+| 1 | [SR1 derivation — motivation and secant equation](#node-i86qemm)<br><sub>Dẫn xuất SR1 — động lực và phương trình cát tuyến</sub> |
+| | **Positive definiteness in SR1** · Tính xác định dương trong SR1 |
+| 2 | [Positive definiteness — non-preservation in updates](#node-xzbxj9e)<br><sub>Tính xác định dương — không bảo toàn qua các bước cập nhật</sub> |
+| | **SR1 breakdown and skipping rule** · Hiện tượng suy biến và quy tắc bỏ qua SR1 |
+| 3 | [SR1 breakdown — denominator vanishing condition](#node-igdze6q)<br><sub>Suy biến SR1 — điều kiện triệt tiêu mẫu số</sub> |
+| 4 | [SR1 breakdown — skipping condition (6.26)](#node-xntmpve)<br><sub>Suy biến SR1 — điều kiện bỏ qua cập nhật (6.26)</sub> |
+| | **SR1 trust-region method** · Phương pháp vùng tin cậy SR1 |
+| 5 | [SR1 trust-region — algorithm framework](#node-fsif7wv)<br><sub>SR1 vùng tin cậy — khung thuật toán</sub> |
+| | **Hessian approximation properties of SR1** · Tính chất xấp xỉ Hessian của SR1 |
+| 6 | [Hessian approximation — advantage over BFGS](#node-bei9w43)<br><sub>Xấp xỉ Hessian — ưu thế so với BFGS</sub> |
 
 ---
 
@@ -27,7 +32,8 @@
 
 <a id="node-i86qemm"></a>
 
-## 6.2 The SR1 Method
+## SR1 derivation — motivation and secant equation
+<sub>Dẫn xuất SR1 — động lực và phương trình cát tuyến</sub>
 
 <p align="center"><kbd><img src="assets/s6vx2y0h71.png" width="80%"></kbd></p>
 
@@ -115,7 +121,8 @@
 
 <a id="node-xzbxj9e"></a>
 
-### Tính xác định dương của SR1
+### Positive definiteness — non-preservation in updates
+<sub>Tính xác định dương — không bảo toàn qua các bước cập nhật</sub>
 
 <p align="center"><kbd><img src="assets/cyyjdgzy6w7.png" width="80%"></kbd></p>
 
@@ -157,7 +164,8 @@
 
 <a id="node-igdze6q"></a>
 
-#### Nhược điểm cập nhật SR1
+#### SR1 breakdown — denominator vanishing condition
+<sub>Suy biến SR1 — điều kiện triệt tiêu mẫu số</sub>
 
 <p align="center"><kbd><img src="assets/38zf8w2r7lw.png" width="80%"></kbd></p>
 
@@ -201,7 +209,8 @@
 
 <a id="node-xntmpve"></a>
 
-##### SR1: Bỏ qua cập nhật
+##### SR1 breakdown — skipping condition (6.26)
+<sub>Suy biến SR1 — điều kiện bỏ qua cập nhật (6.26)</sub>
 
 <p align="center"><kbd><img src="assets/uus5yp1tupc.png" width="80%"></kbd></p>
 
@@ -226,7 +235,8 @@
 
 <a id="node-fsif7wv"></a>
 
-###### Thuật toán SR1 Vùng tin cậy
+###### SR1 trust-region — algorithm framework
+<sub>SR1 vùng tin cậy — khung thuật toán</sub>
 
 <p align="center"><kbd><img src="assets/q2sfe12idje.png" width="80%"></kbd></p>
 
@@ -296,13 +306,14 @@
 >
 > Bài phân tích thể hiện sự hiểu biết sâu sắc và chính xác về thuật toán SR1 Trust-Region, đặc biệt là ý nghĩa quan trọng của việc cập nhật ma trận xấp xỉ Hessian (Bk) độc lập với độ tin cậy của mô hình (tỷ lệ ared/pred). Tuy nhiên, có một chi tiết nhỏ cần điều chỉnh: bán kính tin cậy (Δk) chỉ được tăng gấp đôi khi độ dài bước `||sk||` lớn hơn `0.8 Δk`, không phải khi `||sk|| >= 0.8 Δk` như đã nêu, vì khi `||sk|| <= 0.8 Δk` thì bán kính được giữ nguyên.
 
-**🔗 See also:** [Algorithm 4.1 (Trust Region)](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-c4gu30d)
+**🔗 See also:** [Algorithm 4.1 — statement and step-acceptance mechanism](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-c4gu30d)
 
 <br>
 
 <a id="node-bei9w43"></a>
 
-###### Tính chất của SR1 trong việc xấp xỉ Hessian tốt hơn BFGS
+###### Hessian approximation — advantage over BFGS
+<sub>Xấp xỉ Hessian — ưu thế so với BFGS</sub>
 
 <p align="center"><kbd><img src="assets/w3kklddnnj.png" width="80%"></kbd></p>
 
