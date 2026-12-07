@@ -3,6 +3,22 @@
 📊 **Progress:** `7` Notes | `10` Screenshots | `6` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**6 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Optimal Prediction with Gaussian Noise](#node-wsglxqn)
+2. [Gaussian Noise and Multimodal Distributions](#node-1wtfw5p)
+3. [Likelihood and Error Functions](#node-urnjdcs)
+4. [Maximum Likelihood and Gradient](#node-ogc31vz)
+5. [Bias Parameter w0 Derivation](#node-ftju6pw)
+6. [Maximum Likelihood Noise Precision β_ML](#node-vz4hsaf)
+
+---
+
 <a id="node-rgglm5o"></a>
 
 <p align="center"><kbd><img src="assets/b9wyedxqse5.png" width="80%"></kbd></p>
