@@ -8,22 +8,30 @@
 
 ### 🗺️ Bản đồ mục này
 
-**12 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**13 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Hướng tìm kiếm và sải bước](#node-kq099iv) |
-| 2 | [Đánh đổi trong độ dài bước](#node-g271n8m) |
-| 3 | [Line Search: Điều kiện Giảm Đủ](#node-th2emo8) |
-| 4 | [Điều kiện giảm đủ Armijo](#node-c14ii57) |
-| 5 | [Điều kiện cong và ý nghĩa](#node-a2xp2eh) |
-| 6 | [Minh họa điều kiện đường cong](#node-tmtgy6j) |
-| 7 | [Điều kiện Wolfe và Wolfe mạnh](#node-7kgcs2p) |
-| 8 | [Điều kiện Wolfe](#node-rf79ndq) |
-| 9 | [Chứng minh tồn tại độ dài bước Wolfe](#node-7p4nmz2) |
-| 10 | [Các điều kiện Goldstein](#node-yhc1w7l) |
-| 11 | [Sufficient Decrease And Bacᵀracking](#node-sf5t6wa) |
-| 12 | [Backtracking: Chiều dài bước nhảy](#node-rj5oln3) |
+| | **Line search framework and step length** · Khung phương pháp line search và độ dài bước |
+| 1 | [Line search — search direction and step length basics](#node-kq099iv)<br><sub>Line search — cơ bản về hướng tìm kiếm và sải bước</sub> |
+| 2 | [Line search — trade-off between exact and inexact search](#node-g271n8m)<br><sub>Line search — đánh đổi giữa tìm kiếm chính xác và không chính xác</sub> |
+| | **Sufficient decrease condition** · Điều kiện giảm đủ |
+| 3 | [Sufficient decrease — motivation against naive decrease](#node-th2emo8)<br><sub>Giảm đủ — động lực bác bỏ tiêu chí giảm ngây thơ</sub> |
+| 4 | [Sufficient decrease — armijo condition definition and meaning](#node-c14ii57)<br><sub>Giảm đủ — định nghĩa và ý nghĩa điều kiện Armijo</sub> |
+| | **Curvature condition** · Điều kiện độ cong |
+| 5 | [Curvature condition — definition and motivation](#node-a2xp2eh)<br><sub>Điều kiện độ cong — định nghĩa và động lực</sub> |
+| 6 | [Curvature condition — geometric illustration](#node-tmtgy6j)<br><sub>Điều kiện độ cong — minh họa hình học</sub> |
+| | **The Wolfe conditions** · Điều kiện Wolfe |
+| 7 | [Wolfe conditions — strong Wolfe conditions definition](#node-7kgcs2p)<br><sub>Điều kiện Wolfe — định nghĩa điều kiện Wolfe mạnh</sub> |
+| 8 | [Wolfe conditions — summary of Armijo and curvature conditions](#node-rf79ndq)<br><sub>Điều kiện Wolfe — tóm tắt kết hợp Armijo và độ cong</sub> |
+| | **Lemma 3.1 — Existence of Wolfe step lengths** · Bổ đề 3.1 — Tồn tại độ dài bước Wolfe |
+| 9 | [Lemma 3.1 — statement and proof sketch](#node-7p4nmz2)<br><sub>Bổ đề 3.1 — phát biểu và phác thảo chứng minh</sub> |
+| | **Goldstein conditions** · Điều kiện Goldstein |
+| 10 | [Goldstein conditions — definition and motivation](#node-yhc1w7l)<br><sub>Điều kiện Goldstein — định nghĩa và động lực</sub> |
+| | **Backtracking line search** · Tìm kiếm lùi (backtracking) |
+| 11 | [Backtracking — motivation and basic procedure](#node-sf5t6wa)<br><sub>Backtracking — động lực và quy trình cơ bản</sub> |
+| 12 | [Backtracking — properties of the chosen step length](#node-rj5oln3)<br><sub>Backtracking — tính chất của bước nhảy được chọn</sub> |
+| 13 | [Backtracking — algorithm summary and illustration](#node-wuo2zx8)<br><sub>Backtracking — tóm tắt thuật toán và minh họa</sub> |
 
 ---
 
@@ -36,7 +44,8 @@
 
 <a id="node-kq099iv"></a>
 
-## Hướng tìm kiếm và sải bước
+## Line search — search direction and step length basics
+<sub>Line search — cơ bản về hướng tìm kiếm và sải bước</sub>
 
 <p align="center"><kbd><img src="assets/riys3azsnv.png" width="80%"></kbd></p>
 
@@ -74,7 +83,8 @@
 
 <a id="node-g271n8m"></a>
 
-### Đánh đổi trong độ dài bước
+### Line search — trade-off between exact and inexact search
+<sub>Line search — đánh đổi giữa tìm kiếm chính xác và không chính xác</sub>
 
 <p align="center"><kbd><img src="assets/y45462x927e.png" width="80%"></kbd></p>
 
@@ -95,7 +105,8 @@
 
 <a id="node-th2emo8"></a>
 
-#### Line Search: Điều kiện Giảm Đủ
+#### Sufficient decrease — motivation against naive decrease
+<sub>Giảm đủ — động lực bác bỏ tiêu chí giảm ngây thơ</sub>
 
 <p align="center"><kbd><img src="assets/vau6hqff87.png" width="80%"></kbd></p>
 
@@ -129,7 +140,8 @@
 
 <a id="node-c14ii57"></a>
 
-##### Điều kiện giảm đủ Armijo
+##### Sufficient decrease — armijo condition definition and meaning
+<sub>Giảm đủ — định nghĩa và ý nghĩa điều kiện Armijo</sub>
 
 <p align="center"><kbd><img src="assets/tejgz8ry2cs.png" width="80%"></kbd></p>
 
@@ -170,13 +182,14 @@
 >
 > Bản ghi chú rất chính xác và có chiều sâu, đặc biệt trong việc giải thích mối quan hệ giữa l(α) và Φ(α) khi α nhỏ. Các giải thích chi tiết giúp người đọc hiểu rõ hơn về điều kiện Armijo.
 
-**🔗 See also:** [Chứng minh theorem 3.2](./32_line_search_method_convergence_of_line_search_methods.md#node-hyrj1r6) · [Interpolation](./35_line_search_method_step_length_selection_algorithms.md#node-0wgi08b)
+**🔗 See also:** [Theorem 3.2 — proof (1/2): curvature and Lipschitz bounds](./32_line_search_method_convergence_of_line_search_methods.md#node-hyrj1r6) · [Interpolation — quadratic model satisfying the Armijo condition](./35_line_search_method_step_length_selection_algorithms.md#node-0wgi08b)
 
 <br>
 
 <a id="node-a2xp2eh"></a>
 
-###### Điều kiện cong và ý nghĩa
+###### Curvature condition — definition and motivation
+<sub>Điều kiện độ cong — định nghĩa và động lực</sub>
 
 <p align="center"><kbd><img src="assets/0yjlgbn3e81.png" width="80%"></kbd></p>
 
@@ -222,7 +235,8 @@
 
 <a id="node-tmtgy6j"></a>
 
-###### Minh họa điều kiện đường cong
+###### Curvature condition — geometric illustration
+<sub>Điều kiện độ cong — minh họa hình học</sub>
 
 <p align="center"><kbd><img src="assets/p04lgpe6lo.png" width="80%"></kbd></p>
 
@@ -246,7 +260,8 @@
 
 <a id="node-7kgcs2p"></a>
 
-###### Điều kiện Wolfe và Wolfe mạnh
+###### Wolfe conditions — strong Wolfe conditions definition
+<sub>Điều kiện Wolfe — định nghĩa điều kiện Wolfe mạnh</sub>
 
 <p align="center"><kbd><img src="assets/nqchbjq5v2q.png" width="80%"></kbd></p>
 
@@ -271,13 +286,14 @@
 >
 > Nội dung tóm tắt rất chính xác và đầy đủ, truyền tải đúng ý nghĩa của các điều kiện Wolfe và Strong Wolfe từ văn bản gốc. Việc bổ sung tên riêng cho từng điều kiện (Armijo, Strong Curvature condition) cũng giúp tăng thêm độ sâu cho phần giải thích.
 
-**🔗 See also:** [Interpolation](./35_line_search_method_step_length_selection_algorithms.md#node-0wgi08b) · [A line search algorithm for Wolfe condition](./35_line_search_method_step_length_selection_algorithms.md#node-umkxucl)
+**🔗 See also:** [Interpolation — quadratic model satisfying the Armijo condition](./35_line_search_method_step_length_selection_algorithms.md#node-0wgi08b) · [Algorithms 3.5 & 3.6 — overview and Wolfe conditions](./35_line_search_method_step_length_selection_algorithms.md#node-umkxucl)
 
 <br>
 
 <a id="node-rf79ndq"></a>
 
-###### Điều kiện Wolfe
+###### Wolfe conditions — summary of Armijo and curvature conditions
+<sub>Điều kiện Wolfe — tóm tắt kết hợp Armijo và độ cong</sub>
 
 <p align="center"><kbd><img src="assets/2hc92l1tncn.png" width="80%"></kbd></p>
 
@@ -293,7 +309,8 @@
 
 <a id="node-7p4nmz2"></a>
 
-###### Chứng minh tồn tại độ dài bước Wolfe
+###### Lemma 3.1 — statement and proof sketch
+<sub>Bổ đề 3.1 — phát biểu và phác thảo chứng minh</sub>
 
 <p align="center"><kbd><img src="assets/swtvn4neeq8.png" width="80%"></kbd></p>
 
@@ -390,7 +407,8 @@
 
 <a id="node-yhc1w7l"></a>
 
-###### Các điều kiện Goldstein
+###### Goldstein conditions — definition and motivation
+<sub>Điều kiện Goldstein — định nghĩa và động lực</sub>
 
 <p align="center"><kbd><img src="assets/52y46nhesal.png" width="80%"></kbd></p>
 
@@ -412,7 +430,8 @@
 
 <a id="node-sf5t6wa"></a>
 
-###### Sufficient Decrease And Bacᵀracking
+###### Backtracking — motivation and basic procedure
+<sub>Backtracking — động lực và quy trình cơ bản</sub>
 
 <p align="center"><kbd><img src="assets/e41cb964ygp.png" width="80%"></kbd></p>
 
@@ -438,7 +457,8 @@
 
 <a id="node-rj5oln3"></a>
 
-###### Backtracking: Chiều dài bước nhảy
+###### Backtracking — properties of the chosen step length
+<sub>Backtracking — tính chất của bước nhảy được chọn</sub>
 
 <p align="center"><kbd><img src="assets/48ks1is64m5.png" width="80%"></kbd></p>
 
@@ -499,4 +519,9 @@
 <br>
 
 <a id="node-wuo2zx8"></a>
+
+###### Backtracking — algorithm summary and illustration
+<sub>Backtracking — tóm tắt thuật toán và minh họa</sub>
+
+<br>
 
