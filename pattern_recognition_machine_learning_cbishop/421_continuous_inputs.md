@@ -3,6 +3,19 @@
 📊 **Progress:** `3` Notes | `7` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**3 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Section 4.2.1 Continuous Inputs](#node-gsbsdud)
+2. [Generalized Linear Model for K Classes](#node-q8w0jnb)
+3. [Quadratic Discriminant Functions](#node-dbjj9g6)
+
+---
+
 <a id="node-6fsg97x"></a>
 
 <br>
