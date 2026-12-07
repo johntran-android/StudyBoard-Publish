@@ -3,6 +3,18 @@
 📊 **Progress:** `2` Notes | `3` Screenshots | `2` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**2 note · 3 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Section 4.4.1 Model Comparison and BIC](#node-lln8f53) · ▶ [Video 1: Section 4.4.1 Model Comparison and BIC](https://www.youtube.com/watch?v=_IFymiaGRCQ)
+2. [Model Evidence and Occam Factor](#node-vwb8lk4) · ▶ [Video 2: Vì sao Occam Factor xấp xỉ thành -(1/2)M ln N trong BIC?](https://www.youtube.com/watch?v=zhoOSzo1jv4) · ▶ [Video 3: Tại sao Occam Factor phạt mô hình bằng -(1/2)M ln N?](https://www.youtube.com/watch?v=k8p6u6uWNU8)
+
+---
+
 <a id="node-h2udsbr"></a>
 
 <br>
@@ -10,6 +22,8 @@
 <a id="node-lln8f53"></a>
 
 ## Section 4.4.1 Model Comparison and BIC
+
+> ▶ **Video 1/3** bắt đầu ở note này (note 1/2) · [Video 2 ↓](#node-vwb8lk4) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/1yw3txww8koj.png" width="80%"></kbd></p>
 
@@ -174,6 +188,8 @@
 <a id="node-vwb8lk4"></a>
 
 ### Model Evidence and Occam Factor
+
+> ▶ **Video 2–3/3** bắt đầu ở note này (note 2/2) · [↑ Video 1](#node-lln8f53) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/1gyxw1wvkfw.png" width="80%"></kbd></p>
 
