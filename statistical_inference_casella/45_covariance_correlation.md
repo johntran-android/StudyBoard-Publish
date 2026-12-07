@@ -3,6 +3,37 @@
 📊 **Progress:** `19` Notes | `29` Screenshots | `11` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**19 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Hiệp phương sai và Tương quan](#node-lb5gjlm) |  |
+| 2 | [Covariance và Correlation](#node-fsj542i) |  |
+| 3 | [Covariance, Correlation, Công thức](#node-9r0g6c2) |  |
+| 4 | [Phân phối biên và Tương quan](#node-zphel1p) |  |
+| 5 | [Định lý Độc lập Hiệp phương sai](#node-o2ergsg) |  |
+| 6 | [Hiệp phương sai và độc lập](#node-60rnyjg) |  |
+| 7 | [Định lý phương sai tổng](#node-jmex719) |  |
+| 8 | [Phương sai tổng biến ngẫu nhiên](#node-7ms3bg2) |  |
+| 9 | [Giới hạn và ý nghĩa tương quan](#node-08l2mqd) |  |
+| 10 | [Ý nghĩa hệ số tương quan](#node-qv5sqiy) |  |
+| 11 | [Hàm mật độ liên hợp (X,Y)](#node-rrg9pye) |  |
+| 12 | [Tính Cov(X, X+Z)](#node-q6bws1d) |  |
+| 13 | [Độ chặt quan hệ X,Y](#node-t3q7fd0) |  |
+| 14 | [Tương quan zero quan hệ phi tuyến](#node-xug8deu) |  |
+| 15 | [Phân phối chuẩn hai biến](#node-ljt1bsi) | [▶ Video 1](https://www.youtube.com/watch?v=6upP75ujeSM) |
+| 16 | [Bivariate Normal Distribution Definition](#node-e9v9gbu) |  |
+| 17 | [Biến đổi hệ số tương quan](#node-s2u2sl9) |  |
+| 18 | [Chứng minh ρXY = ρ](#node-gn8tsfs) |  |
+| 19 | [Hội tụ phân phối có điều kiện](#node-g2hs1nk) |  |
+
+---
+
 <a id="node-0rdjr6h"></a>
 
 <br>
@@ -1325,6 +1356,8 @@
 <a id="node-ljt1bsi"></a>
 
 ###### Phân phối chuẩn hai biến
+
+> ▶ **Video 1/1** bắt đầu ở note này (note 15/19) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/d1hbfbygb19.png" width="80%"></kbd></p>
 
