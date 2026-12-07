@@ -12,12 +12,15 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Improper Prior Distributions](#node-hurbkay) |
-| 2 | [Probability Density Transformation](#node-h91qyno) |
-| 3 | [Noninformative Priors: Translation Invariance](#node-fbz0q2r) |
-| 4 | [Density and Translation Invariance](#node-thjiwuy) |
-| 5 | [Scale Invariance and Prior Distributions](#node-6t8ihcb) |
-| 6 | [Noninformative Prior for Precision](#node-bqzipap) |
+| | **Limitations of uniform priors** · Hạn chế của tiên nghiệm đều |
+| 1 | [Uniform priors — issue 1: improper priors](#node-hurbkay)<br><sub>Tiên nghiệm đều — vấn đề 1: tiên nghiệm phi chuẩn</sub> |
+| 2 | [Uniform priors — issue 2: transformation non-invariance](#node-h91qyno)<br><sub>Tiên nghiệm đều — vấn đề 2: tính không bất biến qua đổi biến</sub> |
+| | **Location parameter and translation invariance** · Tham số vị trí và bất biến tịnh tiến |
+| 3 | [Location parameter — definition of location family](#node-fbz0q2r)<br><sub>Tham số vị trí — định nghĩa họ vị trí</sub> |
+| 4 | [Location parameter — derivation of translation-invariant prior](#node-thjiwuy)<br><sub>Tham số vị trí — dẫn xuất tiên nghiệm bất biến tịnh tiến</sub> |
+| | **Scale parameter and scale invariance** · Tham số tỉ lệ và bất biến tỉ lệ |
+| 5 | [Scale parameter — definition and scale-invariant prior](#node-6t8ihcb)<br><sub>Tham số tỉ lệ — định nghĩa và tiên nghiệm bất biến tỉ lệ</sub> |
+| 6 | [Scale parameter — non-informative prior for precision](#node-bqzipap)<br><sub>Tham số tỉ lệ — tiên nghiệm phi thông tin cho độ chính xác</sub> |
 
 ---
 
@@ -41,7 +44,8 @@
 
 <a id="node-hurbkay"></a>
 
-## Improper Prior Distributions
+## Uniform priors — issue 1: improper priors
+<sub>Tiên nghiệm đều — vấn đề 1: tiên nghiệm phi chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/x48eu6xa85h.png" width="80%"></kbd></p>
 
@@ -77,7 +81,8 @@
 
 <a id="node-h91qyno"></a>
 
-### Probability Density Transformation
+### Uniform priors — issue 2: transformation non-invariance
+<sub>Tiên nghiệm đều — vấn đề 2: tính không bất biến qua đổi biến</sub>
 
 <p align="center"><kbd><img src="assets/8jtqg4h3rff.png" width="80%"></kbd></p>
 
@@ -149,7 +154,8 @@
 
 <a id="node-fbz0q2r"></a>
 
-#### Noninformative Priors: Translation Invariance
+#### Location parameter — definition of location family
+<sub>Tham số vị trí — định nghĩa họ vị trí</sub>
 
 <p align="center"><kbd><img src="assets/g9ybf5o6flh.png" width="80%"></kbd></p>
 
@@ -187,7 +193,8 @@
 
 <a id="node-thjiwuy"></a>
 
-##### Density and Translation Invariance
+##### Location parameter — derivation of translation-invariant prior
+<sub>Tham số vị trí — dẫn xuất tiên nghiệm bất biến tịnh tiến</sub>
 
 <p align="center"><kbd><img src="assets/qkfz18ch9ib.png" width="80%"></kbd></p>
 
@@ -225,7 +232,8 @@
 
 <a id="node-6t8ihcb"></a>
 
-###### Scale Invariance and Prior Distributions
+###### Scale parameter — definition and scale-invariant prior
+<sub>Tham số tỉ lệ — định nghĩa và tiên nghiệm bất biến tỉ lệ</sub>
 
 <p align="center"><kbd><img src="assets/mcd10conne.png" width="80%"></kbd></p>
 
@@ -383,7 +391,8 @@
 
 <a id="node-bqzipap"></a>
 
-###### Noninformative Prior for Precision
+###### Scale parameter — non-informative prior for precision
+<sub>Tham số tỉ lệ — tiên nghiệm phi thông tin cho độ chính xác</sub>
 
 <p align="center"><kbd><img src="assets/qqvfrmooh8r.png" width="80%"></kbd></p>
 
