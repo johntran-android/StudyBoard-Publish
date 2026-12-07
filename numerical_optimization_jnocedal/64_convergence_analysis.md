@@ -12,11 +12,14 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [6.4 Convergence Analysis](#node-r7rljvg) |
-| 2 | [Giả định Hội tụ Toàn cục BFGS](#node-b16qi3b) |
-| 3 | [Công cụ hội tụ Quasi-Newton](#node-tyeym11) |
-| 4 | [Tính trace cập nhật BFGS](#node-gt8mtjy) |
-| 5 | [Lý thuyết hội tụ thuật toán](#node-e4msnnl) |
+| | **Introduction** · Mở đầu |
+| 1 | [Introduction — challenges in quasi-Newton convergence analysis](#node-r7rljvg)<br><sub>Mở đầu — thách thức trong phân tích hội tụ quasi-Newton</sub> |
+| | **Assumption 6.1 — Strictly convex level sets** · Giả định 6.1 — Tập dưới mức lồi ngặt |
+| 2 | [Assumption 6.1 — smoothness, convexity, and Hessian bounds](#node-b16qi3b)<br><sub>Giả định 6.1 — tính trơn, tính lồi và chặn ma trận Hessian</sub> |
+| | **Theorem 6.5 — Global convergence of BFGS** · Định lý 6.5 — Hội tụ toàn cục của BFGS |
+| 3 | [Theorem 6.5 — proof (1/3): curvature bounds from average Hessian](#node-tyeym11)<br><sub>Định lý 6.5 — chứng minh (1/3): chặn độ cong qua Hessian trung bình</sub> |
+| 4 | [Theorem 6.5 — proof (2/3): trace formula for the BFGS update](#node-gt8mtjy)<br><sub>Định lý 6.5 — chứng minh (2/3): công thức vết cho cập nhật BFGS</sub> |
+| 5 | [Theorem 6.5 — proof (3/3): convergence conclusion and practical relevance](#node-e4msnnl)<br><sub>Định lý 6.5 — chứng minh (3/3): kết luận hội tụ và ý nghĩa thực tế</sub> |
 
 ---
 
@@ -26,7 +29,8 @@
 
 <a id="node-r7rljvg"></a>
 
-## 6.4 Convergence Analysis
+## Introduction — challenges in quasi-Newton convergence analysis
+<sub>Mở đầu — thách thức trong phân tích hội tụ quasi-Newton</sub>
 
 <p align="center"><kbd><img src="assets/w28teck7el.png" width="80%"></kbd></p>
 
@@ -39,7 +43,8 @@
 
 <a id="node-b16qi3b"></a>
 
-### Giả định Hội tụ Toàn cục BFGS
+### Assumption 6.1 — smoothness, convexity, and Hessian bounds
+<sub>Giả định 6.1 — tính trơn, tính lồi và chặn ma trận Hessian</sub>
 
 <p align="center"><kbd><img src="assets/i540g4dnrj.png" width="80%"></kbd></p>
 
@@ -64,7 +69,8 @@
 
 <a id="node-tyeym11"></a>
 
-#### Công cụ hội tụ Quasi-Newton
+#### Theorem 6.5 — proof (1/3): curvature bounds from average Hessian
+<sub>Định lý 6.5 — chứng minh (1/3): chặn độ cong qua Hessian trung bình</sub>
 
 <p align="center"><kbd><img src="assets/khdjej25nm.png" width="80%"></kbd></p>
 
@@ -102,13 +108,14 @@
 >
 > Ghi chú rất chính xác trong việc tái hiện các công thức và cung cấp cái nhìn sâu sắc về lý do tại sao các công cụ như trace và determinant lại hữu ích trong phân tích. Tuy nhiên, một vài điểm giải thích chi tiết hơn về các giả định không được trình bày trực tiếp trong đoạn văn bản gốc.
 
-**🔗 See also:** [Quasi-Newton bất biến tỉ lệ](./61_the_bfgs_method.md#node-j54km63)
+**🔗 See also:** [Secant equation — rationale for matching gradients at adjacent iterates](./61_the_bfgs_method.md#node-j54km63)
 
 <br>
 
 <a id="node-gt8mtjy"></a>
 
-##### Tính trace cập nhật BFGS
+##### Theorem 6.5 — proof (2/3): trace formula for the BFGS update
+<sub>Định lý 6.5 — chứng minh (2/3): công thức vết cho cập nhật BFGS</sub>
 
 <p align="center"><kbd><img src="assets/pf0jlr5kav.png" width="80%"></kbd></p>
 
@@ -142,13 +149,14 @@
 >
 > Bạn đã trình bày một cách xuất sắc việc chứng minh công thức (6.44), với các bước rất chi tiết và sử dụng đúng các tính chất của trace. Đặc biệt, việc sử dụng tính chất tr(AB) = tr(BA) là một cách rất thanh lịch để đơn giản hóa các số hạng, giúp bài giải rõ ràng và chính xác hơn.
 
-**🔗 See also:** [BFGS: Hiệu quả tính toán](./61_the_bfgs_method.md#node-af7o6pq)
+**🔗 See also:** [BFGS properties — computational efficiency and superlinear convergence rate](./61_the_bfgs_method.md#node-af7o6pq)
 
 <br>
 
 <a id="node-e4msnnl"></a>
 
-###### Lý thuyết hội tụ thuật toán
+###### Theorem 6.5 — proof (3/3): convergence conclusion and practical relevance
+<sub>Định lý 6.5 — chứng minh (3/3): kết luận hội tụ và ý nghĩa thực tế</sub>
 
 <p align="center"><kbd><img src="assets/1yeiesku7id.png" width="80%"></kbd></p>
 
