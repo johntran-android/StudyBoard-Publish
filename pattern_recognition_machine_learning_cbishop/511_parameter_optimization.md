@@ -12,8 +12,10 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Minimizing the Error Function](#node-jtmjyli) |
-| 2 | [Equivalent Minima in Weight Space](#node-nu1r5qg) |
+| | **Error function minimization and stationary points** · Tối thiểu hóa hàm lỗi và điểm dừng |
+| 1 | [Stationary points — gradient, steepest descent, and Hessian](#node-jtmjyli)<br><sub>Điểm dừng — gradient, hướng dốc nhất và ma trận Hessian</sub> |
+| | **Error surface geometry and iterative search** · Hình học mặt hàm lỗi và tìm kiếm lặp |
+| 2 | [Error surface — equivalent minima and iterative optimization](#node-nu1r5qg)<br><sub>Mặt hàm lỗi — cực tiểu tương đương và tối ưu hóa lặp</sub> |
 
 ---
 
@@ -23,7 +25,8 @@
 
 <a id="node-jtmjyli"></a>
 
-## Minimizing the Error Function
+## Stationary points — gradient, steepest descent, and Hessian
+<sub>Điểm dừng — gradient, hướng dốc nhất và ma trận Hessian</sub>
 
 <p align="center"><kbd><img src="assets/nlqxu663g5.png" width="80%"></kbd></p>
 
@@ -129,7 +132,8 @@
 
 <a id="node-nu1r5qg"></a>
 
-### Equivalent Minima in Weight Space
+### Error surface — equivalent minima and iterative optimization
+<sub>Mặt hàm lỗi — cực tiểu tương đương và tối ưu hóa lặp</sub>
 
 <p align="center"><kbd><img src="assets/iyfk8xjk4od.png" width="80%"></kbd></p>
 
