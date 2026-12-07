@@ -8,15 +8,17 @@
 
 ### 🗺️ Bản đồ mục này
 
-**7 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**7 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Phân phối hậu nghiệm Normal](#node-c3tjoe0)
-2. [Hậu nghiệm và ước lượng ML](#node-bfszdsi)
-3. [Ước lượng Tuần tự Bayesian](#node-wz2u8ys)
-4. [Suy diễn Bayesian độ chính xác](#node-qrylnps)
-5. [Mẫu hiệu quả trong Gamma prior](#node-0krdszq)
-6. [Phân phối Gaussian-Gamma](#node-klxmvr0)
-7. [Suy luận tham số Gaussian đa biến](#node-5sg7gx0)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Phân phối hậu nghiệm Normal](#node-c3tjoe0) |
+| 2 | [Hậu nghiệm và ước lượng ML](#node-bfszdsi) |
+| 3 | [Ước lượng Tuần tự Bayesian](#node-wz2u8ys) |
+| 4 | [Suy diễn Bayesian độ chính xác](#node-qrylnps) |
+| 5 | [Mẫu hiệu quả trong Gamma prior](#node-0krdszq) |
+| 6 | [Phân phối Gaussian-Gamma](#node-klxmvr0) |
+| 7 | [Suy luận tham số Gaussian đa biến](#node-5sg7gx0) |
 
 ---
 
