@@ -1,8 +1,24 @@
 # 2.3.1 Conditional Gaussian
 
-📊 **Progress:** `6` Notes | `7` Screenshots | `4` AI Reviews
+📊 **Progress:** `6` Notes | `7` Screenshots | `5` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**6 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Chia tách vector ngẫu nhiên Gaussian](#node-1xniye5)
+2. [Ma trận độ chính xác phân hoạch](#node-dlkfo98)
+3. [Chứng minh Gaussian điều kiện](#node-r2n5k6m)
+4. [Hiệp phương sai Gaussian điều kiện](#node-mm664xt)
+5. [Schur complement: Biến đổi hiệp phương sai](#node-su2e8a4)
+6. [Mô hình Gaussian tuyến tính](#node-usyapsm)
+
+---
+
 <a id="node-o5ua58c"></a>
 
 <br>
@@ -39,6 +55,29 @@
 >
 >
 > Còn **Σ**, là thứ mà hôm qua ta đã thấy gs chứng minh rằng nó là covariance matrix. Ở đây mình nên hiểu thế này. Do quá quen với việc khi nghe nói về Normal(
+
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ⚠️ **80/100** · ✓ Move on
+>
+> Ghi chú nắm rất tốt ý tưởng tổng quan và lý giải trực quan lý do phân hoạch vector kỳ vọng theo các biến thành phần. Cần chỉnh sửa một lỗi gõ nhầm biến nhỏ và hoàn thiện đoạn suy nghĩ còn dở dang ở cuối bài.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"E(Xa) là μb"*
+>
+> Lỗi gõ nhầm (typo): phải là kỳ vọng của Xb, tức E(Xb) = μb thay vì lặp lại E(Xa).
+>
+> **2.** *"Do quá quen với việc khi nghe nói về Normal("*
+>
+> Câu kết thúc bị dở dang, chưa hoàn thành trọn vẹn lập luận về việc phân khối ma trận hiệp phương sai Σ.
+>
+>
+> **✓ Strengths**
+> - Hiểu chính xác tính chất quan trọng của phân phối Gaussian nhiều chiều: cả phân phối có điều kiện và phân phối lề đều là Gaussian.
+> - Tự đặt câu hỏi suy ngẫm và giải thích đúng bản chất tuyến tính của kỳ vọng toán học khi chia vector X thành hai khối con.
+>
+> **💡 Deeper notes**
+> - Khi xét ma trận hiệp phương sai Σ dạng block, cần chú ý tính đối xứng Σ^T = Σ dẫn tới Σ_aa và Σ_bb đối xứng, còn Σ_ba = Σ_ab^T.
 
 <br>
 
