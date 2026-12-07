@@ -12,10 +12,13 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [4.3.5 Probit Regression (bản sao)](#node-hyepxp3) | [▶ Video 1](https://www.youtube.com/watch?v=bHTMl05EoAY) |
-| 2 | [Probit Function and Probit Regression](#node-cdwakw5) | [▶ Video 2](https://www.youtube.com/watch?v=no5efrUg8rs) |
-| 3 | [Probit vs Logistic Regression Outliers](#node-yeynirm) | [▶ Video 3](https://www.youtube.com/watch?v=YrNpRZMgk-4) |
-| 4 | [Xác suất gán nhãn sai](#node-dths7pd) | [▶ Video 4](https://www.youtube.com/watch?v=V6oCEsXYSxA) |
+| | **Section 4.3.5 — Probit regression model** · Mục 4.3.5 — Mô hình hồi quy probit | |
+| 1 | [Probit model — motivation: from GLMs to threshold models](#node-hyepxp3)<br><sub>Mô hình probit — động lực: từ GLM đến mô hình ngưỡng</sub> | [▶ Video 1](https://www.youtube.com/watch?v=bHTMl05EoAY)<br><sub>4.3.5 Probit Regression (bản sao) — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| 2 | [Probit model — definition and parameter invariance under general Gaussian](#node-cdwakw5)<br><sub>Mô hình probit — định nghĩa và tính bất biến tham số dưới Gauss tổng quát</sub> | [▶ Video 2](https://www.youtube.com/watch?v=no5efrUg8rs)<br><sub>Probit Function and Probit Regression — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Outlier sensitivity of probit regression** · Độ nhạy của hồi quy probit với điểm ngoại lai | |
+| 3 | [Outlier sensitivity — comparison between probit and logistic regression](#node-yeynirm)<br><sub>Độ nhạy ngoại lai — so sánh giữa hồi quy probit và logistic</sub> | [▶ Video 3](https://www.youtube.com/watch?v=YrNpRZMgk-4)<br><sub>Probit vs Logistic Regression Outliers — Pattern Recognition Machine Learning_C.Bishop</sub> |
+| | **Label noise mixture model** · Mô hình hỗn hợp nhiễu nhãn | |
+| 4 | [Label noise — formulation with mislabeling probability ε](#node-dths7pd)<br><sub>Nhiễu nhãn — công thức hoá với xác suất gán nhãn sai ε</sub> | [▶ Video 4](https://www.youtube.com/watch?v=V6oCEsXYSxA)<br><sub>Xác suất gán nhãn sai — Pattern Recognition Machine Learning_C.Bishop</sub> |
 
 ---
 
@@ -25,7 +28,8 @@
 
 <a id="node-hyepxp3"></a>
 
-## 4.3.5 Probit Regression (bản sao)
+## Probit model — motivation: from GLMs to threshold models
+<sub>Mô hình probit — động lực: từ GLM đến mô hình ngưỡng</sub>
 
 > ▶ **Video 1/4** bắt đầu ở note này (note 1/4) · [Video 2 ↓](#node-cdwakw5) · [🗺️ Bản đồ](#ban-do)
 
@@ -148,7 +152,8 @@
 
 <a id="node-cdwakw5"></a>
 
-### Probit Function and Probit Regression
+### Probit model — definition and parameter invariance under general Gaussian
+<sub>Mô hình probit — định nghĩa và tính bất biến tham số dưới Gauss tổng quát</sub>
 
 > ▶ **Video 2/4** bắt đầu ở note này (note 2/4) · [↑ Video 1](#node-hyepxp3) · [Video 3 ↓](#node-yeynirm) · [🗺️ Bản đồ](#ban-do)
 
@@ -275,7 +280,8 @@
 
 <a id="node-yeynirm"></a>
 
-#### Probit vs Logistic Regression Outliers
+#### Outlier sensitivity — comparison between probit and logistic regression
+<sub>Độ nhạy ngoại lai — so sánh giữa hồi quy probit và logistic</sub>
 
 > ▶ **Video 3/4** bắt đầu ở note này (note 3/4) · [↑ Video 2](#node-cdwakw5) · [Video 4 ↓](#node-dths7pd) · [🗺️ Bản đồ](#ban-do)
 
@@ -407,13 +413,14 @@
 > **💡 Deeper notes**
 > - Về mặt giải tích tiệm cận chặt chẽ (Mill's ratio), đuôi phân phối chuẩn tắc thỏa mãn Phi(-x) ~ exp(-x^2 / 2) / (x * sqrt(2*pi)) khi x -> +infty. Sách giáo trình và ghi chú lược bớt hệ số 1/2 và 1/x để tập trung vào bậc suy giảm chủ đạo exp(-O(x^2)).
 
-**🔗 See also:** [Cross-Entropy Error Function Gradient](./432_logistic_regression.md#node-gvw6cdv)
+**🔗 See also:** [Error function gradient — motivation and setup (1/2)](./432_logistic_regression.md#node-gvw6cdv)
 
 <br>
 
 <a id="node-dths7pd"></a>
 
-##### Xác suất gán nhãn sai
+##### Label noise — formulation with mislabeling probability ε
+<sub>Nhiễu nhãn — công thức hoá với xác suất gán nhãn sai ε</sub>
 
 > ▶ **Video 4/4** bắt đầu ở note này (note 4/4) · [↑ Video 3](#node-yeynirm) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
