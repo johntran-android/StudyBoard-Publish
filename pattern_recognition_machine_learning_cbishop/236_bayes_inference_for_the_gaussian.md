@@ -3,6 +3,23 @@
 📊 **Progress:** `8` Notes | `13` Screenshots | `8` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**7 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Phân phối hậu nghiệm Normal](#node-c3tjoe0)
+2. [Hậu nghiệm và ước lượng ML](#node-bfszdsi)
+3. [Ước lượng Tuần tự Bayesian](#node-wz2u8ys)
+4. [Suy diễn Bayesian độ chính xác](#node-qrylnps)
+5. [Mẫu hiệu quả trong Gamma prior](#node-0krdszq)
+6. [Phân phối Gaussian-Gamma](#node-klxmvr0)
+7. [Suy luận tham số Gaussian đa biến](#node-5sg7gx0)
+
+---
+
 <a id="node-h5q9xat"></a>
 
 <p align="center"><kbd><img src="assets/6180lkg4qcn.png" width="80%"></kbd></p>
