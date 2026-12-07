@@ -12,8 +12,10 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Section 16.3 Iterative Solution of the KKT System](#node-fyrr63y) |  |
-| 2 | [CG Applied to Reduced System](#node-3dvcjcc) | [▶ Video 1](https://www.youtube.com/watch?v=tsJJKkj2SoU)<br><sub>Làm sao dùng thuật toán CG giải hệ thu gọn của QP?</sub> |
+| | **Section 16.3 — Iterative solution of the KKT system** · Mục 16.3 — Phương pháp lặp giải hệ KKT | |
+| 1 | [Section 16.3 — motivation: indefinite KKT matrix and iterative approaches](#node-fyrr63y)<br><sub>Mục 16.3 — động lực: tính không xác định dương của hệ KKT và hướng tiếp cận</sub> |  |
+| | **CG applied to the reduced system** · Áp dụng CG cho hệ thu gọn | |
+| 2 | [Reduced CG — derivation: null-space formulation for x_z](#node-3dvcjcc)<br><sub>CG hệ thu gọn — thiết lập: biểu diễn bài toán theo không gian hạt nhân cho x_z</sub> | [▶ Video 1](https://www.youtube.com/watch?v=tsJJKkj2SoU)<br><sub>Làm sao dùng thuật toán CG giải hệ thu gọn của QP?</sub> |
 
 ---
 
@@ -23,7 +25,8 @@
 
 <a id="node-fyrr63y"></a>
 
-## Section 16.3 Iterative Solution of the KKT System
+## Section 16.3 — motivation: indefinite KKT matrix and iterative approaches
+<sub>Mục 16.3 — động lực: tính không xác định dương của hệ KKT và hướng tiếp cận</sub>
 
 <p align="center"><kbd><img src="assets/wosfmfrflbc.png" width="80%"></kbd></p>
 
@@ -55,7 +58,8 @@
 
 <a id="node-3dvcjcc"></a>
 
-### CG Applied to Reduced System
+### Reduced CG — derivation: null-space formulation for x_z
+<sub>CG hệ thu gọn — thiết lập: biểu diễn bài toán theo không gian hạt nhân cho x_z</sub>
 
 > ▶ **Video 1/1** bắt đầu ở note này (note 2/2) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -274,7 +278,7 @@
 > - Bước gộp hai số hạng chéo x_z^T Z^T G Y x_y + x_y^T Y^T G Z x_z = 2 x_y^T Y^T G Z x_z ngầm sử dụng tính đối xứng của G (G = G^T) và tính chất vô hướng của tích ma trận.
 > - Về mặt tính toán thực tế, ta không tìm ma trận nghịch đảo (AY)^(-1) mà giải hệ phương trình AY x_y = b thông qua các phép phân rã (như QR hoặc LU của Y) để tiết kiệm chi phí và ổn định số học như sách đã nhắc ở chương 15.
 
-**🔗 See also:** [Equality-Constrained Quadratic Programs](./161_equality_constrained_quadratic_programs.md#node-twtaw8f) · [Thuật toán PCG](./51_linear_conjugate_gradient.md#node-f79h1dw)
+**🔗 See also:** [Problem formulation — definition and assumptions](./161_equality_constrained_quadratic_programs.md#node-twtaw8f) · [Preconditioning — derivation of the preconditioned CG algorithm](./51_linear_conjugate_gradient.md#node-f79h1dw)
 
 <br>
 
