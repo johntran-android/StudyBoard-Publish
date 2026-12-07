@@ -8,13 +8,15 @@
 
 ### 🗺️ Bản đồ mục này
 
-**5 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**5 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Section 3.3.3 Equivalent Kernel](#node-qgf9klh)
-2. [Equivalent Kernel and Linear Smoothers](#node-8irf7ds)
-3. [Covariance and the Equivalent Kernel](#node-fpm5jlu)
-4. [Introduction to Gaussian Processes](#node-8dlc4x5)
-5. [Effective Kernel Weights Sum to One](#node-p4bufrd)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Section 3.3.3 Equivalent Kernel](#node-qgf9klh) |
+| 2 | [Equivalent Kernel and Linear Smoothers](#node-8irf7ds) |
+| 3 | [Covariance and the Equivalent Kernel](#node-fpm5jlu) |
+| 4 | [Introduction to Gaussian Processes](#node-8dlc4x5) |
+| 5 | [Effective Kernel Weights Sum to One](#node-p4bufrd) |
 
 ---
 
