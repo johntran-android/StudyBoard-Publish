@@ -3,6 +3,38 @@
 📊 **Progress:** `19` Notes | `23` Screenshots | `1` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**20 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Phương pháp Quasi-Newton Bộ nhớ Giới hạn](#node-6itkze4) |
+| 2 | [Phương pháp Quasi-Newton bộ nhớ hạn chế](#node-mubjb7r) |
+| 3 | [Thuật toán BFGS](#node-e81n8ja) |
+| 4 | [L-BFGS: Giới hạn bộ nhớ](#node-elv7ovu) |
+| 5 | [Thuật toán L-BFGS hai vòng](#node-y1png2s) |
+| 6 | [L-BFGS Độ phức tạp tính toán](#node-hula40j) |
+| 7 | [Tối ưu hóa khởi tạo H0 BFGS](#node-knhgroa) |
+| 8 | [Chọn H0k BFGS](#node-p7raki8) |
+| 9 | [Thuật toán L-BFGS](#node-g99xogb) |
+| 10 | [Hiệu suất thuật toán L-BFGS](#node-hhhhhvj) |
+| 11 | [L-BFGS: Ưu nhược điểm](#node-suwi1of) |
+| 12 | [BFGS không bộ nhớ & Gradient](#node-e5ub9jr) |
+| 13 | [L-BFGS Dạng Compact](#node-4oo973l) |
+| 14 | [Cập nhật BFGS dạng gọn](#node-00mhcwo) |
+| 15 | [L-BFGS Dạng Compact](#node-cht8t3c) |
+| 16 | [Chi phí tính Bk v](#node-c850kd8) |
+| 17 | [L-BFGS: Xấp xỉ Bk, Hk](#node-wpz6td3) |
+| 18 | [SR1 Compact Form](#node-4f0nj34) |
+| 19 | [Unrolling công thức BFGS](#node-4pszvky) |
+| 20 | [Chi phí cao hơn compact](#node-m8vxt2t) |
+
+---
+
 <a id="node-1tubui3"></a>
 
 <br>
