@@ -3,6 +3,30 @@
 📊 **Progress:** `12` Notes | `19` Screenshots | `11` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**12 note · 5 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Section 12.3 Logistic Regression](#node-idv2zz5) |  |
+| 2 | [12.3.1 The Model](#node-64gqvcq) | [▶ Video 1](https://www.youtube.com/watch?v=Ti80vUWcbrA)<br><sub>Vì sao hồi quy logistic và tuyến tính đều là GLM?</sub> |
+| 3 | [Logistic Regression as GLM](#node-2jk3h1m) |  |
+| 4 | [Logistic Regression Derivative and Symmetry](#node-yvpngir) |  |
+| 5 | [Logistic Regression Parameter Interpretation](#node-yj423vu) | [▶ Video 2](https://www.youtube.com/watch?v=5y9ZCdAOOfo)<br><sub>Tham số alpha và beta trong logistic regression có ý nghĩa gì?</sub> |
+| 6 | [Modeling Bernoulli Success Probability](#node-7hcnyrb) |  |
+| 7 | [Section 12.3.2 Estimation](#node-b0gitdr) |  |
+| 8 | [Bernoulli Maximum Likelihood Estimation](#node-g8x43qt) | [▶ Video 3](https://www.youtube.com/watch?v=c7g727RW818)<br><sub>Xây dựng likelihood của Logistics Regression như thế nào? (phần 1)</sub> |
+| 9 | [Non-existence of Logistic Regression MLEs](#node-k5kkz46) | [▶ Video 4](https://youtu.be/ciIfBvGwo9w)<br><sub>Vì sao MLE của Logistic Regression không tồn tại với extreme data?</sub> |
+| 10 | [Example 12.3.1 Challenger Data](#node-z2j5ode) | [▶ Video 5](https://www.youtube.com/watch?v=ep2pXPzn1IQ)<br><sub>Làm sao logistic regression dự đoán thảm họa tàu Challenger ở 31°F?</sub> |
+| 11 | [Grouped Data Binomial Likelihood](#node-qjr2c3j) |  |
+| 12 | [Information Matrix for Logistic Regression](#node-80qqvj8) |  |
+
+---
+
 <a id="node-holzhx7"></a>
 
 <br>
@@ -57,6 +81,8 @@
 <a id="node-64gqvcq"></a>
 
 ### 12.3.1 The Model
+
+> ▶ **Video 1/5** bắt đầu ở note này (note 2/12) · [Video 2 ↓](#node-yj423vu) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/l0qtifn4abh.png" width="80%"></kbd></p>
 
@@ -489,6 +515,8 @@
 
 ###### Logistic Regression Parameter Interpretation
 
+> ▶ **Video 2/5** bắt đầu ở note này (note 5/12) · [↑ Video 1](#node-64gqvcq) · [Video 3 ↓](#node-g8x43qt) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/c534st5bxbs.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -747,6 +775,8 @@
 <a id="node-g8x43qt"></a>
 
 ###### Bernoulli Maximum Likelihood Estimation
+
+> ▶ **Video 3/5** bắt đầu ở note này (note 8/12) · [↑ Video 2](#node-yj423vu) · [Video 4 ↓](#node-k5kkz46) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/q2fwwp7gro.png" width="80%"></kbd></p>
 
@@ -1045,6 +1075,8 @@
 
 ###### Non-existence of Logistic Regression MLEs
 
+> ▶ **Video 4/5** bắt đầu ở note này (note 9/12) · [↑ Video 3](#node-g8x43qt) · [Video 5 ↓](#node-z2j5ode) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/ymddr6rnmui.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/13a0mhcng73.png" width="80%"></kbd></p>
@@ -1295,6 +1327,8 @@
 <a id="node-z2j5ode"></a>
 
 ###### Example 12.3.1 Challenger Data
+
+> ▶ **Video 5/5** bắt đầu ở note này (note 10/12) · [↑ Video 4](#node-k5kkz46) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/o8jj4r20xd.png" width="80%"></kbd></p>
 
