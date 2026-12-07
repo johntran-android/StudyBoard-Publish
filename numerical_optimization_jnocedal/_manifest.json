@@ -1,6 +1,6 @@
 {
   "title": "Numerical Optimization_J.Nocedal",
-  "publishedAt": 1796606637924,
+  "publishedAt": 1796685001240,
   "sections": [
     {
       "title": "📋 Overview",
@@ -263,7 +263,7 @@
       "title": "Làm sao dùng thuật toán CG giải hệ thu gọn của QP?",
       "uploadedAt": 1796522179697,
       "at": [
-        "Section 16.3 Iterative Solution of the KKT System",
+        "Section 16.3 — motivation: indefinite KKT matrix and iterative approaches",
         "16.3 Iterative method solve KKT system"
       ]
     },
@@ -272,8 +272,6 @@
       "title": "Thuật toán Preconditioned CG",
       "uploadedAt": 1796176327549,
       "at": [
-        "5.1 The Linear Conjugate Gradient Method",
-        "5.1 Linear Conjugate Gradient",
         "5.1 Linear Conjugate Gradient"
       ]
     },
@@ -282,8 +280,6 @@
       "title": "Ôn lại condition number và tỷ số (√κ - 1)/(√κ + 1) đánh giá sai số conjugate gradient thế nào?",
       "uploadedAt": 1796143435583,
       "at": [
-        "5.1 The Linear Conjugate Gradient Method",
-        "5.1 Linear Conjugate Gradient",
         "5.1 Linear Conjugate Gradient"
       ]
     },
@@ -292,8 +288,6 @@
       "title": "Tại sao conjugate gradient hội tụ nhanh khi trị riêng co cụm? (phần 1)",
       "uploadedAt": 1795992595951,
       "at": [
-        "5.1 The Linear Conjugate Gradient Method",
-        "5.1 Linear Conjugate Gradient",
         "5.1 Linear Conjugate Gradient"
       ]
     },
@@ -302,8 +296,6 @@
       "title": "Vì sao conjugate gradient chỉ mất r bước với r trị riêng?",
       "uploadedAt": 1795705971752,
       "at": [
-        "5.1 The Linear Conjugate Gradient Method",
-        "5.1 Linear Conjugate Gradient",
         "5.1 Linear Conjugate Gradient"
       ]
     },
@@ -312,8 +304,6 @@
       "title": "Làm sao biểu diễn sai số conjugate gradient qua các trị riêng?",
       "uploadedAt": 1795550668041,
       "at": [
-        "5.1 The Linear Conjugate Gradient Method",
-        "5.1 Linear Conjugate Gradient",
         "5.1 Linear Conjugate Gradient"
       ]
     },
@@ -322,8 +312,6 @@
       "title": "Chứng minh theorem 5.3 (Conjugate Gradient)",
       "uploadedAt": 1795288146319,
       "at": [
-        "5.1 The Linear Conjugate Gradient Method",
-        "5.1 Linear Conjugate Gradient",
         "5.1 Linear Conjugate Gradient"
       ]
     },
@@ -332,8 +320,6 @@
       "title": "Thuật toán 5.2 Practical Conjugate Gradient",
       "uploadedAt": 1795287545095,
       "at": [
-        "5.1 The Linear Conjugate Gradient Method",
-        "5.1 Linear Conjugate Gradient",
         "5.1 Linear Conjugate Gradient"
       ]
     },
@@ -342,8 +328,6 @@
       "title": "Thuật toán CG sơ bộ.",
       "uploadedAt": 1794975097563,
       "at": [
-        "5.1 The Linear Conjugate Gradient Method",
-        "5.1 Linear Conjugate Gradient",
         "5.1 Linear Conjugate Gradient"
       ]
     },
@@ -352,8 +336,6 @@
       "title": "Tại sao cực tiểu hóa phi tương đương r_x vuông góc p_i?",
       "uploadedAt": 1794718274523,
       "at": [
-        "5.1 The Linear Conjugate Gradient Method",
-        "5.1 Linear Conjugate Gradient",
         "5.1 Linear Conjugate Gradient"
       ]
     },
@@ -362,8 +344,6 @@
       "title": "Vì sao ma trận SᵀAS là ma trận đường chéo?",
       "uploadedAt": 1794514466822,
       "at": [
-        "5.1 The Linear Conjugate Gradient Method",
-        "5.1 Linear Conjugate Gradient",
         "5.1 Linear Conjugate Gradient"
       ]
     },
@@ -372,8 +352,6 @@
       "title": "Làm sao xây dựng ma trận chuyển cơ sở S⁻¹V?",
       "uploadedAt": 1794416066575,
       "at": [
-        "5.1 The Linear Conjugate Gradient Method",
-        "5.1 Linear Conjugate Gradient",
         "5.1 Linear Conjugate Gradient"
       ]
     },
@@ -382,8 +360,6 @@
       "title": "Vì sao phương pháp hướng liên hợp hội tụ sau tối đa n bước?",
       "uploadedAt": 1794374219628,
       "at": [
-        "5.1 The Linear Conjugate Gradient Method",
-        "5.1 Linear Conjugate Gradient",
         "5.1 Linear Conjugate Gradient"
       ]
     },
@@ -392,8 +368,6 @@
       "title": "Làm sao tính bước nhảy alpha trong phương pháp hướng liên hợp?",
       "uploadedAt": 1794028313340,
       "at": [
-        "5.1 The Linear Conjugate Gradient Method",
-        "5.1 Linear Conjugate Gradient",
         "5.1 Linear Conjugate Gradient"
       ]
     },
@@ -402,8 +376,6 @@
       "title": "Tại sao các vectơ liên hợp luôn độc lập tuyến tính?",
       "uploadedAt": 1794024830641,
       "at": [
-        "5.1 The Linear Conjugate Gradient Method",
-        "5.1 Linear Conjugate Gradient",
         "5.1 Linear Conjugate Gradient"
       ]
     },
@@ -476,7 +448,6 @@
       "title": "Phép chiếu Gram Schmidt và QR factor",
       "uploadedAt": 1792686105800,
       "at": [
-        "Section 15.3 Elimination of Variables",
         "15.3 Elimination of variables"
       ]
     },
@@ -485,7 +456,6 @@
       "title": "Vì sao nghiệm Y(AY)⁻¹b từ phân rã QR là Least-Norm?",
       "uploadedAt": 1792685292570,
       "at": [
-        "Section 15.3 Elimination of Variables",
         "15.3 Elimination of variables"
       ]
     },
@@ -494,7 +464,6 @@
       "title": "Vì sao AY khả nghịch khi phân tách nghiệm x = Yx_Y + Zx_Z?",
       "uploadedAt": 1792469693852,
       "at": [
-        "Section 15.3 Elimination of Variables",
         "15.3 Elimination of variables"
       ]
     },
@@ -503,7 +472,6 @@
       "title": "Vì sao x = Yb + ZxN trượt trên Null Space?",
       "uploadedAt": 1792259640410,
       "at": [
-        "Section 15.3 Elimination of Variables",
         "15.3 Elimination of variables"
       ]
     },
@@ -512,7 +480,6 @@
       "title": "Tại sao Z = [-B⁻¹N; I] là basis của Nullspace?",
       "uploadedAt": 1791657693355,
       "at": [
-        "Section 15.3 Elimination of Variables",
         "15.3 Elimination of variables"
       ]
     },
@@ -521,7 +488,6 @@
       "title": "Tại sao chọn cột 3 và 6 để tìm B⁻¹ dễ nhất?",
       "uploadedAt": 1791647917033,
       "at": [
-        "Section 15.3 Elimination of Variables",
         "15.3 Elimination of variables"
       ]
     },
@@ -530,7 +496,6 @@
       "title": "Làm sao khử ràng buộc Ax = b đưa về tối ưu không ràng buộc?",
       "uploadedAt": 1791491686650,
       "at": [
-        "Section 15.3 Elimination of Variables",
         "15.3 Elimination of variables"
       ]
     },
