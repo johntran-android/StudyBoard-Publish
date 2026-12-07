@@ -12,19 +12,26 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Định Nghĩa Biến Ngẫu Nhiên Đa Chiều](#node-ilwp7i2) |
-| 2 | [Bản chất sự kiện vector ngẫu nhiên](#node-yujk9o3) |
-| 3 | [Biến rời rạc, PMF đồng thời](#node-zl7sw97) |
-| 4 | [Hàm khối xác suất đồng thời](#node-73eppl7) |
-| 5 | [Kỳ vọng biến ngẫu nhiên hai chiều](#node-gi1wsle) |
-| 6 | [Chứng minh PMF biên](#node-k9qwll6) |
-| 7 | [Tính toán pmf biên Y](#node-2cndbfd) |
-| 8 | [Tính không đủ của phân phối biên](#node-zjhts02) |
-| 9 | [Giải thích PDF biến liên tục](#node-jprf5jo) |
-| 10 | [Kỳ vọng và phân phối đồng thời](#node-fhuau7v) |
-| 11 | [Tính xác suất PDF đồng thời](#node-0x265ae) |
-| 12 | [Tính xác suất đồng thời](#node-oseaes6) |
-| 13 | [Hàm phân phối tích lũy đồng thời](#node-f4kayb1) |
+| | **Definition 4.1.1 — Random vector** · Định nghĩa 4.1.1 — Vector ngẫu nhiên |
+| 1 | [Definition 4.1.1 — definition](#node-ilwp7i2)<br><sub>Định nghĩa 4.1.1 — định nghĩa</sub> |
+| 2 | [Definition 4.1.1 — example and induced events](#node-yujk9o3)<br><sub>Định nghĩa 4.1.1 — ví dụ và biến cố tạo bởi vector</sub> |
+| | **Definition 4.1.3 — Joint PMF** · Định nghĩa 4.1.3 — PMF đồng thời |
+| 3 | [Definition 4.1.3 — definition](#node-zl7sw97)<br><sub>Định nghĩa 4.1.3 — định nghĩa</sub> |
+| 4 | [Definition 4.1.3 — event probabilities and support](#node-73eppl7)<br><sub>Định nghĩa 4.1.3 — xác suất biến cố và tập xác định</sub> |
+| | **Definition 4.1.5 — Marginal PMF** · Định nghĩa 4.1.5 — PMF biên |
+| 5 | [Definition 4.1.5 — motivation via expectation](#node-gi1wsle)<br><sub>Định nghĩa 4.1.5 — động lực từ kỳ vọng vector</sub> |
+| 6 | [Definition 4.1.5 — derivation from sample space](#node-k9qwll6)<br><sub>Định nghĩa 4.1.5 — chứng minh từ không gian mẫu</sub> |
+| 7 | [Definition 4.1.5 — example with two dice](#node-2cndbfd)<br><sub>Định nghĩa 4.1.5 — ví dụ tính toán với hai xí ngầu</sub> |
+| 8 | [Definition 4.1.5 — non-uniqueness of joint distribution](#node-zjhts02)<br><sub>Định nghĩa 4.1.5 — tính không duy nhất của phân phối đồng thời</sub> |
+| | **Definition 4.1.10 — Joint PDF** · Định nghĩa 4.1.10 — PDF đồng thời |
+| 9 | [Definition 4.1.10 — definition and intuition](#node-jprf5jo)<br><sub>Định nghĩa 4.1.10 — định nghĩa và trực giác</sub> |
+| | **Expectation of a function of random variables** · Kỳ vọng của hàm các biến ngẫu nhiên |
+| 10 | [Expectation of g(X,Y) — discrete and continuous definitions](#node-fhuau7v)<br><sub>Kỳ vọng của g(X,Y) — định nghĩa cho rời rạc và liên tục</sub> |
+| | **Example — Calculating joint probabilities** · Ví dụ — Tính xác suất đồng thời |
+| 11 | [Joint probability examples — example 1](#node-0x265ae)<br><sub>Ví dụ xác suất đồng thời — ví dụ 1</sub> |
+| 12 | [Joint probability examples — example 2](#node-oseaes6)<br><sub>Ví dụ xác suất đồng thời — ví dụ 2</sub> |
+| | **Joint cumulative distribution function** · Hàm phân phối tích lũy đồng thời |
+| 13 | [Joint CDF — definition and properties](#node-f4kayb1)<br><sub>CDF đồng thời — định nghĩa và tính chất</sub> |
 
 ---
 
@@ -34,7 +41,8 @@
 
 <a id="node-ilwp7i2"></a>
 
-## Định Nghĩa Biến Ngẫu Nhiên Đa Chiều
+## Definition 4.1.1 — definition
+<sub>Định nghĩa 4.1.1 — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/4y69a0rv2fh.png" width="80%"></kbd></p>
 
@@ -55,7 +63,8 @@
 
 <a id="node-yujk9o3"></a>
 
-### Bản chất sự kiện vector ngẫu nhiên
+### Definition 4.1.1 — example and induced events
+<sub>Định nghĩa 4.1.1 — ví dụ và biến cố tạo bởi vector</sub>
 
 <p align="center"><kbd><img src="assets/oxtdzu0vbu.png" width="80%"></kbd></p>
 
@@ -120,7 +129,8 @@
 
 <a id="node-zl7sw97"></a>
 
-#### Biến rời rạc, PMF đồng thời
+#### Definition 4.1.3 — definition
+<sub>Định nghĩa 4.1.3 — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/7rrnsh8v28p.png" width="80%"></kbd></p>
 
@@ -149,7 +159,8 @@
 
 <a id="node-73eppl7"></a>
 
-##### Hàm khối xác suất đồng thời
+##### Definition 4.1.3 — event probabilities and support
+<sub>Định nghĩa 4.1.3 — xác suất biến cố và tập xác định</sub>
 
 <p align="center"><kbd><img src="assets/upt7n5vcxh7.png" width="80%"></kbd></p>
 
@@ -236,7 +247,8 @@
 
 <a id="node-gi1wsle"></a>
 
-###### Kỳ vọng biến ngẫu nhiên hai chiều
+###### Definition 4.1.5 — motivation via expectation
+<sub>Định nghĩa 4.1.5 — động lực từ kỳ vọng vector</sub>
 
 <p align="center"><kbd><img src="assets/jch9ktz6vv.png" width="80%"></kbd></p>
 
@@ -349,7 +361,8 @@
 
 <a id="node-k9qwll6"></a>
 
-###### Chứng minh PMF biên
+###### Definition 4.1.5 — derivation from sample space
+<sub>Định nghĩa 4.1.5 — chứng minh từ không gian mẫu</sub>
 
 <p align="center"><kbd><img src="assets/6cqwqqgzmbw.png" width="80%"></kbd></p>
 
@@ -446,7 +459,8 @@
 
 <a id="node-2cndbfd"></a>
 
-###### Tính toán pmf biên Y
+###### Definition 4.1.5 — example with two dice
+<sub>Định nghĩa 4.1.5 — ví dụ tính toán với hai xí ngầu</sub>
 
 <p align="center"><kbd><img src="assets/av5u3r00fyd.png" width="80%"></kbd></p>
 
@@ -467,7 +481,8 @@
 
 <a id="node-zjhts02"></a>
 
-###### Tính không đủ của phân phối biên
+###### Definition 4.1.5 — non-uniqueness of joint distribution
+<sub>Định nghĩa 4.1.5 — tính không duy nhất của phân phối đồng thời</sub>
 
 <p align="center"><kbd><img src="assets/bfgotkc43.png" width="80%"></kbd></p>
 
@@ -489,7 +504,8 @@
 
 <a id="node-jprf5jo"></a>
 
-###### Giải thích PDF biến liên tục
+###### Definition 4.1.10 — definition and intuition
+<sub>Định nghĩa 4.1.10 — định nghĩa và trực giác</sub>
 
 <p align="center"><kbd><img src="assets/6r0rll1nabq.png" width="80%"></kbd></p>
 
@@ -688,13 +704,14 @@
 >
 > Và áp dụng tương tự cho joint pdf thì ta P((X,Y) ∈ A) = ∫∫A fX,Y(x,y)dxdy
 
-**🔗 See also:** [Thuật toán Accept/Reject](./56_generating_random_sample.md#node-aebauln)
+**🔗 See also:** [Accept/Reject algorithm — motivation via bounding box for Beta distribution](./56_generating_random_sample.md#node-aebauln)
 
 <br>
 
 <a id="node-fhuau7v"></a>
 
-###### Kỳ vọng và phân phối đồng thời
+###### Expectation of g(X,Y) — discrete and continuous definitions
+<sub>Kỳ vọng của g(X,Y) — định nghĩa cho rời rạc và liên tục</sub>
 
 <p align="center"><kbd><img src="assets/b9x4uje9vkn.png" width="80%"></kbd></p>
 
@@ -779,7 +796,8 @@
 
 <a id="node-0x265ae"></a>
 
-###### Tính xác suất PDF đồng thời
+###### Joint probability examples — example 1
+<sub>Ví dụ xác suất đồng thời — ví dụ 1</sub>
 
 <p align="center"><kbd><img src="assets/wu8zmmy7md8.png" width="80%"></kbd></p>
 
@@ -795,7 +813,8 @@
 
 <a id="node-oseaes6"></a>
 
-###### Tính xác suất đồng thời
+###### Joint probability examples — example 2
+<sub>Ví dụ xác suất đồng thời — ví dụ 2</sub>
 
 <p align="center"><kbd><img src="assets/4l6i0x9ccst.png" width="80%"></kbd></p>
 
@@ -808,7 +827,8 @@
 
 <a id="node-f4kayb1"></a>
 
-###### Hàm phân phối tích lũy đồng thời
+###### Joint CDF — definition and properties
+<sub>CDF đồng thời — định nghĩa và tính chất</sub>
 
 <p align="center"><kbd><img src="assets/2ejqpwkfj3b.png" width="80%"></kbd></p>
 
