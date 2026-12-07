@@ -8,15 +8,17 @@
 
 ### 🗺️ Bản đồ mục này
 
-**7 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**7 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Vector hóa biến rời rạc](#node-8bncfkc)
-2. [Chuẩn hóa và Kỳ vọng có điều kiện](#node-03t5s9m)
-3. [Hàm likelihood và thống kê đủ](#node-eqafv7v)
-4. [Ước lượng ML Lagrange](#node-59xj2rn)
-5. [Giải thích Phân phối Đa thức](#node-z10rtol)
-6. [Phân phối Dirichlet](#node-mtuvvxg)
-7. [Prior liên hợp Dirichlet](#node-t1l9a4m)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Vector hóa biến rời rạc](#node-8bncfkc) |
+| 2 | [Chuẩn hóa và Kỳ vọng có điều kiện](#node-03t5s9m) |
+| 3 | [Hàm likelihood và thống kê đủ](#node-eqafv7v) |
+| 4 | [Ước lượng ML Lagrange](#node-59xj2rn) |
+| 5 | [Giải thích Phân phối Đa thức](#node-z10rtol) |
+| 6 | [Phân phối Dirichlet](#node-mtuvvxg) |
+| 7 | [Prior liên hợp Dirichlet](#node-t1l9a4m) |
 
 ---
 
