@@ -8,12 +8,14 @@
 
 ### 🗺️ Bản đồ mục này
 
-**4 note · 4 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**4 note · 4 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [Consistent Gaussian Priors](#node-v9n8uuf) · ▶ [Video 1: Vì sao weight decay không nhất quán khi co giãn đầu vào?](https://www.youtube.com/watch?v=W_XXQCusF6Q) · ▶ [Video 2: Vì sao cần lambda riêng cho từng layer trong L2 regularization?](https://www.youtube.com/watch?v=fGd-ViSTpuo)
-2. [Section 5.5 Regularization in Neural Networks](#node-coru8dg)
-3. [Improper Priors on Bias Parameters](#node-wbjhok5) · ▶ [Video 3: Vì sao không phạt bias dẫn đến tiên nghiệm không hợp lệ?](https://youtu.be/y3SUVfjJbPc)
-4. [Improper Priors for Bias Parameters](#node-wsg2852) · ▶ [Video 4: Hyperparameter của weight và bias định hình hàm số mạng thế nào?](https://www.youtube.com/watch?v=dgb3RYacT4g)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Consistent Gaussian Priors](#node-v9n8uuf) | [▶ Video 1](https://www.youtube.com/watch?v=W_XXQCusF6Q) · [▶ Video 2](https://www.youtube.com/watch?v=fGd-ViSTpuo)<br><sub>Vì sao weight decay không nhất quán khi co giãn đầu vào?</sub><br><sub>Vì sao cần lambda riêng cho từng layer trong L2 regularization?</sub> |
+| 2 | [Section 5.5 Regularization in Neural Networks](#node-coru8dg) |  |
+| 3 | [Improper Priors on Bias Parameters](#node-wbjhok5) | [▶ Video 3](https://youtu.be/y3SUVfjJbPc)<br><sub>Vì sao không phạt bias dẫn đến tiên nghiệm không hợp lệ?</sub> |
+| 4 | [Improper Priors for Bias Parameters](#node-wsg2852) | [▶ Video 4](https://www.youtube.com/watch?v=dgb3RYacT4g)<br><sub>Hyperparameter của weight và bias định hình hàm số mạng thế nào?</sub> |
 
 ---
 
