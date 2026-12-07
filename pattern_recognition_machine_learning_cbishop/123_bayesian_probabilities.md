@@ -3,6 +3,27 @@
 📊 **Progress:** `11` Notes | `14` Screenshots | `1` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**11 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Xác suất Bayesian](#node-dls8evk)
+2. [Cơ sở xác suất Bayes](#node-5l04ilf)
+3. [Xác suất Frequentist & Bayes](#node-fhacpjo)
+4. [Bayes và Ước lượng Tham số](#node-f3jh159)
+5. [Hằng số Chuẩn hóa Định lý Bayes](#node-ou7tcc1)
+6. [Nguồn Gốc Bất Định: Frequentist Bayesian](#node-h1ylwjp)
+7. [MLE và Hàm lỗi](#node-rcntpny)
+8. [Bootstrap và Error Bars](#node-mul6va4)
+9. [Ưu điểm Bayesian: Kiến thức tiên nghiệm](#node-7snt2ef)
+10. [Tranh luận Frequentist Bayesian](#node-qiq9m0c)
+11. [Tiếp cận Bayesian hiện đại](#node-ivoeaz5)
+
+---
+
 <a id="node-g0j8l3h"></a>
 
 <br>
