@@ -12,18 +12,26 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Thống kê thứ tự và định nghĩa](#node-dk2jmpe) |
-| 2 | [Miền mẫu và Trung vị mẫu](#node-7bwzokw) |
-| 3 | [Các thước đo trung tâm](#node-nxkdiyt) |
-| 4 | [Quy ước làm tròn phân vị mẫu](#node-87bnmo9) |
-| 5 | [Tứ phân vị và thống kê thứ tự](#node-jp0yztu) |
-| 6 | [Xác suất thống kê thứ tự rời rạc](#node-rdrmu3r) |
-| 7 | [Biến ngẫu nhiên nhị thức Y](#node-4fy6f74) |
-| 8 | [Thứ tự thống kê biến liên tục](#node-6g7a7bo) |
-| 9 | [Chứng minh PDF thống kê thứ tự](#node-1zc19ro) |
-| 10 | [Thống kê thứ tự mẫu Uniform](#node-ybdravy) |
-| 11 | [PDF đồng thời thống kê thứ tự](#node-xnvn76c) |
-| 12 | [Khoảng và trung vị mẫu](#node-tshz3wp) |
+| | **Definition 5.4.1 — Order statistics** · Định nghĩa 5.4.1 — Thống kê thứ tự |
+| 1 | [Definition 5.4.1 — definition and basic notation](#node-dk2jmpe)<br><sub>Định nghĩa 5.4.1 — định nghĩa và ký hiệu cơ bản</sub> |
+| | **Sample statistics based on order statistics** · Các thống kê mẫu dựa trên thống kê thứ tự |
+| 2 | [Sample statistics — sample range and sample median](#node-7bwzokw)<br><sub>Thống kê mẫu — miền biến thiên và trung vị mẫu</sub> |
+| 3 | [Sample statistics — trimmed mean and percentiles motivation](#node-nxkdiyt)<br><sub>Thống kê mẫu — động lực của trung bình cắt tỉa và phân vị</sub> |
+| 4 | [Sample statistics — sample percentile formula](#node-87bnmo9)<br><sub>Thống kê mẫu — công thức phân vị mẫu</sub> |
+| 5 | [Sample statistics — quartiles and interquartile range](#node-jp0yztu)<br><sub>Thống kê mẫu — tứ phân vị và khoảng tứ phân vị</sub> |
+| | **Theorem 5.4.3 — Distribution of discrete order statistics** · Định lý 5.4.3 — Phân phối thống kê thứ tự rời rạc |
+| 6 | [Theorem 5.4.3 — statement for discrete sample](#node-rdrmu3r)<br><sub>Định lý 5.4.3 — phát biểu cho mẫu rời rạc</sub> |
+| 7 | [Theorem 5.4.3 — proof via binomial counting variable](#node-4fy6f74)<br><sub>Định lý 5.4.3 — chứng minh qua biến đếm nhị thức</sub> |
+| | **Order statistics from continuous distributions** · Thống kê thứ tự từ phân phối liên tục |
+| 8 | [Continuous order statistics — sample space and strict ordering](#node-6g7a7bo)<br><sub>Thống kê thứ tự liên tục — không gian mẫu và thứ tự nghiêm ngặt</sub> |
+| | **Theorem 5.4.4 — Marginal pdf of order statistics** · Định lý 5.4.4 — PDF biên của thống kê thứ tự |
+| 9 | [Theorem 5.4.4 — statement and proof via CDF](#node-1zc19ro)<br><sub>Định lý 5.4.4 — phát biểu và chứng minh qua CDF</sub> |
+| | **Example 5.4.5 — Uniform order statistics** · Ví dụ 5.4.5 — Thống kê thứ tự phân phối đều |
+| 10 | [Example 5.4.5 — beta distribution of Uniform(0,1) order statistics](#node-ybdravy)<br><sub>Ví dụ 5.4.5 — phân phối Beta của thống kê thứ tự Uniform(0,1)</sub> |
+| | **Theorem 5.4.6 — Joint pdf of order statistics** · Định lý 5.4.6 — PDF đồng thời của các thống kê thứ tự |
+| 11 | [Theorem 5.4.6 — statement](#node-xnvn76c)<br><sub>Định lý 5.4.6 — phát biểu</sub> |
+| | **Example 5.4.7 — Range and midrange of uniform sample** · Ví dụ 5.4.7 — Miền biến thiên và điểm giữa mẫu đều |
+| 12 | [Example 5.4.7 — range and midrange setup](#node-tshz3wp)<br><sub>Ví dụ 5.4.7 — thiết lập miền biến thiên và điểm giữa</sub> |
 
 ---
 
@@ -33,7 +41,8 @@
 
 <a id="node-dk2jmpe"></a>
 
-## Thống kê thứ tự và định nghĩa
+## Definition 5.4.1 — definition and basic notation
+<sub>Định nghĩa 5.4.1 — định nghĩa và ký hiệu cơ bản</sub>
 
 <p align="center"><kbd><img src="assets/ag6iu82euf.png" width="80%"></kbd></p>
 
@@ -117,7 +126,8 @@
 
 <a id="node-7bwzokw"></a>
 
-### Miền mẫu và Trung vị mẫu
+### Sample statistics — sample range and sample median
+<sub>Thống kê mẫu — miền biến thiên và trung vị mẫu</sub>
 
 <p align="center"><kbd><img src="assets/rla9utuf1o.png" width="80%"></kbd></p>
 
@@ -166,7 +176,8 @@
 
 <a id="node-nxkdiyt"></a>
 
-#### Các thước đo trung tâm
+#### Sample statistics — trimmed mean and percentiles motivation
+<sub>Thống kê mẫu — động lực của trung bình cắt tỉa và phân vị</sub>
 
 <p align="center"><kbd><img src="assets/3dwghr51c1d.png" width="80%"></kbd></p>
 
@@ -219,7 +230,8 @@
 
 <a id="node-87bnmo9"></a>
 
-##### Quy ước làm tròn phân vị mẫu
+##### Sample statistics — sample percentile formula
+<sub>Thống kê mẫu — công thức phân vị mẫu</sub>
 
 <p align="center"><kbd><img src="assets/u7pss3bb8nn.png" width="80%"></kbd></p>
 
@@ -250,13 +262,14 @@
 >
 > Nên quay lại đây, ví dụ như nói về cái statistic: 65th sample percentile, thì nó (theo định nghĩa, hay ý nghĩa, là con số mà, 65% các random variable trong đám X1,...Xn đều nhỏ hơn), còn cụ thể nó là gì, thì theo công thức trên nó là X(n+1-{n(1-p)} = X(12+1-{4.2}) = X(9)
 
-**🔗 See also:** [Definition 10.2.2 Breakdown Value](./102_robustness.md#node-6rvo106) · [Asymptotics of Poisson LRT Statistic](./103_hypothesis_testing.md#node-goitpzx)
+**🔗 See also:** [Definition 10.2.2 — definition of breakdown value](./102_robustness.md#node-6rvo106) · [Example 10.3.2 — simulation of test statistic distribution](./103_hypothesis_testing.md#node-goitpzx)
 
 <br>
 
 <a id="node-jp0yztu"></a>
 
-###### Tứ phân vị và thống kê thứ tự
+###### Sample statistics — quartiles and interquartile range
+<sub>Thống kê mẫu — tứ phân vị và khoảng tứ phân vị</sub>
 
 <p align="center"><kbd><img src="assets/m0dy0jsul6l.png" width="80%"></kbd></p>
 
@@ -281,7 +294,8 @@
 
 <a id="node-rdrmu3r"></a>
 
-###### Xác suất thống kê thứ tự rời rạc
+###### Theorem 5.4.3 — statement for discrete sample
+<sub>Định lý 5.4.3 — phát biểu cho mẫu rời rạc</sub>
 
 <p align="center"><kbd><img src="assets/mury0pgm9f.png" width="80%"></kbd></p>
 
@@ -336,13 +350,14 @@
 >
 > P(X(j) = xi) = Σk=j:n (n choose k)[Pi^k(1 - Pi)^(n-k) - Pi-1^k(1-Pi-1)^n-k]
 
-**🔗 See also:** [Asymptotic Normality of the Median](./102_robustness.md#node-zvthtrd)
+**🔗 See also:** [ARE of median to mean — asymptotic normality of the median](./102_robustness.md#node-zvthtrd)
 
 <br>
 
 <a id="node-4fy6f74"></a>
 
-###### Biến ngẫu nhiên nhị thức Y
+###### Theorem 5.4.3 — proof via binomial counting variable
+<sub>Định lý 5.4.3 — chứng minh qua biến đếm nhị thức</sub>
 
 <p align="center"><kbd><img src="assets/nuh5i51zmy.png" width="80%"></kbd></p>
 
@@ -453,7 +468,8 @@
 
 <a id="node-6g7a7bo"></a>
 
-###### Thứ tự thống kê biến liên tục
+###### Continuous order statistics — sample space and strict ordering
+<sub>Thống kê thứ tự liên tục — không gian mẫu và thứ tự nghiêm ngặt</sub>
 
 <p align="center"><kbd><img src="assets/xd6wno9p5p.png" width="80%"></kbd></p>
 
@@ -489,7 +505,8 @@
 
 <a id="node-1zc19ro"></a>
 
-###### Chứng minh PDF thống kê thứ tự
+###### Theorem 5.4.4 — statement and proof via CDF
+<sub>Định lý 5.4.4 — phát biểu và chứng minh qua CDF</sub>
 
 <p align="center"><kbd><img src="assets/e2aib4xximo.png" width="80%"></kbd></p>
 
@@ -640,13 +657,14 @@
 >
 > QUAY LẠI SAU, NHƯNG ĐẠI Ý LÀ BIẾN ĐỔI ĐẠI SỐ TIẾP THÌ NÓ RA KẾT QUẢ
 
-**🔗 See also:** [Thống kê đầy đủ nhị thức](./62_the_sufficient_principle.md#node-8w0tig6) · [Ảnh hưởng Θ0 trong kiểm định](./83_methods_of_evaluating_test.md#node-csqvj7r) · [Ước lượng khoảng Uniform](./91_introduction.md#node-bmbbuwh)
+**🔗 See also:** [Example 6.2.22 — proof of completeness via polynomials](./62_the_sufficient_principle.md#node-8w0tig6) · [Example 8.3.6 — simplification when null space is a singleton](./83_methods_of_evaluating_test.md#node-csqvj7r) · [Example 9.1.5 — coverage probability for scale interval estimator [aY, bY]](./91_introduction.md#node-bmbbuwh)
 
 <br>
 
 <a id="node-ybdravy"></a>
 
-###### Thống kê thứ tự mẫu Uniform
+###### Example 5.4.5 — beta distribution of Uniform(0,1) order statistics
+<sub>Ví dụ 5.4.5 — phân phối Beta của thống kê thứ tự Uniform(0,1)</sub>
 
 <p align="center"><kbd><img src="assets/qnbe1ppt9db.png" width="80%"></kbd></p>
 
@@ -665,7 +683,8 @@
 
 <a id="node-xnvn76c"></a>
 
-###### PDF đồng thời thống kê thứ tự
+###### Theorem 5.4.6 — statement
+<sub>Định lý 5.4.6 — phát biểu</sub>
 
 <p align="center"><kbd><img src="assets/6ro3z97ylfd.png" width="80%"></kbd></p>
 
@@ -678,13 +697,14 @@
 >
 > QUAY LẠI SAU
 
-**🔗 See also:** [Phân phối Range Ancillary](./62_the_sufficient_principle.md#node-abmssuo)
+**🔗 See also:** [Example 6.2.17 — joint pdf and distribution of Range](./62_the_sufficient_principle.md#node-abmssuo)
 
 <br>
 
 <a id="node-tshz3wp"></a>
 
-###### Khoảng và trung vị mẫu
+###### Example 5.4.7 — range and midrange setup
+<sub>Ví dụ 5.4.7 — thiết lập miền biến thiên và điểm giữa</sub>
 
 <p align="center"><kbd><img src="assets/jm4vszvqdj.png" width="80%"></kbd></p>
 
