@@ -12,9 +12,11 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Thống kê Mẫu Ngẫu nhiên](#node-y0ojemq) |
-| 2 | [Thống kê: Giảm lược Dữ liệu](#node-hi3q1rq) |
-| 3 | [Nguyên lý giảm thiểu dữ liệu](#node-hlkebgm) |
+| | **Section 6.1 — Data reduction via statistics** · Mục 6.1 — Giảm lược dữ liệu thông qua thống kê |
+| 1 | [Data reduction — motivation and statistic as data summary](#node-y0ojemq)<br><sub>Giảm lược dữ liệu — động lực và thống kê như tóm lược dữ liệu</sub> |
+| 2 | [Data reduction — statistic as a partition of the sample space](#node-hi3q1rq)<br><sub>Giảm lược dữ liệu — thống kê như một phân hoạch không gian mẫu</sub> |
+| | **Section 6.1 — Three principles of data reduction** · Mục 6.1 — Ba nguyên lý giảm lược dữ liệu |
+| 3 | [Reduction principles — overview of sufficiency, likelihood, and equivariance](#node-hlkebgm)<br><sub>Nguyên lý giảm lược — tổng quan về nguyên lý đủ, hợp lý và đồng biến</sub> |
 
 ---
 
@@ -24,7 +26,8 @@
 
 <a id="node-y0ojemq"></a>
 
-## Thống kê Mẫu Ngẫu nhiên
+## Data reduction — motivation and statistic as data summary
+<sub>Giảm lược dữ liệu — động lực và thống kê như tóm lược dữ liệu</sub>
 
 <p align="center"><kbd><img src="assets/pappdumxuyq.png" width="80%"></kbd></p>
 
@@ -61,7 +64,8 @@
 
 <a id="node-hi3q1rq"></a>
 
-### Thống kê: Giảm lược Dữ liệu
+### Data reduction — statistic as a partition of the sample space
+<sub>Giảm lược dữ liệu — thống kê như một phân hoạch không gian mẫu</sub>
 
 <p align="center"><kbd><img src="assets/l7bm6pi0xgo.png" width="80%"></kbd></p>
 
@@ -151,7 +155,8 @@
 
 <a id="node-hlkebgm"></a>
 
-#### Nguyên lý giảm thiểu dữ liệu
+#### Reduction principles — overview of sufficiency, likelihood, and equivariance
+<sub>Nguyên lý giảm lược — tổng quan về nguyên lý đủ, hợp lý và đồng biến</sub>
 
 <p align="center"><kbd><img src="assets/vk6udzy6vnk.png" width="80%"></kbd></p>
 
