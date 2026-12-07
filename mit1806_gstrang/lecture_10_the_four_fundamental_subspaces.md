@@ -3,6 +3,43 @@
 📊 **Progress:** `24` Notes | `43` Screenshots | `24` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**25 note · 4 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Four Fundamental Subspaces](#node-h2tjkme) |  |
+| 2 | [Không gian hàng và cột](#node-0n3uikz) | [▶ Video 1](https://www.youtube.com/watch?v=fdjo2Nbwk2E) |
+| 3 | [Không gian hàng ma trận](#node-ds72qgh) |  |
+| 4 | [The Four Fundamental Subspaces](#node-cvbcftc) |  |
+| 5 | [Bốn không gian con](#node-ztmow5b) |  |
+| 6 | [Bốn không gian con nền tảng](#node-2d3dwhx) |  |
+| 7 | [Cơ sở không gian cột](#node-shgezta) | [▶ Video 2](https://www.youtube.com/watch?v=duV8R1iN4Ok)<br><sub>Vì sao các cột pivot của U xác định cơ sở cho C(A)?</sub> |
+| 8 | [Số chiều không gian hàng](#node-z9zvfsz) | [▶ Video 3](https://www.youtube.com/watch?v=FGeUpJFwQFM)<br><sub>Tại sao khử Gauss đổi Column Space nhưng giữ nguyên Row Space?</sub> |
+| 9 | [Rank và không gian cột](#node-m0vwas1) |  |
+| 10 | [Dimensions of Four Fundamental Subspaces](#node-u74al81) |  |
+| 11 | [Số chiều Rowspace và Nullspace](#node-bsozk2k) |  |
+| 12 | [Dimensions of Fundamental Subspaces](#node-8mhy0ir) |  |
+| 13 | [Column Space and Pivot Columns](#node-p2z62ax) |  |
+| 14 | [Cấu trúc ma trận rút gọn](#node-l74e1x1) |  |
+| 15 | [Không gian hàng và cột](#node-2b7s698) |  |
+| 16 | [Sự bảo toàn row space](#node-q5nsehq) | [▶ Video 4](https://youtu.be/x6hV9XYOkH8)<br><sub>Tại sao ma trận khử E cho biết cơ sở Left Nullspace?</sub> |
+| 17 | [Row Space of Reduced Matrix](#node-mwlhyhi) |  |
+| 18 | [Cơ sở không gian hàng](#node-gx5dqz0) |  |
+| 19 | [The Left Nullspace N(Aᵀ)](#node-dx3ms8b) |  |
+| 20 | [Phép khử Gauss-Jordan](#node-v0i68k6) |  |
+| 21 | [Bản chất ma trận khử](#node-itj6svp) |  |
+| 22 | [Ma trận nghịch đảo Gauss-Jordan](#node-ppnd23n) |  |
+| 23 | [Reduced Row Echelon Form](#node-99u7kja) |  |
+| 24 | [Subspaces of Matrix Spaces](#node-2a32a1k) |  |
+| 25 | [Không gian con ma trận](#node-0fagooq) |  |
+
+---
+
 <a id="node-no1m6a6"></a>
 
 <br>
@@ -18,6 +55,8 @@
 <a id="node-0n3uikz"></a>
 
 ### Không gian hàng và cột
+
+> ▶ **Video 1/4** bắt đầu ở note này (note 2/25) · [Video 2 ↓](#node-shgezta) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/f5dol5ztoc.png" width="80%"></kbd></p>
 
@@ -237,6 +276,8 @@
 
 ###### Cơ sở không gian cột
 
+> ▶ **Video 2/4** bắt đầu ở note này (note 7/25) · [↑ Video 1](#node-0n3uikz) · [Video 3 ↓](#node-z9zvfsz) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/nrph2nhmni.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/jeej17252rf.png" width="80%"></kbd></p>
@@ -293,6 +334,8 @@
 <a id="node-z9zvfsz"></a>
 
 ###### Số chiều không gian hàng
+
+> ▶ **Video 3/4** bắt đầu ở note này (note 8/25) · [↑ Video 2](#node-shgezta) · [Video 4 ↓](#node-q5nsehq) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/rjf9o940n2.png" width="80%"></kbd></p>
 
@@ -642,6 +685,8 @@
 <a id="node-q5nsehq"></a>
 
 ###### Sự bảo toàn row space
+
+> ▶ **Video 4/4** bắt đầu ở note này (note 16/25) · [↑ Video 3](#node-z9zvfsz) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/dh78he08xni.png" width="80%"></kbd></p>
 
