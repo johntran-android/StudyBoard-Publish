@@ -3,6 +3,24 @@
 📊 **Progress:** `6` Notes | `14` Screenshots | `6` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**6 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Tangent Cone and Constraint Qualifications](#node-ufwcvo7) |
+| 2 | [Definition 12.2 Tangent Cone](#node-kddnt8v) |
+| 3 | [Linearized Feasible Directions](#node-anrr1g3) |
+| 4 | [Example 12.4 Tangent Cone Feasible Sequence](#node-l7wyf7c) |
+| 5 | [Example 12.5 Feasible Sequences](#node-mspvi75) |
+| 6 | [Constraint Qualifications and Tangent Cone](#node-eebhm2j) |
+
+---
+
 <a id="node-uq31hjr"></a>
 
 <br>
