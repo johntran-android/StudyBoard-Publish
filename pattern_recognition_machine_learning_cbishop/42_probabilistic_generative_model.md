@@ -3,6 +3,18 @@
 📊 **Progress:** `2` Notes | `4` Screenshots | `2` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**2 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [Section 4.2 Probabilistic Generative Models](#node-dutlk1o)
+2. [Logistic Sigmoid and Logit Function](#node-0mccuff)
+
+---
+
 <a id="node-1iep9rq"></a>
 
 <br>
