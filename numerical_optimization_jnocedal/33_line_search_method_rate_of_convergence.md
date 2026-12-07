@@ -3,6 +3,36 @@
 📊 **Progress:** `19` Notes | `23` Screenshots | `7` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**18 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [3.3 Rate of convergence](#node-1sc73f3) |
+| 2 | [Xung đột Hội tụ nhanh và Toàn cục](#node-w6dpmr1) |
+| 3 | [Tốc độ hội tụ Steepest Descent](#node-4ki3ex7) |
+| 4 | [Đường đi ziz zac giảm dốc](#node-haconpq) |
+| 5 | [Định lượng tốc độ hội tụ](#node-ms2did5) |
+| 6 | [Theorem 3.3 Tốc độ hội tụ của Steepest Descent](#node-lut7jz5) |
+| 7 | [Theorem 3.4 Tốc độ hội tụ Steepest Descent](#node-tziaxo8) |
+| 8 | [Qua phân tích Hội tụ phương pháp Newton](#node-wwnb5t0) |
+| 9 | [Theorem 3.5 Hội tụ Newton](#node-k782xxo) |
+| 10 | [Chứng minh Theorem 3.5](#node-xl5sz2p) |
+| 11 | [Giải thích hội tụ bậc hai](#node-9fdbaka) |
+| 12 | [Chứng minh Hội tụ gradient bậc hai](#node-137du95) |
+| 13 | [Bước Newton đầy đủ gần nghiệm](#node-tkrsiwv) |
+| 14 | [Phương pháp Quasi-Newton](#node-8g6rf7x) |
+| 15 | [Định lý 3.6: Hội tụ siêu tuyến tính](#node-sn062tn) |
+| 16 | [Phân tích Armijo với c1](#node-3acxdua) |
+| 17 | [Điều kiện hội tụ siêu tuyến tính Quasi-Newton](#node-3uu0w64) |
+| 18 | [Hội tụ siêu tuyến tính Quasi Newton](#node-n31da73) |
+
+---
+
 <a id="node-u1570dl"></a>
 
 > [!NOTE]
