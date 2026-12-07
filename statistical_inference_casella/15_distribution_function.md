@@ -403,7 +403,7 @@
 > **💡 Deeper notes**
 > - Để một hàm là cdf hợp lệ, hàm đó cần thỏa mãn 3 điều kiện: giới hạn tiến về 0 tại -vô cùng, tiến về 1 tại +vô cùng, và là hàm không giảm (ở đây đạo hàm luôn dương nên đồng biến nghiêm ngặt).
 
-**🔗 See also:** [Modeling Bernoulli Success Probability](./123_logistic_regression.md#node-7hcnyrb)
+**🔗 See also:** [Hàm liên kết khác — mở rộng qua các hàm CDF như Probit](./123_logistic_regression.md#node-7hcnyrb)
 
 <br>
 
