@@ -1,6 +1,6 @@
 # 4.4 Hierarchical Model & Mixture Distribution
 
-📊 **Progress:** `11` Notes | `19` Screenshots
+📊 **Progress:** `11` Notes | `19` Screenshots | `1` AI Reviews
 
 ---
 
@@ -8,21 +8,21 @@
 
 ### 🗺️ Bản đồ mục này
 
-**11 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**11 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-| # | Ghi chú |
-|:-:|:--|
-| 1 | [Mô hình phân cấp](#node-lytbbql) |
-| 2 | [Phân phối Poisson của X](#node-xtkaa4b) |
-| 3 | [Luật Kỳ Vọng Toàn Phần](#node-3aseb34) |
-| 4 | [Định nghĩa phân phối hỗn hợp](#node-ux7w713) |
-| 5 | [Mô hình phân tầng](#node-d9y0usw) |
-| 6 | [Mô hình ba cấp thành hai](#node-coenx9x) |
-| 7 | [Hỗn hợp Poisson-Gamma](#node-f2k0dv8) |
-| 8 | [Noncentral Chi-squared và mô hình tầng](#node-jaoa4am) |
-| 9 | [Mô hình Beta-binomial](#node-5d9xmzc) |
-| 10 | [Định lý phương sai toàn phần](#node-ivmktz5) |
-| 11 | [Phương sai Binomial Beta](#node-tvfka2r) |
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Mô hình phân cấp](#node-lytbbql) |  |
+| 2 | [Phân phối Poisson của X](#node-xtkaa4b) |  |
+| 3 | [Luật Kỳ Vọng Toàn Phần](#node-3aseb34) |  |
+| 4 | [Định nghĩa phân phối hỗn hợp](#node-ux7w713) |  |
+| 5 | [Mô hình phân tầng](#node-d9y0usw) |  |
+| 6 | [Mô hình ba cấp thành hai](#node-coenx9x) |  |
+| 7 | [Hỗn hợp Poisson-Gamma](#node-f2k0dv8) |  |
+| 8 | [Noncentral Chi-squared và mô hình tầng](#node-jaoa4am) |  |
+| 9 | [Mô hình Beta-binomial](#node-5d9xmzc) |  |
+| 10 | [Định lý phương sai toàn phần](#node-ivmktz5) | [▶ Video 1](https://youtu.be/OV40HUr1rCE)<br><sub>Làm sao chứng minh luật Adam EX = EEX\|Y?</sub> |
+| 11 | [Phương sai Binomial Beta](#node-tvfka2r) |  |
 
 ---
 
@@ -662,6 +662,8 @@
 
 ###### Định lý phương sai toàn phần
 
+> ▶ **Video 1/1** bắt đầu ở note này (note 10/11) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/6dqcu1altv7.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/3w7zgji9hni.png" width="80%"></kbd></p>
@@ -675,6 +677,10 @@
 >
 >
 >
+> E(X|Y) = g(Y)
+>
+>
+>
 > Chứng minh như vầy:
 >
 >
@@ -683,7 +689,7 @@
 >
 >
 >
-> Var(X) = E[X - EX]²
+> Var(X) = E(\[X - EX\]²), (công thức thứ 2 E\[X²\] - (EX)²)
 >
 >
 >
@@ -691,65 +697,165 @@
 >
 >
 >
-> Var(X) = E[X - EX|Y + EX|Y - EX]²
+> Var(X) = E(\[X - E(X|Y) + E(X|Y) - EX\]²)
 >
 >
 >
-> = E[(X - EX|Y) + (EX|Y - EX)]²
+> = E\[(X - E(X|Y)) + (E(X|Y) - EX)\]²
 >
 >
 >
-> = E{ (X - EX|Y)² + (EX|Y - EX)² + 2(X - EX|Y)(EX|Y - EX) } | khai triển (a + b)²
+> = E{ (X - E(X|Y))² + (E(X|Y) - EX)² + 2\[X - E(X|Y)\] \[E(X|Y) - EX\] } | khai triển (a + b)²
 >
 >
 >
-> = E(X - EX|Y)² + E(EX|Y - EX)² + 2E(X - EX|Y)(EX|Y - EX) | linearity
+> = E(X - E(X|Y))² + E(E(X|Y) - EX)² + 2E{\[X - E(X|Y)\] × \[E(X|Y) - EX\]} | linearity
 >
 >
 >
-> Xét E(X - EX|Y)(EX|Y - EX)
+> Xét E{\[X - E(X|Y)\]\[E(X|Y) - EX\]}
 >
 >
 >
-> Dùng identity EX = E[E(X|Y)]
+> = E{\[X - g(Y)\]\[g(Y) - c\]}
 >
 >
 >
-> ⇨ E[(X - EX|Y)(EX|Y - EX)] = E[E[(X - EX|Y)(EX|Y - EX)|Y]] (Coi X = (X -
-> EX|Y)(EX|Y - EX) )
+> Dùng Adam's law: EX = E\[E(X|Y)\], hay dùng U, V cho phân biệt: 
 >
 >
 >
-> Thế thì nhìn cái này E[(X - EX|Y)(EX|Y - EX)|Y], ta lập luận như vầy:
+> EU = E\[E(U|V)\] (chứng minh lại ở dưới cùng)
 >
 >
 >
-> vì khi đã condition on Y, tức là biết giá trị của Y thì EX|Y như đã biết sẽ là một
-> constant Bản thân EX|Y là random variable, cũng như EX|y là hàm số theo y, nhưng
-> biết giá trị của Y thì EX|Y sẽ ko còn là random variable nữa, vì EX|Y chỉ là apply
-> hàm EX|y lên Y. Và EX thì dĩ nhiên là constant. nên EX|Y - EX cũng là constant, do
-> đó ta có thể đưa ra ngoài theo tính linearity
+> U = \[X - g(Y)\]\[g(Y) - c\]
 >
 >
 >
-> Thành ra E[(X - EX|Y)(EX|Y - EX)|Y] = (EX|Y - EX) E[(X - EX|Y)|Y]
+> V = Y
 >
 >
 >
-> Rồi xét E[(X - EX|Y)|Y] thì với việc biết Y như đã nói EX|Y là constant, do đó ta đang
-> có  chính là E[(X + c)|Y] = EX|Y + Ec|Y = EX|Y + c
+> EU = E\[E\[U|Y\]\]
 >
 >
 >
-> ⇨ E[(X - EX|Y)|Y] = EX|Y - EX|Y = 0
+> E{\[X - g(Y)\]\[g(Y) - c\]} = E\[U\] = E\[E\[U|Y\]\] 
 >
 >
 >
-> Vậy E[(X - EX|Y)(EX|Y - EX)|Y] = 0
+> Thế thì nhìn cái này E\[U|Y\], ta lập luận như vầy:
 >
 >
 >
-> Và Var(X) = E(X - EX|Y)² + E(EX|Y - EX)²
+> E\[U|Y\] = E\[(X - g(Y)(g(Y) - c)|Y\] = h(Y)
+>
+>
+>
+> (tương tự như E\[X|Y\] có bản chất chỉ là g(Y))
+>
+>
+>
+> Xét hàm h(t) = E\[(X - g(t)(g(t) - c)|t\] = (g(t) - c) E\[(X - g(t)|t\]
+>
+>
+>
+> h(t) = (g(t) - c) E\[(X - g(t)|t\]
+>
+>
+>
+> h(Y) = (g(Y) - c) E\[(X - g(Y)|Y\]
+>
+>
+>
+> ⇒ E\[(X - g(Y)(g(Y) - c)|Y\] = (g(Y) - c) E\[(X - g(Y)|Y\]
+>
+>
+>
+>  E {E\[(X - g(Y)(g(Y) - c)|Y\] } = E\[E\[U|Y\]\] = E{(g(Y) - c) E\[(X - g(Y)|Y\]}
+>
+>
+>
+>
+>
+>
+>
+> Xét E\[(X - g(Y)|Y\] = k(Y)
+>
+>
+>
+> xét hàm k(t) = E\[(X - g(t)|t\] = E\[X|t\] - E\[g(t)|t\] = E\[X|t\] - g(t)
+>
+>
+>
+> do đó k(Y) = E\[X|Y\] - g(Y)
+>
+>
+>
+> vậy E\[(X - g(Y)|Y\] = E\[X|Y\] - g(Y) = g(Y) - g(Y) = 0
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+>
+> với h(y) = E\[(X - g(Y)(g(Y) - c)|y\] chỉ là kì vọng của random variable (X - g(Y)(g(Y) - c) với Y=y, khi đó dĩ nhiên g(Y) = g(y), nên nó cũng là E\[(X - g(y)(g(y) - c)|y\], và từ đó g(y) - c chỉ là hằng số (yếu tố ngẫu nhiên chỉ còn đến từ X), theo tính linearity, đưa ra ngoài:
+>
+>
+>
+> .. = (g(y) - c) E\[(X - g(y)|y\] ⇒ h(y) = (g(y) - c) E\[(X - g(y)|y\]
+>
+>
+>
+> và như vậy h(Y) = (g(Y) - c) E\[(X - g(Y)|Y\]
+>
+>
+>
+> cũng là E\[(X - g(Y)(g(Y) - c)|Y\] = (E(X|Y) - EX) E\[(X - E(X|Y)|Y\]
+>
+>
+>
+> ---
+>
+>
+>
+> Rồi, xét E\[(X - E(X|Y))|Y\]: E\[(X - g(Y))|Y\] = k(Y) với hàm k(y) bằng:
+>
+>
+>
+> k(y) = E\[(X - g(Y))|y\], mà cái này với Y = y thì g(Y) = g(y), nên cũng = E\[(X - g(y))|y\], theo tính tuyến tính của kì vọng, trở thành: E\[X|y\] - g(y). 
+>
+>
+>
+> Vậy k(y) = E\[X|y\] - g(y), nên k(Y) = E\[X|Y\] - g(Y) = E\[X|Y\] - E\[X|Y\], và thành ra = 0
+>
+>
+>
+> ---
+>
+>
+>
+> Từ đó:
+>
+>
+>
+> Vậy (E(X|Y) - EX) E\[(X - E(X|Y)|Y\] = 0
+>
+>
+>
+> Và Var(X) = E(X - E(X|Y))² + E(E(X|Y) - EX)²
 >
 >
 >
@@ -757,48 +863,169 @@
 >
 >
 >
-> E[(X - EX|Y)²] , cũng áp dụng EX = E[EX|Y]
+> E\[(X - g(Y))²\] , cũng áp dụng EU = E\[E(U|V)\] với U = (X - g(Y))², V = Y
 >
 >
 >
-> = E{E[(X - EX|Y)²|Y]}
+> E\[U\] = E\[E\[U|Y\]\]
 >
 >
 >
-> Thì E[(X - EX|Y)²|Y] chính là Var(X|Y)
+> = E{E\[(X - E(X|Y))²|Y\]}
 >
 >
 >
-> Vậy E[(X - EX|Y)²] = E{E[(X - EX|Y)²|Y]} = **E[Var(X|Y)]** 
+> Thì E\[(X - E(X|Y))²|Y\] chính là Var(X|Y)
 >
 >
 >
-> Đây là công thức đã được nói sơ qua ở Stat110, lecture 27. Nói chung là không có gì
-> phức tạp, chỉ là ta mở rộng từ định nghĩa của variance Var(X) = EX^ - (EX)²
-> sang Var(X|Y) = EX²|Y - (²EX|Y)
+> Var(X) = E\[(X - EX)²\]
 >
 >
 >
-> Hoặc Var(X) = E[X - EX]² sang Var(X|Y) = E[X - EX|Y]²|Y
+>
+>
+> Vậy E\[(X - E(X|Y))²\] = E{E\[(X - E(X|Y))²|Y\]} = **E\[Var(X|Y)\]**
 >
 >
 >
-> Xét term thứ hai: E(EX|Y - EX)²
+> Đây là công thức đã được nói sơ qua ở Stat110, lecture 27. Nói chung là không có gì phức tạp, chỉ là ta mở rộng từ định nghĩa của variance Var(X) = EX² - (EX)² sang Var(X|Y) = E\[X²|Y\] - E(X|Y)²
 >
 >
 >
-> Như đã nói nhiều lần EX|Y là một random variable, thì mean của nó là gì, là E[EX|Y]
-> mà theo Adam's Law chính là EX Vậy E(EX|Y - EX)² chính là E(EX|Y - E[EX|Y])²
+> Hoặc Var(X) = E\[X - EX\]² sang Var(X|Y) = E\[(X - E\[X|Y\])²|Y\]
 >
 >
 >
-> và đây là công thức của variance **Var(EX|Y)**
+> ---
 >
 >
 >
-> Vậy Var(X) = E(X - EX|Y)² + E(EX|Y - EX)²
+> Xét term thứ hai: E(E(X|Y) - EX)²
 >
-> **⇔ Var(X) = E[Var(X|Y)] - Var(EX|Y)**
+>
+>
+> Như đã nói nhiều lần E(X|Y) là một random variable, thì mean của nó là gì, là E\[E(X|Y)\] mà theo Adam's Law chính là EX: 
+>
+>
+>
+> Vậy E(E(X|Y) - EX)² chính là E(E(X|Y) - mean của E(X|Y)\])²
+>
+>
+>
+> khi đó ta thấy đây là công thức của variance của E(X|Y): Var(E(X|Y))
+>
+>
+>
+> ---
+>
+>
+>
+> Vậy Var(X) = E(X - E(X|Y))² + E(E(X|Y) - EX)²
+>
+>
+>
+> ⇔ Var(X) = E\[Var(X|Y)\] + Var(E(X|Y))
+>
+>
+>
+> Chứng minh xong Eve's Law
+>
+>
+>
+> ---
+>
+>
+>
+> Chứng minh Adam's Law EX = E\[E(X|Y)\]
+>
+>
+>
+> X \~ f(x), ví dụ n(0,1) f(x) = (1/√2π) exp(-x²/2).
+>
+>
+>
+> EX = ∫xf(x)dx = ∫x(1/√2π) exp(-x²/2)dx
+>
+>
+>
+> Xét E(X|Y) = kì vọng của X nhưng tính với phân phối X \~ f(x|Y)
+>
+>
+>
+> X \~ n(Y, 1), f(x|Y) = (1/√2π) exp(-(x-Y)²/2).
+>
+>
+>
+> E(X|Y) = ∫xf(x|Y)dx = ∫x (1/√2π) exp(-(x-Y)²/2)dx = g(Y)
+>
+>
+>
+> g(t) = ∫x (1/√2π) exp(-(x-t)²/2)dx = ∫x f(x|t) dx
+>
+>
+>
+> g(Y) = ∫x (1/√2π) exp(-(x-Y)²/2)dx = ∫x f(x|y) dx
+>
+>
+>
+> E(X|Y) = g(Y) = Z
+>
+>
+>
+> E\[E(X|Y)\] = E\[Z\] = E\[g(Y)\]
+>
+>
+>
+> LOTUS: U, fU(u). EU = ∫ufU(u)du. V = h(U). LOTUS EV = ∫h(u)fU(u)du
+>
+>
+>
+> ..= E\[g(Y)\] = ∫g(y)f(y)dy
+>
+>
+>
+> = ∫\[∫x f(x|y) dx\] f(y)dy
+>
+>
+>
+> = ∫∫x f(x|y) f(y)dy dx
+>
+>
+>
+> f(x|y) f(y) = f(x, y): conditional probability theorem
+>
+>
+>
+> .. = ∫ x \[∫ f(x,y) dy\] dx
+>
+>
+>
+> ∫ f(x, y) dy = f(x)
+>
+>
+>
+> = ∫ x f(x) dx = EX
+>
+>
+>
+> EX = E\[E(X|Y)\]
+
+📹 [Xem video trên YouTube](https://youtu.be/OV40HUr1rCE)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, hiểu sâu sắc bản chất của định lý kỳ vọng toàn phần (Adam's law) và định lý phương sai toàn phần (Eve's law). Các bước lập luận chi tiết, giải thích rõ ràng vai trò của biến ngẫu nhiên khi điều kiện hóa theo Y.
+>
+> **✓ Strengths**
+> - Giải thích rất cặn kẽ và chặt chẽ việc đưa đại lượng E(X|Y) ra ngoài dấu kỳ vọng có điều kiện E[...|Y] bằng cách hình dung qua hàm số g(Y) và hằng số g(y).
+> - Trình bày mạch lạc quá trình khai triển bình phương và chỉ ra rõ ràng vai trò của từng số hạng trong công thức phương sai toàn phần.
+> - Bổ sung phần chứng minh luật Adam (Law of Total Expectation) cho trường hợp biến ngẫu nhiên liên tục bằng tích phân 2 lớp và định lý LOTUS rất rõ ràng.
+>
+> **💡 Deeper notes**
+> - Trong phần chứng minh luật Adam bằng tích phân, việc đổi thứ tự lấy tích phân (Fubini/Tonelli theorem) ngầm đòi hỏi giả định tích phân tuyệt đối hội tụ, tương ứng với điều kiện 'provided that the expectations exist' nêu trong định lý.
+> - Phần ví dụ phân phối chuẩn n(Y, 1) được lồng ghép như một trực giác cụ thể trước khi chuyển sang dạng tổng quát f(x|y), có thể tách riêng thành mục ví dụ minh họa để tránh hiểu nhầm là chứng minh chỉ áp dụng cho phân phối chuẩn.
 
 **🔗 See also:** [Định lý Rao-Blackwell](./73_methods_of_evaluating_estimators.md#node-aixo4xg) · [Example 10.1.10 Large-sample Mixture Variances](./101_point_estimation.md#node-slkl4m8) · [Delta-Contamination Model](./102_robustness.md#node-bazw9hn)
 
