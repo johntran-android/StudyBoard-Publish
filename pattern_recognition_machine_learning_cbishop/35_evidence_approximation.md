@@ -8,14 +8,16 @@
 
 ### 🗺️ Bản đồ mục này
 
-**6 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**6 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Section 3.5 The Evidence Approximation](#node-b9cf3zb)
-2. [Predictive Distribution with Hyperpriors](#node-0sy5yof)
-3. [Approximating the Predictive Distribution](#node-emrqua3)
-4. [Evidence Framework for Hyperparameter Estimation](#node-8npf22g)
-5. [Laplace Approximation vs Evidence Framework](#node-cq897a6)
-6. [Maximizing the Log Evidence](#node-x5m4676)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Section 3.5 The Evidence Approximation](#node-b9cf3zb) |
+| 2 | [Predictive Distribution with Hyperpriors](#node-0sy5yof) |
+| 3 | [Approximating the Predictive Distribution](#node-emrqua3) |
+| 4 | [Evidence Framework for Hyperparameter Estimation](#node-8npf22g) |
+| 5 | [Laplace Approximation vs Evidence Framework](#node-cq897a6) |
+| 6 | [Maximizing the Log Evidence](#node-x5m4676) |
 
 ---
 
