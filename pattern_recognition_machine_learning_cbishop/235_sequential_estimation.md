@@ -12,11 +12,14 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Cập nhật ước lượng ML tuần tự](#node-nbpswa4) |
-| 2 | [Kì vọng có điều kiện và Hồi quy](#node-8aml01p) |
-| 3 | [Hiểu về Phương sai Có điều kiện](#node-7gpbi1v) |
-| 4 | [Ứng dụng Robbins-Monro trong MLE](#node-nnet67x) |
-| 5 | [Robbins-Monro trong MLE Gaussian](#node-eo2d0r5) |
+| | **Sequential update of the Gaussian mean** · Cập nhật tuần tự cho kỳ vọng Gauss |
+| 1 | [Sequential Gaussian mean — derivation of recursive update](#node-nbpswa4)<br><sub>Kỳ vọng Gauss tuần tự — biến đổi công thức cập nhật đệ quy</sub> |
+| | **Robbins-Monro algorithm** · Thuật toán Robbins-Monro |
+| 2 | [Robbins-Monro — regression function and conditional expectation](#node-8aml01p)<br><sub>Robbins-Monro — hàm hồi quy và kỳ vọng có điều kiện</sub> |
+| 3 | [Robbins-Monro — finite conditional variance condition](#node-7gpbi1v)<br><sub>Robbins-Monro — điều kiện phương sai có điều kiện hữu hạn</sub> |
+| | **Robbins-Monro for maximum likelihood** · Robbins-Monro cho ước lượng hợp lý cực đại |
+| 4 | [Robbins-Monro for MLE — formulating score equation as root finding](#node-nnet67x)<br><sub>Robbins-Monro cho MLE — đưa phương trình score về bài toán tìm nghiệm</sub> |
+| 5 | [Robbins-Monro for MLE — example with Gaussian mean estimation](#node-eo2d0r5)<br><sub>Robbins-Monro cho MLE — ví dụ với ước lượng kỳ vọng Gauss</sub> |
 
 ---
 
@@ -26,7 +29,8 @@
 
 <a id="node-nbpswa4"></a>
 
-## Cập nhật ước lượng ML tuần tự
+## Sequential Gaussian mean — derivation of recursive update
+<sub>Kỳ vọng Gauss tuần tự — biến đổi công thức cập nhật đệ quy</sub>
 
 <p align="center"><kbd><img src="assets/v7uawcujy3f.png" width="80%"></kbd></p>
 
@@ -96,7 +100,8 @@
 
 <a id="node-8aml01p"></a>
 
-### Kì vọng có điều kiện và Hồi quy
+### Robbins-Monro — regression function and conditional expectation
+<sub>Robbins-Monro — hàm hồi quy và kỳ vọng có điều kiện</sub>
 
 <p align="center"><kbd><img src="assets/qm9f73smtj9.png" width="80%"></kbd></p>
 
@@ -148,7 +153,8 @@
 
 <a id="node-7gpbi1v"></a>
 
-#### Hiểu về Phương sai Có điều kiện
+#### Robbins-Monro — finite conditional variance condition
+<sub>Robbins-Monro — điều kiện phương sai có điều kiện hữu hạn</sub>
 
 <p align="center"><kbd><img src="assets/2nksnm3673n.png" width="80%"></kbd></p>
 
@@ -238,7 +244,8 @@
 
 <a id="node-nnet67x"></a>
 
-##### Ứng dụng Robbins-Monro trong MLE
+##### Robbins-Monro for MLE — formulating score equation as root finding
+<sub>Robbins-Monro cho MLE — đưa phương trình score về bài toán tìm nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/bj54okpoqn.png" width="80%"></kbd></p>
 
@@ -386,7 +393,8 @@
 
 <a id="node-eo2d0r5"></a>
 
-###### Robbins-Monro trong MLE Gaussian
+###### Robbins-Monro for MLE — example with Gaussian mean estimation
+<sub>Robbins-Monro cho MLE — ví dụ với ước lượng kỳ vọng Gauss</sub>
 
 <p align="center"><kbd><img src="assets/h80leuqtec.png" width="80%"></kbd></p>
 
