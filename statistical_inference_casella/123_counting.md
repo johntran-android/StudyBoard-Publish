@@ -3,6 +3,24 @@
 📊 **Progress:** `6` Notes | `8` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**6 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Quy tắc đếm và ứng dụng](#node-0i2gesa) |
+| 2 | [Xổ số: Tổ hợp và Hoán vị](#node-z5kn46i) |
+| 3 | [Hoán vị không hoàn lại, có thứ tự](#node-c8kvxlc) |
+| 4 | [Tổ hợp chập k của n](#node-ogb2173) |
+| 5 | [Hoán vị lặp có thứ tự](#node-aja8015) |
+| 6 | [Tổ hợp lặp: Bóng và Hộp](#node-2vmccxy) |
+
+---
+
 <a id="node-53imynu"></a>
 
 <br>
