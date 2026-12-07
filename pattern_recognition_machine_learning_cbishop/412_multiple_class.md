@@ -3,6 +3,18 @@
 📊 **Progress:** `3` Notes | `7` Screenshots | `2` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**2 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+
+1. [K-Class Linear Discriminant Functions](#node-yhoheyw)
+2. [Convexity of Decision Regions](#node-87ovmkb)
+
+---
+
 <a id="node-ltwr0wj"></a>
 
 <p align="center"><kbd><img src="assets/4noa3379rax.png" width="80%"></kbd></p>
