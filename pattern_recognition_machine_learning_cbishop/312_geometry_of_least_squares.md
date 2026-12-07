@@ -136,7 +136,7 @@
 > **💡 Deeper notes**
 > - Khi nói về tính gần suy biến (ill-conditioning), chỉ số điều kiện (condition number) của ma trận ΦᵀΦ bằng bình phương chỉ số điều kiện của Φ, do đó việc giải trực tiếp phương trình chuẩn qua ΦᵀΦ sẽ làm tăng độ nhạy sai số số học so với các phương pháp giải trực tiếp từ Φ như QR factorization hay SVD.
 
-**🔗 See also:** [Ex 3.2 Orthogonal Projection and Least Squares](./37_exercises.md#node-2dv7p1f)
+**🔗 See also:** [Exercise 3.2 — geometric derivation via projection matrix](./37_exercises.md#node-2dv7p1f)
 
 <br>
 
