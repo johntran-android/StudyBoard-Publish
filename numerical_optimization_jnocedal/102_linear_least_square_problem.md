@@ -12,15 +12,22 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Bình phương tối thiểu tuyến tính](#node-1ovdxo4) |
-| 2 | [Giải phương trình chuẩn Cholesky](#node-ceyn10w) |
-| 3 | [Optimal x* Solution](#node-4qw5hsw) |
-| 4 | [Singular-Value Decomposition (SVD)](#node-jhu33ml) |
-| 5 | [Phương pháp SVD bình phương tối thiểu](#node-xupdku2) |
-| 6 | [Formula (10.21) Sensitiviᵀy](#node-2tsnkwj) |
-| 7 | [Cholesky and QR Approaches](#node-na2d7pw) |
-| 8 | [SVD Approach and Singular Values](#node-0hoe8tb) |
-| 9 | [Conjugate Gradient Method Iterations](#node-x7aktmm) |
+| | **Linear least-squares problem formulation** · Thiết lập bài toán bình phương tối thiểu tuyến tính |
+| 1 | [Problem formulation — definition and linear residual representation](#node-1ovdxo4)<br><sub>Thiết lập bài toán — định nghĩa và biểu diễn phần dư tuyến tính</sub> |
+| | **Normal equations approach** · Phương pháp phương trình chuẩn |
+| 2 | [Normal equations — solution via Cholesky factorization](#node-ceyn10w)<br><sub>Phương trình chuẩn — giải bằng phân rã Cholesky</sub> |
+| | **QR factorization approach** · Phương pháp phân tích QR |
+| 3 | [QR factorization — derivation of optimal solution](#node-4qw5hsw)<br><sub>Phân tích QR — suy dẫn nghiệm tối ưu</sub> |
+| | **Singular value decomposition approach** · Phương pháp phân tích suy biến SVD |
+| 4 | [SVD approach — motivation and geometric foundation](#node-jhu33ml)<br><sub>Phương pháp SVD — động lực và nền tảng hình học</sub> |
+| 5 | [SVD approach — derivation of least-squares solution](#node-xupdku2)<br><sub>Phương pháp SVD — suy dẫn nghiệm bình phương tối thiểu</sub> |
+| 6 | [SVD approach — sensitivity analysis via singular values](#node-2tsnkwj)<br><sub>Phương pháp SVD — phân tích độ nhạy qua các giá trị suy biến</sub> |
+| | **Comparison of direct methods** · So sánh các phương pháp trực tiếp |
+| 7 | [Method comparison — trade-offs between Cholesky and QR](#node-na2d7pw)<br><sub>So sánh phương pháp — đánh giá ưu nhược điểm giữa Cholesky và QR</sub> |
+| | **SVD for rank-deficient problems** · SVD cho bài toán khuyết hạng |
+| 8 | [Rank-deficient SVD — derivation of minimum-norm solution](#node-0hoe8tb)<br><sub>SVD khi khuyết hạng — suy dẫn nghiệm có chuẩn nhỏ nhất</sub> |
+| | **Iterative methods for least squares** · Phương pháp lặp cho bình phương tối thiểu |
+| 9 | [Iterative methods — conjugate gradient framework for large systems](#node-x7aktmm)<br><sub>Phương pháp lặp — áp dụng conjugate gradient cho hệ quy mô lớn</sub> |
 
 ---
 
@@ -30,7 +37,8 @@
 
 <a id="node-1ovdxo4"></a>
 
-## Bình phương tối thiểu tuyến tính
+## Problem formulation — definition and linear residual representation
+<sub>Thiết lập bài toán — định nghĩa và biểu diễn phần dư tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/puzjzt1jeb.png" width="80%"></kbd></p>
 
@@ -196,7 +204,8 @@
 
 <a id="node-ceyn10w"></a>
 
-### Giải phương trình chuẩn Cholesky
+### Normal equations — solution via Cholesky factorization
+<sub>Phương trình chuẩn — giải bằng phân rã Cholesky</sub>
 
 <p align="center"><kbd><img src="assets/1s43hj2y20h.png" width="80%"></kbd></p>
 
@@ -414,13 +423,14 @@
 >
 > Phân tích của bạn cực kỳ sâu sắc và chính xác, đặc biệt với các chứng minh toán học chi tiết về điều kiện tồn tại của Cholesky factorization và mối quan hệ của số điều kiện. Tiếp tục duy trì mức độ đào sâu kiến thức và khả năng kết nối các khái niệm toán học này.
 
-**🔗 See also:** [Cholesky and QR Approaches](#node-na2d7pw)
+**🔗 See also:** [Method comparison — trade-offs between Cholesky and QR](#node-na2d7pw)
 
 <br>
 
 <a id="node-4qw5hsw"></a>
 
-#### Optimal x* Solution
+#### QR factorization — derivation of optimal solution
+<sub>Phân tích QR — suy dẫn nghiệm tối ưu</sub>
 
 <p align="center"><kbd><img src="assets/cw2mpfqqjs.png" width="80%"></kbd></p>
 
@@ -538,13 +548,14 @@
 > **💡 Deeper notes**
 > - Để hệ Rz = Q_1^T y luôn giải được và có nghiệm duy nhất bằng phép thế ngược, ta ngầm giả định J có full column rank (hạng cột đầy đủ n), khi đó các phần tử trên đường chéo chính của R đều dương (khác 0).
 
-**🔗 See also:** [Phân tích QR và Gram-Schmidt](./a1_matrix_factorizations_cholesky_lu_qr.md#node-1eq3gxk) · [Gradient và Hessian của f(x)](./101_least_square_problem.md#node-rhbo48g) · [Đạo hàm bình phương tối thiểu](./101_least_square_problem.md#node-woorrym) · [SVD Approach and Singular Values](#node-0hoe8tb)
+**🔗 See also:** [QR factorization — derivation via Gram-Schmidt orthogonalization](./a1_matrix_factorizations_cholesky_lu_qr.md#node-1eq3gxk) · [Derivatives of f(x) — gradient and Hessian formulas (10.4)–(10.5)](./101_least_square_problem.md#node-rhbo48g) · [Derivatives of f(x) — residual vector and Jacobian matrix](./101_least_square_problem.md#node-woorrym) · [Rank-deficient SVD — derivation of minimum-norm solution](#node-0hoe8tb)
 
 <br>
 
 <a id="node-jhu33ml"></a>
 
-##### Singular-Value Decomposition (SVD)
+##### SVD approach — motivation and geometric foundation
+<sub>Phương pháp SVD — động lực và nền tảng hình học</sub>
 
 <p align="center"><kbd><img src="assets/jcmlqdiq7y.png" width="80%"></kbd></p>
 
@@ -676,7 +687,8 @@
 
 <a id="node-xupdku2"></a>
 
-###### Phương pháp SVD bình phương tối thiểu
+###### SVD approach — derivation of least-squares solution
+<sub>Phương pháp SVD — suy dẫn nghiệm bình phương tối thiểu</sub>
 
 <p align="center"><kbd><img src="assets/rtoctgp53v.png" width="80%"></kbd></p>
 
@@ -792,13 +804,14 @@
 >
 > Phần giải thích rất rõ ràng, chính xác và có chiều sâu, đặc biệt là cách bạn đã phân tích từng bước để chuyển đổi bài toán và đi đến công thức cuối cùng. Việc giải thích chi tiết các tính chất của ma trận trực giao và cách mở rộng công thức tổng là một điểm mạnh lớn, giúp người đọc dễ dàng hiểu được các phương trình trong hình ảnh.
 
-**🔗 See also:** [SVD Approach and Singular Values](#node-0hoe8tb)
+**🔗 See also:** [Rank-deficient SVD — derivation of minimum-norm solution](#node-0hoe8tb)
 
 <br>
 
 <a id="node-2tsnkwj"></a>
 
-###### Formula (10.21) Sensitiviᵀy
+###### SVD approach — sensitivity analysis via singular values
+<sub>Phương pháp SVD — phân tích độ nhạy qua các giá trị suy biến</sub>
 
 <p align="center"><kbd><img src="assets/5vt58wog9as.png" width="80%"></kbd></p>
 
@@ -910,7 +923,8 @@
 
 <a id="node-na2d7pw"></a>
 
-###### Cholesky and QR Approaches
+###### Method comparison — trade-offs between Cholesky and QR
+<sub>So sánh phương pháp — đánh giá ưu nhược điểm giữa Cholesky và QR</sub>
 
 <p align="center"><kbd><img src="assets/kxltmkd0njf.png" width="80%"></kbd></p>
 
@@ -965,13 +979,14 @@
 >
 > Thì ưu điểm là nó có sai số tương đối chỉ tỉ lệ thuận vào condition number của J, không phải của JᵀJ nên sai số tương đối của nó nhỏ hơn của cách một → độ chính xác của solution đáng tin cậy hơn
 
-**🔗 See also:** [Giải phương trình chuẩn Cholesky](#node-ceyn10w)
+**🔗 See also:** [Normal equations — solution via Cholesky factorization](#node-ceyn10w)
 
 <br>
 
 <a id="node-0hoe8tb"></a>
 
-###### SVD Approach and Singular Values
+###### Rank-deficient SVD — derivation of minimum-norm solution
+<sub>SVD khi khuyết hạng — suy dẫn nghiệm có chuẩn nhỏ nhất</sub>
 
 <p align="center"><kbd><img src="assets/f5anpbc48kg.png" width="80%"></kbd></p>
 
@@ -1079,13 +1094,14 @@
 >
 > Điểm mạnh: Bài viết rất chính xác và có chiều sâu, đặc biệt là phần dẫn giải chi tiết công thức x* cho trường hợp J thiếu hạng, giúp người đọc hiểu rõ bản chất. Điểm yếu: Bài viết rất tốt và không có điểm yếu rõ ràng nào cần cải thiện.
 
-**🔗 See also:** [Optimal x* Solution](#node-4qw5hsw) · [Phương pháp SVD bình phương tối thiểu](#node-xupdku2)
+**🔗 See also:** [QR factorization — derivation of optimal solution](#node-4qw5hsw) · [SVD approach — derivation of least-squares solution](#node-xupdku2)
 
 <br>
 
 <a id="node-x7aktmm"></a>
 
-###### Conjugate Gradient Method Iterations
+###### Iterative methods — conjugate gradient framework for large systems
+<sub>Phương pháp lặp — áp dụng conjugate gradient cho hệ quy mô lớn</sub>
 
 <p align="center"><kbd><img src="assets/e8p6vhwoq8n.png" width="80%"></kbd></p>
 
@@ -1125,7 +1141,7 @@
 >
 > Bạn đã nắm vững các ý chính về việc sử dụng phương pháp gradient liên hợp (CG) cho các bài toán lớn và đặc biệt là cách triển khai tối ưu khi không cần hình thành ma trận JTJ trực tiếp. Phần giải thích sâu về nền tảng của CG cũng rất ấn tượng. Tuy nhiên, phần kết luận về "3 phương pháp nói trên" cho bài toán nhỏ không được đề cập trong đoạn văn bản gốc.
 
-**🔗 See also:** [A Practical Form Of The Conjugate Gradient Method.](./51_linear_conjugate_gradient.md#node-jdgssae) · [Algorithms for Nonlinear Least-Squares](./103_algorithms_for_nonlinear_least_squares_problem.md#node-yq2hekh)
+**🔗 See also:** [Theorem 5.3 — practical implementation algorithm of conjugate gradient](./51_linear_conjugate_gradient.md#node-jdgssae) · [Theorem 10.1 — algorithm: line search Gauss-Newton method](./103_algorithms_for_nonlinear_least_squares_problem.md#node-yq2hekh)
 
 <br>
 
