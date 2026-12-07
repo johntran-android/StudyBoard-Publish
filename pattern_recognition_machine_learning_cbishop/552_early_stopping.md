@@ -12,8 +12,10 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [5.5.2 Early Stopping](#node-i6v0di3) | [▶ Video 1](https://www.youtube.com/watch?v=3O0cMGRgNJk)<br><sub>Tại sao early stopping lại tương đương với L2 regularization?</sub> |
-| 2 | [Early Stopping and Weight Decay](#node-wipwskt) |  |
+| | **Section 5.5.2 — Early stopping** · Mục 5.5.2 — Dừng sớm | |
+| 1 | [Early stopping — motivation and validation error curve](#node-i6v0di3)<br><sub>Dừng sớm — động lực và đường cong sai số kiểm định</sub> | [▶ Video 1](https://www.youtube.com/watch?v=3O0cMGRgNJk)<br><sub>Tại sao early stopping lại tương đương với L2 regularization?</sub> |
+| | **Section 5.5.2 — Equivalence with weight decay** · Mục 5.5.2 — Sự tương đương với suy giảm trọng số | |
+| 2 | [Weight decay connection — geometric view via quadratic error](#node-wipwskt)<br><sub>Liên hệ suy giảm trọng số — góc nhìn hình học qua sai số bậc hai</sub> |  |
 
 ---
 
@@ -23,7 +25,8 @@
 
 <a id="node-i6v0di3"></a>
 
-## 5.5.2 Early Stopping
+## Early stopping — motivation and validation error curve
+<sub>Dừng sớm — động lực và đường cong sai số kiểm định</sub>
 
 > ▶ **Video 1/1** bắt đầu ở note này (note 1/2) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -70,7 +73,8 @@
 
 <a id="node-wipwskt"></a>
 
-### Early Stopping and Weight Decay
+### Weight decay connection — geometric view via quadratic error
+<sub>Liên hệ suy giảm trọng số — góc nhìn hình học qua sai số bậc hai</sub>
 
 <p align="center"><kbd><img src="assets/0j22wxi461en.png" width="80%"></kbd></p>
 
@@ -203,7 +207,7 @@
 > - Cần lưu ý phân biệt ký hiệu trong giáo trình Bishop: ký hiệu λ vừa được dùng cho trị riêng của Hessian (λ_i trong chương 3 và 5) vừa được dùng làm hệ số phạt L2 (weight decay parameter λ trong chương 5, vốn tương đương với α trong mô hình Bayes).
 > - Về mặt thuật ngữ giải tích: gradient descent di chuyển theo hướng dốc nhất cục bộ (-∇E), do đó thành phần gradient theo phương u2 ban đầu lớn gấp nhiều lần theo u1 (|∂E/∂w2| = λ2|w2 - wML,2| >> λ1|w1 - wML,1|), dẫn đến việc biến w2 hội tụ về lân cận wML,2 nhanh hơn nhiều so với w1.
 
-**🔗 See also:** [Số lượng tham số hiệu dụng](./353_effective_number_of_parameters.md#node-jdgevif) · [Section 3.5.3 Effective Number of Parameters](./353_effective_number_of_parameters.md#node-2wanjgv)
+**🔗 See also:** [Effective parameters γ — shrinkage of w_MAP along eigenvectors](./353_effective_number_of_parameters.md#node-jdgevif) · [Effective parameters γ — likelihood contours in eigenvector coordinates](./353_effective_number_of_parameters.md#node-2wanjgv)
 
 <br>
 
