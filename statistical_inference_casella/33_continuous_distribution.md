@@ -3,6 +3,42 @@
 📊 **Progress:** `24` Notes | `38` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**24 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Tính toán Phân phối Đều](#node-nnwane6) |
+| 2 | [Hàm Gamma và Tính chất](#node-4frhl19) |
+| 3 | [Hàm Gamma và Phân phối Gamma](#node-xt1ypib) |
+| 4 | [Giá trị kỳ vọng phân phối Gamma](#node-9u6kuo2) |
+| 5 | [Tính toán Phương sai Gamma](#node-h9282yg) |
+| 6 | [Tích phân từng phần CDF Gamma](#node-ip8ufue) |
+| 7 | [Trường hợp Gamma đặc biệt](#node-cvm81t8) |
+| 8 | [Tính không trí nhớ của Expo](#node-wczjqf6) |
+| 9 | [Phân phối Weibull](#node-sa5jpw2) |
+| 10 | [Tích phân Hàm mật độ Chuẩn](#node-ywzzzkr) |
+| 11 | [Chuẩn hóa biến ngẫu nhiên chuẩn](#node-uuez1ye) |
+| 12 | [Kỳ vọng và Phương sai Z](#node-4aid3je) |
+| 13 | [Tích phân Gauss](#node-55oplgl) |
+| 14 | [Chứng minh Γ(1/2) = √π](#node-jzl2jlk) |
+| 15 | [Cực đại hàm mật độ Normal](#node-fcytb5c) |
+| 16 | [Phân phối chuẩn xấp xỉ phân phối](#node-0u3hc39) |
+| 17 | [Xấp xỉ Normal Binomial](#node-r4qgnhh) |
+| 18 | [Phân phối Beta: Định nghĩa, ứng dụng](#node-s8cq0wf) |
+| 19 | [Tính moment phân phối Beta](#node-6jnyj9e) |
+| 20 | [Phân phối Beta và F](#node-4d2xe12) |
+| 21 | [Phân phối Cauchy](#node-sy5tj8j) |
+| 22 | [Phân phối Cauchy: Median θ](#node-0d2kmfl) |
+| 23 | [Đạo hàm PDF Log-normal](#node-07niffa) |
+| 24 | [Phân phối mũ kép](#node-wumf3cm) |
+
+---
+
 <a id="node-odu1bg9"></a>
 
 <br>
