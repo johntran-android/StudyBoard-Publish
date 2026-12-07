@@ -8,13 +8,15 @@
 
 ### 🗺️ Bản đồ mục này
 
-**5 note · 3 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**5 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [The Laplace Approximation](#node-8chgnke) · ▶ [Video 1: The Laplace Approximation](https://www.youtube.com/watch?v=K9yDgHwWRc0)
-2. [Laplace Approximation Framework](#node-wkngu8h) · ▶ [Video 2: Laplace Approximation Framework](https://www.youtube.com/watch?v=0uDZAp4dJl4)
-3. [Multivariate Laplace Approximation](#node-x9ndslg) · ▶ [Video 3: Multivariate Laplace Approximation](https://www.youtube.com/watch?v=7rFrudmIrBk)
-4. [Applying the Laplace Approximation](#node-4n7dhij)
-5. [Limitations of Laplace Approximation](#node-4ieoq0j)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [The Laplace Approximation](#node-8chgnke) | [▶ Video 1](https://www.youtube.com/watch?v=K9yDgHwWRc0) |
+| 2 | [Laplace Approximation Framework](#node-wkngu8h) | [▶ Video 2](https://www.youtube.com/watch?v=0uDZAp4dJl4) |
+| 3 | [Multivariate Laplace Approximation](#node-x9ndslg) | [▶ Video 3](https://www.youtube.com/watch?v=7rFrudmIrBk) |
+| 4 | [Applying the Laplace Approximation](#node-4n7dhij) |  |
+| 5 | [Limitations of Laplace Approximation](#node-4ieoq0j) |  |
 
 ---
 
