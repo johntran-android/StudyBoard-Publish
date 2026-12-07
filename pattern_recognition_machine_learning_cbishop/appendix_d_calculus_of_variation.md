@@ -12,11 +12,14 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Functional và bài toán cực trị](#node-1zqfvss) |
-| 2 | [Định lí Taylor và Đạo hàm](#node-r07j2v2) |
-| 3 | [Đạo hàm phiếm hàm và điểm dừng](#node-pex6kc1) |
-| 4 | [Phương trình Euler-Lagrange](#node-ktj8ugn) |
-| 5 | [Euler-Lagrange dạng G(y,x)](#node-of8u2wm) |
+| | **Introduction to functionals** · Giới thiệu về phiếm hàm |
+| 1 | [Functionals — definition and extremum problems](#node-1zqfvss)<br><sub>Phiếm hàm — định nghĩa và bài toán cực trị</sub> |
+| | **Functional derivative** · Đạo hàm phiếm hàm |
+| 2 | [Functional derivative — motivation from standard Taylor expansion](#node-r07j2v2)<br><sub>Đạo hàm phiếm hàm — động lực từ khai triển Taylor thông thường</sub> |
+| 3 | [Functional derivative — definition and stationary condition](#node-pex6kc1)<br><sub>Đạo hàm phiếm hàm — định nghĩa và điều kiện điểm dừng</sub> |
+| | **Euler–Lagrange equation** · Phương trình Euler–Lagrange |
+| 4 | [Euler–Lagrange — functional of integral form](#node-ktj8ugn)<br><sub>Euler–Lagrange — phiếm hàm dạng tích phân</sub> |
+| 5 | [Euler–Lagrange — special case independent of derivative](#node-of8u2wm)<br><sub>Euler–Lagrange — trường hợp đặc biệt không phụ thuộc đạo hàm</sub> |
 
 ---
 
@@ -26,7 +29,8 @@
 
 <a id="node-1zqfvss"></a>
 
-## Functional và bài toán cực trị
+## Functionals — definition and extremum problems
+<sub>Phiếm hàm — định nghĩa và bài toán cực trị</sub>
 
 <p align="center"><kbd><img src="assets/xt66wtupew.png" width="80%"></kbd></p>
 
@@ -64,7 +68,8 @@
 
 <a id="node-r07j2v2"></a>
 
-### Định lí Taylor và Đạo hàm
+### Functional derivative — motivation from standard Taylor expansion
+<sub>Đạo hàm phiếm hàm — động lực từ khai triển Taylor thông thường</sub>
 
 <p align="center"><kbd><img src="assets/7agabtytbnn.png" width="80%"></kbd></p>
 
@@ -208,7 +213,8 @@
 
 <a id="node-pex6kc1"></a>
 
-#### Đạo hàm phiếm hàm và điểm dừng
+#### Functional derivative — definition and stationary condition
+<sub>Đạo hàm phiếm hàm — định nghĩa và điều kiện điểm dừng</sub>
 
 <p align="center"><kbd><img src="assets/uqcqgpb39mp.png" width="80%"></kbd></p>
 
@@ -347,7 +353,8 @@
 
 <a id="node-ktj8ugn"></a>
 
-##### Phương trình Euler-Lagrange
+##### Euler–Lagrange — functional of integral form
+<sub>Euler–Lagrange — phiếm hàm dạng tích phân</sub>
 
 <p align="center"><kbd><img src="assets/a9ld8omn6w8.png" width="80%"></kbd></p>
 
@@ -582,7 +589,8 @@
 
 <a id="node-of8u2wm"></a>
 
-###### Euler-Lagrange dạng G(y,x)
+###### Euler–Lagrange — special case independent of derivative
+<sub>Euler–Lagrange — trường hợp đặc biệt không phụ thuộc đạo hàm</sub>
 
 <p align="center"><kbd><img src="assets/efmfkbksry7.png" width="80%"></kbd></p>
 
