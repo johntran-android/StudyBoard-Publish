@@ -3,6 +3,18 @@
 📊 **Progress:** `2` Notes | `10` Screenshots | `2` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**2 note · 1 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+
+1. [Section 5.5.4 Tangent Propagation](#node-to3h1bm) · ▶ [Video 1: Tangent propagation liên kết Jacobian và vectơ tiếp tuyến thế nào?](https://www.youtube.com/watch?v=Fu4hPTwO1bY)
+2. [Local Invariance Regularization Function](#node-2mh0v9q)
+
+---
+
 <a id="node-1hxcq5y"></a>
 
 <br>
@@ -10,6 +22,8 @@
 <a id="node-to3h1bm"></a>
 
 ## Section 5.5.4 Tangent Propagation
+
+> ▶ **Video 1/1** bắt đầu ở note này (note 1/2) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/89pig8yk3k7.png" width="80%"></kbd></p>
 
