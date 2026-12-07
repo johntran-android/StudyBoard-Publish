@@ -8,11 +8,13 @@
 
 ### 🗺️ Bản đồ mục này
 
-**3 note · 1 video.** Mỗi video thường giảng vài note liền nhau, bắt đầu ở note có dấu ▶. Bấm tên note để nhảy tới.
+**3 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-1. [5.5.5 Training with Transformed Data](#node-gy33med) · ▶ [Video 1: Vì sao data augmentation tương đương tangent propagation?](https://www.youtube.com/watch?v=g_7hFLLIgX4)
-2. [Transformation Regularization Term](#node-031snbo)
-3. [Tikhonov Regularization and Input Noise](#node-sievddk)
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [5.5.5 Training with Transformed Data](#node-gy33med) | [▶ Video 1](https://www.youtube.com/watch?v=g_7hFLLIgX4)<br><sub>Vì sao data augmentation tương đương tangent propagation?</sub> |
+| 2 | [Transformation Regularization Term](#node-031snbo) |  |
+| 3 | [Tikhonov Regularization and Input Noise](#node-sievddk) |  |
 
 ---
 
