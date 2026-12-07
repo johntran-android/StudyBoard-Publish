@@ -12,12 +12,16 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Lời nguyền của chiều không gian](#node-8ds74z9) |
-| 2 | [Lời nguyền chiều dữ liệu](#node-86tcmuu) |
-| 3 | [Khớp Đa Thức Kích Thước Cao](#node-970g36f) |
-| 4 | [Trực giác hình học đa chiều](#node-ktbezdn) |
-| 5 | [Phân phối Gaussian không gian D](#node-bu0rxl1) |
-| 6 | [Ràng buộc không gian trong học máy](#node-9vzhnuc) |
+| | **Grid-based classification** · Phân loại dựa trên chia lưới |
+| 1 | [Grid classification — motivation: oil flow classification with 12 inputs](#node-8ds74z9)<br><sub>Phân loại chia lưới — động lực: bài toán phân loại dòng dầu 12 biến</sub> |
+| 2 | [Grid classification — limitation: exponential growth of cell count](#node-86tcmuu)<br><sub>Phân loại chia lưới — hạn chế: số lượng ô tăng theo cấp số mũ</sub> |
+| | **High-dimensional polynomial fitting** · Khớp đa thức nhiều chiều |
+| 3 | [High-dimensional polynomials — parameter explosion scaling as D^M](#node-970g36f)<br><sub>Đa thức nhiều chiều — số lượng tham số bùng nổ theo bậc D^M</sub> |
+| | **Geometry of high-dimensional space** · Hình học trong không gian nhiều chiều |
+| 4 | [High-dimensional geometry — sphere volume concentrates in thin surface shell](#node-ktbezdn)<br><sub>Hình học nhiều chiều — thể tích hình cầu tập trung ở lớp vỏ mỏng</sub> |
+| 5 | [High-dimensional geometry — gaussian probability mass concentrates away from mean](#node-bu0rxl1)<br><sub>Hình học nhiều chiều — xác suất Gaussian tập trung xa kỳ vọng</sub> |
+| | **Feasibility of high-dimensional machine learning** · Khả năng học máy trong không gian nhiều chiều |
+| 6 | [Effective dimensionality — why high-dimensional learning remains feasible](#node-9vzhnuc)<br><sub>Số chiều hiệu dụng — lý do học máy nhiều chiều vẫn khả thi</sub> |
 
 ---
 
@@ -27,7 +31,8 @@
 
 <a id="node-8ds74z9"></a>
 
-## Lời nguyền của chiều không gian
+## Grid classification — motivation: oil flow classification with 12 inputs
+<sub>Phân loại chia lưới — động lực: bài toán phân loại dòng dầu 12 biến</sub>
 
 <p align="center"><kbd><img src="assets/bygr7hqn3cg.png" width="80%"></kbd></p>
 
@@ -79,7 +84,8 @@
 
 <a id="node-86tcmuu"></a>
 
-### Lời nguyền chiều dữ liệu
+### Grid classification — limitation: exponential growth of cell count
+<sub>Phân loại chia lưới — hạn chế: số lượng ô tăng theo cấp số mũ</sub>
 
 <p align="center"><kbd><img src="assets/irlwwu5wx6d.png" width="80%"></kbd></p>
 
@@ -120,7 +126,8 @@
 
 <a id="node-970g36f"></a>
 
-#### Khớp Đa Thức Kích Thước Cao
+#### High-dimensional polynomials — parameter explosion scaling as D^M
+<sub>Đa thức nhiều chiều — số lượng tham số bùng nổ theo bậc D^M</sub>
 
 <p align="center"><kbd><img src="assets/6dvcjnxhqdh.png" width="80%"></kbd></p>
 
@@ -136,7 +143,8 @@
 
 <a id="node-ktbezdn"></a>
 
-##### Trực giác hình học đa chiều
+##### High-dimensional geometry — sphere volume concentrates in thin surface shell
+<sub>Hình học nhiều chiều — thể tích hình cầu tập trung ở lớp vỏ mỏng</sub>
 
 <p align="center"><kbd><img src="assets/o63neb6idgh.png" width="80%"></kbd></p>
 
@@ -170,7 +178,8 @@
 
 <a id="node-bu0rxl1"></a>
 
-###### Phân phối Gaussian không gian D
+###### High-dimensional geometry — gaussian probability mass concentrates away from mean
+<sub>Hình học nhiều chiều — xác suất Gaussian tập trung xa kỳ vọng</sub>
 
 <p align="center"><kbd><img src="assets/zt4lsp3fmti.png" width="80%"></kbd></p>
 
@@ -189,7 +198,8 @@
 
 <a id="node-9vzhnuc"></a>
 
-###### Ràng buộc không gian trong học máy
+###### Effective dimensionality — why high-dimensional learning remains feasible
+<sub>Số chiều hiệu dụng — lý do học máy nhiều chiều vẫn khả thi</sub>
 
 <p align="center"><kbd><img src="assets/x4qnfwoqu1.png" width="80%"></kbd></p>
 
