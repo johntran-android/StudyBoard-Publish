@@ -3,6 +3,23 @@
 📊 **Progress:** `27` Notes | `30` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**5 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Vector Length in Complex Space](#node-y9jhqqw) |
+| 2 | [Length of Complex Vectors](#node-lg4l87s) |
+| 3 | [Fourier Matrix F4 Orthogonality](#node-1beluvt) |
+| 4 | [FFT Matrix Factorization](#node-warcuq1) |
+| 5 | [FFT Matrix Factorization Complexity](#node-mm2dyn7) |
+
+---
+
 <a id="node-o685qrv"></a>
 
 <br>
