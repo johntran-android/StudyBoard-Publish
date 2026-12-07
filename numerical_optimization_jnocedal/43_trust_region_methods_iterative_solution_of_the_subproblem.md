@@ -12,21 +12,28 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [4.3 Iteraᵀive Soluᵀion Of The Subproblem](#node-gal0ace) |
-| 2 | [Phân tách trị riêng vector riêng của B và dùng nó để hiểu về \|\|p(λ)\|\|](#node-uff28gk) |
-| 3 | [Phân tích function \|\|p(λ)\|\|](#node-wqyp61p) |
-| 4 | [Giải \|\|p(λ)\|\| = Δ bằng root finding Newton's method](#node-6syvkzc) |
-| 5 | [Tái định hình bài toán để khắc phục hạn chế của Newton method:](#node-o8ah5zo) |
-| 6 | [Thử tự tính đạo hàm của hàm φ2(λ) = 1/Δ - 1/\|\|p(λ)\|\|](#node-kep1mmi) |
-| 7 | [Algorithm 4.3 Trust Region Subproblem](#node-t3v5vev) |
-| 8 | [The Hard Case: Khi q1Tg = 0](#node-ty435bj) |
-| 9 | [Proof of theorem 4.1: Lemma 4.7](#node-k08q2ml) |
-| 10 | [Một ví dụ minh họa](#node-4hwl6f7) |
-| 11 | [Proof of theorem 4.1: Chứng minh điều kiện đủ](#node-csqy8ix) |
-| 12 | [Proof of theorem 4.1: Chứng minh điều kiện cần](#node-seqk8rq) |
-| 13 | [Convergence of algorithms based on nearly exact solution](#node-tr8868m) |
-| 14 | [4.52a và 4.52b đại ý là điều kiện mà ta sẽ đặt ra cho bài toán subproblem giúp đảm bảo sự hội tụ toàn cục của cả bài toán trust region](#node-rnxo6wt) |
-| 15 | [Theorem 4.8 (Quay lại sau)](#node-falcnsi) |
+| | **Section 4.3 — Iterative solution of the subproblem** · Mục 4.3 — Nghiệm lặp của bài toán con |
+| 1 | [Introduction — motivation and approach](#node-gal0ace)<br><sub>Mở đầu — động lực và phương pháp tiếp cận</sub> |
+| | **Equation (4.39) — Secular equation and \|\|p(λ)\|\|** · Phương trình (4.39) — Phương trình thế tục và \|\|p(λ)\|\| |
+| 2 | [Equation (4.39) — eigendecomposition of B and formula for p(λ)](#node-uff28gk)<br><sub>Phương trình (4.39) — phân rã trị riêng của B và công thức cho p(λ)</sub> |
+| 3 | [Equation (4.39) — monotonicity and behavior of \|\|p(λ)\|\|](#node-wqyp61p)<br><sub>Phương trình (4.39) — tính đơn điệu và hành vi của \|\|p(λ)\|\|</sub> |
+| | **Algorithm 4.3 — Iterative trust-region subproblem solution** · Thuật toán 4.3 — Giải lặp bài toán con vùng tin cậy |
+| 4 | [Algorithm 4.3 — root finding via Newton's method on φ₁](#node-6syvkzc)<br><sub>Thuật toán 4.3 — tìm nghiệm bằng phương pháp Newton trên φ₁</sub> |
+| 5 | [Algorithm 4.3 — reformulation via φ₂ to prevent divergence](#node-o8ah5zo)<br><sub>Thuật toán 4.3 — tái định hình qua φ₂ để tránh không hội tụ</sub> |
+| 6 | [Algorithm 4.3 — derivative computation of φ₂(λ)](#node-kep1mmi)<br><sub>Thuật toán 4.3 — tính đạo hàm của φ₂(λ)</sub> |
+| 7 | [Algorithm 4.3 — algorithm specification](#node-t3v5vev)<br><sub>Thuật toán 4.3 — mô tả thuật toán</sub> |
+| | **The hard case — Root finding when q₁ᵀg = 0** · Trường hợp khó — Tìm nghiệm khi q₁ᵀg = 0 |
+| 8 | [The hard case — analysis when q₁ᵀg = 0](#node-ty435bj)<br><sub>Trường hợp khó — phân tích khi q₁ᵀg = 0</sub> |
+| | **Lemma 4.7 — Minimizers of a quadratic function** · Bổ đề 4.7 — Điểm cực tiểu của hàm bậc hai |
+| 9 | [Lemma 4.7 — statement and proof of condition (i)](#node-k08q2ml)<br><sub>Bổ đề 4.7 — phát biểu và chứng minh điều kiện (i)</sub> |
+| 10 | [Lemma 4.7 — illustrative example](#node-4hwl6f7)<br><sub>Bổ đề 4.7 — ví dụ minh họa</sub> |
+| | **Theorem 4.1 — Optimality conditions for the trust-region subproblem** · Định lý 4.1 — Điều kiện tối ưu cho bài toán con vùng tin cậy |
+| 11 | [Theorem 4.1 — proof of sufficiency](#node-csqy8ix)<br><sub>Định lý 4.1 — chứng minh điều kiện đủ</sub> |
+| 12 | [Theorem 4.1 — proof of necessity](#node-seqk8rq)<br><sub>Định lý 4.1 — chứng minh điều kiện cần</sub> |
+| | **Theorem 4.8 — Convergence with nearly exact subproblem solutions** · Định lý 4.8 — Sự hội tụ khi giải gần chính xác bài toán con |
+| 13 | [Theorem 4.8 — motivation and nearly exact solution criteria](#node-tr8868m)<br><sub>Định lý 4.8 — động lực và tiêu chí giải gần chính xác</sub> |
+| 14 | [Theorem 4.8 — conditions (4.52) and saddle point avoidance](#node-rnxo6wt)<br><sub>Định lý 4.8 — điều kiện (4.52) và khả năng thoát điểm yên ngựa</sub> |
+| 15 | [Theorem 4.8 — statement](#node-falcnsi)<br><sub>Định lý 4.8 — phát biểu</sub> |
 
 ---
 
@@ -39,7 +46,8 @@
 
 <a id="node-gal0ace"></a>
 
-## 4.3 Iteraᵀive Soluᵀion Of The Subproblem
+## Introduction — motivation and approach
+<sub>Mở đầu — động lực và phương pháp tiếp cận</sub>
 
 <p align="center"><kbd><img src="assets/6gen72754h.png" width="80%"></kbd></p>
 
@@ -288,13 +296,14 @@
 >
 > Bản dịch chính xác và việc trình bày chi tiết điều kiện KKT cho thấy sự hiểu biết sâu sắc về lý thuyết tối ưu hóa. Tuy nhiên, cần loại bỏ các lỗi chính tả nhỏ và các nhận xét không chính thức để nâng cao tính chuyên nghiệp của bài ghi chú.
 
-**🔗 See also:** [Bài toán (4.5) sẽ là minimize mk(p) = fk + gkTp + (1/2)pᵀBkp subject to ||pk|| ≤ Δk](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-4oyhvi4) · [Theorem 4.1](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-6p1mgzb) · [#4.1, 4.2, 4.3](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-9ozcgzk)
+**🔗 See also:** [Theorem 4.1 — subproblem formulation and optimality condition](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-4oyhvi4) · [Theorem 4.1 — statement and complementary slackness analysis](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-6p1mgzb) · [Algorithm 4.1 — quadratic model approximation mk(p)](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-9ozcgzk)
 
 <br>
 
 <a id="node-uff28gk"></a>
 
-### Phân tách trị riêng vector riêng của B và dùng nó để hiểu về ||p(λ)||
+### Equation (4.39) — eigendecomposition of B and formula for p(λ)
+<sub>Phương trình (4.39) — phân rã trị riêng của B và công thức cho p(λ)</sub>
 
 <p align="center"><kbd><img src="assets/rvkfl9rdake.png" width="80%"></kbd></p>
 
@@ -404,7 +413,8 @@
 
 <a id="node-wqyp61p"></a>
 
-#### Phân tích function ||p(λ)||
+#### Equation (4.39) — monotonicity and behavior of ||p(λ)||
+<sub>Phương trình (4.39) — tính đơn điệu và hành vi của ||p(λ)||</sub>
 
 <p align="center"><kbd><img src="assets/6brs0rinwxa.png" width="80%"></kbd></p>
 
@@ -466,7 +476,8 @@
 
 <a id="node-6syvkzc"></a>
 
-##### Giải ||p(λ)|| = Δ bằng root finding Newton's method
+##### Algorithm 4.3 — root finding via Newton's method on φ₁
+<sub>Thuật toán 4.3 — tìm nghiệm bằng phương pháp Newton trên φ₁</sub>
 
 <p align="center"><kbd><img src="assets/ti3sfatwh3a.png" width="80%"></kbd></p>
 
@@ -564,7 +575,8 @@
 
 <a id="node-o8ah5zo"></a>
 
-###### Tái định hình bài toán để khắc phục hạn chế của Newton method:
+###### Algorithm 4.3 — reformulation via φ₂ to prevent divergence
+<sub>Thuật toán 4.3 — tái định hình qua φ₂ để tránh không hội tụ</sub>
 
 <p align="center"><kbd><img src="assets/gol68vt8clj.png" width="80%"></kbd></p>
 
@@ -680,13 +692,14 @@
 >
 > Ghi chú của bạn giải thích rất chi tiết và chính xác nội dung văn bản. Việc kết nối với kiến thức nền tảng và phân tích các xấp xỉ toán học là đặc biệt ấn tượng, thể hiện sự hiểu sâu sắc.
 
-**🔗 See also:** [Convergence of algorithms based on nearly exact solution](#node-tr8868m)
+**🔗 See also:** [Theorem 4.8 — motivation and nearly exact solution criteria](#node-tr8868m)
 
 <br>
 
 <a id="node-kep1mmi"></a>
 
-###### Thử tự tính đạo hàm của hàm φ2(λ) = 1/Δ - 1/||p(λ)||
+###### Algorithm 4.3 — derivative computation of φ₂(λ)
+<sub>Thuật toán 4.3 — tính đạo hàm của φ₂(λ)</sub>
 
 <p align="center"><kbd><img src="assets/9tbxgi2qio.png" width="80%"></kbd></p>
 
@@ -856,7 +869,8 @@
 
 <a id="node-t3v5vev"></a>
 
-###### Algorithm 4.3 Trust Region Subproblem
+###### Algorithm 4.3 — algorithm specification
+<sub>Thuật toán 4.3 — mô tả thuật toán</sub>
 
 <p align="center"><kbd><img src="assets/jy94jx0umj.png" width="80%"></kbd></p>
 
@@ -986,13 +1000,14 @@
 >
 > Bài phân tích rất sâu sắc và chi tiết, đặc biệt là phần dẫn xuất công thức 4.44 hoàn toàn chính xác và thể hiện sự hiểu biết vững chắc. Tuy nhiên, cần lưu ý đến sự không nhất quán về dấu trong phương trình giải `p` và diễn giải chính xác hơn điều kiện `λ < -λ1` dẫn đến thất bại của phân tích Cholesky.
 
-**🔗 See also:** [Convergence of algorithms based on nearly exact solution](#node-tr8868m)
+**🔗 See also:** [Theorem 4.8 — motivation and nearly exact solution criteria](#node-tr8868m)
 
 <br>
 
 <a id="node-ty435bj"></a>
 
-###### The Hard Case: Khi q1Tg = 0
+###### The hard case — analysis when q₁ᵀg = 0
+<sub>Trường hợp khó — phân tích khi q₁ᵀg = 0</sub>
 
 <p align="center"><kbd><img src="assets/8asm7k6l21f.png" width="80%"></kbd></p>
 
@@ -1206,13 +1221,14 @@
 >
 > Bài phân tích rất xuất sắc, thể hiện sự hiểu biết sâu sắc về 'hard case' và các khía cạnh toán học liên quan. Lập luận rõ ràng và chính xác. Một điểm nhỏ có thể cải thiện là phần giải thích về tính trực giao giữa các vector riêng, có thể trình bày gọn gàng và trực tiếp hơn.
 
-**🔗 See also:** [Theorem 4.1](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-6p1mgzb) · [Triển khai Levenberg-Marquardt](./103_algorithms_for_nonlinear_least_squares_problem.md#node-gb1ww4r)
+**🔗 See also:** [Theorem 4.1 — statement and complementary slackness analysis](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-6p1mgzb) · [LM implementation — method: root-finding Newton for parameter λ](./103_algorithms_for_nonlinear_least_squares_problem.md#node-gb1ww4r)
 
 <br>
 
 <a id="node-k08q2ml"></a>
 
-###### Proof of theorem 4.1: Lemma 4.7
+###### Lemma 4.7 — statement and proof of condition (i)
+<sub>Bổ đề 4.7 — phát biểu và chứng minh điều kiện (i)</sub>
 
 <p align="center"><kbd><img src="assets/tiv4lud7s2.png" width="80%"></kbd></p>
 
@@ -1530,13 +1546,14 @@
 >
 > Bài làm xuất sắc, thể hiện sự hiểu biết sâu sắc và khả năng phân tích vững chắc các điều kiện tối ưu và tính chất của hàm bậc hai. Các bước chứng minh được trình bày rõ ràng, logic và chính xác. Một điểm nhỏ cần lưu ý là có sự không nhất quán trong việc sử dụng 'x' thay vì 'm' hoặc 'p' khi đề cập đến hàm số hoặc cực tiểu trong phần chứng minh ý (ii).
 
-**🔗 See also:** [Bài toán (4.5) sẽ là minimize mk(p) = fk + gkTp + (1/2)pᵀBkp subject to ||pk|| ≤ Δk](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-4oyhvi4) · [Theorem 4.1](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-6p1mgzb)
+**🔗 See also:** [Theorem 4.1 — subproblem formulation and optimality condition](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-4oyhvi4) · [Theorem 4.1 — statement and complementary slackness analysis](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-6p1mgzb)
 
 <br>
 
 <a id="node-4hwl6f7"></a>
 
-###### Một ví dụ minh họa
+###### Lemma 4.7 — illustrative example
+<sub>Bổ đề 4.7 — ví dụ minh họa</sub>
 
 <p align="center"><kbd><img src="assets/m8uz594ghbg.png" width="80%"></kbd></p>
 
@@ -1576,7 +1593,8 @@
 
 <a id="node-csqy8ix"></a>
 
-###### Proof of theorem 4.1: Chứng minh điều kiện đủ
+###### Theorem 4.1 — proof of sufficiency
+<sub>Định lý 4.1 — chứng minh điều kiện đủ</sub>
 
 <p align="center"><kbd><img src="assets/nhphb4e82gi.png" width="80%"></kbd></p>
 
@@ -1702,13 +1720,14 @@
 >
 > Bài làm rất xuất sắc, bạn đã tái hiện và giải thích chi tiết chứng minh điều kiện đủ của Định lý 4.1 một cách cực kỳ rõ ràng và chính xác. Việc phân tích hàm m(p) có hay không có hằng số f cho thấy sự hiểu biết sâu sắc. Một điểm nhỏ có thể cải thiện là diễn đạt điều kiện cần và đủ của bổ đề 4.7(i) một cách chính xác hơn về mối liên hệ giữa ma trận và vector g để hàm đạt cực tiểu.
 
-**🔗 See also:** [Theorem 4.1](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-6p1mgzb)
+**🔗 See also:** [Theorem 4.1 — statement and complementary slackness analysis](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-6p1mgzb)
 
 <br>
 
 <a id="node-seqk8rq"></a>
 
-###### Proof of theorem 4.1: Chứng minh điều kiện cần
+###### Theorem 4.1 — proof of necessity
+<sub>Định lý 4.1 — chứng minh điều kiện cần</sub>
 
 <p align="center"><kbd><img src="assets/mes914n64li.png" width="80%"></kbd></p>
 
@@ -1912,7 +1931,8 @@
 
 <a id="node-tr8868m"></a>
 
-###### Convergence of algorithms based on nearly exact solution
+###### Theorem 4.8 — motivation and nearly exact solution criteria
+<sub>Định lý 4.8 — động lực và tiêu chí giải gần chính xác</sub>
 
 <p align="center"><kbd><img src="assets/sa6kgx6x6zc.png" width="80%"></kbd></p>
 
@@ -1938,13 +1958,14 @@
 >
 > Bài phân tích này thể hiện sự hiểu biết sâu sắc về ngữ cảnh và các thuật toán liên quan đến đoạn văn. Các điểm chính từ đoạn văn gốc được nắm bắt chính xác và được bổ trợ bởi thông tin nền đáng giá, thể hiện độ sâu đáng nể, mặc dù một số chi tiết nền không trực tiếp có trong hình ảnh đã cho.
 
-**🔗 See also:** [Algorithm 4.3 Trust Region Subproblem](#node-t3v5vev) · [Bài toán (4.5) sẽ là minimize mk(p) = fk + gkTp + (1/2)pᵀBkp subject to ||pk|| ≤ Δk](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-4oyhvi4) · [Theorem 4.5](./42_trust_region_methods_global_convergence.md#node-fg12jtm) · [Theorem 4.6 #QUAY LẠI SAU](./42_trust_region_methods_global_convergence.md#node-i5wiv3l) · [Theorem 4.1](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-6p1mgzb) · [Tái định hình bài toán để khắc phục hạn chế của Newton method:](#node-o8ah5zo) · [Mức giảm Dogleg và Wolfe, (4.20)](./42_trust_region_methods_global_convergence.md#node-flrtdwa)
+**🔗 See also:** [Algorithm 4.3 — algorithm specification](#node-t3v5vev) · [Theorem 4.1 — subproblem formulation and optimality condition](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-4oyhvi4) · [Theorem 4.5 — statement](./42_trust_region_methods_global_convergence.md#node-fg12jtm) · [Theorem 4.6 — proof: neighborhood analysis around non-stationary point](./42_trust_region_methods_global_convergence.md#node-i5wiv3l) · [Theorem 4.1 — statement and complementary slackness analysis](./40_trust_region_methods_outline_of_the_trust_region_approach.md#node-6p1mgzb) · [Algorithm 4.3 — reformulation via φ₂ to prevent divergence](#node-o8ah5zo) · [Lemma 4.3 — definition: sufficient reduction condition (4.20)](./42_trust_region_methods_global_convergence.md#node-flrtdwa)
 
 <br>
 
 <a id="node-rnxo6wt"></a>
 
-###### 4.52a và 4.52b đại ý là điều kiện mà ta sẽ đặt ra cho bài toán subproblem giúp đảm bảo sự hội tụ toàn cục của cả bài toán trust region
+###### Theorem 4.8 — conditions (4.52) and saddle point avoidance
+<sub>Định lý 4.8 — điều kiện (4.52) và khả năng thoát điểm yên ngựa</sub>
 
 <p align="center"><kbd><img src="assets/16xex6p5ziw.png" width="80%"></kbd></p>
 
@@ -2008,13 +2029,14 @@
 >
 > Bài phân tích rất sâu sắc và chính xác, không chỉ tóm tắt nội dung mà còn đi sâu vào chứng minh toán học chi tiết về cách điều kiện (4.52) giúp thoát khỏi điểm yên ngựa. Cách bạn giải thích vai trò của trị riêng âm và vector riêng rất ấn tượng. Cần lưu ý hơn về phong cách trình bày để đạt mức độ học thuật cao hơn.
 
-**🔗 See also:** [Mức giảm Dogleg và Wolfe, (4.20)](./42_trust_region_methods_global_convergence.md#node-flrtdwa)
+**🔗 See also:** [Lemma 4.3 — definition: sufficient reduction condition (4.20)](./42_trust_region_methods_global_convergence.md#node-flrtdwa)
 
 <br>
 
 <a id="node-falcnsi"></a>
 
-###### Theorem 4.8 (Quay lại sau)
+###### Theorem 4.8 — statement
+<sub>Định lý 4.8 — phát biểu</sub>
 
 <p align="center"><kbd><img src="assets/f4ef0urr05s.png" width="80%"></kbd></p>
 
