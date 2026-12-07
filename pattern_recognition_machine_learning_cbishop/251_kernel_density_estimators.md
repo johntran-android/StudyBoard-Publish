@@ -12,13 +12,17 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Kernel density estimators](#node-k0xl2ap) |
-| 2 | [Mean and Variance Approximation](#node-6oxyzg3) |
-| 3 | [Density Estimate Formula](#node-a23maxi) |
-| 4 | [K-nearest-neighbour and Kernel Density](#node-qwd8kis) |
-| 5 | [Parzen Window Density Estimation](#node-dubqlij) |
-| 6 | [Gaussian Kernel Density Model](#node-4yvjv01) |
-| 7 | [Kernel Density and Parzen Estimator](#node-5wbga1e) |
+| | **Local density approximation p(x) ≈ K/(NV)** · Xấp xỉ mật độ cục bộ p(x) ≈ K/(NV) |
+| 1 | [Local approximation — setup and probability in region R](#node-k0xl2ap)<br><sub>Xấp xỉ cục bộ — thiết lập và xác suất trong vùng R</sub> |
+| 2 | [Local approximation — mean and variance of sample proportion K/N](#node-6oxyzg3)<br><sub>Xấp xỉ cục bộ — kỳ vọng và phương sai tỷ lệ mẫu K/N</sub> |
+| 3 | [Local approximation — derivation of p(x) ≈ K/(NV) and trade-off](#node-a23maxi)<br><sub>Xấp xỉ cục bộ — suy dẫn p(x) ≈ K/(NV) và sự đánh đổi</sub> |
+| | **Kernel method vs K-nearest-neighbour** · Phương pháp kernel và K-nearest-neighbour |
+| 4 | [Kernel vs KNN — two ways to exploit the local density formula](#node-qwd8kis)<br><sub>Kernel và KNN — hai cách khai thác công thức mật độ cục bộ</sub> |
+| | **Parzen window kernel estimator** · Bộ ước lượng kernel cửa sổ Parzen |
+| 5 | [Parzen window — definition of hypercube kernel](#node-dubqlij)<br><sub>Cửa sổ Parzen — định nghĩa hàm kernel siêu lập phương</sub> |
+| 6 | [Parzen window — geometric intuition in 1D](#node-4yvjv01)<br><sub>Cửa sổ Parzen — trực giác hình học trong trường hợp 1 chiều</sub> |
+| | **General kernels and computational properties** · Kernel tổng quát và đặc điểm tính toán |
+| 7 | [General kernels — smooth kernels and computational complexity](#node-5wbga1e)<br><sub>Kernel tổng quát — kernel trơn và chi phí tính toán</sub> |
 
 ---
 
@@ -28,7 +32,8 @@
 
 <a id="node-k0xl2ap"></a>
 
-## Kernel density estimators
+## Local approximation — setup and probability in region R
+<sub>Xấp xỉ cục bộ — thiết lập và xác suất trong vùng R</sub>
 
 <p align="center"><kbd><img src="assets/ripkp4n2srb.png" width="80%"></kbd></p>
 
@@ -116,7 +121,8 @@
 
 <a id="node-6oxyzg3"></a>
 
-### Mean and Variance Approximation
+### Local approximation — mean and variance of sample proportion K/N
+<sub>Xấp xỉ cục bộ — kỳ vọng và phương sai tỷ lệ mẫu K/N</sub>
 
 <p align="center"><kbd><img src="assets/lo9kmluuxx.png" width="80%"></kbd></p>
 
@@ -172,7 +178,8 @@
 
 <a id="node-a23maxi"></a>
 
-#### Density Estimate Formula
+#### Local approximation — derivation of p(x) ≈ K/(NV) and trade-off
+<sub>Xấp xỉ cục bộ — suy dẫn p(x) ≈ K/(NV) và sự đánh đổi</sub>
 
 <p align="center"><kbd><img src="assets/vri3hgp4vhd.png" width="80%"></kbd></p>
 
@@ -298,13 +305,14 @@
 >
 > Ghi chú rất chính xác và đi sâu vào giải thích các giả định mâu thuẫn, đặc biệt là liên kết giả định thứ hai với điều kiện của Định luật số lớn yếu và ảnh hưởng của thể tích V đến phương sai. Giải thích rõ ràng và sâu sắc hơn nhiều so với văn bản gốc.
 
-**🔗 See also:** [Local Density Estimation Method](./252_nearest_neighbour_methods.md#node-qpzx5xr)
+**🔗 See also:** [KNN density estimation — formulation: fixing K and varying volume](./252_nearest_neighbour_methods.md#node-qpzx5xr)
 
 <br>
 
 <a id="node-qwd8kis"></a>
 
-##### K-nearest-neighbour and Kernel Density
+##### Kernel vs KNN — two ways to exploit the local density formula
+<sub>Kernel và KNN — hai cách khai thác công thức mật độ cục bộ</sub>
 
 <p align="center"><kbd><img src="assets/deftg6zcs5k.png" width="80%"></kbd></p>
 
@@ -327,7 +335,8 @@
 
 <a id="node-dubqlij"></a>
 
-###### Parzen Window Density Estimation
+###### Parzen window — definition of hypercube kernel
+<sub>Cửa sổ Parzen — định nghĩa hàm kernel siêu lập phương</sub>
 
 <p align="center"><kbd><img src="assets/bk60wq628g.png" width="80%"></kbd></p>
 
@@ -375,7 +384,8 @@
 
 <a id="node-4yvjv01"></a>
 
-###### Gaussian Kernel Density Model
+###### Parzen window — geometric intuition in 1D
+<sub>Cửa sổ Parzen — trực giác hình học trong trường hợp 1 chiều</sub>
 
 <p align="center"><kbd><img src="assets/clu6agiutyt.png" width="80%"></kbd></p>
 
@@ -421,7 +431,8 @@
 
 <a id="node-5wbga1e"></a>
 
-###### Kernel Density and Parzen Estimator
+###### General kernels — smooth kernels and computational complexity
+<sub>Kernel tổng quát — kernel trơn và chi phí tính toán</sub>
 
 <p align="center"><kbd><img src="assets/6qv6r5t9fd.png" width="80%"></kbd></p>
 
