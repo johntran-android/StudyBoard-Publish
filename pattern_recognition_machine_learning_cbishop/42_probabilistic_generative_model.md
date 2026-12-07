@@ -8,10 +8,12 @@
 
 ### 🗺️ Bản đồ mục này
 
-**2 note.** Mục này chưa có video. Bấm tên note để nhảy tới.
+**2 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-1. [Section 4.2 Probabilistic Generative Models](#node-dutlk1o)
-2. [Logistic Sigmoid and Logit Function](#node-0mccuff)
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Section 4.2 Probabilistic Generative Models](#node-dutlk1o) |
+| 2 | [Logistic Sigmoid and Logit Function](#node-0mccuff) |
 
 ---
 
