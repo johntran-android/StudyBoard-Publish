@@ -3,6 +3,24 @@
 📊 **Progress:** `6` Notes | `16` Screenshots | `6` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**6 note · 4 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Direct Solution of KKT System](#node-2efo5ov) | [▶ Video 1](https://www.youtube.com/watch?v=rqNag5i113c)<br><sub>Tại sao Z^T G Z được gọi là Reduced Hessian?</sub> |
+| 2 | [Factoring the Full KKT System](#node-6f6qfnq) |  |
+| 3 | [Symmetric Indefinite Factorization](#node-yspkro0) |  |
+| 4 | [Schur-Complement Method](#node-h3g4pek) | [▶ Video 2](https://www.youtube.com/watch?v=4pAJlcx-stw) |
+| 5 | [Null-Space Method](#node-ph9ro56) | [▶ Video 3](https://youtu.be/otwKnGhj1vE) · [▶ Video 4](https://www.youtube.com/watch?v=pia4HYygkUo)<br><sub>Tại sao rank(AB) = rank(A) khi ma trận B khả nghịch?</sub><br><sub>Làm sao dùng phương pháp null-space để giải hệ KKT?</sub> |
+| 6 | [Example 16.3 Null-Space Method](#node-9ex7ukk) |  |
+
+---
+
 <a id="node-bstsx53"></a>
 
 <br>
@@ -10,6 +28,8 @@
 <a id="node-2efo5ov"></a>
 
 ## Direct Solution of KKT System
+
+> ▶ **Video 1/4** bắt đầu ở note này (note 1/6) · [Video 2 ↓](#node-h3g4pek) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/jmhwjlkw2f.png" width="80%"></kbd></p>
 
@@ -291,6 +311,8 @@
 
 ##### Schur-Complement Method
 
+> ▶ **Video 2/4** bắt đầu ở note này (note 4/6) · [↑ Video 1](#node-2efo5ov) · [Video 3 ↓](#node-ph9ro56) · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/mhx9jxv9hlj.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/byolgubazga.png" width="80%"></kbd></p>
@@ -431,6 +453,8 @@
 <a id="node-ph9ro56"></a>
 
 ###### Null-Space Method
+
+> ▶ **Video 3–4/4** bắt đầu ở note này (note 5/6) · [↑ Video 2](#node-h3g4pek) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/drsohijcx4.png" width="80%"></kbd></p>
 
