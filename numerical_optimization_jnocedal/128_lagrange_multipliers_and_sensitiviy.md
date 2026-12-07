@@ -12,9 +12,11 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Lagrange Multipliers and Sensitiviᵀy](#node-egfqvl0) | [▶ Video 1](https://www.youtube.com/watch?v=wy_PaBOEbnY)<br><sub>Lagrange Multipliers and Sensitivity — Numerical Optimization_J.Nocedal</sub> |
-| 2 | [Constraint Perturbation and Lagrange Multipliers](#node-a0a3orp) | [▶ Video 2](https://youtu.be/6g2qIzX9yO0)<br><sub>Vì sao df/dε = -λ*\|\|∇ci\|\| khi thay đổi ràng buộc ci(x)?</sub> |
-| 3 | [Definition 12.8 Active Constraints](#node-yzk9dz0) |  |
+| | **Lagrange multipliers and constraint sensitivity** · Nhân tử Lagrange và độ nhạy ràng buộc | |
+| 1 | [Constraint sensitivity — case of inactive constraints](#node-egfqvl0)<br><sub>Độ nhạy ràng buộc — trường hợp ràng buộc không kích hoạt</sub> | [▶ Video 1](https://www.youtube.com/watch?v=wy_PaBOEbnY)<br><sub>Lagrange Multipliers and Sensitivity — Numerical Optimization_J.Nocedal</sub> |
+| 2 | [Constraint sensitivity — active constraint perturbation](#node-a0a3orp)<br><sub>Độ nhạy ràng buộc — nhiễu loạn ràng buộc kích hoạt</sub> | [▶ Video 2](https://youtu.be/6g2qIzX9yO0)<br><sub>Vì sao df/dε = -λ*\|\|∇ci\|\| khi thay đổi ràng buộc ci(x)?</sub> |
+| | **Definition 12.8 — strongly and weakly active constraints** · Định nghĩa 12.8 — ràng buộc kích hoạt mạnh và yếu | |
+| 3 | [Definition 12.8 — definition and scaling effects](#node-yzk9dz0)<br><sub>Định nghĩa 12.8 — định nghĩa và ảnh hưởng của phép co giãn</sub> |  |
 
 ---
 
@@ -36,7 +38,8 @@
 
 <a id="node-egfqvl0"></a>
 
-## Lagrange Multipliers and Sensitiviᵀy
+## Constraint sensitivity — case of inactive constraints
+<sub>Độ nhạy ràng buộc — trường hợp ràng buộc không kích hoạt</sub>
 
 > ▶ **Video 1/2** bắt đầu ở note này (note 1/3) · [Video 2 ↓](#node-a0a3orp) · [🗺️ Bản đồ](#ban-do)
 
@@ -73,7 +76,8 @@
 
 <a id="node-a0a3orp"></a>
 
-### Constraint Perturbation and Lagrange Multipliers
+### Constraint sensitivity — active constraint perturbation
+<sub>Độ nhạy ràng buộc — nhiễu loạn ràng buộc kích hoạt</sub>
 
 > ▶ **Video 2/2** bắt đầu ở note này (note 2/3) · [↑ Video 1](#node-egfqvl0) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -351,7 +355,8 @@
 
 <a id="node-yzk9dz0"></a>
 
-#### Definition 12.8 Active Constraints
+#### Definition 12.8 — definition and scaling effects
+<sub>Định nghĩa 12.8 — định nghĩa và ảnh hưởng của phép co giãn</sub>
 
 <p align="center"><kbd><img src="assets/kv0vjwevo1.png" width="80%"></kbd></p>
 
@@ -436,7 +441,7 @@
 > - Tích λ*i ||∇ci(x*)|| là một đại lượng bất biến dưới phép biến đổi tỷ lệ (scaling) của ràng buộc ci, phản ánh đúng bản chất hình học của gradient ràng buộc tác động lên hàm mục tiêu.
 > - Sự khác biệt giữa 'tồn tại một λ*i > 0' và 'với mọi λ*i = 0' trong định nghĩa ràng buộc tích cực mạnh/yếu trở nên quan trọng khi phân tích tính ổn định và tính duy nhất của nghiệm KKT khi điều kiện ràng buộc chính quy (như LICQ) bị vi phạm.
 
-**🔗 See also:** [First-Order Optimality Conditions](./123_first_order_optimality_condition.md#node-hvhhcds)
+**🔗 See also:** [Theorem 12.1 — statement of KKT conditions](./123_first_order_optimality_condition.md#node-hvhhcds)
 
 <br>
 
