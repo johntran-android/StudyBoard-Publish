@@ -12,17 +12,25 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Đạo hàm dưới dấu tích phân](#node-817xtmo) |
-| 2 | [Đạo hàm dưới dấu tích phân](#node-or3ajbc) |
-| 3 | [Đạo hàm dưới dấu tích phân](#node-khwznuf) |
-| 4 | [Điều kiện đổi chỗ tích phân](#node-brxodwp) |
-| 5 | [Biện minh đổi chỗ tích phân](#node-hpuoadp) |
-| 6 | [Công thức đệ quy momen](#node-m94jjdl) |
-| 7 | [Đổi chỗ tích phân đạo hàm](#node-f1srg8g) |
-| 8 | [Khả tích dưới dấu tích phân](#node-nu0vtkw) |
-| 9 | [Đổi chỗ Đạo hàm và Tổng](#node-xsgavig) |
-| 10 | [Đổi chỗ đạo hàm và tổng](#node-njwmqfu) |
-| 11 | [Hội tụ đều tổng đạo hàm](#node-g9asefx) |
+| | **Introduction — Differentiating under an integral** · Mở đầu — Đạo hàm dưới dấu tích phân |
+| 1 | [Introduction — motivation and fundamental theorem of calculus](#node-817xtmo)<br><sub>Mở đầu — động lực và định lý cơ bản của giải tích</sub> |
+| | **Theorem 2.4.1 — Leibniz's rule** · Định lý 2.4.1 — Quy tắc Leibniz |
+| 2 | [Theorem 2.4.1 — statement and reduction to limit interchange](#node-or3ajbc)<br><sub>Định lý 2.4.1 — phát biểu và quy về đổi chỗ giới hạn</sub> |
+| | **Theorem 2.4.2 — Interchanging limit and integral** · Định lý 2.4.2 — Đổi chỗ giới hạn và tích phân |
+| 3 | [Theorem 2.4.2 — statement and application to derivatives](#node-khwznuf)<br><sub>Định lý 2.4.2 — phát biểu và áp dụng cho đạo hàm</sub> |
+| | **Theorem 2.4.3 — Interchanging derivative and integral** · Định lý 2.4.3 — Đạo hàm dưới dấu tích phân |
+| 4 | [Theorem 2.4.3 — mean value theorem condition](#node-brxodwp)<br><sub>Định lý 2.4.3 — điều kiện từ định lý giá trị trung bình</sub> |
+| | **Example 2.4.4 — Moments of exponential distribution** · Ví dụ 2.4.4 — Momen của phân phối mũ |
+| 5 | [Example 2.4.4 — differentiating EXⁿ under integral](#node-hpuoadp)<br><sub>Ví dụ 2.4.4 — đạo hàm EXⁿ dưới dấu tích phân</sub> |
+| 6 | [Example 2.4.4 — recurrence formula for higher moments](#node-m94jjdl)<br><sub>Ví dụ 2.4.4 — công thức đệ quy tính momen bậc cao</sub> |
+| | **Example 2.4.5 — Normal distribution** · Ví dụ 2.4.5 — Phân phối chuẩn |
+| 7 | [Example 2.4.5 — interchange justification for standard normal](#node-f1srg8g)<br><sub>Ví dụ 2.4.5 — biện minh đổi chỗ cho phân phối chuẩn</sub> |
+| | **Integrating under an integral** · Tích phân dưới dấu tích phân |
+| 8 | [Integrating under integral — overview](#node-nu0vtkw)<br><sub>Tích phân dưới dấu tích phân — tổng quan</sub> |
+| | **Differentiating under a summation sign** · Đạo hàm dưới dấu tổng |
+| 9 | [Differentiating sums — motivation and geometric distribution setup](#node-xsgavig)<br><sub>Đạo hàm dưới dấu tổng — động lực và thiết lập phân phối hình học</sub> |
+| 10 | [Differentiating sums — statement of uniform convergence theorem](#node-njwmqfu)<br><sub>Đạo hàm dưới dấu tổng — phát biểu định lý hội tụ đều</sub> |
+| 11 | [Differentiating sums — verification for geometric distribution](#node-g9asefx)<br><sub>Đạo hàm dưới dấu tổng — kiểm tra điều kiện cho phân phối hình học</sub> |
 
 ---
 
@@ -32,7 +40,8 @@
 
 <a id="node-817xtmo"></a>
 
-## Đạo hàm dưới dấu tích phân
+## Introduction — motivation and fundamental theorem of calculus
+<sub>Mở đầu — động lực và định lý cơ bản của giải tích</sub>
 
 <p align="center"><kbd><img src="assets/kyvc2nfvq4.png" width="80%"></kbd></p>
 
@@ -59,13 +68,14 @@
 > FTC1 thì cho biết, nếu G(x) là nguyên hàm của f(x): Tức d/dx G(x) = f(x)
 > thì ∫a:b f(x)dx = G(b) - G(a)
 
-**🔗 See also:** [Asymptotic Variance of M-Estimators](./102_robustness.md#node-wzfdc2h)
+**🔗 See also:** [Asymptotics of M-estimators — efficiency tradeoff: ARE vs MLE](./102_robustness.md#node-wzfdc2h)
 
 <br>
 
 <a id="node-or3ajbc"></a>
 
-### Đạo hàm dưới dấu tích phân
+### Theorem 2.4.1 — statement and reduction to limit interchange
+<sub>Định lý 2.4.1 — phát biểu và quy về đổi chỗ giới hạn</sub>
 
 <p align="center"><kbd><img src="assets/2xhetcfmeuo.png" width="80%"></kbd></p>
 
@@ -194,7 +204,8 @@
 
 <a id="node-khwznuf"></a>
 
-#### Đạo hàm dưới dấu tích phân
+#### Theorem 2.4.2 — statement and application to derivatives
+<sub>Định lý 2.4.2 — phát biểu và áp dụng cho đạo hàm</sub>
 
 <p align="center"><kbd><img src="assets/mrzvt2dt1xf.png" width="80%"></kbd></p>
 
@@ -354,7 +365,8 @@
 
 <a id="node-brxodwp"></a>
 
-##### Điều kiện đổi chỗ tích phân
+##### Theorem 2.4.3 — mean value theorem condition
+<sub>Định lý 2.4.3 — điều kiện từ định lý giá trị trung bình</sub>
 
 <p align="center"><kbd><img src="assets/iyzwwqv9lhn.png" width="80%"></kbd></p>
 
@@ -450,7 +462,8 @@
 
 <a id="node-hpuoadp"></a>
 
-###### Biện minh đổi chỗ tích phân
+###### Example 2.4.4 — differentiating E[Xⁿ] under integral
+<sub>Ví dụ 2.4.4 — đạo hàm E[Xⁿ] dưới dấu tích phân</sub>
 
 <p align="center"><kbd><img src="assets/x6no4oo0uc.png" width="80%"></kbd></p>
 
@@ -615,7 +628,8 @@
 
 <a id="node-m94jjdl"></a>
 
-###### Công thức đệ quy momen
+###### Example 2.4.4 — recurrence formula for higher moments
+<sub>Ví dụ 2.4.4 — công thức đệ quy tính momen bậc cao</sub>
 
 <p align="center"><kbd><img src="assets/767vpgnjte.png" width="80%"></kbd></p>
 
@@ -643,7 +657,8 @@
 
 <a id="node-f1srg8g"></a>
 
-###### Đổi chỗ tích phân đạo hàm
+###### Example 2.4.5 — interchange justification for standard normal
+<sub>Ví dụ 2.4.5 — biện minh đổi chỗ cho phân phối chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/ohbesy9wzhh.png" width="80%"></kbd></p>
 
@@ -661,7 +676,8 @@
 
 <a id="node-nu0vtkw"></a>
 
-###### Khả tích dưới dấu tích phân
+###### Integrating under integral — overview
+<sub>Tích phân dưới dấu tích phân — tổng quan</sub>
 
 <p align="center"><kbd><img src="assets/e3duc8q5y1q.png" width="80%"></kbd></p>
 
@@ -672,7 +688,8 @@
 
 <a id="node-xsgavig"></a>
 
-###### Đổi chỗ Đạo hàm và Tổng
+###### Differentiating sums — motivation and geometric distribution setup
+<sub>Đạo hàm dưới dấu tổng — động lực và thiết lập phân phối hình học</sub>
 
 <p align="center"><kbd><img src="assets/jd0tsl0926.png" width="80%"></kbd></p>
 
@@ -854,7 +871,8 @@
 
 <a id="node-njwmqfu"></a>
 
-###### Đổi chỗ đạo hàm và tổng
+###### Differentiating sums — statement of uniform convergence theorem
+<sub>Đạo hàm dưới dấu tổng — phát biểu định lý hội tụ đều</sub>
 
 <p align="center"><kbd><img src="assets/6pkipnbdjg.png" width="80%"></kbd></p>
 
@@ -880,7 +898,8 @@
 
 <a id="node-g9asefx"></a>
 
-###### Hội tụ đều tổng đạo hàm
+###### Differentiating sums — verification for geometric distribution
+<sub>Đạo hàm dưới dấu tổng — kiểm tra điều kiện cho phân phối hình học</sub>
 
 <p align="center"><kbd><img src="assets/ie7hhb4q05.png" width="80%"></kbd></p>
 
