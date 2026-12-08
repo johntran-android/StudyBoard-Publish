@@ -216,5 +216,7 @@
 > **💡 Deeper notes**
 > - Về mặt toán học khắt khe: Ước lượng $W = g(X_1, \dots, X_n)$ là một biến ngẫu nhiên (hàm từ không gian mẫu $\Omega$ vào $\mathbb{R}$), còn hàm $g: \mathbb{R}^n \to \mathbb{R}$ là quy tắc tính toán. Khi thu thập dữ liệu cụ thể $(x_1, \dots, x_n)$, giá trị $g(x_1, \dots, x_n)$ chính là một con số cụ thể (estimate).
 
+**🔗 See also:** [Limiting variance — definition and comparison with variance](./101_point_estimation.md#node-62aug4x)
+
 <br>
 
