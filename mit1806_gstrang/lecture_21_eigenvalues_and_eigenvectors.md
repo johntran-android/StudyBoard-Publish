@@ -8,27 +8,72 @@
 
 ### 🗺️ Bản đồ mục này
 
-**7 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**38 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 38 note (bấm để mở)</summary>
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Introduction to Eigenvalues and Eigenvectors](#node-ta4khq9) |
-| 2 | [Solving the Eigenvalue Problem](#node-j52xv8w) |
-| 3 | [Characteristic Polynomial and Eigenvalues](#node-pldjw5w) |
-| 4 | [Eigenvalues and Eigenvectors Calculation](#node-9lb7oqk) |
-| 5 | [90-Degree Rotation Matrix Q](#node-tww78p6) |
-| 6 | [Eigenvalues of Rotation Matrix](#node-5h40uce) |
-| 7 | [Finding Eigenvectors Using (A - λI)x = 0](#node-njg5q0s) |
+| | **Definition of eigenvalues and eigenvectors** · Định nghĩa eigenvalue và eigenvector |
+| 1 | [Eigenvalue definition — introduction: square matrices and special vectors](#node-hekh6fn)<br><sub>Định nghĩa eigenvalue — giới thiệu: ma trận vuông và vector đặc biệt</sub> |
+| 2 | [Eigenvalue definition — viewing matrix multiplication as a vector function](#node-6l061cv)<br><sub>Định nghĩa eigenvalue — coi phép nhân ma trận là hàm số biến đổi vector</sub> |
+| 3 | [Eigenvalue definition — statement: ax = λx and square matrix requirement](#node-3r02crd)<br><sub>Định nghĩa eigenvalue — phát biểu: ax = λx và điều kiện ma trận vuông</sub> |
+| 4 | [Eigenvalue definition — nullspace vectors correspond to eigenvalue λ = 0](#node-xbuhg48)<br><sub>Định nghĩa eigenvalue — các vector thuộc nullspace ứng với eigenvalue λ = 0</sub> |
+| 5 | [Eigenvalue definition — singular matrices and geometric multiplicity of λ = 0](#node-gsgcod3)<br><sub>Định nghĩa eigenvalue — ma trận suy biến và số eigenvector ứng với λ = 0</sub> |
+| 6 | [Eigenvalue definition — challenge: solving Ax = λx with two unknowns](#node-ta4khq9)<br><sub>Định nghĩa eigenvalue — thách thức: giải Ax = λx với hai biến số</sub> |
+| | **Eigenvalues of projection matrices** · Eigenvalue của ma trận chiếu |
+| 7 | [Projection matrix — setup: projecting vector b onto column space](#node-wrcf705)<br><sub>Ma trận chiếu — thiết lập: chiếu vector b lên không gian cột</sub> |
+| 8 | [Projection matrix — vectors in the subspace have eigenvalue λ = 1](#node-q8uugka)<br><sub>Ma trận chiếu — các vector nằm trong không gian con có eigenvalue λ = 1</sub> |
+| 9 | [Projection matrix — finding remaining eigenvectors outside the subspace](#node-1c5emzq)<br><sub>Ma trận chiếu — tìm các eigenvector còn lại bên ngoài không gian con</sub> |
+| 10 | [Projection matrix — perpendicular vectors in nullspace have eigenvalue λ = 0](#node-0durwk8)<br><sub>Ma trận chiếu — các vector trực giao trong nullspace có eigenvalue λ = 0</sub> |
+| | **Permutation matrices and trace** · Ma trận hoán vị và vết ma trận |
+| 11 | [Permutation matrix — reflection across y = x and invariant line](#node-rzpb92p)<br><sub>Ma trận hoán vị — phép đối xứng qua y = x và đường thẳng bất biến</sub> |
+| 12 | [Permutation matrix — eigenvectors for eigenvalues λ = 1 and λ = -1](#node-9pwpzco)<br><sub>Ma trận hoán vị — các eigenvector ứng với eigenvalue λ = 1 và λ = -1</sub> |
+| 13 | [Permutation matrix — property: sum of eigenvalues equals matrix trace](#node-061q5da)<br><sub>Ma trận hoán vị — tính chất: tổng các eigenvalue bằng vết của ma trận</sub> |
+| 14 | [Permutation matrix — finding the second eigenvalue using trace = 0](#node-mhl59wl)<br><sub>Ma trận hoán vị — xác định eigenvalue thứ hai nhờ vết bằng 0</sub> |
+| | **Characteristic equation and eigenvector computation** · Phương trình đặc trưng và cách tìm eigenvector |
+| 15 | [Characteristic equation — rewriting Ax = λx as singular system (A - λI)x = 0](#node-j52xv8w)<br><sub>Phương trình đặc trưng — viết lại Ax = λx thành hệ suy biến (A - λI)x = 0</sub> |
+| 16 | [Characteristic equation — statement: det(A - λI) = 0 eliminates vector x](#node-g913na7)<br><sub>Phương trình đặc trưng — phát biểu: det(A - λI) = 0 loại bỏ vector x</sub> |
+| 17 | [Characteristic equation — finding eigenvectors as nullspace basis of A - λI](#node-0zh19uh)<br><sub>Phương trình đặc trưng — tìm eigenvector bằng cơ sở nullspace của A - λI</sub> |
+| 18 | [Characteristic equation — 2x2 symmetric example: orthogonal eigenvectors](#node-wxaqxge)<br><sub>Phương trình đặc trưng — ví dụ đối xứng 2x2: các eigenvector trực giao</sub> |
+| 19 | [Characteristic equation — setting up det(A - λI) = 0 via trace and det](#node-pldjw5w)<br><sub>Phương trình đặc trưng — lập det(A - λI) = 0 qua vết và định thức</sub> |
+| 20 | [Characteristic equation — factoring quadratic to find eigenvalues 4 and 2](#node-rhuixkz)<br><sub>Phương trình đặc trưng — phân tích đa thức bậc hai tìm eigenvalue 4 và 2</sub> |
+| 21 | [Characteristic equation — setting up nullspace problems for λ = 4 and λ = 2](#node-cu150ui)<br><sub>Phương trình đặc trưng — thiết lập bài toán nullspace cho λ = 4 và λ = 2</sub> |
+| 22 | [Characteristic equation — finding eigenvector 1, 1ᵀ for eigenvalue λ = 4](#node-9lb7oqk)<br><sub>Phương trình đặc trưng — tìm eigenvector 1, 1ᵀ ứng với eigenvalue λ = 4</sub> |
+| 23 | [Characteristic equation — finding eigenvector -1, 1ᵀ for eigenvalue λ = 2](#node-i6yyo5m)<br><sub>Phương trình đặc trưng — tìm eigenvector -1, 1ᵀ ứng với eigenvalue λ = 2</sub> |
+| | **Eigenvalues of shifted matrices A + cI** · Eigenvalue của ma trận dịch chuyển A + cI |
+| 24 | [Shifted matrix A + cI — observing eigenvalues shift while eigenvectors remain fixed](#node-ero3xcs)<br><sub>Ma trận dịch chuyển A + cI — quan sát eigenvalue dịch chuyển và eigenvector giữ nguyên</sub> |
+| 25 | [Shifted matrix A + cI — proof: (A + cI)x = (λ + c)x](#node-0e91uh1)<br><sub>Ma trận dịch chuyển A + cI — chứng minh: (A + cI)x = (λ + c)x</sub> |
+| 26 | [Shifted matrix A + cI — warning: fallacy of adding eigenvalues for general A + B](#node-pn31vjm)<br><sub>Ma trận dịch chuyển A + cI — cảnh báo: sai lầm khi cộng eigenvalue của A + B</sub> |
+| 27 | [Shifted matrix A + cI — explanation: matrices A and B have different eigenvectors](#node-bldutr8)<br><sub>Ma trận dịch chuyển A + cI — giải thích: ma trận A và B có eigenvector khác nhau</sub> |
+| 28 | [Shifted matrix A + cI — conclusion: eigenvalues add only when shifting by cI](#node-qalbho2)<br><sub>Ma trận dịch chuyển A + cI — kết luận: eigenvalue chỉ cộng dồn khi dịch bằng cI</sub> |
+| | **Rotation matrices and complex eigenvalues** · Ma trận quay và eigenvalue phức |
+| 29 | [Rotation matrix — orthogonal 90-degree rotation matrix and orthogonality check](#node-tww78p6)<br><sub>Ma trận quay — ma trận trực giao quay 90 độ và kiểm tra tính vuông góc</sub> |
+| 30 | [Rotation matrix — property: product of eigenvalues equals determinant](#node-qnm7fdh)<br><sub>Ma trận quay — tính chất: tích các eigenvalue bằng định thức</sub> |
+| 31 | [Rotation matrix — paradox: no real vector keeps direction under rotation](#node-hbavz7t)<br><sub>Ma trận quay — nghịch lý: không có vector thực nào giữ nguyên phương khi quay</sub> |
+| 32 | [Rotation matrix — solving det(Q - λI) = 0 yields complex eigenvalues ±i](#node-5h40uce)<br><sub>Ma trận quay — giải det(Q - λI) = 0 cho các eigenvalue phức ±i</sub> |
+| 33 | [Rotation matrix — property: symmetric matrices always have real eigenvalues](#node-sjbuwf9)<br><sub>Ma trận quay — tính chất: ma trận đối xứng luôn có eigenvalue thực</sub> |
+| 34 | [Rotation matrix — property: skew-symmetric matrices have pure imaginary eigenvalues](#node-1x01rp2)<br><sub>Ma trận quay — tính chất: ma trận phản đối xứng có eigenvalue thuần ảo</sub> |
+| | **Triangular matrices and repeated eigenvalues** · Ma trận tam giác và eigenvalue lặp |
+| 35 | [Triangular matrices — property: eigenvalues are entries on the main diagonal](#node-mw3qjhp)<br><sub>Ma trận tam giác — tính chất: các eigenvalue là phần tử trên đường chéo chính</sub> |
+| 36 | [Triangular matrices — proof: determinant of triangular A - λI factors directly](#node-e2131l0)<br><sub>Ma trận tam giác — chứng minh: định thức ma trận tam giác A - λI phân tích trực tiếp</sub> |
+| 37 | [Triangular matrices — finding eigenvector for repeated eigenvalue λ = 3](#node-njg5q0s)<br><sub>Ma trận tam giác — tìm eigenvector ứng với eigenvalue lặp λ = 3</sub> |
+| 38 | [Triangular matrices — defective matrix: lack of second independent eigenvector](#node-fh9dei1)<br><sub>Ma trận tam giác — ma trận khiếm khuyết: thiếu eigenvector độc lập thứ hai</sub> |
+
+</details>
 
 ---
 
 <a id="node-aiwkaf3"></a>
 
-**🔗 See also:** [Section 3.5.2 Maximizing the Evidence Function *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/352_maximizing_the_evidence_function.md#node-nc5qxnz)
+**🔗 See also:** [Maximizing for α — eigenvalue decomposition setup *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/352_maximizing_the_evidence_function.md#node-nc5qxnz)
 
 <br>
 
 <a id="node-hekh6fn"></a>
+
+## Eigenvalue definition — introduction: square matrices and special vectors
+<sub>Định nghĩa eigenvalue — giới thiệu: ma trận vuông và vector đặc biệt</sub>
 
 <p align="center"><kbd><img src="assets/fow45rh0tp5.png" width="80%"></kbd></p>
 
@@ -41,6 +86,9 @@
 
 <a id="node-6l061cv"></a>
 
+### Eigenvalue definition — viewing matrix multiplication as a vector function
+<sub>Định nghĩa eigenvalue — coi phép nhân ma trận là hàm số biến đổi vector</sub>
+
 <p align="center"><kbd><img src="assets/7236a8cftcm.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -51,6 +99,9 @@
 <br>
 
 <a id="node-3r02crd"></a>
+
+#### Eigenvalue definition — statement: ax = λx and square matrix requirement
+<sub>Định nghĩa eigenvalue — phát biểu: ax = λx và điều kiện ma trận vuông</sub>
 
 <p align="center"><kbd><img src="assets/goktu7dy0op.png" width="80%"></kbd></p>
 
@@ -98,6 +149,9 @@
 
 <a id="node-xbuhg48"></a>
 
+##### Eigenvalue definition — nullspace vectors correspond to eigenvalue λ = 0
+<sub>Định nghĩa eigenvalue — các vector thuộc nullspace ứng với eigenvalue λ = 0</sub>
+
 <p align="center"><kbd><img src="assets/axha4ffpnj.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -126,6 +180,9 @@
 <br>
 
 <a id="node-gsgcod3"></a>
+
+###### Eigenvalue definition — singular matrices and geometric multiplicity of λ = 0
+<sub>Định nghĩa eigenvalue — ma trận suy biến và số eigenvector ứng với λ = 0</sub>
 
 <p align="center"><kbd><img src="assets/cl1zdvp2wpa.png" width="80%"></kbd></p>
 
@@ -165,7 +222,8 @@
 
 <a id="node-ta4khq9"></a>
 
-###### Introduction to Eigenvalues and Eigenvectors
+###### Eigenvalue definition — challenge: solving Ax = λx with two unknowns
+<sub>Định nghĩa eigenvalue — thách thức: giải Ax = λx với hai biến số</sub>
 
 <p align="center"><kbd><img src="assets/qx199ejml8n.png" width="80%"></kbd></p>
 
@@ -178,6 +236,9 @@
 <br>
 
 <a id="node-wrcf705"></a>
+
+###### Projection matrix — setup: projecting vector b onto column space
+<sub>Ma trận chiếu — thiết lập: chiếu vector b lên không gian cột</sub>
 
 <p align="center"><kbd><img src="assets/mxihnnwiyop.png" width="80%"></kbd></p>
 
@@ -215,6 +276,9 @@
 
 <a id="node-q8uugka"></a>
 
+###### Projection matrix — vectors in the subspace have eigenvalue λ = 1
+<sub>Ma trận chiếu — các vector nằm trong không gian con có eigenvalue λ = 1</sub>
+
 <p align="center"><kbd><img src="assets/3k4gn07on2l.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -226,6 +290,9 @@
 <br>
 
 <a id="node-1c5emzq"></a>
+
+###### Projection matrix — finding remaining eigenvectors outside the subspace
+<sub>Ma trận chiếu — tìm các eigenvector còn lại bên ngoài không gian con</sub>
 
 <p align="center"><kbd><img src="assets/mc84cf2ldc.png" width="80%"></kbd></p>
 
@@ -240,6 +307,9 @@
 <br>
 
 <a id="node-0durwk8"></a>
+
+###### Projection matrix — perpendicular vectors in nullspace have eigenvalue λ = 0
+<sub>Ma trận chiếu — các vector trực giao trong nullspace có eigenvalue λ = 0</sub>
 
 <p align="center"><kbd><img src="assets/p0qjmvt2cho.png" width="80%"></kbd></p>
 
@@ -257,6 +327,9 @@
 <br>
 
 <a id="node-rzpb92p"></a>
+
+###### Permutation matrix — reflection across y = x and invariant line
+<sub>Ma trận hoán vị — phép đối xứng qua y = x và đường thẳng bất biến</sub>
 
 <p align="center"><kbd><img src="assets/i1d34g2jrj.png" width="80%"></kbd></p>
 
@@ -282,6 +355,9 @@
 
 <a id="node-9pwpzco"></a>
 
+###### Permutation matrix — eigenvectors for eigenvalues λ = 1 and λ = -1
+<sub>Ma trận hoán vị — các eigenvector ứng với eigenvalue λ = 1 và λ = -1</sub>
+
 <p align="center"><kbd><img src="assets/rhdryztwe7.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/uwci72wpat.png" width="80%"></kbd></p>
@@ -299,6 +375,9 @@
 
 <a id="node-061q5da"></a>
 
+###### Permutation matrix — property: sum of eigenvalues equals matrix trace
+<sub>Ma trận hoán vị — tính chất: tổng các eigenvalue bằng vết của ma trận</sub>
+
 <p align="center"><kbd><img src="assets/abyox4o1tcr.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -315,6 +394,9 @@
 
 <a id="node-mhl59wl"></a>
 
+###### Permutation matrix — finding the second eigenvalue using trace = 0
+<sub>Ma trận hoán vị — xác định eigenvalue thứ hai nhờ vết bằng 0</sub>
+
 <p align="center"><kbd><img src="assets/wfdp53lue1p.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -326,7 +408,8 @@
 
 <a id="node-j52xv8w"></a>
 
-###### Solving the Eigenvalue Problem
+###### Characteristic equation — rewriting Ax = λx as singular system (A - λI)x = 0
+<sub>Phương trình đặc trưng — viết lại Ax = λx thành hệ suy biến (A - λI)x = 0</sub>
 
 <p align="center"><kbd><img src="assets/oa04bmrqvs.png" width="80%"></kbd></p>
 
@@ -375,6 +458,9 @@
 
 <a id="node-g913na7"></a>
 
+###### Characteristic equation — statement: det(A - λI) = 0 eliminates vector x
+<sub>Phương trình đặc trưng — phát biểu: det(A - λI) = 0 loại bỏ vector x</sub>
+
 <p align="center"><kbd><img src="assets/t2ss4kkb65.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -390,6 +476,9 @@
 <br>
 
 <a id="node-0zh19uh"></a>
+
+###### Characteristic equation — finding eigenvectors as nullspace basis of A - λI
+<sub>Phương trình đặc trưng — tìm eigenvector bằng cơ sở nullspace của A - λI</sub>
 
 <p align="center"><kbd><img src="assets/44kj6ht75w2.png" width="80%"></kbd></p>
 
@@ -421,6 +510,9 @@
 
 <a id="node-wxaqxge"></a>
 
+###### Characteristic equation — 2x2 symmetric example: orthogonal eigenvectors
+<sub>Phương trình đặc trưng — ví dụ đối xứng 2x2: các eigenvector trực giao</sub>
+
 <p align="center"><kbd><img src="assets/ez39rk9r7sb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -434,7 +526,8 @@
 
 <a id="node-pldjw5w"></a>
 
-###### Characteristic Polynomial and Eigenvalues
+###### Characteristic equation — setting up det(A - λI) = 0 via trace and det
+<sub>Phương trình đặc trưng — lập det(A - λI) = 0 qua vết và định thức</sub>
 
 <p align="center"><kbd><img src="assets/wknqz8qvbe.png" width="80%"></kbd></p>
 
@@ -451,6 +544,9 @@
 
 <a id="node-rhuixkz"></a>
 
+###### Characteristic equation — factoring quadratic to find eigenvalues 4 and 2
+<sub>Phương trình đặc trưng — phân tích đa thức bậc hai tìm eigenvalue 4 và 2</sub>
+
 <p align="center"><kbd><img src="assets/678srwfc60j.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -463,6 +559,9 @@
 <br>
 
 <a id="node-cu150ui"></a>
+
+###### Characteristic equation — setting up nullspace problems for λ = 4 and λ = 2
+<sub>Phương trình đặc trưng — thiết lập bài toán nullspace cho λ = 4 và λ = 2</sub>
 
 <p align="center"><kbd><img src="assets/udvzutlov1q.png" width="80%"></kbd></p>
 
@@ -485,7 +584,8 @@
 
 <a id="node-9lb7oqk"></a>
 
-###### Eigenvalues and Eigenvectors Calculation
+###### Characteristic equation — finding eigenvector [1, 1]ᵀ for eigenvalue λ = 4
+<sub>Phương trình đặc trưng — tìm eigenvector [1, 1]ᵀ ứng với eigenvalue λ = 4</sub>
 
 <p align="center"><kbd><img src="assets/yqpqmbep7yi.png" width="80%"></kbd></p>
 
@@ -519,6 +619,9 @@
 
 <a id="node-i6yyo5m"></a>
 
+###### Characteristic equation — finding eigenvector [-1, 1]ᵀ for eigenvalue λ = 2
+<sub>Phương trình đặc trưng — tìm eigenvector [-1, 1]ᵀ ứng với eigenvalue λ = 2</sub>
+
 <p align="center"><kbd><img src="assets/cri5ti4h3mt.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -540,6 +643,9 @@
 
 <a id="node-ero3xcs"></a>
 
+###### Shifted matrix A + cI — observing eigenvalues shift while eigenvectors remain fixed
+<sub>Ma trận dịch chuyển A + cI — quan sát eigenvalue dịch chuyển và eigenvector giữ nguyên</sub>
+
 <p align="center"><kbd><img src="assets/hl20742wl3p.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -554,6 +660,9 @@
 <br>
 
 <a id="node-0e91uh1"></a>
+
+###### Shifted matrix A + cI — proof: (A + cI)x = (λ + c)x
+<sub>Ma trận dịch chuyển A + cI — chứng minh: (A + cI)x = (λ + c)x</sub>
 
 <p align="center"><kbd><img src="assets/0kqusx32yw1.png" width="80%"></kbd></p>
 
@@ -577,6 +686,9 @@
 <br>
 
 <a id="node-pn31vjm"></a>
+
+###### Shifted matrix A + cI — warning: fallacy of adding eigenvalues for general A + B
+<sub>Ma trận dịch chuyển A + cI — cảnh báo: sai lầm khi cộng eigenvalue của A + B</sub>
 
 <p align="center"><kbd><img src="assets/ht5httubzd5.png" width="80%"></kbd></p>
 
@@ -604,6 +716,9 @@
 
 <a id="node-bldutr8"></a>
 
+###### Shifted matrix A + cI — explanation: matrices A and B have different eigenvectors
+<sub>Ma trận dịch chuyển A + cI — giải thích: ma trận A và B có eigenvector khác nhau</sub>
+
 <p align="center"><kbd><img src="assets/w22ifxd3t7.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -613,6 +728,9 @@
 <br>
 
 <a id="node-qalbho2"></a>
+
+###### Shifted matrix A + cI — conclusion: eigenvalues add only when shifting by cI
+<sub>Ma trận dịch chuyển A + cI — kết luận: eigenvalue chỉ cộng dồn khi dịch bằng cI</sub>
 
 <p align="center"><kbd><img src="assets/k1s5h25yji.png" width="80%"></kbd></p>
 
@@ -632,7 +750,8 @@
 
 <a id="node-tww78p6"></a>
 
-###### 90-Degree Rotation Matrix Q
+###### Rotation matrix — orthogonal 90-degree rotation matrix and orthogonality check
+<sub>Ma trận quay — ma trận trực giao quay 90 độ và kiểm tra tính vuông góc</sub>
 
 <p align="center"><kbd><img src="assets/6abuycstgfp.png" width="80%"></kbd></p>
 
@@ -671,6 +790,9 @@
 
 <a id="node-qnm7fdh"></a>
 
+###### Rotation matrix — property: product of eigenvalues equals determinant
+<sub>Ma trận quay — tính chất: tích các eigenvalue bằng định thức</sub>
+
 <p align="center"><kbd><img src="assets/dn9hfv2u2ye.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -682,6 +804,9 @@
 <br>
 
 <a id="node-hbavz7t"></a>
+
+###### Rotation matrix — paradox: no real vector keeps direction under rotation
+<sub>Ma trận quay — nghịch lý: không có vector thực nào giữ nguyên phương khi quay</sub>
 
 <p align="center"><kbd><img src="assets/l032o08x31.png" width="80%"></kbd></p>
 
@@ -702,7 +827,8 @@
 
 <a id="node-5h40uce"></a>
 
-###### Eigenvalues of Rotation Matrix
+###### Rotation matrix — solving det(Q - λI) = 0 yields complex eigenvalues ±i
+<sub>Ma trận quay — giải det(Q - λI) = 0 cho các eigenvalue phức ±i</sub>
 
 <p align="center"><kbd><img src="assets/1qw1a2pnmiji.png" width="80%"></kbd></p>
 
@@ -720,6 +846,9 @@
 <br>
 
 <a id="node-sjbuwf9"></a>
+
+###### Rotation matrix — property: symmetric matrices always have real eigenvalues
+<sub>Ma trận quay — tính chất: ma trận đối xứng luôn có eigenvalue thực</sub>
 
 <p align="center"><kbd><img src="assets/xgk28mqg4j.png" width="80%"></kbd></p>
 
@@ -739,6 +868,9 @@
 
 <a id="node-1x01rp2"></a>
 
+###### Rotation matrix — property: skew-symmetric matrices have pure imaginary eigenvalues
+<sub>Ma trận quay — tính chất: ma trận phản đối xứng có eigenvalue thuần ảo</sub>
+
 <p align="center"><kbd><img src="assets/33u9o626iho.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -752,6 +884,9 @@
 <br>
 
 <a id="node-mw3qjhp"></a>
+
+###### Triangular matrices — property: eigenvalues are entries on the main diagonal
+<sub>Ma trận tam giác — tính chất: các eigenvalue là phần tử trên đường chéo chính</sub>
 
 <p align="center"><kbd><img src="assets/spfgd0gohn.png" width="80%"></kbd></p>
 
@@ -768,6 +903,9 @@
 <br>
 
 <a id="node-e2131l0"></a>
+
+###### Triangular matrices — proof: determinant of triangular A - λI factors directly
+<sub>Ma trận tam giác — chứng minh: định thức ma trận tam giác A - λI phân tích trực tiếp</sub>
 
 <p align="center"><kbd><img src="assets/s2ip9bci49.png" width="80%"></kbd></p>
 
@@ -792,7 +930,8 @@
 
 <a id="node-njg5q0s"></a>
 
-###### Finding Eigenvectors Using (A - λI)x = 0
+###### Triangular matrices — finding eigenvector for repeated eigenvalue λ = 3
+<sub>Ma trận tam giác — tìm eigenvector ứng với eigenvalue lặp λ = 3</sub>
 
 <p align="center"><kbd><img src="assets/vihhx56j3sc.png" width="80%"></kbd></p>
 
@@ -819,6 +958,9 @@
 <br>
 
 <a id="node-fh9dei1"></a>
+
+###### Triangular matrices — defective matrix: lack of second independent eigenvector
+<sub>Ma trận tam giác — ma trận khiếm khuyết: thiếu eigenvector độc lập thứ hai</sub>
 
 <p align="center"><kbd><img src="assets/fc2bgftvvqj.png" width="80%"></kbd></p>
 
