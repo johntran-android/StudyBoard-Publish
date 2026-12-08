@@ -14,41 +14,48 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Nghiệm của hệ Ax=b](#node-8unweix) |
-| 2 | [Điều kiện có nghiệm Ax=b](#node-sd3c1e2) |
-| 3 | [Ma trận mở rộng](#node-66x1yvg) |
-| 4 | [Augmented Matrix Elimination](#node-ysv9ink) |
-| 5 | [Pivot Columns in Augmented Matrix](#node-raeeebj) |
-| 6 | [Điều kiện hệ có nghiệm](#node-094qe4a) |
-| 7 | [Quá trình khử vector b](#node-949m5av) |
-| 8 | [Điều kiện tồn tại nghiệm](#node-52p1yud) |
-| 9 | [Quy trình tìm nghiệm riêng](#node-mqrqyr9) |
-| 10 | [Tập nghiệm tổng quát](#node-vh926d0) |
-| 11 | [Nghiệm hoàn chỉnh của Ax=b](#node-9vdh965) |
-| 12 | [Cấu trúc nghiệm hệ Ax=b](#node-f3zb5ut) |
-| 13 | [Phương pháp tìm nullspace](#node-2zircqy) |
-| 14 | [Lời giải hoàn chỉnh](#node-scvtmo7) |
-| 15 | [Hệ số nhân nghiệm riêng](#node-xmqvmub) |
-| 16 | [Tính chất nghiệm Nullspace](#node-786nqdg) |
-| 17 | [Không gian nghiệm R4](#node-998obru) |
-| 18 | [Particular and Nullspace Solutions](#node-zekg2z1) |
-| 19 | [Rank và nghiệm hệ Ax=b](#node-pmidnne) |
-| 20 | [Rank tối đa của ma trận](#node-3ytq3kz) |
-| 21 | [Full column rank và Nullspace](#node-tijjtka) |
-| 22 | [Nullspace không có biến tự do](#node-37ysmvr) |
-| 23 | [Số nghiệm của hệ Ax=b](#node-v6cs9bu) |
-| 24 | [Dạng RREF full column rank](#node-e4hajzm) |
-| 25 | [Nghiệm hệ full column rank](#node-w7e4lkq) |
-| 26 | [Nghiệm Ax=b Full Row Rank](#node-sl7h47a) |
-| 27 | [Số biến tự do](#node-dz08r51) |
-| 28 | [Full Row Rank Properties](#node-0gyei7q) |
-| 29 | [Hạng và cột pivot](#node-8xblyk9) |
-| 30 | [Dạng I F của RREF](#node-3ekzie8) |
-| 31 | [Ma trận vuông khả nghịch](#node-i0hzrgh) |
-| 32 | [Nullspace chỉ chứa vector không](#node-hft4gxj) |
-| 33 | [Điều kiện nghiệm hệ Ax=b](#node-ckb838t) |
-| 34 | [Four Cases of Matrix Rank](#node-t0v2ovx) |
-| 35 | [Hạng ma trận và nghiệm](#node-mk79kq7) |
+| | **Solvability condition for Ax = b** · Điều kiện có nghiệm của hệ Ax = b |
+| 1 | [Solvability of Ax = b — motivation](#node-8unweix)<br><sub>Tính giải được của Ax = b — động lực</sub> |
+| 2 | [Solvability of Ax = b — solvability condition on b](#node-sd3c1e2)<br><sub>Tính giải được của Ax = b — điều kiện có nghiệm của b</sub> |
+| 3 | [Solvability of Ax = b — augmented matrix A b](#node-66x1yvg)<br><sub>Tính giải được của Ax = b — ma trận mở rộng A b</sub> |
+| 4 | [Solvability of Ax = b — elimination step 1](#node-ysv9ink)<br><sub>Tính giải được của Ax = b — phép khử bước 1</sub> |
+| 5 | [Solvability of Ax = b — pivot columns and row of zeros](#node-raeeebj)<br><sub>Tính giải được của Ax = b — cột pivot và hàng số không</sub> |
+| 6 | [Solvability of Ax = b — consistency condition verified](#node-094qe4a)<br><sub>Tính giải được của Ax = b — kiểm chứng điều kiện tương thích</sub> |
+| 7 | [Solvability of Ax = b — numerical example for b](#node-949m5av)<br><sub>Tính giải được của Ax = b — ví dụ số cho b</sub> |
+| 8 | [Solvability of Ax = b — general solvability rule](#node-52p1yud)<br><sub>Tính giải được của Ax = b — quy tắc tổng quát về tính giải được</sub> |
+| | **Complete solution to Ax = b** · Nghiệm hoàn chỉnh của hệ Ax = b |
+| 9 | [Complete solution — finding a particular solution x_p](#node-mqrqyr9)<br><sub>Nghiệm hoàn chỉnh — tìm một nghiệm riêng x_p</sub> |
+| 10 | [Complete solution — computing x_p via back-substitution](#node-vh926d0)<br><sub>Nghiệm hoàn chỉnh — tính x_p bằng thế ngược</sub> |
+| 11 | [Complete solution — definition of complete solution x_p + x_n](#node-9vdh965)<br><sub>Nghiệm hoàn chỉnh — định nghĩa nghiệm hoàn chỉnh x_p + x_n</sub> |
+| 12 | [Complete solution — linearity proof for x_p + x_n](#node-f3zb5ut)<br><sub>Nghiệm hoàn chỉnh — chứng minh tính tuyến tính của x_p + x_n</sub> |
+| 13 | [Complete solution — finding special solutions of nullspace](#node-2zircqy)<br><sub>Nghiệm hoàn chỉnh — tìm các nghiệm đặc biệt của nullspace</sub> |
+| 14 | [Complete solution — complete solution formula](#node-scvtmo7)<br><sub>Nghiệm hoàn chỉnh — công thức nghiệm hoàn chỉnh</sub> |
+| 15 | [Complete solution — non-scalability of particular solution](#node-xmqvmub)<br><sub>Nghiệm hoàn chỉnh — nghiệm riêng không thể nhân vô hướng</sub> |
+| 16 | [Complete solution — scalability of nullspace solution](#node-786nqdg)<br><sub>Nghiệm hoàn chỉnh — nghiệm nullspace có thể nhân vô hướng</sub> |
+| 17 | [Complete solution — geometry in R⁴](#node-998obru)<br><sub>Nghiệm hoàn chỉnh — hình học nghiệm trong R⁴</sub> |
+| 18 | [Complete solution — shifted flat plane not a subspace](#node-zekg2z1)<br><sub>Nghiệm hoàn chỉnh — mặt phẳng tịnh tiến không là không gian con</sub> |
+| | **Bounds on matrix rank r** · Giới hạn hạng ma trận r |
+| 19 | [Rank bounds — relation between m, n, and rank r](#node-pmidnne)<br><sub>Giới hạn hạng — quan hệ giữa m, n và hạng r</sub> |
+| 20 | [Rank bounds — inequality r ≤ m and r ≤ n](#node-3ytq3kz)<br><sub>Giới hạn hạng — bất đẳng thức r ≤ m và r ≤ n</sub> |
+| | **Full column rank (r = n)** · Hạng cột đầy đủ (r = n) |
+| 21 | [Full column rank — definition and absence of free variables](#node-tijjtka)<br><sub>Hạng cột đầy đủ — định nghĩa và không có biến tự do</sub> |
+| 22 | [Full column rank — trivial nullspace N(A) = {0}](#node-37ysmvr)<br><sub>Hạng cột đầy đủ — nullspace tầm thường N(A) = {0}</sub> |
+| 23 | [Full column rank — zero or one solution](#node-v6cs9bu)<br><sub>Hạng cột đầy đủ — không hoặc một nghiệm duy nhất</sub> |
+| 24 | [Full column rank — reduced row echelon form I; 0](#node-e4hajzm)<br><sub>Hạng cột đầy đủ — dạng bậc thang rút gọn I; 0</sub> |
+| 25 | [Full column rank — example and solvability condition](#node-w7e4lkq)<br><sub>Hạng cột đầy đủ — ví dụ và điều kiện có nghiệm</sub> |
+| | **Full row rank (r = m)** · Hạng hàng đầy đủ (r = m) |
+| 26 | [Full row rank — existence of solution for every b](#node-sl7h47a)<br><sub>Hạng hàng đầy đủ — luôn tồn tại nghiệm với mọi b</sub> |
+| 27 | [Full row rank — number of free variables n - m](#node-dz08r51)<br><sub>Hạng hàng đầy đủ — số biến tự do n - m</sub> |
+| 28 | [Full row rank — infinitely many solutions](#node-0gyei7q)<br><sub>Hạng hàng đầy đủ — vô số nghiệm</sub> |
+| 29 | [Full row rank — example and pivot identification](#node-8xblyk9)<br><sub>Hạng hàng đầy đủ — ví dụ và xác định pivot</sub> |
+| 30 | [Full row rank — reduced row echelon form I F](#node-3ekzie8)<br><sub>Hạng hàng đầy đủ — dạng bậc thang rút gọn I F</sub> |
+| | **Full rank square matrix (r = m = n)** · Ma trận vuông đầy đủ hạng (r = m = n) |
+| 31 | [Full rank square — invertibility and R = I](#node-i0hzrgh)<br><sub>Ma trận vuông đầy đủ hạng — tính khả nghịch và R = I</sub> |
+| 32 | [Full rank square — nullspace contains only zero vector](#node-hft4gxj)<br><sub>Ma trận vuông đầy đủ hạng — nullspace chỉ chứa vector không</sub> |
+| 33 | [Full rank square — unique solution for any b](#node-ckb838t)<br><sub>Ma trận vuông đầy đủ hạng — nghiệm duy nhất với mọi b</sub> |
+| | **Summary of the four rank cases** · Tổng kết bốn trường hợp hạng ma trận |
+| 34 | [Four rank cases — summary table of all four possibilities](#node-t0v2ovx)<br><sub>Bốn trường hợp hạng — bảng tóm tắt cả bốn khả năng</sub> |
+| 35 | [Four rank cases — rank determines solution structure](#node-mk79kq7)<br><sub>Bốn trường hợp hạng — hạng quyết định cấu trúc nghiệm</sub> |
 
 </details>
 
@@ -60,7 +67,8 @@
 
 <a id="node-8unweix"></a>
 
-## Nghiệm của hệ Ax=b
+## Solvability of Ax = b — motivation
+<sub>Tính giải được của Ax = b — động lực</sub>
 
 <p align="center"><kbd><img src="assets/rquicxstfad.png" width="80%"></kbd></p>
 
@@ -77,7 +85,8 @@
 
 <a id="node-sd3c1e2"></a>
 
-### Điều kiện có nghiệm Ax=b
+### Solvability of Ax = b — solvability condition on b
+<sub>Tính giải được của Ax = b — điều kiện có nghiệm của b</sub>
 
 <p align="center"><kbd><img src="assets/wre1scoylj.png" width="80%"></kbd></p>
 
@@ -110,7 +119,8 @@
 
 <a id="node-66x1yvg"></a>
 
-#### Ma trận mở rộng
+#### Solvability of Ax = b — augmented matrix [A b]
+<sub>Tính giải được của Ax = b — ma trận mở rộng [A b]</sub>
 
 <p align="center"><kbd><img src="assets/ihef0542i5n.png" width="80%"></kbd></p>
 
@@ -124,7 +134,8 @@
 
 <a id="node-ysv9ink"></a>
 
-##### Augmented Matrix Elimination
+##### Solvability of Ax = b — elimination step 1
+<sub>Tính giải được của Ax = b — phép khử bước 1</sub>
 
 <p align="center"><kbd><img src="assets/g06tywc708h.png" width="80%"></kbd></p>
 
@@ -141,7 +152,8 @@
 
 <a id="node-raeeebj"></a>
 
-###### Pivot Columns in Augmented Matrix
+###### Solvability of Ax = b — pivot columns and row of zeros
+<sub>Tính giải được của Ax = b — cột pivot và hàng số không</sub>
 
 <p align="center"><kbd><img src="assets/74f39bwt8s.png" width="80%"></kbd></p>
 
@@ -176,7 +188,8 @@
 
 <a id="node-094qe4a"></a>
 
-###### Điều kiện hệ có nghiệm
+###### Solvability of Ax = b — consistency condition verified
+<sub>Tính giải được của Ax = b — kiểm chứng điều kiện tương thích</sub>
 
 <p align="center"><kbd><img src="assets/6jrie8568eh.png" width="80%"></kbd></p>
 
@@ -189,7 +202,8 @@
 
 <a id="node-949m5av"></a>
 
-###### Quá trình khử vector b
+###### Solvability of Ax = b — numerical example for b
+<sub>Tính giải được của Ax = b — ví dụ số cho b</sub>
 
 <p align="center"><kbd><img src="assets/bx7h5l1m678.png" width="80%"></kbd></p>
 
@@ -202,7 +216,8 @@
 
 <a id="node-52p1yud"></a>
 
-###### Điều kiện tồn tại nghiệm
+###### Solvability of Ax = b — general solvability rule
+<sub>Tính giải được của Ax = b — quy tắc tổng quát về tính giải được</sub>
 
 <p align="center"><kbd><img src="assets/8d0qqgi68k2.png" width="80%"></kbd></p>
 
@@ -222,7 +237,8 @@
 
 <a id="node-mqrqyr9"></a>
 
-###### Quy trình tìm nghiệm riêng
+###### Complete solution — finding a particular solution x_p
+<sub>Nghiệm hoàn chỉnh — tìm một nghiệm riêng x_p</sub>
 
 <p align="center"><kbd><img src="assets/q2rh6t90gol.png" width="80%"></kbd></p>
 
@@ -244,7 +260,8 @@
 
 <a id="node-vh926d0"></a>
 
-###### Tập nghiệm tổng quát
+###### Complete solution — computing x_p via back-substitution
+<sub>Nghiệm hoàn chỉnh — tính x_p bằng thế ngược</sub>
 
 <p align="center"><kbd><img src="assets/d46tuq8fjla.png" width="80%"></kbd></p>
 
@@ -260,7 +277,8 @@
 
 <a id="node-9vdh965"></a>
 
-###### Nghiệm hoàn chỉnh của Ax=b
+###### Complete solution — definition of complete solution x_p + x_n
+<sub>Nghiệm hoàn chỉnh — định nghĩa nghiệm hoàn chỉnh x_p + x_n</sub>
 
 <p align="center"><kbd><img src="assets/i7x6znnodvq.png" width="80%"></kbd></p>
 
@@ -279,13 +297,14 @@
 > Hay nói cách khác **x_particular + nullspace** sẽ là **tập hợp
 > toàn bộ solution của Ax=b**
 
-**🔗 See also:** [Xác định kích thước ma trận](./lecture_13_quiz_review.md#node-k2tf2ug)
+**🔗 See also:** [Quiz problem 3 — determining dimensions of matrix A](./lecture_13_quiz_review.md#node-k2tf2ug)
 
 <br>
 
 <a id="node-f3zb5ut"></a>
 
-###### Cấu trúc nghiệm hệ Ax=b
+###### Complete solution — linearity proof for x_p + x_n
+<sub>Nghiệm hoàn chỉnh — chứng minh tính tuyến tính của x_p + x_n</sub>
 
 <p align="center"><kbd><img src="assets/wwplkx9cot.png" width="80%"></kbd></p>
 
@@ -325,7 +344,8 @@
 
 <a id="node-2zircqy"></a>
 
-###### Phương pháp tìm nullspace
+###### Complete solution — finding special solutions of nullspace
+<sub>Nghiệm hoàn chỉnh — tìm các nghiệm đặc biệt của nullspace</sub>
 
 <p align="center"><kbd><img src="assets/o4x5k7op1z.png" width="80%"></kbd></p>
 
@@ -344,7 +364,8 @@
 
 <a id="node-scvtmo7"></a>
 
-###### Lời giải hoàn chỉnh
+###### Complete solution — complete solution formula
+<sub>Nghiệm hoàn chỉnh — công thức nghiệm hoàn chỉnh</sub>
 
 <p align="center"><kbd><img src="assets/cqt5rstwdbn.png" width="80%"></kbd></p>
 
@@ -355,7 +376,8 @@
 
 <a id="node-xmqvmub"></a>
 
-###### Hệ số nhân nghiệm riêng
+###### Complete solution — non-scalability of particular solution
+<sub>Nghiệm hoàn chỉnh — nghiệm riêng không thể nhân vô hướng</sub>
 
 <p align="center"><kbd><img src="assets/35g24us1vnk.png" width="80%"></kbd></p>
 
@@ -373,7 +395,8 @@
 
 <a id="node-786nqdg"></a>
 
-###### Tính chất nghiệm Nullspace
+###### Complete solution — scalability of nullspace solution
+<sub>Nghiệm hoàn chỉnh — nghiệm nullspace có thể nhân vô hướng</sub>
 
 <p align="center"><kbd><img src="assets/ghioflqpbu.png" width="80%"></kbd></p>
 
@@ -387,7 +410,8 @@
 
 <a id="node-998obru"></a>
 
-###### Không gian nghiệm R4
+###### Complete solution — geometry in R⁴
+<sub>Nghiệm hoàn chỉnh — hình học nghiệm trong R⁴</sub>
 
 <p align="center"><kbd><img src="assets/wpngvujfvfa.png" width="80%"></kbd></p>
 
@@ -404,7 +428,8 @@
 
 <a id="node-zekg2z1"></a>
 
-###### Particular and Nullspace Solutions
+###### Complete solution — shifted flat plane not a subspace
+<sub>Nghiệm hoàn chỉnh — mặt phẳng tịnh tiến không là không gian con</sub>
 
 <p align="center"><kbd><img src="assets/nu5hjt7vn1d.png" width="80%"></kbd></p>
 
@@ -439,7 +464,8 @@
 
 <a id="node-pmidnne"></a>
 
-###### Rank và nghiệm hệ Ax=b
+###### Rank bounds — relation between m, n, and rank r
+<sub>Giới hạn hạng — quan hệ giữa m, n và hạng r</sub>
 
 <p align="center"><kbd><img src="assets/5bd7mjm7n28.png" width="80%"></kbd></p>
 
@@ -462,7 +488,8 @@
 
 <a id="node-3ytq3kz"></a>
 
-###### Rank tối đa của ma trận
+###### Rank bounds — inequality r ≤ m and r ≤ n
+<sub>Giới hạn hạng — bất đẳng thức r ≤ m và r ≤ n</sub>
 
 <p align="center"><kbd><img src="assets/ncgwh4md4pg.png" width="80%"></kbd></p>
 
@@ -493,7 +520,8 @@
 
 <a id="node-tijjtka"></a>
 
-###### Full column rank và Nullspace
+###### Full column rank — definition and absence of free variables
+<sub>Hạng cột đầy đủ — định nghĩa và không có biến tự do</sub>
 
 <p align="center"><kbd><img src="assets/7y95dww2ujq.png" width="80%"></kbd></p>
 
@@ -518,7 +546,8 @@
 
 <a id="node-37ysmvr"></a>
 
-###### Nullspace không có biến tự do
+###### Full column rank — trivial nullspace N(A) = {0}
+<sub>Hạng cột đầy đủ — nullspace tầm thường N(A) = {0}</sub>
 
 <p align="center"><kbd><img src="assets/4irp0sazdju.png" width="80%"></kbd></p>
 
@@ -542,13 +571,14 @@
 > (Nó **ít nhất cũng có vector 0** vì **nullspace là subspace**, là một
 > vector space, nên nó **phải ít nhất cũng chứa origin = vector 0**)
 
-**🔗 See also:** [Nghiệm đặc biệt và Nullspace](./lecture_7_solving_ax_0_pivot_variables_special_solutions.md#node-xpxaf8g)
+**🔗 See also:** [Example 1: special solutions — theorem: number of free variables is n - r](./lecture_7_solving_ax_0_pivot_variables_special_solutions.md#node-xpxaf8g)
 
 <br>
 
 <a id="node-v6cs9bu"></a>
 
-###### Số nghiệm của hệ Ax=b
+###### Full column rank — zero or one solution
+<sub>Hạng cột đầy đủ — không hoặc một nghiệm duy nhất</sub>
 
 <p align="center"><kbd><img src="assets/6dx9kzx87qr.png" width="80%"></kbd></p>
 
@@ -568,7 +598,8 @@
 
 <a id="node-e4hajzm"></a>
 
-###### Dạng RREF full column rank
+###### Full column rank — reduced row echelon form [I; 0]
+<sub>Hạng cột đầy đủ — dạng bậc thang rút gọn [I; 0]</sub>
 
 <p align="center"><kbd><img src="assets/sxojcyh0uzn.png" width="80%"></kbd></p>
 
@@ -589,7 +620,8 @@
 
 <a id="node-w7e4lkq"></a>
 
-###### Nghiệm hệ full column rank
+###### Full column rank — example and solvability condition
+<sub>Hạng cột đầy đủ — ví dụ và điều kiện có nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/jn0d6plouh.png" width="80%"></kbd></p>
 
@@ -622,7 +654,8 @@
 
 <a id="node-sl7h47a"></a>
 
-###### Nghiệm Ax=b Full Row Rank
+###### Full row rank — existence of solution for every b
+<sub>Hạng hàng đầy đủ — luôn tồn tại nghiệm với mọi b</sub>
 
 <p align="center"><kbd><img src="assets/zc3ts98ps5.png" width="80%"></kbd></p>
 
@@ -662,7 +695,8 @@
 
 <a id="node-dz08r51"></a>
 
-###### Số biến tự do
+###### Full row rank — number of free variables n - m
+<sub>Hạng hàng đầy đủ — số biến tự do n - m</sub>
 
 <p align="center"><kbd><img src="assets/2o15jso650w.png" width="80%"></kbd></p>
 
@@ -678,7 +712,8 @@
 
 <a id="node-0gyei7q"></a>
 
-###### Full Row Rank Properties
+###### Full row rank — infinitely many solutions
+<sub>Hạng hàng đầy đủ — vô số nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/5udvh6q8ckm.png" width="80%"></kbd></p>
 
@@ -710,7 +745,8 @@
 
 <a id="node-8xblyk9"></a>
 
-###### Hạng và cột pivot
+###### Full row rank — example and pivot identification
+<sub>Hạng hàng đầy đủ — ví dụ và xác định pivot</sub>
 
 <p align="center"><kbd><img src="assets/iaerxaod9zh.png" width="80%"></kbd></p>
 
@@ -740,7 +776,8 @@
 
 <a id="node-3ekzie8"></a>
 
-###### Dạng [I F] của RREF
+###### Full row rank — reduced row echelon form [I F]
+<sub>Hạng hàng đầy đủ — dạng bậc thang rút gọn [I F]</sub>
 
 <p align="center"><kbd><img src="assets/3uakp5ysrui.png" width="80%"></kbd></p>
 
@@ -754,7 +791,8 @@
 
 <a id="node-i0hzrgh"></a>
 
-###### Ma trận vuông khả nghịch
+###### Full rank square — invertibility and R = I
+<sub>Ma trận vuông đầy đủ hạng — tính khả nghịch và R = I</sub>
 
 <p align="center"><kbd><img src="assets/iwwqi7v51cc.png" width="80%"></kbd></p>
 
@@ -789,13 +827,14 @@
 > - Ma trận $E$ ở đây thực chất là tích của một chuỗi các ma trận sơ cấp $E_k \dots E_2 E_1$ biểu diễn toàn bộ các bước khử (phương pháp Gauss-Jordan).
 > - Đối với ma trận vuông hữu hạn chiều, sự tồn tại của nghịch đảo trái ($EA = I$) tự động đảm bảo nó cũng là nghịch đảo phải ($AE = I$).
 
-**🔗 See also:** [Ma trận vuông khả nghịch](./lecture_9_independece_basis_and_dimension.md#node-ojpu0lh)
+**🔗 See also:** [Basis — invertible square matrix criterion](./lecture_9_independece_basis_and_dimension.md#node-ojpu0lh)
 
 <br>
 
 <a id="node-hft4gxj"></a>
 
-###### Nullspace chỉ chứa vector không
+###### Full rank square — nullspace contains only zero vector
+<sub>Ma trận vuông đầy đủ hạng — nullspace chỉ chứa vector không</sub>
 
 <p align="center"><kbd><img src="assets/2durvakc2pm.png" width="80%"></kbd></p>
 
@@ -822,7 +861,8 @@
 
 <a id="node-ckb838t"></a>
 
-###### Điều kiện nghiệm hệ Ax=b
+###### Full rank square — unique solution for any b
+<sub>Ma trận vuông đầy đủ hạng — nghiệm duy nhất với mọi b</sub>
 
 <p align="center"><kbd><img src="assets/fb2cif5bn6p.png" width="80%"></kbd></p>
 
@@ -859,7 +899,8 @@
 
 <a id="node-t0v2ovx"></a>
 
-###### Four Cases of Matrix Rank
+###### Four rank cases — summary table of all four possibilities
+<sub>Bốn trường hợp hạng — bảng tóm tắt cả bốn khả năng</sub>
 
 <p align="center"><kbd><img src="assets/wt0ev3m21in.png" width="80%"></kbd></p>
 
@@ -923,7 +964,8 @@
 
 <a id="node-mk79kq7"></a>
 
-###### Hạng ma trận và nghiệm
+###### Four rank cases — rank determines solution structure
+<sub>Bốn trường hợp hạng — hạng quyết định cấu trúc nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/6oq37ss895h.png" width="80%"></kbd></p>
 
