@@ -1138,7 +1138,7 @@
 > **💡 Deeper notes**
 > - Khái niệm γ (effective number of parameters) trong Bayesian linear regression đo lường mức độ các tham số w bị ràng buộc bởi dữ liệu so với prior; khi prior rất lỏng (α -> 0), γ -> M và mẫu số trở thành N - M như trong hồi quy OLS chuẩn.
 
-**🔗 See also:** [MLE for β — derivation of noise precision estimator](./311_maximum_likelihood_and_least_squares.md#node-vz4hsaf) · [Tính không chệch X̄ S² *(Statistical Inference - Casella)*](../statistical_inference_casella/73_methods_of_evaluating_estimators.md#node-dgdrvpi) · [MLE bias — unbiased variance estimator and relation to overfitting](./124_the_gaussian_distribution.md#node-wki4nv2) · [MLE bias — evaluating bias of mean and variance estimators](./124_the_gaussian_distribution.md#node-1g51yok)
+**🔗 See also:** [MLE for β — derivation of noise precision estimator](./311_maximum_likelihood_and_least_squares.md#node-vz4hsaf) · [MSE & bias — example: unbiasedness of X̄ and S² for normal sample *(Statistical Inference - Casella)*](../statistical_inference_casella/73_methods_of_evaluating_estimators.md#node-dgdrvpi) · [MLE bias — unbiased variance estimator and relation to overfitting](./124_the_gaussian_distribution.md#node-wki4nv2) · [MLE bias — evaluating bias of mean and variance estimators](./124_the_gaussian_distribution.md#node-1g51yok)
 
 <br>
 
