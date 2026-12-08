@@ -1,6 +1,6 @@
 # 5.6. Mixture Density Networks
 
-📊 **Progress:** `7` Notes | `22` Screenshots | `7` AI Reviews
+📊 **Progress:** `7` Notes | `23` Screenshots | `7` AI Reviews
 
 ---
 
@@ -1052,6 +1052,8 @@
 <p align="center"><kbd><img src="assets/90qs7ey2oik.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/dbyatvfvz3u.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/n6v1acw9rhd.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > E\[𝐓|𝐱\], 𝐓 \~ p(𝐭|𝐱) = Σk πk(𝐱) 𝒩(𝐭| 𝛍k(𝐱), σ²k 𝐈)
