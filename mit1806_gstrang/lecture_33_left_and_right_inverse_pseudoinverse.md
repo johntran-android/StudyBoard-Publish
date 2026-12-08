@@ -8,13 +8,52 @@
 
 ### 🗺️ Bản đồ mục này
 
-**3 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**32 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 32 note (bấm để mở)</summary>
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Left Inverses and Full Column Rank](#node-llvpyyw) |
-| 2 | [Projection Matrix Formula](#node-z093u5z) |
-| 3 | [Finding Pseudoinverse via SVD](#node-ij69zxa) |
+| | **Two-sided inverse and full rank matrices** · Nghịch đảo hai phía và ma trận đủ hạng |
+| 1 | [Two-sided inverse — lecture overview](#node-755w3g9)<br><sub>Nghịch đảo hai phía — tổng quan bài giảng</sub> |
+| 2 | [Two-sided inverse — opening discussion](#node-afelab1)<br><sub>Nghịch đảo hai phía — thảo luận mở đầu</sub> |
+| 3 | [Two-sided inverse — condition r = m = n](#node-ina7cfy)<br><sub>Nghịch đảo hai phía — điều kiện r = m = n</sub> |
+| | **Full column rank and left inverse** · Đủ hạng cột và nghịch đảo trái |
+| 4 | [Left inverse — full column rank condition r = n m](#node-nr3rub3)<br><sub>Nghịch đảo trái — điều kiện đủ hạng cột r = n m</sub> |
+| 5 | [Left inverse — nullspace is trivial {0}](#node-lyz2iqt)<br><sub>Nghịch đảo trái — không gian không chỉ gồm {0}</sub> |
+| 6 | [Left inverse — instructor confirmation](#node-ln21hlz)<br><sub>Nghịch đảo trái — xác nhận từ giảng viên</sub> |
+| 7 | [Left inverse — solvability of Ax = b](#node-u2yymm6)<br><sub>Nghịch đảo trái — khả năng giải hệ Ax = b</sub> |
+| 8 | [Left inverse — proof of invertibility of AᵀA](#node-llvpyyw)<br><sub>Nghịch đảo trái — chứng minh AᵀA khả nghịch</sub> |
+| 9 | [Left inverse — formula (AᵀA)⁻¹Aᵀ](#node-586pr0n)<br><sub>Nghịch đảo trái — công thức (AᵀA)⁻¹Aᵀ</sub> |
+| 10 | [Left inverse — verification of left inverse property](#node-fr3r6hk)<br><sub>Nghịch đảo trái — kiểm tra tính chất nghịch đảo trái</sub> |
+| 11 | [Left inverse — multiplication on the right is not I](#node-biutkrb)<br><sub>Nghịch đảo trái — nhân bên phải không cho ra I</sub> |
+| | **Full row rank and right inverse** · Đủ hạng hàng và nghịch đảo phải |
+| 12 | [Right inverse — full row rank and infinite solutions](#node-efzolnd)<br><sub>Nghịch đảo phải — đủ hạng hàng và vô số nghiệm</sub> |
+| 13 | [Right inverse — instructor confirmation](#node-mj15t8b)<br><sub>Nghịch đảo phải — xác nhận từ giảng viên</sub> |
+| 14 | [Right inverse — derivation of formula Aᵀ(AAᵀ)⁻¹](#node-ts6ya8w)<br><sub>Nghịch đảo phải — xây dựng công thức Aᵀ(AAᵀ)⁻¹</sub> |
+| 15 | [Right inverse — verification AA_right = I](#node-etg4m4b)<br><sub>Nghịch đảo phải — kiểm tra AA_phải = I</sub> |
+| | **Four rank possibilities and projection matrices** · Bốn trường hợp về hạng và ma trận hình chiếu |
+| 16 | [Rank and projections — summary of the four rank cases](#node-wc5sg7d)<br><sub>Hạng và phép chiếu — tổng kết 4 trường hợp về hạng</sub> |
+| 17 | [Rank and projections — projection matrix onto C(A)](#node-z093u5z)<br><sub>Hạng và phép chiếu — ma trận chiếu lên C(A)</sub> |
+| 18 | [Rank and projections — projection matrix onto C(Aᵀ)](#node-xosge9m)<br><sub>Hạng và phép chiếu — ma trận chiếu lên C(Aᵀ)</sub> |
+| 19 | [Rank and projections — insight into linear algebra](#node-2y331mn)<br><sub>Hạng và phép chiếu — nhận xét về đại số tuyến tính</sub> |
+| | **The fundamental mapping and pseudoinverse concept** · Ánh xạ cơ bản và khái niệm giả nghịch đảo |
+| 20 | [Pseudoinverse concept — motivation from nullspaces](#node-nskuzei)<br><sub>Khái niệm giả nghịch đảo — động lực từ các không gian không</sub> |
+| 21 | [Pseudoinverse concept — mapping row space to column space](#node-t6k1vip)<br><sub>Khái niệm giả nghịch đảo — ánh xạ từ không gian hàng sang cột</sub> |
+| 22 | [Pseudoinverse concept — one-to-one dimension match](#node-lpqt6l2)<br><sub>Khái niệm giả nghịch đảo — sự bằng nhau về số chiều</sub> |
+| 23 | [Pseudoinverse concept — decomposition of Rⁿ vectors](#node-wrhh7m7)<br><sub>Khái niệm giả nghịch đảo — phân tích các vector trong Rⁿ</sub> |
+| 24 | [Pseudoinverse concept — proof of injectivity (1/2)](#node-59th31m)<br><sub>Khái niệm giả nghịch đảo — chứng minh tính đơn ánh (1/2)</sub> |
+| 25 | [Pseudoinverse concept — proof of injectivity (2/2)](#node-o0tv88b)<br><sub>Khái niệm giả nghịch đảo — chứng minh tính đơn ánh (2/2)</sub> |
+| 26 | [Pseudoinverse concept — definition of pseudoinverse A⁺](#node-6wc93d0)<br><sub>Khái niệm giả nghịch đảo — định nghĩa giả nghịch đảo A⁺</sub> |
+| | **Computing pseudoinverse via SVD and applications** · Tính giả nghịch đảo bằng SVD và ứng dụng |
+| 27 | [Pseudoinverse via SVD — motivation in least squares](#node-qf8vsjc)<br><sub>Giả nghịch đảo qua SVD — động lực từ bài toán bình phương bé nhất</sub> |
+| 28 | [Pseudoinverse via SVD — diagonal matrix Σ](#node-u1q5ixp)<br><sub>Giả nghịch đảo qua SVD — ma trận đường chéo Σ</sub> |
+| 29 | [Pseudoinverse via SVD — definition of Σ⁺](#node-mht5mke)<br><sub>Giả nghịch đảo qua SVD — định nghĩa ma trận Σ⁺</sub> |
+| 30 | [Pseudoinverse via SVD — formula A⁺ = VΣ⁺Uᵀ](#node-1e8cob4)<br><sub>Giả nghịch đảo qua SVD — công thức A⁺ = VΣ⁺Uᵀ</sub> |
+| 31 | [Pseudoinverse via SVD — solving rank-deficient least squares](#node-ij69zxa)<br><sub>Giả nghịch đảo qua SVD — xử lý bình phương bé nhất thiếu hạng</sub> |
+| 32 | [Pseudoinverse via SVD — summary and reading reference](#node-tuua285)<br><sub>Giả nghịch đảo qua SVD — tổng kết và tài liệu đọc thêm</sub> |
+
+</details>
 
 ---
 
@@ -24,17 +63,26 @@
 
 <a id="node-755w3g9"></a>
 
+## Two-sided inverse — lecture overview
+<sub>Nghịch đảo hai phía — tổng quan bài giảng</sub>
+
 <p align="center"><kbd><img src="assets/d9dzjhegx9.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-afelab1"></a>
 
+### Two-sided inverse — opening discussion
+<sub>Nghịch đảo hai phía — thảo luận mở đầu</sub>
+
 <p align="center"><kbd><img src="assets/8t7etl0kaxx.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-ina7cfy"></a>
+
+#### Two-sided inverse — condition r = m = n
+<sub>Nghịch đảo hai phía — điều kiện r = m = n</sub>
 
 <p align="center"><kbd><img src="assets/gvbbjppbe97.png" width="80%"></kbd></p>
 
@@ -67,6 +115,9 @@
 
 <a id="node-nr3rub3"></a>
 
+##### Left inverse — full column rank condition r = n m
+<sub>Nghịch đảo trái — điều kiện đủ hạng cột r = n m</sub>
+
 <p align="center"><kbd><img src="assets/kn6upi75jyi.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -87,6 +138,9 @@
 <br>
 
 <a id="node-lyz2iqt"></a>
+
+###### Left inverse — nullspace is trivial {0}
+<sub>Nghịch đảo trái — không gian không chỉ gồm {0}</sub>
 
 <p align="center"><kbd><img src="assets/c257ikhqq4h.png" width="80%"></kbd></p>
 
@@ -126,6 +180,9 @@
 
 <a id="node-ln21hlz"></a>
 
+###### Left inverse — instructor confirmation
+<sub>Nghịch đảo trái — xác nhận từ giảng viên</sub>
+
 <p align="center"><kbd><img src="assets/59jesfl11xo.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -134,6 +191,9 @@
 <br>
 
 <a id="node-u2yymm6"></a>
+
+###### Left inverse — solvability of Ax = b
+<sub>Nghịch đảo trái — khả năng giải hệ Ax = b</sub>
 
 <p align="center"><kbd><img src="assets/e8fomcxi9q4.png" width="80%"></kbd></p>
 
@@ -160,7 +220,8 @@
 
 <a id="node-llvpyyw"></a>
 
-###### Left Inverses and Full Column Rank
+###### Left inverse — proof of invertibility of AᵀA
+<sub>Nghịch đảo trái — chứng minh AᵀA khả nghịch</sub>
 
 <p align="center"><kbd><img src="assets/jzkvvrlcefq.png" width="80%"></kbd></p>
 
@@ -197,6 +258,9 @@
 
 <a id="node-586pr0n"></a>
 
+###### Left inverse — formula (AᵀA)⁻¹Aᵀ
+<sub>Nghịch đảo trái — công thức (AᵀA)⁻¹Aᵀ</sub>
+
 <p align="center"><kbd><img src="assets/nswetddru3b.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -214,6 +278,9 @@
 
 <a id="node-fr3r6hk"></a>
 
+###### Left inverse — verification of left inverse property
+<sub>Nghịch đảo trái — kiểm tra tính chất nghịch đảo trái</sub>
+
 <p align="center"><kbd><img src="assets/ufispnbc2x.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -223,6 +290,9 @@
 <br>
 
 <a id="node-biutkrb"></a>
+
+###### Left inverse — multiplication on the right is not I
+<sub>Nghịch đảo trái — nhân bên phải không cho ra I</sub>
 
 <p align="center"><kbd><img src="assets/82ckdh6bu8s.png" width="80%"></kbd></p>
 
@@ -234,6 +304,9 @@
 <br>
 
 <a id="node-efzolnd"></a>
+
+###### Right inverse — full row rank and infinite solutions
+<sub>Nghịch đảo phải — đủ hạng hàng và vô số nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/phpl9xbeqp.png" width="80%"></kbd></p>
 
@@ -268,6 +341,9 @@
 
 <a id="node-mj15t8b"></a>
 
+###### Right inverse — instructor confirmation
+<sub>Nghịch đảo phải — xác nhận từ giảng viên</sub>
+
 <p align="center"><kbd><img src="assets/c6uhe0d9s9q.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -276,6 +352,9 @@
 <br>
 
 <a id="node-ts6ya8w"></a>
+
+###### Right inverse — derivation of formula Aᵀ(AAᵀ)⁻¹
+<sub>Nghịch đảo phải — xây dựng công thức Aᵀ(AAᵀ)⁻¹</sub>
 
 <p align="center"><kbd><img src="assets/rlghk7o3jb.png" width="80%"></kbd></p>
 
@@ -323,6 +402,9 @@
 
 <a id="node-etg4m4b"></a>
 
+###### Right inverse — verification AA_right = I
+<sub>Nghịch đảo phải — kiểm tra AA_phải = I</sub>
+
 <p align="center"><kbd><img src="assets/wpj52wbrntr.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -331,6 +413,9 @@
 <br>
 
 <a id="node-wc5sg7d"></a>
+
+###### Rank and projections — summary of the four rank cases
+<sub>Hạng và phép chiếu — tổng kết 4 trường hợp về hạng</sub>
 
 <p align="center"><kbd><img src="assets/fq9o1gyput9.png" width="80%"></kbd></p>
 
@@ -361,7 +446,8 @@
 
 <a id="node-z093u5z"></a>
 
-###### Projection Matrix Formula
+###### Rank and projections — projection matrix onto C(A)
+<sub>Hạng và phép chiếu — ma trận chiếu lên C(A)</sub>
 
 <p align="center"><kbd><img src="assets/fofce0tlrq.png" width="80%"></kbd></p>
 
@@ -412,6 +498,9 @@
 
 <a id="node-xosge9m"></a>
 
+###### Rank and projections — projection matrix onto C(Aᵀ)
+<sub>Hạng và phép chiếu — ma trận chiếu lên C(Aᵀ)</sub>
+
 <p align="center"><kbd><img src="assets/7vsnxpdaxzb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -423,6 +512,9 @@
 
 <a id="node-2y331mn"></a>
 
+###### Rank and projections — insight into linear algebra
+<sub>Hạng và phép chiếu — nhận xét về đại số tuyến tính</sub>
+
 <p align="center"><kbd><img src="assets/a74w9mhih8t.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -433,6 +525,9 @@
 <br>
 
 <a id="node-nskuzei"></a>
+
+###### Pseudoinverse concept — motivation from nullspaces
+<sub>Khái niệm giả nghịch đảo — động lực từ các không gian không</sub>
 
 <p align="center"><kbd><img src="assets/856tjdwpklo.png" width="80%"></kbd></p>
 
@@ -471,6 +566,9 @@
 
 <a id="node-t6k1vip"></a>
 
+###### Pseudoinverse concept — mapping row space to column space
+<sub>Khái niệm giả nghịch đảo — ánh xạ từ không gian hàng sang cột</sub>
+
 <p align="center"><kbd><img src="assets/lcq91eylfpo.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -484,6 +582,9 @@
 <br>
 
 <a id="node-lpqt6l2"></a>
+
+###### Pseudoinverse concept — one-to-one dimension match
+<sub>Khái niệm giả nghịch đảo — sự bằng nhau về số chiều</sub>
 
 <p align="center"><kbd><img src="assets/sm2s6624uim.png" width="80%"></kbd></p>
 
@@ -504,6 +605,9 @@
 <br>
 
 <a id="node-wrhh7m7"></a>
+
+###### Pseudoinverse concept — decomposition of Rⁿ vectors
+<sub>Khái niệm giả nghịch đảo — phân tích các vector trong Rⁿ</sub>
 
 <p align="center"><kbd><img src="assets/5eocgy396wp.png" width="80%"></kbd></p>
 
@@ -529,6 +633,9 @@
 
 <a id="node-59th31m"></a>
 
+###### Pseudoinverse concept — proof of injectivity (1/2)
+<sub>Khái niệm giả nghịch đảo — chứng minh tính đơn ánh (1/2)</sub>
+
 <p align="center"><kbd><img src="assets/fx3hvh61vze.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -550,6 +657,9 @@
 
 <a id="node-o0tv88b"></a>
 
+###### Pseudoinverse concept — proof of injectivity (2/2)
+<sub>Khái niệm giả nghịch đảo — chứng minh tính đơn ánh (2/2)</sub>
+
 <p align="center"><kbd><img src="assets/t3ip1d1931.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -560,6 +670,9 @@
 <br>
 
 <a id="node-6wc93d0"></a>
+
+###### Pseudoinverse concept — definition of pseudoinverse A⁺
+<sub>Khái niệm giả nghịch đảo — định nghĩa giả nghịch đảo A⁺</sub>
 
 <p align="center"><kbd><img src="assets/gjf2mok6is4.png" width="80%"></kbd></p>
 
@@ -584,6 +697,9 @@
 <br>
 
 <a id="node-qf8vsjc"></a>
+
+###### Pseudoinverse via SVD — motivation in least squares
+<sub>Giả nghịch đảo qua SVD — động lực từ bài toán bình phương bé nhất</sub>
 
 <p align="center"><kbd><img src="assets/fcci4m8r7gf.png" width="80%"></kbd></p>
 
@@ -613,6 +729,9 @@
 
 <a id="node-u1q5ixp"></a>
 
+###### Pseudoinverse via SVD — diagonal matrix Σ
+<sub>Giả nghịch đảo qua SVD — ma trận đường chéo Σ</sub>
+
 <p align="center"><kbd><img src="assets/9blg89t9fn.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/z0mqd0wjqd.png" width="80%"></kbd></p>
@@ -638,6 +757,9 @@
 
 <a id="node-mht5mke"></a>
 
+###### Pseudoinverse via SVD — definition of Σ⁺
+<sub>Giả nghịch đảo qua SVD — định nghĩa ma trận Σ⁺</sub>
+
 <p align="center"><kbd><img src="assets/npld2c973rq.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -661,6 +783,9 @@
 
 <a id="node-1e8cob4"></a>
 
+###### Pseudoinverse via SVD — formula A⁺ = VΣ⁺Uᵀ
+<sub>Giả nghịch đảo qua SVD — công thức A⁺ = VΣ⁺Uᵀ</sub>
+
 <p align="center"><kbd><img src="assets/nn4bgxrilh.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -674,13 +799,14 @@
 > thì chưa đủ, phải square nữa. Khi đó QᵀQ = I = QQᵀ, nên
 > Qᵀ chính là Q⁻¹)
 
-**🔗 See also:** [linked note](./lecture_17_orthogonal_matrices_and_gram_schmidt.md#node-9bg3l8w)
+**🔗 See also:** [Orthogonal matrices — consequence: Q⁻¹ = Qᵀ for square Q](./lecture_17_orthogonal_matrices_and_gram_schmidt.md#node-9bg3l8w)
 
 <br>
 
 <a id="node-ij69zxa"></a>
 
-###### Finding Pseudoinverse via SVD
+###### Pseudoinverse via SVD — solving rank-deficient least squares
+<sub>Giả nghịch đảo qua SVD — xử lý bình phương bé nhất thiếu hạng</sub>
 
 <p align="center"><kbd><img src="assets/omw5cosjd7n.png" width="80%"></kbd></p>
 
@@ -691,6 +817,9 @@
 <br>
 
 <a id="node-tuua285"></a>
+
+###### Pseudoinverse via SVD — summary and reading reference
+<sub>Giả nghịch đảo qua SVD — tổng kết và tài liệu đọc thêm</sub>
 
 <p align="center"><kbd><img src="assets/ls75tam6n4h.png" width="80%"></kbd></p>
 
