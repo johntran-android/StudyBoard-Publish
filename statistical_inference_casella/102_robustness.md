@@ -439,7 +439,7 @@
 >
 > Ghi chú của bạn cực kỳ xuất sắc và chính xác, đặc biệt là phần tự chứng minh chi tiết công thức bằng Luật phương sai toàn phần vốn không có sẵn trong sách. Cách bạn giải thích ý nghĩa thực tế khi mô hình bị nhiễu bởi phân phối Cauchy cũng rất trực quan và rõ ràng.
 
-**🔗 See also:** [Theorem 4.4.7 — statement and proof](./44_hierarchical_model_mixture_distribution.md#node-ivmktz5) · [Eve's Law of Total Variance *(STAT110_Havard)*](../stat110_havard/lec_27_conditional_expectation_given_an_rv.md#node-qtzyzjc)
+**🔗 See also:** [Theorem 4.4.7 — statement and proof](./44_hierarchical_model_mixture_distribution.md#node-ivmktz5) · [Eve's law — statement *(STAT110_Havard)*](../stat110_havard/lec_27_conditional_expectation_given_an_rv.md#node-qtzyzjc)
 
 <br>
 
