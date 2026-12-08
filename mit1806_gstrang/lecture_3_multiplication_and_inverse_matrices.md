@@ -8,32 +8,38 @@
 
 ### 🗺️ Bản đồ mục này
 
-**22 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**23 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Tích ma trận hàng cột](#node-xai4kws) |
-| 2 | [Nhân ma trận theo cột](#node-5x4s87n) |
-| 3 | [Tổ hợp cột ma trận](#node-tru07js) |
-| 4 | [Nhân ma trận theo hàng](#node-20avyxm) |
-| 5 | [Phép nhân ma trận cột-hàng](#node-m7yebf5) |
-| 6 | [Tích ma trận cột hàng](#node-3xcuywk) |
-| 7 | [Không gian hàng và cột](#node-k9bu4fd) |
-| 8 | [Tính khả nghịch ma trận](#node-u1faq1i) |
-| 9 | [Ma trận không khả nghịch](#node-ajlmntq) |
-| 10 | [Nghiệm phi tầm thường Ax=0](#node-ui3rjuh) |
-| 11 | [Tổ hợp cột ma trận](#node-wazxltv) |
-| 12 | [Ma trận không khả nghịch](#node-ru11zz5) |
-| 13 | [Ma trận không khả nghịch](#node-lwy3cex) |
-| 14 | [Tiêu chuẩn tính khả nghịch](#node-a4yrkml) |
-| 15 | [Tìm ma trận nghịch đảo](#node-fl2s39h) |
-| 16 | [Cột ma trận nghịch đảo](#node-2b3jgm8) |
-| 17 | [Phương pháp khử Gauss-Jordan](#node-o2kdp8j) |
-| 18 | [Phép biến đổi hàng ma trận](#node-1loce7y) |
-| 19 | [Phương pháp khử Gauss-Jordan](#node-79xa8ph) |
-| 20 | [Xác minh ma trận A⁻¹](#node-k83bwl3) |
-| 21 | [Cơ chế nghịch đảo Gauss](#node-kwi1phe) |
-| 22 | [Phép nghịch đảo ma trận](#node-lznhgl5) |
+| | **Matrix multiplication — entry, column, and row views** · Nhân ma trận — các góc nhìn theo phần tử, cột và hàng |
+| 1 | [Matrix multiplication — method 1: dot product of row and column](#node-xai4kws)<br><sub>Phép nhân ma trận — cách 1: tích vô hướng giữa hàng và cột</sub> |
+| 2 | [Matrix multiplication — method 1: entry formula visualization](#node-655ta8i)<br><sub>Phép nhân ma trận — cách 1: minh họa công thức phần tử</sub> |
+| 3 | [Matrix multiplication — method 2: columns as linear combinations](#node-5x4s87n)<br><sub>Phép nhân ma trận — cách 2: các cột là tổ hợp tuyến tính</sub> |
+| 4 | [Matrix multiplication — method 2: column combination summary](#node-tru07js)<br><sub>Phép nhân ma trận — cách 2: tóm tắt tổ hợp theo cột</sub> |
+| 5 | [Matrix multiplication — method 3: rows as linear combinations](#node-20avyxm)<br><sub>Phép nhân ma trận — cách 3: các hàng là tổ hợp tuyến tính</sub> |
+| | **Matrix multiplication — column-times-row expansion** · Nhân ma trận — khai triển cột nhân hàng |
+| 6 | [Column-times-row — method 4: outer product of column and row](#node-m7yebf5)<br><sub>Cột nhân hàng — cách 4: tích ngoài của cột và hàng</sub> |
+| 7 | [Column-times-row — method 4: sum of rank-one matrices](#node-3xcuywk)<br><sub>Cột nhân hàng — cách 4: tổng các ma trận hạng một</sub> |
+| 8 | [Column-times-row — row and column spaces of rank-one matrix](#node-k9bu4fd)<br><sub>Cột nhân hàng — không gian hàng và cột của ma trận hạng một</sub> |
+| | **Matrix invertibility and singular matrices** · Tính khả nghịch của ma trận và ma trận suy biến |
+| 9 | [Matrix invertibility — definition of two-sided inverse](#node-u1faq1i)<br><sub>Tính khả nghịch — định nghĩa ma trận nghịch đảo hai phía</sub> |
+| 10 | [Matrix invertibility — example of a singular matrix](#node-ajlmntq)<br><sub>Tính khả nghịch — ví dụ về ma trận suy biến</sub> |
+| 11 | [Matrix invertibility — condition: non-zero solution to Ax = 0](#node-ui3rjuh)<br><sub>Tính khả nghịch — điều kiện: nghiệm phi tầm thường của Ax = 0</sub> |
+| 12 | [Matrix invertibility — finding null vector x for the example](#node-wazxltv)<br><sub>Tính khả nghịch — tìm vector x triệt tiêu cho ví dụ</sub> |
+| 13 | [Matrix invertibility — proof that Ax = 0 implies no inverse](#node-ru11zz5)<br><sub>Tính khả nghịch — chứng minh Ax = 0 suy ra không khả nghịch</sub> |
+| 14 | [Matrix invertibility — geometric interpretation of irreversible mapping](#node-lwy3cex)<br><sub>Tính khả nghịch — ý nghĩa hình học của phép biến đổi không thể đảo ngược</sub> |
+| | **Gauss-Jordan elimination for finding A⁻¹** · Khử Gauss-Jordan để tìm A⁻¹ |
+| 15 | [Gauss-Jordan elimination — example of an invertible matrix](#node-a4yrkml)<br><sub>Khử Gauss-Jordan — ví dụ ma trận khả nghịch</sub> |
+| 16 | [Gauss-Jordan elimination — formulating AA⁻¹ = I as column systems](#node-fl2s39h)<br><sub>Khử Gauss-Jordan — đưa AA⁻¹ = I về các hệ phương trình theo cột</sub> |
+| 17 | [Gauss-Jordan elimination — column-by-column equations](#node-2b3jgm8)<br><sub>Khử Gauss-Jordan — các phương trình theo từng cột</sub> |
+| 18 | [Gauss-Jordan elimination — augmented matrix A \| I setup](#node-o2kdp8j)<br><sub>Khử Gauss-Jordan — thiết lập ma trận mở rộng A \| I</sub> |
+| 19 | [Gauss-Jordan elimination — forward elimination to upper triangular](#node-1loce7y)<br><sub>Khử Gauss-Jordan — khử xuôi đưa về ma trận tam giác trên</sub> |
+| 20 | [Gauss-Jordan elimination — back substitution to reduced echelon form](#node-79xa8ph)<br><sub>Khử Gauss-Jordan — khử ngược đưa về ma trận bậc thang rút gọn</sub> |
+| 21 | [Gauss-Jordan elimination — verifying inverse A⁻¹A = I](#node-k83bwl3)<br><sub>Khử Gauss-Jordan — kiểm tra lại nghịch đảo A⁻¹A = I</sub> |
+| | **Gauss-Jordan elimination — theoretical justification** · Khử Gauss-Jordan — giải thích cơ chế |
+| 22 | [Gauss-Jordan mechanism — elimination as elementary matrix multiplication](#node-kwi1phe)<br><sub>Cơ chế Gauss-Jordan — phép khử tương đương nhân ma trận sơ cấp</sub> |
+| 23 | [Gauss-Jordan mechanism — proof that augmented right side is A⁻¹](#node-lznhgl5)<br><sub>Cơ chế Gauss-Jordan — chứng minh vế phải mở rộng chính là A⁻¹</sub> |
 
 ---
 
@@ -43,7 +49,8 @@
 
 <a id="node-xai4kws"></a>
 
-## Tích ma trận hàng cột
+## Matrix multiplication — method 1: dot product of row and column
+<sub>Phép nhân ma trận — cách 1: tích vô hướng giữa hàng và cột</sub>
 
 <p align="center"><kbd><img src="assets/at4ll4snvld.png" width="80%"></kbd></p>
 
@@ -70,13 +77,17 @@
 
 <a id="node-655ta8i"></a>
 
+### Matrix multiplication — method 1: entry formula visualization
+<sub>Phép nhân ma trận — cách 1: minh họa công thức phần tử</sub>
+
 <p align="center"><kbd><img src="assets/ul5r6evvlo9.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-5x4s87n"></a>
 
-#### Nhân ma trận theo cột
+#### Matrix multiplication — method 2: columns as linear combinations
+<sub>Phép nhân ma trận — cách 2: các cột là tổ hợp tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/p4t5ajzkgso.png" width="80%"></kbd></p>
 
@@ -104,7 +115,8 @@
 
 <a id="node-tru07js"></a>
 
-##### Tổ hợp cột ma trận
+##### Matrix multiplication — method 2: column combination summary
+<sub>Phép nhân ma trận — cách 2: tóm tắt tổ hợp theo cột</sub>
 
 <p align="center"><kbd><img src="assets/j41xwjzqsk.png" width="80%"></kbd></p>
 
@@ -116,7 +128,8 @@
 
 <a id="node-20avyxm"></a>
 
-###### Nhân ma trận theo hàng
+###### Matrix multiplication — method 3: rows as linear combinations
+<sub>Phép nhân ma trận — cách 3: các hàng là tổ hợp tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/eop0noq3909.png" width="80%"></kbd></p>
 
@@ -139,7 +152,8 @@
 
 <a id="node-m7yebf5"></a>
 
-###### Phép nhân ma trận cột-hàng
+###### Column-times-row — method 4: outer product of column and row
+<sub>Cột nhân hàng — cách 4: tích ngoài của cột và hàng</sub>
 
 <p align="center"><kbd><img src="assets/fj5pfxus9ra.png" width="80%"></kbd></p>
 
@@ -181,7 +195,8 @@
 
 <a id="node-3xcuywk"></a>
 
-###### Tích ma trận cột hàng
+###### Column-times-row — method 4: sum of rank-one matrices
+<sub>Cột nhân hàng — cách 4: tổng các ma trận hạng một</sub>
 
 <p align="center"><kbd><img src="assets/kihnjdhettf.png" width="80%"></kbd></p>
 
@@ -194,7 +209,8 @@
 
 <a id="node-k9bu4fd"></a>
 
-###### Không gian hàng và cột
+###### Column-times-row — row and column spaces of rank-one matrix
+<sub>Cột nhân hàng — không gian hàng và cột của ma trận hạng một</sub>
 
 <p align="center"><kbd><img src="assets/kngg5jz0ts.png" width="80%"></kbd></p>
 
@@ -217,7 +233,8 @@
 
 <a id="node-u1faq1i"></a>
 
-###### Tính khả nghịch ma trận
+###### Matrix invertibility — definition of two-sided inverse
+<sub>Tính khả nghịch — định nghĩa ma trận nghịch đảo hai phía</sub>
 
 <p align="center"><kbd><img src="assets/ajnm0nm1pbw.png" width="80%"></kbd></p>
 
@@ -250,7 +267,8 @@
 
 <a id="node-ajlmntq"></a>
 
-###### Ma trận không khả nghịch
+###### Matrix invertibility — example of a singular matrix
+<sub>Tính khả nghịch — ví dụ về ma trận suy biến</sub>
 
 <p align="center"><kbd><img src="assets/de3j2okb2vr.png" width="80%"></kbd></p>
 
@@ -263,7 +281,8 @@
 
 <a id="node-ui3rjuh"></a>
 
-###### Nghiệm phi tầm thường Ax=0
+###### Matrix invertibility — condition: non-zero solution to Ax = 0
+<sub>Tính khả nghịch — điều kiện: nghiệm phi tầm thường của Ax = 0</sub>
 
 <p align="center"><kbd><img src="assets/fwo9i4uw66n.png" width="80%"></kbd></p>
 
@@ -276,7 +295,8 @@
 
 <a id="node-wazxltv"></a>
 
-###### Tổ hợp cột ma trận
+###### Matrix invertibility — finding null vector x for the example
+<sub>Tính khả nghịch — tìm vector x triệt tiêu cho ví dụ</sub>
 
 <p align="center"><kbd><img src="assets/im39jm0vqqc.png" width="80%"></kbd></p>
 
@@ -289,7 +309,8 @@
 
 <a id="node-ru11zz5"></a>
 
-###### Ma trận không khả nghịch
+###### Matrix invertibility — proof that Ax = 0 implies no inverse
+<sub>Tính khả nghịch — chứng minh Ax = 0 suy ra không khả nghịch</sub>
 
 <p align="center"><kbd><img src="assets/lquwespx2vm.png" width="80%"></kbd></p>
 
@@ -319,7 +340,8 @@
 
 <a id="node-lwy3cex"></a>
 
-###### Ma trận không khả nghịch
+###### Matrix invertibility — geometric interpretation of irreversible mapping
+<sub>Tính khả nghịch — ý nghĩa hình học của phép biến đổi không thể đảo ngược</sub>
 
 <p align="center"><kbd><img src="assets/65moq0oavk8.png" width="80%"></kbd></p>
 
@@ -342,7 +364,8 @@
 
 <a id="node-a4yrkml"></a>
 
-###### Tiêu chuẩn tính khả nghịch
+###### Gauss-Jordan elimination — example of an invertible matrix
+<sub>Khử Gauss-Jordan — ví dụ ma trận khả nghịch</sub>
 
 <p align="center"><kbd><img src="assets/g7o0cp7i5r.png" width="80%"></kbd></p>
 
@@ -362,7 +385,8 @@
 
 <a id="node-fl2s39h"></a>
 
-###### Tìm ma trận nghịch đảo
+###### Gauss-Jordan elimination — formulating AA⁻¹ = I as column systems
+<sub>Khử Gauss-Jordan — đưa AA⁻¹ = I về các hệ phương trình theo cột</sub>
 
 <p align="center"><kbd><img src="assets/0dfb0wzkf59o.png" width="80%"></kbd></p>
 
@@ -387,7 +411,8 @@
 
 <a id="node-2b3jgm8"></a>
 
-###### Cột ma trận nghịch đảo
+###### Gauss-Jordan elimination — column-by-column equations
+<sub>Khử Gauss-Jordan — các phương trình theo từng cột</sub>
 
 <p align="center"><kbd><img src="assets/zc4db8zamek.png" width="80%"></kbd></p>
 
@@ -399,7 +424,8 @@
 
 <a id="node-o2kdp8j"></a>
 
-###### Phương pháp khử Gauss-Jordan
+###### Gauss-Jordan elimination — augmented matrix [A | I] setup
+<sub>Khử Gauss-Jordan — thiết lập ma trận mở rộng [A | I]</sub>
 
 <p align="center"><kbd><img src="assets/ld4m73ix1xl.png" width="80%"></kbd></p>
 
@@ -418,13 +444,14 @@
 > với A ở bên trái để biến nó thành I,  thì I sẽ trở thành
 > A⁻¹ ở bên phải**
 
-**🔗 See also:** [Phép khử Gauss-Jordan](./lecture_10_the_four_fundamental_subspaces.md#node-v0i68k6)
+**🔗 See also:** [Left nullspace — method: gauss-Jordan elimination on [A I]](./lecture_10_the_four_fundamental_subspaces.md#node-v0i68k6)
 
 <br>
 
 <a id="node-1loce7y"></a>
 
-###### Phép biến đổi hàng ma trận
+###### Gauss-Jordan elimination — forward elimination to upper triangular
+<sub>Khử Gauss-Jordan — khử xuôi đưa về ma trận tam giác trên</sub>
 
 <p align="center"><kbd><img src="assets/av8nd85ugup.png" width="80%"></kbd></p>
 
@@ -437,7 +464,8 @@
 
 <a id="node-79xa8ph"></a>
 
-###### Phương pháp khử Gauss-Jordan
+###### Gauss-Jordan elimination — back substitution to reduced echelon form
+<sub>Khử Gauss-Jordan — khử ngược đưa về ma trận bậc thang rút gọn</sub>
 
 <p align="center"><kbd><img src="assets/j5vb0lx006.png" width="80%"></kbd></p>
 
@@ -456,7 +484,8 @@
 
 <a id="node-k83bwl3"></a>
 
-###### Xác minh ma trận A⁻¹
+###### Gauss-Jordan elimination — verifying inverse A⁻¹A = I
+<sub>Khử Gauss-Jordan — kiểm tra lại nghịch đảo A⁻¹A = I</sub>
 
 <p align="center"><kbd><img src="assets/fe30uvtdh3n.png" width="80%"></kbd></p>
 
@@ -470,7 +499,8 @@
 
 <a id="node-kwi1phe"></a>
 
-###### Cơ chế nghịch đảo Gauss
+###### Gauss-Jordan mechanism — elimination as elementary matrix multiplication
+<sub>Cơ chế Gauss-Jordan — phép khử tương đương nhân ma trận sơ cấp</sub>
 
 <p align="center"><kbd><img src="assets/bqgmvr5af4b.png" width="80%"></kbd></p>
 
@@ -496,7 +526,8 @@
 
 <a id="node-lznhgl5"></a>
 
-###### Phép nghịch đảo ma trận
+###### Gauss-Jordan mechanism — proof that augmented right side is A⁻¹
+<sub>Cơ chế Gauss-Jordan — chứng minh vế phải mở rộng chính là A⁻¹</sub>
 
 <p align="center"><kbd><img src="assets/fxy3da16iyk.png" width="80%"></kbd></p>
 
