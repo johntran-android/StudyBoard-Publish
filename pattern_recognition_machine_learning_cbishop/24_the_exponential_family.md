@@ -56,11 +56,11 @@
 >
 >
 >
-> Trong sách Casella, công thức của nó là được ghi là: f(x|**θ**) = h(x) c(**θ**) exp(Σi wi(**θ**)ti(x)) 
+> Trong sách Casella, công thức của nó là được ghi là: f(x|𝛉) = h(x) c(𝛉) exp(Σi wi(𝛉)ti(x)) 
 >
 >
 >
-> dĩ nhiên Σi wi(**θ**)ti(x) cũng tương đương với **η**ᵀ𝐮(𝐱) ở đây
+> dĩ nhiên Σi wi(𝛉)ti(x) cũng tương đương với **η**ᵀ𝐮(𝐱) ở đây
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
