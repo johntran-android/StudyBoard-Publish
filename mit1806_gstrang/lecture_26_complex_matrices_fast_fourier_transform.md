@@ -8,15 +8,48 @@
 
 ### 🗺️ Bản đồ mục này
 
-**5 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**28 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 28 note (bấm để mở)</summary>
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Vector Length in Complex Space](#node-y9jhqqw) |
-| 2 | [Length of Complex Vectors](#node-lg4l87s) |
-| 3 | [Fourier Matrix F4 Orthogonality](#node-1beluvt) |
-| 4 | [FFT Matrix Factorization](#node-warcuq1) |
-| 5 | [FFT Matrix Factorization Complexity](#node-mm2dyn7) |
+| | **Complex vectors and Hermitian inner product** · Vector phức và tích vô hướng Hermitian |
+| 1 | [Complex vectors — introduction: complex versus real matrices](#node-aie1l09)<br><sub>Vector phức — mở đầu: ma trận phức so với ma trận thực</sub> |
+| 2 | [Complex vectors — motivation: failure of standard dot product for length](#node-y9jhqqw)<br><sub>Vector phức — động lực: độ dài theo tích vô hướng chuẩn bị sai</sub> |
+| 3 | [Complex vectors — definition: vector length via conjugate transpose](#node-lg4l87s)<br><sub>Vector phức — định nghĩa: độ dài vector qua chuyển vị liên hợp</sub> |
+| 4 | [Complex vectors — definition: hermitian conjugate transpose z^H](#node-m9lvefj)<br><sub>Vector phức — định nghĩa: chuyển vị liên hợp Hermitian z^H</sub> |
+| 5 | [Complex vectors — definition: inner product y^H x in Cⁿ](#node-1jw73fo)<br><sub>Vector phức — định nghĩa: tích vô hướng y^H x trong Cⁿ</sub> |
+| | **Hermitian and unitary matrices** · Ma trận Hermitian và ma trận unitary |
+| 6 | [Hermitian & unitary matrices — definition: hermitian matrix A^H = A](#node-kd1r9bg)<br><sub>Ma trận Hermitian & unitary — định nghĩa: ma trận Hermitian A^H = A</sub> |
+| 7 | [Hermitian & unitary matrices — definition: orthogonality and Q^H Q = I](#node-7bpll1r)<br><sub>Ma trận Hermitian & unitary — định nghĩa: tính trực giao và Q^H Q = I</sub> |
+| 8 | [Hermitian & unitary matrices — definition: unitary matrices](#node-l9557za)<br><sub>Ma trận Hermitian & unitary — định nghĩa: ma trận unitary</sub> |
+| | **Definition of the Fourier matrix** · Định nghĩa ma trận Fourier |
+| 9 | [Fourier matrix — definition: matrix entries w^(jk)](#node-n9l3778)<br><sub>Ma trận Fourier — định nghĩa: các phần tử w^(jk)</sub> |
+| 10 | [Fourier matrix — definition: root of unity w = e^(i 2π/n)](#node-z728u2n)<br><sub>Ma trận Fourier — định nghĩa: nghiệm đơn vị w = e^(i 2π/n)</sub> |
+| 11 | [Fourier matrix — derivation: euler formula and unit circle roots](#node-we8qte9)<br><sub>Ma trận Fourier — suy dẫn: công thức Euler và nghiệm trên đường tròn</sub> |
+| 12 | [Fourier matrix — example: n = 4 and w = i](#node-r1yyuq8)<br><sub>Ma trận Fourier — ví dụ: trường hợp n = 4 và w = i</sub> |
+| | **Orthogonality of the Fourier matrix** · Tính trực giao của ma trận Fourier |
+| 13 | [Orthogonality of F_n — example: column orthogonality of F₄](#node-1beluvt)<br><sub>Tính trực giao của F_n — ví dụ: tính trực giao các cột của F₄</sub> |
+| 14 | [Orthogonality of F_n — method: normalizing columns to obtain unitary matrix](#node-9b90u8s)<br><sub>Tính trực giao của F_n — phương pháp: chuẩn hóa cột để thành unitary</sub> |
+| 15 | [Orthogonality of F_n — property: relation F₄^H F₄ = 4 I](#node-d1tgf2y)<br><sub>Tính trực giao của F_n — tính chất: hệ thức F₄^H F₄ = 4 I</sub> |
+| | **FFT matrix factorization** · Phân tích ma trận FFT |
+| 16 | [FFT factorization — connection: relating (w₆₄)² to w₃₂](#node-z7e5240)<br><sub>Phân tích FFT — mối liên hệ: quan hệ giữa (w₆₄)² và w₃₂</sub> |
+| 17 | [FFT factorization — motivation: three-factor product reducing operations](#node-73zs2ju)<br><sub>Phân tích FFT — động lực: tích 3 ma trận giúp giảm phép tính</sub> |
+| 18 | [FFT factorization — definition: role of permutation matrix P](#node-2035e0t)<br><sub>Phân tích FFT — định nghĩa: vai trò của ma trận hoán vị P</sub> |
+| 19 | [FFT factorization — mechanism: separating odd and even components](#node-ev3lhc0)<br><sub>Phân tích FFT — cơ chế: tách các phần tử chỉ số lẻ và chẵn</sub> |
+| 20 | [FFT factorization — mechanism: applying block F₃₂ to partitioned vector](#node-c5thkf0)<br><sub>Phân tích FFT — cơ chế: áp dụng khối F₃₂ lên vector đã chia</sub> |
+| 21 | [FFT factorization — detail: separate action of top and bottom blocks](#node-xukl0n8)<br><sub>Phân tích FFT — chi tiết: tác động riêng biệt của khối trên và dưới</sub> |
+| 22 | [FFT factorization — structure: left-hand block matrix with D and I](#node-1nmjucu)<br><sub>Phân tích FFT — cấu trúc: ma trận khối bên trái chứa D và I</sub> |
+| 23 | [FFT factorization — analysis: one-step operation count reduction](#node-warcuq1)<br><sub>Phân tích FFT — phân tích: số phép tính giảm sau một bước</sub> |
+| 24 | [FFT factorization — summary: complete matrix factorization formula](#node-pb8694c)<br><sub>Phân tích FFT — tổng kết: công thức phân tích ma trận đầy đủ</sub> |
+| | **Fast Fourier Transform complexity** · Độ phức tạp của Fast Fourier Transform |
+| 25 | [FFT complexity — idea: recursive speedup of Fourier transform](#node-ardhxk0)<br><sub>Độ phức tạp FFT — ý tưởng: tăng tốc biến đổi Fourier bằng đệ quy</sub> |
+| 26 | [FFT complexity — method: recursive factorization of half-size blocks](#node-mm2dyn7)<br><sub>Độ phức tạp FFT — phương pháp: phân tích đệ quy các khối nửa kích thước</sub> |
+| 27 | [FFT complexity — result: reduction from n² to (1/2)n log₂(n)](#node-pzzb2lc)<br><sub>Độ phức tạp FFT — kết quả: giảm từ n² xuống (1/2)n log₂(n)</sub> |
+| 28 | [FFT complexity — example: performance gain for n = 1024](#node-2yars8v)<br><sub>Độ phức tạp FFT — ví dụ: hiệu quả tính toán với n = 1024</sub> |
+
+</details>
 
 ---
 
@@ -25,6 +58,9 @@
 <br>
 
 <a id="node-aie1l09"></a>
+
+## Complex vectors — introduction: complex versus real matrices
+<sub>Vector phức — mở đầu: ma trận phức so với ma trận thực</sub>
 
 <p align="center"><kbd><img src="assets/389ja1rroww.png" width="80%"></kbd></p>
 
@@ -36,7 +72,8 @@
 
 <a id="node-y9jhqqw"></a>
 
-### Vector Length in Complex Space
+### Complex vectors — motivation: failure of standard dot product for length
+<sub>Vector phức — động lực: độ dài theo tích vô hướng chuẩn bị sai</sub>
 
 <p align="center"><kbd><img src="assets/u9phn9y5qe.png" width="80%"></kbd></p>
 
@@ -59,7 +96,8 @@
 
 <a id="node-lg4l87s"></a>
 
-#### Length of Complex Vectors
+#### Complex vectors — definition: vector length via conjugate transpose
+<sub>Vector phức — định nghĩa: độ dài vector qua chuyển vị liên hợp</sub>
 
 <p align="center"><kbd><img src="assets/5wzvpmst6dy.png" width="80%"></kbd></p>
 
@@ -71,6 +109,9 @@
 
 <a id="node-m9lvefj"></a>
 
+##### Complex vectors — definition: hermitian conjugate transpose z^H
+<sub>Vector phức — định nghĩa: chuyển vị liên hợp Hermitian z^H</sub>
+
 <p align="center"><kbd><img src="assets/o3st9lb2u5e.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -80,6 +121,9 @@
 <br>
 
 <a id="node-1jw73fo"></a>
+
+###### Complex vectors — definition: inner product y^H x in Cⁿ
+<sub>Vector phức — định nghĩa: tích vô hướng y^H x trong Cⁿ</sub>
 
 <p align="center"><kbd><img src="assets/yxqzkb32qid.png" width="80%"></kbd></p>
 
@@ -93,6 +137,9 @@
 <br>
 
 <a id="node-kd1r9bg"></a>
+
+###### Hermitian & unitary matrices — definition: hermitian matrix A^H = A
+<sub>Ma trận Hermitian & unitary — định nghĩa: ma trận Hermitian A^H = A</sub>
 
 <p align="center"><kbd><img src="assets/jyqa0m5heb.png" width="80%"></kbd></p>
 
@@ -123,6 +170,9 @@
 
 <a id="node-7bpll1r"></a>
 
+###### Hermitian & unitary matrices — definition: orthogonality and Q^H Q = I
+<sub>Ma trận Hermitian & unitary — định nghĩa: tính trực giao và Q^H Q = I</sub>
+
 <p align="center"><kbd><img src="assets/ux2b02w5ig.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -144,6 +194,9 @@
 
 <a id="node-l9557za"></a>
 
+###### Hermitian & unitary matrices — definition: unitary matrices
+<sub>Ma trận Hermitian & unitary — định nghĩa: ma trận unitary</sub>
+
 <p align="center"><kbd><img src="assets/t8rkwcb9ufm.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -153,6 +206,9 @@
 <br>
 
 <a id="node-n9l3778"></a>
+
+###### Fourier matrix — definition: matrix entries w^(jk)
+<sub>Ma trận Fourier — định nghĩa: các phần tử w^(jk)</sub>
 
 <p align="center"><kbd><img src="assets/bla7i7wlxw5.png" width="80%"></kbd></p>
 
@@ -190,6 +246,9 @@
 
 <a id="node-z728u2n"></a>
 
+###### Fourier matrix — definition: root of unity w = e^(i 2π/n)
+<sub>Ma trận Fourier — định nghĩa: nghiệm đơn vị w = e^(i 2π/n)</sub>
+
 <p align="center"><kbd><img src="assets/sh4gve5g51r.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -199,6 +258,9 @@
 <br>
 
 <a id="node-we8qte9"></a>
+
+###### Fourier matrix — derivation: euler formula and unit circle roots
+<sub>Ma trận Fourier — suy dẫn: công thức Euler và nghiệm trên đường tròn</sub>
 
 <p align="center"><kbd><img src="assets/b5mne31hin.png" width="80%"></kbd></p>
 
@@ -247,6 +309,9 @@
 
 <a id="node-r1yyuq8"></a>
 
+###### Fourier matrix — example: n = 4 and w = i
+<sub>Ma trận Fourier — ví dụ: trường hợp n = 4 và w = i</sub>
+
 <p align="center"><kbd><img src="assets/uf664rshkd.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -294,7 +359,8 @@
 
 <a id="node-1beluvt"></a>
 
-###### Fourier Matrix F4 Orthogonality
+###### Orthogonality of F_n — example: column orthogonality of F₄
+<sub>Tính trực giao của F_n — ví dụ: tính trực giao các cột của F₄</sub>
 
 <p align="center"><kbd><img src="assets/zddw6qvrutj.png" width="80%"></kbd></p>
 
@@ -341,6 +407,9 @@
 
 <a id="node-9b90u8s"></a>
 
+###### Orthogonality of F_n — method: normalizing columns to obtain unitary matrix
+<sub>Tính trực giao của F_n — phương pháp: chuẩn hóa cột để thành unitary</sub>
+
 <p align="center"><kbd><img src="assets/x03blz3afai.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -352,6 +421,9 @@
 
 <a id="node-d1tgf2y"></a>
 
+###### Orthogonality of F_n — property: relation F₄^H F₄ = 4 I
+<sub>Tính trực giao của F_n — tính chất: hệ thức F₄^H F₄ = 4 I</sub>
+
 <p align="center"><kbd><img src="assets/x5cn7tfm6bo.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -361,6 +433,9 @@
 <br>
 
 <a id="node-z7e5240"></a>
+
+###### FFT factorization — connection: relating (w₆₄)² to w₃₂
+<sub>Phân tích FFT — mối liên hệ: quan hệ giữa (w₆₄)² và w₃₂</sub>
 
 <p align="center"><kbd><img src="assets/k6m45445bu.png" width="80%"></kbd></p>
 
@@ -384,6 +459,9 @@
 <br>
 
 <a id="node-73zs2ju"></a>
+
+###### FFT factorization — motivation: three-factor product reducing operations
+<sub>Phân tích FFT — động lực: tích 3 ma trận giúp giảm phép tính</sub>
 
 <p align="center"><kbd><img src="assets/ag7d7dep3kg.png" width="80%"></kbd></p>
 
@@ -424,6 +502,9 @@
 
 <a id="node-2035e0t"></a>
 
+###### FFT factorization — definition: role of permutation matrix P
+<sub>Phân tích FFT — định nghĩa: vai trò của ma trận hoán vị P</sub>
+
 <p align="center"><kbd><img src="assets/po3u3elvn6.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -444,6 +525,9 @@
 <br>
 
 <a id="node-ev3lhc0"></a>
+
+###### FFT factorization — mechanism: separating odd and even components
+<sub>Phân tích FFT — cơ chế: tách các phần tử chỉ số lẻ và chẵn</sub>
 
 <p align="center"><kbd><img src="assets/ljtjjhlzn4i.png" width="80%"></kbd></p>
 
@@ -493,6 +577,9 @@
 
 <a id="node-c5thkf0"></a>
 
+###### FFT factorization — mechanism: applying block F₃₂ to partitioned vector
+<sub>Phân tích FFT — cơ chế: áp dụng khối F₃₂ lên vector đã chia</sub>
+
 <p align="center"><kbd><img src="assets/9zsrcxoy2ws.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -533,6 +620,9 @@
 
 <a id="node-xukl0n8"></a>
 
+###### FFT factorization — detail: separate action of top and bottom blocks
+<sub>Phân tích FFT — chi tiết: tác động riêng biệt của khối trên và dưới</sub>
+
 <p align="center"><kbd><img src="assets/prhxaocubf.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -546,6 +636,9 @@
 
 <a id="node-1nmjucu"></a>
 
+###### FFT factorization — structure: left-hand block matrix with D and I
+<sub>Phân tích FFT — cấu trúc: ma trận khối bên trái chứa D và I</sub>
+
 <p align="center"><kbd><img src="assets/m0kvimnw80g.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -556,7 +649,8 @@
 
 <a id="node-warcuq1"></a>
 
-###### FFT Matrix Factorization
+###### FFT factorization — analysis: one-step operation count reduction
+<sub>Phân tích FFT — phân tích: số phép tính giảm sau một bước</sub>
 
 <p align="center"><kbd><img src="assets/vvq759wsnl.png" width="80%"></kbd></p>
 
@@ -593,11 +687,17 @@
 
 <a id="node-pb8694c"></a>
 
+###### FFT factorization — summary: complete matrix factorization formula
+<sub>Phân tích FFT — tổng kết: công thức phân tích ma trận đầy đủ</sub>
+
 <p align="center"><kbd><img src="assets/7eafkoyjwa.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-ardhxk0"></a>
+
+###### FFT complexity — idea: recursive speedup of Fourier transform
+<sub>Độ phức tạp FFT — ý tưởng: tăng tốc biến đổi Fourier bằng đệ quy</sub>
 
 <p align="center"><kbd><img src="assets/v7meib5evoo.png" width="80%"></kbd></p>
 
@@ -609,7 +709,8 @@
 
 <a id="node-mm2dyn7"></a>
 
-###### FFT Matrix Factorization Complexity
+###### FFT complexity — method: recursive factorization of half-size blocks
+<sub>Độ phức tạp FFT — phương pháp: phân tích đệ quy các khối nửa kích thước</sub>
 
 <p align="center"><kbd><img src="assets/jm3ngfy9bcg.png" width="80%"></kbd></p>
 
@@ -628,6 +729,9 @@
 
 <a id="node-pzzb2lc"></a>
 
+###### FFT complexity — result: reduction from n² to (1/2)n log₂(n)
+<sub>Độ phức tạp FFT — kết quả: giảm từ n² xuống (1/2)n log₂(n)</sub>
+
 <p align="center"><kbd><img src="assets/fknwnctbt9h.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -637,6 +741,9 @@
 <br>
 
 <a id="node-2yars8v"></a>
+
+###### FFT complexity — example: performance gain for n = 1024
+<sub>Độ phức tạp FFT — ví dụ: hiệu quả tính toán với n = 1024</sub>
 
 <p align="center"><kbd><img src="assets/vhcy6vr3wn.png" width="80%"></kbd></p>
 
