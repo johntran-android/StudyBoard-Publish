@@ -14,43 +14,51 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Linear Independence, Basis and Dimension](#node-98noeys) |  |
-| 2 | [Nonzero Solutions to Ax = 0](#node-x5sbp5v) | [▶ Video 1](https://www.youtube.com/watch?v=OeiSCA8vnoU)<br><sub>Tại Sao Ax=0 Có Nghiệm Khác 0 Khi Hàng Ít Hơn Cột?</sub> |
-| 3 | [Nonzero Solutions to Homogeneous Systems](#node-che36ei) |  |
-| 4 | [Definition of Linear Independence](#node-efjctea) | [▶ Video 2](https://www.youtube.com/watch?v=OpXy96ENApE)<br><sub>Vì sao x1 phụ thuộc khi tạo được từ x2 và x3?</sub> |
-| 5 | [Linear Independence of Vectors](#node-29fsud0) |  |
-| 6 | [Sự phụ thuộc tuyến tính](#node-b24kult) | [▶ Video 3](https://www.youtube.com/watch?v=GCwrn_86Gos) |
-| 7 | [Linear Independence of Vectors](#node-kn8ookr) |  |
-| 8 | [Linear Independence of Vectors](#node-ylj0igo) |  |
-| 9 | [Linear Independence Definition](#node-xhiu9me) |  |
-| 10 | [Tính phụ thuộc tuyến tính](#node-4ojezmc) | [▶ Video 4](https://www.youtube.com/watch?v=ogUUI-lxqk0)<br><sub>Untitled — MIT 18.06</sub> |
-| 11 | [Column Independence via Nullspace](#node-tyxbmb2) |  |
-| 12 | [Matrix Rank and Free Variables](#node-suvoza3) | [▶ Video 5](https://www.youtube.com/watch?v=NrYt3dlnowY) |
-| 13 | [Linear Independence and Nullspace](#node-7nqnb3m) |  |
-| 14 | [Định nghĩa span vector](#node-bkulg9l) | [▶ Video 6](https://www.youtube.com/watch?v=RlPbmEXWyTM) |
-| 15 | [Khái niệm cơ sở Basis](#node-innyabk) | [▶ Video 7](https://www.youtube.com/watch?v=WdqD4oyv45k) |
-| 16 | [Định nghĩa cơ sở](#node-jmadjea) |  |
-| 17 | [Cơ sở chính tắc R³](#node-567bt08) |  |
-| 18 | [Another Basis in Vector Space](#node-5w8vepo) |  |
-| 19 | [Kiểm tra hệ cơ sở](#node-jjuclef) |  |
-| 20 | [Ma trận vuông khả nghịch](#node-ojpu0lh) |  |
-| 21 | [Cơ sở không gian con](#node-3si7wyy) | [▶ Video 8](https://www.youtube.com/watch?v=m3w2ZyvA8X8) |
-| 22 | [Basis and Spanning Vectors](#node-zwr5vcm) |  |
-| 23 | [Basis of Column Space](#node-ydjty85) |  |
-| 24 | [Cơ sở không gian R³](#node-7kinaoh) |  |
-| 25 | [Số lượng vector cơ sở](#node-5xozro8) |  |
-| 26 | [Definition of Vector Space Dimension](#node-1alkc5u) |  |
-| 27 | [Cơ sở và số chiều](#node-aw1w7r8) |  |
-| 28 | [Tập sinh không gian cột](#node-d6ygqo9) |  |
-| 29 | [Basis for Column Space](#node-sm3k65l) |  |
-| 30 | [Column Space and Null Space](#node-fnjextb) |  |
-| 31 | [Column Space and Nullspace](#node-4txdxnk) |  |
-| 32 | [Basis for Column Space](#node-j4dkzz9) |  |
-| 33 | [Rank and Column Space](#node-mfzlehc) |  |
-| 34 | [Rank and Column Space Dimension](#node-dh6f1jg) |  |
-| 35 | [Column Space and Matrix Rank](#node-fr6cto4) |  |
-| 36 | [Basis for the Null Space](#node-p6qgmwa) |  |
-| 37 | [Dimension of Null Space](#node-nzc6mum) |  |
+| | **Introduction to independence, basis, and dimension** · Mở đầu về độc lập tuyến tính, cơ sở và số chiều | |
+| 1 | [Introduction — lecture overview](#node-98noeys)<br><sub>Mở đầu — tổng quan bài giảng</sub> |  |
+| | **Homogeneous systems with more columns than rows** · Hệ thuần nhất có nhiều cột hơn hàng | |
+| 2 | [Ax = 0 with m n — nonzero solutions when m n](#node-x5sbp5v)<br><sub>Ax = 0 với m n — nghiệm khác không khi m n</sub> | [▶ Video 1](https://www.youtube.com/watch?v=OeiSCA8vnoU)<br><sub>Tại Sao Ax=0 Có Nghiệm Khác 0 Khi Hàng Ít Hơn Cột?</sub> |
+| 3 | [Ax = 0 with m n — proof via elimination and free variables](#node-che36ei)<br><sub>Ax = 0 với m n — chứng minh qua phép khử và biến tự do</sub> |  |
+| | **Linear independence of vectors** · Sự độc lập tuyến tính của các vector | |
+| 4 | [Linear independence — definition](#node-efjctea)<br><sub>Độc lập tuyến tính — định nghĩa</sub> | [▶ Video 2](https://www.youtube.com/watch?v=OpXy96ENApE)<br><sub>Vì sao x1 phụ thuộc khi tạo được từ x2 và x3?</sub> |
+| 5 | [Linear independence — example of collinear vectors](#node-29fsud0)<br><sub>Độc lập tuyến tính — ví dụ về hai vector cùng phương</sub> |  |
+| 6 | [Linear independence — example with a zero vector](#node-b24kult)<br><sub>Độc lập tuyến tính — ví dụ với vector không</sub> | [▶ Video 3](https://www.youtube.com/watch?v=GCwrn_86Gos)<br><sub>Sự phụ thuộc tuyến tính — MIT 18.06</sub> |
+| 7 | [Linear independence — property: zero vector implies dependence](#node-kn8ookr)<br><sub>Độc lập tuyến tính — tính chất: chứa vector không thì phụ thuộc</sub> |  |
+| 8 | [Linear independence — example: two versus three vectors in R²](#node-ylj0igo)<br><sub>Độc lập tuyến tính — ví dụ: hai so với ba vector trong R²</sub> |  |
+| 9 | [Linear independence — summary of definition](#node-xhiu9me)<br><sub>Độc lập tuyến tính — tóm tắt định nghĩa</sub> |  |
+| 10 | [Linear independence — relation to Ax = 0 with m n](#node-4ojezmc)<br><sub>Độc lập tuyến tính — liên hệ với hệ Ax = 0 khi m n</sub> | [▶ Video 4](https://www.youtube.com/watch?v=ogUUI-lxqk0)<br><sub>Untitled — MIT 18.06</sub> |
+| 11 | [Linear independence — characterisation via nullspace N(A) = {0}](#node-tyxbmb2)<br><sub>Độc lập tuyến tính — đặc trưng hóa qua không gian không N(A) = {0}</sub> |  |
+| 12 | [Linear independence — relation to matrix rank and free columns](#node-suvoza3)<br><sub>Độc lập tuyến tính — liên hệ với hạng ma trận và cột tự do</sub> | [▶ Video 5](https://www.youtube.com/watch?v=NrYt3dlnowY)<br><sub>Matrix Rank and Free Variables — MIT 18.06</sub> |
+| | **Spanning a vector space** · Không gian sinh bởi các vector | |
+| 13 | [Span — motivation: columns span the column space](#node-7nqnb3m)<br><sub>Không gian sinh — động lực: các cột sinh ra không gian cột</sub> |  |
+| 14 | [Span — definition](#node-bkulg9l)<br><sub>Không gian sinh — định nghĩa</sub> | [▶ Video 6](https://www.youtube.com/watch?v=RlPbmEXWyTM)<br><sub>Định nghĩa span vector — MIT 18.06</sub> |
+| | **Basis of a vector space** · Cơ sở của không gian vector | |
+| 15 | [Basis — motivation: neither too few nor too many vectors](#node-innyabk)<br><sub>Cơ sở — động lực: không dư và không thiếu vector</sub> | [▶ Video 7](https://www.youtube.com/watch?v=WdqD4oyv45k)<br><sub>Khái niệm cơ sở Basis — MIT 18.06</sub> |
+| 16 | [Basis — definition](#node-jmadjea)<br><sub>Cơ sở — định nghĩa</sub> |  |
+| 17 | [Basis — standard basis of R³](#node-567bt08)<br><sub>Cơ sở — cơ sở chính tắc của R³</sub> |  |
+| 18 | [Basis — requirement of three independent vectors in R³](#node-5w8vepo)<br><sub>Cơ sở — yêu cầu ba vector độc lập tuyến tính trong R³</sub> |  |
+| 19 | [Basis — testing for a basis via Gaussian elimination](#node-jjuclef)<br><sub>Cơ sở — kiểm tra cơ sở bằng phép khử Gauss</sub> |  |
+| 20 | [Basis — invertible square matrix criterion](#node-ojpu0lh)<br><sub>Cơ sở — tiêu chuẩn ma trận vuông khả nghịch</sub> |  |
+| 21 | [Basis — deleting a vector from a dependent set](#node-3si7wyy)<br><sub>Cơ sở — xóa một vector khỏi tập phụ thuộc</sub> | [▶ Video 8](https://www.youtube.com/watch?v=m3w2ZyvA8X8)<br><sub>Cơ sở không gian con — MIT 18.06</sub> |
+| 22 | [Basis — two independent vectors as basis of a plane](#node-zwr5vcm)<br><sub>Cơ sở — hai vector độc lập là cơ sở của một mặt phẳng</sub> |  |
+| 23 | [Basis — independent column vectors as basis of column space](#node-ydjty85)<br><sub>Cơ sở — các vector cột độc lập làm cơ sở cho không gian cột</sub> |  |
+| 24 | [Basis — non-uniqueness: infinitely many bases for R³](#node-7kinaoh)<br><sub>Cơ sở — tính không duy nhất: vô số cơ sở cho R³</sub> |  |
+| 25 | [Basis — all bases have the same number of vectors](#node-5xozro8)<br><sub>Cơ sở — mọi cơ sở đều có cùng số lượng vector</sub> |  |
+| | **Dimension of a vector space** · Số chiều của không gian vector | |
+| 26 | [Dimension — definition as number of vectors in a basis](#node-1alkc5u)<br><sub>Số chiều — định nghĩa là số vector trong một cơ sở</sub> |  |
+| 27 | [Dimension — recap of four core concepts](#node-aw1w7r8)<br><sub>Số chiều — tóm tắt bốn khái niệm cốt lõi</sub> |  |
+| | **Basis and dimension of the column space** · Cơ sở và số chiều của không gian cột | |
+| 28 | [Column space basis — columns always span C(A)](#node-d6ygqo9)<br><sub>Cơ sở không gian cột — các cột luôn sinh ra C(A)</sub> |  |
+| 29 | [Column space basis — testing whether columns form a basis](#node-sm3k65l)<br><sub>Cơ sở không gian cột — kiểm tra các cột có là cơ sở hay không</sub> |  |
+| 30 | [Column space basis — finding a nonzero nullspace vector](#node-fnjextb)<br><sub>Cơ sở không gian cột — tìm một vector khác không trong không gian không</sub> |  |
+| 31 | [Column space basis — linear dependence of the columns](#node-4txdxnk)<br><sub>Cơ sở không gian cột — sự phụ thuộc tuyến tính của các cột</sub> |  |
+| 32 | [Column space basis — selecting independent columns](#node-j4dkzz9)<br><sub>Cơ sở không gian cột — chọn các cột độc lập tuyến tính</sub> |  |
+| 33 | [Column space basis — pivot columns form a basis](#node-mfzlehc)<br><sub>Cơ sở không gian cột — các cột chốt tạo thành cơ sở</sub> |  |
+| 34 | [Column space basis — dimension of C(A) equals rank](#node-dh6f1jg)<br><sub>Cơ sở không gian cột — số chiều của C(A) bằng hạng</sub> |  |
+| 35 | [Column space basis — alternative bases for C(A)](#node-fr6cto4)<br><sub>Cơ sở không gian cột — các cơ sở khác cho C(A)</sub> |  |
+| | **Basis and dimension of the nullspace** · Cơ sở và số chiều của không gian không | |
+| 36 | [Nullspace basis — special solutions form a basis of N(A)](#node-p6qgmwa)<br><sub>Cơ sở không gian không — các nghiệm đặc biệt tạo thành cơ sở của N(A)</sub> |  |
+| 37 | [Nullspace basis — dimension of nullspace equals n - r](#node-nzc6mum)<br><sub>Cơ sở không gian không — số chiều không gian không bằng n - r</sub> |  |
 
 </details>
 
@@ -62,7 +70,8 @@
 
 <a id="node-98noeys"></a>
 
-## Linear Independence, Basis and Dimension
+## Introduction — lecture overview
+<sub>Mở đầu — tổng quan bài giảng</sub>
 
 <p align="center"><kbd><img src="assets/2dlqj47t28y.png" width="80%"></kbd></p>
 
@@ -70,7 +79,8 @@
 
 <a id="node-x5sbp5v"></a>
 
-### Nonzero Solutions to Ax = 0
+### Ax = 0 with m n — nonzero solutions when m n
+<sub>Ax = 0 với m n — nghiệm khác không khi m n</sub>
 
 > ▶ **Video 1/8** bắt đầu ở note này (note 2/37) · [Video 2 ↓](#node-efjctea) · [🗺️ Bản đồ](#ban-do)
 
@@ -100,7 +110,8 @@
 
 <a id="node-che36ei"></a>
 
-#### Nonzero Solutions to Homogeneous Systems
+#### Ax = 0 with m n — proof via elimination and free variables
+<sub>Ax = 0 với m n — chứng minh qua phép khử và biến tự do</sub>
 
 <p align="center"><kbd><img src="assets/5p50jhsjx38.png" width="80%"></kbd></p>
 
@@ -143,7 +154,8 @@
 
 <a id="node-efjctea"></a>
 
-##### Definition of Linear Independence
+##### Linear independence — definition
+<sub>Độc lập tuyến tính — định nghĩa</sub>
 
 > ▶ **Video 2/8** bắt đầu ở note này (note 4/37) · [↑ Video 1](#node-x5sbp5v) · [Video 3 ↓](#node-b24kult) · [🗺️ Bản đồ](#ban-do)
 
@@ -180,7 +192,8 @@
 
 <a id="node-29fsud0"></a>
 
-###### Linear Independence of Vectors
+###### Linear independence — example of collinear vectors
+<sub>Độc lập tuyến tính — ví dụ về hai vector cùng phương</sub>
 
 <p align="center"><kbd><img src="assets/25ei0e4qfwh.png" width="80%"></kbd></p>
 
@@ -213,7 +226,8 @@
 
 <a id="node-b24kult"></a>
 
-###### Sự phụ thuộc tuyến tính
+###### Linear independence — example with a zero vector
+<sub>Độc lập tuyến tính — ví dụ với vector không</sub>
 
 > ▶ **Video 3/8** bắt đầu ở note này (note 6/37) · [↑ Video 2](#node-efjctea) · [Video 4 ↓](#node-4ojezmc) · [🗺️ Bản đồ](#ban-do)
 
@@ -251,7 +265,8 @@
 
 <a id="node-kn8ookr"></a>
 
-###### Linear Independence of Vectors
+###### Linear independence — property: zero vector implies dependence
+<sub>Độc lập tuyến tính — tính chất: chứa vector không thì phụ thuộc</sub>
 
 <p align="center"><kbd><img src="assets/8md8r3zi6ct.png" width="80%"></kbd></p>
 
@@ -275,7 +290,8 @@
 
 <a id="node-ylj0igo"></a>
 
-###### Linear Independence of Vectors
+###### Linear independence — example: two versus three vectors in R²
+<sub>Độc lập tuyến tính — ví dụ: hai so với ba vector trong R²</sub>
 
 <p align="center"><kbd><img src="assets/gjc7u24zaq.png" width="80%"></kbd></p>
 
@@ -306,7 +322,8 @@
 
 <a id="node-xhiu9me"></a>
 
-###### Linear Independence Definition
+###### Linear independence — summary of definition
+<sub>Độc lập tuyến tính — tóm tắt định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/jbv6o11l46.png" width="80%"></kbd></p>
 
@@ -314,7 +331,8 @@
 
 <a id="node-4ojezmc"></a>
 
-###### Tính phụ thuộc tuyến tính
+###### Linear independence — relation to Ax = 0 with m n
+<sub>Độc lập tuyến tính — liên hệ với hệ Ax = 0 khi m n</sub>
 
 > ▶ **Video 4/8** bắt đầu ở note này (note 10/37) · [↑ Video 3](#node-b24kult) · [Video 5 ↓](#node-suvoza3) · [🗺️ Bản đồ](#ban-do)
 
@@ -360,7 +378,8 @@
 
 <a id="node-tyxbmb2"></a>
 
-###### Column Independence via Nullspace
+###### Linear independence — characterisation via nullspace N(A) = {0}
+<sub>Độc lập tuyến tính — đặc trưng hóa qua không gian không N(A) = {0}</sub>
 
 <p align="center"><kbd><img src="assets/iawkwz23y7j.png" width="80%"></kbd></p>
 
@@ -428,7 +447,8 @@
 
 <a id="node-suvoza3"></a>
 
-###### Matrix Rank and Free Variables
+###### Linear independence — relation to matrix rank and free columns
+<sub>Độc lập tuyến tính — liên hệ với hạng ma trận và cột tự do</sub>
 
 > ▶ **Video 5/8** bắt đầu ở note này (note 12/37) · [↑ Video 4](#node-4ojezmc) · [Video 6 ↓](#node-bkulg9l) · [🗺️ Bản đồ](#ban-do)
 
@@ -463,13 +483,14 @@
 > - Về thuật ngữ tiếng Anh: nên dùng tính từ 'independent' và 'dependent' thay vì danh từ 'independence' và 'dependence' khi mô tả đặc tính của các cột.
 > - Trên bảng giảng viên còn ghi thêm N(A) = {0} cho trường hợp rank = n, tức là nghiệm của hệ Ax = 0 chỉ có duy nhất nghiệm tầm thường x = 0.
 
-**🔗 See also:** [Nghiệm đặc biệt và Nullspace](./lecture_7_solving_ax_0_pivot_variables_special_solutions.md#node-xpxaf8g)
+**🔗 See also:** [Example 1: special solutions — theorem: number of free variables is n - r](./lecture_7_solving_ax_0_pivot_variables_special_solutions.md#node-xpxaf8g)
 
 <br>
 
 <a id="node-7nqnb3m"></a>
 
-###### Linear Independence and Nullspace
+###### Span — motivation: columns span the column space
+<sub>Không gian sinh — động lực: các cột sinh ra không gian cột</sub>
 
 <p align="center"><kbd><img src="assets/tnt9msu8ohc.png" width="80%"></kbd></p>
 
@@ -497,13 +518,14 @@
 > **💡 Deeper notes**
 > - Cần phân biệt giữa 'span' (chỉ việc bao trùm toàn bộ không gian) và 'basis' (cơ sở: vừa span được không gian, vừa phải độc lập tuyến tính).
 
-**🔗 See also:** [Không gian cột ma trận](./lecture_5_transpose_permutations_spaces_rn.md#node-sobom5t)
+**🔗 See also:** [Column space — construction: linear combinations of columns form a subspace](./lecture_5_transpose_permutations_spaces_rn.md#node-sobom5t)
 
 <br>
 
 <a id="node-bkulg9l"></a>
 
-###### Định nghĩa span vector
+###### Span — definition
+<sub>Không gian sinh — định nghĩa</sub>
 
 > ▶ **Video 6/8** bắt đầu ở note này (note 14/37) · [↑ Video 5](#node-suvoza3) · [Video 7 ↓](#node-innyabk) · [🗺️ Bản đồ](#ban-do)
 
@@ -534,7 +556,8 @@
 
 <a id="node-innyabk"></a>
 
-###### Khái niệm cơ sở Basis
+###### Basis — motivation: neither too few nor too many vectors
+<sub>Cơ sở — động lực: không dư và không thiếu vector</sub>
 
 > ▶ **Video 7/8** bắt đầu ở note này (note 15/37) · [↑ Video 6](#node-bkulg9l) · [Video 8 ↓](#node-3si7wyy) · [🗺️ Bản đồ](#ban-do)
 
@@ -587,7 +610,8 @@
 
 <a id="node-jmadjea"></a>
 
-###### Định nghĩa cơ sở
+###### Basis — definition
+<sub>Cơ sở — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/dy2nczlwort.png" width="80%"></kbd></p>
 
@@ -617,7 +641,8 @@
 
 <a id="node-567bt08"></a>
 
-###### Cơ sở chính tắc R³
+###### Basis — standard basis of R³
+<sub>Cơ sở — cơ sở chính tắc của R³</sub>
 
 <p align="center"><kbd><img src="assets/6ikx6h2yek8.png" width="80%"></kbd></p>
 
@@ -675,7 +700,8 @@
 
 <a id="node-5w8vepo"></a>
 
-###### Another Basis in Vector Space
+###### Basis — requirement of three independent vectors in R³
+<sub>Cơ sở — yêu cầu ba vector độc lập tuyến tính trong R³</sub>
 
 <p align="center"><kbd><img src="assets/zmxbwsw399j.png" width="80%"></kbd></p>
 
@@ -704,7 +730,8 @@
 
 <a id="node-jjuclef"></a>
 
-###### Kiểm tra hệ cơ sở
+###### Basis — testing for a basis via Gaussian elimination
+<sub>Cơ sở — kiểm tra cơ sở bằng phép khử Gauss</sub>
 
 <p align="center"><kbd><img src="assets/zbp0momuwkl.png" width="80%"></kbd></p>
 
@@ -738,7 +765,8 @@
 
 <a id="node-ojpu0lh"></a>
 
-###### Ma trận vuông khả nghịch
+###### Basis — invertible square matrix criterion
+<sub>Cơ sở — tiêu chuẩn ma trận vuông khả nghịch</sub>
 
 <p align="center"><kbd><img src="assets/jj5e1togb9n.png" width="80%"></kbd></p>
 
@@ -789,13 +817,14 @@
 > - Ký hiệu ma trận khử E thực chất là tích của nhiều ma trận sơ cấp (elementary elimination matrices và permutation matrices nếu có đổi hàng).
 > - Đối với ma trận vuông n x n, tính độc lập tuyến tính của các cột (n pivot) cũng tự động suy ra tính sinh (span) không gian Rⁿ mà không cần kiểm tra riêng lẻ.
 
-**🔗 See also:** [Ma trận vuông khả nghịch](./lecture_8_solving_ax_b_row_reduced_form_r.md#node-i0hzrgh)
+**🔗 See also:** [Full rank square — invertibility and R = I](./lecture_8_solving_ax_b_row_reduced_form_r.md#node-i0hzrgh)
 
 <br>
 
 <a id="node-3si7wyy"></a>
 
-###### Cơ sở không gian con
+###### Basis — deleting a vector from a dependent set
+<sub>Cơ sở — xóa một vector khỏi tập phụ thuộc</sub>
 
 > ▶ **Video 8/8** bắt đầu ở note này (note 21/37) · [↑ Video 7](#node-innyabk) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -830,7 +859,8 @@
 
 <a id="node-zwr5vcm"></a>
 
-###### Basis and Spanning Vectors
+###### Basis — two independent vectors as basis of a plane
+<sub>Cơ sở — hai vector độc lập là cơ sở của một mặt phẳng</sub>
 
 <p align="center"><kbd><img src="assets/wt64fno2lwe.png" width="80%"></kbd></p>
 
@@ -871,7 +901,8 @@
 
 <a id="node-ydjty85"></a>
 
-###### Basis of Column Space
+###### Basis — independent column vectors as basis of column space
+<sub>Cơ sở — các vector cột độc lập làm cơ sở cho không gian cột</sub>
 
 <p align="center"><kbd><img src="assets/w3bjr7fbqbm.png" width="80%"></kbd></p>
 
@@ -896,7 +927,8 @@
 
 <a id="node-7kinaoh"></a>
 
-###### Cơ sở không gian R³
+###### Basis — non-uniqueness: infinitely many bases for R³
+<sub>Cơ sở — tính không duy nhất: vô số cơ sở cho R³</sub>
 
 <p align="center"><kbd><img src="assets/7e2f67likeq.png" width="80%"></kbd></p>
 
@@ -942,7 +974,8 @@
 
 <a id="node-5xozro8"></a>
 
-###### Số lượng vector cơ sở
+###### Basis — all bases have the same number of vectors
+<sub>Cơ sở — mọi cơ sở đều có cùng số lượng vector</sub>
 
 <p align="center"><kbd><img src="assets/o5cqye2e1d.png" width="80%"></kbd></p>
 
@@ -973,7 +1006,8 @@
 
 <a id="node-1alkc5u"></a>
 
-###### Definition of Vector Space Dimension
+###### Dimension — definition as number of vectors in a basis
+<sub>Số chiều — định nghĩa là số vector trong một cơ sở</sub>
 
 <p align="center"><kbd><img src="assets/vlymipo6rmn.png" width="80%"></kbd></p>
 
@@ -997,7 +1031,8 @@
 
 <a id="node-aw1w7r8"></a>
 
-###### Cơ sở và số chiều
+###### Dimension — recap of four core concepts
+<sub>Số chiều — tóm tắt bốn khái niệm cốt lõi</sub>
 
 <p align="center"><kbd><img src="assets/okgkbd2y6p.png" width="80%"></kbd></p>
 
@@ -1037,7 +1072,8 @@
 
 <a id="node-d6ygqo9"></a>
 
-###### Tập sinh không gian cột
+###### Column space basis — columns always span C(A)
+<sub>Cơ sở không gian cột — các cột luôn sinh ra C(A)</sub>
 
 <p align="center"><kbd><img src="assets/14h6s640plyj.png" width="80%"></kbd></p>
 
@@ -1073,7 +1109,8 @@
 
 <a id="node-sm3k65l"></a>
 
-###### Basis for Column Space
+###### Column space basis — testing whether columns form a basis
+<sub>Cơ sở không gian cột — kiểm tra các cột có là cơ sở hay không</sub>
 
 <p align="center"><kbd><img src="assets/nusff0b38be.png" width="80%"></kbd></p>
 
@@ -1103,7 +1140,8 @@
 
 <a id="node-fnjextb"></a>
 
-###### Column Space and Null Space
+###### Column space basis — finding a nonzero nullspace vector
+<sub>Cơ sở không gian cột — tìm một vector khác không trong không gian không</sub>
 
 <p align="center"><kbd><img src="assets/xu56yc74tm9.png" width="80%"></kbd></p>
 
@@ -1137,7 +1175,8 @@
 
 <a id="node-4txdxnk"></a>
 
-###### Column Space and Nullspace
+###### Column space basis — linear dependence of the columns
+<sub>Cơ sở không gian cột — sự phụ thuộc tuyến tính của các cột</sub>
 
 <p align="center"><kbd><img src="assets/vc2w26lj77b.png" width="80%"></kbd></p>
 
@@ -1166,7 +1205,8 @@
 
 <a id="node-j4dkzz9"></a>
 
-###### Basis for Column Space
+###### Column space basis — selecting independent columns
+<sub>Cơ sở không gian cột — chọn các cột độc lập tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/r46m0dfiw1.png" width="80%"></kbd></p>
 
@@ -1204,7 +1244,8 @@
 
 <a id="node-mfzlehc"></a>
 
-###### Rank and Column Space
+###### Column space basis — pivot columns form a basis
+<sub>Cơ sở không gian cột — các cột chốt tạo thành cơ sở</sub>
 
 <p align="center"><kbd><img src="assets/rfnjd2ri24s.png" width="80%"></kbd></p>
 
@@ -1230,7 +1271,8 @@
 
 <a id="node-dh6f1jg"></a>
 
-###### Rank and Column Space Dimension
+###### Column space basis — dimension of C(A) equals rank
+<sub>Cơ sở không gian cột — số chiều của C(A) bằng hạng</sub>
 
 <p align="center"><kbd><img src="assets/c1je95btaet.png" width="80%"></kbd></p>
 
@@ -1260,7 +1302,8 @@
 
 <a id="node-fr6cto4"></a>
 
-###### Column Space and Matrix Rank
+###### Column space basis — alternative bases for C(A)
+<sub>Cơ sở không gian cột — các cơ sở khác cho C(A)</sub>
 
 <p align="center"><kbd><img src="assets/t0r1al8gfkq.png" width="80%"></kbd></p>
 
@@ -1302,7 +1345,8 @@
 
 <a id="node-p6qgmwa"></a>
 
-###### Basis for the Null Space
+###### Nullspace basis — special solutions form a basis of N(A)
+<sub>Cơ sở không gian không — các nghiệm đặc biệt tạo thành cơ sở của N(A)</sub>
 
 <p align="center"><kbd><img src="assets/gmdfakpekxa.png" width="80%"></kbd></p>
 
@@ -1364,7 +1408,8 @@
 
 <a id="node-nzc6mum"></a>
 
-###### Dimension of Null Space
+###### Nullspace basis — dimension of nullspace equals n - r
+<sub>Cơ sở không gian không — số chiều không gian không bằng n - r</sub>
 
 <p align="center"><kbd><img src="assets/c5ngkd2vr77.png" width="80%"></kbd></p>
 
