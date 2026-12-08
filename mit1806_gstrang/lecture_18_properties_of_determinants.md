@@ -8,13 +8,61 @@
 
 ### 🗺️ Bản đồ mục này
 
-**3 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**37 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 37 note (bấm để mở)</summary>
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Determinants of Products and Inverses](#node-k45tta5) |
-| 2 | [Properties of Matrix Determinants](#node-k4zmedt) |
-| 3 | [Determinant of Transpose Matrix](#node-tvgpm3z) |
+| | **Introduction to determinants** · Mở đầu về định thức |
+| 1 | [Introduction — determinants and square matrices](#node-1m88fve)<br><sub>Mở đầu — định thức và ma trận vuông</sub> |
+| 2 | [Definition — determinant as a scalar for square matrices](#node-0nbqs0t)<br><sub>Định nghĩa — định thức là một số gán với ma trận vuông</sub> |
+| 3 | [Meaning — testing invertibility via determinants](#node-lhpdmcp)<br><sub>Ý nghĩa — kiểm tra tính khả nghịch qua định thức</sub> |
+| | **Properties 1 and 2 — identity and row exchange** · Tính chất 1 và 2 — ma trận đơn vị và đổi hàng |
+| 4 | [Property 1 — statement: det I = 1](#node-d28ytzl)<br><sub>Tính chất 1 — phát biểu: det I = 1</sub> |
+| 5 | [Property 2 — statement: row exchange reverses sign](#node-f0l6o93)<br><sub>Tính chất 2 — phát biểu: đổi hàng làm đổi dấu</sub> |
+| 6 | [Permutation matrix — motivation for computing determinant](#node-cp4bufb)<br><sub>Ma trận hoán vị — động lực tính định thức</sub> |
+| 7 | [Permutation matrix — determinant is ±1 by parity](#node-hbq3mk2)<br><sub>Ma trận hoán vị — định thức là ±1 theo tính chẵn lẻ</sub> |
+| 8 | [Notation — examples and symbols det A and \|A\|](#node-rsth05w)<br><sub>Ký hiệu — ví dụ và ký hiệu det A cùng \|A\|</sub> |
+| | **Property 3 — linearity in each row** · Tính chất 3 — tính tuyến tính theo từng hàng |
+| 9 | [Motivation — from 2×2 formula to n×n determinants](#node-t0fnkp9)<br><sub>Động lực — từ công thức 2×2 đến định thức n×n</sub> |
+| 10 | [Property 3a — statement: factoring out a scalar from one row](#node-0f0k4hm)<br><sub>Tính chất 3a — phát biểu: đưa thừa số vô hướng từ một hàng ra ngoài</sub> |
+| 11 | [Property 3b — statement: additivity in one row](#node-4g1c87r)<br><sub>Tính chất 3b — phát biểu: tính cộng trên từng hàng riêng biệt</sub> |
+| 12 | [Property 3 — illustration of linearity in one row](#node-cmh87r1)<br><sub>Tính chất 3 — minh họa tính tuyến tính trên một hàng</sub> |
+| 13 | [Meaning — determinant is linear in each row separately](#node-w5lf0s8)<br><sub>Ý nghĩa — định thức tuyến tính với từng hàng riêng biệt</sub> |
+| | **Property 4 — equal rows imply zero determinant** · Tính chất 4 — hai hàng bằng nhau thì định thức bằng 0 |
+| 14 | [Property 4 — statement and proof via row exchange](#node-qxhx09n)<br><sub>Tính chất 4 — phát biểu và chứng minh bằng đổi hàng</sub> |
+| 15 | [Meaning — linear dependence and lack of full rank](#node-irqatfp)<br><sub>Ý nghĩa — sự phụ thuộc tuyến tính và không đủ hạng</sub> |
+| | **Property 5 — invariance under row elimination** · Tính chất 5 — tính bất biến khi khử hàng |
+| 16 | [Property 5 — statement: elimination steps preserve determinant](#node-avyugai)<br><sub>Tính chất 5 — phát biểu: phép khử Gauss không đổi định thức</sub> |
+| 17 | [Proof — using properties 3b and 4](#node-x997qnz)<br><sub>Chứng minh — sử dụng tính chất 3b và 4</sub> |
+| 18 | [Example — elimination row step leaving det unchanged](#node-ys2645t)<br><sub>Ví dụ — bước khử hàng giữ nguyên định thức</sub> |
+| | **Property 6 — zero row implies zero determinant** · Tính chất 6 — hàng bằng không thì định thức bằng 0 |
+| 19 | [Property 6 — statement and proof via linearity](#node-enxuz0g)<br><sub>Tính chất 6 — phát biểu và chứng minh qua tính tuyến tính</sub> |
+| | **Property 7 — triangular matrices and pivots** · Tính chất 7 — ma trận tam giác và các phần tử chốt |
+| 20 | [Property 7 — determinant of triangular matrices](#node-31383cl)<br><sub>Tính chất 7 — định thức của ma trận tam giác</sub> |
+| 21 | [Proof — reducing triangular matrix to identity](#node-o9kzca1)<br><sub>Chứng minh — đưa ma trận tam giác về ma trận đơn vị</sub> |
+| 22 | [Method — computing determinant via pivots in MATLAB](#node-7h9lkfh)<br><sub>Phương pháp — tính định thức qua các pivot trong MATLAB</sub> |
+| 23 | [Conclusion — determinant as product of diagonal entries](#node-g23p8r7)<br><sub>Kết luận — định thức là tích các phần tử trên đường chéo</sub> |
+| | **Property 8 — singular matrices and zero determinant** · Tính chất 8 — ma trận suy biến và định thức bằng 0 |
+| 24 | [Property 8 — statement and proof: det A = 0 iff singular](#node-o0hhyd5)<br><sub>Tính chất 8 — phát biểu và chứng minh: det A = 0 khi và chỉ khi suy biến</sub> |
+| 25 | [2×2 case — applying elimination to find formula](#node-xswhc48)<br><sub>Trường hợp 2×2 — dùng phép khử tìm công thức định thức</sub> |
+| 26 | [2×2 case — elimination step reducing A to U](#node-d43yoe8)<br><sub>Trường hợp 2×2 — bước khử đưa A về ma trận tam giác trên U</sub> |
+| 27 | [2×2 case — resulting formula ad - bc](#node-cgxp14x)<br><sub>Trường hợp 2×2 — công thức nhận được ad - bc</sub> |
+| | **Property 9 — product rule and matrix inverses** · Tính chất 9 — quy tắc nhân và ma trận nghịch đảo |
+| 28 | [Property 9 — statement: det(AB) = (det A)(det B)](#node-8psz5et)<br><sub>Tính chất 9 — phát biểu: det(AB) = (det A)(det B)</sub> |
+| 29 | [Corollary — det(A⁻¹) = 1 / det A](#node-gea3in1)<br><sub>Hệ quả — det(A⁻¹) = 1 / det A</sub> |
+| 30 | [Example — determinant of triangular matrix inverse](#node-t3q70fv)<br><sub>Ví dụ — định thức của nghịch đảo ma trận tam giác</sub> |
+| 31 | [Corollary — det(A²) = (det A)²](#node-k45tta5)<br><sub>Hệ quả — det(A²) = (det A)²</sub> |
+| 32 | [Corollary — det(2A) = 2ⁿ det A](#node-k4zmedt)<br><sub>Hệ quả — det(2A) = 2ⁿ det A</sub> |
+| 33 | [Proof — scaling all n rows via property 3a](#node-7kwd37j)<br><sub>Chứng minh — nhân vô hướng trên cả n hàng theo tính chất 3a</sub> |
+| 34 | [Meaning — det A⁻¹ is defined iff A is invertible](#node-w0i36yh)<br><sub>Ý nghĩa — det A⁻¹ xác định khi và chỉ khi A khả nghịch</sub> |
+| | **Property 10 — transpose determinant and column properties** · Tính chất 10 — định thức của chuyển vị và tính chất cột |
+| 35 | [Property 10 — statement: det(Aᵀ) = det A and column duality](#node-sgtr8vf)<br><sub>Tính chất 10 — phát biểu: det(Aᵀ) = det A và tính đối ngẫu hàng cột</sub> |
+| 36 | [Proof — using LU factorization A = LU](#node-tvgpm3z)<br><sub>Chứng minh — sử dụng phép phân tích A = LU</sub> |
+| 37 | [Conclusion — summary of det(Aᵀ) = det A](#node-9sqro3m)<br><sub>Kết luận — tóm tắt kết quả det(Aᵀ) = det A</sub> |
+
+</details>
 
 ---
 
@@ -23,6 +71,9 @@
 <br>
 
 <a id="node-1m88fve"></a>
+
+## Introduction — determinants and square matrices
+<sub>Mở đầu — định thức và ma trận vuông</sub>
 
 <p align="center"><kbd><img src="assets/xj6mba4e0gi.png" width="80%"></kbd></p>
 
@@ -40,6 +91,9 @@
 
 <a id="node-0nbqs0t"></a>
 
+### Definition — determinant as a scalar for square matrices
+<sub>Định nghĩa — định thức là một số gán với ma trận vuông</sub>
+
 <p align="center"><kbd><img src="assets/333cluvwiht.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -49,6 +103,9 @@
 <br>
 
 <a id="node-lhpdmcp"></a>
+
+#### Meaning — testing invertibility via determinants
+<sub>Ý nghĩa — kiểm tra tính khả nghịch qua định thức</sub>
 
 <p align="center"><kbd><img src="assets/fwx3odf1u1d.png" width="80%"></kbd></p>
 
@@ -71,6 +128,9 @@
 
 <a id="node-d28ytzl"></a>
 
+##### Property 1 — statement: det I = 1
+<sub>Tính chất 1 — phát biểu: det I = 1</sub>
+
 <p align="center"><kbd><img src="assets/zmoshkfy4go.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -89,6 +149,9 @@
 
 <a id="node-f0l6o93"></a>
 
+###### Property 2 — statement: row exchange reverses sign
+<sub>Tính chất 2 — phát biểu: đổi hàng làm đổi dấu</sub>
+
 <p align="center"><kbd><img src="assets/eqfgtno290v.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -101,6 +164,9 @@
 <br>
 
 <a id="node-cp4bufb"></a>
+
+###### Permutation matrix — motivation for computing determinant
+<sub>Ma trận hoán vị — động lực tính định thức</sub>
 
 <p align="center"><kbd><img src="assets/y9spr2wl7pc.png" width="80%"></kbd></p>
 
@@ -117,6 +183,9 @@
 <br>
 
 <a id="node-hbq3mk2"></a>
+
+###### Permutation matrix — determinant is ±1 by parity
+<sub>Ma trận hoán vị — định thức là ±1 theo tính chẵn lẻ</sub>
 
 <p align="center"><kbd><img src="assets/k69szfpiw8.png" width="80%"></kbd></p>
 
@@ -140,6 +209,9 @@
 
 <a id="node-rsth05w"></a>
 
+###### Notation — examples and symbols det A and |A|
+<sub>Ký hiệu — ví dụ và ký hiệu det A cùng |A|</sub>
+
 <p align="center"><kbd><img src="assets/u8xmu0qpweo.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -149,6 +221,9 @@
 <br>
 
 <a id="node-t0fnkp9"></a>
+
+###### Motivation — from 2×2 formula to n×n determinants
+<sub>Động lực — từ công thức 2×2 đến định thức n×n</sub>
 
 <p align="center"><kbd><img src="assets/9qt22w6ndhw.png" width="80%"></kbd></p>
 
@@ -160,6 +235,9 @@
 <br>
 
 <a id="node-0f0k4hm"></a>
+
+###### Property 3a — statement: factoring out a scalar from one row
+<sub>Tính chất 3a — phát biểu: đưa thừa số vô hướng từ một hàng ra ngoài</sub>
 
 <p align="center"><kbd><img src="assets/1ptx27pv2te.png" width="80%"></kbd></p>
 
@@ -180,11 +258,14 @@
 > row đầu) của A cho t, và các row còn lại giữ nguyên thì
 > determinant = t × det(A)
 
-**🔗 See also:** [Model Evidence and Occam Factor *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/441_model_comparison_and_bic.md#node-vwb8lk4)
+**🔗 See also:** [Model evidence — likelihood formulation and notation *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/441_model_comparison_and_bic.md#node-vwb8lk4)
 
 <br>
 
 <a id="node-4g1c87r"></a>
+
+###### Property 3b — statement: additivity in one row
+<sub>Tính chất 3b — phát biểu: tính cộng trên từng hàng riêng biệt</sub>
 
 <p align="center"><kbd><img src="assets/i1gdwl308e.png" width="80%"></kbd></p>
 
@@ -198,11 +279,17 @@
 
 <a id="node-cmh87r1"></a>
 
+###### Property 3 — illustration of linearity in one row
+<sub>Tính chất 3 — minh họa tính tuyến tính trên một hàng</sub>
+
 <p align="center"><kbd><img src="assets/vkruvqq6no.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-w5lf0s8"></a>
+
+###### Meaning — determinant is linear in each row separately
+<sub>Ý nghĩa — định thức tuyến tính với từng hàng riêng biệt</sub>
 
 <p align="center"><kbd><img src="assets/4ehxnnh1kgb.png" width="80%"></kbd></p>
 
@@ -220,6 +307,9 @@
 <br>
 
 <a id="node-qxhx09n"></a>
+
+###### Property 4 — statement and proof via row exchange
+<sub>Tính chất 4 — phát biểu và chứng minh bằng đổi hàng</sub>
 
 <p align="center"><kbd><img src="assets/pobjcr1e0md.png" width="80%"></kbd></p>
 
@@ -239,6 +329,9 @@
 
 <a id="node-irqatfp"></a>
 
+###### Meaning — linear dependence and lack of full rank
+<sub>Ý nghĩa — sự phụ thuộc tuyến tính và không đủ hạng</sub>
+
 <p align="center"><kbd><img src="assets/owcel1jenx.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -255,6 +348,9 @@
 <br>
 
 <a id="node-avyugai"></a>
+
+###### Property 5 — statement: elimination steps preserve determinant
+<sub>Tính chất 5 — phát biểu: phép khử Gauss không đổi định thức</sub>
 
 <p align="center"><kbd><img src="assets/prx2z8n35ba.png" width="80%"></kbd></p>
 
@@ -277,6 +373,9 @@
 <br>
 
 <a id="node-x997qnz"></a>
+
+###### Proof — using properties 3b and 4
+<sub>Chứng minh — sử dụng tính chất 3b và 4</sub>
 
 <p align="center"><kbd><img src="assets/i1jytnloks.png" width="80%"></kbd></p>
 
@@ -313,11 +412,17 @@
 
 <a id="node-ys2645t"></a>
 
+###### Example — elimination row step leaving det unchanged
+<sub>Ví dụ — bước khử hàng giữ nguyên định thức</sub>
+
 <p align="center"><kbd><img src="assets/xmpfbrz8j4q.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-enxuz0g"></a>
+
+###### Property 6 — statement and proof via linearity
+<sub>Tính chất 6 — phát biểu và chứng minh qua tính tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/3y50vfwxhdj.png" width="80%"></kbd></p>
 
@@ -359,11 +464,14 @@
 >
 > Vậy thì det A = det B - det B = 0
 
-**🔗 See also:** [linked note](./lecture_19_determinant_formulas_and_cofactors.md#node-3i3pc9l)
+**🔗 See also:** [Row linearity — splitting 2×2 matrix into four simpler matrices](./lecture_19_determinant_formulas_and_cofactors.md#node-3i3pc9l)
 
 <br>
 
 <a id="node-31383cl"></a>
+
+###### Property 7 — determinant of triangular matrices
+<sub>Tính chất 7 — định thức của ma trận tam giác</sub>
 
 <p align="center"><kbd><img src="assets/8mo58bx1xlp.png" width="80%"></kbd></p>
 
@@ -386,6 +494,9 @@
 <br>
 
 <a id="node-o9kzca1"></a>
+
+###### Proof — reducing triangular matrix to identity
+<sub>Chứng minh — đưa ma trận tam giác về ma trận đơn vị</sub>
 
 <p align="center"><kbd><img src="assets/p4264dmpc3o.png" width="80%"></kbd></p>
 
@@ -414,11 +525,14 @@
 >
 > (Và bài sau sẽ biết chúng (d1,d2...) cũng là eigenvalues)**
 
-**🔗 See also:** [Tích pivot tính định thức](./lecture_2_elimination_with_matrices.md#node-5jfuigm)
+**🔗 See also:** [Gaussian elimination — property: pivots and determinant](./lecture_2_elimination_with_matrices.md#node-5jfuigm)
 
 <br>
 
 <a id="node-7h9lkfh"></a>
+
+###### Method — computing determinant via pivots in MATLAB
+<sub>Phương pháp — tính định thức qua các pivot trong MATLAB</sub>
 
 <p align="center"><kbd><img src="assets/2g5l7m7zevz.png" width="80%"></kbd></p>
 
@@ -450,6 +564,9 @@
 
 <a id="node-g23p8r7"></a>
 
+###### Conclusion — determinant as product of diagonal entries
+<sub>Kết luận — định thức là tích các phần tử trên đường chéo</sub>
+
 <p align="center"><kbd><img src="assets/d8hlnbnsbj7.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -459,6 +576,9 @@
 <br>
 
 <a id="node-o0hhyd5"></a>
+
+###### Property 8 — statement and proof: det A = 0 iff singular
+<sub>Tính chất 8 — phát biểu và chứng minh: det A = 0 khi và chỉ khi suy biến</sub>
 
 <p align="center"><kbd><img src="assets/1zha4400wd.png" width="80%"></kbd></p>
 
@@ -500,6 +620,9 @@
 
 <a id="node-xswhc48"></a>
 
+###### 2×2 case — applying elimination to find formula
+<sub>Trường hợp 2×2 — dùng phép khử tìm công thức định thức</sub>
+
 <p align="center"><kbd><img src="assets/g1w7vsxexwf.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -514,17 +637,23 @@
 
 <a id="node-d43yoe8"></a>
 
+###### 2×2 case — elimination step reducing A to U
+<sub>Trường hợp 2×2 — bước khử đưa A về ma trận tam giác trên U</sub>
+
 <p align="center"><kbd><img src="assets/zy9bshtiisl.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > chuyển A về U, bằng cách khử c, =
 > trừ hàng 2 cho c/a * hàng 1.
 
-**🔗 See also:** [linked note](./lecture_19_determinant_formulas_and_cofactors.md#node-p3l7q8d)
+**🔗 See also:** [Row linearity — evaluating surviving 2×2 matrices to obtain ad - bc](./lecture_19_determinant_formulas_and_cofactors.md#node-p3l7q8d)
 
 <br>
 
 <a id="node-cgxp14x"></a>
+
+###### 2×2 case — resulting formula ad - bc
+<sub>Trường hợp 2×2 — công thức nhận được ad - bc</sub>
 
 <p align="center"><kbd><img src="assets/e6qp4jp5gv8.png" width="80%"></kbd></p>
 
@@ -534,6 +663,9 @@
 <br>
 
 <a id="node-8psz5et"></a>
+
+###### Property 9 — statement: det(AB) = (det A)(det B)
+<sub>Tính chất 9 — phát biểu: det(AB) = (det A)(det B)</sub>
 
 <p align="center"><kbd><img src="assets/pxto9lyga6f.png" width="80%"></kbd></p>
 
@@ -562,6 +694,9 @@
 
 <a id="node-gea3in1"></a>
 
+###### Corollary — det(A⁻¹) = 1 / det A
+<sub>Hệ quả — det(A⁻¹) = 1 / det A</sub>
+
 <p align="center"><kbd><img src="assets/xz6l3yhmazh.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -570,6 +705,9 @@
 <br>
 
 <a id="node-t3q70fv"></a>
+
+###### Example — determinant of triangular matrix inverse
+<sub>Ví dụ — định thức của nghịch đảo ma trận tam giác</sub>
 
 <p align="center"><kbd><img src="assets/owxru5bx5z.png" width="80%"></kbd></p>
 
@@ -590,7 +728,8 @@
 
 <a id="node-k45tta5"></a>
 
-###### Determinants of Products and Inverses
+###### Corollary — det(A²) = (det A)²
+<sub>Hệ quả — det(A²) = (det A)²</sub>
 
 <p align="center"><kbd><img src="assets/hybamfzgq0f.png" width="80%"></kbd></p>
 
@@ -605,7 +744,8 @@
 
 <a id="node-k4zmedt"></a>
 
-###### Properties of Matrix Determinants
+###### Corollary — det(2A) = 2ⁿ det A
+<sub>Hệ quả — det(2A) = 2ⁿ det A</sub>
 
 <p align="center"><kbd><img src="assets/jknrx6erzio.png" width="80%"></kbd></p>
 
@@ -616,6 +756,9 @@
 
 <a id="node-7kwd37j"></a>
 
+###### Proof — scaling all n rows via property 3a
+<sub>Chứng minh — nhân vô hướng trên cả n hàng theo tính chất 3a</sub>
+
 <p align="center"><kbd><img src="assets/lkp4silcry8.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -625,6 +768,9 @@
 <br>
 
 <a id="node-w0i36yh"></a>
+
+###### Meaning — det A⁻¹ is defined iff A is invertible
+<sub>Ý nghĩa — det A⁻¹ xác định khi và chỉ khi A khả nghịch</sub>
 
 <p align="center"><kbd><img src="assets/85rt0u1bbzn.png" width="80%"></kbd></p>
 
@@ -639,6 +785,9 @@
 <br>
 
 <a id="node-sgtr8vf"></a>
+
+###### Property 10 — statement: det(Aᵀ) = det A and column duality
+<sub>Tính chất 10 — phát biểu: det(Aᵀ) = det A và tính đối ngẫu hàng cột</sub>
 
 <p align="center"><kbd><img src="assets/x69ntey4dxg.png" width="80%"></kbd></p>
 
@@ -660,7 +809,8 @@
 
 <a id="node-tvgpm3z"></a>
 
-###### Determinant of Transpose Matrix
+###### Proof — using LU factorization A = LU
+<sub>Chứng minh — sử dụng phép phân tích A = LU</sub>
 
 <p align="center"><kbd><img src="assets/8jk96e6unj.png" width="80%"></kbd></p>
 
@@ -698,6 +848,9 @@
 <br>
 
 <a id="node-9sqro3m"></a>
+
+###### Conclusion — summary of det(Aᵀ) = det A
+<sub>Kết luận — tóm tắt kết quả det(Aᵀ) = det A</sub>
 
 <p align="center"><kbd><img src="assets/je2t4w2elao.png" width="80%"></kbd></p>
 
