@@ -14,52 +14,58 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Ma trận hình chiếu](#node-wv5up5i) |  |
-| 2 | [Phép chiếu lên Subspace](#node-lzzbmqo) | [▶ Video 1](https://www.youtube.com/watch?v=N3lyFCha--0)<br><sub>Chiếu lên 1D subspace span{a}. Vì sao ma trận chiếu luôn đối xứng và có P² = P?</sub> |
-| 3 | [Hình chiếu vector lên vector](#node-ztclrq9) |  |
-| 4 | [Hình chiếu trực giao](#node-624nhj2) |  |
-| 5 | [Công thức hình chiếu vector](#node-h9vivir) |  |
-| 6 | [Phép chiếu vectơ](#node-95k4jaz) |  |
-| 7 | [Tính chất hình chiếu vector](#node-kvzzr6s) |  |
-| 8 | [Công thức hình chiếu vector](#node-gf35byx) |  |
-| 9 | [Ma trận hình chiếu](#node-a7h11fc) |  |
-| 10 | [Ma trận chiếu P](#node-alp188n) |  |
-| 11 | [Không gian cột của P](#node-u1oddq3) |  |
-| 12 | [Hạng của ma trận chiếu](#node-e87h0ke) |  |
-| 13 | [Projection Matrix Column Space](#node-xra2vuk) |  |
-| 14 | [Projection onto a Line](#node-eo7tabw) |  |
-| 15 | [Properties of Projection Matrices](#node-ltdmtzs) |  |
-| 16 | [Lý do sử dụng Projection](#node-pdkvpdd) | [▶ Video 2](https://www.youtube.com/watch?v=GaugfLdPv3I)<br><sub>Làm sao tìm ma trận chiếu lên không gian cột C(A)?</sub> |
-| 17 | [Phép chiếu lên mặt phẳng](#node-katlkhi) |  |
-| 18 | [Hình chiếu lên mặt phẳng](#node-eb13jz9) |  |
-| 19 | [Mặt phẳng và Column Space](#node-ay9m7hh) |  |
-| 20 | [Phép chiếu vector lên C(A)](#node-tzxgy7w) |  |
-| 21 | [Vectơ sai số trực giao](#node-2m11r3f) |  |
-| 22 | [Projection Vector Formula](#node-lqy8n3u) |  |
-| 23 | [Hình chiếu lên C(A)](#node-w56zol2) |  |
-| 24 | [Bài toán hình chiếu vuông góc](#node-b1uxrli) |  |
-| 25 | [Trực giao của vector e](#node-a8lsbxf) |  |
-| 26 | [Điều kiện trực giao phép chiếu](#node-v78hdi2) |  |
-| 27 | [Dạng ma trận Aᵀ(b-Âx)=0](#node-5su5cq6) |  |
-| 28 | [Projection onto Column Space](#node-jksn63q) |  |
-| 29 | [Trực giao N(Aᵀ) và C(A)](#node-skstct8) |  |
-| 30 | [Phương trình pháp tuyến](#node-zyfgurd) |  |
-| 31 | [Phương trình chuẩn tắc](#node-sa91oui) |  |
-| 32 | [Projection Matrix and Least Squares](#node-73wd1s0) |  |
-| 33 | [Projection Matrix Formula](#node-e4ftlh2) |  |
-| 34 | [Sai lầm rút gọn (AᵀA)⁻¹](#node-n45i2ju) | [▶ Video 3](https://www.youtube.com/watch?v=PCZ6P7Jpni4)<br><sub>Vì sao rút gọn (AᵀA)⁻¹ lại biến ma trận chiếu thành I?</sub> |
-| 35 | [Column space ma trận invertible](#node-qiqdgem) |  |
-| 36 | [Ma trận chiếu toàn không gian](#node-b7ooxnt) |  |
-| 37 | [Ma trận hình chiếu P](#node-v5ijbff) |  |
-| 38 | [Projection Matrix and Properties](#node-ai915ln) |  |
-| 39 | [Properties of Projection Matrix](#node-zgn8vgy) |  |
-| 40 | [Bài toán Least Squares](#node-bol8nlz) |  |
-| 41 | [Bài toán khớp đường thẳng](#node-kbg3it8) |  |
-| 42 | [Phương pháp bình phương tối thiểu](#node-fxsorpf) |  |
-| 43 | [Hệ phương trình tìm đường thẳng](#node-0g08keg) |  |
-| 44 | [Phương trình ma trận Ax = b](#node-0qt5wk4) |  |
-| 45 | [Phương trình chuẩn AᵀAx̂ = Aᵀb](#node-a3x13xo) |  |
-| 46 | [Phép chiếu tối ưu](#node-g1vtz0j) |  |
+| | **Projection onto a line** · Hình chiếu lên đường thẳng | |
+| 1 | [Projection onto line — introduction](#node-wv5up5i)<br><sub>Chiếu lên đường thẳng — mở đầu</sub> |  |
+| 2 | [Projection onto line — problem formulation](#node-lzzbmqo)<br><sub>Chiếu lên đường thẳng — đặt bài toán</sub> | [▶ Video 1](https://www.youtube.com/watch?v=N3lyFCha--0)<br><sub>Chiếu lên 1D subspace span{a}. Vì sao ma trận chiếu luôn đối xứng và có P² = P?</sub> |
+| 3 | [Projection onto line — setup p = xa and error e](#node-ztclrq9)<br><sub>Chiếu lên đường thẳng — thiết lập p = xa và sai số e</sub> |  |
+| 4 | [Projection onto line — orthogonality condition aᵀe = 0](#node-624nhj2)<br><sub>Chiếu lên đường thẳng — điều kiện trực giao aᵀe = 0</sub> |  |
+| 5 | [Projection onto line — deriving scalar equation](#node-h9vivir)<br><sub>Chiếu lên đường thẳng — biến đổi phương trình vô hướng</sub> |  |
+| 6 | [Projection onto line — formula for x](#node-95k4jaz)<br><sub>Chiếu lên đường thẳng — công thức của x</sub> |  |
+| 7 | [Projection onto line — effect of scaling b](#node-kvzzr6s)<br><sub>Chiếu lên đường thẳng — ảnh hưởng khi co giãn b</sub> |  |
+| 8 | [Projection onto line — effect of scaling a](#node-gf35byx)<br><sub>Chiếu lên đường thẳng — ảnh hưởng khi co giãn a</sub> |  |
+| | **Projection matrix in 1D** · Ma trận chiếu trong không gian 1 chiều | |
+| 9 | [1D projection matrix — definition of P](#node-a7h11fc)<br><sub>Ma trận chiếu 1D — định nghĩa P</sub> |  |
+| 10 | [1D projection matrix — formula aaᵀ / aᵀa and rank 1](#node-alp188n)<br><sub>Ma trận chiếu 1D — công thức aaᵀ / aᵀa và hạng 1</sub> |  |
+| 11 | [1D projection matrix — column space of P](#node-u1oddq3)<br><sub>Ma trận chiếu 1D — không gian cột của P</sub> |  |
+| 12 | [1D projection matrix — confirmation of rank 1](#node-e87h0ke)<br><sub>Ma trận chiếu 1D — xác nhận hạng bằng 1</sub> |  |
+| 13 | [1D projection matrix — symmetry property Pᵀ = P](#node-xra2vuk)<br><sub>Ma trận chiếu 1D — tính đối xứng Pᵀ = P</sub> |  |
+| 14 | [1D projection matrix — idempotence property P² = P](#node-eo7tabw)<br><sub>Ma trận chiếu 1D — tính lũy đẳng P² = P</sub> |  |
+| 15 | [1D projection matrix — summary of properties](#node-ltdmtzs)<br><sub>Ma trận chiếu 1D — tóm tắt hai tính chất</sub> |  |
+| | **Motivation: solving Ax = b via projection** · Động lực: giải hệ Ax = b bằng phép chiếu | |
+| 16 | [Projection motivation — resolving unsolvable systems Ax = b](#node-pdkvpdd)<br><sub>Động lực phép chiếu — xử lý hệ vô nghiệm Ax = b</sub> | [▶ Video 2](https://www.youtube.com/watch?v=GaugfLdPv3I)<br><sub>Làm sao tìm ma trận chiếu lên không gian cột C(A)?</sub> |
+| 17 | [Projection motivation — moving from 1D to higher dimensions](#node-katlkhi)<br><sub>Động lực phép chiếu — mở rộng từ 1 chiều lên nhiều chiều</sub> |  |
+| 18 | [Projection motivation — projecting vector b onto a plane](#node-eb13jz9)<br><sub>Động lực phép chiếu — chiếu vectơ b lên một mặt phẳng</sub> |  |
+| 19 | [Projection motivation — plane as column space C(A)](#node-ay9m7hh)<br><sub>Động lực phép chiếu — mặt phẳng là không gian cột C(A)</sub> |  |
+| 20 | [Projection motivation — special case when b is in C(A)](#node-tzxgy7w)<br><sub>Động lực phép chiếu — trường hợp đặc biệt khi b thuộc C(A)</sub> |  |
+| | **Normal equations for projection onto C(A)** · Phương trình chuẩn tắc cho phép chiếu lên C(A) | |
+| 21 | [Normal equations — error vector e perpendicular to plane](#node-2m11r3f)<br><sub>Phương trình chuẩn tắc — vectơ sai số e vuông góc mặt phẳng</sub> |  |
+| 22 | [Normal equations — projection p as linear combination Ax̂](#node-lqy8n3u)<br><sub>Phương trình chuẩn tắc — hình chiếu p dưới dạng Ax̂</sub> |  |
+| 23 | [Normal equations — goal: find x̂ with e perpendicular to C(A)](#node-w56zol2)<br><sub>Phương trình chuẩn tắc — mục tiêu: tìm x̂ sao cho e ⊥ C(A)</sub> |  |
+| 24 | [Normal equations — formulation: b - Ax̂ perpendicular to plane](#node-b1uxrli)<br><sub>Phương trình chuẩn tắc — bài toán: b - Ax̂ vuông góc mặt phẳng</sub> |  |
+| 25 | [Normal equations — e perpendicular to basis vectors](#node-a8lsbxf)<br><sub>Phương trình chuẩn tắc — e vuông góc với các vectơ cơ sở</sub> |  |
+| 26 | [Normal equations — dot products a₁ᵀe = 0 and a₂ᵀe = 0](#node-v78hdi2)<br><sub>Phương trình chuẩn tắc — tích vô hướng a₁ᵀe = 0 và a₂ᵀe = 0</sub> |  |
+| 27 | [Normal equations — matrix form Aᵀ(b - Ax̂) = 0](#node-5su5cq6)<br><sub>Phương trình chuẩn tắc — dạng ma trận Aᵀ(b - Ax̂) = 0</sub> |  |
+| 28 | [Normal equations — connection of e to left nullspace N(Aᵀ)](#node-jksn63q)<br><sub>Phương trình chuẩn tắc — liên hệ giữa e và không gian hạch trái N(Aᵀ)</sub> |  |
+| 29 | [Normal equations — orthogonality between N(Aᵀ) and C(A)](#node-skstct8)<br><sub>Phương trình chuẩn tắc — tính trực giao giữa N(Aᵀ) và C(A)</sub> |  |
+| 30 | [Normal equations — deriving AᵀAx̂ = Aᵀb](#node-zyfgurd)<br><sub>Phương trình chuẩn tắc — suy ra AᵀAx̂ = Aᵀb</sub> |  |
+| 31 | [Normal equations — comparing matrix AᵀA with scalar aᵀa](#node-sa91oui)<br><sub>Phương trình chuẩn tắc — so sánh ma trận AᵀA với vô hướng aᵀa</sub> |  |
+| | **Projection matrix P = A(AᵀA)⁻¹Aᵀ** · Ma trận chiếu P = A(AᵀA)⁻¹Aᵀ | |
+| 32 | [Projection matrix — solutions for x̂ and p](#node-73wd1s0)<br><sub>Ma trận chiếu — nghiệm x̂ và công thức hình chiếu p</sub> |  |
+| 33 | [Projection matrix — formula P = A(AᵀA)⁻¹Aᵀ](#node-e4ftlh2)<br><sub>Ma trận chiếu — công thức P = A(AᵀA)⁻¹Aᵀ</sub> |  |
+| 34 | [Projection matrix — false simplification when A is rectangular](#node-n45i2ju)<br><sub>Ma trận chiếu — sai lầm rút gọn khi A không vuông</sub> | [▶ Video 3](https://www.youtube.com/watch?v=PCZ6P7Jpni4)<br><sub>Vì sao rút gọn (AᵀA)⁻¹ lại biến ma trận chiếu thành I?</sub> |
+| 35 | [Projection matrix — column space when A is square invertible](#node-qiqdgem)<br><sub>Ma trận chiếu — không gian cột khi A vuông và khả nghịch</sub> |  |
+| 36 | [Projection matrix — P = I for full space projection](#node-b7ooxnt)<br><sub>Ma trận chiếu — P = I khi chiếu lên toàn bộ không gian</sub> |  |
+| 37 | [Projection matrix — condition for P = I versus subspace](#node-v5ijbff)<br><sub>Ma trận chiếu — điều kiện P = I so với chiếu lên không gian con</sub> |  |
+| 38 | [Projection matrix — proof of symmetry Pᵀ = P](#node-ai915ln)<br><sub>Ma trận chiếu — chứng minh tính đối xứng Pᵀ = P</sub> |  |
+| 39 | [Projection matrix — proof of idempotence P² = P](#node-zgn8vgy)<br><sub>Ma trận chiếu — chứng minh tính lũy đẳng P² = P</sub> |  |
+| | **Application to least squares regression** · Ứng dụng vào bài toán bình phương tối thiểu | |
+| 40 | [Least squares — introduction to regression problem](#node-bol8nlz)<br><sub>Bình phương tối thiểu — giới thiệu bài toán hồi quy</sub> |  |
+| 41 | [Least squares — fitting a line through three points](#node-kbg3it8)<br><sub>Bình phương tối thiểu — khớp đường thẳng qua ba điểm</sub> |  |
+| 42 | [Least squares — minimizing total squared errors](#node-fxsorpf)<br><sub>Bình phương tối thiểu — tối thiểu hóa tổng sai số bình phương</sub> |  |
+| 43 | [Least squares — system of equations b = C + Dt](#node-0g08keg)<br><sub>Bình phương tối thiểu — hệ phương trình b = C + Dt</sub> |  |
+| 44 | [Least squares — matrix form Ax = b](#node-0qt5wk4)<br><sub>Bình phương tối thiểu — dạng ma trận Ax = b</sub> |  |
+| 45 | [Least squares — using normal equation AᵀAx̂ = Aᵀb](#node-a3x13xo)<br><sub>Bình phương tối thiểu — dùng phương trình chuẩn tắc AᵀAx̂ = Aᵀb</sub> |  |
+| 46 | [Least squares — optimal solution x̂ and preview](#node-g1vtz0j)<br><sub>Bình phương tối thiểu — nghiệm tối ưu x̂ và hướng tiếp theo</sub> |  |
 
 </details>
 
@@ -71,7 +77,8 @@
 
 <a id="node-wv5up5i"></a>
 
-## Ma trận hình chiếu
+## Projection onto line — introduction
+<sub>Chiếu lên đường thẳng — mở đầu</sub>
 
 <p align="center"><kbd><img src="assets/7x9pd2onabk.png" width="80%"></kbd></p>
 
@@ -79,7 +86,8 @@
 
 <a id="node-lzzbmqo"></a>
 
-### Phép chiếu lên Subspace
+### Projection onto line — problem formulation
+<sub>Chiếu lên đường thẳng — đặt bài toán</sub>
 
 > ▶ **Video 1/3** bắt đầu ở note này (note 2/46) · [Video 2 ↓](#node-pdkvpdd) · [🗺️ Bản đồ](#ban-do)
 
@@ -111,7 +119,8 @@
 
 <a id="node-ztclrq9"></a>
 
-#### Hình chiếu vector lên vector
+#### Projection onto line — setup p = xa and error e
+<sub>Chiếu lên đường thẳng — thiết lập p = xa và sai số e</sub>
 
 <p align="center"><kbd><img src="assets/14zb0qucscl.png" width="80%"></kbd></p>
 
@@ -142,7 +151,8 @@
 
 <a id="node-624nhj2"></a>
 
-##### Hình chiếu trực giao
+##### Projection onto line — orthogonality condition aᵀe = 0
+<sub>Chiếu lên đường thẳng — điều kiện trực giao aᵀe = 0</sub>
 
 <p align="center"><kbd><img src="assets/guasfbp2jv.png" width="80%"></kbd></p>
 
@@ -177,7 +187,8 @@
 
 <a id="node-h9vivir"></a>
 
-###### Công thức hình chiếu vector
+###### Projection onto line — deriving scalar equation
+<sub>Chiếu lên đường thẳng — biến đổi phương trình vô hướng</sub>
 
 <p align="center"><kbd><img src="assets/nai626pb8ub.png" width="80%"></kbd></p>
 
@@ -209,7 +220,8 @@
 
 <a id="node-95k4jaz"></a>
 
-###### Phép chiếu vectơ
+###### Projection onto line — formula for x
+<sub>Chiếu lên đường thẳng — công thức của x</sub>
 
 <p align="center"><kbd><img src="assets/4x8af1nwlm6.png" width="80%"></kbd></p>
 
@@ -244,7 +256,8 @@
 
 <a id="node-kvzzr6s"></a>
 
-###### Tính chất hình chiếu vector
+###### Projection onto line — effect of scaling b
+<sub>Chiếu lên đường thẳng — ảnh hưởng khi co giãn b</sub>
 
 <p align="center"><kbd><img src="assets/eh8yy6es1ev.png" width="80%"></kbd></p>
 
@@ -272,7 +285,8 @@
 
 <a id="node-gf35byx"></a>
 
-###### Công thức hình chiếu vector
+###### Projection onto line — effect of scaling a
+<sub>Chiếu lên đường thẳng — ảnh hưởng khi co giãn a</sub>
 
 <p align="center"><kbd><img src="assets/c0jdiybjz3s.png" width="80%"></kbd></p>
 
@@ -301,7 +315,8 @@
 
 <a id="node-a7h11fc"></a>
 
-###### Ma trận hình chiếu
+###### 1D projection matrix — definition of P
+<sub>Ma trận chiếu 1D — định nghĩa P</sub>
 
 <p align="center"><kbd><img src="assets/1a62o8hhrcn.png" width="80%"></kbd></p>
 
@@ -325,7 +340,8 @@
 
 <a id="node-alp188n"></a>
 
-###### Ma trận chiếu P
+###### 1D projection matrix — formula aaᵀ / aᵀa and rank 1
+<sub>Ma trận chiếu 1D — công thức aaᵀ / aᵀa và hạng 1</sub>
 
 <p align="center"><kbd><img src="assets/8i9txq96566.png" width="80%"></kbd></p>
 
@@ -352,7 +368,8 @@
 
 <a id="node-u1oddq3"></a>
 
-###### Không gian cột của P
+###### 1D projection matrix — column space of P
+<sub>Ma trận chiếu 1D — không gian cột của P</sub>
 
 <p align="center"><kbd><img src="assets/iyvv1vggp5.png" width="80%"></kbd></p>
 
@@ -395,13 +412,14 @@
 > - Tính chất ma trận P có rank = 1 và basis là {a} ngầm định điều kiện vector a khác 0 (non-zero vector).
 > - Một tính chất quan trọng khác của ma trận chiếu P là tính lũy đẳng (P^2 = P) và đối xứng (P^T = P), giải thích tại sao chiếu hai lần lên cùng một đường thẳng thì kết quả không đổi.
 
-**🔗 See also:** [Dạng ma trận Aᵀ(b-Âx)=0](#node-5su5cq6)
+**🔗 See also:** [Normal equations — matrix form Aᵀ(b - Ax̂) = 0](#node-5su5cq6)
 
 <br>
 
 <a id="node-e87h0ke"></a>
 
-###### Hạng của ma trận chiếu
+###### 1D projection matrix — confirmation of rank 1
+<sub>Ma trận chiếu 1D — xác nhận hạng bằng 1</sub>
 
 <p align="center"><kbd><img src="assets/m6yrc1nd9me.png" width="80%"></kbd></p>
 
@@ -427,7 +445,8 @@
 
 <a id="node-xra2vuk"></a>
 
-###### Projection Matrix Column Space
+###### 1D projection matrix — symmetry property Pᵀ = P
+<sub>Ma trận chiếu 1D — tính đối xứng Pᵀ = P</sub>
 
 <p align="center"><kbd><img src="assets/vd8k607eus.png" width="80%"></kbd></p>
 
@@ -464,7 +483,8 @@
 
 <a id="node-eo7tabw"></a>
 
-###### Projection onto a Line
+###### 1D projection matrix — idempotence property P² = P
+<sub>Ma trận chiếu 1D — tính lũy đẳng P² = P</sub>
 
 <p align="center"><kbd><img src="assets/5ef2nutgm4h.png" width="80%"></kbd></p>
 
@@ -490,7 +510,8 @@
 
 <a id="node-ltdmtzs"></a>
 
-###### Properties of Projection Matrices
+###### 1D projection matrix — summary of properties
+<sub>Ma trận chiếu 1D — tóm tắt hai tính chất</sub>
 
 <p align="center"><kbd><img src="assets/fc4kwsud19.png" width="80%"></kbd></p>
 
@@ -514,7 +535,8 @@
 
 <a id="node-pdkvpdd"></a>
 
-###### Lý do sử dụng Projection
+###### Projection motivation — resolving unsolvable systems Ax = b
+<sub>Động lực phép chiếu — xử lý hệ vô nghiệm Ax = b</sub>
 
 > ▶ **Video 2/3** bắt đầu ở note này (note 16/46) · [↑ Video 1](#node-lzzbmqo) · [Video 3 ↓](#node-n45i2ju) · [🗺️ Bản đồ](#ban-do)
 
@@ -570,7 +592,8 @@
 
 <a id="node-katlkhi"></a>
 
-###### Phép chiếu lên mặt phẳng
+###### Projection motivation — moving from 1D to higher dimensions
+<sub>Động lực phép chiếu — mở rộng từ 1 chiều lên nhiều chiều</sub>
 
 <p align="center"><kbd><img src="assets/as9mhib99e9.png" width="80%"></kbd></p>
 
@@ -596,7 +619,8 @@
 
 <a id="node-eb13jz9"></a>
 
-###### Hình chiếu lên mặt phẳng
+###### Projection motivation — projecting vector b onto a plane
+<sub>Động lực phép chiếu — chiếu vectơ b lên một mặt phẳng</sub>
 
 <p align="center"><kbd><img src="assets/f746i5dzlgq.png" width="80%"></kbd></p>
 
@@ -619,7 +643,8 @@
 
 <a id="node-ay9m7hh"></a>
 
-###### Mặt phẳng và Column Space
+###### Projection motivation — plane as column space C(A)
+<sub>Động lực phép chiếu — mặt phẳng là không gian cột C(A)</sub>
 
 <p align="center"><kbd><img src="assets/o57b8um5qq.png" width="80%"></kbd></p>
 
@@ -659,7 +684,8 @@
 
 <a id="node-tzxgy7w"></a>
 
-###### Phép chiếu vector lên C(A)
+###### Projection motivation — special case when b is in C(A)
+<sub>Động lực phép chiếu — trường hợp đặc biệt khi b thuộc C(A)</sub>
 
 <p align="center"><kbd><img src="assets/90qiqj5nwar.png" width="80%"></kbd></p>
 
@@ -689,7 +715,8 @@
 
 <a id="node-2m11r3f"></a>
 
-###### Vectơ sai số trực giao
+###### Normal equations — error vector e perpendicular to plane
+<sub>Phương trình chuẩn tắc — vectơ sai số e vuông góc mặt phẳng</sub>
 
 <p align="center"><kbd><img src="assets/gszcued21wh.png" width="80%"></kbd></p>
 
@@ -716,7 +743,8 @@
 
 <a id="node-lqy8n3u"></a>
 
-###### Projection Vector Formula
+###### Normal equations — projection p as linear combination Ax̂
+<sub>Phương trình chuẩn tắc — hình chiếu p dưới dạng Ax̂</sub>
 
 <p align="center"><kbd><img src="assets/rf6c2wz2umi.png" width="80%"></kbd></p>
 
@@ -747,7 +775,8 @@
 
 <a id="node-w56zol2"></a>
 
-###### Hình chiếu lên C(A)
+###### Normal equations — goal: find x̂ with e perpendicular to C(A)
+<sub>Phương trình chuẩn tắc — mục tiêu: tìm x̂ sao cho e ⊥ C(A)</sub>
 
 <p align="center"><kbd><img src="assets/qhovmbdcp7n.png" width="80%"></kbd></p>
 
@@ -773,7 +802,8 @@
 
 <a id="node-b1uxrli"></a>
 
-###### Bài toán hình chiếu vuông góc
+###### Normal equations — formulation: b - Ax̂ perpendicular to plane
+<sub>Phương trình chuẩn tắc — bài toán: b - Ax̂ vuông góc mặt phẳng</sub>
 
 <p align="center"><kbd><img src="assets/xzjlhx5mfgh.png" width="80%"></kbd></p>
 
@@ -796,7 +826,8 @@
 
 <a id="node-a8lsbxf"></a>
 
-###### Trực giao của vector e
+###### Normal equations — e perpendicular to basis vectors
+<sub>Phương trình chuẩn tắc — e vuông góc với các vectơ cơ sở</sub>
 
 <p align="center"><kbd><img src="assets/j0dflsgzgs.png" width="80%"></kbd></p>
 
@@ -827,7 +858,8 @@
 
 <a id="node-v78hdi2"></a>
 
-###### Điều kiện trực giao phép chiếu
+###### Normal equations — dot products a₁ᵀe = 0 and a₂ᵀe = 0
+<sub>Phương trình chuẩn tắc — tích vô hướng a₁ᵀe = 0 và a₂ᵀe = 0</sub>
 
 <p align="center"><kbd><img src="assets/1a3zkxnfl9z.png" width="80%"></kbd></p>
 
@@ -850,7 +882,8 @@
 
 <a id="node-5su5cq6"></a>
 
-###### Dạng ma trận Aᵀ(b-Âx)=0
+###### Normal equations — matrix form Aᵀ(b - Ax̂) = 0
+<sub>Phương trình chuẩn tắc — dạng ma trận Aᵀ(b - Ax̂) = 0</sub>
 
 <p align="center"><kbd><img src="assets/u59zbvx3kqq.png" width="80%"></kbd></p>
 
@@ -892,13 +925,14 @@
 > **💡 Deeper notes**
 > - Để suy ra nghiệm duy nhất x̂ = (AᵀA)⁻¹Aᵀb ở bước tiếp theo, các vector cột a1, a2 cần độc lập tuyến tính để ma trận AᵀA khả nghịch.
 
-**🔗 See also:** [Không gian cột của P](#node-u1oddq3)
+**🔗 See also:** [1D projection matrix — column space of P](#node-u1oddq3)
 
 <br>
 
 <a id="node-jksn63q"></a>
 
-###### Projection onto Column Space
+###### Normal equations — connection of e to left nullspace N(Aᵀ)
+<sub>Phương trình chuẩn tắc — liên hệ giữa e và không gian hạch trái N(Aᵀ)</sub>
 
 <p align="center"><kbd><img src="assets/o6y76936t9e.png" width="80%"></kbd></p>
 
@@ -928,7 +962,8 @@
 
 <a id="node-skstct8"></a>
 
-###### Trực giao N(Aᵀ) và C(A)
+###### Normal equations — orthogonality between N(Aᵀ) and C(A)
+<sub>Phương trình chuẩn tắc — tính trực giao giữa N(Aᵀ) và C(A)</sub>
 
 <p align="center"><kbd><img src="assets/sotam9ye729.png" width="80%"></kbd></p>
 
@@ -955,7 +990,8 @@
 
 <a id="node-zyfgurd"></a>
 
-###### Phương trình pháp tuyến
+###### Normal equations — deriving AᵀAx̂ = Aᵀb
+<sub>Phương trình chuẩn tắc — suy ra AᵀAx̂ = Aᵀb</sub>
 
 <p align="center"><kbd><img src="assets/mkww9e2rchf.png" width="80%"></kbd></p>
 
@@ -978,7 +1014,8 @@
 
 <a id="node-sa91oui"></a>
 
-###### Phương trình chuẩn tắc
+###### Normal equations — comparing matrix AᵀA with scalar aᵀa
+<sub>Phương trình chuẩn tắc — so sánh ma trận AᵀA với vô hướng aᵀa</sub>
 
 <p align="center"><kbd><img src="assets/dk9fioeezyq.png" width="80%"></kbd></p>
 
@@ -1003,7 +1040,8 @@
 
 <a id="node-73wd1s0"></a>
 
-###### Projection Matrix and Least Squares
+###### Projection matrix — solutions for x̂ and p
+<sub>Ma trận chiếu — nghiệm x̂ và công thức hình chiếu p</sub>
 
 <p align="center"><kbd><img src="assets/zgzuhl7rj6o.png" width="80%"></kbd></p>
 
@@ -1054,7 +1092,8 @@
 
 <a id="node-e4ftlh2"></a>
 
-###### Projection Matrix Formula
+###### Projection matrix — formula P = A(AᵀA)⁻¹Aᵀ
+<sub>Ma trận chiếu — công thức P = A(AᵀA)⁻¹Aᵀ</sub>
 
 <p align="center"><kbd><img src="assets/qkwz0z7286l.png" width="80%"></kbd></p>
 
@@ -1080,7 +1119,8 @@
 
 <a id="node-n45i2ju"></a>
 
-###### Sai lầm rút gọn (AᵀA)⁻¹
+###### Projection matrix — false simplification when A is rectangular
+<sub>Ma trận chiếu — sai lầm rút gọn khi A không vuông</sub>
 
 > ▶ **Video 3/3** bắt đầu ở note này (note 34/46) · [↑ Video 2](#node-pdkvpdd) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -1127,7 +1167,8 @@
 
 <a id="node-qiqdgem"></a>
 
-###### Column space ma trận invertible
+###### Projection matrix — column space when A is square invertible
+<sub>Ma trận chiếu — không gian cột khi A vuông và khả nghịch</sub>
 
 <p align="center"><kbd><img src="assets/epzzqxkf1qt.png" width="80%"></kbd></p>
 
@@ -1158,7 +1199,8 @@
 
 <a id="node-b7ooxnt"></a>
 
-###### Ma trận chiếu toàn không gian
+###### Projection matrix — P = I for full space projection
+<sub>Ma trận chiếu — P = I khi chiếu lên toàn bộ không gian</sub>
 
 <p align="center"><kbd><img src="assets/smo3sa07r4k.png" width="80%"></kbd></p>
 
@@ -1188,7 +1230,8 @@
 
 <a id="node-v5ijbff"></a>
 
-###### Ma trận hình chiếu P
+###### Projection matrix — condition for P = I versus subspace
+<sub>Ma trận chiếu — điều kiện P = I so với chiếu lên không gian con</sub>
 
 <p align="center"><kbd><img src="assets/ef1m9lqjrr.png" width="80%"></kbd></p>
 
@@ -1215,7 +1258,8 @@
 
 <a id="node-ai915ln"></a>
 
-###### Projection Matrix and Properties
+###### Projection matrix — proof of symmetry Pᵀ = P
+<sub>Ma trận chiếu — chứng minh tính đối xứng Pᵀ = P</sub>
 
 <p align="center"><kbd><img src="assets/g7pm6yp6ys.png" width="80%"></kbd></p>
 
@@ -1245,7 +1289,8 @@
 
 <a id="node-zgn8vgy"></a>
 
-###### Properties of Projection Matrix
+###### Projection matrix — proof of idempotence P² = P
+<sub>Ma trận chiếu — chứng minh tính lũy đẳng P² = P</sub>
 
 <p align="center"><kbd><img src="assets/239aumwa2d4.png" width="80%"></kbd></p>
 
@@ -1272,7 +1317,8 @@
 
 <a id="node-bol8nlz"></a>
 
-###### Bài toán Least Squares
+###### Least squares — introduction to regression problem
+<sub>Bình phương tối thiểu — giới thiệu bài toán hồi quy</sub>
 
 <p align="center"><kbd><img src="assets/oeicdajkuat.png" width="80%"></kbd></p>
 
@@ -1298,7 +1344,8 @@
 
 <a id="node-kbg3it8"></a>
 
-###### Bài toán khớp đường thẳng
+###### Least squares — fitting a line through three points
+<sub>Bình phương tối thiểu — khớp đường thẳng qua ba điểm</sub>
 
 <p align="center"><kbd><img src="assets/svu78blumj.png" width="80%"></kbd></p>
 
@@ -1321,7 +1368,8 @@
 
 <a id="node-fxsorpf"></a>
 
-###### Phương pháp bình phương tối thiểu
+###### Least squares — minimizing total squared errors
+<sub>Bình phương tối thiểu — tối thiểu hóa tổng sai số bình phương</sub>
 
 <p align="center"><kbd><img src="assets/mfrh76oi9ua.png" width="80%"></kbd></p>
 
@@ -1344,7 +1392,8 @@
 
 <a id="node-0g08keg"></a>
 
-###### Hệ phương trình tìm đường thẳng
+###### Least squares — system of equations b = C + Dt
+<sub>Bình phương tối thiểu — hệ phương trình b = C + Dt</sub>
 
 <p align="center"><kbd><img src="assets/gc8spkz0z2q.png" width="80%"></kbd></p>
 
@@ -1401,7 +1450,8 @@
 
 <a id="node-0qt5wk4"></a>
 
-###### Phương trình ma trận Ax = b
+###### Least squares — matrix form Ax = b
+<sub>Bình phương tối thiểu — dạng ma trận Ax = b</sub>
 
 <p align="center"><kbd><img src="assets/2jr0czfudg5.png" width="80%"></kbd></p>
 
@@ -1433,7 +1483,8 @@
 
 <a id="node-a3x13xo"></a>
 
-###### Phương trình chuẩn AᵀAx̂ = Aᵀb
+###### Least squares — using normal equation AᵀAx̂ = Aᵀb
+<sub>Bình phương tối thiểu — dùng phương trình chuẩn tắc AᵀAx̂ = Aᵀb</sub>
 
 <p align="center"><kbd><img src="assets/8aqutf2knot.png" width="80%"></kbd></p>
 
@@ -1471,7 +1522,8 @@
 
 <a id="node-g1vtz0j"></a>
 
-###### Phép chiếu tối ưu
+###### Least squares — optimal solution x̂ and preview
+<sub>Bình phương tối thiểu — nghiệm tối ưu x̂ và hướng tiếp theo</sub>
 
 <p align="center"><kbd><img src="assets/e4s0ym8heg7.png" width="80%"></kbd></p>
 
