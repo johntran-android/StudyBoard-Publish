@@ -8,32 +8,39 @@
 
 ### 🗺️ Bản đồ mục này
 
-**22 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**24 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Phân rã ma trận PA=LU](#node-s6u6z7z) |
-| 2 | [Ma trận hoán vị](#node-dtt4xxe) |
-| 3 | [Ma trận hoán vị](#node-0ttzo0r) |
-| 4 | [Phép chuyển vị ma trận](#node-60oozvz) |
-| 5 | [Ma trận đối xứng](#node-2zajozy) |
-| 6 | [Tích ma trận đối xứng](#node-bmtnqkp) |
-| 7 | [Chứng minh tính đối xứng](#node-mp0yar1) |
-| 8 | [Proving Rᵀ R is Symmetric](#node-ql1u0gu) |
-| 9 | [Khái niệm không gian vector](#node-ii0pkkm) |
-| 10 | [Vai trò của vector không](#node-w1e9hss) |
-| 11 | [Không gian vector Rⁿ](#node-bqfp74j) |
-| 12 | [Tập vectơ không âm](#node-sgvnd7f) |
-| 13 | [Không gian con của R2](#node-mxw4gq2) |
-| 14 | [Không gian con trong R2](#node-oj89pez) |
-| 15 | [Gốc tọa độ trong subspace](#node-47m7mjs) |
-| 16 | [Không gian con của R2](#node-9ztjlat) |
-| 17 | [Không gian con của R³](#node-rf1knne) |
-| 18 | [Không gian cột ma trận](#node-sobom5t) |
-| 19 | [Không gian cột C(A)](#node-zsw4lti) |
-| 20 | [Mặt phẳng không gian cột](#node-luak2g3) |
-| 21 | [Hình học không gian con](#node-l1yr59y) |
-| 22 | [Không gian vectơ và Ax=b](#node-lmrio0y) |
+| | **Permutations and PA = LU factorization** · Hoán vị và phân rã PA = LU |
+| 1 | [Permutations and PA = LU — motivation: row exchanges in elimination](#node-s6u6z7z)<br><sub>Hoán vị và PA = LU — động lực: đổi hàng trong phép khử</sub> |
+| 2 | [Permutations and PA = LU — definition of permutation matrices](#node-dtt4xxe)<br><sub>Hoán vị và PA = LU — định nghĩa ma trận hoán vị</sub> |
+| 3 | [Permutations and PA = LU — properties: n! matrices and P⁻¹ = Pᵀ](#node-0ttzo0r)<br><sub>Hoán vị và PA = LU — tính chất: n! ma trận và P⁻¹ = Pᵀ</sub> |
+| 4 | [Permutations and PA = LU — remark: properties of permutation matrices](#node-htlh20g)<br><sub>Hoán vị và PA = LU — nhận xét: các tính chất của ma trận hoán vị</sub> |
+| | **Transposes and symmetric matrices** · Chuyển vị và ma trận đối xứng |
+| 5 | [Transposes and symmetry — definition of matrix transpose](#node-60oozvz)<br><sub>Chuyển vị và đối xứng — định nghĩa ma trận chuyển vị</sub> |
+| 6 | [Transposes and symmetry — definition of symmetric matrices](#node-2zajozy)<br><sub>Chuyển vị và đối xứng — định nghĩa ma trận đối xứng</sub> |
+| 7 | [Transposes and symmetry — theorem: Rᵀ R is always symmetric](#node-bmtnqkp)<br><sub>Chuyển vị và đối xứng — định lý: Rᵀ R luôn đối xứng</sub> |
+| 8 | [Transposes and symmetry — proof (1/2): formulating algebraic symmetry test](#node-mp0yar1)<br><sub>Chuyển vị và đối xứng — chứng minh (1/2): thiết lập phép kiểm tra đối xứng</sub> |
+| 9 | [Transposes and symmetry — proof (2/2): verifying (Rᵀ R)ᵀ = Rᵀ R](#node-ql1u0gu)<br><sub>Chuyển vị và đối xứng — chứng minh (2/2): kiểm tra (Rᵀ R)ᵀ = Rᵀ R</sub> |
+| | **Vector spaces and Rⁿ** · Không gian vectơ và Rⁿ |
+| 10 | [Vector spaces — definition: addition and scalar multiplication](#node-ii0pkkm)<br><sub>Không gian vectơ — định nghĩa: phép cộng và nhân vô hướng</sub> |
+| 11 | [Vector spaces — example: vectors in R²](#node-4kwhklq)<br><sub>Không gian vectơ — ví dụ: các vectơ trong R²</sub> |
+| 12 | [Vector spaces — meaning: necessity of the zero vector](#node-w1e9hss)<br><sub>Không gian vectơ — ý nghĩa: tính bắt buộc của vectơ không</sub> |
+| 13 | [Vector spaces — definition of general space Rⁿ](#node-bqfp74j)<br><sub>Không gian vectơ — định nghĩa không gian tổng quát Rⁿ</sub> |
+| 14 | [Vector spaces — non-example: non-negative quadrant fails scalar multiplication](#node-sgvnd7f)<br><sub>Không gian vectơ — phản ví dụ: góc phần tư không âm vi phạm nhân vô hướng</sub> |
+| | **Subspaces of Rⁿ** · Không gian con của Rⁿ |
+| 15 | [Subspaces — definition: subspace concept inside R²](#node-mxw4gq2)<br><sub>Không gian con — định nghĩa: khái niệm không gian con trong R²</sub> |
+| 16 | [Subspaces — example: lines through the origin](#node-oj89pez)<br><sub>Không gian con — ví dụ: các đường thẳng qua gốc tọa độ</sub> |
+| 17 | [Subspaces — criterion: every subspace must contain the origin](#node-47m7mjs)<br><sub>Không gian con — điều kiện: mọi không gian con phải chứa gốc tọa độ</sub> |
+| 18 | [Subspaces — classification: all possible subspaces of R²](#node-9ztjlat)<br><sub>Không gian con — phân loại: tất cả các không gian con của R²</sub> |
+| 19 | [Subspaces — extension: all possible subspaces of R³](#node-rf1knne)<br><sub>Không gian con — mở rộng: tất cả các không gian con của R³</sub> |
+| | **Column space of a matrix** · Không gian cột của ma trận |
+| 20 | [Column space — construction: linear combinations of columns form a subspace](#node-sobom5t)<br><sub>Không gian cột — xây dựng: tổ hợp tuyến tính các cột tạo thành không gian con</sub> |
+| 21 | [Column space — definition and notation C(A)](#node-zsw4lti)<br><sub>Không gian cột — định nghĩa và ký hiệu C(A)</sub> |
+| 22 | [Column space — geometric view: plane spanned by two columns](#node-luak2g3)<br><sub>Không gian cột — góc nhìn hình học: mặt phẳng sinh bởi hai cột</sub> |
+| 23 | [Column space — generalization: spanning subspaces in higher dimensions](#node-l1yr59y)<br><sub>Không gian cột — khái quát hóa: sinh không gian con trong số chiều lớn</sub> |
+| 24 | [Column space — outlook: connection to solvability of Ax = b](#node-lmrio0y)<br><sub>Không gian cột — triển vọng: liên hệ với nghiệm của hệ Ax = b</sub> |
 
 ---
 
@@ -43,7 +50,8 @@
 
 <a id="node-s6u6z7z"></a>
 
-## Phân rã ma trận PA=LU
+## Permutations and PA = LU — motivation: row exchanges in elimination
+<sub>Hoán vị và PA = LU — động lực: đổi hàng trong phép khử</sub>
 
 <p align="center"><kbd><img src="assets/f6h0ml6ka1t.png" width="80%"></kbd></p>
 
@@ -63,7 +71,8 @@
 
 <a id="node-dtt4xxe"></a>
 
-### Ma trận hoán vị
+### Permutations and PA = LU — definition of permutation matrices
+<sub>Hoán vị và PA = LU — định nghĩa ma trận hoán vị</sub>
 
 <p align="center"><kbd><img src="assets/fifmtsj7n9p.png" width="80%"></kbd></p>
 
@@ -75,7 +84,8 @@
 
 <a id="node-0ttzo0r"></a>
 
-#### Ma trận hoán vị
+#### Permutations and PA = LU — properties: n! matrices and P⁻¹ = Pᵀ
+<sub>Hoán vị và PA = LU — tính chất: n! ma trận và P⁻¹ = Pᵀ</sub>
 
 <p align="center"><kbd><img src="assets/0vqvduxl8nl.png" width="80%"></kbd></p>
 
@@ -91,13 +101,17 @@
 
 <a id="node-htlh20g"></a>
 
+##### Permutations and PA = LU — remark: properties of permutation matrices
+<sub>Hoán vị và PA = LU — nhận xét: các tính chất của ma trận hoán vị</sub>
+
 <p align="center"><kbd><img src="assets/hrprxu6et59.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-60oozvz"></a>
 
-###### Phép chuyển vị ma trận
+###### Transposes and symmetry — definition of matrix transpose
+<sub>Chuyển vị và đối xứng — định nghĩa ma trận chuyển vị</sub>
 
 <p align="center"><kbd><img src="assets/01fcmou5lqnk.png" width="80%"></kbd></p>
 
@@ -108,7 +122,8 @@
 
 <a id="node-2zajozy"></a>
 
-###### Ma trận đối xứng
+###### Transposes and symmetry — definition of symmetric matrices
+<sub>Chuyển vị và đối xứng — định nghĩa ma trận đối xứng</sub>
 
 <p align="center"><kbd><img src="assets/eqofzlbej9t.png" width="80%"></kbd></p>
 
@@ -120,7 +135,8 @@
 
 <a id="node-bmtnqkp"></a>
 
-###### Tích ma trận đối xứng
+###### Transposes and symmetry — theorem: Rᵀ R is always symmetric
+<sub>Chuyển vị và đối xứng — định lý: Rᵀ R luôn đối xứng</sub>
 
 <p align="center"><kbd><img src="assets/0uqmmsb7nt9i.png" width="80%"></kbd></p>
 
@@ -133,7 +149,8 @@
 
 <a id="node-mp0yar1"></a>
 
-###### Chứng minh tính đối xứng
+###### Transposes and symmetry — proof (1/2): formulating algebraic symmetry test
+<sub>Chuyển vị và đối xứng — chứng minh (1/2): thiết lập phép kiểm tra đối xứng</sub>
 
 <p align="center"><kbd><img src="assets/h2ksdf1coml.png" width="80%"></kbd></p>
 
@@ -145,7 +162,8 @@
 
 <a id="node-ql1u0gu"></a>
 
-###### Proving Rᵀ R is Symmetric
+###### Transposes and symmetry — proof (2/2): verifying (Rᵀ R)ᵀ = Rᵀ R
+<sub>Chuyển vị và đối xứng — chứng minh (2/2): kiểm tra (Rᵀ R)ᵀ = Rᵀ R</sub>
 
 <p align="center"><kbd><img src="assets/s84j7ig00ca.png" width="80%"></kbd></p>
 
@@ -160,7 +178,8 @@
 
 <a id="node-ii0pkkm"></a>
 
-###### Khái niệm không gian vector
+###### Vector spaces — definition: addition and scalar multiplication
+<sub>Không gian vectơ — định nghĩa: phép cộng và nhân vô hướng</sub>
 
 <p align="center"><kbd><img src="assets/xfkdz69tbl.png" width="80%"></kbd></p>
 
@@ -179,6 +198,9 @@
 
 <a id="node-4kwhklq"></a>
 
+###### Vector spaces — example: vectors in R²
+<sub>Không gian vectơ — ví dụ: các vectơ trong R²</sub>
+
 <p align="center"><kbd><img src="assets/57fwa3ufdyo.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -188,7 +210,8 @@
 
 <a id="node-w1e9hss"></a>
 
-###### Vai trò của vector không
+###### Vector spaces — meaning: necessity of the zero vector
+<sub>Không gian vectơ — ý nghĩa: tính bắt buộc của vectơ không</sub>
 
 <p align="center"><kbd><img src="assets/2sp8ttobenc.png" width="80%"></kbd></p>
 
@@ -208,7 +231,8 @@
 
 <a id="node-bqfp74j"></a>
 
-###### Không gian vector Rⁿ
+###### Vector spaces — definition of general space Rⁿ
+<sub>Không gian vectơ — định nghĩa không gian tổng quát Rⁿ</sub>
 
 <p align="center"><kbd><img src="assets/u56vh8aygaj.png" width="80%"></kbd></p>
 
@@ -221,7 +245,8 @@
 
 <a id="node-sgvnd7f"></a>
 
-###### Tập vectơ không âm
+###### Vector spaces — non-example: non-negative quadrant fails scalar multiplication
+<sub>Không gian vectơ — phản ví dụ: góc phần tư không âm vi phạm nhân vô hướng</sub>
 
 <p align="center"><kbd><img src="assets/v0k0ui71qf.png" width="80%"></kbd></p>
 
@@ -235,7 +260,8 @@
 
 <a id="node-mxw4gq2"></a>
 
-###### Không gian con của R2
+###### Subspaces — definition: subspace concept inside R²
+<sub>Không gian con — định nghĩa: khái niệm không gian con trong R²</sub>
 
 <p align="center"><kbd><img src="assets/1756mpnbpt3.png" width="80%"></kbd></p>
 
@@ -247,7 +273,8 @@
 
 <a id="node-oj89pez"></a>
 
-###### Không gian con trong R2
+###### Subspaces — example: lines through the origin
+<sub>Không gian con — ví dụ: các đường thẳng qua gốc tọa độ</sub>
 
 <p align="center"><kbd><img src="assets/vxcxl19irb.png" width="80%"></kbd></p>
 
@@ -261,7 +288,8 @@
 
 <a id="node-47m7mjs"></a>
 
-###### Gốc tọa độ trong subspace
+###### Subspaces — criterion: every subspace must contain the origin
+<sub>Không gian con — điều kiện: mọi không gian con phải chứa gốc tọa độ</sub>
 
 <p align="center"><kbd><img src="assets/mv7ruzim56.png" width="80%"></kbd></p>
 
@@ -276,13 +304,14 @@
 > phép một vector nhân với 0** **để ra kết quả vẫn thuộc
 > vector space.**
 
-**🔗 See also:** [Vector không trong null space](./lecture_6_column_space_and_null_space.md#node-od7m1pa) · [Điều kiện không gian vector](./lecture_6_column_space_and_null_space.md#node-2737lqj)
+**🔗 See also:** [Nullspace — zero vector is always in the nullspace](./lecture_6_column_space_and_null_space.md#node-od7m1pa) · [Non-homogeneous Ax = b — failure to contain origin](./lecture_6_column_space_and_null_space.md#node-2737lqj)
 
 <br>
 
 <a id="node-9ztjlat"></a>
 
-###### Không gian con của R2
+###### Subspaces — classification: all possible subspaces of R²
+<sub>Không gian con — phân loại: tất cả các không gian con của R²</sub>
 
 <p align="center"><kbd><img src="assets/9blxoqahwsn.png" width="80%"></kbd></p>
 
@@ -309,7 +338,8 @@
 
 <a id="node-rf1knne"></a>
 
-###### Không gian con của R³
+###### Subspaces — extension: all possible subspaces of R³
+<sub>Không gian con — mở rộng: tất cả các không gian con của R³</sub>
 
 <p align="center"><kbd><img src="assets/nnbi9fvg7.png" width="80%"></kbd></p>
 
@@ -321,7 +351,8 @@
 
 <a id="node-sobom5t"></a>
 
-###### Không gian cột ma trận
+###### Column space — construction: linear combinations of columns form a subspace
+<sub>Không gian cột — xây dựng: tổ hợp tuyến tính các cột tạo thành không gian con</sub>
 
 <p align="center"><kbd><img src="assets/cccshd2w96m.png" width="80%"></kbd></p>
 
@@ -370,13 +401,14 @@
 > vector space. Vậy nó là một vector space. Và nó có tên là
 > Column Space
 
-**🔗 See also:** [Linear Independence and Nullspace](./lecture_9_independece_basis_and_dimension.md#node-7nqnb3m)
+**🔗 See also:** [Span — motivation: columns span the column space](./lecture_9_independece_basis_and_dimension.md#node-7nqnb3m)
 
 <br>
 
 <a id="node-zsw4lti"></a>
 
-###### Không gian cột C(A)
+###### Column space — definition and notation C(A)
+<sub>Không gian cột — định nghĩa và ký hiệu C(A)</sub>
 
 <p align="center"><kbd><img src="assets/n0ghyy7fl1j.png" width="80%"></kbd></p>
 
@@ -388,7 +420,8 @@
 
 <a id="node-luak2g3"></a>
 
-###### Mặt phẳng không gian cột
+###### Column space — geometric view: plane spanned by two columns
+<sub>Không gian cột — góc nhìn hình học: mặt phẳng sinh bởi hai cột</sub>
 
 <p align="center"><kbd><img src="assets/3h8uh0rd2u5.png" width="80%"></kbd></p>
 
@@ -403,7 +436,8 @@
 
 <a id="node-l1yr59y"></a>
 
-###### Hình học không gian con
+###### Column space — generalization: spanning subspaces in higher dimensions
+<sub>Không gian cột — khái quát hóa: sinh không gian con trong số chiều lớn</sub>
 
 <p align="center"><kbd><img src="assets/yrxt8b0ypkp.png" width="80%"></kbd></p>
 
@@ -434,7 +468,8 @@
 
 <a id="node-lmrio0y"></a>
 
-###### Không gian vectơ và Ax=b
+###### Column space — outlook: connection to solvability of Ax = b
+<sub>Không gian cột — triển vọng: liên hệ với nghiệm của hệ Ax = b</sub>
 
 <p align="center"><kbd><img src="assets/8aut9umclcn.png" width="80%"></kbd></p>
 
