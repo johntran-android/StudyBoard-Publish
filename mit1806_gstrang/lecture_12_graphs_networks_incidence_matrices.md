@@ -14,45 +14,50 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Đồ thị và mạng lưới](#node-49th4cz) |
-| 2 | [Đồ thị và ma trận](#node-korjxys) |
-| 3 | [Ma trận của đồ thị](#node-hq1hsst) |
-| 4 | [Định hướng cạnh đồ thị](#node-q03skft) |
-| 5 | [Đánh số các cạnh](#node-9clftfv) |
-| 6 | [Ma trận liên thuộc](#node-mz1t07c) |
-| 7 | [Tính phụ thuộc của loop](#node-8pbirt7) |
-| 8 | [Đặc điểm ma trận liên thuộc](#node-3tldtoo) |
-| 9 | [Nullspace của ma trận A](#node-5bc80oe) |
-| 10 | [Nullspace khi cột độc lập](#node-kuon7b5) |
-| 11 | [Graph Incidence Matrix](#node-52mke2b) |
-| 12 | [Ý nghĩa của vector Ax](#node-q7hkwqh) |
-| 13 | [Điện thế tại các nút](#node-7smqhde) |
-| 14 | [Nghiệm zero của Ax = 0](#node-6g1t13h) |
-| 15 | [Nullspace of Incidence Matrix](#node-q6kc865) |
-| 16 | [Ma trận liên thuộc đồ thị](#node-yx1tald) |
-| 17 | [Cố định giá trị nút](#node-z9lau5h) |
-| 18 | [Incidence Matrix of a Graph](#node-6w3cdka) |
-| 19 | [Dimension of Left Nullspace](#node-xk4c9wi) |
-| 20 | [Finding the Left Nullspace](#node-jo7yn12) |
-| 21 | [Định luật Ohm](#node-skprjaa) |
-| 22 | [Kirchhoff's Current Law in Networks](#node-azy49wh) |
-| 23 | [Kirchhoff's Current Law and Networks](#node-3nqiskq) |
-| 24 | [Cân bằng dòng nút 2](#node-azq8qzg) |
-| 25 | [Cân bằng dòng tại nút](#node-9e4d3nr) |
-| 26 | [Sự lưu thông điện tích](#node-monsp9x) |
-| 27 | [Kirchhoff's Current Law on Graphs](#node-gw5p6wb) |
-| 28 | [Left Nullspace of Incidence Matrix](#node-5qjh8qt) |
-| 29 | [Cơ sở của N(Aᵀ)](#node-378kryy) |
-| 30 | [Cơ sở không gian N(Aᵀ)](#node-4497kkv) |
-| 31 | [Tổ hợp vòng lặp đồ thị](#node-0xqk45g) |
-| 32 | [Số chiều không gian dòng](#node-e7n8l7p) |
-| 33 | [Cơ sở không gian cột Aᵀ](#node-porsnqg) |
-| 34 | [Độc lập tuyến tính trong đồ thị](#node-e4mbogb) |
-| 35 | [Cây trong Lý thuyết Đồ thị](#node-71c4eui) |
-| 36 | [Công thức tính số loop](#node-s7plvzp) |
-| 37 | [Euler's Formula for Graphs](#node-ujucby7) |
-| 38 | [Đồ thị minh họa công thức](#node-vhcp7rr) |
-| 39 | [Mô hình ma trận mạch điện](#node-djxq3zt) |
+| | **Incidence matrix of a graph** · Ma trận liên thuộc của đồ thị |
+| 1 | [Incidence matrix — overview: graphs and networks](#node-49th4cz)<br><sub>Ma trận liên thuộc — tổng quan: đồ thị và mạng lưới</sub> |
+| 2 | [Incidence matrix — motivation: physical applications of graphs](#node-korjxys)<br><sub>Ma trận liên thuộc — động lực: ứng dụng vật lý của đồ thị</sub> |
+| 3 | [Incidence matrix — definition: node and edge dimensions](#node-hq1hsst)<br><sub>Ma trận liên thuộc — định nghĩa: số chiều của nút và cạnh</sub> |
+| 4 | [Incidence matrix — definition: assigning edge orientations](#node-q03skft)<br><sub>Ma trận liên thuộc — định nghĩa: gán hướng cho các cạnh</sub> |
+| 5 | [Incidence matrix — definition: edge numbering](#node-9clftfv)<br><sub>Ma trận liên thuộc — định nghĩa: đánh số các cạnh</sub> |
+| 6 | [Incidence matrix — construction: row representation for edges](#node-mz1t07c)<br><sub>Ma trận liên thuộc — xây dựng: biểu diễn cạnh theo từng hàng</sub> |
+| 7 | [Incidence matrix — property: linear dependence from a loop](#node-8pbirt7)<br><sub>Ma trận liên thuộc — tính chất: phụ thuộc tuyến tính từ một vòng lặp</sub> |
+| 8 | [Incidence matrix — property: sparsity of incidence matrices](#node-3tldtoo)<br><sub>Ma trận liên thuộc — tính chất: độ thưa của ma trận liên thuộc</sub> |
+| | **Nullspace of A and node potentials** · Không gian hạch của A và điện thế nút |
+| 9 | [Nullspace N(A) — definition: solving Ax = 0](#node-5bc80oe)<br><sub>Không gian hạch N(A) — định nghĩa: giải phương trình Ax = 0</sub> |
+| 10 | [Nullspace N(A) — condition: nullspace when columns are independent](#node-kuon7b5)<br><sub>Không gian hạch N(A) — điều kiện: không gian hạch khi các cột độc lập</sub> |
+| 11 | [Nullspace N(A) — computation: expanding the product Ax](#node-52mke2b)<br><sub>Không gian hạch N(A) — tính toán: khai triển tích Ax</sub> |
+| 12 | [Nullspace N(A) — meaning: ax as potential differences across edges](#node-q7hkwqh)<br><sub>Không gian hạch N(A) — ý nghĩa: ax là hiệu điện thế trên các cạnh</sub> |
+| 13 | [Nullspace N(A) — physical meaning: node potentials and voltages](#node-7smqhde)<br><sub>Không gian hạch N(A) — ý nghĩa vật lý: điện thế nút và hiệu điện thế</sub> |
+| 14 | [Nullspace N(A) — property: trivial zero solution](#node-6g1t13h)<br><sub>Không gian hạch N(A) — tính chất: nghiệm tầm thường bằng không</sub> |
+| 15 | [Nullspace N(A) — basis: constant vectors and dimension 1](#node-q6kc865)<br><sub>Không gian hạch N(A) — cơ sở: các vector hằng số và số chiều bằng 1</sub> |
+| 16 | [Nullspace N(A) — example: graph incidence matrix summary](#node-yx1tald)<br><sub>Không gian hạch N(A) — ví dụ: tóm tắt ma trận liên thuộc đồ thị</sub> |
+| 17 | [Nullspace N(A) — application: grounding a node](#node-z9lau5h)<br><sub>Không gian hạch N(A) — ứng dụng: nối đất một nút</sub> |
+| 18 | [Nullspace N(A) — rank: computing rank A = n - 1 = 3](#node-6w3cdka)<br><sub>Không gian hạch N(A) — hạng: tính hạng A = n - 1 = 3</sub> |
+| | **Left nullspace, Kirchhoff's current law, and loops** · Không gian hạch trái, định luật Kirchhoff và vòng lặp |
+| 19 | [Left nullspace N(Aᵀ) — dimension: dim N(Aᵀ) = m - r = 2](#node-xk4c9wi)<br><sub>Không gian hạch trái N(Aᵀ) — số chiều: dim N(Aᵀ) = m - r = 2</sub> |
+| 20 | [Left nullspace N(Aᵀ) — method: finding the basis by elimination](#node-jo7yn12)<br><sub>Không gian hạch trái N(Aᵀ) — phương pháp: tìm cơ sở bằng phép khử</sub> |
+| 21 | [Left nullspace N(Aᵀ) — physical law: ohm's law relating current and voltage](#node-skprjaa)<br><sub>Không gian hạch trái N(Aᵀ) — định luật vật lý: định luật Ohm liên hệ dòng và áp</sub> |
+| 22 | [Left nullspace N(Aᵀ) — physical law: kirchhoff's current law Aᵀy = 0](#node-azy49wh)<br><sub>Không gian hạch trái N(Aᵀ) — định luật vật lý: định luật dòng Kirchhoff Aᵀy = 0</sub> |
+| 23 | [Left nullspace N(Aᵀ) — meaning: current balance equation at node 1](#node-3nqiskq)<br><sub>Không gian hạch trái N(Aᵀ) — ý nghĩa: phương trình cân bằng dòng tại nút 1</sub> |
+| 24 | [Left nullspace N(Aᵀ) — meaning: current balance equation at node 2](#node-azq8qzg)<br><sub>Không gian hạch trái N(Aᵀ) — ý nghĩa: phương trình cân bằng dòng tại nút 2</sub> |
+| 25 | [Left nullspace N(Aᵀ) — meaning: current balance equation at node 3](#node-9e4d3nr)<br><sub>Không gian hạch trái N(Aᵀ) — ý nghĩa: phương trình cân bằng dòng tại nút 3</sub> |
+| 26 | [Left nullspace N(Aᵀ) — meaning: current balance equation at node 4](#node-monsp9x)<br><sub>Không gian hạch trái N(Aᵀ) — ý nghĩa: phương trình cân bằng dòng tại nút 4</sub> |
+| 27 | [Left nullspace N(Aᵀ) — method: finding basis vectors via graph loops](#node-gw5p6wb)<br><sub>Không gian hạch trái N(Aᵀ) — phương pháp: tìm các vector cơ sở qua vòng lặp đồ thị</sub> |
+| 28 | [Left nullspace N(Aᵀ) — elimination: zero rows in echelon form](#node-5qjh8qt)<br><sub>Không gian hạch trái N(Aᵀ) — phép khử: các hàng bằng không trong dạng bậc thang</sub> |
+| 29 | [Left nullspace N(Aᵀ) — basis: counting two independent loop currents](#node-378kryy)<br><sub>Không gian hạch trái N(Aᵀ) — cơ sở: xác định hai dòng vòng lặp độc lập</sub> |
+| 30 | [Left nullspace N(Aᵀ) — basis: constructing two independent loop solutions](#node-4497kkv)<br><sub>Không gian hạch trái N(Aᵀ) — cơ sở: xây dựng hai nghiệm vòng lặp độc lập</sub> |
+| 31 | [Left nullspace N(Aᵀ) — property: larger loops as linear combinations](#node-0xqk45g)<br><sub>Không gian hạch trái N(Aᵀ) — tính chất: vòng lặp lớn là tổ hợp tuyến tính</sub> |
+| | **Trees, row space, and Euler's formula** · Cây, không gian dòng và công thức Euler |
+| 32 | [Trees and Euler's formula — dimension: row space dimension equals 3](#node-e7n8l7p)<br><sub>Cây và công thức Euler — số chiều: số chiều không gian dòng bằng 3</sub> |
+| 33 | [Trees and Euler's formula — independence: edge loops cause column dependence](#node-porsnqg)<br><sub>Cây và công thức Euler — tính độc lập: vòng lặp cạnh gây phụ thuộc tuyến tính</sub> |
+| 34 | [Trees and Euler's formula — characterization: loopless edge sets are independent](#node-e4mbogb)<br><sub>Cây và công thức Euler — đặc trưng: tập cạnh không có vòng là độc lập</sub> |
+| 35 | [Trees and Euler's formula — definition: trees as loopless connected graphs](#node-71c4eui)<br><sub>Cây và công thức Euler — định nghĩa: cây là đồ thị liên thông không có vòng</sub> |
+| 36 | [Trees and Euler's formula — counting: relating loops to edges and nodes](#node-s7plvzp)<br><sub>Cây và công thức Euler — công thức: liên hệ số vòng với số cạnh và số nút</sub> |
+| 37 | [Trees and Euler's formula — theorem: euler's formula from rank-nullity](#node-ujucby7)<br><sub>Cây và công thức Euler — định lý: công thức Euler từ định lý hạng-số vô hiệu</sub> |
+| 38 | [Trees and Euler's formula — example: verifying Euler's formula on another graph](#node-vhcp7rr)<br><sub>Cây và công thức Euler — ví dụ: kiểm chứng công thức Euler trên đồ thị khác</sub> |
+| | **Equilibrium equations AᵀCAx = f** · Phương trình cân bằng AᵀCAx = f |
+| 39 | [Equilibrium equations — model: combining Ohm's and Kirchhoff's laws into AᵀCAx = f](#node-djxq3zt)<br><sub>Phương trình cân bằng — mô hình: kết hợp định luật Ohm và Kirchhoff thành AᵀCAx = f</sub> |
 
 </details>
 
@@ -64,7 +69,8 @@
 
 <a id="node-49th4cz"></a>
 
-## Đồ thị và mạng lưới
+## Incidence matrix — overview: graphs and networks
+<sub>Ma trận liên thuộc — tổng quan: đồ thị và mạng lưới</sub>
 
 <p align="center"><kbd><img src="assets/evtkop53le7.png" width="80%"></kbd></p>
 
@@ -72,7 +78,8 @@
 
 <a id="node-korjxys"></a>
 
-### Đồ thị và ma trận
+### Incidence matrix — motivation: physical applications of graphs
+<sub>Ma trận liên thuộc — động lực: ứng dụng vật lý của đồ thị</sub>
 
 <p align="center"><kbd><img src="assets/217r3g38hj8.png" width="80%"></kbd></p>
 
@@ -103,7 +110,8 @@
 
 <a id="node-hq1hsst"></a>
 
-#### Ma trận của đồ thị
+#### Incidence matrix — definition: node and edge dimensions
+<sub>Ma trận liên thuộc — định nghĩa: số chiều của nút và cạnh</sub>
 
 <p align="center"><kbd><img src="assets/o4616h87jhr.png" width="80%"></kbd></p>
 
@@ -116,7 +124,8 @@
 
 <a id="node-q03skft"></a>
 
-##### Định hướng cạnh đồ thị
+##### Incidence matrix — definition: assigning edge orientations
+<sub>Ma trận liên thuộc — định nghĩa: gán hướng cho các cạnh</sub>
 
 <p align="center"><kbd><img src="assets/qlt1d9k427o.png" width="80%"></kbd></p>
 
@@ -129,7 +138,8 @@
 
 <a id="node-9clftfv"></a>
 
-###### Đánh số các cạnh
+###### Incidence matrix — definition: edge numbering
+<sub>Ma trận liên thuộc — định nghĩa: đánh số các cạnh</sub>
 
 <p align="center"><kbd><img src="assets/1gr2kgkroi.png" width="80%"></kbd></p>
 
@@ -140,7 +150,8 @@
 
 <a id="node-mz1t07c"></a>
 
-###### Ma trận liên thuộc
+###### Incidence matrix — construction: row representation for edges
+<sub>Ma trận liên thuộc — xây dựng: biểu diễn cạnh theo từng hàng</sub>
 
 <p align="center"><kbd><img src="assets/r7w9o04y9e7.png" width="80%"></kbd></p>
 
@@ -164,7 +175,8 @@
 
 <a id="node-8pbirt7"></a>
 
-###### Tính phụ thuộc của loop
+###### Incidence matrix — property: linear dependence from a loop
+<sub>Ma trận liên thuộc — tính chất: phụ thuộc tuyến tính từ một vòng lặp</sub>
 
 <p align="center"><kbd><img src="assets/gvi3z299pom.png" width="80%"></kbd></p>
 
@@ -191,13 +203,14 @@
 > Gs: Correct. Thế thì điều này gợi ý rằng **loop sẽ biểu hiện
 > một bộ các row / edge có tính chất linearly dependent.**
 
-**🔗 See also:** [Độc lập tuyến tính trong đồ thị](#node-e4mbogb)
+**🔗 See also:** [Trees and Euler's formula — characterization: loopless edge sets are independent](#node-e4mbogb)
 
 <br>
 
 <a id="node-3tldtoo"></a>
 
-###### Đặc điểm ma trận liên thuộc
+###### Incidence matrix — property: sparsity of incidence matrices
+<sub>Ma trận liên thuộc — tính chất: độ thưa của ma trận liên thuộc</sub>
 
 <p align="center"><kbd><img src="assets/4vp9wkerwnh.png" width="80%"></kbd></p>
 
@@ -229,7 +242,8 @@
 
 <a id="node-5bc80oe"></a>
 
-###### Nullspace của ma trận A
+###### Nullspace N(A) — definition: solving Ax = 0
+<sub>Không gian hạch N(A) — định nghĩa: giải phương trình Ax = 0</sub>
 
 <p align="center"><kbd><img src="assets/t4qu4xbn2zj.png" width="80%"></kbd></p>
 
@@ -256,7 +270,8 @@
 
 <a id="node-kuon7b5"></a>
 
-###### Nullspace khi cột độc lập
+###### Nullspace N(A) — condition: nullspace when columns are independent
+<sub>Không gian hạch N(A) — điều kiện: không gian hạch khi các cột độc lập</sub>
 
 <p align="center"><kbd><img src="assets/piwjq37eyv.png" width="80%"></kbd></p>
 
@@ -275,7 +290,8 @@
 
 <a id="node-52mke2b"></a>
 
-###### Graph Incidence Matrix
+###### Nullspace N(A) — computation: expanding the product Ax
+<sub>Không gian hạch N(A) — tính toán: khai triển tích Ax</sub>
 
 <p align="center"><kbd><img src="assets/556imnbs6q.png" width="80%"></kbd></p>
 
@@ -289,7 +305,8 @@
 
 <a id="node-q7hkwqh"></a>
 
-###### Ý nghĩa của vector Ax
+###### Nullspace N(A) — meaning: ax as potential differences across edges
+<sub>Không gian hạch N(A) — ý nghĩa: ax là hiệu điện thế trên các cạnh</sub>
 
 <p align="center"><kbd><img src="assets/twadgeik2p.png" width="80%"></kbd></p>
 
@@ -314,7 +331,8 @@
 
 <a id="node-7smqhde"></a>
 
-###### Điện thế tại các nút
+###### Nullspace N(A) — physical meaning: node potentials and voltages
+<sub>Không gian hạch N(A) — ý nghĩa vật lý: điện thế nút và hiệu điện thế</sub>
 
 <p align="center"><kbd><img src="assets/to3icr5lkw.png" width="80%"></kbd></p>
 
@@ -333,7 +351,8 @@
 
 <a id="node-6g1t13h"></a>
 
-###### Nghiệm zero của Ax = 0
+###### Nullspace N(A) — property: trivial zero solution
+<sub>Không gian hạch N(A) — tính chất: nghiệm tầm thường bằng không</sub>
 
 <p align="center"><kbd><img src="assets/hyyayjcufpo.png" width="80%"></kbd></p>
 
@@ -358,7 +377,8 @@
 
 <a id="node-q6kc865"></a>
 
-###### Nullspace of Incidence Matrix
+###### Nullspace N(A) — basis: constant vectors and dimension 1
+<sub>Không gian hạch N(A) — cơ sở: các vector hằng số và số chiều bằng 1</sub>
 
 <p align="center"><kbd><img src="assets/hyun6tf9sc.png" width="80%"></kbd></p>
 
@@ -397,7 +417,8 @@
 
 <a id="node-yx1tald"></a>
 
-###### Ma trận liên thuộc đồ thị
+###### Nullspace N(A) — example: graph incidence matrix summary
+<sub>Không gian hạch N(A) — ví dụ: tóm tắt ma trận liên thuộc đồ thị</sub>
 
 <p align="center"><kbd><img src="assets/mdccvzlqsm.png" width="80%"></kbd></p>
 
@@ -405,7 +426,8 @@
 
 <a id="node-z9lau5h"></a>
 
-###### Cố định giá trị nút
+###### Nullspace N(A) — application: grounding a node
+<sub>Không gian hạch N(A) — ứng dụng: nối đất một nút</sub>
 
 <p align="center"><kbd><img src="assets/kpl4a8vw3u9.png" width="80%"></kbd></p>
 
@@ -418,7 +440,8 @@
 
 <a id="node-6w3cdka"></a>
 
-###### Incidence Matrix of a Graph
+###### Nullspace N(A) — rank: computing rank A = n - 1 = 3
+<sub>Không gian hạch N(A) — hạng: tính hạng A = n - 1 = 3</sub>
 
 <p align="center"><kbd><img src="assets/kpjxuap3ar.png" width="80%"></kbd></p>
 
@@ -456,13 +479,14 @@
 > **💡 Deeper notes**
 > - Trong lý thuyết đồ thị biểu diễn qua ma trận liên thuộc (incidence matrix), dim(N(A)) = số thành phần liên thông của đồ thị (ở đây đồ thị liên thông nên dim = 1), từ đó rank của ma trận liên thuộc luôn bằng n - c (với n là số đỉnh/cột và c là số thành phần liên thông).
 
-**🔗 See also:** [Số chiều Rowspace và Nullspace](./lecture_10_the_four_fundamental_subspaces.md#node-bsozk2k) · [Số chiều không gian dòng](#node-e7n8l7p)
+**🔗 See also:** [Dimensions of subspaces — dimension formula dim C(Aᵀ) + dim N(A) = n](./lecture_10_the_four_fundamental_subspaces.md#node-bsozk2k) · [Trees and Euler's formula — dimension: row space dimension equals 3](#node-e7n8l7p)
 
 <br>
 
 <a id="node-xk4c9wi"></a>
 
-###### Dimension of Left Nullspace
+###### Left nullspace N(Aᵀ) — dimension: dim N(Aᵀ) = m - r = 2
+<sub>Không gian hạch trái N(Aᵀ) — số chiều: dim N(Aᵀ) = m - r = 2</sub>
 
 <p align="center"><kbd><img src="assets/hlhxedlasi4.png" width="80%"></kbd></p>
 
@@ -497,13 +521,14 @@
 >
 > Có thể giải thích ngắn hơn: Ta biết định lý **Rank-Nullity** nói rằng với **matrix A \[m,n\] thì C(A) và N(Aᵀ) đều là subspace của Rm** (có m rows nên columns có m components, cũng là cần m coefficients để combine m rows để cho ra 0 (ý nói Aᵀy = 0). Và **cùng với nhau chúng sẽ cover Rm**: dim C(A) + dim N(Aᵀ) = m từ đó dim N(Aᵀ) = m - dim C(A) = m - r = 5 - 3 = 2
 
-**🔗 See also:** [Số chiều không gian hàng](./lecture_10_the_four_fundamental_subspaces.md#node-z9zvfsz)
+**🔗 See also:** [Dimensions of subspaces — row space C(Aᵀ) has dimension r](./lecture_10_the_four_fundamental_subspaces.md#node-z9zvfsz)
 
 <br>
 
 <a id="node-jo7yn12"></a>
 
-###### Finding the Left Nullspace
+###### Left nullspace N(Aᵀ) — method: finding the basis by elimination
+<sub>Không gian hạch trái N(Aᵀ) — phương pháp: tìm cơ sở bằng phép khử</sub>
 
 <p align="center"><kbd><img src="assets/gx33v9k7cr4.png" width="80%"></kbd></p>
 
@@ -522,7 +547,8 @@
 
 <a id="node-skprjaa"></a>
 
-###### Định luật Ohm
+###### Left nullspace N(Aᵀ) — physical law: ohm's law relating current and voltage
+<sub>Không gian hạch trái N(Aᵀ) — định luật vật lý: định luật Ohm liên hệ dòng và áp</sub>
 
 <p align="center"><kbd><img src="assets/mr5kop7tzfa.png" width="80%"></kbd></p>
 
@@ -549,7 +575,8 @@
 
 <a id="node-azy49wh"></a>
 
-###### Kirchhoff's Current Law in Networks
+###### Left nullspace N(Aᵀ) — physical law: kirchhoff's current law Aᵀy = 0
+<sub>Không gian hạch trái N(Aᵀ) — định luật vật lý: định luật dòng Kirchhoff Aᵀy = 0</sub>
 
 <p align="center"><kbd><img src="assets/k1zfzgc0r9i.png" width="80%"></kbd></p>
 
@@ -561,7 +588,8 @@
 
 <a id="node-3nqiskq"></a>
 
-###### Kirchhoff's Current Law and Networks
+###### Left nullspace N(Aᵀ) — meaning: current balance equation at node 1
+<sub>Không gian hạch trái N(Aᵀ) — ý nghĩa: phương trình cân bằng dòng tại nút 1</sub>
 
 <p align="center"><kbd><img src="assets/z4y1k8g0fv.png" width="80%"></kbd></p>
 
@@ -606,7 +634,8 @@
 
 <a id="node-azq8qzg"></a>
 
-###### Cân bằng dòng nút 2
+###### Left nullspace N(Aᵀ) — meaning: current balance equation at node 2
+<sub>Không gian hạch trái N(Aᵀ) — ý nghĩa: phương trình cân bằng dòng tại nút 2</sub>
 
 <p align="center"><kbd><img src="assets/8eurquwwqba.png" width="80%"></kbd></p>
 
@@ -619,7 +648,8 @@
 
 <a id="node-9e4d3nr"></a>
 
-###### Cân bằng dòng tại nút
+###### Left nullspace N(Aᵀ) — meaning: current balance equation at node 3
+<sub>Không gian hạch trái N(Aᵀ) — ý nghĩa: phương trình cân bằng dòng tại nút 3</sub>
 
 <p align="center"><kbd><img src="assets/j7snvkw7qck.png" width="80%"></kbd></p>
 
@@ -631,7 +661,8 @@
 
 <a id="node-monsp9x"></a>
 
-###### Sự lưu thông điện tích
+###### Left nullspace N(Aᵀ) — meaning: current balance equation at node 4
+<sub>Không gian hạch trái N(Aᵀ) — ý nghĩa: phương trình cân bằng dòng tại nút 4</sub>
 
 <p align="center"><kbd><img src="assets/qlfqli7oc9o.png" width="80%"></kbd></p>
 
@@ -644,7 +675,8 @@
 
 <a id="node-gw5p6wb"></a>
 
-###### Kirchhoff's Current Law on Graphs
+###### Left nullspace N(Aᵀ) — method: finding basis vectors via graph loops
+<sub>Không gian hạch trái N(Aᵀ) — phương pháp: tìm các vector cơ sở qua vòng lặp đồ thị</sub>
 
 <p align="center"><kbd><img src="assets/o9s3arlqt2.png" width="80%"></kbd></p>
 
@@ -663,7 +695,8 @@
 
 <a id="node-5qjh8qt"></a>
 
-###### Left Nullspace of Incidence Matrix
+###### Left nullspace N(Aᵀ) — elimination: zero rows in echelon form
+<sub>Không gian hạch trái N(Aᵀ) — phép khử: các hàng bằng không trong dạng bậc thang</sub>
 
 <p align="center"><kbd><img src="assets/jn4odj9jsq.png" width="80%"></kbd></p>
 
@@ -695,13 +728,14 @@
 > elimination, nên nhớ là sẽ **có các bước row - exchange**, nên
 > dù thế nào thì row cuối cùng thành 0)
 
-**🔗 See also:** [Công thức tính số loop](#node-s7plvzp)
+**🔗 See also:** [Trees and Euler's formula — counting: relating loops to edges and nodes](#node-s7plvzp)
 
 <br>
 
 <a id="node-378kryy"></a>
 
-###### Cơ sở của N(Aᵀ)
+###### Left nullspace N(Aᵀ) — basis: counting two independent loop currents
+<sub>Không gian hạch trái N(Aᵀ) — cơ sở: xác định hai dòng vòng lặp độc lập</sub>
 
 <p align="center"><kbd><img src="assets/zqwzq21osop.png" width="80%"></kbd></p>
 
@@ -724,7 +758,8 @@
 
 <a id="node-4497kkv"></a>
 
-###### Cơ sở không gian N(Aᵀ)
+###### Left nullspace N(Aᵀ) — basis: constructing two independent loop solutions
+<sub>Không gian hạch trái N(Aᵀ) — cơ sở: xây dựng hai nghiệm vòng lặp độc lập</sub>
 
 <p align="center"><kbd><img src="assets/m3wigw5xml.png" width="80%"></kbd></p>
 
@@ -754,13 +789,14 @@
 > Và **hai vector** trong **basis của N(Aᵀ) sẽ ứng với hai
 > loop**
 
-**🔗 See also:** [Công thức tính số loop](#node-s7plvzp)
+**🔗 See also:** [Trees and Euler's formula — counting: relating loops to edges and nodes](#node-s7plvzp)
 
 <br>
 
 <a id="node-0xqk45g"></a>
 
-###### Tổ hợp vòng lặp đồ thị
+###### Left nullspace N(Aᵀ) — property: larger loops as linear combinations
+<sub>Không gian hạch trái N(Aᵀ) — tính chất: vòng lặp lớn là tổ hợp tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/4ns6r3f5efn.png" width="80%"></kbd></p>
 
@@ -779,7 +815,8 @@
 
 <a id="node-e7n8l7p"></a>
 
-###### Số chiều không gian dòng
+###### Trees and Euler's formula — dimension: row space dimension equals 3
+<sub>Cây và công thức Euler — số chiều: số chiều không gian dòng bằng 3</sub>
 
 <p align="center"><kbd><img src="assets/lgdrkldkls.png" width="80%"></kbd></p>
 
@@ -797,13 +834,14 @@
 >
 > Do đó dim của rowspace of A là 3.
 
-**🔗 See also:** [Incidence Matrix of a Graph](#node-6w3cdka)
+**🔗 See also:** [Nullspace N(A) — rank: computing rank A = n - 1 = 3](#node-6w3cdka)
 
 <br>
 
 <a id="node-porsnqg"></a>
 
-###### Cơ sở không gian cột Aᵀ
+###### Trees and Euler's formula — independence: edge loops cause column dependence
+<sub>Cây và công thức Euler — tính độc lập: vòng lặp cạnh gây phụ thuộc tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/2g2vqugc6kd.png" width="80%"></kbd></p>
 
@@ -829,7 +867,8 @@
 
 <a id="node-e4mbogb"></a>
 
-###### Độc lập tuyến tính trong đồ thị
+###### Trees and Euler's formula — characterization: loopless edge sets are independent
+<sub>Cây và công thức Euler — đặc trưng: tập cạnh không có vòng là độc lập</sub>
 
 <p align="center"><kbd><img src="assets/z9ebgb13kz.png" width="80%"></kbd></p>
 
@@ -855,13 +894,14 @@
 > Vậy **số edge tạo một bộ độc lập từ một graph có #nodes
 > sẽ là #nodes - 1**
 
-**🔗 See also:** [Tính phụ thuộc của loop](#node-8pbirt7)
+**🔗 See also:** [Incidence matrix — property: linear dependence from a loop](#node-8pbirt7)
 
 <br>
 
 <a id="node-71c4eui"></a>
 
-###### Cây trong Lý thuyết Đồ thị
+###### Trees and Euler's formula — definition: trees as loopless connected graphs
+<sub>Cây và công thức Euler — định nghĩa: cây là đồ thị liên thông không có vòng</sub>
 
 <p align="center"><kbd><img src="assets/xmap56uwnw.png" width="80%"></kbd></p>
 
@@ -873,7 +913,8 @@
 
 <a id="node-s7plvzp"></a>
 
-###### Công thức tính số loop
+###### Trees and Euler's formula — counting: relating loops to edges and nodes
+<sub>Cây và công thức Euler — công thức: liên hệ số vòng với số cạnh và số nút</sub>
 
 <p align="center"><kbd><img src="assets/krkt24d20wn.png" width="80%"></kbd></p>
 
@@ -900,13 +941,14 @@
 > edge thành một loop, do đó trừ 1 để thành ra một bộ 
 > các edge không tạo loop.
 
-**🔗 See also:** [Left Nullspace of Incidence Matrix](#node-5qjh8qt) · [Cơ sở không gian N(Aᵀ)](#node-4497kkv)
+**🔗 See also:** [Left nullspace N(Aᵀ) — elimination: zero rows in echelon form](#node-5qjh8qt) · [Left nullspace N(Aᵀ) — basis: constructing two independent loop solutions](#node-4497kkv)
 
 <br>
 
 <a id="node-ujucby7"></a>
 
-###### Euler's Formula for Graphs
+###### Trees and Euler's formula — theorem: euler's formula from rank-nullity
+<sub>Cây và công thức Euler — định lý: công thức Euler từ định lý hạng-số vô hiệu</sub>
 
 <p align="center"><kbd><img src="assets/e94b2515cd.png" width="80%"></kbd></p>
 
@@ -954,7 +996,8 @@
 
 <a id="node-vhcp7rr"></a>
 
-###### Đồ thị minh họa công thức
+###### Trees and Euler's formula — example: verifying Euler's formula on another graph
+<sub>Cây và công thức Euler — ví dụ: kiểm chứng công thức Euler trên đồ thị khác</sub>
 
 <p align="center"><kbd><img src="assets/01pfmrt6isft.png" width="80%"></kbd></p>
 
@@ -966,7 +1009,8 @@
 
 <a id="node-djxq3zt"></a>
 
-###### Mô hình ma trận mạch điện
+###### Equilibrium equations — model: combining Ohm's and Kirchhoff's laws into AᵀCAx = f
+<sub>Phương trình cân bằng — mô hình: kết hợp định luật Ohm và Kirchhoff thành AᵀCAx = f</sub>
 
 <p align="center"><kbd><img src="assets/co6rzorqog5.png" width="80%"></kbd></p>
 
