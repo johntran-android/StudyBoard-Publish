@@ -12,31 +12,36 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Four Fundamental Subspaces](#node-h2tjkme) |  |
-| 2 | [Không gian hàng và cột](#node-0n3uikz) | [▶ Video 1](https://www.youtube.com/watch?v=fdjo2Nbwk2E) |
-| 3 | [Không gian hàng ma trận](#node-ds72qgh) |  |
-| 4 | [The Four Fundamental Subspaces](#node-cvbcftc) |  |
-| 5 | [Bốn không gian con](#node-ztmow5b) |  |
-| 6 | [Bốn không gian con nền tảng](#node-2d3dwhx) |  |
-| 7 | [Cơ sở không gian cột](#node-shgezta) | [▶ Video 2](https://www.youtube.com/watch?v=duV8R1iN4Ok)<br><sub>Vì sao các cột pivot của U xác định cơ sở cho C(A)?</sub> |
-| 8 | [Số chiều không gian hàng](#node-z9zvfsz) | [▶ Video 3](https://www.youtube.com/watch?v=FGeUpJFwQFM)<br><sub>Tại sao khử Gauss đổi Column Space nhưng giữ nguyên Row Space?</sub> |
-| 9 | [Rank và không gian cột](#node-m0vwas1) |  |
-| 10 | [Dimensions of Four Fundamental Subspaces](#node-u74al81) |  |
-| 11 | [Số chiều Rowspace và Nullspace](#node-bsozk2k) |  |
-| 12 | [Dimensions of Fundamental Subspaces](#node-8mhy0ir) |  |
-| 13 | [Column Space and Pivot Columns](#node-p2z62ax) |  |
-| 14 | [Cấu trúc ma trận rút gọn](#node-l74e1x1) |  |
-| 15 | [Không gian hàng và cột](#node-2b7s698) |  |
-| 16 | [Sự bảo toàn row space](#node-q5nsehq) | [▶ Video 4](https://youtu.be/x6hV9XYOkH8)<br><sub>Tại sao ma trận khử E cho biết cơ sở Left Nullspace?</sub> |
-| 17 | [Row Space of Reduced Matrix](#node-mwlhyhi) |  |
-| 18 | [Cơ sở không gian hàng](#node-gx5dqz0) |  |
-| 19 | [The Left Nullspace N(Aᵀ)](#node-dx3ms8b) |  |
-| 20 | [Phép khử Gauss-Jordan](#node-v0i68k6) |  |
-| 21 | [Bản chất ma trận khử](#node-itj6svp) |  |
-| 22 | [Ma trận nghịch đảo Gauss-Jordan](#node-ppnd23n) |  |
-| 23 | [Reduced Row Echelon Form](#node-99u7kja) |  |
-| 24 | [Subspaces of Matrix Spaces](#node-2a32a1k) |  |
-| 25 | [Không gian con ma trận](#node-0fagooq) |  |
+| | **The four fundamental subspaces** · Bốn không gian con nền tảng | |
+| 1 | [Four fundamental subspaces — introduction](#node-h2tjkme)<br><sub>Bốn không gian con nền tảng — mở đầu</sub> |  |
+| 2 | [Four fundamental subspaces — motivation: row and column dependence](#node-0n3uikz)<br><sub>Bốn không gian con nền tảng — động lực: phụ thuộc tuyến tính hàng và cột</sub> | [▶ Video 1](https://www.youtube.com/watch?v=fdjo2Nbwk2E)<br><sub>Không gian hàng và cột — MIT 18.06</sub> |
+| 3 | [Four fundamental subspaces — definition of row space C(Aᵀ)](#node-ds72qgh)<br><sub>Bốn không gian con nền tảng — định nghĩa không gian hàng C(Aᵀ)</sub> |  |
+| 4 | [Four fundamental subspaces — overview of the four subspaces in Rᵐ and Rⁿ](#node-cvbcftc)<br><sub>Bốn không gian con nền tảng — tổng quan bốn không gian con trong Rᵐ và Rⁿ</sub> |  |
+| 5 | [Four fundamental subspaces — geometric diagram of domains](#node-ztmow5b)<br><sub>Bốn không gian con nền tảng — sơ đồ hình học của các miền</sub> |  |
+| | **Dimensions of the four subspaces** · Số chiều của bốn không gian con | |
+| 6 | [Dimensions of subspaces — question: finding bases and dimensions](#node-2d3dwhx)<br><sub>Số chiều của các không gian con — bài toán: tìm cơ sở và số chiều</sub> |  |
+| 7 | [Dimensions of subspaces — column space C(A) has dimension r](#node-shgezta)<br><sub>Số chiều của các không gian con — không gian cột C(A) có số chiều r</sub> | [▶ Video 2](https://www.youtube.com/watch?v=duV8R1iN4Ok)<br><sub>Vì sao các cột pivot của U xác định cơ sở cho C(A)?</sub> |
+| 8 | [Dimensions of subspaces — row space C(Aᵀ) has dimension r](#node-z9zvfsz)<br><sub>Số chiều của các không gian con — không gian hàng C(Aᵀ) có số chiều r</sub> | [▶ Video 3](https://www.youtube.com/watch?v=FGeUpJFwQFM)<br><sub>Tại sao khử Gauss đổi Column Space nhưng giữ nguyên Row Space?</sub> |
+| 9 | [Dimensions of subspaces — example: column rank equals row rank](#node-m0vwas1)<br><sub>Số chiều của các không gian con — ví dụ: hạng cột bằng hạng hàng</sub> |  |
+| 10 | [Dimensions of subspaces — nullspace N(A) has dimension n - r](#node-u74al81)<br><sub>Số chiều của các không gian con — không gian hạt nhân N(A) có số chiều n - r</sub> |  |
+| 11 | [Dimensions of subspaces — dimension formula dim C(Aᵀ) + dim N(A) = n](#node-bsozk2k)<br><sub>Số chiều của các không gian con — công thức số chiều dim C(Aᵀ) + dim N(A) = n</sub> |  |
+| 12 | [Dimensions of subspaces — left nullspace N(Aᵀ) has dimension m - r](#node-8mhy0ir)<br><sub>Số chiều của các không gian con — không gian hạt nhân trái N(Aᵀ) có số chiều m - r</sub> |  |
+| | **Basis for the row space via RREF** · Cơ sở không gian hàng qua RREF | |
+| 13 | [Basis for row space — finding a basis using RREF](#node-p2z62ax)<br><sub>Cơ sở không gian hàng — tìm cơ sở bằng ma trận RREF</sub> |  |
+| 14 | [Basis for row space — structure of the reduced matrix R](#node-l74e1x1)<br><sub>Cơ sở không gian hàng — cấu trúc của ma trận rút gọn R</sub> |  |
+| 15 | [Basis for row space — comparison: C(R) ≠ C(A) but C(Rᵀ) = C(Aᵀ)](#node-2b7s698)<br><sub>Cơ sở không gian hàng — so sánh: C(R) ≠ C(A) nhưng C(Rᵀ) = C(Aᵀ)</sub> |  |
+| 16 | [Basis for row space — proof (1/2): row operations preserve row space](#node-q5nsehq)<br><sub>Cơ sở không gian hàng — chứng minh (1/2): phép biến đổi hàng bảo toàn không gian hàng</sub> | [▶ Video 4](https://youtu.be/x6hV9XYOkH8)<br><sub>Tại sao ma trận khử E cho biết cơ sở Left Nullspace?</sub> |
+| 17 | [Basis for row space — pivot rows of R as the best basis](#node-mwlhyhi)<br><sub>Cơ sở không gian hàng — các hàng pivot của R là cơ sở tối ưu</sub> |  |
+| 18 | [Basis for row space — proof (2/2): invertibility guarantees identical span](#node-gx5dqz0)<br><sub>Cơ sở không gian hàng — chứng minh (2/2): tính khả nghịch đảm bảo cùng span</sub> |  |
+| | **Left nullspace and Gauss-Jordan elimination** · Không gian hạt nhân trái và phép khử Gauss-Jordan | |
+| 19 | [Left nullspace — definition: yᵀA = 0](#node-dx3ms8b)<br><sub>Không gian hạt nhân trái — định nghĩa: yᵀA = 0</sub> |  |
+| 20 | [Left nullspace — method: gauss-Jordan elimination on A I](#node-v0i68k6)<br><sub>Không gian hạt nhân trái — phương pháp: phép khử Gauss-Jordan trên A I</sub> |  |
+| 21 | [Left nullspace — property: elimination matrix E yields EA = R](#node-itj6svp)<br><sub>Không gian hạt nhân trái — tính chất: ma trận khử E thỏa mãn EA = R</sub> |  |
+| 22 | [Left nullspace — connection: E as inverse when A is invertible](#node-ppnd23n)<br><sub>Không gian hạt nhân trái — liên hệ: E là ma trận nghịch đảo khi A khả nghịch</sub> |  |
+| 23 | [Left nullspace — basis for N(Aᵀ) from bottom rows of E](#node-99u7kja)<br><sub>Không gian hạt nhân trái — cơ sở của N(Aᵀ) từ các hàng dưới của E</sub> |  |
+| | **Matrix spaces and their subspaces** · Không gian ma trận và các không gian con | |
+| 24 | [Matrix spaces — definition: 3x3 matrices as vector space](#node-2a32a1k)<br><sub>Không gian ma trận — định nghĩa: ma trận 3x3 như một không gian vector</sub> |  |
+| 25 | [Matrix spaces — examples: subspaces of upper triangular, symmetric, diagonal](#node-0fagooq)<br><sub>Không gian ma trận — ví dụ: các không gian con tam giác trên, đối xứng, chéo</sub> |  |
 
 ---
 
@@ -46,7 +51,8 @@
 
 <a id="node-h2tjkme"></a>
 
-## Four Fundamental Subspaces
+## Four fundamental subspaces — introduction
+<sub>Bốn không gian con nền tảng — mở đầu</sub>
 
 <p align="center"><kbd><img src="assets/naf6xnpz46.png" width="80%"></kbd></p>
 
@@ -54,7 +60,8 @@
 
 <a id="node-0n3uikz"></a>
 
-### Không gian hàng và cột
+### Four fundamental subspaces — motivation: row and column dependence
+<sub>Bốn không gian con nền tảng — động lực: phụ thuộc tuyến tính hàng và cột</sub>
 
 > ▶ **Video 1/4** bắt đầu ở note này (note 2/25) · [Video 2 ↓](#node-shgezta) · [🗺️ Bản đồ](#ban-do)
 
@@ -114,7 +121,8 @@
 
 <a id="node-ds72qgh"></a>
 
-#### Không gian hàng ma trận
+#### Four fundamental subspaces — definition of row space C(Aᵀ)
+<sub>Bốn không gian con nền tảng — định nghĩa không gian hàng C(Aᵀ)</sub>
 
 <p align="center"><kbd><img src="assets/13gkl9dtrktc.png" width="80%"></kbd></p>
 
@@ -156,7 +164,8 @@
 
 <a id="node-cvbcftc"></a>
 
-##### The Four Fundamental Subspaces
+##### Four fundamental subspaces — overview of the four subspaces in Rᵐ and Rⁿ
+<sub>Bốn không gian con nền tảng — tổng quan bốn không gian con trong Rᵐ và Rⁿ</sub>
 
 <p align="center"><kbd><img src="assets/i8445mfza.png" width="80%"></kbd></p>
 
@@ -202,7 +211,8 @@
 
 <a id="node-ztmow5b"></a>
 
-###### Bốn không gian con
+###### Four fundamental subspaces — geometric diagram of domains
+<sub>Bốn không gian con nền tảng — sơ đồ hình học của các miền</sub>
 
 <p align="center"><kbd><img src="assets/89v3kq4sl8.png" width="80%"></kbd></p>
 
@@ -229,7 +239,8 @@
 
 <a id="node-2d3dwhx"></a>
 
-###### Bốn không gian con nền tảng
+###### Dimensions of subspaces — question: finding bases and dimensions
+<sub>Số chiều của các không gian con — bài toán: tìm cơ sở và số chiều</sub>
 
 <p align="center"><kbd><img src="assets/pfa3fltxxte.png" width="80%"></kbd></p>
 
@@ -274,7 +285,8 @@
 
 <a id="node-shgezta"></a>
 
-###### Cơ sở không gian cột
+###### Dimensions of subspaces — column space C(A) has dimension r
+<sub>Số chiều của các không gian con — không gian cột C(A) có số chiều r</sub>
 
 > ▶ **Video 2/4** bắt đầu ở note này (note 7/25) · [↑ Video 1](#node-0n3uikz) · [Video 3 ↓](#node-z9zvfsz) · [🗺️ Bản đồ](#ban-do)
 
@@ -333,7 +345,8 @@
 
 <a id="node-z9zvfsz"></a>
 
-###### Số chiều không gian hàng
+###### Dimensions of subspaces — row space C(Aᵀ) has dimension r
+<sub>Số chiều của các không gian con — không gian hàng C(Aᵀ) có số chiều r</sub>
 
 > ▶ **Video 3/4** bắt đầu ở note này (note 8/25) · [↑ Video 2](#node-shgezta) · [Video 4 ↓](#node-q5nsehq) · [🗺️ Bản đồ](#ban-do)
 
@@ -367,13 +380,14 @@
 > **💡 Deeper notes**
 > - Cần lưu ý thêm rằng dù có cùng số chiều r, row space C(A^T) là không gian con của R^n, trong khi column space C(A) là không gian con của R^m (khi A là ma trận m x n).
 
-**🔗 See also:** [Dimension of Left Nullspace](./lecture_12_graphs_networks_incidence_matrices.md#node-xk4c9wi)
+**🔗 See also:** [Left nullspace N(Aᵀ) — dimension: dim N(Aᵀ) = m - r = 2](./lecture_12_graphs_networks_incidence_matrices.md#node-xk4c9wi)
 
 <br>
 
 <a id="node-m0vwas1"></a>
 
-###### Rank và không gian cột
+###### Dimensions of subspaces — example: column rank equals row rank
+<sub>Số chiều của các không gian con — ví dụ: hạng cột bằng hạng hàng</sub>
 
 <p align="center"><kbd><img src="assets/giy8e6hg4y9.png" width="80%"></kbd></p>
 
@@ -420,7 +434,8 @@
 
 <a id="node-u74al81"></a>
 
-###### Dimensions of Four Fundamental Subspaces
+###### Dimensions of subspaces — nullspace N(A) has dimension n - r
+<sub>Số chiều của các không gian con — không gian hạt nhân N(A) có số chiều n - r</sub>
 
 <p align="center"><kbd><img src="assets/yz9nc3pi9qb.png" width="80%"></kbd></p>
 
@@ -484,7 +499,8 @@
 
 <a id="node-bsozk2k"></a>
 
-###### Số chiều Rowspace và Nullspace
+###### Dimensions of subspaces — dimension formula dim C(Aᵀ) + dim N(A) = n
+<sub>Số chiều của các không gian con — công thức số chiều dim C(Aᵀ) + dim N(A) = n</sub>
 
 <p align="center"><kbd><img src="assets/kcn59rbyfbk.png" width="80%"></kbd></p>
 
@@ -506,13 +522,14 @@
 > **💡 Deeper notes**
 > - Bài giảng của Gilbert Strang sau đó còn nhấn mạnh row space và null space không chỉ có tổng số chiều bằng n mà còn là cặp trực giao bù của nhau (orthogonal complements) trong R^n.
 
-**🔗 See also:** [Incidence Matrix of a Graph](./lecture_12_graphs_networks_incidence_matrices.md#node-6w3cdka)
+**🔗 See also:** [Nullspace N(A) — rank: computing rank A = n - 1 = 3](./lecture_12_graphs_networks_incidence_matrices.md#node-6w3cdka)
 
 <br>
 
 <a id="node-8mhy0ir"></a>
 
-###### Dimensions of Fundamental Subspaces
+###### Dimensions of subspaces — left nullspace N(Aᵀ) has dimension m - r
+<sub>Số chiều của các không gian con — không gian hạt nhân trái N(Aᵀ) có số chiều m - r</sub>
 
 <p align="center"><kbd><img src="assets/b4v5cjgputj.png" width="80%"></kbd></p>
 
@@ -565,7 +582,8 @@
 
 <a id="node-p2z62ax"></a>
 
-###### Column Space and Pivot Columns
+###### Basis for row space — finding a basis using RREF
+<sub>Cơ sở không gian hàng — tìm cơ sở bằng ma trận RREF</sub>
 
 <p align="center"><kbd><img src="assets/ztel5leojpb.png" width="80%"></kbd></p>
 
@@ -616,7 +634,8 @@
 
 <a id="node-l74e1x1"></a>
 
-###### Cấu trúc ma trận rút gọn
+###### Basis for row space — structure of the reduced matrix R
+<sub>Cơ sở không gian hàng — cấu trúc của ma trận rút gọn R</sub>
 
 <p align="center"><kbd><img src="assets/sexfn4relz9.png" width="80%"></kbd></p>
 
@@ -646,7 +665,8 @@
 
 <a id="node-2b7s698"></a>
 
-###### Không gian hàng và cột
+###### Basis for row space — comparison: C(R) ≠ C(A) but C(Rᵀ) = C(Aᵀ)
+<sub>Cơ sở không gian hàng — so sánh: C(R) ≠ C(A) nhưng C(Rᵀ) = C(Aᵀ)</sub>
 
 <p align="center"><kbd><img src="assets/dytkd4gypxf.png" width="80%"></kbd></p>
 
@@ -684,7 +704,8 @@
 
 <a id="node-q5nsehq"></a>
 
-###### Sự bảo toàn row space
+###### Basis for row space — proof (1/2): row operations preserve row space
+<sub>Cơ sở không gian hàng — chứng minh (1/2): phép biến đổi hàng bảo toàn không gian hàng</sub>
 
 > ▶ **Video 4/4** bắt đầu ở note này (note 16/25) · [↑ Video 3](#node-z9zvfsz) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -725,7 +746,8 @@
 
 <a id="node-mwlhyhi"></a>
 
-###### Row Space of Reduced Matrix
+###### Basis for row space — pivot rows of R as the best basis
+<sub>Cơ sở không gian hàng — các hàng pivot của R là cơ sở tối ưu</sub>
 
 <p align="center"><kbd><img src="assets/s6j5zq5lcym.png" width="80%"></kbd></p>
 
@@ -756,7 +778,8 @@
 
 <a id="node-gx5dqz0"></a>
 
-###### Cơ sở không gian hàng
+###### Basis for row space — proof (2/2): invertibility guarantees identical span
+<sub>Cơ sở không gian hàng — chứng minh (2/2): tính khả nghịch đảm bảo cùng span</sub>
 
 <p align="center"><kbd><img src="assets/u9y5gwlhcek.png" width="80%"></kbd></p>
 
@@ -792,7 +815,8 @@
 
 <a id="node-dx3ms8b"></a>
 
-###### The Left Nullspace N(Aᵀ)
+###### Left nullspace — definition: yᵀA = 0
+<sub>Không gian hạt nhân trái — định nghĩa: yᵀA = 0</sub>
 
 <p align="center"><kbd><img src="assets/bx0g6q59p5n.png" width="80%"></kbd></p>
 
@@ -837,7 +861,8 @@
 
 <a id="node-v0i68k6"></a>
 
-###### Phép khử Gauss-Jordan
+###### Left nullspace — method: gauss-Jordan elimination on [A I]
+<sub>Không gian hạt nhân trái — phương pháp: phép khử Gauss-Jordan trên [A I]</sub>
 
 <p align="center"><kbd><img src="assets/mgtwfs5thvd.png" width="80%"></kbd></p>
 
@@ -870,13 +895,14 @@
 > - Ma trận E thu được chính là tích của tất cả các phép biến đổi hàng sơ cấp (elementary matrices), do đó thoả mãn hệ thức EA = R (nhân từ bên trái).
 > - Kích thước của ma trận đơn vị ghép thêm phụ thuộc vào số hàng của A (m x m).
 
-**🔗 See also:** [Phương pháp khử Gauss-Jordan](./lecture_3_multiplication_and_inverse_matrices.md#node-o2kdp8j)
+**🔗 See also:** [Gauss-Jordan elimination — augmented matrix [A | I] setup](./lecture_3_multiplication_and_inverse_matrices.md#node-o2kdp8j)
 
 <br>
 
 <a id="node-itj6svp"></a>
 
-###### Bản chất ma trận khử
+###### Left nullspace — property: elimination matrix E yields EA = R
+<sub>Không gian hạt nhân trái — tính chất: ma trận khử E thỏa mãn EA = R</sub>
 
 <p align="center"><kbd><img src="assets/zdb05nrgrz.png" width="80%"></kbd></p>
 
@@ -907,7 +933,8 @@
 
 <a id="node-ppnd23n"></a>
 
-###### Ma trận nghịch đảo Gauss-Jordan
+###### Left nullspace — connection: E as inverse when A is invertible
+<sub>Không gian hạt nhân trái — liên hệ: E là ma trận nghịch đảo khi A khả nghịch</sub>
 
 <p align="center"><kbd><img src="assets/gcbujoibtvs.png" width="80%"></kbd></p>
 
@@ -933,7 +960,8 @@
 
 <a id="node-99u7kja"></a>
 
-###### Reduced Row Echelon Form
+###### Left nullspace — basis for N(Aᵀ) from bottom rows of E
+<sub>Không gian hạt nhân trái — cơ sở của N(Aᵀ) từ các hàng dưới của E</sub>
 
 <p align="center"><kbd><img src="assets/60cpxg194q.png" width="80%"></kbd></p>
 
@@ -1012,7 +1040,8 @@
 
 <a id="node-2a32a1k"></a>
 
-###### Subspaces of Matrix Spaces
+###### Matrix spaces — definition: 3x3 matrices as vector space
+<sub>Không gian ma trận — định nghĩa: ma trận 3x3 như một không gian vector</sub>
 
 <p align="center"><kbd><img src="assets/6nqo89rum7w.png" width="80%"></kbd></p>
 
@@ -1065,7 +1094,8 @@
 
 <a id="node-0fagooq"></a>
 
-###### Không gian con ma trận
+###### Matrix spaces — examples: subspaces of upper triangular, symmetric, diagonal
+<sub>Không gian ma trận — ví dụ: các không gian con tam giác trên, đối xứng, chéo</sub>
 
 <p align="center"><kbd><img src="assets/qyyuk2nmxuq.png" width="80%"></kbd></p>
 
