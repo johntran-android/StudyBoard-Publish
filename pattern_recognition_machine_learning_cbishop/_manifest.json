@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1796701558419,
+  "publishedAt": 1796768102740,
   "sections": [
     {
       "title": "📋 Overview",
@@ -618,7 +618,7 @@
       "title": "5.6. Mixture Density Networks",
       "path": "pattern_recognition_machine_learning_cbishop/56_mixture_density_networks.md",
       "noteCount": 7,
-      "imageCount": 22
+      "imageCount": 23
     },
     {
       "title": "5.7 Ex",
@@ -629,8 +629,8 @@
     {
       "title": "5.7 Bayesian Neural Networks",
       "path": "pattern_recognition_machine_learning_cbishop/57_bayesian_neural_networks.md",
-      "noteCount": 0,
-      "imageCount": 0
+      "noteCount": 1,
+      "imageCount": 1
     },
     {
       "title": "Appendix C. Matrices",
@@ -645,8 +645,8 @@
       "imageCount": 7
     }
   ],
-  "totalNotes": 546,
-  "totalImages": 949,
+  "totalNotes": 547,
+  "totalImages": 951,
   "videos": [
     {
       "id": "bL84aeeNfUg",
