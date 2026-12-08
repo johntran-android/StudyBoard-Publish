@@ -111,7 +111,7 @@
 > **💡 Deeper notes**
 > - Trong bối cảnh hàm lỗi của Neural Network (phi tuyến tính nói chung), thuật toán CG được dùng là Non-linear CG (như Fletcher-Reeves hoặc Polak-Ribière) thay vì Linear CG thuần túy, trong đó không thể giải exact line search một cách giải tích đóng mà phải dùng inexact line search (thỏa mãn điều kiện Wolfe).
 
-**🔗 See also:** [Góc nhìn hình học lí giải tính chất của conjugate direction *(Numerical Optimization_J.Nocedal)*](../numerical_optimization_jnocedal/51_linear_conjugate_gradient.md#node-aads1j4)
+**🔗 See also:** [Theorem 5.1 — geometric interpretation in two dimensions *(Numerical Optimization_J.Nocedal)*](../numerical_optimization_jnocedal/51_linear_conjugate_gradient.md#node-aads1j4)
 
 <br>
 
