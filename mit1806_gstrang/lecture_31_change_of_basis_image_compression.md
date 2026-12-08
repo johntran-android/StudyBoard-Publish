@@ -8,12 +8,56 @@
 
 ### 🗺️ Bản đồ mục này
 
-**2 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**36 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 36 note (bấm để mở)</summary>
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Standard Basis vs Better Basis](#node-s4iajxi) |
-| 2 | [Matrix in Eigenvector Basis](#node-3y08di6) |
+| | **Image representation and compression** · Biểu diễn ảnh và nén ảnh |
+| 1 | [Image representation — introduction to change of basis in compression](#node-ee9jsr1)<br><sub>Biểu diễn ảnh — giới thiệu đổi cơ sở trong nén ảnh</sub> |
+| 2 | [Image representation — grayscale image as a vector in Rⁿ](#node-jx8ldik)<br><sub>Biểu diễn ảnh — ảnh thang độ xám dưới dạng vector trong Rⁿ</sub> |
+| 3 | [Image representation — extension to color images](#node-h8pqmj9)<br><sub>Biểu diễn ảnh — mở rộng cho ảnh màu</sub> |
+| 4 | [Image representation — pixel correlation as motivation for compression](#node-qoft531)<br><sub>Biểu diễn ảnh — tương quan điểm ảnh làm động lực nén</sub> |
+| 5 | [Image representation — inefficiency of the standard basis](#node-r4iwpp1)<br><sub>Biểu diễn ảnh — sự kém hiệu quả của cơ sở chuẩn tắc</sub> |
+| 6 | [Image representation — choosing better basis vectors for image patterns](#node-s4iajxi)<br><sub>Biểu diễn ảnh — chọn cơ sở tốt hơn cho các mẫu ảnh</sub> |
+| | **JPEG compression and Fourier basis** · Nén JPEG và cơ sở Fourier |
+| 7 | [JPEG and Fourier — partitioning images into 8x8 blocks](#node-lo3hz44)<br><sub>JPEG và Fourier — chia ảnh thành các khối 8x8</sub> |
+| 8 | [JPEG and Fourier — 8x8 blocks as vectors in R⁶⁴](#node-dqi4hq2)<br><sub>JPEG và Fourier — khối 8x8 là vector trong không gian R⁶⁴</sub> |
+| 9 | [JPEG and Fourier — lossless change to the 8x8 Fourier basis](#node-292eji2)<br><sub>JPEG và Fourier — đổi cơ sở không mất mát sang Fourier 8x8</sub> |
+| 10 | [JPEG and Fourier — lossy step: thresholding small coefficients](#node-53e99b9)<br><sub>JPEG và Fourier — bước mất mát: lọc bỏ hệ số nhỏ bằng ngưỡng</sub> |
+| 11 | [JPEG and Fourier — image reconstruction from significant basis vectors](#node-n5045th)<br><sub>JPEG và Fourier — tái tạo ảnh từ các vector cơ sở quan trọng</sub> |
+| 12 | [JPEG and Fourier — 4-pixel example comparing basis efficiency](#node-jx76zn7)<br><sub>JPEG và Fourier — ví dụ 4 pixel so sánh hiệu quả cơ sở</sub> |
+| 13 | [JPEG and Fourier — exploiting temporal correlation in video compression](#node-01z44b5)<br><sub>JPEG và Fourier — khai thác tương quan thời gian trong nén video</sub> |
+| | **Wavelet basis and criteria for a good basis** · Cơ sở Wavelet và tiêu chí cho cơ sở tốt |
+| 14 | [Wavelet basis — introduction to the Wavelet basis alternative](#node-cflgcd3)<br><sub>Cơ sở Wavelet — giới thiệu cơ sở Wavelet thay thế</sub> |
+| 15 | [Wavelet basis — representing an 8-pixel vector in Wavelet basis](#node-kavisa7)<br><sub>Cơ sở Wavelet — biểu diễn vector 8 pixel trong cơ sở Wavelet</sub> |
+| 16 | [Wavelet basis — linear combination of Wavelet basis vectors](#node-17s9tc9)<br><sub>Cơ sở Wavelet — tổ hợp tuyến tính của các vector cơ sở Wavelet</sub> |
+| 17 | [Wavelet basis — lossless change from standard to Wavelet coordinates](#node-wpbz2d6)<br><sub>Cơ sở Wavelet — đổi toạ độ không mất mát từ chuẩn tắc sang Wavelet</sub> |
+| 18 | [Wavelet basis — matrix formulation p = Wc](#node-rbw7y9e)<br><sub>Cơ sở Wavelet — dạng ma trận p = Wc</sub> |
+| 19 | [Wavelet basis — conceptual transition: choose basis vs change of basis](#node-hwpr989)<br><sub>Cơ sở Wavelet — chuyển ý niệm: chọn cơ sở so với đổi cơ sở</sub> |
+| 20 | [Wavelet basis — computing coordinates c = W⁻¹p](#node-fqbza92)<br><sub>Cơ sở Wavelet — tính toạ độ c = W⁻¹p</sub> |
+| 21 | [Wavelet basis — fast computation via FFT and FWT](#node-thd603k)<br><sub>Cơ sở Wavelet — tính toán nhanh qua biến đổi FFT và FWT</sub> |
+| 22 | [Wavelet basis — orthogonality of the Wavelet basis vectors](#node-x8g6ljz)<br><sub>Cơ sở Wavelet — tính trực giao của các vector cơ sở Wavelet</sub> |
+| 23 | [Wavelet basis — inverse is transpose for normalized orthogonal W](#node-mzy5jhs)<br><sub>Cơ sở Wavelet — ma trận nghịch đảo là chuyển vị khi W trực chuẩn</sub> |
+| 24 | [Wavelet basis — criterion 1 for a good basis: fast inversion](#node-itkfrkf)<br><sub>Cơ sở Wavelet — tiêu chí 1 cho cơ sở tốt: nghịch đảo nhanh</sub> |
+| 25 | [Wavelet basis — criterion 2 for a good basis: energy compaction](#node-g5izq0f)<br><sub>Cơ sở Wavelet — tiêu chí 2 cho cơ sở tốt: nén năng lượng hiệu quả</sub> |
+| 26 | [Wavelet basis — applications in JPEG 2000 and fingerprint compression](#node-m284h9m)<br><sub>Cơ sở Wavelet — ứng dụng trong JPEG 2000 và nén vân tay</sub> |
+| | **Change of basis for vectors and matrices** · Đổi cơ sở cho vector và ma trận |
+| 27 | [Change of basis — coordinate conversion formula x = Wc](#node-i30mjry)<br><sub>Đổi cơ sở — công thức chuyển đổi toạ độ x = Wc</sub> |
+| 28 | [Change of basis — matrix of transformation T under two different bases](#node-96b8r3w)<br><sub>Đổi cơ sở — ma trận của ánh xạ T theo hai cơ sở khác nhau</sub> |
+| 29 | [Change of basis — similarity relationship B = M⁻¹AM](#node-ffmrr07)<br><sub>Đổi cơ sở — mối quan hệ đồng dạng B = M⁻¹AM</sub> |
+| 30 | [Change of basis — two consequences: vector coordinates and matrix similarity](#node-fmimll0)<br><sub>Đổi cơ sở — hai hệ quả: toạ độ vector và đồng dạng ma trận</sub> |
+| | **Matrix representation of a linear transformation** · Biểu diễn ma trận của ánh xạ tuyến tính |
+| 31 | [Matrix of transformation — action on basis vectors determines transformation](#node-n40ftd5)<br><sub>Ma trận của ánh xạ — tác động lên cơ sở xác định ánh xạ</sub> |
+| 32 | [Matrix of transformation — linearity property T(Σ cᵢvᵢ) = Σ cᵢT(vᵢ)](#node-m62tpch)<br><sub>Ma trận của ánh xạ — tính tuyến tính T(Σ cᵢvᵢ) = Σ cᵢT(vᵢ)</sub> |
+| 33 | [Matrix of transformation — columns of A from coordinates of T(vᵢ)](#node-576moj7)<br><sub>Ma trận của ánh xạ — cột của A từ toạ độ của T(vᵢ)</sub> |
+| 34 | [Matrix of transformation — summary recipe for constructing matrix A](#node-8tebwkt)<br><sub>Ma trận của ánh xạ — quy trình tóm tắt xây dựng ma trận A</sub> |
+| | **Eigenvector basis: the ideal basis** · Cơ sở vector riêng: cơ sở lý tưởng |
+| 35 | [Eigenvector basis — diagonal representation in eigenvector basis](#node-3y08di6)<br><sub>Cơ sở vector riêng — biểu diễn chéo trong cơ sở vector riêng</sub> |
+| 36 | [Eigenvector basis — theoretical optimality vs computational trade-off](#node-61ytmnz)<br><sub>Cơ sở vector riêng — tính tối ưu lý thuyết và đánh đổi tính toán</sub> |
+
+</details>
 
 ---
 
@@ -23,11 +67,17 @@
 
 <a id="node-ee9jsr1"></a>
 
+## Image representation — introduction to change of basis in compression
+<sub>Biểu diễn ảnh — giới thiệu đổi cơ sở trong nén ảnh</sub>
+
 <p align="center"><kbd><img src="assets/9mq01tusqnu.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-jx8ldik"></a>
+
+### Image representation — grayscale image as a vector in Rⁿ
+<sub>Biểu diễn ảnh — ảnh thang độ xám dưới dạng vector trong Rⁿ</sub>
 
 <p align="center"><kbd><img src="assets/mwmcaetua3.png" width="80%"></kbd></p>
 
@@ -47,6 +97,9 @@
 
 <a id="node-h8pqmj9"></a>
 
+#### Image representation — extension to color images
+<sub>Biểu diễn ảnh — mở rộng cho ảnh màu</sub>
+
 <p align="center"><kbd><img src="assets/3ssdr1passx.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -56,6 +109,9 @@
 <br>
 
 <a id="node-qoft531"></a>
+
+##### Image representation — pixel correlation as motivation for compression
+<sub>Biểu diễn ảnh — tương quan điểm ảnh làm động lực nén</sub>
 
 <p align="center"><kbd><img src="assets/jh7kllqc3fs.png" width="80%"></kbd></p>
 
@@ -81,6 +137,9 @@
 
 <a id="node-r4iwpp1"></a>
 
+###### Image representation — inefficiency of the standard basis
+<sub>Biểu diễn ảnh — sự kém hiệu quả của cơ sở chuẩn tắc</sub>
+
 <p align="center"><kbd><img src="assets/0b0d7ec57xr.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -93,7 +152,8 @@
 
 <a id="node-s4iajxi"></a>
 
-###### Standard Basis vs Better Basis
+###### Image representation — choosing better basis vectors for image patterns
+<sub>Biểu diễn ảnh — chọn cơ sở tốt hơn cho các mẫu ảnh</sub>
 
 <p align="center"><kbd><img src="assets/etbjxjrnd2f.png" width="80%"></kbd></p>
 
@@ -140,6 +200,9 @@
 
 <a id="node-lo3hz44"></a>
 
+###### JPEG and Fourier — partitioning images into 8x8 blocks
+<sub>JPEG và Fourier — chia ảnh thành các khối 8x8</sub>
+
 <p align="center"><kbd><img src="assets/feesi0kdq16.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -151,6 +214,9 @@
 <br>
 
 <a id="node-dqi4hq2"></a>
+
+###### JPEG and Fourier — 8x8 blocks as vectors in R⁶⁴
+<sub>JPEG và Fourier — khối 8x8 là vector trong không gian R⁶⁴</sub>
 
 <p align="center"><kbd><img src="assets/koa7miw69fp.png" width="80%"></kbd></p>
 
@@ -199,6 +265,9 @@
 
 <a id="node-292eji2"></a>
 
+###### JPEG and Fourier — lossless change to the 8x8 Fourier basis
+<sub>JPEG và Fourier — đổi cơ sở không mất mát sang Fourier 8x8</sub>
+
 <p align="center"><kbd><img src="assets/qsq0kkygs7.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -228,6 +297,9 @@
 
 <a id="node-53e99b9"></a>
 
+###### JPEG and Fourier — lossy step: thresholding small coefficients
+<sub>JPEG và Fourier — bước mất mát: lọc bỏ hệ số nhỏ bằng ngưỡng</sub>
+
 <p align="center"><kbd><img src="assets/la2ha5479qq.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -256,6 +328,9 @@
 
 <a id="node-n5045th"></a>
 
+###### JPEG and Fourier — image reconstruction from significant basis vectors
+<sub>JPEG và Fourier — tái tạo ảnh từ các vector cơ sở quan trọng</sub>
+
 <p align="center"><kbd><img src="assets/x1rii78gkxp.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -271,6 +346,9 @@
 <br>
 
 <a id="node-jx76zn7"></a>
+
+###### JPEG and Fourier — 4-pixel example comparing basis efficiency
+<sub>JPEG và Fourier — ví dụ 4 pixel so sánh hiệu quả cơ sở</sub>
 
 <p align="center"><kbd><img src="assets/rfhigxjl7xk.png" width="80%"></kbd></p>
 
@@ -288,6 +366,9 @@
 
 <a id="node-01z44b5"></a>
 
+###### JPEG and Fourier — exploiting temporal correlation in video compression
+<sub>JPEG và Fourier — khai thác tương quan thời gian trong nén video</sub>
+
 <p align="center"><kbd><img src="assets/54p5ff6w68f.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -298,6 +379,9 @@
 <br>
 
 <a id="node-cflgcd3"></a>
+
+###### Wavelet basis — introduction to the Wavelet basis alternative
+<sub>Cơ sở Wavelet — giới thiệu cơ sở Wavelet thay thế</sub>
 
 <p align="center"><kbd><img src="assets/x2oldg9o3i.png" width="80%"></kbd></p>
 
@@ -323,6 +407,9 @@
 
 <a id="node-kavisa7"></a>
 
+###### Wavelet basis — representing an 8-pixel vector in Wavelet basis
+<sub>Cơ sở Wavelet — biểu diễn vector 8 pixel trong cơ sở Wavelet</sub>
+
 <p align="center"><kbd><img src="assets/iby7w3cb8a.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -336,6 +423,9 @@
 
 <a id="node-17s9tc9"></a>
 
+###### Wavelet basis — linear combination of Wavelet basis vectors
+<sub>Cơ sở Wavelet — tổ hợp tuyến tính của các vector cơ sở Wavelet</sub>
+
 <p align="center"><kbd><img src="assets/boc67idh17c.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -346,6 +436,9 @@
 <br>
 
 <a id="node-wpbz2d6"></a>
+
+###### Wavelet basis — lossless change from standard to Wavelet coordinates
+<sub>Cơ sở Wavelet — đổi toạ độ không mất mát từ chuẩn tắc sang Wavelet</sub>
 
 <p align="center"><kbd><img src="assets/rsmu39c6n6b.png" width="80%"></kbd></p>
 
@@ -363,6 +456,9 @@
 
 <a id="node-rbw7y9e"></a>
 
+###### Wavelet basis — matrix formulation p = Wc
+<sub>Cơ sở Wavelet — dạng ma trận p = Wc</sub>
+
 <p align="center"><kbd><img src="assets/9anshnw4vp.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -374,6 +470,9 @@
 
 <a id="node-hwpr989"></a>
 
+###### Wavelet basis — conceptual transition: choose basis vs change of basis
+<sub>Cơ sở Wavelet — chuyển ý niệm: chọn cơ sở so với đổi cơ sở</sub>
+
 <p align="center"><kbd><img src="assets/mjie78mh4a.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -383,6 +482,9 @@
 <br>
 
 <a id="node-fqbza92"></a>
+
+###### Wavelet basis — computing coordinates c = W⁻¹p
+<sub>Cơ sở Wavelet — tính toạ độ c = W⁻¹p</sub>
 
 <p align="center"><kbd><img src="assets/odceo4nknm.png" width="80%"></kbd></p>
 
@@ -394,6 +496,9 @@
 
 <a id="node-thd603k"></a>
 
+###### Wavelet basis — fast computation via FFT and FWT
+<sub>Cơ sở Wavelet — tính toán nhanh qua biến đổi FFT và FWT</sub>
+
 <p align="center"><kbd><img src="assets/6gd4ldho4bg.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -404,6 +509,9 @@
 <br>
 
 <a id="node-x8g6ljz"></a>
+
+###### Wavelet basis — orthogonality of the Wavelet basis vectors
+<sub>Cơ sở Wavelet — tính trực giao của các vector cơ sở Wavelet</sub>
 
 <p align="center"><kbd><img src="assets/2jzs96u57b2.png" width="80%"></kbd></p>
 
@@ -439,6 +547,9 @@
 
 <a id="node-mzy5jhs"></a>
 
+###### Wavelet basis — inverse is transpose for normalized orthogonal W
+<sub>Cơ sở Wavelet — ma trận nghịch đảo là chuyển vị khi W trực chuẩn</sub>
+
 <p align="center"><kbd><img src="assets/xkl1fbzx7g.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -453,6 +564,9 @@
 
 <a id="node-itkfrkf"></a>
 
+###### Wavelet basis — criterion 1 for a good basis: fast inversion
+<sub>Cơ sở Wavelet — tiêu chí 1 cho cơ sở tốt: nghịch đảo nhanh</sub>
+
 <p align="center"><kbd><img src="assets/pbnc83aup1.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -462,6 +576,9 @@
 <br>
 
 <a id="node-g5izq0f"></a>
+
+###### Wavelet basis — criterion 2 for a good basis: energy compaction
+<sub>Cơ sở Wavelet — tiêu chí 2 cho cơ sở tốt: nén năng lượng hiệu quả</sub>
 
 <p align="center"><kbd><img src="assets/pa23sd58en.png" width="80%"></kbd></p>
 
@@ -483,6 +600,9 @@
 
 <a id="node-m284h9m"></a>
 
+###### Wavelet basis — applications in JPEG 2000 and fingerprint compression
+<sub>Cơ sở Wavelet — ứng dụng trong JPEG 2000 và nén vân tay</sub>
+
 <p align="center"><kbd><img src="assets/j2y0yxmjunm.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -493,6 +613,9 @@
 <br>
 
 <a id="node-i30mjry"></a>
+
+###### Change of basis — coordinate conversion formula x = Wc
+<sub>Đổi cơ sở — công thức chuyển đổi toạ độ x = Wc</sub>
 
 <p align="center"><kbd><img src="assets/bpfaqiw8e2c.png" width="80%"></kbd></p>
 
@@ -509,6 +632,9 @@
 <br>
 
 <a id="node-96b8r3w"></a>
+
+###### Change of basis — matrix of transformation T under two different bases
+<sub>Đổi cơ sở — ma trận của ánh xạ T theo hai cơ sở khác nhau</sub>
 
 <p align="center"><kbd><img src="assets/kqiavir1ncq.png" width="80%"></kbd></p>
 
@@ -531,6 +657,9 @@
 
 <a id="node-ffmrr07"></a>
 
+###### Change of basis — similarity relationship B = M⁻¹AM
+<sub>Đổi cơ sở — mối quan hệ đồng dạng B = M⁻¹AM</sub>
+
 <p align="center"><kbd><img src="assets/3xqunl7g9kf.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -546,6 +675,9 @@
 <br>
 
 <a id="node-fmimll0"></a>
+
+###### Change of basis — two consequences: vector coordinates and matrix similarity
+<sub>Đổi cơ sở — hai hệ quả: toạ độ vector và đồng dạng ma trận</sub>
 
 <p align="center"><kbd><img src="assets/neleql6ous.png" width="80%"></kbd></p>
 
@@ -571,6 +703,9 @@
 
 <a id="node-n40ftd5"></a>
 
+###### Matrix of transformation — action on basis vectors determines transformation
+<sub>Ma trận của ánh xạ — tác động lên cơ sở xác định ánh xạ</sub>
+
 <p align="center"><kbd><img src="assets/e1jn0p3k0v.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -590,6 +725,9 @@
 
 <a id="node-m62tpch"></a>
 
+###### Matrix of transformation — linearity property T(Σ cᵢvᵢ) = Σ cᵢT(vᵢ)
+<sub>Ma trận của ánh xạ — tính tuyến tính T(Σ cᵢvᵢ) = Σ cᵢT(vᵢ)</sub>
+
 <p align="center"><kbd><img src="assets/0x95x0sk7qc.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -604,6 +742,9 @@
 <br>
 
 <a id="node-576moj7"></a>
+
+###### Matrix of transformation — columns of A from coordinates of T(vᵢ)
+<sub>Ma trận của ánh xạ — cột của A từ toạ độ của T(vᵢ)</sub>
 
 <p align="center"><kbd><img src="assets/0rih2m2ibnj.png" width="80%"></kbd></p>
 
@@ -638,11 +779,14 @@
 >
 > Từ đó ta có A
 
-**🔗 See also:** [Quy tắc tìm ma trận A](./lecture_30_linear_transformations_and_their_matrices.md#node-pcg8p5q)
+**🔗 See also:** [Construction recipe — column 1: expressing T(v1) in output basis](./lecture_30_linear_transformations_and_their_matrices.md#node-pcg8p5q)
 
 <br>
 
 <a id="node-8tebwkt"></a>
+
+###### Matrix of transformation — summary recipe for constructing matrix A
+<sub>Ma trận của ánh xạ — quy trình tóm tắt xây dựng ma trận A</sub>
 
 <p align="center"><kbd><img src="assets/x1ekha925yi.png" width="80%"></kbd></p>
 
@@ -655,7 +799,8 @@
 
 <a id="node-3y08di6"></a>
 
-###### Matrix in Eigenvector Basis
+###### Eigenvector basis — diagonal representation in eigenvector basis
+<sub>Cơ sở vector riêng — biểu diễn chéo trong cơ sở vector riêng</sub>
 
 <p align="center"><kbd><img src="assets/i0l0x9akcgn.png" width="80%"></kbd></p>
 
@@ -718,11 +863,14 @@
 >
 > Như vậy với một linear transformation T(v) = Ax. Mà ta sử dụng basis vector là eigenvectors của A thì matrix sẽ chính là Λ
 
-**🔗 See also:** [Diagonal Matrix from Eigenvector Basis](./lecture_30_linear_transformations_and_their_matrices.md#node-bq2tfnb)
+**🔗 See also:** [Projection matrix — insight: eigenvector basis produces diagonal matrix Λ](./lecture_30_linear_transformations_and_their_matrices.md#node-bq2tfnb)
 
 <br>
 
 <a id="node-61ytmnz"></a>
+
+###### Eigenvector basis — theoretical optimality vs computational trade-off
+<sub>Cơ sở vector riêng — tính tối ưu lý thuyết và đánh đổi tính toán</sub>
 
 <p align="center"><kbd><img src="assets/2fq8ed7s9ox.png" width="80%"></kbd></p>
 
