@@ -1,6 +1,6 @@
 {
   "title": "Statistical Inference - Casella",
-  "publishedAt": 1796684887640,
+  "publishedAt": 1796762987883,
   "sections": [
     {
       "title": "📋 Overview",
@@ -336,6 +336,14 @@
   "totalNotes": 956,
   "totalImages": 1283,
   "videos": [
+    {
+      "id": "JvKaScaOCAg",
+      "title": "Vì sao phương sai giới hạn của 1/X̄ lại bằng vô cùng?",
+      "uploadedAt": 1796759782407,
+      "at": [
+        "10.1 POINT ESTIMATION"
+      ]
+    },
     {
       "id": "3NWxyJ2ZEG8",
       "title": "Làm sao chứng minh luật Eve Var(X) = E[Var(X|Y)] + Var(E[X|Y])?",
