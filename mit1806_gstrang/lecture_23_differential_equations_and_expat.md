@@ -8,19 +8,72 @@
 
 ### 🗺️ Bản đồ mục này
 
-**9 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**51 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 51 note (bấm để mở)</summary>
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Finding Eigenvalues of a Matrix](#node-jvc5y1h) |
-| 2 | [Differential Equations and Matrix Exponential](#node-7bzf5vx) |
-| 3 | [Geometric and Exponential Power Series](#node-145irtj) |
-| 4 | [Matrix Exponential and Diagonalization](#node-ckdooia) |
-| 5 | [Matrix Exponential Diagonalization](#node-6knut4h) |
-| 6 | [Matrix Exponential Series Expansion](#node-iq9opcv) |
-| 7 | [Matrix Exponential and Diagonalization](#node-nvlbs8p) |
-| 8 | [Matrix Exponential and Diagonalization](#node-4z6si2m) |
-| 9 | [Matrix Exponential and Stability](#node-nu0o4uw) |
+| | **Introduction to differential equations and matrix exponential** · Mở đầu về phương trình vi phân và ma trận mũ |
+| 1 | [Introduction — lecture overview](#node-frh4yc8)<br><sub>Mở đầu — tổng quan bài giảng</sub> |
+| 2 | [Introduction — linear differential systems and matrix exponential](#node-ov815s4)<br><sub>Mở đầu — hệ vi phân tuyến tính và ma trận mũ</sub> |
+| | **Example: 2x2 linear differential system** · Ví dụ: hệ phương trình vi phân tuyến tính 2x2 |
+| 3 | [2x2 system example — initial condition and flow](#node-271jjtl)<br><sub>Ví dụ hệ 2x2 — điều kiện ban đầu và dịch chuyển</sub> |
+| 4 | [2x2 system example — method: eigenvalues and eigenvectors](#node-ndbif9t)<br><sub>Ví dụ hệ 2x2 — phương pháp: trị riêng và vector riêng</sub> |
+| 5 | [2x2 system example — finding eigenvalues via trace and determinant](#node-s4bb6wj)<br><sub>Ví dụ hệ 2x2 — tìm trị riêng qua vết và định thức</sub> |
+| 6 | [2x2 system example — characteristic equation review](#node-jvc5y1h)<br><sub>Ví dụ hệ 2x2 — ôn lại phương trình đặc trưng</sub> |
+| 7 | [2x2 system example — role of eigenvalues in solution](#node-yy0q0vl)<br><sub>Ví dụ hệ 2x2 — vai trò của trị riêng trong nghiệm</sub> |
+| 8 | [2x2 system example — finding eigenvector for λ = 0](#node-oxteisg)<br><sub>Ví dụ hệ 2x2 — tìm vector riêng cho λ = 0</sub> |
+| 9 | [2x2 system example — finding eigenvector for λ = -3](#node-bwe4x6a)<br><sub>Ví dụ hệ 2x2 — tìm vector riêng cho λ = -3</sub> |
+| 10 | [2x2 system example — eigenvector direction and scaling](#node-kqf351m)<br><sub>Ví dụ hệ 2x2 — phương và tỉ lệ của vector riêng</sub> |
+| 11 | [2x2 system example — form of general solution](#node-86f383i)<br><sub>Ví dụ hệ 2x2 — dạng của nghiệm tổng quát</sub> |
+| 12 | [2x2 system example — verifying pure exponential solutions](#node-lcuitud)<br><sub>Ví dụ hệ 2x2 — kiểm tra nghiệm mũ cơ bản</sub> |
+| 13 | [2x2 system example — comparing discrete and continuous systems](#node-d0rdfsb)<br><sub>Ví dụ hệ 2x2 — so sánh hệ rời rạc và liên tục</sub> |
+| 14 | [2x2 system example — assembling the general solution](#node-4zyxvy3)<br><sub>Ví dụ hệ 2x2 — ráp nghiệm tổng quát hoàn chỉnh</sub> |
+| 15 | [2x2 system example — applying initial condition](#node-5qeul7s)<br><sub>Ví dụ hệ 2x2 — áp dụng điều kiện ban đầu</sub> |
+| 16 | [2x2 system example — solving for coefficients c](#node-xwat2so)<br><sub>Ví dụ hệ 2x2 — giải tìm hệ số c</sub> |
+| 17 | [2x2 system example — steady state as t approaches infinity](#node-7bzf5vx)<br><sub>Ví dụ hệ 2x2 — trạng thái dừng khi t tiến tới vô cùng</sub> |
+| | **Stability of linear differential systems** · Tính ổn định của hệ phương trình vi phân tuyến tính |
+| 18 | [System stability — stability condition: re(λ) 0](#node-b85i7xz)<br><sub>Tính ổn định — điều kiện ổn định: re(λ) 0</sub> |
+| 19 | [System stability — exponential decay as t approaches infinity](#node-xcpudvl)<br><sub>Tính ổn định — hàm mũ triệt tiêu khi t tiến tới vô cùng</sub> |
+| 20 | [System stability — complex eigenvalues and magnitude of e^(λt)](#node-mmyq26c)<br><sub>Tính ổn định — trị riêng phức và độ lớn của e^(λt)</sub> |
+| 21 | [System stability — steady state vs blow up](#node-u8hhsmk)<br><sub>Tính ổn định — trạng thái dừng và trạng thái bùng nổ</sub> |
+| 22 | [System stability — 2x2 stability test via trace and det](#node-qo5kxxe)<br><sub>Tính ổn định — kiểm tra hệ 2x2 qua vết và định thức</sub> |
+| | **Decoupling systems via diagonalization** · Tách hệ vi phân bằng phép chéo hóa |
+| 23 | [Decoupling systems — solving workflow overview](#node-k6w3l4c)<br><sub>Tách hệ vi phân — tổng quan các bước giải</sub> |
+| 24 | [Decoupling systems — initial condition matrix form u(0) = Sc](#node-5bnzx9f)<br><sub>Tách hệ vi phân — dạng ma trận điều kiện đầu u(0) = Sc</sub> |
+| 25 | [Decoupling systems — change of variables u = Sv](#node-galcx3o)<br><sub>Tách hệ vi phân — đổi biến u = Sv</sub> |
+| 26 | [Decoupling systems — obtaining uncoupled system dv/dt = Λv](#node-nt7lhdb)<br><sub>Tách hệ vi phân — thu được hệ tách biệt dv/dt = Λv</sub> |
+| 27 | [Decoupling systems — uncoupled scalar equations](#node-3cjhhg2)<br><sub>Tách hệ vi phân — các phương trình vô hướng độc lập</sub> |
+| 28 | [Decoupling systems — exponential solution representation](#node-hm59yue)<br><sub>Tách hệ vi phân — biểu diễn nghiệm dạng hàm mũ</sub> |
+| | **Matrix exponential and diagonalization** · Ma trận mũ và phép chéo hóa |
+| 29 | [Matrix exponential — taylor series definition for e^x](#node-145irtj)<br><sub>Ma trận mũ — định nghĩa chuỗi Taylor cho hàm e^x</sub> |
+| 30 | [Matrix exponential — power series definition of e^(At)](#node-djr7l5a)<br><sub>Ma trận mũ — định nghĩa chuỗi lũy thừa của e^(At)</sub> |
+| 31 | [Matrix exponential — analogy with geometric matrix series](#node-e2gqwl0)<br><sub>Ma trận mũ — tương đồng với chuỗi cấp số nhân ma trận</sub> |
+| 32 | [Matrix exponential — derivative of e^(At)u(0) equals Au(t)](#node-lwzum6q)<br><sub>Ma trận mũ — đạo hàm của e^(At)u(0) bằng Au(t)</sub> |
+| 33 | [Matrix exponential — connecting e^(At) to S e^(Λt) S⁻¹](#node-ckdooia)<br><sub>Ma trận mũ — liên hệ e^(At) với S e^(Λt) S⁻¹</sub> |
+| 34 | [Matrix exponential — central identity e^(At) = S e^(Λt) S⁻¹](#node-6knut4h)<br><sub>Ma trận mũ — đồng nhất thức cốt lõi e^(At) = S e^(Λt) S⁻¹</sub> |
+| 35 | [Matrix exponential — proof (1/3): series expansion of e^(At)](#node-8g3tm95)<br><sub>Ma trận mũ — chứng minh (1/3): khai triển chuỗi e^(At)</sub> |
+| 36 | [Matrix exponential — convergence of matrix power series](#node-iq9opcv)<br><sub>Ma trận mũ — sự hội tụ của chuỗi lũy thừa ma trận</sub> |
+| 37 | [Matrix exponential — proof (2/3): inserting A = SΛS⁻¹](#node-ppybkv6)<br><sub>Ma trận mũ — chứng minh (2/3): đưa A = SΛS⁻¹ vào chuỗi</sub> |
+| 38 | [Matrix exponential — proof (3/3): factoring out S and S⁻¹](#node-nvlbs8p)<br><sub>Ma trận mũ — chứng minh (3/3): đặt thừa số chung S và S⁻¹</sub> |
+| 39 | [Matrix exponential — conclusion of the identity](#node-r5pyiur)<br><sub>Ma trận mũ — kết luận đồng nhất thức</sub> |
+| 40 | [Matrix exponential — requirement of n independent eigenvectors](#node-ykey4bf)<br><sub>Ma trận mũ — điều kiện đủ n vector riêng độc lập</sub> |
+| 41 | [Matrix exponential — diagonal entries of e^(Λt)](#node-q8ql20s)<br><sub>Ma trận mũ — các phần tử đường chéo của e^(Λt)</sub> |
+| 42 | [Matrix exponential — equivalence of solution formulations](#node-qz8n3kq)<br><sub>Ma trận mũ — tính tương đương giữa các cách viết nghiệm</sub> |
+| | **Stability criteria in the complex plane** · Tiêu chuẩn ổn định trên mặt phẳng phức |
+| 43 | [Stability criteria — decay condition via e^(Λt) - 0](#node-4z6si2m)<br><sub>Tiêu chuẩn ổn định — điều kiện triệt tiêu qua e^(Λt) - 0</sub> |
+| 44 | [Stability criteria — negative real part condition Re(λ) 0](#node-nu0o4uw)<br><sub>Tiêu chuẩn ổn định — điều kiện phần thực âm Re(λ) 0</sub> |
+| 45 | [Stability criteria — left half of the complex plane](#node-gjv6zcn)<br><sub>Tiêu chuẩn ổn định — nửa trái của mặt phẳng phức</sub> |
+| 46 | [Stability criteria — discrete unit circle vs continuous half-plane](#node-6ak3ai7)<br><sub>Tiêu chuẩn ổn định — đường tròn đơn vị rời rạc và nửa mặt phẳng</sub> |
+| | **Converting higher-order ODEs to first-order systems** · Chuyển phương trình vi phân cấp cao về hệ cấp một |
+| 47 | [Higher-order ODEs — reducing second-order equation to first-order system](#node-z0rzkh9)<br><sub>PT vi phân cấp cao — hạ bậc phương trình cấp hai về hệ cấp một</sub> |
+| 48 | [Higher-order ODEs — defining vector u and first companion row](#node-rba9hoh)<br><sub>PT vi phân cấp cao — định nghĩa vector u và hàng đầu của ma trận</sub> |
+| 49 | [Higher-order ODEs — completing companion matrix for y'' + by' + ky = 0](#node-5bavnju)<br><sub>PT vi phân cấp cao — hoàn thiện ma trận kèm cho y'' + by' + ky = 0</sub> |
+| 50 | [Higher-order ODEs — generalizing to fifth-order companion matrix](#node-5t5hktu)<br><sub>PT vi phân cấp cao — tổng quát hóa cho ma trận kèm cấp năm</sub> |
+| 51 | [Higher-order ODEs — lecture summary: powers vs exponential](#node-z3evkkw)<br><sub>PT vi phân cấp cao — tóm tắt bài giảng: lũy thừa và hàm mũ</sub> |
+
+</details>
 
 ---
 
@@ -30,11 +83,17 @@
 
 <a id="node-frh4yc8"></a>
 
+## Introduction — lecture overview
+<sub>Mở đầu — tổng quan bài giảng</sub>
+
 <p align="center"><kbd><img src="assets/uxacafc5hsn.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-ov815s4"></a>
+
+### Introduction — linear differential systems and matrix exponential
+<sub>Mở đầu — hệ vi phân tuyến tính và ma trận mũ</sub>
 
 <p align="center"><kbd><img src="assets/u4317aouiq9.png" width="80%"></kbd></p>
 
@@ -58,6 +117,9 @@
 
 <a id="node-271jjtl"></a>
 
+#### 2x2 system example — initial condition and flow
+<sub>Ví dụ hệ 2x2 — điều kiện ban đầu và dịch chuyển</sub>
+
 <p align="center"><kbd><img src="assets/4kz3bdungmm.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -76,6 +138,9 @@
 
 <a id="node-ndbif9t"></a>
 
+##### 2x2 system example — method: eigenvalues and eigenvectors
+<sub>Ví dụ hệ 2x2 — phương pháp: trị riêng và vector riêng</sub>
+
 <p align="center"><kbd><img src="assets/gtueb3lm4md.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -85,6 +150,9 @@
 <br>
 
 <a id="node-s4bb6wj"></a>
+
+###### 2x2 system example — finding eigenvalues via trace and determinant
+<sub>Ví dụ hệ 2x2 — tìm trị riêng qua vết và định thức</sub>
 
 <p align="center"><kbd><img src="assets/oxhxhpr16t.png" width="80%"></kbd></p>
 
@@ -119,7 +187,8 @@
 
 <a id="node-jvc5y1h"></a>
 
-###### Finding Eigenvalues of a Matrix
+###### 2x2 system example — characteristic equation review
+<sub>Ví dụ hệ 2x2 — ôn lại phương trình đặc trưng</sub>
 
 <p align="center"><kbd><img src="assets/ns77m38hq3.png" width="80%"></kbd></p>
 
@@ -146,6 +215,9 @@
 <br>
 
 <a id="node-yy0q0vl"></a>
+
+###### 2x2 system example — role of eigenvalues in solution
+<sub>Ví dụ hệ 2x2 — vai trò của trị riêng trong nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/2ih3eqpzzi5.png" width="80%"></kbd></p>
 
@@ -175,6 +247,9 @@
 <br>
 
 <a id="node-oxteisg"></a>
+
+###### 2x2 system example — finding eigenvector for λ = 0
+<sub>Ví dụ hệ 2x2 — tìm vector riêng cho λ = 0</sub>
 
 <p align="center"><kbd><img src="assets/sozrrl75rva.png" width="80%"></kbd></p>
 
@@ -209,6 +284,9 @@
 
 <a id="node-bwe4x6a"></a>
 
+###### 2x2 system example — finding eigenvector for λ = -3
+<sub>Ví dụ hệ 2x2 — tìm vector riêng cho λ = -3</sub>
+
 <p align="center"><kbd><img src="assets/avww1r8n4fo.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -219,6 +297,9 @@
 <br>
 
 <a id="node-kqf351m"></a>
+
+###### 2x2 system example — eigenvector direction and scaling
+<sub>Ví dụ hệ 2x2 — phương và tỉ lệ của vector riêng</sub>
 
 <p align="center"><kbd><img src="assets/4c8rvb5zs3f.png" width="80%"></kbd></p>
 
@@ -244,11 +325,14 @@
 > eigenvectors thật ra ta đang quan tâm phương, không
 > quan tâm hướng
 
-**🔗 See also:** [linked note](#node-xwat2so)
+**🔗 See also:** [2x2 system example — solving for coefficients c](#node-xwat2so)
 
 <br>
 
 <a id="node-86f383i"></a>
+
+###### 2x2 system example — form of general solution
+<sub>Ví dụ hệ 2x2 — dạng của nghiệm tổng quát</sub>
 
 <p align="center"><kbd><img src="assets/yksnvjefi6.png" width="80%"></kbd></p>
 
@@ -264,6 +348,9 @@
 <br>
 
 <a id="node-lcuitud"></a>
+
+###### 2x2 system example — verifying pure exponential solutions
+<sub>Ví dụ hệ 2x2 — kiểm tra nghiệm mũ cơ bản</sub>
 
 <p align="center"><kbd><img src="assets/27dqg3ztj6j.png" width="80%"></kbd></p>
 
@@ -326,6 +413,9 @@
 
 <a id="node-d0rdfsb"></a>
 
+###### 2x2 system example — comparing discrete and continuous systems
+<sub>Ví dụ hệ 2x2 — so sánh hệ rời rạc và liên tục</sub>
+
 <p align="center"><kbd><img src="assets/d6zyx3jgfo9.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -341,6 +431,9 @@
 
 <a id="node-4zyxvy3"></a>
 
+###### 2x2 system example — assembling the general solution
+<sub>Ví dụ hệ 2x2 — ráp nghiệm tổng quát hoàn chỉnh</sub>
+
 <p align="center"><kbd><img src="assets/vxw3ilw74ye.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -352,6 +445,9 @@
 
 <a id="node-5qeul7s"></a>
 
+###### 2x2 system example — applying initial condition
+<sub>Ví dụ hệ 2x2 — áp dụng điều kiện ban đầu</sub>
+
 <p align="center"><kbd><img src="assets/lnsh2phbzb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -361,6 +457,9 @@
 <br>
 
 <a id="node-xwat2so"></a>
+
+###### 2x2 system example — solving for coefficients c
+<sub>Ví dụ hệ 2x2 — giải tìm hệ số c</sub>
 
 <p align="center"><kbd><img src="assets/wr8l77s7kp.png" width="80%"></kbd></p>
 
@@ -376,13 +475,14 @@
 >
 > ta tìm được c: **c1 = c2 = 1/3**
 
-**🔗 See also:** [linked note](#node-kqf351m)
+**🔗 See also:** [2x2 system example — eigenvector direction and scaling](#node-kqf351m)
 
 <br>
 
 <a id="node-7bzf5vx"></a>
 
-###### Differential Equations and Matrix Exponential
+###### 2x2 system example — steady state as t approaches infinity
+<sub>Ví dụ hệ 2x2 — trạng thái dừng khi t tiến tới vô cùng</sub>
 
 <p align="center"><kbd><img src="assets/r9txmszicd9.png" width="80%"></kbd></p>
 
@@ -431,11 +531,14 @@
 >
 > Và **eigenvalue sẽ cho ta biết điều đó**
 
-**🔗 See also:** [linked note](#node-qz8n3kq)
+**🔗 See also:** [Matrix exponential — equivalence of solution formulations](#node-qz8n3kq)
 
 <br>
 
 <a id="node-b85i7xz"></a>
+
+###### System stability — stability condition: re(λ) 0
+<sub>Tính ổn định — điều kiện ổn định: re(λ) 0</sub>
 
 <p align="center"><kbd><img src="assets/2yz0z0du8s8.png" width="80%"></kbd></p>
 
@@ -460,6 +563,9 @@
 
 <a id="node-xcpudvl"></a>
 
+###### System stability — exponential decay as t approaches infinity
+<sub>Tính ổn định — hàm mũ triệt tiêu khi t tiến tới vô cùng</sub>
+
 <p align="center"><kbd><img src="assets/e7e82c4f7vi.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -468,6 +574,9 @@
 <br>
 
 <a id="node-mmyq26c"></a>
+
+###### System stability — complex eigenvalues and magnitude of e^(λt)
+<sub>Tính ổn định — trị riêng phức và độ lớn của e^(λt)</sub>
 
 <p align="center"><kbd><img src="assets/l90xax1xkd8.png" width="80%"></kbd></p>
 
@@ -502,6 +611,9 @@
 
 <a id="node-u8hhsmk"></a>
 
+###### System stability — steady state vs blow up
+<sub>Tính ổn định — trạng thái dừng và trạng thái bùng nổ</sub>
+
 <p align="center"><kbd><img src="assets/9qwdh56o8yh.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -515,11 +627,14 @@
 > Và trạng thái **BLOW UP** sẽ xảy ra nếu **MỌI EIGENVALUES
 > CÓ GIÁ TRỊ DƯƠNG**
 
-**🔗 See also:** [linked note](./lecture_24_markow_matrices_fourier_series.md#node-6ie64kz)
+**🔗 See also:** [Markov matrices — steady state conditions in ODEs vs matrix powers](./lecture_24_markow_matrices_fourier_series.md#node-6ie64kz)
 
 <br>
 
 <a id="node-qo5kxxe"></a>
+
+###### System stability — 2x2 stability test via trace and det
+<sub>Tính ổn định — kiểm tra hệ 2x2 qua vết và định thức</sub>
 
 <p align="center"><kbd><img src="assets/zg9w6vx168r.png" width="80%"></kbd></p>
 
@@ -545,6 +660,9 @@
 
 <a id="node-k6w3l4c"></a>
 
+###### Decoupling systems — solving workflow overview
+<sub>Tách hệ vi phân — tổng quan các bước giải</sub>
+
 <p align="center"><kbd><img src="assets/0byw9p8qtog.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -556,6 +674,9 @@
 
 <a id="node-5bnzx9f"></a>
 
+###### Decoupling systems — initial condition matrix form u(0) = Sc
+<sub>Tách hệ vi phân — dạng ma trận điều kiện đầu u(0) = Sc</sub>
+
 <p align="center"><kbd><img src="assets/3n6sqzs548i.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -565,6 +686,9 @@
 <br>
 
 <a id="node-galcx3o"></a>
+
+###### Decoupling systems — change of variables u = Sv
+<sub>Tách hệ vi phân — đổi biến u = Sv</sub>
 
 <p align="center"><kbd><img src="assets/wqklbi74m5.png" width="80%"></kbd></p>
 
@@ -622,6 +746,9 @@
 
 <a id="node-nt7lhdb"></a>
 
+###### Decoupling systems — obtaining uncoupled system dv/dt = Λv
+<sub>Tách hệ vi phân — thu được hệ tách biệt dv/dt = Λv</sub>
+
 <p align="center"><kbd><img src="assets/elw7probnx8.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -640,6 +767,9 @@
 
 <a id="node-3cjhhg2"></a>
 
+###### Decoupling systems — uncoupled scalar equations
+<sub>Tách hệ vi phân — các phương trình vô hướng độc lập</sub>
+
 <p align="center"><kbd><img src="assets/dc0hp35w16.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -649,6 +779,9 @@
 <br>
 
 <a id="node-hm59yue"></a>
+
+###### Decoupling systems — exponential solution representation
+<sub>Tách hệ vi phân — biểu diễn nghiệm dạng hàm mũ</sub>
 
 <p align="center"><kbd><img src="assets/zui9w2snnve.png" width="80%"></kbd></p>
 
@@ -676,7 +809,8 @@
 
 <a id="node-145irtj"></a>
 
-###### Geometric and Exponential Power Series
+###### Matrix exponential — taylor series definition for e^x
+<sub>Ma trận mũ — định nghĩa chuỗi Taylor cho hàm e^x</sub>
 
 <p align="center"><kbd><img src="assets/fnatzx7jpyq.png" width="80%"></kbd></p>
 
@@ -759,6 +893,9 @@
 
 <a id="node-djr7l5a"></a>
 
+###### Matrix exponential — power series definition of e^(At)
+<sub>Ma trận mũ — định nghĩa chuỗi lũy thừa của e^(At)</sub>
+
 <p align="center"><kbd><img src="assets/noz0goq3kvl.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -769,6 +906,9 @@
 
 <a id="node-e2gqwl0"></a>
 
+###### Matrix exponential — analogy with geometric matrix series
+<sub>Ma trận mũ — tương đồng với chuỗi cấp số nhân ma trận</sub>
+
 <p align="center"><kbd><img src="assets/0wp0mdqrimrl.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -778,6 +918,9 @@
 <br>
 
 <a id="node-lwzum6q"></a>
+
+###### Matrix exponential — derivative of e^(At)u(0) equals Au(t)
+<sub>Ma trận mũ — đạo hàm của e^(At)u(0) bằng Au(t)</sub>
 
 <p align="center"><kbd><img src="assets/s4lhdj6ctgg.png" width="80%"></kbd></p>
 
@@ -870,13 +1013,14 @@
 > Cho nên tương tự với phương trình dv(t)/dt = Λv thì
 > v(t) = e^Λt v(0) CŨNG LÀ NGHIỆM TỔNG QUÁT
 
-**🔗 See also:** [linked note](#node-qz8n3kq)
+**🔗 See also:** [Matrix exponential — equivalence of solution formulations](#node-qz8n3kq)
 
 <br>
 
 <a id="node-ckdooia"></a>
 
-###### Matrix Exponential and Diagonalization
+###### Matrix exponential — connecting e^(At) to S e^(Λt) S⁻¹
+<sub>Ma trận mũ — liên hệ e^(At) với S e^(Λt) S⁻¹</sub>
 
 <p align="center"><kbd><img src="assets/rxpozxm0xmr.png" width="80%"></kbd></p>
 
@@ -896,7 +1040,8 @@
 
 <a id="node-6knut4h"></a>
 
-###### Matrix Exponential Diagonalization
+###### Matrix exponential — central identity e^(At) = S e^(Λt) S⁻¹
+<sub>Ma trận mũ — đồng nhất thức cốt lõi e^(At) = S e^(Λt) S⁻¹</sub>
 
 <p align="center"><kbd><img src="assets/ujtiq4m2fvn.png" width="80%"></kbd></p>
 
@@ -906,6 +1051,9 @@
 <br>
 
 <a id="node-8g3tm95"></a>
+
+###### Matrix exponential — proof (1/3): series expansion of e^(At)
+<sub>Ma trận mũ — chứng minh (1/3): khai triển chuỗi e^(At)</sub>
 
 <p align="center"><kbd><img src="assets/eq3niocyeec.png" width="80%"></kbd></p>
 
@@ -918,7 +1066,8 @@
 
 <a id="node-iq9opcv"></a>
 
-###### Matrix Exponential Series Expansion
+###### Matrix exponential — convergence of matrix power series
+<sub>Ma trận mũ — sự hội tụ của chuỗi lũy thừa ma trận</sub>
 
 <p align="center"><kbd><img src="assets/lr1s9vywy8q.png" width="80%"></kbd></p>
 
@@ -928,6 +1077,9 @@
 <br>
 
 <a id="node-ppybkv6"></a>
+
+###### Matrix exponential — proof (2/3): inserting A = SΛS⁻¹
+<sub>Ma trận mũ — chứng minh (2/3): đưa A = SΛS⁻¹ vào chuỗi</sub>
 
 <p align="center"><kbd><img src="assets/95azaure24p.png" width="80%"></kbd></p>
 
@@ -939,7 +1091,8 @@
 
 <a id="node-nvlbs8p"></a>
 
-###### Matrix Exponential and Diagonalization
+###### Matrix exponential — proof (3/3): factoring out S and S⁻¹
+<sub>Ma trận mũ — chứng minh (3/3): đặt thừa số chung S và S⁻¹</sub>
 
 <p align="center"><kbd><img src="assets/wi0ycm7vsuh.png" width="80%"></kbd></p>
 
@@ -1018,11 +1171,14 @@
 >
 > Vậy **e^At = Se^ΛtS⁻¹**
 
-**🔗 See also:** [linked note](#node-qz8n3kq)
+**🔗 See also:** [Matrix exponential — equivalence of solution formulations](#node-qz8n3kq)
 
 <br>
 
 <a id="node-r5pyiur"></a>
+
+###### Matrix exponential — conclusion of the identity
+<sub>Ma trận mũ — kết luận đồng nhất thức</sub>
 
 <p align="center"><kbd><img src="assets/e1x98syufbc.png" width="80%"></kbd></p>
 
@@ -1032,6 +1188,9 @@
 <br>
 
 <a id="node-ykey4bf"></a>
+
+###### Matrix exponential — requirement of n independent eigenvectors
+<sub>Ma trận mũ — điều kiện đủ n vector riêng độc lập</sub>
 
 <p align="center"><kbd><img src="assets/6ekpqy8o5rv.png" width="80%"></kbd></p>
 
@@ -1044,6 +1203,9 @@
 
 <a id="node-q8ql20s"></a>
 
+###### Matrix exponential — diagonal entries of e^(Λt)
+<sub>Ma trận mũ — các phần tử đường chéo của e^(Λt)</sub>
+
 <p align="center"><kbd><img src="assets/6ge9opp79km.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -1053,6 +1215,9 @@
 <br>
 
 <a id="node-qz8n3kq"></a>
+
+###### Matrix exponential — equivalence of solution formulations
+<sub>Ma trận mũ — tính tương đương giữa các cách viết nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/v8j486n1dhs.png" width="80%"></kbd></p>
 
@@ -1082,13 +1247,14 @@
 > thì đây cũng chính là **S × e^(Λt)*c**, với S là eigenvector matrix,
 > Λ là eigenvalues diagonal matrix và c là (c1 c2)
 
-**🔗 See also:** [linked note](#node-lwzum6q) · [Matrix Exponential and Diagonalization](#node-nvlbs8p) · [Differential Equations and Matrix Exponential](#node-7bzf5vx)
+**🔗 See also:** [Matrix exponential — derivative of e^(At)u(0) equals Au(t)](#node-lwzum6q) · [Matrix exponential — proof (3/3): factoring out S and S⁻¹](#node-nvlbs8p) · [2x2 system example — steady state as t approaches infinity](#node-7bzf5vx)
 
 <br>
 
 <a id="node-4z6si2m"></a>
 
-###### Matrix Exponential and Diagonalization
+###### Stability criteria — decay condition via e^(Λt) - 0
+<sub>Tiêu chuẩn ổn định — điều kiện triệt tiêu qua e^(Λt) - 0</sub>
 
 <p align="center"><kbd><img src="assets/7g3pd9o1p.png" width="80%"></kbd></p>
 
@@ -1124,7 +1290,8 @@
 
 <a id="node-nu0o4uw"></a>
 
-###### Matrix Exponential and Stability
+###### Stability criteria — negative real part condition Re(λ) 0
+<sub>Tiêu chuẩn ổn định — điều kiện phần thực âm Re(λ) 0</sub>
 
 <p align="center"><kbd><img src="assets/7kyauokxu0c.png" width="80%"></kbd></p>
 
@@ -1135,6 +1302,9 @@
 <br>
 
 <a id="node-gjv6zcn"></a>
+
+###### Stability criteria — left half of the complex plane
+<sub>Tiêu chuẩn ổn định — nửa trái của mặt phẳng phức</sub>
 
 <p align="center"><kbd><img src="assets/ssm5ymwc9xm.png" width="80%"></kbd></p>
 
@@ -1147,6 +1317,9 @@
 
 <a id="node-6ak3ai7"></a>
 
+###### Stability criteria — discrete unit circle vs continuous half-plane
+<sub>Tiêu chuẩn ổn định — đường tròn đơn vị rời rạc và nửa mặt phẳng</sub>
+
 <p align="center"><kbd><img src="assets/cp4d9saj1sc.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -1156,6 +1329,9 @@
 <br>
 
 <a id="node-z0rzkh9"></a>
+
+###### Higher-order ODEs — reducing second-order equation to first-order system
+<sub>PT vi phân cấp cao — hạ bậc phương trình cấp hai về hệ cấp một</sub>
 
 <p align="center"><kbd><img src="assets/8d4zl9git3d.png" width="80%"></kbd></p>
 
@@ -1172,6 +1348,9 @@
 <br>
 
 <a id="node-rba9hoh"></a>
+
+###### Higher-order ODEs — defining vector u and first companion row
+<sub>PT vi phân cấp cao — định nghĩa vector u và hàng đầu của ma trận</sub>
 
 <p align="center"><kbd><img src="assets/gdihpz8axye.png" width="80%"></kbd></p>
 
@@ -1194,6 +1373,9 @@
 <br>
 
 <a id="node-5bavnju"></a>
+
+###### Higher-order ODEs — completing companion matrix for y'' + by' + ky = 0
+<sub>PT vi phân cấp cao — hoàn thiện ma trận kèm cho y'' + by' + ky = 0</sub>
 
 <p align="center"><kbd><img src="assets/e582zwedzks.png" width="80%"></kbd></p>
 
@@ -1223,6 +1405,9 @@
 
 <a id="node-5t5hktu"></a>
 
+###### Higher-order ODEs — generalizing to fifth-order companion matrix
+<sub>PT vi phân cấp cao — tổng quát hóa cho ma trận kèm cấp năm</sub>
+
 <p align="center"><kbd><img src="assets/vx3ilofj47l.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -1240,6 +1425,9 @@
 <br>
 
 <a id="node-z3evkkw"></a>
+
+###### Higher-order ODEs — lecture summary: powers vs exponential
+<sub>PT vi phân cấp cao — tóm tắt bài giảng: lũy thừa và hàm mũ</sub>
 
 <p align="center"><kbd><img src="assets/bs9g5aweb6a.png" width="80%"></kbd></p>
 
