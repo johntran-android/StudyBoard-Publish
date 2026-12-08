@@ -8,16 +8,54 @@
 
 ### 🗺️ Bản đồ mục này
 
-**6 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**32 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 32 note (bấm để mở)</summary>
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Projection Matrix onto a Line](#node-ge3wmw6) |
-| 2 | [Projection Matrix onto a Line](#node-gmnip5m) |
-| 3 | [Matrix Powers and Eigenvectors](#node-3ifjnod) |
-| 4 | [Invertibility and Matrix Eigenvalues](#node-wyk6l73) |
-| 5 | [Determinant Recurrence Relation Matrix](#node-99gi8o9) |
-| 6 | [Projection Matrix onto Column Space](#node-36lm40b) |
+| | **Problem 1 — Projection matrix onto a line and its eigenvalues** · Bài toán 1 — Ma trận chiếu lên đường thẳng và trị riêng |
+| 1 | [Projection onto a line — problem statement](#node-uijan80)<br><sub>Chiếu lên đường thẳng — đề bài</sub> |
+| 2 | [Projection onto a line — derivation of projection matrix formula](#node-ge3wmw6)<br><sub>Chiếu lên đường thẳng — thiết lập công thức ma trận chiếu</sub> |
+| 3 | [Projection onto a line — rank 1 and zero eigenvalue](#node-gmnip5m)<br><sub>Chiếu lên đường thẳng — hạng 1 và trị riêng bằng 0</sub> |
+| 4 | [Projection onto a line — two independent eigenvectors for λ = 0](#node-4bepy66)<br><sub>Chiếu lên đường thẳng — hai vectơ riêng độc lập ứng với λ = 0</sub> |
+| 5 | [Projection onto a line — third eigenvalue λ = 1 and eigenvector a](#node-q396o7e)<br><sub>Chiếu lên đường thẳng — trị riêng thứ ba λ = 1 và vectơ riêng a</sub> |
+| | **Problem 1 — Iteration u_{k+1} = P u_k and matrix powers** · Bài toán 1 — Phép lặp u_{k+1} = P u_k và lũy thừa ma trận |
+| 6 | [Projection matrix powers — iteration problem statement](#node-qmj1hdn)<br><sub>Lũy thừa ma trận chiếu — phát biểu bài toán phép lặp</sub> |
+| 7 | [Projection matrix powers — invariance from idempotence P² = P](#node-oleda4a)<br><sub>Lũy thừa ma trận chiếu — tính bất biến từ tính lũy đẳng P² = P</sub> |
+| 8 | [Projection matrix powers — comparison with general diagonalizable matrix](#node-07wgnuv)<br><sub>Lũy thừa ma trận chiếu — so sánh với ma trận chéo hóa được tổng quát</sub> |
+| 9 | [Projection matrix powers — formula for powers via eigenvectors](#node-3ifjnod)<br><sub>Lũy thừa ma trận chiếu — công thức lũy thừa qua vectơ riêng</sub> |
+| | **Problem 2 — Fitting a line through the origin by least squares** · Bài toán 2 — Khớp đường thẳng qua gốc tọa độ bằng bình phương tối thiểu |
+| 10 | [Line through origin — problem formulation y = Dt](#node-9yqh7mf)<br><sub>Đường thẳng qua gốc — thiết lập bài toán y = Dt</sub> |
+| 11 | [Line through origin — inconsistency of the exact system](#node-q9mi5c0)<br><sub>Đường thẳng qua gốc — sự vô nghiệm của hệ phương trình đúng</sub> |
+| 12 | [Line through origin — best fit coefficient via normal equation](#node-u8ok8h4)<br><sub>Đường thẳng qua gốc — hệ số khớp tối ưu qua phương trình chuẩn tắc</sub> |
+| | **Problem 3 — Gram-Schmidt orthogonalisation of two vectors** · Bài toán 3 — Trực giao hóa Gram-Schmidt cho hai vectơ |
+| 13 | [Gram-Schmidt — orthogonalising two vectors in a plane](#node-j1ko5h3)<br><sub>Gram-Schmidt — trực giao hóa hai vectơ trong một mặt phẳng</sub> |
+| | **Problem 4 — Eigenvalues, invertibility, determinant, and trace** · Bài toán 4 — Trị riêng, tính khả nghịch, định thức và vết |
+| 14 | [Eigenvalue properties — condition for invertibility via eigenvalues](#node-rsiq9tw)<br><sub>Tính chất trị riêng — điều kiện khả nghịch qua các trị riêng</sub> |
+| 15 | [Eigenvalue properties — determinant and eigenvalues of A⁻¹](#node-wyk6l73)<br><sub>Tính chất trị riêng — định thức và trị riêng của A⁻¹</sub> |
+| 16 | [Eigenvalue properties — instructor confirmation on A⁻¹](#node-lrwb4ol)<br><sub>Tính chất trị riêng — giảng viên xác nhận kết quả cho A⁻¹</sub> |
+| 17 | [Eigenvalue properties — trace and eigenvalues of A + I](#node-gxku64c)<br><sub>Tính chất trị riêng — vết và trị riêng của A + I</sub> |
+| 18 | [Eigenvalue properties — instructor confirmation on A + I](#node-m9pj4qa)<br><sub>Tính chất trị riêng — giảng viên xác nhận kết quả cho A + I</sub> |
+| | **Problem 5 — Tridiagonal determinant recurrence and complex eigenvalues** · Bài toán 5 — Hệ thức truy hồi định thức ma trận tam đường chéo và trị riêng phức |
+| 19 | [Determinant recurrence — tridiagonal matrix setup](#node-1e0nont)<br><sub>Truy hồi định thức — thiết lập ma trận tam đường chéo</sub> |
+| 20 | [Determinant recurrence — derivation of recurrence relation](#node-141blf1)<br><sub>Truy hồi định thức — thiết lập hệ thức truy hồi</sub> |
+| 21 | [Determinant recurrence — conversion to first-order matrix system](#node-zwtud24)<br><sub>Truy hồi định thức — chuyển về hệ phương trình ma trận bậc nhất</sub> |
+| 22 | [Determinant recurrence — companion matrix structure](#node-s6smmh5)<br><sub>Truy hồi định thức — cấu trúc ma trận kèm</sub> |
+| 23 | [Determinant recurrence — complex eigenvalues of recurrence matrix](#node-99gi8o9)<br><sub>Truy hồi định thức — trị riêng phức của ma trận truy hồi</sub> |
+| 24 | [Determinant recurrence — polar form on the unit circle](#node-ab7ejeu)<br><sub>Truy hồi định thức — dạng lượng giác trên đường tròn đơn vị</sub> |
+| 25 | [Determinant recurrence — periodicity from λ⁶ = 1](#node-gc3u4vm)<br><sub>Truy hồi định thức — tính tuần hoàn từ λ⁶ = 1</sub> |
+| | **Problem 6 — Singularity and eigenvalues of matrix A₃** · Bài toán 6 — Tính suy biến và trị riêng của ma trận A₃ |
+| 26 | [Matrix A₃ — singularity and determinant](#node-36lm40b)<br><sub>Ma trận A₃ — tính suy biến và định thức</sub> |
+| 27 | [Matrix A₃ — characteristic equation setup](#node-f3inug2)<br><sub>Ma trận A₃ — thiết lập phương trình đặc trưng</sub> |
+| 28 | [Matrix A₃ — calculating eigenvalues](#node-msq6u20)<br><sub>Ma trận A₃ — tính toán các trị riêng</sub> |
+| 29 | [Matrix A₃ — verification via trace](#node-q7bgddh)<br><sub>Ma trận A₃ — kiểm tra lại qua vết</sub> |
+| | **Problem 7 — Projection matrix onto the column space of A₄** · Bài toán 7 — Ma trận chiếu lên không gian cột của A₄ |
+| 30 | [Projection onto C(A₄) — full rank implies P = I](#node-af0ob7i)<br><sub>Chiếu lên C(A₄) — hạng đủ dẫn đến P = I</sub> |
+| 31 | [Projection onto C(A₄) — computing det(A₄) to confirm non-singularity](#node-rsvfkh0)<br><sub>Chiếu lên C(A₄) — tính det(A₄) để xác nhận không suy biến</sub> |
+| 32 | [Projection onto C(A₄) — instructor confirmation that P = I](#node-dzldu45)<br><sub>Chiếu lên C(A₄) — giảng viên xác nhận P = I</sub> |
+
+</details>
 
 ---
 
@@ -27,13 +65,17 @@
 
 <a id="node-uijan80"></a>
 
+## Projection onto a line — problem statement
+<sub>Chiếu lên đường thẳng — đề bài</sub>
+
 <p align="center"><kbd><img src="assets/j3c5zsv5xfe.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-ge3wmw6"></a>
 
-### Projection Matrix onto a Line
+### Projection onto a line — derivation of projection matrix formula
+<sub>Chiếu lên đường thẳng — thiết lập công thức ma trận chiếu</sub>
 
 <p align="center"><kbd><img src="assets/va1w5mrhx3.png" width="80%"></kbd></p>
 
@@ -91,7 +133,8 @@
 
 <a id="node-gmnip5m"></a>
 
-#### Projection Matrix onto a Line
+#### Projection onto a line — rank 1 and zero eigenvalue
+<sub>Chiếu lên đường thẳng — hạng 1 và trị riêng bằng 0</sub>
 
 <p align="center"><kbd><img src="assets/40w2g18g9qu.png" width="80%"></kbd></p>
 
@@ -117,6 +160,9 @@
 <br>
 
 <a id="node-4bepy66"></a>
+
+##### Projection onto a line — two independent eigenvectors for λ = 0
+<sub>Chiếu lên đường thẳng — hai vectơ riêng độc lập ứng với λ = 0</sub>
 
 <p align="center"><kbd><img src="assets/tyxi7knhiu.png" width="80%"></kbd></p>
 
@@ -148,6 +194,9 @@
 <br>
 
 <a id="node-q396o7e"></a>
+
+###### Projection onto a line — third eigenvalue λ = 1 and eigenvector a
+<sub>Chiếu lên đường thẳng — trị riêng thứ ba λ = 1 và vectơ riêng a</sub>
 
 <p align="center"><kbd><img src="assets/4xkg44cx0j6.png" width="80%"></kbd></p>
 
@@ -241,6 +290,9 @@
 
 <a id="node-qmj1hdn"></a>
 
+###### Projection matrix powers — iteration problem statement
+<sub>Lũy thừa ma trận chiếu — phát biểu bài toán phép lặp</sub>
+
 <p align="center"><kbd><img src="assets/splvjl59cy.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -250,6 +302,9 @@
 <br>
 
 <a id="node-oleda4a"></a>
+
+###### Projection matrix powers — invariance from idempotence P² = P
+<sub>Lũy thừa ma trận chiếu — tính bất biến từ tính lũy đẳng P² = P</sub>
 
 <p align="center"><kbd><img src="assets/onpngbv1nb.png" width="80%"></kbd></p>
 
@@ -272,6 +327,9 @@
 <br>
 
 <a id="node-07wgnuv"></a>
+
+###### Projection matrix powers — comparison with general diagonalizable matrix
+<sub>Lũy thừa ma trận chiếu — so sánh với ma trận chéo hóa được tổng quát</sub>
 
 <p align="center"><kbd><img src="assets/qzq3tpllqa.png" width="80%"></kbd></p>
 
@@ -310,7 +368,8 @@
 
 <a id="node-3ifjnod"></a>
 
-###### Matrix Powers and Eigenvectors
+###### Projection matrix powers — formula for powers via eigenvectors
+<sub>Lũy thừa ma trận chiếu — công thức lũy thừa qua vectơ riêng</sub>
 
 <p align="center"><kbd><img src="assets/114pcnqp80m.png" width="80%"></kbd></p>
 
@@ -327,6 +386,9 @@
 
 <a id="node-9yqh7mf"></a>
 
+###### Line through origin — problem formulation y = Dt
+<sub>Đường thẳng qua gốc — thiết lập bài toán y = Dt</sub>
+
 <p align="center"><kbd><img src="assets/jirqaxb7ahh.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -341,6 +403,9 @@
 <br>
 
 <a id="node-q9mi5c0"></a>
+
+###### Line through origin — inconsistency of the exact system
+<sub>Đường thẳng qua gốc — sự vô nghiệm của hệ phương trình đúng</sub>
 
 <p align="center"><kbd><img src="assets/dm93aqj1oih.png" width="80%"></kbd></p>
 
@@ -410,6 +475,9 @@
 
 <a id="node-u8ok8h4"></a>
 
+###### Line through origin — best fit coefficient via normal equation
+<sub>Đường thẳng qua gốc — hệ số khớp tối ưu qua phương trình chuẩn tắc</sub>
+
 <p align="center"><kbd><img src="assets/6j9k1svpa76.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -452,6 +520,9 @@
 
 <a id="node-j1ko5h3"></a>
 
+###### Gram-Schmidt — orthogonalising two vectors in a plane
+<sub>Gram-Schmidt — trực giao hóa hai vectơ trong một mặt phẳng</sub>
+
 <p align="center"><kbd><img src="assets/o4puij0v67.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -473,6 +544,9 @@
 <br>
 
 <a id="node-rsiq9tw"></a>
+
+###### Eigenvalue properties — condition for invertibility via eigenvalues
+<sub>Tính chất trị riêng — điều kiện khả nghịch qua các trị riêng</sub>
 
 <p align="center"><kbd><img src="assets/m7pkrg3nlej.png" width="80%"></kbd></p>
 
@@ -534,7 +608,8 @@
 
 <a id="node-wyk6l73"></a>
 
-###### Invertibility and Matrix Eigenvalues
+###### Eigenvalue properties — determinant and eigenvalues of A⁻¹
+<sub>Tính chất trị riêng — định thức và trị riêng của A⁻¹</sub>
 
 <p align="center"><kbd><img src="assets/yo7j3n144zc.png" width="80%"></kbd></p>
 
@@ -605,6 +680,9 @@
 
 <a id="node-lrwb4ol"></a>
 
+###### Eigenvalue properties — instructor confirmation on A⁻¹
+<sub>Tính chất trị riêng — giảng viên xác nhận kết quả cho A⁻¹</sub>
+
 <p align="center"><kbd><img src="assets/ef7u7bx6a0m.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -613,6 +691,9 @@
 <br>
 
 <a id="node-gxku64c"></a>
+
+###### Eigenvalue properties — trace and eigenvalues of A + I
+<sub>Tính chất trị riêng — vết và trị riêng của A + I</sub>
 
 <p align="center"><kbd><img src="assets/mag4u121ubk.png" width="80%"></kbd></p>
 
@@ -651,6 +732,9 @@
 
 <a id="node-m9pj4qa"></a>
 
+###### Eigenvalue properties — instructor confirmation on A + I
+<sub>Tính chất trị riêng — giảng viên xác nhận kết quả cho A + I</sub>
+
 <p align="center"><kbd><img src="assets/cjjhcd6tbhj.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -660,11 +744,17 @@
 
 <a id="node-1e0nont"></a>
 
+###### Determinant recurrence — tridiagonal matrix setup
+<sub>Truy hồi định thức — thiết lập ma trận tam đường chéo</sub>
+
 <p align="center"><kbd><img src="assets/hrigbccoyx.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-141blf1"></a>
+
+###### Determinant recurrence — derivation of recurrence relation
+<sub>Truy hồi định thức — thiết lập hệ thức truy hồi</sub>
 
 <p align="center"><kbd><img src="assets/1i6a8fox1swj.png" width="80%"></kbd></p>
 
@@ -699,6 +789,9 @@
 
 <a id="node-zwtud24"></a>
 
+###### Determinant recurrence — conversion to first-order matrix system
+<sub>Truy hồi định thức — chuyển về hệ phương trình ma trận bậc nhất</sub>
+
 <p align="center"><kbd><img src="assets/bwwnfbw4l99.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -710,13 +803,17 @@
 
 <a id="node-s6smmh5"></a>
 
+###### Determinant recurrence — companion matrix structure
+<sub>Truy hồi định thức — cấu trúc ma trận kèm</sub>
+
 <p align="center"><kbd><img src="assets/1biagn5sbqp.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-99gi8o9"></a>
 
-###### Determinant Recurrence Relation Matrix
+###### Determinant recurrence — complex eigenvalues of recurrence matrix
+<sub>Truy hồi định thức — trị riêng phức của ma trận truy hồi</sub>
 
 <p align="center"><kbd><img src="assets/t8f84a41og.png" width="80%"></kbd></p>
 
@@ -809,6 +906,9 @@
 
 <a id="node-ab7ejeu"></a>
 
+###### Determinant recurrence — polar form on the unit circle
+<sub>Truy hồi định thức — dạng lượng giác trên đường tròn đơn vị</sub>
+
 <p align="center"><kbd><img src="assets/134vax32x7j.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -884,6 +984,9 @@
 
 <a id="node-gc3u4vm"></a>
 
+###### Determinant recurrence — periodicity from λ⁶ = 1
+<sub>Truy hồi định thức — tính tuần hoàn từ λ⁶ = 1</sub>
+
 <p align="center"><kbd><img src="assets/mtumifqui5q.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -952,7 +1055,8 @@
 
 <a id="node-36lm40b"></a>
 
-###### Projection Matrix onto Column Space
+###### Matrix A₃ — singularity and determinant
+<sub>Ma trận A₃ — tính suy biến và định thức</sub>
 
 <p align="center"><kbd><img src="assets/hi2sxdpvers.png" width="80%"></kbd></p>
 
@@ -1100,6 +1204,9 @@
 
 <a id="node-f3inug2"></a>
 
+###### Matrix A₃ — characteristic equation setup
+<sub>Ma trận A₃ — thiết lập phương trình đặc trưng</sub>
+
 <p align="center"><kbd><img src="assets/muuwo0cqryb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -1109,6 +1216,9 @@
 <br>
 
 <a id="node-msq6u20"></a>
+
+###### Matrix A₃ — calculating eigenvalues
+<sub>Ma trận A₃ — tính toán các trị riêng</sub>
 
 <p align="center"><kbd><img src="assets/zv74793jcuk.png" width="80%"></kbd></p>
 
@@ -1122,6 +1232,9 @@
 
 <a id="node-q7bgddh"></a>
 
+###### Matrix A₃ — verification via trace
+<sub>Ma trận A₃ — kiểm tra lại qua vết</sub>
+
 <p align="center"><kbd><img src="assets/1mxiynu2wr1.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -1132,6 +1245,9 @@
 <br>
 
 <a id="node-af0ob7i"></a>
+
+###### Projection onto C(A₄) — full rank implies P = I
+<sub>Chiếu lên C(A₄) — hạng đủ dẫn đến P = I</sub>
 
 <p align="center"><kbd><img src="assets/m3ll8f6lunj.png" width="80%"></kbd></p>
 
@@ -1154,6 +1270,9 @@
 
 <a id="node-rsvfkh0"></a>
 
+###### Projection onto C(A₄) — computing det(A₄) to confirm non-singularity
+<sub>Chiếu lên C(A₄) — tính det(A₄) để xác nhận không suy biến</sub>
+
 <p align="center"><kbd><img src="assets/v11mha0qmx.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -1164,6 +1283,9 @@
 <br>
 
 <a id="node-dzldu45"></a>
+
+###### Projection onto C(A₄) — instructor confirmation that P = I
+<sub>Chiếu lên C(A₄) — giảng viên xác nhận P = I</sub>
 
 <p align="center"><kbd><img src="assets/8ra8ki9btbx.png" width="80%"></kbd></p>
 
