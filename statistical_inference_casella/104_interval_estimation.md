@@ -915,7 +915,7 @@
 > - Việc hoán đổi đạo hàm và tích phân (hoặc tổng) đòi hỏi các điều kiện chính quy (regularity conditions), cụ thể là miền giá trị của X (support) không được phụ thuộc vào tham số θ (ví dụ: không áp dụng được trực tiếp cho Uniform(0, θ)).
 > - Tập hợp C(x) = {θ: |Q(x|θ)| ≤ z_{α/2}} là một confidence set; để nó trở thành một 'interval' liên tục [L(x), U(x)], hàm Q(x|θ) thường cần đơn điệu theo θ trên không gian tham số.
 
-**🔗 See also:** [Score test — definition and zero mean of score statistic](./103_hypothesis_testing.md#node-wzyceag) · [Lec 14: Location, Scale, Lotus *(STAT110_Havard)*](../stat110_havard/lec_14_location_scale_lotus.md#node-2oglyyh) · [linked note *(STAT110_Havard)*](../stat110_havard/lec_12_discrete_vs_continuous_the_uniform.md#node-cmnrs7p) · [CRLB calculation — meaning: fisher information and information inequality](./73_methods_of_evaluating_estimators.md#node-ihoar4m) · [CRLB calculation — lemma 7.3.11: second derivative form of Fisher information](./73_methods_of_evaluating_estimators.md#node-sttybm4) · [Theorem 9.2.2 — geometric mapping between sample and parameter spaces](./92_methods_of_finding_interval_estimators.md#node-cebe6p1)
+**🔗 See also:** [Score test — definition and zero mean of score statistic](./103_hypothesis_testing.md#node-wzyceag) · [Lec 14: Location, Scale, Lotus *(STAT110_Havard)*](../stat110_havard/lec_14_location_scale_lotus.md#node-2oglyyh) · [Variance & SD — motivation and failure of unsquared difference *(STAT110_Havard)*](../stat110_havard/lec_12_discrete_vs_continuous_the_uniform.md#node-cmnrs7p) · [CRLB calculation — meaning: fisher information and information inequality](./73_methods_of_evaluating_estimators.md#node-ihoar4m) · [CRLB calculation — lemma 7.3.11: second derivative form of Fisher information](./73_methods_of_evaluating_estimators.md#node-sttybm4) · [Theorem 9.2.2 — geometric mapping between sample and parameter spaces](./92_methods_of_finding_interval_estimators.md#node-cebe6p1)
 
 <br>
 
@@ -2051,7 +2051,7 @@
 > - Bất phương trình bậc hai n*lambda^2 - (2n*X_bar + z^2)*lambda + n*X_bar^2 <= 0 có biệt thức Delta = 4n*z^2*X_bar + z^4 >= 0, dẫn tới hai nghiệm tường minh rất đẹp: X_bar + z^2/(2n) +- (z/sqrt(n)) * sqrt(X_bar + z^2/(4n)). Tâm của khoảng tin cậy này hơi lệch sang phải so với X_bar một lượng z^2/(2n) (tương tự như hiệu chỉnh Wilson score interval cho tỷ lệ nhị thức p).
 > - Ở bước dùng CLT √n(X̄ - λ)/√λ → n(0,1), về mặt bản chất đây là thống kê Score (hoặc Rao score statistic), đánh giá độ dốc hàm log-likelihood tại giá trị null lambda.
 
-**🔗 See also:** [linked note *(STAT110_Havard)*](../stat110_havard/lec_11_poisson_distribution.md#node-wed0u02) · [Second Moment of Poisson Distribution *(STAT110_Havard)*](../stat110_havard/lec_14_location_scale_lotus.md#node-bjcdm0n) · [Theorem 5.5.14 — statement](./55_convergence_concepts.md#node-32vkewg) · [Theorem 5.5.17 — statement](./55_convergence_concepts.md#node-uwbmbt7)
+**🔗 See also:** [Poisson distribution — expected value calculation E(X) = λ *(STAT110_Havard)*](../stat110_havard/lec_11_poisson_distribution.md#node-wed0u02) · [Poisson variance — setup for second moment using LOTUS *(STAT110_Havard)*](../stat110_havard/lec_14_location_scale_lotus.md#node-bjcdm0n) · [Theorem 5.5.14 — statement](./55_convergence_concepts.md#node-32vkewg) · [Theorem 5.5.17 — statement](./55_convergence_concepts.md#node-uwbmbt7)
 
 <br>
 
