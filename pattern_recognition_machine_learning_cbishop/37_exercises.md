@@ -2145,7 +2145,7 @@
 > - Để ln|A| xác định trên tập số thực, ta ngầm hiểu ma trận đối xứng A là xác định dương (positive definite, các λi > 0), điều này luôn thỏa mãn trong mô hình hồi quy tuyến tính Bayes với prior Gaussian.
 > - Công thức d/dα λi = 𝐮iᵀ (d/dα A) 𝐮i chính là một trường hợp đặc biệt của Định lý Feynman-Hellmann (hoặc lý thuyết nhiễu loạn bậc nhất) trong đại số tuyến tính và cơ học lượng tử.
 
-**🔗 See also:** [Maximizing for α — eigenvalue decomposition setup](./352_maximizing_the_evidence_function.md#node-nc5qxnz) · [Log marginal likelihood — step 1/2: completing square of error function](./351_evaluation_of_the_evidence_function.md#node-vpu7vqs) · [linked note *(Mit 18.06)*](../mit1806_gstrang/lecture_25_symmetric_matrices_and_positive_definiteness.md#node-p8lf3i0) · [Log marginal likelihood — step 2/2: gaussian integration](./351_evaluation_of_the_evidence_function.md#node-ddcs0pi)
+**🔗 See also:** [Maximizing for α — eigenvalue decomposition setup](./352_maximizing_the_evidence_function.md#node-nc5qxnz) · [Log marginal likelihood — step 1/2: completing square of error function](./351_evaluation_of_the_evidence_function.md#node-vpu7vqs) · [Spectral decomposition — review: factorization A = QΛQᵀ *(Mit 18.06)*](../mit1806_gstrang/lecture_25_symmetric_matrices_and_positive_definiteness.md#node-p8lf3i0) · [Log marginal likelihood — step 2/2: gaussian integration](./351_evaluation_of_the_evidence_function.md#node-ddcs0pi)
 
 <br>
 
