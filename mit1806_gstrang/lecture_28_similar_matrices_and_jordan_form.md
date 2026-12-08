@@ -8,14 +8,51 @@
 
 ### 🗺️ Bản đồ mục này
 
-**4 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**32 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 32 note (bấm để mở)</summary>
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Positive Definite Matrices Definition](#node-jrc4imr) |
-| 2 | [Properties of Matrix Aᵀ A](#node-utujbm5) |
-| 3 | [Eigenvalues of Similar Matrices](#node-2ow2x7h) |
-| 4 | [Family of 2x2 Matrices](#node-9osbdij) |
+| | **Properties of positive definite matrices: inverses and sums** · Tính chất của ma trận xác định dương: ma trận nghịch đảo và tổng |
+| 1 | [Positive definite tests — overview of tests and review](#node-50cnhd2)<br><sub>Phép thử xác định dương — tổng quan các phép thử và ôn tập</sub> |
+| 2 | [Positive definite tests — positive definiteness of matrix inverse](#node-7gandqm)<br><sub>Phép thử xác định dương — tính xác định dương của ma trận nghịch đảo</sub> |
+| 3 | [Positive definite tests — question on positive definiteness of sum A + B](#node-k92xjaa)<br><sub>Phép thử xác định dương — câu hỏi về tính xác định dương của tổng A + B</sub> |
+| 4 | [Positive definite tests — proof for sum via quadratic form](#node-jrc4imr)<br><sub>Phép thử xác định dương — chứng minh tổng xác định dương qua dạng toàn phương</sub> |
+| | **Positive definiteness of AᵀA and elimination without pivoting** · Tính xác định dương của AᵀA và phép khử không cần đổi dòng |
+| 5 | [Definiteness of AᵀA — symmetry of rectangular product AᵀA](#node-utujbm5)<br><sub>Xác định dương của AᵀA — tính đối xứng của tích hình chữ nhật AᵀA</sub> |
+| 6 | [Definiteness of AᵀA — quadratic form as squared length \|\|Ax\|\|²](#node-03o83rq)<br><sub>Xác định dương của AᵀA — dạng toàn phương là bình phương độ dài \|\|Ax\|\|²</sub> |
+| 7 | [Definiteness of AᵀA — full column rank condition for strict positivity](#node-yzon5dw)<br><sub>Xác định dương của AᵀA — điều kiện đủ hạng cột để nhận giá trị dương</sub> |
+| 8 | [Definiteness of AᵀA — conclusion for independent columns](#node-75pva1o)<br><sub>Xác định dương của AᵀA — kết luận khi các cột độc lập tuyến tính</sub> |
+| 9 | [Definiteness of AᵀA — elimination without row exchanges](#node-q6hgr9f)<br><sub>Xác định dương của AᵀA — phép khử không cần hoán đổi dòng</sub> |
+| | **Similar matrices and preservation of eigenvalues** · Ma trận đồng dạng và sự bảo toàn trị riêng |
+| 10 | [Similar matrices — definition via invertible matrix M](#node-497ebbf)<br><sub>Ma trận đồng dạng — định nghĩa thông qua ma trận khả nghịch M</sub> |
+| 11 | [Similar matrices — diagonalization as similarity between A and Λ](#node-rrypqw3)<br><sub>Ma trận đồng dạng — chéo hóa như sự đồng dạng giữa A và Λ</sub> |
+| 12 | [Similar matrices — family of matrices similar to A](#node-d0uqo5j)<br><sub>Ma trận đồng dạng — họ các ma trận đồng dạng với A</sub> |
+| 13 | [Similar matrices — shared properties within a family](#node-7extiox)<br><sub>Ma trận đồng dạng — tính chất chung trong cùng một họ</sub> |
+| 14 | [Similar matrices — same eigenvalues and diagonal matrix Λ](#node-b9fhj9f)<br><sub>Ma trận đồng dạng — cùng trị riêng và vai trò ma trận chéo Λ</sub> |
+| 15 | [Similar matrices — example verifying identical eigenvalues](#node-38te5nz)<br><sub>Ma trận đồng dạng — ví dụ kiểm tra các trị riêng giống nhau</sub> |
+| 16 | [Similar matrices — other members and motivation for proof](#node-vu2vhy6)<br><sub>Ma trận đồng dạng — các thành viên khác và động lực chứng minh</sub> |
+| 17 | [Similar matrices — proof that M⁻¹AM preserves eigenvalues](#node-2ow2x7h)<br><sub>Ma trận đồng dạng — chứng minh M⁻¹AM bảo toàn trị riêng</sub> |
+| 18 | [Similar matrices — summary: same eigenvalues, transformed eigenvectors](#node-hifcdt3)<br><sub>Ma trận đồng dạng — tóm tắt: cùng trị riêng, biến đổi vector riêng</sub> |
+| 19 | [Similar matrices — standard basis eigenvectors of diagonal Λ](#node-vtbiv2z)<br><sub>Ma trận đồng dạng — vector riêng cơ sở chính tắc của ma trận chéo Λ</sub> |
+| | **Repeated eigenvalues and 2×2 Jordan form** · Trị riêng lặp và dạng Jordan 2×2 |
+| 20 | [Jordan form 2×2 — repeated eigenvalues: scalar 4I versus Jordan matrix](#node-j5duqwr)<br><sub>Dạng Jordan 2×2 — trị riêng lặp: ma trận vô hướng 4I so với ma trận Jordan</sub> |
+| 21 | [Jordan form 2×2 — jordan form as the closest form to diagonal](#node-i56ddj2)<br><sub>Dạng Jordan 2×2 — dạng Jordan là dạng gần nhất với ma trận chéo</sub> |
+| 22 | [Jordan form 2×2 — non-diagonalizable example similar to Jordan form](#node-jwdtn6v)<br><sub>Dạng Jordan 2×2 — ví dụ không chéo hóa được đồng dạng với dạng Jordan</sub> |
+| 23 | [Jordan form 2×2 — eigenvectors via nullspace of A - λI](#node-9osbdij)<br><sub>Dạng Jordan 2×2 — tìm vector riêng qua không gian hạt nhân A - λI</sub> |
+| | **Jordan blocks and Jordan form theorem** · Khối Jordan và định lý về dạng chuẩn Jordan |
+| 24 | [Jordan canonical form — 4×4 nilpotent matrix with two eigenvectors](#node-5sl4t4b)<br><sub>Dạng chuẩn Jordan — ma trận lũy linh 4×4 với hai vector riêng</sub> |
+| 25 | [Jordan canonical form — confirmation of two independent eigenvectors](#node-h6u3vmn)<br><sub>Dạng chuẩn Jordan — xác nhận có hai vector riêng độc lập</sub> |
+| 26 | [Jordan canonical form — changing an entry preserves nullspace dimension](#node-lnkpuw7)<br><sub>Dạng chuẩn Jordan — đổi một phần tử vẫn giữ nguyên số chiều hạt nhân</sub> |
+| 27 | [Jordan canonical form — deficient matrix missing two eigenvectors](#node-g6u738n)<br><sub>Dạng chuẩn Jordan — ma trận khiếm khuyết thiếu hai vector riêng</sub> |
+| 28 | [Jordan canonical form — another matrix with identical eigenvalues and rank](#node-xulz3v8)<br><sub>Dạng chuẩn Jordan — một ma trận khác có cùng trị riêng và hạng</sub> |
+| 29 | [Jordan canonical form — distinction by sizes of Jordan blocks](#node-wle02fy)<br><sub>Dạng chuẩn Jordan — phân biệt qua kích thước các khối Jordan</sub> |
+| 30 | [Jordan canonical form — structure and definition of a Jordan block](#node-acwojug)<br><sub>Dạng chuẩn Jordan — cấu trúc và định nghĩa của một khối Jordan</sub> |
+| 31 | [Jordan canonical form — different block sizes imply non-similarity](#node-9r80ixs)<br><sub>Dạng chuẩn Jordan — khác kích thước khối dẫn đến không đồng dạng</sub> |
+| 32 | [Jordan canonical form — jordan canonical form theorem statement](#node-aqdjftn)<br><sub>Dạng chuẩn Jordan — phát biểu định lý dạng chuẩn Jordan</sub> |
+
+</details>
 
 ---
 
@@ -24,6 +61,9 @@
 <br>
 
 <a id="node-50cnhd2"></a>
+
+## Positive definite tests — overview of tests and review
+<sub>Phép thử xác định dương — tổng quan các phép thử và ôn tập</sub>
 
 <p align="center"><kbd><img src="assets/muzt589fieb.png" width="80%"></kbd></p>
 
@@ -38,6 +78,9 @@
 <br>
 
 <a id="node-7gandqm"></a>
+
+### Positive definite tests — positive definiteness of matrix inverse
+<sub>Phép thử xác định dương — tính xác định dương của ma trận nghịch đảo</sub>
 
 <p align="center"><kbd><img src="assets/5e3zpfy2dd.png" width="80%"></kbd></p>
 
@@ -97,6 +140,9 @@
 
 <a id="node-k92xjaa"></a>
 
+#### Positive definite tests — question on positive definiteness of sum A + B
+<sub>Phép thử xác định dương — câu hỏi về tính xác định dương của tổng A + B</sub>
+
 <p align="center"><kbd><img src="assets/0zkm48ftojh.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -113,7 +159,8 @@
 
 <a id="node-jrc4imr"></a>
 
-##### Positive Definite Matrices Definition
+##### Positive definite tests — proof for sum via quadratic form
+<sub>Phép thử xác định dương — chứng minh tổng xác định dương qua dạng toàn phương</sub>
 
 <p align="center"><kbd><img src="assets/nzmibomtp0k.png" width="80%"></kbd></p>
 
@@ -129,7 +176,8 @@
 
 <a id="node-utujbm5"></a>
 
-###### Properties of Matrix Aᵀ A
+###### Definiteness of AᵀA — symmetry of rectangular product AᵀA
+<sub>Xác định dương của AᵀA — tính đối xứng của tích hình chữ nhật AᵀA</sub>
 
 <p align="center"><kbd><img src="assets/zcahcbr3t6s.png" width="80%"></kbd></p>
 
@@ -156,6 +204,9 @@
 <br>
 
 <a id="node-03o83rq"></a>
+
+###### Definiteness of AᵀA — quadratic form as squared length ||Ax||²
+<sub>Xác định dương của AᵀA — dạng toàn phương là bình phương độ dài ||Ax||²</sub>
 
 <p align="center"><kbd><img src="assets/927lgk4chkd.png" width="80%"></kbd></p>
 
@@ -202,6 +253,9 @@
 
 <a id="node-yzon5dw"></a>
 
+###### Definiteness of AᵀA — full column rank condition for strict positivity
+<sub>Xác định dương của AᵀA — điều kiện đủ hạng cột để nhận giá trị dương</sub>
+
 <p align="center"><kbd><img src="assets/d2d0zsltoc.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -230,6 +284,9 @@
 
 <a id="node-75pva1o"></a>
 
+###### Definiteness of AᵀA — conclusion for independent columns
+<sub>Xác định dương của AᵀA — kết luận khi các cột độc lập tuyến tính</sub>
+
 <p align="center"><kbd><img src="assets/41ob2vncyry.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -244,6 +301,9 @@
 <br>
 
 <a id="node-q6hgr9f"></a>
+
+###### Definiteness of AᵀA — elimination without row exchanges
+<sub>Xác định dương của AᵀA — phép khử không cần hoán đổi dòng</sub>
 
 <p align="center"><kbd><img src="assets/sj34mf9acj.png" width="80%"></kbd></p>
 
@@ -265,6 +325,9 @@
 
 <a id="node-497ebbf"></a>
 
+###### Similar matrices — definition via invertible matrix M
+<sub>Ma trận đồng dạng — định nghĩa thông qua ma trận khả nghịch M</sub>
+
 <p align="center"><kbd><img src="assets/jph9xvderdp.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -278,6 +341,9 @@
 <br>
 
 <a id="node-rrypqw3"></a>
+
+###### Similar matrices — diagonalization as similarity between A and Λ
+<sub>Ma trận đồng dạng — chéo hóa như sự đồng dạng giữa A và Λ</sub>
 
 <p align="center"><kbd><img src="assets/k6rbafbpkz.png" width="80%"></kbd></p>
 
@@ -298,6 +364,9 @@
 
 <a id="node-d0uqo5j"></a>
 
+###### Similar matrices — family of matrices similar to A
+<sub>Ma trận đồng dạng — họ các ma trận đồng dạng với A</sub>
+
 <p align="center"><kbd><img src="assets/h85qp34kzr.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -312,6 +381,9 @@
 <br>
 
 <a id="node-7extiox"></a>
+
+###### Similar matrices — shared properties within a family
+<sub>Ma trận đồng dạng — tính chất chung trong cùng một họ</sub>
 
 <p align="center"><kbd><img src="assets/tmumd9om95i.png" width="80%"></kbd></p>
 
@@ -335,6 +407,9 @@
 
 <a id="node-b9fhj9f"></a>
 
+###### Similar matrices — same eigenvalues and diagonal matrix Λ
+<sub>Ma trận đồng dạng — cùng trị riêng và vai trò ma trận chéo Λ</sub>
+
 <p align="center"><kbd><img src="assets/3uote80cnik.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -353,6 +428,9 @@
 
 <a id="node-38te5nz"></a>
 
+###### Similar matrices — example verifying identical eigenvalues
+<sub>Ma trận đồng dạng — ví dụ kiểm tra các trị riêng giống nhau</sub>
+
 <p align="center"><kbd><img src="assets/j02pd573gb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -362,6 +440,9 @@
 <br>
 
 <a id="node-vu2vhy6"></a>
+
+###### Similar matrices — other members and motivation for proof
+<sub>Ma trận đồng dạng — các thành viên khác và động lực chứng minh</sub>
 
 <p align="center"><kbd><img src="assets/8ltyc4iou6.png" width="80%"></kbd></p>
 
@@ -382,7 +463,8 @@
 
 <a id="node-2ow2x7h"></a>
 
-###### Eigenvalues of Similar Matrices
+###### Similar matrices — proof that M⁻¹AM preserves eigenvalues
+<sub>Ma trận đồng dạng — chứng minh M⁻¹AM bảo toàn trị riêng</sub>
 
 <p align="center"><kbd><img src="assets/9awsjvc9wr.png" width="80%"></kbd></p>
 
@@ -431,6 +513,9 @@
 
 <a id="node-hifcdt3"></a>
 
+###### Similar matrices — summary: same eigenvalues, transformed eigenvectors
+<sub>Ma trận đồng dạng — tóm tắt: cùng trị riêng, biến đổi vector riêng</sub>
+
 <p align="center"><kbd><img src="assets/2exphfjwsx2.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -440,6 +525,9 @@
 <br>
 
 <a id="node-vtbiv2z"></a>
+
+###### Similar matrices — standard basis eigenvectors of diagonal Λ
+<sub>Ma trận đồng dạng — vector riêng cơ sở chính tắc của ma trận chéo Λ</sub>
 
 <p align="center"><kbd><img src="assets/kj9s25i6w3.png" width="80%"></kbd></p>
 
@@ -453,6 +541,9 @@
 <br>
 
 <a id="node-j5duqwr"></a>
+
+###### Jordan form 2×2 — repeated eigenvalues: scalar 4I versus Jordan matrix
+<sub>Dạng Jordan 2×2 — trị riêng lặp: ma trận vô hướng 4I so với ma trận Jordan</sub>
 
 <p align="center"><kbd><img src="assets/yeeu2n4omds.png" width="80%"></kbd></p>
 
@@ -513,6 +604,9 @@
 
 <a id="node-i56ddj2"></a>
 
+###### Jordan form 2×2 — jordan form as the closest form to diagonal
+<sub>Dạng Jordan 2×2 — dạng Jordan là dạng gần nhất với ma trận chéo</sub>
+
 <p align="center"><kbd><img src="assets/5sx4riep0x5.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -569,6 +663,9 @@
 
 <a id="node-jwdtn6v"></a>
 
+###### Jordan form 2×2 — non-diagonalizable example similar to Jordan form
+<sub>Dạng Jordan 2×2 — ví dụ không chéo hóa được đồng dạng với dạng Jordan</sub>
+
 <p align="center"><kbd><img src="assets/jc8kkrq033a.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -598,7 +695,8 @@
 
 <a id="node-9osbdij"></a>
 
-###### Family of 2x2 Matrices
+###### Jordan form 2×2 — eigenvectors via nullspace of A - λI
+<sub>Dạng Jordan 2×2 — tìm vector riêng qua không gian hạt nhân A - λI</sub>
 
 <p align="center"><kbd><img src="assets/rh9eoosvgpi.png" width="80%"></kbd></p>
 
@@ -701,6 +799,9 @@
 
 <a id="node-5sl4t4b"></a>
 
+###### Jordan canonical form — 4×4 nilpotent matrix with two eigenvectors
+<sub>Dạng chuẩn Jordan — ma trận lũy linh 4×4 với hai vector riêng</sub>
+
 <p align="center"><kbd><img src="assets/xdadq4l2xra.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -723,6 +824,9 @@
 
 <a id="node-h6u3vmn"></a>
 
+###### Jordan canonical form — confirmation of two independent eigenvectors
+<sub>Dạng chuẩn Jordan — xác nhận có hai vector riêng độc lập</sub>
+
 <p align="center"><kbd><img src="assets/sanzvwnebcd.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -731,6 +835,9 @@
 <br>
 
 <a id="node-lnkpuw7"></a>
+
+###### Jordan canonical form — changing an entry preserves nullspace dimension
+<sub>Dạng chuẩn Jordan — đổi một phần tử vẫn giữ nguyên số chiều hạt nhân</sub>
 
 <p align="center"><kbd><img src="assets/0g68o63sdi8.png" width="80%"></kbd></p>
 
@@ -754,6 +861,9 @@
 
 <a id="node-g6u738n"></a>
 
+###### Jordan canonical form — deficient matrix missing two eigenvectors
+<sub>Dạng chuẩn Jordan — ma trận khiếm khuyết thiếu hai vector riêng</sub>
+
 <p align="center"><kbd><img src="assets/b8kv0ft5j7c.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -763,6 +873,9 @@
 <br>
 
 <a id="node-xulz3v8"></a>
+
+###### Jordan canonical form — another matrix with identical eigenvalues and rank
+<sub>Dạng chuẩn Jordan — một ma trận khác có cùng trị riêng và hạng</sub>
 
 <p align="center"><kbd><img src="assets/15pf6k8cdfq.png" width="80%"></kbd></p>
 
@@ -774,6 +887,9 @@
 
 <a id="node-wle02fy"></a>
 
+###### Jordan canonical form — distinction by sizes of Jordan blocks
+<sub>Dạng chuẩn Jordan — phân biệt qua kích thước các khối Jordan</sub>
+
 <p align="center"><kbd><img src="assets/3l8r0py3tlj.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -783,6 +899,9 @@
 <br>
 
 <a id="node-acwojug"></a>
+
+###### Jordan canonical form — structure and definition of a Jordan block
+<sub>Dạng chuẩn Jordan — cấu trúc và định nghĩa của một khối Jordan</sub>
 
 <p align="center"><kbd><img src="assets/np81e83holj.png" width="80%"></kbd></p>
 
@@ -794,6 +913,9 @@
 
 <a id="node-9r80ixs"></a>
 
+###### Jordan canonical form — different block sizes imply non-similarity
+<sub>Dạng chuẩn Jordan — khác kích thước khối dẫn đến không đồng dạng</sub>
+
 <p align="center"><kbd><img src="assets/lwc6vzq3tob.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -803,6 +925,9 @@
 <br>
 
 <a id="node-aqdjftn"></a>
+
+###### Jordan canonical form — jordan canonical form theorem statement
+<sub>Dạng chuẩn Jordan — phát biểu định lý dạng chuẩn Jordan</sub>
 
 <p align="center"><kbd><img src="assets/eh980sltdj7.png" width="80%"></kbd></p>
 
