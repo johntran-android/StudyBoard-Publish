@@ -3,11 +3,74 @@
 📊 **Progress:** `36` Notes | `39` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**37 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 37 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Four conditions for positive definiteness** · Bốn điều kiện của ma trận xác định dương |
+| 1 | [Positive definite tests — overview and symmetric matrices](#node-45nvfpx)<br><sub>Các phép thử xác định dương — tổng quan và ma trận đối xứng</sub> |
+| 2 | [Positive definite tests — motivation: finding minima](#node-xjk6u7h)<br><sub>Các phép thử xác định dương — động lực: bài toán tìm cực tiểu</sub> |
+| 3 | [Positive definite tests — eigenvalues, determinants, and pivots](#node-03m7fa7)<br><sub>Các phép thử xác định dương — trị riêng, định thức con và pivot</sub> |
+| 4 | [Positive definite tests — quadratic form test](#node-au3l6fa)<br><sub>Các phép thử xác định dương — phép thử dạng toàn phương</sub> |
+| | **2x2 example and positive semi-definiteness** · Ví dụ 2x2 và ma trận nửa xác định dương |
+| 5 | [2x2 semi-definite — determinant condition on matrix entry](#node-p7koqg1)<br><sub>Bán xác định 2x2 — điều kiện định thức cho phần tử ma trận</sub> |
+| 6 | [2x2 semi-definite — borderline case and zero eigenvalue](#node-2uavuwp)<br><sub>Bán xác định 2x2 — trường hợp ranh giới và trị riêng bằng 0</sub> |
+| 7 | [2x2 semi-definite — non-negative pivots and elimination](#node-csogf0t)<br><sub>Bán xác định 2x2 — pivot không âm và phép khử</sub> |
+| 8 | [2x2 semi-definite — computing the quadratic form](#node-wbd1akk)<br><sub>Bán xác định 2x2 — tính dạng toàn phương</sub> |
+| 9 | [2x2 semi-definite — algebraic expansion of xᵀAx](#node-y4e8rbz)<br><sub>Bán xác định 2x2 — khai triển đại số của xᵀAx</sub> |
+| 10 | [2x2 semi-definite — quadratic form definition and positivity](#node-t246e0a)<br><sub>Bán xác định 2x2 — định nghĩa dạng toàn phương và tính dương</sub> |
+| | **Indefinite matrices and saddle points** · Ma trận không xác định dấu và điểm yên ngựa |
+| 11 | [Indefinite matrices — negative determinant counterexample](#node-slhj7w3)<br><sub>Ma trận không xác định dấu — phản ví dụ với định thức âm</sub> |
+| 12 | [Indefinite matrices — graph of quadratic function f(x, y)](#node-1v7j1yp)<br><sub>Ma trận không xác định dấu — đồ thị hàm toàn phương f(x, y)</sub> |
+| 13 | [Indefinite matrices — saddle point geometry vs bowl shape](#node-zpld1i7)<br><sub>Ma trận không xác định dấu — hình học điểm yên ngựa và hình cái tô</sub> |
+| | **Positive definiteness and calculus minima** · Ma trận xác định dương và cực tiểu trong giải tích |
+| 14 | [Calculus minima — 2x2 positive definite case with entry 20](#node-mj6kzpl)<br><sub>Cực tiểu giải tích — trường hợp 2x2 xác định dương với số 20</sub> |
+| 15 | [Calculus minima — checking eigenvalues via trace and det](#node-ks4yl2x)<br><sub>Cực tiểu giải tích — kiểm tra trị riêng qua vết và định thức</sub> |
+| 16 | [Calculus minima — positive quadratic form and minimum at origin](#node-6mwd1vl)<br><sub>Cực tiểu giải tích — dạng toàn phương luôn dương và cực tiểu tại gốc</sub> |
+| 17 | [Calculus minima — critical points where first derivatives vanish](#node-4o0aod5)<br><sub>Cực tiểu giải tích — điểm dừng nơi đạo hàm bậc nhất triệt tiêu</sub> |
+| 18 | [Calculus minima — why second derivative test is required](#node-v7ihhjc)<br><sub>Cực tiểu giải tích — lý do cần phép thử đạo hàm bậc hai</sub> |
+| 19 | [Calculus minima — positive definite second derivative matrix](#node-0j0sp6u)<br><sub>Cực tiểu giải tích — ma trận đạo hàm bậc hai xác định dương</sub> |
+| 20 | [Calculus minima — bridging calculus test to linear algebra](#node-crve8xa)<br><sub>Cực tiểu giải tích — cầu nối phép thử giải tích sang đại số tuyến tính</sub> |
+| | **Completing the square and elimination pivots** · Bình phương hoàn chỉnh và pivot từ phép khử |
+| 21 | [Completing the square — motivation: sum of squares form](#node-fo8llgu)<br><sub>Bình phương hoàn chỉnh — động lực: dạng tổng các bình phương</sub> |
+| 22 | [Completing the square — algebraic completion for 2x2 example](#node-680bvf9)<br><sub>Bình phương hoàn chỉnh — biến đổi cho ví dụ 2x2</sub> |
+| 23 | [Completing the square — marginal and negative sign cases](#node-kpszu1z)<br><sub>Bình phương hoàn chỉnh — trường hợp ranh giới và dấu âm</sub> |
+| 24 | [Completing the square — bowl graph and elliptical cross-sections](#node-jyr4th5)<br><sub>Bình phương hoàn chỉnh — đồ thị hình tô và thiết diện elip</sub> |
+| 25 | [Completing the square — coefficients match Gaussian elimination](#node-ctzsmup)<br><sub>Bình phương hoàn chỉnh — các hệ số khớp với phép khử Gauss</sub> |
+| 26 | [Completing the square — pivots as coefficients and L entry](#node-pjz5iwc)<br><sub>Bình phương hoàn chỉnh — pivot làm hệ số ngoài và phần tử của L</sub> |
+| 27 | [Completing the square — positive pivots ensure strictly positive sum](#node-dr974rn)<br><sub>Bình phương hoàn chỉnh — pivot dương đảm bảo tổng luôn dương</sub> |
+| | **Hessian matrix and multivariable minimization** · Ma trận Hessian và bài toán cực tiểu nhiều biến |
+| 28 | [Hessian matrix — multivariable calculus test as matrix positive definiteness](#node-hm0v21z)<br><sub>Ma trận Hessian — phép thử giải tích nhiều biến là ma trận xác định dương</sub> |
+| | **3x3 example and geometry of ellipsoids** · Ví dụ 3x3 và hình học của ellipsoid |
+| 29 | [3x3 ellipsoid — setup of 3x3 test matrix](#node-0a5dv6b)<br><sub>Ellipsoid 3x3 — thiết lập ma trận kiểm tra 3x3</sub> |
+| 30 | [3x3 ellipsoid — test 1: leading principal determinants](#node-q82zy4y)<br><sub>Ellipsoid 3x3 — phép thử 1: các định thức con chính</sub> |
+| 31 | [3x3 ellipsoid — test 2: pivots from determinant ratios](#node-7ge915y)<br><sub>Ellipsoid 3x3 — phép thử 2: các pivot từ tỉ số định thức</sub> |
+| 32 | [3x3 ellipsoid — test 3: eigenvalues verified by trace and det](#node-w39kf0t)<br><sub>Ellipsoid 3x3 — phép thử 3: trị riêng kiểm tra qua vết và định thức</sub> |
+| 33 | [3x3 ellipsoid — test 4: quadratic form and 4D paraboloid](#node-u4c3z1p)<br><sub>Ellipsoid 3x3 — phép thử 4: dạng toàn phương và paraboloid 4 chiều</sub> |
+| 34 | [3x3 ellipsoid — level surface cross-section as ellipsoid](#node-nhlca4f)<br><sub>Ellipsoid 3x3 — thiết diện mặt mức tạo thành ellipsoid</sub> |
+| 35 | [3x3 ellipsoid — ellipsoid axes and equal eigenvalues](#node-ay4nlle)<br><sub>Ellipsoid 3x3 — các trục ellipsoid và các trị riêng bằng nhau</sub> |
+| 36 | [3x3 ellipsoid — distinct eigenvalues and principal axes](#node-rh24k9y)<br><sub>Ellipsoid 3x3 — ba trị riêng phân biệt và các trục chính</sub> |
+| 37 | [3x3 ellipsoid — spectral decomposition A = QΛQᵀ](#node-zjek8h7)<br><sub>Ellipsoid 3x3 — khai triển phổ A = QΛQᵀ</sub> |
+
+</details>
+
+---
+
 <a id="node-tua6sxk"></a>
 
 <br>
 
 <a id="node-45nvfpx"></a>
+
+## Positive definite tests — overview and symmetric matrices
+<sub>Các phép thử xác định dương — tổng quan và ma trận đối xứng</sub>
 
 <p align="center"><kbd><img src="assets/4qkzjqg7upf.png" width="80%"></kbd></p>
 
@@ -32,6 +95,9 @@
 
 <a id="node-xjk6u7h"></a>
 
+### Positive definite tests — motivation: finding minima
+<sub>Các phép thử xác định dương — động lực: bài toán tìm cực tiểu</sub>
+
 <p align="center"><kbd><img src="assets/6nlqr3ljsx3.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -41,6 +107,9 @@
 <br>
 
 <a id="node-03m7fa7"></a>
+
+#### Positive definite tests — eigenvalues, determinants, and pivots
+<sub>Các phép thử xác định dương — trị riêng, định thức con và pivot</sub>
 
 <p align="center"><kbd><img src="assets/ghi30thn4gs.png" width="80%"></kbd></p>
 
@@ -71,6 +140,9 @@
 
 <a id="node-au3l6fa"></a>
 
+##### Positive definite tests — quadratic form test
+<sub>Các phép thử xác định dương — phép thử dạng toàn phương</sub>
+
 <p align="center"><kbd><img src="assets/4ddb8nlnwt7.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -80,11 +152,14 @@
 >
 > **4) QUADRATIC FORM xᵀAx >= 0**, và **CHỈ BẰNG 0 KHI x = 0**
 
-**🔗 See also:** [Hessian for Logistic Regression *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/433_iterative_reweighted_least_squares.md#node-7nipjyu)
+**🔗 See also:** [IRLS for logistic regression — derivation (1/2): gradient and Hessian *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/433_iterative_reweighted_least_squares.md#node-7nipjyu)
 
 <br>
 
 <a id="node-p7koqg1"></a>
+
+###### 2x2 semi-definite — determinant condition on matrix entry
+<sub>Bán xác định 2x2 — điều kiện định thức cho phần tử ma trận</sub>
 
 <p align="center"><kbd><img src="assets/7te3ysn5r9l.png" width="80%"></kbd></p>
 
@@ -101,6 +176,9 @@
 <br>
 
 <a id="node-2uavuwp"></a>
+
+###### 2x2 semi-definite — borderline case and zero eigenvalue
+<sub>Bán xác định 2x2 — trường hợp ranh giới và trị riêng bằng 0</sub>
 
 <p align="center"><kbd><img src="assets/gyiaam7sj5n.png" width="80%"></kbd></p>
 
@@ -130,6 +208,9 @@
 <br>
 
 <a id="node-csogf0t"></a>
+
+###### 2x2 semi-definite — non-negative pivots and elimination
+<sub>Bán xác định 2x2 — pivot không âm và phép khử</sub>
 
 <p align="center"><kbd><img src="assets/v870wjoyft9.png" width="80%"></kbd></p>
 
@@ -192,6 +273,9 @@
 
 <a id="node-wbd1akk"></a>
 
+###### 2x2 semi-definite — computing the quadratic form
+<sub>Bán xác định 2x2 — tính dạng toàn phương</sub>
+
 <p align="center"><kbd><img src="assets/2ogqotb9wdj.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -201,11 +285,17 @@
 
 <a id="node-y4e8rbz"></a>
 
+###### 2x2 semi-definite — algebraic expansion of xᵀAx
+<sub>Bán xác định 2x2 — khai triển đại số của xᵀAx</sub>
+
 <p align="center"><kbd><img src="assets/8rnqpeiwnth.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-t246e0a"></a>
+
+###### 2x2 semi-definite — quadratic form definition and positivity
+<sub>Bán xác định 2x2 — định nghĩa dạng toàn phương và tính dương</sub>
 
 <p align="center"><kbd><img src="assets/ntdhmcjupul.png" width="80%"></kbd></p>
 
@@ -225,6 +315,9 @@
 
 <a id="node-slhj7w3"></a>
 
+###### Indefinite matrices — negative determinant counterexample
+<sub>Ma trận không xác định dấu — phản ví dụ với định thức âm</sub>
+
 <p align="center"><kbd><img src="assets/icqid154bla.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -240,6 +333,9 @@
 
 <a id="node-1v7j1yp"></a>
 
+###### Indefinite matrices — graph of quadratic function f(x, y)
+<sub>Ma trận không xác định dấu — đồ thị hàm toàn phương f(x, y)</sub>
+
 <p align="center"><kbd><img src="assets/zy5ivlo4yvf.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -248,6 +344,9 @@
 <br>
 
 <a id="node-zpld1i7"></a>
+
+###### Indefinite matrices — saddle point geometry vs bowl shape
+<sub>Ma trận không xác định dấu — hình học điểm yên ngựa và hình cái tô</sub>
 
 <p align="center"><kbd><img src="assets/a66eq45xyw.png" width="80%"></kbd></p>
 
@@ -265,6 +364,9 @@
 <br>
 
 <a id="node-mj6kzpl"></a>
+
+###### Calculus minima — 2x2 positive definite case with entry 20
+<sub>Cực tiểu giải tích — trường hợp 2x2 xác định dương với số 20</sub>
 
 <p align="center"><kbd><img src="assets/7spggto7b3p.png" width="80%"></kbd></p>
 
@@ -289,6 +391,9 @@
 
 <a id="node-ks4yl2x"></a>
 
+###### Calculus minima — checking eigenvalues via trace and det
+<sub>Cực tiểu giải tích — kiểm tra trị riêng qua vết và định thức</sub>
+
 <p align="center"><kbd><img src="assets/vw0i8xwtvu.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -297,6 +402,9 @@
 <br>
 
 <a id="node-6mwd1vl"></a>
+
+###### Calculus minima — positive quadratic form and minimum at origin
+<sub>Cực tiểu giải tích — dạng toàn phương luôn dương và cực tiểu tại gốc</sub>
 
 <p align="center"><kbd><img src="assets/kis2hwb5u7.png" width="80%"></kbd></p>
 
@@ -308,6 +416,9 @@
 <br>
 
 <a id="node-4o0aod5"></a>
+
+###### Calculus minima — critical points where first derivatives vanish
+<sub>Cực tiểu giải tích — điểm dừng nơi đạo hàm bậc nhất triệt tiêu</sub>
 
 <p align="center"><kbd><img src="assets/zjpdpfngkf.png" width="80%"></kbd></p>
 
@@ -324,6 +435,9 @@
 <br>
 
 <a id="node-v7ihhjc"></a>
+
+###### Calculus minima — why second derivative test is required
+<sub>Cực tiểu giải tích — lý do cần phép thử đạo hàm bậc hai</sub>
 
 <p align="center"><kbd><img src="assets/y8hbiwknxge.png" width="80%"></kbd></p>
 
@@ -354,6 +468,9 @@
 
 <a id="node-0j0sp6u"></a>
 
+###### Calculus minima — positive definite second derivative matrix
+<sub>Cực tiểu giải tích — ma trận đạo hàm bậc hai xác định dương</sub>
+
 <p align="center"><kbd><img src="assets/q12he9hc1x.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -378,6 +495,9 @@
 
 <a id="node-crve8xa"></a>
 
+###### Calculus minima — bridging calculus test to linear algebra
+<sub>Cực tiểu giải tích — cầu nối phép thử giải tích sang đại số tuyến tính</sub>
+
 <p align="center"><kbd><img src="assets/aqa0ti2oino.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -401,6 +521,9 @@
 
 <a id="node-fo8llgu"></a>
 
+###### Completing the square — motivation: sum of squares form
+<sub>Bình phương hoàn chỉnh — động lực: dạng tổng các bình phương</sub>
+
 <p align="center"><kbd><img src="assets/tut3vf319sq.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -416,6 +539,9 @@
 
 <a id="node-680bvf9"></a>
 
+###### Completing the square — algebraic completion for 2x2 example
+<sub>Bình phương hoàn chỉnh — biến đổi cho ví dụ 2x2</sub>
+
 <p align="center"><kbd><img src="assets/j1l6jlmk5of.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -426,6 +552,9 @@
 <br>
 
 <a id="node-kpszu1z"></a>
+
+###### Completing the square — marginal and negative sign cases
+<sub>Bình phương hoàn chỉnh — trường hợp ranh giới và dấu âm</sub>
 
 <p align="center"><kbd><img src="assets/9iw4xgddj6.png" width="80%"></kbd></p>
 
@@ -445,6 +574,9 @@
 
 <a id="node-jyr4th5"></a>
 
+###### Completing the square — bowl graph and elliptical cross-sections
+<sub>Bình phương hoàn chỉnh — đồ thị hình tô và thiết diện elip</sub>
+
 <p align="center"><kbd><img src="assets/dw706sj4brs.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -457,6 +589,9 @@
 
 <a id="node-ctzsmup"></a>
 
+###### Completing the square — coefficients match Gaussian elimination
+<sub>Bình phương hoàn chỉnh — các hệ số khớp với phép khử Gauss</sub>
+
 <p align="center"><kbd><img src="assets/bg15ruiowu.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -468,6 +603,9 @@
 
 <a id="node-pjz5iwc"></a>
 
+###### Completing the square — pivots as coefficients and L entry
+<sub>Bình phương hoàn chỉnh — pivot làm hệ số ngoài và phần tử của L</sub>
+
 <p align="center"><kbd><img src="assets/5yae4i9dfm2.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -478,6 +616,9 @@
 <br>
 
 <a id="node-dr974rn"></a>
+
+###### Completing the square — positive pivots ensure strictly positive sum
+<sub>Bình phương hoàn chỉnh — pivot dương đảm bảo tổng luôn dương</sub>
 
 <p align="center"><kbd><img src="assets/uw82l0792x.png" width="80%"></kbd></p>
 
@@ -502,7 +643,8 @@
 
 <a id="node-hm0v21z"></a>
 
-###### Positive Definiteness and Multivariable Minimization
+###### Hessian matrix — multivariable calculus test as matrix positive definiteness
+<sub>Ma trận Hessian — phép thử giải tích nhiều biến là ma trận xác định dương</sub>
 
 <p align="center"><kbd><img src="assets/4py8vpdhdvo.png" width="80%"></kbd></p>
 
@@ -599,6 +741,9 @@
 
 <a id="node-0a5dv6b"></a>
 
+###### 3x3 ellipsoid — setup of 3x3 test matrix
+<sub>Ellipsoid 3x3 — thiết lập ma trận kiểm tra 3x3</sub>
+
 <p align="center"><kbd><img src="assets/y9byn257zkb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -620,6 +765,9 @@
 <br>
 
 <a id="node-q82zy4y"></a>
+
+###### 3x3 ellipsoid — test 1: leading principal determinants
+<sub>Ellipsoid 3x3 — phép thử 1: các định thức con chính</sub>
 
 <p align="center"><kbd><img src="assets/d9suce4q6hu.png" width="80%"></kbd></p>
 
@@ -643,6 +791,9 @@
 <br>
 
 <a id="node-7ge915y"></a>
+
+###### 3x3 ellipsoid — test 2: pivots from determinant ratios
+<sub>Ellipsoid 3x3 — phép thử 2: các pivot từ tỉ số định thức</sub>
 
 <p align="center"><kbd><img src="assets/hwk9cfy7wag.png" width="80%"></kbd></p>
 
@@ -681,6 +832,9 @@
 
 <a id="node-w39kf0t"></a>
 
+###### 3x3 ellipsoid — test 3: eigenvalues verified by trace and det
+<sub>Ellipsoid 3x3 — phép thử 3: trị riêng kiểm tra qua vết và định thức</sub>
+
 <p align="center"><kbd><img src="assets/hgc1d02n1vv.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -704,6 +858,9 @@
 <br>
 
 <a id="node-u4c3z1p"></a>
+
+###### 3x3 ellipsoid — test 4: quadratic form and 4D paraboloid
+<sub>Ellipsoid 3x3 — phép thử 4: dạng toàn phương và paraboloid 4 chiều</sub>
 
 <p align="center"><kbd><img src="assets/apu9wdo2xuj.png" width="80%"></kbd></p>
 
@@ -729,6 +886,9 @@
 
 <a id="node-nhlca4f"></a>
 
+###### 3x3 ellipsoid — level surface cross-section as ellipsoid
+<sub>Ellipsoid 3x3 — thiết diện mặt mức tạo thành ellipsoid</sub>
+
 <p align="center"><kbd><img src="assets/4lbzh1dcs8a.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -742,6 +902,9 @@
 <br>
 
 <a id="node-ay4nlle"></a>
+
+###### 3x3 ellipsoid — ellipsoid axes and equal eigenvalues
+<sub>Ellipsoid 3x3 — các trục ellipsoid và các trị riêng bằng nhau</sub>
 
 <p align="center"><kbd><img src="assets/ts702dl61tr.png" width="80%"></kbd></p>
 
@@ -761,6 +924,9 @@
 <br>
 
 <a id="node-rh24k9y"></a>
+
+###### 3x3 ellipsoid — distinct eigenvalues and principal axes
+<sub>Ellipsoid 3x3 — ba trị riêng phân biệt và các trục chính</sub>
 
 <p align="center"><kbd><img src="assets/w7uf8xxyt7.png" width="80%"></kbd></p>
 
@@ -782,6 +948,9 @@
 <br>
 
 <a id="node-zjek8h7"></a>
+
+###### 3x3 ellipsoid — spectral decomposition A = QΛQᵀ
+<sub>Ellipsoid 3x3 — khai triển phổ A = QΛQᵀ</sub>
 
 <p align="center"><kbd><img src="assets/hnboxrblo5g.png" width="80%"></kbd></p>
 
