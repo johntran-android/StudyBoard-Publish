@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1796671998208,
+  "publishedAt": 1796701153852,
   "sections": [
     {
       "title": "📋 Overview",
@@ -95,7 +95,7 @@
     {
       "title": "2.1 Binary Variables",
       "path": "pattern_recognition_machine_learning_cbishop/21_binary_variables.md",
-      "noteCount": 16,
+      "noteCount": 14,
       "imageCount": 24
     },
     {
@@ -205,6 +205,12 @@
       "path": "pattern_recognition_machine_learning_cbishop/252_nearest_neighbour_methods.md",
       "noteCount": 5,
       "imageCount": 10
+    },
+    {
+      "title": "2.6 Excercises",
+      "path": "pattern_recognition_machine_learning_cbishop/26_excercises.md",
+      "noteCount": 1,
+      "imageCount": 1
     },
     {
       "title": "3.1.0 Linear Regression and Basis Functions",
@@ -621,6 +627,12 @@
       "imageCount": 5
     },
     {
+      "title": "5.7 Bayesian Neural Networks",
+      "path": "pattern_recognition_machine_learning_cbishop/57_bayesian_neural_networks.md",
+      "noteCount": 0,
+      "imageCount": 0
+    },
+    {
       "title": "Appendix C. Matrices",
       "path": "pattern_recognition_machine_learning_cbishop/appendix_c_matrices.md",
       "noteCount": 19,
@@ -633,9 +645,17 @@
       "imageCount": 7
     }
   ],
-  "totalNotes": 547,
-  "totalImages": 948,
+  "totalNotes": 546,
+  "totalImages": 949,
   "videos": [
+    {
+      "id": "bL84aeeNfUg",
+      "title": "Luật Eve chứng minh độ bất định giảm khi thêm dữ liệu thế nào?",
+      "uploadedAt": 1796698105285,
+      "at": [
+        "2.1 Binary Variables"
+      ]
+    },
     {
       "id": "kpRtOrq1TBo",
       "title": "Làm sao tính phương sai có điều kiện s²(x) trong MDN?",
