@@ -8,14 +8,62 @@
 
 ### 🗺️ Bản đồ mục này
 
-**4 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**41 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 41 note (bấm để mở)</summary>
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Formula for det A](#node-prlj63n) |
-| 2 | [Big Formula for Determinants](#node-vzy778c) |
-| 3 | [Big Formula for Determinants](#node-lscwfvd) |
-| 4 | [Cofactor Formula for Determinants](#node-8atc15b) |
+| | **Introduction to determinant formulas** · Mở đầu về các công thức tính định thức |
+| 1 | [Introduction — lecture outline and objectives](#node-uvp9zil)<br><sub>Mở đầu — đề cương và mục tiêu bài giảng</sub> |
+| 2 | [Introduction — overview of formulas to be derived](#node-0mevzjg)<br><sub>Mở đầu — tổng quan các công thức sẽ xây dựng</sub> |
+| | **Decomposition of determinants by row linearity** · Khai triển định thức nhờ tính tuyến tính theo hàng |
+| 3 | [Row linearity — splitting 2×2 matrix into four simpler matrices](#node-3i3pc9l)<br><sub>Tuyến tính theo hàng — tách ma trận 2×2 thành bốn ma trận đơn giản</sub> |
+| 4 | [Row linearity — evaluating surviving 2×2 matrices to obtain ad - bc](#node-p3l7q8d)<br><sub>Tuyến tính theo hàng — tính các ma trận sống sót để thu được ad - bc</sub> |
+| 5 | [Row linearity — generalising expansion to 3×3 and n×n matrices](#node-prlj63n)<br><sub>Tuyến tính theo hàng — khái quát hóa khai triển cho ma trận 3×3 và n×n</sub> |
+| 6 | [Row linearity — condition for non-zero surviving terms in 3×3 case](#node-gy7yab6)<br><sub>Tuyến tính theo hàng — điều kiện để các số hạng 3×3 sống sót khác không</sub> |
+| 7 | [Row linearity — the main diagonal survivor term](#node-edbenbp)<br><sub>Tuyến tính theo hàng — số hạng sống sót trên đường chéo chính</sub> |
+| 8 | [Row linearity — second survivor term with column 1 non-zero](#node-nr11rjk)<br><sub>Tuyến tính theo hàng — số hạng sống sót thứ hai có cột 1 khác không</sub> |
+| 9 | [Row linearity — third survivor term with column 2 leading](#node-slah2ov)<br><sub>Tuyến tính theo hàng — số hạng sống sót thứ ba bắt đầu từ cột 2</sub> |
+| 10 | [Row linearity — fourth survivor term with column 2 leading](#node-t18kdj7)<br><sub>Tuyến tính theo hàng — số hạng sống sót thứ tư bắt đầu từ cột 2</sub> |
+| 11 | [Row linearity — survivor terms with column 3 leading](#node-mca4ki2)<br><sub>Tuyến tính theo hàng — các số hạng sống sót bắt đầu từ cột 3</sub> |
+| 12 | [Row linearity — sign rule determined by permutation parity, not diagonals](#node-cx9vg4k)<br><sub>Tuyến tính theo hàng — dấu xác định bởi tính chẵn lẻ của hoán vị</sub> |
+| | **The big formula for determinants** · Công thức lớn tính định thức |
+| 13 | [Big formula — counting survivor terms using permutations](#node-inotdde)<br><sub>Công thức lớn — đếm số hạng sống sót bằng quy tắc hoán vị</sub> |
+| 14 | [Big formula — justifying the count of n! terms](#node-c7a6gx0)<br><sub>Công thức lớn — giải thích số lượng n! số hạng</sub> |
+| 15 | [Big formula — general statement of the Leibniz expansion formula](#node-vzy778c)<br><sub>Công thức lớn — phát biểu tổng quát công thức khai triển Leibniz</sub> |
+| 16 | [Big formula — verifying det I = 1 from the formula](#node-o3e5bmh)<br><sub>Công thức lớn — kiểm tra lại det I = 1 từ công thức</sub> |
+| | **Example: big formula on a 4×4 matrix** · Ví dụ: áp dụng công thức lớn cho ma trận 4×4 |
+| 17 | [4×4 example — testing singularity of a 4×4 binary matrix](#node-mp4g6kw)<br><sub>Ví dụ 4×4 — kiểm tra tính suy biến của ma trận nhị phân 4×4</sub> |
+| 18 | [4×4 example — evaluating the two non-zero survivor terms](#node-lscwfvd)<br><sub>Ví dụ 4×4 — tính hai số hạng sống sót khác không</sub> |
+| 19 | [4×4 example — identifying the linear row dependence](#node-anw01vb)<br><sub>Ví dụ 4×4 — xác định tổ hợp tuyến tính phụ thuộc giữa các hàng</sub> |
+| | **Cofactor formula for determinants** · Công thức phần bù đại số tính định thức |
+| 20 | [Cofactors — grouping terms by first-row entries](#node-19dus47)<br><sub>Phần bù đại số — nhóm các số hạng theo các phần tử hàng 1</sub> |
+| 21 | [Cofactors — defining the cofactor of a11](#node-kykhtfp)<br><sub>Phần bù đại số — định nghĩa phần bù đại số của a11</sub> |
+| 22 | [Cofactors — interpretation as determinant of a submatrix](#node-fdafs9q)<br><sub>Phần bù đại số — diễn giải như định thức của ma trận con</sub> |
+| 23 | [Cofactors — submatrix obtained by deleting row 1 and column 1](#node-il2nc6h)<br><sub>Phần bù đại số — ma trận con thu được khi xóa hàng 1 và cột 1</sub> |
+| 24 | [Cofactors — cofactor of a12 and inclusion of negative sign](#node-4m5qvvq)<br><sub>Phần bù đại số — phần bù đại số của a12 và dấu âm đi kèm</sub> |
+| 25 | [Cofactors — general definition of cofactor Cij](#node-63jz7u5)<br><sub>Phần bù đại số — định nghĩa tổng quát của phần bù đại số Cij</sub> |
+| 26 | [Cofactors — sign determined by sum of row and column indices](#node-wqq9uy0)<br><sub>Phần bù đại số — dấu phụ thuộc vào tổng chỉ số hàng và cột</sub> |
+| 27 | [Cofactors — sign formula (-1)^(i+j)](#node-068us6j)<br><sub>Phần bù đại số — công thức xác định dấu (-1)^(i+j)</sub> |
+| 28 | [Cofactors — checkerboard pattern of cofactor signs](#node-1mw23hn)<br><sub>Phần bù đại số — quy tắc bàn cờ cho dấu của phần bù đại số</sub> |
+| 29 | [Cofactors — laplace expansion along row 1](#node-05qerut)<br><sub>Phần bù đại số — công thức khai triển Laplace theo hàng 1</sub> |
+| 30 | [Cofactors — computing 2×2 determinant using cofactors](#node-2hlec9z)<br><sub>Phần bù đại số — tính định thức ma trận 2×2 bằng phần bù đại số</sub> |
+| | **Summary of determinant methods** · Tổng kết các phương pháp tính định thức |
+| 31 | [Methods summary — comparing pivots, big formula, and cofactor expansion](#node-8atc15b)<br><sub>Tổng kết phương pháp — so sánh pivot, công thức lớn và phần bù đại số</sub> |
+| | **Tridiagonal matrices and determinant recurrence** · Ma trận tam đường chéo và hệ thức truy hồi định thức |
+| 32 | [Tridiagonal matrix — definition and initial determinants \|A1\| and \|A2\|](#node-qiz3plv)<br><sub>Ma trận tam đường chéo — định nghĩa và định thức ban đầu \|A1\|, \|A2\|</sub> |
+| 33 | [Tridiagonal matrix — calculating \|A3\| using cofactor expansion](#node-3i8o4b4)<br><sub>Ma trận tam đường chéo — tính \|A3\| bằng khai triển phần bù đại số</sub> |
+| 34 | [Tridiagonal matrix — row reduction before cofactor expansion yields \|A3\| = -1](#node-gbpyi9k)<br><sub>Ma trận tam đường chéo — biến đổi hàng trước khi khai triển cho \|A3\| = -1</sub> |
+| 35 | [Tridiagonal matrix — expanding \|A4\| by row 1](#node-rez2081)<br><sub>Ma trận tam đường chéo — khai triển \|A4\| theo hàng 1</sub> |
+| 36 | [Tridiagonal matrix — first cofactor term equals \|A3\|](#node-pt5wax7)<br><sub>Ma trận tam đường chéo — số hạng phần bù đại số đầu tiên chính là \|A3\|</sub> |
+| 37 | [Tridiagonal matrix — second cofactor term analysis](#node-iktxh4k)<br><sub>Ma trận tam đường chéo — phân tích số hạng phần bù đại số thứ hai</sub> |
+| 38 | [Tridiagonal matrix — deriving recurrence relation \|An\| = \|An-1\| - \|An-2\|](#node-a3qb2hj)<br><sub>Ma trận tam đường chéo — thiết lập hệ thức truy hồi \|An\| = \|An-1\| - \|An-2\|</sub> |
+| 39 | [Tridiagonal matrix — omission of remaining zero terms](#node-5rfg8lo)<br><sub>Ma trận tam đường chéo — lược bỏ các số hạng có hệ số bằng không</sub> |
+| 40 | [Tridiagonal matrix — calculating determinants \|A4\|, \|A5\|, and \|A6\|](#node-7qxutsq)<br><sub>Ma trận tam đường chéo — tính các định thức \|A4\|, \|A5\| và \|A6\|</sub> |
+| 41 | [Tridiagonal matrix — period 6 repetition in determinant sequence](#node-y3wslbo)<br><sub>Ma trận tam đường chéo — chu kỳ lặp lại độ dài 6 của dãy định thức</sub> |
+
+</details>
 
 ---
 
@@ -25,17 +73,26 @@
 
 <a id="node-uvp9zil"></a>
 
+## Introduction — lecture outline and objectives
+<sub>Mở đầu — đề cương và mục tiêu bài giảng</sub>
+
 <p align="center"><kbd><img src="assets/va576aysidq.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-0mevzjg"></a>
 
+### Introduction — overview of formulas to be derived
+<sub>Mở đầu — tổng quan các công thức sẽ xây dựng</sub>
+
 <p align="center"><kbd><img src="assets/vxhq9gkxhd.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-3i3pc9l"></a>
+
+#### Row linearity — splitting 2×2 matrix into four simpler matrices
+<sub>Tuyến tính theo hàng — tách ma trận 2×2 thành bốn ma trận đơn giản</sub>
 
 <p align="center"><kbd><img src="assets/p3jpx26j3gf.png" width="80%"></kbd></p>
 
@@ -65,11 +122,14 @@
 > không thể full rank vì cột bằng 0 đó dependent** → 
 > non-invertible, hay singular → det = 0)
 
-**🔗 See also:** [linked note](./lecture_18_properties_of_determinants.md#node-enxuz0g)
+**🔗 See also:** [Property 6 — statement and proof via linearity](./lecture_18_properties_of_determinants.md#node-enxuz0g)
 
 <br>
 
 <a id="node-p3l7q8d"></a>
+
+##### Row linearity — evaluating surviving 2×2 matrices to obtain ad - bc
+<sub>Tuyến tính theo hàng — tính các ma trận sống sót để thu được ad - bc</sub>
 
 <p align="center"><kbd><img src="assets/30vebffjpl3.png" width="80%"></kbd></p>
 
@@ -93,13 +153,14 @@
 > để đưa về dạng upper triangular, và det của nó là cd,
 > nhưng vì có một lần row exchange nên phải thêm dấu (-)
 
-**🔗 See also:** [linked note](./lecture_18_properties_of_determinants.md#node-d43yoe8)
+**🔗 See also:** [2×2 case — elimination step reducing A to U](./lecture_18_properties_of_determinants.md#node-d43yoe8)
 
 <br>
 
 <a id="node-prlj63n"></a>
 
-###### Formula for det A
+###### Row linearity — generalising expansion to 3×3 and n×n matrices
+<sub>Tuyến tính theo hàng — khái quát hóa khai triển cho ma trận 3×3 và n×n</sub>
 
 <p align="center"><kbd><img src="assets/yvg2rawua3f.png" width="80%"></kbd></p>
 
@@ -146,6 +207,9 @@
 
 <a id="node-gy7yab6"></a>
 
+###### Row linearity — condition for non-zero surviving terms in 3×3 case
+<sub>Tuyến tính theo hàng — điều kiện để các số hạng 3×3 sống sót khác không</sub>
+
 <p align="center"><kbd><img src="assets/3mx877589dh.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -156,6 +220,9 @@
 
 <a id="node-edbenbp"></a>
 
+###### Row linearity — the main diagonal survivor term
+<sub>Tuyến tính theo hàng — số hạng sống sót trên đường chéo chính</sub>
+
 <p align="center"><kbd><img src="assets/izs19hsxx2.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -165,6 +232,9 @@
 <br>
 
 <a id="node-nr11rjk"></a>
+
+###### Row linearity — second survivor term with column 1 non-zero
+<sub>Tuyến tính theo hàng — số hạng sống sót thứ hai có cột 1 khác không</sub>
 
 <p align="center"><kbd><img src="assets/ny1a85eis2.png" width="80%"></kbd></p>
 
@@ -188,6 +258,9 @@
 
 <a id="node-slah2ov"></a>
 
+###### Row linearity — third survivor term with column 2 leading
+<sub>Tuyến tính theo hàng — số hạng sống sót thứ ba bắt đầu từ cột 2</sub>
+
 <p align="center"><kbd><img src="assets/19r7k02bwy0h.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -209,6 +282,9 @@
 
 <a id="node-t18kdj7"></a>
 
+###### Row linearity — fourth survivor term with column 2 leading
+<sub>Tuyến tính theo hàng — số hạng sống sót thứ tư bắt đầu từ cột 2</sub>
+
 <p align="center"><kbd><img src="assets/nakbyd7zmjq.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -219,6 +295,9 @@
 
 <a id="node-mca4ki2"></a>
 
+###### Row linearity — survivor terms with column 3 leading
+<sub>Tuyến tính theo hàng — các số hạng sống sót bắt đầu từ cột 3</sub>
+
 <p align="center"><kbd><img src="assets/6erunj7g66h.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -228,6 +307,9 @@
 <br>
 
 <a id="node-cx9vg4k"></a>
+
+###### Row linearity — sign rule determined by permutation parity, not diagonals
+<sub>Tuyến tính theo hàng — dấu xác định bởi tính chẵn lẻ của hoán vị</sub>
 
 <p align="center"><kbd><img src="assets/ajonxnced8.png" width="80%"></kbd></p>
 
@@ -242,6 +324,9 @@
 <br>
 
 <a id="node-inotdde"></a>
+
+###### Big formula — counting survivor terms using permutations
+<sub>Công thức lớn — đếm số hạng sống sót bằng quy tắc hoán vị</sub>
 
 <p align="center"><kbd><img src="assets/c2dxwb4tmu5.png" width="80%"></kbd></p>
 
@@ -290,6 +375,9 @@
 
 <a id="node-c7a6gx0"></a>
 
+###### Big formula — justifying the count of n! terms
+<sub>Công thức lớn — giải thích số lượng n! số hạng</sub>
+
 <p align="center"><kbd><img src="assets/dwd9qyxrhou.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -302,7 +390,8 @@
 
 <a id="node-vzy778c"></a>
 
-###### Big Formula for Determinants
+###### Big formula — general statement of the Leibniz expansion formula
+<sub>Công thức lớn — phát biểu tổng quát công thức khai triển Leibniz</sub>
 
 <p align="center"><kbd><img src="assets/qokbz3k7h8n.png" width="80%"></kbd></p>
 
@@ -329,6 +418,9 @@
 
 <a id="node-o3e5bmh"></a>
 
+###### Big formula — verifying det I = 1 from the formula
+<sub>Công thức lớn — kiểm tra lại det I = 1 từ công thức</sub>
+
 <p align="center"><kbd><img src="assets/lzigfwat22.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -346,6 +438,9 @@
 <br>
 
 <a id="node-mp4g6kw"></a>
+
+###### 4×4 example — testing singularity of a 4×4 binary matrix
+<sub>Ví dụ 4×4 — kiểm tra tính suy biến của ma trận nhị phân 4×4</sub>
 
 <p align="center"><kbd><img src="assets/wxy2zi75has.png" width="80%"></kbd></p>
 
@@ -373,7 +468,8 @@
 
 <a id="node-lscwfvd"></a>
 
-###### Big Formula for Determinants
+###### 4×4 example — evaluating the two non-zero survivor terms
+<sub>Ví dụ 4×4 — tính hai số hạng sống sót khác không</sub>
 
 <p align="center"><kbd><img src="assets/py23imrqngr.png" width="80%"></kbd></p>
 
@@ -406,6 +502,9 @@
 
 <a id="node-anw01vb"></a>
 
+###### 4×4 example — identifying the linear row dependence
+<sub>Ví dụ 4×4 — xác định tổ hợp tuyến tính phụ thuộc giữa các hàng</sub>
+
 <p align="center"><kbd><img src="assets/olnvoqw56kr.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -423,6 +522,9 @@
 
 <a id="node-19dus47"></a>
 
+###### Cofactors — grouping terms by first-row entries
+<sub>Phần bù đại số — nhóm các số hạng theo các phần tử hàng 1</sub>
+
 <p align="center"><kbd><img src="assets/64x0uqxm726.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -430,11 +532,14 @@
 > trên, ta sẽ kiểu như **lấy thừa số chung**, ví dụ a11 ra để
 > đưa a22a33 - a23a32 vào DẤU NGOẶC
 
-**🔗 See also:** [linked note](#node-05qerut)
+**🔗 See also:** [Cofactors — laplace expansion along row 1](#node-05qerut)
 
 <br>
 
 <a id="node-kykhtfp"></a>
+
+###### Cofactors — defining the cofactor of a11
+<sub>Phần bù đại số — định nghĩa phần bù đại số của a11</sub>
 
 <p align="center"><kbd><img src="assets/qb56dztmyj9.png" width="80%"></kbd></p>
 
@@ -444,6 +549,9 @@
 <br>
 
 <a id="node-fdafs9q"></a>
+
+###### Cofactors — interpretation as determinant of a submatrix
+<sub>Phần bù đại số — diễn giải như định thức của ma trận con</sub>
 
 <p align="center"><kbd><img src="assets/qptcaujf3k.png" width="80%"></kbd></p>
 
@@ -460,6 +568,9 @@
 
 <a id="node-il2nc6h"></a>
 
+###### Cofactors — submatrix obtained by deleting row 1 and column 1
+<sub>Phần bù đại số — ma trận con thu được khi xóa hàng 1 và cột 1</sub>
+
 <p align="center"><kbd><img src="assets/3umiakj9ddt.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -469,6 +580,9 @@
 <br>
 
 <a id="node-4m5qvvq"></a>
+
+###### Cofactors — cofactor of a12 and inclusion of negative sign
+<sub>Phần bù đại số — phần bù đại số của a12 và dấu âm đi kèm</sub>
 
 <p align="center"><kbd><img src="assets/j5o5zg0dqjs.png" width="80%"></kbd></p>
 
@@ -483,6 +597,9 @@
 
 <a id="node-63jz7u5"></a>
 
+###### Cofactors — general definition of cofactor Cij
+<sub>Phần bù đại số — định nghĩa tổng quát của phần bù đại số Cij</sub>
+
 <p align="center"><kbd><img src="assets/kceqjlyr57.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -494,6 +611,9 @@
 
 <a id="node-wqq9uy0"></a>
 
+###### Cofactors — sign determined by sum of row and column indices
+<sub>Phần bù đại số — dấu phụ thuộc vào tổng chỉ số hàng và cột</sub>
+
 <p align="center"><kbd><img src="assets/kqmdhq4ss2r.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -503,6 +623,9 @@
 <br>
 
 <a id="node-068us6j"></a>
+
+###### Cofactors — sign formula (-1)^(i+j)
+<sub>Phần bù đại số — công thức xác định dấu (-1)^(i+j)</sub>
 
 <p align="center"><kbd><img src="assets/hj3nvvomw05.png" width="80%"></kbd></p>
 
@@ -514,6 +637,9 @@
 
 <a id="node-1mw23hn"></a>
 
+###### Cofactors — checkerboard pattern of cofactor signs
+<sub>Phần bù đại số — quy tắc bàn cờ cho dấu của phần bù đại số</sub>
+
 <p align="center"><kbd><img src="assets/e6w3jb7zobt.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -523,6 +649,9 @@
 <br>
 
 <a id="node-05qerut"></a>
+
+###### Cofactors — laplace expansion along row 1
+<sub>Phần bù đại số — công thức khai triển Laplace theo hàng 1</sub>
 
 <p align="center"><kbd><img src="assets/tu88weatzt.png" width="80%"></kbd></p>
 
@@ -537,11 +666,14 @@
 > row 2,3**..ví dụ bằng cách gom các term có chung a23 và
 > đưa a23 ra ngoài, gs không nói)
 
-**🔗 See also:** [linked note](#node-19dus47)
+**🔗 See also:** [Cofactors — grouping terms by first-row entries](#node-19dus47)
 
 <br>
 
 <a id="node-2hlec9z"></a>
+
+###### Cofactors — computing 2×2 determinant using cofactors
+<sub>Phần bù đại số — tính định thức ma trận 2×2 bằng phần bù đại số</sub>
 
 <p align="center"><kbd><img src="assets/d58a69rakl7.png" width="80%"></kbd></p>
 
@@ -560,7 +692,8 @@
 
 <a id="node-8atc15b"></a>
 
-###### Cofactor Formula for Determinants
+###### Methods summary — comparing pivots, big formula, and cofactor expansion
+<sub>Tổng kết phương pháp — so sánh pivot, công thức lớn và phần bù đại số</sub>
 
 <p align="center"><kbd><img src="assets/fm388fxatcl.png" width="80%"></kbd></p>
 
@@ -586,6 +719,9 @@
 
 <a id="node-qiz3plv"></a>
 
+###### Tridiagonal matrix — definition and initial determinants |A1| and |A2|
+<sub>Ma trận tam đường chéo — định nghĩa và định thức ban đầu |A1|, |A2|</sub>
+
 <p align="center"><kbd><img src="assets/dm95qf4n8f.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -606,6 +742,9 @@
 
 <a id="node-3i8o4b4"></a>
 
+###### Tridiagonal matrix — calculating |A3| using cofactor expansion
+<sub>Ma trận tam đường chéo — tính |A3| bằng khai triển phần bù đại số</sub>
+
 <p align="center"><kbd><img src="assets/mc5jqhpa1t8.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -614,6 +753,9 @@
 <br>
 
 <a id="node-gbpyi9k"></a>
+
+###### Tridiagonal matrix — row reduction before cofactor expansion yields |A3| = -1
+<sub>Ma trận tam đường chéo — biến đổi hàng trước khi khai triển cho |A3| = -1</sub>
 
 <p align="center"><kbd><img src="assets/dzo644cmga.png" width="80%"></kbd></p>
 
@@ -634,6 +776,9 @@
 
 <a id="node-rez2081"></a>
 
+###### Tridiagonal matrix — expanding |A4| by row 1
+<sub>Ma trận tam đường chéo — khai triển |A4| theo hàng 1</sub>
+
 <p align="center"><kbd><img src="assets/5w4iu27xzhr.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -643,6 +788,9 @@
 <br>
 
 <a id="node-pt5wax7"></a>
+
+###### Tridiagonal matrix — first cofactor term equals |A3|
+<sub>Ma trận tam đường chéo — số hạng phần bù đại số đầu tiên chính là |A3|</sub>
 
 <p align="center"><kbd><img src="assets/46ygbheib0b.png" width="80%"></kbd></p>
 
@@ -656,6 +804,9 @@
 
 <a id="node-iktxh4k"></a>
 
+###### Tridiagonal matrix — second cofactor term analysis
+<sub>Ma trận tam đường chéo — phân tích số hạng phần bù đại số thứ hai</sub>
+
 <p align="center"><kbd><img src="assets/cpucormrxe.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -665,6 +816,9 @@
 <br>
 
 <a id="node-a3qb2hj"></a>
+
+###### Tridiagonal matrix — deriving recurrence relation |An| = |An-1| - |An-2|
+<sub>Ma trận tam đường chéo — thiết lập hệ thức truy hồi |An| = |An-1| - |An-2|</sub>
 
 <p align="center"><kbd><img src="assets/ktd6bn503mr.png" width="80%"></kbd></p>
 
@@ -689,6 +843,9 @@
 
 <a id="node-5rfg8lo"></a>
 
+###### Tridiagonal matrix — omission of remaining zero terms
+<sub>Ma trận tam đường chéo — lược bỏ các số hạng có hệ số bằng không</sub>
+
 <p align="center"><kbd><img src="assets/lmyiq9rcnv9.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -703,6 +860,9 @@
 
 <a id="node-7qxutsq"></a>
 
+###### Tridiagonal matrix — calculating determinants |A4|, |A5|, and |A6|
+<sub>Ma trận tam đường chéo — tính các định thức |A4|, |A5| và |A6|</sub>
+
 <p align="center"><kbd><img src="assets/u1tdyv0pzb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -713,6 +873,9 @@
 <br>
 
 <a id="node-y3wslbo"></a>
+
+###### Tridiagonal matrix — period 6 repetition in determinant sequence
+<sub>Ma trận tam đường chéo — chu kỳ lặp lại độ dài 6 của dãy định thức</sub>
 
 <p align="center"><kbd><img src="assets/t2a7ir3w9jd.png" width="80%"></kbd></p>
 
