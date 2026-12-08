@@ -8,15 +8,54 @@
 
 ### 🗺️ Bản đồ mục này
 
-**5 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**34 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 34 note (bấm để mở)</summary>
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Geometry of Singular Value Decomposition](#node-hiqtbrn) |
-| 2 | [SVD and Eigendecomposition of A^T A](#node-45y7iwh) |
-| 3 | [Singular Value Decomposition](#node-t52tipz) |
-| 4 | [Singular Value Decomposition Example](#node-ojog5s8) |
-| 5 | [SVD of Rank One Matrix](#node-snr0nn9) |
+| | **Singular value decomposition — geometric motivation** · Phân tích giá trị suy biến — động lực hình học |
+| 1 | [SVD motivation — overview and comparison with diagonalization](#node-y8vroyk)<br><sub>Động lực SVD — tổng quan và so sánh với chéo hóa</sub> |
+| 2 | [SVD motivation — symmetric case reduces to QΛQᵀ](#node-y6nwa67)<br><sub>Động lực SVD — trường hợp đối xứng quy về QΛQᵀ</sub> |
+| 3 | [SVD motivation — mapping Rn to column space via fundamental subspaces](#node-foabcgr)<br><sub>Động lực SVD — ánh xạ Rn vào column space qua các không gian con</sub> |
+| 4 | [SVD motivation — core goal of mapping orthogonal basis to orthogonal basis](#node-obzj38h)<br><sub>Động lực SVD — mục tiêu chính: ánh xạ cơ sở trực giao sang trực giao</sub> |
+| | **Formulation of SVD — AV = UΣ and A = UΣVᵀ** · Thiết lập SVD — AV = UΣ và A = UΣVᵀ |
+| 5 | [SVD formulation — gram-Schmidt review for orthonormal bases](#node-hiqtbrn)<br><sub>Thiết lập SVD — ôn lại Gram-Schmidt tìm cơ sở trực chuẩn</sub> |
+| 6 | [SVD formulation — role of nullspace and left nullspace](#node-bmad4iw)<br><sub>Thiết lập SVD — vai trò của nullspace và left nullspace</sub> |
+| 7 | [SVD formulation — orthonormal basis {v1, ..., vr} for row space](#node-63dk15z)<br><sub>Thiết lập SVD — cơ sở trực chuẩn {v1, ..., vr} của row space</sub> |
+| 8 | [SVD formulation — mapping to orthogonal basis {σ1 u1, ..., σr ur}](#node-7wjrnpy)<br><sub>Thiết lập SVD — ánh xạ sang cơ sở trực giao {σ1 u1, ..., σr ur}</sub> |
+| 9 | [SVD formulation — expressing Av_i = σ_i u_i in matrix form](#node-7avp47m)<br><sub>Thiết lập SVD — biểu diễn Av_i = σ_i u_i dưới dạng ma trận</sub> |
+| 10 | [SVD formulation — matrix equation AV = UΣ](#node-10qqhqe)<br><sub>Thiết lập SVD — phương trình ma trận AV = UΣ</sub> |
+| 11 | [SVD formulation — 2×2 full-rank case concept](#node-0xu6epi)<br><sub>Thiết lập SVD — ý niệm trường hợp ma trận 2×2 đầy đủ hạng</sub> |
+| 12 | [SVD formulation — extending U and V to complete orthonormal bases](#node-lt5c77u)<br><sub>Thiết lập SVD — mở rộng U và V thành các cơ sở trực chuẩn đầy đủ</sub> |
+| 13 | [SVD formulation — comparing reduced SVD and full SVD](#node-psnu2uj)<br><sub>Thiết lập SVD — so sánh SVD rút gọn và SVD đầy đủ</sub> |
+| 14 | [SVD formulation — matrix dimensions in full SVD](#node-udx3v6s)<br><sub>Thiết lập SVD — kích thước ma trận trong SVD đầy đủ</sub> |
+| 15 | [SVD formulation — multiplying by Vᵀ to obtain A = UΣVᵀ](#node-4ekjl6i)<br><sub>Thiết lập SVD — nhân Vᵀ để thu được A = UΣVᵀ</sub> |
+| | **Computing SVD via AᵀA and AAᵀ** · Tính SVD thông qua AᵀA và AAᵀ |
+| 16 | [Computing SVD — eliminating U via AᵀA = VΣᵀΣVᵀ](#node-jick389)<br><sub>Tính SVD — triệt tiêu U qua AᵀA = VΣᵀΣVᵀ</sub> |
+| 17 | [Computing SVD — V as eigenvectors and σ_i² as eigenvalues of AᵀA](#node-45y7iwh)<br><sub>Tính SVD — V là eigenvector và σ_i² là eigenvalue của AᵀA</sub> |
+| 18 | [Computing SVD — U as eigenvectors of AAᵀ](#node-t52tipz)<br><sub>Tính SVD — U là các eigenvector của AAᵀ</sub> |
+| | **Example 1 — full-rank 2×2 matrix** · Ví dụ 1 — ma trận 2×2 đầy đủ hạng |
+| 19 | [Example 1 — setting up A and computing AᵀA](#node-u2e419j)<br><sub>Ví dụ 1 — thiết lập ma trận A và tính AᵀA</sub> |
+| 20 | [Example 1 — finding eigenvalues and eigenvectors of AᵀA](#node-c97s007)<br><sub>Ví dụ 1 — tìm eigenvalue và eigenvector của AᵀA</sub> |
+| 21 | [Example 1 — normalizing eigenvectors to form V](#node-c7ig7p8)<br><sub>Ví dụ 1 — chuẩn hóa eigenvector để tạo ma trận V</sub> |
+| 22 | [Example 1 — constructing Σ and V from AᵀA](#node-s28c87a)<br><sub>Ví dụ 1 — lập ma trận Σ và V từ AᵀA</sub> |
+| 23 | [Example 1 — setting up AAᵀ to find U](#node-hsluklx)<br><sub>Ví dụ 1 — thiết lập AAᵀ để tìm ma trận U</sub> |
+| 24 | [Example 1 — finding eigenvectors of diagonal AAᵀ](#node-xa6uzon)<br><sub>Ví dụ 1 — tìm eigenvector của ma trận đường chéo AAᵀ</sub> |
+| 25 | [Example 1 — why AᵀA and AAᵀ share non-zero eigenvalues](#node-tdjb0cb)<br><sub>Ví dụ 1 — vì sao AᵀA và AAᵀ có chung eigenvalue khác không</sub> |
+| 26 | [Example 1 — assembling tentative U, Σ, Vᵀ](#node-otndu6g)<br><sub>Ví dụ 1 — ghép thử U, Σ, Vᵀ vào công thức</sub> |
+| 27 | [Example 1 — sign discrepancy and eigenvector direction constraint](#node-ojog5s8)<br><sub>Ví dụ 1 — lỗi lệch dấu và ràng buộc chiều của eigenvector</sub> |
+| 28 | [Example 1 — resolving signs to verify A = UΣVᵀ](#node-zxzonui)<br><sub>Ví dụ 1 — chuẩn hóa dấu để nghiệm đúng A = UΣVᵀ</sub> |
+| | **Example 2 — rank-1 2×2 matrix** · Ví dụ 2 — ma trận 2×2 hạng 1 |
+| 29 | [Example 2 — subspace geometry for a rank-1 matrix](#node-55sn7u1)<br><sub>Ví dụ 2 — hình học bốn không gian con của ma trận hạng 1</sub> |
+| 30 | [Example 2 — finding row and column bases directly](#node-snr0nn9)<br><sub>Ví dụ 2 — xác định trực tiếp cơ sở hàng và cột</sub> |
+| 31 | [Example 2 — why non-full column rank implies singular AᵀA](#node-10yljuq)<br><sub>Ví dụ 2 — vì sao cột phụ thuộc tuyến tính làm AᵀA suy biến</sub> |
+| 32 | [Example 2 — nullspace and row space from AᵀA eigenvectors](#node-vfayqck)<br><sub>Ví dụ 2 — nullspace và row space từ eigenvector của AᵀA</sub> |
+| | **SVD and the four fundamental subspaces** · SVD và bốn không gian con cơ bản |
+| 33 | [Four subspaces — SVD as orthonormal bases for all four subspaces](#node-545tc2p)<br><sub>Bốn không gian con — SVD là hệ cơ sở trực chuẩn cho cả bốn không gian</sub> |
+| 34 | [Four subspaces — diagonalizing the transformation between subspaces](#node-hbhhz4j)<br><sub>Bốn không gian con — chéo hóa ánh xạ giữa các không gian con</sub> |
+
+</details>
 
 ---
 
@@ -25,6 +64,9 @@
 <br>
 
 <a id="node-y8vroyk"></a>
+
+## SVD motivation — overview and comparison with diagonalization
+<sub>Động lực SVD — tổng quan và so sánh với chéo hóa</sub>
 
 <p align="center"><kbd><img src="assets/ab2je32zimm.png" width="80%"></kbd></p>
 
@@ -58,6 +100,9 @@
 <br>
 
 <a id="node-y6nwa67"></a>
+
+### SVD motivation — symmetric case reduces to QΛQᵀ
+<sub>Động lực SVD — trường hợp đối xứng quy về QΛQᵀ</sub>
 
 <p align="center"><kbd><img src="assets/32o9ub5h5o7.png" width="80%"></kbd></p>
 
@@ -128,6 +173,9 @@
 
 <a id="node-foabcgr"></a>
 
+#### SVD motivation — mapping Rn to column space via fundamental subspaces
+<sub>Động lực SVD — ánh xạ Rn vào column space qua các không gian con</sub>
+
 <p align="center"><kbd><img src="assets/ygjk33yhtz.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -159,6 +207,9 @@
 
 <a id="node-obzj38h"></a>
 
+##### SVD motivation — core goal of mapping orthogonal basis to orthogonal basis
+<sub>Động lực SVD — mục tiêu chính: ánh xạ cơ sở trực giao sang trực giao</sub>
+
 <p align="center"><kbd><img src="assets/cp7m8x48us5.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -175,7 +226,8 @@
 
 <a id="node-hiqtbrn"></a>
 
-###### Geometry of Singular Value Decomposition
+###### SVD formulation — gram-Schmidt review for orthonormal bases
+<sub>Thiết lập SVD — ôn lại Gram-Schmidt tìm cơ sở trực chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/oq1iuopnfhn.png" width="80%"></kbd></p>
 
@@ -246,6 +298,9 @@
 
 <a id="node-bmad4iw"></a>
 
+###### SVD formulation — role of nullspace and left nullspace
+<sub>Thiết lập SVD — vai trò của nullspace và left nullspace</sub>
+
 <p align="center"><kbd><img src="assets/qlsncf046gq.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -255,6 +310,9 @@
 <br>
 
 <a id="node-63dk15z"></a>
+
+###### SVD formulation — orthonormal basis {v1, ..., vr} for row space
+<sub>Thiết lập SVD — cơ sở trực chuẩn {v1, ..., vr} của row space</sub>
 
 <p align="center"><kbd><img src="assets/urcmjnwywoc.png" width="80%"></kbd></p>
 
@@ -267,6 +325,9 @@
 <br>
 
 <a id="node-7wjrnpy"></a>
+
+###### SVD formulation — mapping to orthogonal basis {σ1 u1, ..., σr ur}
+<sub>Thiết lập SVD — ánh xạ sang cơ sở trực giao {σ1 u1, ..., σr ur}</sub>
 
 <p align="center"><kbd><img src="assets/z2keaftcdtc.png" width="80%"></kbd></p>
 
@@ -284,6 +345,9 @@
 <br>
 
 <a id="node-7avp47m"></a>
+
+###### SVD formulation — expressing Av_i = σ_i u_i in matrix form
+<sub>Thiết lập SVD — biểu diễn Av_i = σ_i u_i dưới dạng ma trận</sub>
 
 <p align="center"><kbd><img src="assets/4m7jpboa7n4.png" width="80%"></kbd></p>
 
@@ -319,6 +383,9 @@
 <br>
 
 <a id="node-10qqhqe"></a>
+
+###### SVD formulation — matrix equation AV = UΣ
+<sub>Thiết lập SVD — phương trình ma trận AV = UΣ</sub>
 
 <p align="center"><kbd><img src="assets/tdz212ch8al.png" width="80%"></kbd></p>
 
@@ -357,6 +424,9 @@
 
 <a id="node-0xu6epi"></a>
 
+###### SVD formulation — 2×2 full-rank case concept
+<sub>Thiết lập SVD — ý niệm trường hợp ma trận 2×2 đầy đủ hạng</sub>
+
 <p align="center"><kbd><img src="assets/pzabiekzgp.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -370,6 +440,9 @@
 <br>
 
 <a id="node-lt5c77u"></a>
+
+###### SVD formulation — extending U and V to complete orthonormal bases
+<sub>Thiết lập SVD — mở rộng U và V thành các cơ sở trực chuẩn đầy đủ</sub>
 
 <p align="center"><kbd><img src="assets/4pk4hrkvto6.png" width="80%"></kbd></p>
 
@@ -393,6 +466,9 @@
 <br>
 
 <a id="node-psnu2uj"></a>
+
+###### SVD formulation — comparing reduced SVD and full SVD
+<sub>Thiết lập SVD — so sánh SVD rút gọn và SVD đầy đủ</sub>
 
 <p align="center"><kbd><img src="assets/4p4oz2clup7.png" width="80%"></kbd></p>
 
@@ -461,11 +537,17 @@
 
 <a id="node-udx3v6s"></a>
 
+###### SVD formulation — matrix dimensions in full SVD
+<sub>Thiết lập SVD — kích thước ma trận trong SVD đầy đủ</sub>
+
 <p align="center"><kbd><img src="assets/1ebs3ic5v9v.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-4ekjl6i"></a>
+
+###### SVD formulation — multiplying by Vᵀ to obtain A = UΣVᵀ
+<sub>Thiết lập SVD — nhân Vᵀ để thu được A = UΣVᵀ</sub>
 
 <p align="center"><kbd><img src="assets/kkdh77hbix.png" width="80%"></kbd></p>
 
@@ -487,6 +569,9 @@
 <br>
 
 <a id="node-jick389"></a>
+
+###### Computing SVD — eliminating U via AᵀA = VΣᵀΣVᵀ
+<sub>Tính SVD — triệt tiêu U qua AᵀA = VΣᵀΣVᵀ</sub>
 
 <p align="center"><kbd><img src="assets/rkx3wxmx3pr.png" width="80%"></kbd></p>
 
@@ -520,7 +605,8 @@
 
 <a id="node-45y7iwh"></a>
 
-###### SVD and Eigendecomposition of A^T A
+###### Computing SVD — V as eigenvectors and σ_i² as eigenvalues of AᵀA
+<sub>Tính SVD — V là eigenvector và σ_i² là eigenvalue của AᵀA</sub>
 
 <p align="center"><kbd><img src="assets/lu3rdef8wh.png" width="80%"></kbd></p>
 
@@ -587,7 +673,8 @@
 
 <a id="node-t52tipz"></a>
 
-###### Singular Value Decomposition
+###### Computing SVD — U as eigenvectors of AAᵀ
+<sub>Tính SVD — U là các eigenvector của AAᵀ</sub>
 
 <p align="center"><kbd><img src="assets/0zi4n3ccq8t.png" width="80%"></kbd></p>
 
@@ -662,6 +749,9 @@
 
 <a id="node-u2e419j"></a>
 
+###### Example 1 — setting up A and computing AᵀA
+<sub>Ví dụ 1 — thiết lập ma trận A và tính AᵀA</sub>
+
 <p align="center"><kbd><img src="assets/cafyqfl1vdl.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -677,6 +767,9 @@
 
 <a id="node-c97s007"></a>
 
+###### Example 1 — finding eigenvalues and eigenvectors of AᵀA
+<sub>Ví dụ 1 — tìm eigenvalue và eigenvector của AᵀA</sub>
+
 <p align="center"><kbd><img src="assets/3ne9o2lo6l2.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -688,6 +781,9 @@
 
 <a id="node-c7ig7p8"></a>
 
+###### Example 1 — normalizing eigenvectors to form V
+<sub>Ví dụ 1 — chuẩn hóa eigenvector để tạo ma trận V</sub>
+
 <p align="center"><kbd><img src="assets/l6xxc4hegm.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -698,6 +794,9 @@
 
 <a id="node-s28c87a"></a>
 
+###### Example 1 — constructing Σ and V from AᵀA
+<sub>Ví dụ 1 — lập ma trận Σ và V từ AᵀA</sub>
+
 <p align="center"><kbd><img src="assets/x6uu7zjatnp.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -707,6 +806,9 @@
 <br>
 
 <a id="node-hsluklx"></a>
+
+###### Example 1 — setting up AAᵀ to find U
+<sub>Ví dụ 1 — thiết lập AAᵀ để tìm ma trận U</sub>
 
 <p align="center"><kbd><img src="assets/pv0u3wvkx7q.png" width="80%"></kbd></p>
 
@@ -739,6 +841,9 @@
 
 <a id="node-xa6uzon"></a>
 
+###### Example 1 — finding eigenvectors of diagonal AAᵀ
+<sub>Ví dụ 1 — tìm eigenvector của ma trận đường chéo AAᵀ</sub>
+
 <p align="center"><kbd><img src="assets/mc1wrptpv.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/gmt7m0oqvb7.png" width="80%"></kbd></p>
@@ -758,6 +863,9 @@
 <br>
 
 <a id="node-tdjb0cb"></a>
+
+###### Example 1 — why AᵀA and AAᵀ share non-zero eigenvalues
+<sub>Ví dụ 1 — vì sao AᵀA và AAᵀ có chung eigenvalue khác không</sub>
 
 <p align="center"><kbd><img src="assets/u4x8o70wfi.png" width="80%"></kbd></p>
 
@@ -786,6 +894,9 @@
 
 <a id="node-otndu6g"></a>
 
+###### Example 1 — assembling tentative U, Σ, Vᵀ
+<sub>Ví dụ 1 — ghép thử U, Σ, Vᵀ vào công thức</sub>
+
 <p align="center"><kbd><img src="assets/nofqsgjif4.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -796,7 +907,8 @@
 
 <a id="node-ojog5s8"></a>
 
-###### Singular Value Decomposition Example
+###### Example 1 — sign discrepancy and eigenvector direction constraint
+<sub>Ví dụ 1 — lỗi lệch dấu và ràng buộc chiều của eigenvector</sub>
 
 <p align="center"><kbd><img src="assets/icdi45celwm.png" width="80%"></kbd></p>
 
@@ -832,6 +944,9 @@
 
 <a id="node-zxzonui"></a>
 
+###### Example 1 — resolving signs to verify A = UΣVᵀ
+<sub>Ví dụ 1 — chuẩn hóa dấu để nghiệm đúng A = UΣVᵀ</sub>
+
 <p align="center"><kbd><img src="assets/wrgpoay7qt.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -847,11 +962,14 @@
 > Bởi lẽ **SVD quy định rằng mọi matrix A đều có thể làm
 > được như vậy.**
 
-**🔗 See also:** [Singular Value Decomposition Derivation](./lecture_32_quiz_3_review.md#node-umse8ys)
+**🔗 See also:** [SVD — determining signs of U via AV = UΣ](./lecture_32_quiz_3_review.md#node-umse8ys)
 
 <br>
 
 <a id="node-55sn7u1"></a>
+
+###### Example 2 — subspace geometry for a rank-1 matrix
+<sub>Ví dụ 2 — hình học bốn không gian con của ma trận hạng 1</sub>
 
 <p align="center"><kbd><img src="assets/ri55yqbg8z.png" width="80%"></kbd></p>
 
@@ -892,7 +1010,8 @@
 
 <a id="node-snr0nn9"></a>
 
-###### SVD of Rank One Matrix
+###### Example 2 — finding row and column bases directly
+<sub>Ví dụ 2 — xác định trực tiếp cơ sở hàng và cột</sub>
 
 <p align="center"><kbd><img src="assets/ikkbsc0pw2l.png" width="80%"></kbd></p>
 
@@ -998,6 +1117,9 @@
 
 <a id="node-10yljuq"></a>
 
+###### Example 2 — why non-full column rank implies singular AᵀA
+<sub>Ví dụ 2 — vì sao cột phụ thuộc tuyến tính làm AᵀA suy biến</sub>
+
 <p align="center"><kbd><img src="assets/0tyuen401zr.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -1046,6 +1168,9 @@
 <br>
 
 <a id="node-vfayqck"></a>
+
+###### Example 2 — nullspace and row space from AᵀA eigenvectors
+<sub>Ví dụ 2 — nullspace và row space từ eigenvector của AᵀA</sub>
 
 <p align="center"><kbd><img src="assets/rzwuqq4hu.png" width="80%"></kbd></p>
 
@@ -1118,6 +1243,9 @@
 
 <a id="node-545tc2p"></a>
 
+###### Four subspaces — SVD as orthonormal bases for all four subspaces
+<sub>Bốn không gian con — SVD là hệ cơ sở trực chuẩn cho cả bốn không gian</sub>
+
 <p align="center"><kbd><img src="assets/rek32aq1648.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/bva6beztky.png" width="80%"></kbd></p>
@@ -1155,6 +1283,9 @@
 <br>
 
 <a id="node-hbhhz4j"></a>
+
+###### Four subspaces — diagonalizing the transformation between subspaces
+<sub>Bốn không gian con — chéo hóa ánh xạ giữa các không gian con</sub>
 
 <p align="center"><kbd><img src="assets/hzf288lyhll.png" width="80%"></kbd></p>
 
