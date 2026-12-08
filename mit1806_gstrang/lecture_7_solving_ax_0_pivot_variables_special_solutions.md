@@ -8,44 +8,51 @@
 
 ### 🗺️ Bản đồ mục này
 
-**32 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**33 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-<details><summary>Bảng 32 note (bấm để mở)</summary>
+<details><summary>Bảng 33 note (bấm để mở)</summary>
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Cách tìm null-space và column-space](#node-ufz540f) |
-| 2 | [Khử ma trận chữ nhật](#node-smtg46k) |
-| 3 | [Ảnh hưởng của phép khử](#node-gwwrkaj) |
-| 4 | [Phép khử hàng Gauss](#node-1ukxnco) |
-| 5 | [Cột phụ thuộc tuyến tính](#node-ww804pl) |
-| 6 | [Ma trận dạng bậc thang](#node-pvqdlyf) |
-| 7 | [Rank and Number of Pivots](#node-wp737iz) |
-| 8 | [Nullspace qua phép khử Gauss](#node-dtict6d) |
-| 9 | [Vector in the Null Space](#node-iw4p78u) |
-| 10 | [Nghiệm đặc biệt của null-space](#node-ftx8eg7) |
-| 11 | [Nghiệm đặc biệt và Nullspace](#node-xpxaf8g) |
-| 12 | [Nguồn gốc hàng số không](#node-isp5jls) |
-| 13 | [Quy trình biến đổi RREF](#node-pzchlka) |
-| 14 | [Lệnh rref trong MATLAB](#node-qcxzsyz) |
-| 15 | [Tính độc lập của pivot](#node-262tj7b) |
-| 16 | [Nghiệm của Ax=0 và Rx=0](#node-vvgb5gf) |
-| 17 | [Cấu trúc nghiệm đặc biệt](#node-e30sm7e) |
-| 18 | [Cấu trúc RREF điển hình](#node-wuiyewh) |
-| 19 | [Nullspace Matrix from RREF Form](#node-1hhdal7) |
-| 20 | [Bản chất ma trận Nullspace](#node-naw056r) |
-| 21 | [Số biến pivot ma trận](#node-6lrv2rd) |
-| 22 | [Các bước khử Gauss](#node-g1o0dxb) |
-| 23 | [Phép đổi hàng pivot](#node-pi0ldnh) |
-| 24 | [Phép biến đổi hàng Gauss](#node-f68mo86) |
-| 25 | [Ma trận tam giác trên](#node-xhtpxlk) |
-| 26 | [Nghiệm đặc biệt của nullspace](#node-o9zdw8l) |
-| 27 | [Sự phụ thuộc tuyến tính](#node-2hcturd) |
-| 28 | [Bản chất không gian null](#node-uipe2bj) |
-| 29 | [Nullspace and Free Variables](#node-vpxmij3) |
-| 30 | [Dạng bậc thang rút gọn](#node-r7qd5ov) |
-| 31 | [Ma trận I và F](#node-nkx5u2k) |
-| 32 | [Nullspace and Special Solutions](#node-cdcpg1u) |
+| | **Introduction** · Mở đầu |
+| 1 | [Introduction — goals: computing nullspace and column space](#node-ufz540f)<br><sub>Mở đầu — mục tiêu: tìm không gian null và không gian cột</sub> |
+| | **Example 1 — Elimination to echelon form U** · Ví dụ 1 — Phép khử đưa về dạng bậc thang U |
+| 2 | [Example 1: echelon form — rectangular matrix setup](#node-smtg46k)<br><sub>Ví dụ 1: dạng bậc thang — thiết lập ma trận chữ nhật</sub> |
+| 3 | [Example 1: echelon form — effect of elimination on nullspace and column space](#node-gwwrkaj)<br><sub>Ví dụ 1: dạng bậc thang — ảnh hưởng của phép khử lên không gian null và cột</sub> |
+| 4 | [Example 1: echelon form — elimination in column 1](#node-1ukxnco)<br><sub>Ví dụ 1: dạng bậc thang — khử ở cột 1</sub> |
+| 5 | [Example 1: echelon form — column 2 dependency and missing pivot](#node-ww804pl)<br><sub>Ví dụ 1: dạng bậc thang — sự phụ thuộc của cột 2 và thiếu pivot</sub> |
+| 6 | [Example 1: echelon form — pivot in column 3 and final echelon matrix U](#node-pvqdlyf)<br><sub>Ví dụ 1: dạng bậc thang — pivot ở cột 3 và ma trận bậc thang U</sub> |
+| 7 | [Example 1: echelon form — definition: rank equals number of pivots](#node-wp737iz)<br><sub>Ví dụ 1: dạng bậc thang — định nghĩa: hạng bằng số pivot</sub> |
+| | **Example 1 — Pivot variables and special solutions** · Ví dụ 1 — Biến pivot và nghiệm đặc biệt |
+| 8 | [Example 1: special solutions — equivalence of Ux = 0 and pivot vs free columns](#node-dtict6d)<br><sub>Ví dụ 1: nghiệm đặc biệt — sự tương đương của Ux = 0 cùng cột pivot và cột tự do</sub> |
+| 9 | [Example 1: special solutions — computing first special solution](#node-iw4p78u)<br><sub>Ví dụ 1: nghiệm đặc biệt — tính nghiệm đặc biệt đầu tiên</sub> |
+| 10 | [Example 1: special solutions — computing second special solution and full nullspace](#node-ftx8eg7)<br><sub>Ví dụ 1: nghiệm đặc biệt — tính nghiệm đặc biệt thứ hai và toàn bộ không gian null</sub> |
+| 11 | [Example 1: special solutions — theorem: number of free variables is n - r](#node-xpxaf8g)<br><sub>Ví dụ 1: nghiệm đặc biệt — định lý: số biến tự do bằng n - r</sub> |
+| | **Reduced row echelon form R and nullspace matrix** · Dạng bậc thang rút gọn R và ma trận nullspace |
+| 12 | [RREF and nullspace matrix — origin of zero rows from row dependence](#node-isp5jls)<br><sub>RREF và ma trận nullspace — nguồn gốc hàng số không từ sự phụ thuộc hàng</sub> |
+| 13 | [RREF and nullspace matrix — gauss-Jordan reduction to RREF](#node-pzchlka)<br><sub>RREF và ma trận nullspace — phép khử Gauss-Jordan đưa về RREF</sub> |
+| 14 | [RREF and nullspace matrix — MATLAB command rref](#node-qcxzsyz)<br><sub>RREF và ma trận nullspace — lệnh rref trong MATLAB</sub> |
+| 15 | [RREF and nullspace matrix — identity block and linear independence of pivots](#node-262tj7b)<br><sub>RREF và ma trận nullspace — khối đơn vị và tính độc lập tuyến tính của pivot</sub> |
+| 16 | [RREF and nullspace matrix — equivalence of Ax = 0 and Rx = 0](#node-vvgb5gf)<br><sub>RREF và ma trận nullspace — sự tương đương của Ax = 0 và Rx = 0</sub> |
+| 17 | [RREF and nullspace matrix — submatrices I and F inside special solutions](#node-e30sm7e)<br><sub>RREF và ma trận nullspace — các khối ma trận I và F trong nghiệm đặc biệt</sub> |
+| 18 | [RREF and nullspace matrix — typical block form R = I F](#node-wuiyewh)<br><sub>RREF và ma trận nullspace — dạng khối điển hình R = I F</sub> |
+| 19 | [RREF and nullspace matrix — theorem: nullspace matrix N = -F; I](#node-1hhdal7)<br><sub>RREF và ma trận nullspace — định lý: ma trận nullspace N = -F; I</sub> |
+| 20 | [RREF and nullspace matrix — derivation of N from Rx = 0](#node-naw056r)<br><sub>RREF và ma trận nullspace — chứng minh công thức N từ phương trình Rx = 0</sub> |
+| | **Example 2 — Elimination and nullspace** · Ví dụ 2 — Phép khử và không gian null |
+| 21 | [Example 2: nullspace — inspecting column dependencies to predict rank](#node-6lrv2rd)<br><sub>Ví dụ 2: không gian null — quan sát phụ thuộc cột để dự đoán hạng</sub> |
+| 22 | [Example 2: nullspace — elimination step 1: clearing column 1](#node-g1o0dxb)<br><sub>Ví dụ 2: không gian null — bước khử 1: triệt tiêu cột 1</sub> |
+| 23 | [Example 2: nullspace — elimination step 2: row exchange for zero pivot](#node-pi0ldnh)<br><sub>Ví dụ 2: không gian null — bước khử 2: đổi hàng khi gặp pivot bằng không</sub> |
+| 24 | [Example 2: nullspace — elimination step 3: clearing column 2](#node-f68mo86)<br><sub>Ví dụ 2: không gian null — bước khử 3: triệt tiêu cột 2</sub> |
+| 25 | [Example 2: nullspace — obtaining upper echelon matrix U](#node-xhtpxlk)<br><sub>Ví dụ 2: không gian null — thu được ma trận bậc thang trên U</sub> |
+| 26 | [Example 2: nullspace — counting pivots and free variables](#node-o9zdw8l)<br><sub>Ví dụ 2: không gian null — đếm số pivot và biến tự do</sub> |
+| 27 | [Example 2: nullspace — setting free variable x3](#node-krqt7qd)<br><sub>Ví dụ 2: không gian null — thiết lập biến tự do x3</sub> |
+| 28 | [Example 2: nullspace — back-substitution and column interpretation of solution](#node-2hcturd)<br><sub>Ví dụ 2: không gian null — phép thế ngược và ý nghĩa nghiệm qua cột</sub> |
+| 29 | [Example 2: nullspace — geometric meaning: nullspace as a line in R³](#node-uipe2bj)<br><sub>Ví dụ 2: không gian null — Ý nghĩa hình học: không gian null là đường thẳng trong R³</sub> |
+| 30 | [Example 2: nullspace — summary: general algorithm for finding the nullspace](#node-vpxmij3)<br><sub>Ví dụ 2: không gian null — tóm tắt: thuật toán tổng quát để tìm không gian null</sub> |
+| | **Example 2 — RREF and nullspace formula** · Ví dụ 2 — RREF và công thức ma trận nullspace |
+| 31 | [Example 2: RREF — reducing U to RREF matrix R](#node-r7qd5ov)<br><sub>Ví dụ 2: RREF — biến đổi U về ma trận RREF R</sub> |
+| 32 | [Example 2: RREF — identifying block matrices I and F](#node-nkx5u2k)<br><sub>Ví dụ 2: RREF — xác định các khối ma trận I và F</sub> |
+| 33 | [Example 2: RREF — verifying special solution via N = -F; I](#node-cdcpg1u)<br><sub>Ví dụ 2: RREF — kiểm chứng nghiệm đặc biệt qua công thức N = -F; I</sub> |
 
 </details>
 
@@ -57,7 +64,8 @@
 
 <a id="node-ufz540f"></a>
 
-## Cách tìm null-space và column-space
+## Introduction — goals: computing nullspace and column space
+<sub>Mở đầu — mục tiêu: tìm không gian null và không gian cột</sub>
 
 <p align="center"><kbd><img src="assets/k53q5wl0vn.png" width="80%"></kbd></p>
 
@@ -71,7 +79,8 @@
 
 <a id="node-smtg46k"></a>
 
-### Khử ma trận chữ nhật
+### Example 1: echelon form — rectangular matrix setup
+<sub>Ví dụ 1: dạng bậc thang — thiết lập ma trận chữ nhật</sub>
 
 <p align="center"><kbd><img src="assets/jxrwkex847s.png" width="80%"></kbd></p>
 
@@ -91,7 +100,8 @@
 
 <a id="node-gwwrkaj"></a>
 
-#### Ảnh hưởng của phép khử
+#### Example 1: echelon form — effect of elimination on nullspace and column space
+<sub>Ví dụ 1: dạng bậc thang — ảnh hưởng của phép khử lên không gian null và cột</sub>
 
 <p align="center"><kbd><img src="assets/7ajnnq188g2.png" width="80%"></kbd></p>
 
@@ -110,7 +120,8 @@
 
 <a id="node-1ukxnco"></a>
 
-##### Phép khử hàng Gauss
+##### Example 1: echelon form — elimination in column 1
+<sub>Ví dụ 1: dạng bậc thang — khử ở cột 1</sub>
 
 <p align="center"><kbd><img src="assets/3xgyf0ztme5.png" width="80%"></kbd></p>
 
@@ -122,7 +133,8 @@
 
 <a id="node-ww804pl"></a>
 
-###### Cột phụ thuộc tuyến tính
+###### Example 1: echelon form — column 2 dependency and missing pivot
+<sub>Ví dụ 1: dạng bậc thang — sự phụ thuộc của cột 2 và thiếu pivot</sub>
 
 <p align="center"><kbd><img src="assets/suvvmbyauq.png" width="80%"></kbd></p>
 
@@ -140,7 +152,8 @@
 
 <a id="node-pvqdlyf"></a>
 
-###### Ma trận dạng bậc thang
+###### Example 1: echelon form — pivot in column 3 and final echelon matrix U
+<sub>Ví dụ 1: dạng bậc thang — pivot ở cột 3 và ma trận bậc thang U</sub>
 
 <p align="center"><kbd><img src="assets/7jci7ow07u2.png" width="80%"></kbd></p>
 
@@ -161,7 +174,8 @@
 
 <a id="node-wp737iz"></a>
 
-###### Rank and Number of Pivots
+###### Example 1: echelon form — definition: rank equals number of pivots
+<sub>Ví dụ 1: dạng bậc thang — định nghĩa: hạng bằng số pivot</sub>
 
 <p align="center"><kbd><img src="assets/7uyaeggff2c.png" width="80%"></kbd></p>
 
@@ -173,7 +187,8 @@
 
 <a id="node-dtict6d"></a>
 
-###### Nullspace qua phép khử Gauss
+###### Example 1: special solutions — equivalence of Ux = 0 and pivot vs free columns
+<sub>Ví dụ 1: nghiệm đặc biệt — sự tương đương của Ux = 0 cùng cột pivot và cột tự do</sub>
 
 <p align="center"><kbd><img src="assets/o6o22klb4n.png" width="80%"></kbd></p>
 
@@ -202,7 +217,8 @@
 
 <a id="node-iw4p78u"></a>
 
-###### Vector in the Null Space
+###### Example 1: special solutions — computing first special solution
+<sub>Ví dụ 1: nghiệm đặc biệt — tính nghiệm đặc biệt đầu tiên</sub>
 
 <p align="center"><kbd><img src="assets/9ni28xdpi9g.png" width="80%"></kbd></p>
 
@@ -228,13 +244,14 @@
 >
 >  → x = c * [-2, 1, 0, 0].T
 
-**🔗 See also:** [Nghiệm đặc biệt của nullspace](#node-o9zdw8l)
+**🔗 See also:** [Example 2: nullspace — counting pivots and free variables](#node-o9zdw8l)
 
 <br>
 
 <a id="node-ftx8eg7"></a>
 
-###### Nghiệm đặc biệt của null-space
+###### Example 1: special solutions — computing second special solution and full nullspace
+<sub>Ví dụ 1: nghiệm đặc biệt — tính nghiệm đặc biệt thứ hai và toàn bộ không gian null</sub>
 
 <p align="center"><kbd><img src="assets/ppr6y1w7fz.png" width="80%"></kbd></p>
 
@@ -276,7 +293,8 @@
 
 <a id="node-xpxaf8g"></a>
 
-###### Nghiệm đặc biệt và Nullspace
+###### Example 1: special solutions — theorem: number of free variables is n - r
+<sub>Ví dụ 1: nghiệm đặc biệt — định lý: số biến tự do bằng n - r</sub>
 
 <p align="center"><kbd><img src="assets/hmsgpxwtdb6.png" width="80%"></kbd></p>
 
@@ -294,13 +312,14 @@
 > Và như đã nói **MỌI LINEAR COMBINATION CỦA SPECIAL
 > SOLUTION LÀM THÀNH NULL-SPACE**
 
-**🔗 See also:** [Nullspace không có biến tự do](./lecture_8_solving_ax_b_row_reduced_form_r.md#node-37ysmvr) · [Matrix Rank and Free Variables](./lecture_9_independece_basis_and_dimension.md#node-suvoza3)
+**🔗 See also:** [Full column rank — trivial nullspace N(A) = {0}](./lecture_8_solving_ax_b_row_reduced_form_r.md#node-37ysmvr) · [Linear independence — relation to matrix rank and free columns](./lecture_9_independece_basis_and_dimension.md#node-suvoza3)
 
 <br>
 
 <a id="node-isp5jls"></a>
 
-###### Nguồn gốc hàng số không
+###### RREF and nullspace matrix — origin of zero rows from row dependence
+<sub>RREF và ma trận nullspace — nguồn gốc hàng số không từ sự phụ thuộc hàng</sub>
 
 <p align="center"><kbd><img src="assets/itif13hkbyd.png" width="80%"></kbd></p>
 
@@ -323,7 +342,8 @@
 
 <a id="node-pzchlka"></a>
 
-###### Quy trình biến đổi RREF
+###### RREF and nullspace matrix — gauss-Jordan reduction to RREF
+<sub>RREF và ma trận nullspace — phép khử Gauss-Jordan đưa về RREF</sub>
 
 <p align="center"><kbd><img src="assets/2a5ctniim9e.png" width="80%"></kbd></p>
 
@@ -337,13 +357,14 @@
 > Có thể tiếp tục clean hơn nữa: **CHO PIVOT BẰNG 1
 > HẾT**. → Chia row 2 cho pivot
 
-**🔗 See also:** [Dạng bậc thang rút gọn](#node-r7qd5ov)
+**🔗 See also:** [Example 2: RREF — reducing U to RREF matrix R](#node-r7qd5ov)
 
 <br>
 
 <a id="node-qcxzsyz"></a>
 
-###### Lệnh rref trong MATLAB
+###### RREF and nullspace matrix — MATLAB command rref
+<sub>RREF và ma trận nullspace — lệnh rref trong MATLAB</sub>
 
 <p align="center"><kbd><img src="assets/haek0hfhloi.png" width="80%"></kbd></p>
 
@@ -355,7 +376,8 @@
 
 <a id="node-262tj7b"></a>
 
-###### Tính độc lập của pivot
+###### RREF and nullspace matrix — identity block and linear independence of pivots
+<sub>RREF và ma trận nullspace — khối đơn vị và tính độc lập tuyến tính của pivot</sub>
 
 <p align="center"><kbd><img src="assets/64xjyh5kc9u.png" width="80%"></kbd></p>
 
@@ -381,7 +403,8 @@
 
 <a id="node-vvgb5gf"></a>
 
-###### Nghiệm của Ax=0 và Rx=0
+###### RREF and nullspace matrix — equivalence of Ax = 0 and Rx = 0
+<sub>RREF và ma trận nullspace — sự tương đương của Ax = 0 và Rx = 0</sub>
 
 <p align="center"><kbd><img src="assets/dypxm3ce9br.png" width="80%"></kbd></p>
 
@@ -394,7 +417,8 @@
 
 <a id="node-e30sm7e"></a>
 
-###### Cấu trúc nghiệm đặc biệt
+###### RREF and nullspace matrix — submatrices I and F inside special solutions
+<sub>RREF và ma trận nullspace — các khối ma trận I và F trong nghiệm đặc biệt</sub>
 
 <p align="center"><kbd><img src="assets/nseihmbcx7e.png" width="80%"></kbd></p>
 
@@ -417,7 +441,8 @@
 
 <a id="node-wuiyewh"></a>
 
-###### Cấu trúc RREF điển hình
+###### RREF and nullspace matrix — typical block form R = [I F]
+<sub>RREF và ma trận nullspace — dạng khối điển hình R = [I F]</sub>
 
 <p align="center"><kbd><img src="assets/2rg8qyqmt43.png" width="80%"></kbd></p>
 
@@ -436,7 +461,8 @@
 
 <a id="node-1hhdal7"></a>
 
-###### Nullspace Matrix from RREF Form
+###### RREF and nullspace matrix — theorem: nullspace matrix N = [-F; I]
+<sub>RREF và ma trận nullspace — định lý: ma trận nullspace N = [-F; I]</sub>
 
 <p align="center"><kbd><img src="assets/4stquqnxiwc.png" width="80%"></kbd></p>
 
@@ -473,7 +499,8 @@
 
 <a id="node-naw056r"></a>
 
-###### Bản chất ma trận Nullspace
+###### RREF and nullspace matrix — derivation of N from Rx = 0
+<sub>RREF và ma trận nullspace — chứng minh công thức N từ phương trình Rx = 0</sub>
 
 <p align="center"><kbd><img src="assets/91auzn85bjk.png" width="80%"></kbd></p>
 
@@ -503,7 +530,8 @@
 
 <a id="node-6lrv2rd"></a>
 
-###### Số biến pivot ma trận
+###### Example 2: nullspace — inspecting column dependencies to predict rank
+<sub>Ví dụ 2: không gian null — quan sát phụ thuộc cột để dự đoán hạng</sub>
 
 <p align="center"><kbd><img src="assets/o2rfgaf5s8c.png" width="80%"></kbd></p>
 
@@ -528,7 +556,8 @@
 
 <a id="node-g1o0dxb"></a>
 
-###### Các bước khử Gauss
+###### Example 2: nullspace — elimination step 1: clearing column 1
+<sub>Ví dụ 2: không gian null — bước khử 1: triệt tiêu cột 1</sub>
 
 <p align="center"><kbd><img src="assets/dzyzygwfwqq.png" width="80%"></kbd></p>
 
@@ -555,7 +584,8 @@
 
 <a id="node-pi0ldnh"></a>
 
-###### Phép đổi hàng pivot
+###### Example 2: nullspace — elimination step 2: row exchange for zero pivot
+<sub>Ví dụ 2: không gian null — bước khử 2: đổi hàng khi gặp pivot bằng không</sub>
 
 <p align="center"><kbd><img src="assets/dmwafu23hz5.png" width="80%"></kbd></p>
 
@@ -568,7 +598,8 @@
 
 <a id="node-f68mo86"></a>
 
-###### Phép biến đổi hàng Gauss
+###### Example 2: nullspace — elimination step 3: clearing column 2
+<sub>Ví dụ 2: không gian null — bước khử 3: triệt tiêu cột 2</sub>
 
 <p align="center"><kbd><img src="assets/jaa4fipbdmf.png" width="80%"></kbd></p>
 
@@ -580,7 +611,8 @@
 
 <a id="node-xhtpxlk"></a>
 
-###### Ma trận tam giác trên
+###### Example 2: nullspace — obtaining upper echelon matrix U
+<sub>Ví dụ 2: không gian null — thu được ma trận bậc thang trên U</sub>
 
 <p align="center"><kbd><img src="assets/c4sntx52jm8.png" width="80%"></kbd></p>
 
@@ -588,13 +620,14 @@
 > Thế là ta đã có matrix U - mà mình nhớ là viết tắt của
 > **Upper triangular matrix** (số khác 0 ở trên đường chéo)
 
-**🔗 See also:** [Ma trận tam giác LU](./lecture_4_factorization_into_a_lu.md#node-lgkwott)
+**🔗 See also:** [2×2 LU factorization — definitions of L and U](./lecture_4_factorization_into_a_lu.md#node-lgkwott)
 
 <br>
 
 <a id="node-o9zdw8l"></a>
 
-###### Nghiệm đặc biệt của nullspace
+###### Example 2: nullspace — counting pivots and free variables
+<sub>Ví dụ 2: không gian null — đếm số pivot và biến tự do</sub>
 
 <p align="center"><kbd><img src="assets/58pi8cbw1h.png" width="80%"></kbd></p>
 
@@ -624,11 +657,14 @@
 >
 > Có nghĩa là có 1 special solution ứng với 1 free columns
 
-**🔗 See also:** [Vector in the Null Space](#node-iw4p78u)
+**🔗 See also:** [Example 1: special solutions — computing first special solution](#node-iw4p78u)
 
 <br>
 
 <a id="node-krqt7qd"></a>
+
+###### Example 2: nullspace — setting free variable x3
+<sub>Ví dụ 2: không gian null — thiết lập biến tự do x3</sub>
 
 <p align="center"><kbd><img src="assets/h7omjqpotgs.png" width="80%"></kbd></p>
 
@@ -636,7 +672,8 @@
 
 <a id="node-2hcturd"></a>
 
-###### Sự phụ thuộc tuyến tính
+###### Example 2: nullspace — back-substitution and column interpretation of solution
+<sub>Ví dụ 2: không gian null — phép thế ngược và ý nghĩa nghiệm qua cột</sub>
 
 <p align="center"><kbd><img src="assets/ugaybljwnm.png" width="80%"></kbd></p>
 
@@ -660,13 +697,14 @@
 >
 > <→ **col 3 = col 1 + col 2**
 
-**🔗 See also:** [Phép nhân ma trận và tổ hợp](./lecture_2_elimination_with_matrices.md#node-596cn5u)
+**🔗 See also:** [Matrix multiplication — row view: vector times matrix](./lecture_2_elimination_with_matrices.md#node-596cn5u)
 
 <br>
 
 <a id="node-uipe2bj"></a>
 
-###### Bản chất không gian null
+###### Example 2: nullspace — geometric meaning: nullspace as a line in R³
+<sub>Ví dụ 2: không gian null — Ý nghĩa hình học: không gian null là đường thẳng trong R³</sub>
 
 <p align="center"><kbd><img src="assets/p61bo1z1qd.png" width="80%"></kbd></p>
 
@@ -684,7 +722,8 @@
 
 <a id="node-vpxmij3"></a>
 
-###### Nullspace and Free Variables
+###### Example 2: nullspace — summary: general algorithm for finding the nullspace
+<sub>Ví dụ 2: không gian null — tóm tắt: thuật toán tổng quát để tìm không gian null</sub>
 
 <p align="center"><kbd><img src="assets/y3g40wgpw1.png" width="80%"></kbd></p>
 
@@ -723,7 +762,8 @@
 
 <a id="node-r7qd5ov"></a>
 
-###### Dạng bậc thang rút gọn
+###### Example 2: RREF — reducing U to RREF matrix R
+<sub>Ví dụ 2: RREF — biến đổi U về ma trận RREF R</sub>
 
 <p align="center"><kbd><img src="assets/iga6tb27eh.png" width="80%"></kbd></p>
 
@@ -741,13 +781,14 @@
 > Trừ hàng 1 cho hàng 2, (để trong mỗi cột chỉ có pivot 
 > là khác 0) và chia hàng 2 cho 1 để đưa các pivot thành 1
 
-**🔗 See also:** [Quy trình biến đổi RREF](#node-pzchlka)
+**🔗 See also:** [RREF and nullspace matrix — gauss-Jordan reduction to RREF](#node-pzchlka)
 
 <br>
 
 <a id="node-nkx5u2k"></a>
 
-###### Ma trận I và F
+###### Example 2: RREF — identifying block matrices I and F
+<sub>Ví dụ 2: RREF — xác định các khối ma trận I và F</sub>
 
 <p align="center"><kbd><img src="assets/96wgz1b6lh5.png" width="80%"></kbd></p>
 
@@ -767,7 +808,8 @@
 
 <a id="node-cdcpg1u"></a>
 
-###### Nullspace and Special Solutions
+###### Example 2: RREF — verifying special solution via N = [-F; I]
+<sub>Ví dụ 2: RREF — kiểm chứng nghiệm đặc biệt qua công thức N = [-F; I]</sub>
 
 <p align="center"><kbd><img src="assets/69d2659yp5d.png" width="80%"></kbd></p>
 
