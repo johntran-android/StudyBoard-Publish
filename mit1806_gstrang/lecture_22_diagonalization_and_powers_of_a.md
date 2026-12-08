@@ -8,15 +8,62 @@
 
 ### 🗺️ Bản đồ mục này
 
-**5 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**42 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 42 note (bấm để mở)</summary>
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Matrix Diagonalization Formula](#node-d0gbu4a) |
-| 2 | [Matrix Diagonalization AS = SΛ](#node-2jhlbd4) |
-| 3 | [Eigenvalues of Matrix Powers](#node-b80km3h) |
-| 4 | [Matrix Diagonalization and Powers of A](#node-i3svf3p) |
-| 5 | [Linear Combination of Eigenvectors](#node-eegruj7) |
+| | **Introduction to diagonalization and applications** · Giới thiệu về chéo hóa và ứng dụng |
+| 1 | [Introduction — lecture overview](#node-bwxcez9)<br><sub>Mở đầu — tổng quan bài giảng</sub> |
+| 2 | [Introduction — motivation for applications of eigenvalues](#node-l2ymu8r)<br><sub>Mở đầu — động lực cho các ứng dụng của giá trị riêng</sub> |
+| | **Diagonalization theorem: AS = SΛ and A = SΛS⁻¹** · Định lý chéo hóa ma trận: AS = SΛ và A = SΛS⁻¹ |
+| 3 | [AS = SΛ — setup (1/5): forming eigenvector matrix S](#node-99q07mt)<br><sub>AS = SΛ — thiết lập (1/5): tạo ma trận vectơ riêng S</sub> |
+| 4 | [AS = SΛ — proof (2/5): column multiplication AS](#node-9mvpxe6)<br><sub>AS = SΛ — chứng minh (2/5): phép nhân theo cột AS</sub> |
+| 5 | [AS = SΛ — proof (3/5): factoring the first column](#node-in6drzg)<br><sub>AS = SΛ — chứng minh (3/5): tách cột đầu tiên</sub> |
+| 6 | [AS = SΛ — proof (4/5): factoring all columns into SΛ](#node-c1fnbvh)<br><sub>AS = SΛ — chứng minh (4/5): tách tất cả các cột thành SΛ</sub> |
+| 7 | [AS = SΛ — definition of eigenvalue diagonal matrix Λ](#node-d0gbu4a)<br><sub>AS = SΛ — định nghĩa ma trận đường chéo giá trị riêng Λ</sub> |
+| 8 | [AS = SΛ — proof (5/5): invertibility condition of S](#node-2jhlbd4)<br><sub>AS = SΛ — chứng minh (5/5): điều kiện khả nghịch của S</sub> |
+| 9 | [AS = SΛ — statement of diagonalization S⁻¹AS = Λ](#node-hdc52sx)<br><sub>AS = SΛ — phát biểu công thức chéo hóa S⁻¹AS = Λ</sub> |
+| 10 | [AS = SΛ — remark on prevalence of diagonalizable matrices](#node-ptmesm4)<br><sub>AS = SΛ — nhận xét về tính phổ biến của ma trận chéo hóa được</sub> |
+| 11 | [AS = SΛ — eigen-decomposition factorization A = SΛS⁻¹](#node-tvotgic)<br><sub>AS = SΛ — phân tích eigen-decomposition A = SΛS⁻¹</sub> |
+| | **Powers of a matrix and stability** · Lũy thừa ma trận và tính ổn định |
+| 12 | [Powers A^k — derivation of eigenvalues of A²](#node-b80km3h)<br><sub>Lũy thừa A^k — suy dẫn giá trị riêng của A²</sub> |
+| 13 | [Powers A^k — factoring A² = SΛ²S⁻¹](#node-ay78rxa)<br><sub>Lũy thừa A^k — phân tích A² = SΛ²S⁻¹</sub> |
+| 14 | [Powers A^k — general power formula A^k = SΛ^kS⁻¹](#node-j72bfz1)<br><sub>Lũy thừa A^k — công thức lũy thừa tổng quát A^k = SΛ^kS⁻¹</sub> |
+| 15 | [Powers A^k — motivation: convergence of A^k to zero](#node-xlqordt)<br><sub>Lũy thừa A^k — động lực: sự hội tụ của A^k về ma trận không</sub> |
+| 16 | [Powers A^k — stability criterion \|λ_i\| 1](#node-yrnvi6o)<br><sub>Lũy thừa A^k — điều kiện ổn định \|λ_i\| 1</sub> |
+| | **Conditions for diagonalizability and repeated eigenvalues** · Điều kiện chéo hóa và giá trị riêng lặp |
+| 17 | [Diagonalizability — necessity of n independent eigenvectors](#node-wnlq1co)<br><sub>Khả năng chéo hóa — điều kiện cần có n vectơ riêng độc lập</sub> |
+| 18 | [Diagonalizability — sufficient condition: distinct eigenvalues](#node-w2dekai)<br><sub>Khả năng chéo hóa — điều kiện đủ: các giá trị riêng phân biệt</sub> |
+| 19 | [Diagonalizability — example with random matrices in MATLAB](#node-82tb4xh)<br><sub>Khả năng chéo hóa — ví dụ ma trận ngẫu nhiên trong MATLAB</sub> |
+| 20 | [Diagonalizability — nuance: repeated eigenvalues can be diagonalizable](#node-1do5ouu)<br><sub>Khả năng chéo hóa — lưu ý: giá trị riêng lặp vẫn có thể chéo hóa</sub> |
+| 21 | [Diagonalizability — example: identity matrix](#node-i3svf3p)<br><sub>Khả năng chéo hóa — ví dụ: ma trận đơn vị</sub> |
+| 22 | [Diagonalizability — example (1/3): a defective triangular matrix](#node-kyxe2n7)<br><sub>Khả năng chéo hóa — ví dụ (1/3): ma trận tam giác khuyết</sub> |
+| 23 | [Diagonalizability — example (2/3): algebraic multiplicity of λ = 2](#node-rrzsmr6)<br><sub>Khả năng chéo hóa — ví dụ (2/3): bội đại số của λ = 2</sub> |
+| 24 | [Diagonalizability — example (3/3): geometric multiplicity defect](#node-g7ozwqu)<br><sub>Khả năng chéo hóa — ví dụ (3/3): thiếu hụt bội hình học</sub> |
+| 25 | [Diagonalizability — summary of defective matrices](#node-xlwzbiy)<br><sub>Khả năng chéo hóa — tóm tắt về ma trận khuyết</sub> |
+| | **Solving difference equations u_{k+1} = A u_k** · Giải phương trình sai phân u_{k+1} = A u_k |
+| 26 | [Difference equations — formulation u_{k+1} = A u_k](#node-fmdbu9q)<br><sub>Phương trình sai phân — dạng tổng quát u_{k+1} = A u_k</sub> |
+| 27 | [Difference equations — expanding u_0 and first step A u_0](#node-eegruj7)<br><sub>Phương trình sai phân — khai triển u_0 và bước đầu A u_0</sub> |
+| 28 | [Difference equations — general term A^k u_0 via eigenvalues](#node-yii6sxg)<br><sub>Phương trình sai phân — số hạng tổng quát A^k u_0 theo giá trị riêng</sub> |
+| 29 | [Difference equations — matrix formulation u_k = S Λ^k c](#node-3mf04fl)<br><sub>Phương trình sai phân — công thức ma trận u_k = S Λ^k c</sub> |
+| | **Application to the Fibonacci sequence** · Ứng dụng vào dãy số Fibonacci |
+| 30 | [Fibonacci sequence — problem statement for F_100 and growth](#node-7z5msah)<br><sub>Dãy số Fibonacci — đặt bài toán tìm F_100 và tốc độ tăng</sub> |
+| 31 | [Fibonacci sequence — conversion to a first-order system](#node-tzq80jq)<br><sub>Dãy số Fibonacci — chuyển về hệ phương trình cấp một</sub> |
+| 32 | [Fibonacci sequence — system matrix formulation](#node-7u9dic7)<br><sub>Dãy số Fibonacci — biểu diễn ma trận của hệ</sub> |
+| 33 | [Fibonacci sequence — first-order matrix system confirmed](#node-rvklrud)<br><sub>Dãy số Fibonacci — xác nhận hệ ma trận cấp một</sub> |
+| 34 | [Fibonacci sequence — trace and determinant of system matrix](#node-34n3b37)<br><sub>Dãy số Fibonacci — vết và định thức của ma trận hệ</sub> |
+| 35 | [Fibonacci sequence — solving the characteristic equation](#node-8u37bn9)<br><sub>Dãy số Fibonacci — giải phương trình đặc trưng</sub> |
+| 36 | [Fibonacci sequence — confirming two independent eigenvectors](#node-1o7nje7)<br><sub>Dãy số Fibonacci — xác nhận hai vectơ riêng độc lập</sub> |
+| 37 | [Fibonacci sequence — asymptotic growth rate by dominant eigenvalue](#node-8rnbawl)<br><sub>Dãy số Fibonacci — tốc độ tăng tiệm cận theo giá trị riêng trội</sub> |
+| 38 | [Fibonacci sequence — decay of the second eigenvalue component](#node-mfpw03f)<br><sub>Dãy số Fibonacci — sự triệt tiêu của thành phần giá trị riêng thứ hai</sub> |
+| 39 | [Fibonacci sequence — computing eigenvectors x_1 and x_2](#node-8ck241p)<br><sub>Dãy số Fibonacci — tính các vectơ riêng x_1 và x_2</sub> |
+| 40 | [Fibonacci sequence — defining initial condition vector u_0](#node-7m7jlkz)<br><sub>Dãy số Fibonacci — xác định vectơ điều kiện ban đầu u_0</sub> |
+| 41 | [Fibonacci sequence — solving for coefficients to compute u_100](#node-gn2ql0k)<br><sub>Dãy số Fibonacci — tìm hệ số để tính u_100</sub> |
+| 42 | [Fibonacci sequence — summary of method for difference systems](#node-u0perki)<br><sub>Dãy số Fibonacci — tóm tắt phương pháp cho hệ sai phân</sub> |
+
+</details>
 
 ---
 
@@ -26,11 +73,17 @@
 
 <a id="node-bwxcez9"></a>
 
+## Introduction — lecture overview
+<sub>Mở đầu — tổng quan bài giảng</sub>
+
 <p align="center"><kbd><img src="assets/b9rx43j2q27.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-l2ymu8r"></a>
+
+### Introduction — motivation for applications of eigenvalues
+<sub>Mở đầu — động lực cho các ứng dụng của giá trị riêng</sub>
 
 <p align="center"><kbd><img src="assets/m44obuko09.png" width="80%"></kbd></p>
 
@@ -42,6 +95,9 @@
 <br>
 
 <a id="node-99q07mt"></a>
+
+#### AS = SΛ — setup (1/5): forming eigenvector matrix S
+<sub>AS = SΛ — thiết lập (1/5): tạo ma trận vectơ riêng S</sub>
 
 <p align="center"><kbd><img src="assets/pz7wbpmafb.png" width="80%"></kbd></p>
 
@@ -58,6 +114,9 @@
 <br>
 
 <a id="node-9mvpxe6"></a>
+
+##### AS = SΛ — proof (2/5): column multiplication AS
+<sub>AS = SΛ — chứng minh (2/5): phép nhân theo cột AS</sub>
 
 <p align="center"><kbd><img src="assets/nmc1zt1mlx.png" width="80%"></kbd></p>
 
@@ -91,6 +150,9 @@
 
 <a id="node-in6drzg"></a>
 
+###### AS = SΛ — proof (3/5): factoring the first column
+<sub>AS = SΛ — chứng minh (3/5): tách cột đầu tiên</sub>
+
 <p align="center"><kbd><img src="assets/g7eix4xj49h.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -120,6 +182,9 @@
 
 <a id="node-c1fnbvh"></a>
 
+###### AS = SΛ — proof (4/5): factoring all columns into SΛ
+<sub>AS = SΛ — chứng minh (4/5): tách tất cả các cột thành SΛ</sub>
+
 <p align="center"><kbd><img src="assets/g24yeba9mgp.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -137,7 +202,8 @@
 
 <a id="node-d0gbu4a"></a>
 
-###### Matrix Diagonalization Formula
+###### AS = SΛ — definition of eigenvalue diagonal matrix Λ
+<sub>AS = SΛ — định nghĩa ma trận đường chéo giá trị riêng Λ</sub>
 
 <p align="center"><kbd><img src="assets/yvz1vmvsf1.png" width="80%"></kbd></p>
 
@@ -148,7 +214,8 @@
 
 <a id="node-2jhlbd4"></a>
 
-###### Matrix Diagonalization AS = SΛ
+###### AS = SΛ — proof (5/5): invertibility condition of S
+<sub>AS = SΛ — chứng minh (5/5): điều kiện khả nghịch của S</sub>
 
 <p align="center"><kbd><img src="assets/3rfudpw9z4o.png" width="80%"></kbd></p>
 
@@ -187,11 +254,14 @@
 > khi đó x - một vector x khác 0 thỏa Ax = 0 thì **x thuộc
 > nullspace chứ không phải column space.**
 
-**🔗 See also:** [linked note](./lecture_25_symmetric_matrices_and_positive_definiteness.md#node-6ifom9q)
+**🔗 See also:** [Spectral theorem — property: full set of independent eigenvectors](./lecture_25_symmetric_matrices_and_positive_definiteness.md#node-6ifom9q)
 
 <br>
 
 <a id="node-hdc52sx"></a>
+
+###### AS = SΛ — statement of diagonalization S⁻¹AS = Λ
+<sub>AS = SΛ — phát biểu công thức chéo hóa S⁻¹AS = Λ</sub>
 
 <p align="center"><kbd><img src="assets/4v2wuongpea.png" width="80%"></kbd></p>
 
@@ -202,6 +272,9 @@
 <br>
 
 <a id="node-ptmesm4"></a>
+
+###### AS = SΛ — remark on prevalence of diagonalizable matrices
+<sub>AS = SΛ — nhận xét về tính phổ biến của ma trận chéo hóa được</sub>
 
 <p align="center"><kbd><img src="assets/sjgazmugrpl.png" width="80%"></kbd></p>
 
@@ -216,6 +289,9 @@
 <br>
 
 <a id="node-tvotgic"></a>
+
+###### AS = SΛ — eigen-decomposition factorization A = SΛS⁻¹
+<sub>AS = SΛ — phân tích eigen-decomposition A = SΛS⁻¹</sub>
 
 <p align="center"><kbd><img src="assets/0e59c8iq2s8.png" width="80%"></kbd></p>
 
@@ -235,13 +311,14 @@
 > form - matrix U) hay A = QR (**ORTHOGONALIZATION** - quá
 > trình từ A, tạo ra bộ orthogonal basis - matrix Q)
 
-**🔗 See also:** [linked note](./lecture_17_orthogonal_matrices_and_gram_schmidt.md#node-3rhmt7i)
+**🔗 See also:** [QR factorization — statement: expressing Gram-Schmidt as A = QR](./lecture_17_orthogonal_matrices_and_gram_schmidt.md#node-3rhmt7i)
 
 <br>
 
 <a id="node-b80km3h"></a>
 
-###### Eigenvalues of Matrix Powers
+###### Powers A^k — derivation of eigenvalues of A²
+<sub>Lũy thừa A^k — suy dẫn giá trị riêng của A²</sub>
 
 <p align="center"><kbd><img src="assets/r4jmew0foz.png" width="80%"></kbd></p>
 
@@ -274,6 +351,9 @@
 <br>
 
 <a id="node-ay78rxa"></a>
+
+###### Powers A^k — factoring A² = SΛ²S⁻¹
+<sub>Lũy thừa A^k — phân tích A² = SΛ²S⁻¹</sub>
 
 <p align="center"><kbd><img src="assets/0rw3rup2fxno.png" width="80%"></kbd></p>
 
@@ -311,6 +391,9 @@
 
 <a id="node-j72bfz1"></a>
 
+###### Powers A^k — general power formula A^k = SΛ^kS⁻¹
+<sub>Lũy thừa A^k — công thức lũy thừa tổng quát A^k = SΛ^kS⁻¹</sub>
+
 <p align="center"><kbd><img src="assets/79zzfdgsd2b.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -330,6 +413,9 @@
 
 <a id="node-xlqordt"></a>
 
+###### Powers A^k — motivation: convergence of A^k to zero
+<sub>Lũy thừa A^k — động lực: sự hội tụ của A^k về ma trận không</sub>
+
 <p align="center"><kbd><img src="assets/zlrfriw8sso.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -340,6 +426,9 @@
 
 <a id="node-yrnvi6o"></a>
 
+###### Powers A^k — stability criterion |λ_i| 1
+<sub>Lũy thừa A^k — điều kiện ổn định |λ_i| 1</sub>
+
 <p align="center"><kbd><img src="assets/pea1k9b1hm.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -349,6 +438,9 @@
 <br>
 
 <a id="node-wnlq1co"></a>
+
+###### Diagonalizability — necessity of n independent eigenvectors
+<sub>Khả năng chéo hóa — điều kiện cần có n vectơ riêng độc lập</sub>
 
 <p align="center"><kbd><img src="assets/xad91bnk38.png" width="80%"></kbd></p>
 
@@ -367,6 +459,9 @@
 
 <a id="node-w2dekai"></a>
 
+###### Diagonalizability — sufficient condition: distinct eigenvalues
+<sub>Khả năng chéo hóa — điều kiện đủ: các giá trị riêng phân biệt</sub>
+
 <p align="center"><kbd><img src="assets/ogwwqco56x8.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -384,6 +479,9 @@
 
 <a id="node-82tb4xh"></a>
 
+###### Diagonalizability — example with random matrices in MATLAB
+<sub>Khả năng chéo hóa — ví dụ ma trận ngẫu nhiên trong MATLAB</sub>
+
 <p align="center"><kbd><img src="assets/rsi02ich0m.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -395,6 +493,9 @@
 <br>
 
 <a id="node-1do5ouu"></a>
+
+###### Diagonalizability — nuance: repeated eigenvalues can be diagonalizable
+<sub>Khả năng chéo hóa — lưu ý: giá trị riêng lặp vẫn có thể chéo hóa</sub>
 
 <p align="center"><kbd><img src="assets/noer1lc5ki.png" width="80%"></kbd></p>
 
@@ -416,7 +517,8 @@
 
 <a id="node-i3svf3p"></a>
 
-###### Matrix Diagonalization and Powers of A
+###### Diagonalizability — example: identity matrix
+<sub>Khả năng chéo hóa — ví dụ: ma trận đơn vị</sub>
 
 <p align="center"><kbd><img src="assets/eascrfvn93w.png" width="80%"></kbd></p>
 
@@ -455,6 +557,9 @@
 
 <a id="node-kyxe2n7"></a>
 
+###### Diagonalizability — example (1/3): a defective triangular matrix
+<sub>Khả năng chéo hóa — ví dụ (1/3): ma trận tam giác khuyết</sub>
+
 <p align="center"><kbd><img src="assets/lwtwkluqeif.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -464,6 +569,9 @@
 <br>
 
 <a id="node-rrzsmr6"></a>
+
+###### Diagonalizability — example (2/3): algebraic multiplicity of λ = 2
+<sub>Khả năng chéo hóa — ví dụ (2/3): bội đại số của λ = 2</sub>
 
 <p align="center"><kbd><img src="assets/n9unafyb2c.png" width="80%"></kbd></p>
 
@@ -480,6 +588,9 @@
 <br>
 
 <a id="node-g7ozwqu"></a>
+
+###### Diagonalizability — example (3/3): geometric multiplicity defect
+<sub>Khả năng chéo hóa — ví dụ (3/3): thiếu hụt bội hình học</sub>
 
 <p align="center"><kbd><img src="assets/5wkpe7ivqna.png" width="80%"></kbd></p>
 
@@ -505,6 +616,9 @@
 
 <a id="node-xlwzbiy"></a>
 
+###### Diagonalizability — summary of defective matrices
+<sub>Khả năng chéo hóa — tóm tắt về ma trận khuyết</sub>
+
 <p align="center"><kbd><img src="assets/4lwyn0w9rz.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -520,6 +634,9 @@
 <br>
 
 <a id="node-fmdbu9q"></a>
+
+###### Difference equations — formulation u_{k+1} = A u_k
+<sub>Phương trình sai phân — dạng tổng quát u_{k+1} = A u_k</sub>
 
 <p align="center"><kbd><img src="assets/67by2hltn9j.png" width="80%"></kbd></p>
 
@@ -537,13 +654,14 @@
 > Còn ở đây ông gọi là system of **DIFFERENCE equation**
 > (hệ phương trình sai phân)
 
-**🔗 See also:** [linked note](./lecture_24_markow_matrices_fourier_series.md#node-iqngcv5)
+**🔗 See also:** [Markov matrices — expansion of powers u(k) = A^k u(0) via diagonalization](./lecture_24_markow_matrices_fourier_series.md#node-iqngcv5)
 
 <br>
 
 <a id="node-eegruj7"></a>
 
-###### Linear Combination of Eigenvectors
+###### Difference equations — expanding u_0 and first step A u_0
+<sub>Phương trình sai phân — khai triển u_0 và bước đầu A u_0</sub>
 
 <p align="center"><kbd><img src="assets/s9vh2tbemb.png" width="80%"></kbd></p>
 
@@ -626,6 +744,9 @@
 
 <a id="node-yii6sxg"></a>
 
+###### Difference equations — general term A^k u_0 via eigenvalues
+<sub>Phương trình sai phân — số hạng tổng quát A^k u_0 theo giá trị riêng</sub>
+
 <p align="center"><kbd><img src="assets/7e0aha832h8.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -661,6 +782,9 @@
 
 <a id="node-3mf04fl"></a>
 
+###### Difference equations — matrix formulation u_k = S Λ^k c
+<sub>Phương trình sai phân — công thức ma trận u_k = S Λ^k c</sub>
+
 <p align="center"><kbd><img src="assets/gtx1d2qizdt.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -692,6 +816,9 @@
 
 <a id="node-7z5msah"></a>
 
+###### Fibonacci sequence — problem statement for F_100 and growth
+<sub>Dãy số Fibonacci — đặt bài toán tìm F_100 và tốc độ tăng</sub>
+
 <p align="center"><kbd><img src="assets/sheoiepproa.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -702,6 +829,9 @@
 <br>
 
 <a id="node-tzq80jq"></a>
+
+###### Fibonacci sequence — conversion to a first-order system
+<sub>Dãy số Fibonacci — chuyển về hệ phương trình cấp một</sub>
 
 <p align="center"><kbd><img src="assets/r1u8fp3ahl.png" width="80%"></kbd></p>
 
@@ -742,11 +872,17 @@
 
 <a id="node-7u9dic7"></a>
 
+###### Fibonacci sequence — system matrix formulation
+<sub>Dãy số Fibonacci — biểu diễn ma trận của hệ</sub>
+
 <p align="center"><kbd><img src="assets/cpd9y9fc7od.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-rvklrud"></a>
+
+###### Fibonacci sequence — first-order matrix system confirmed
+<sub>Dãy số Fibonacci — xác nhận hệ ma trận cấp một</sub>
 
 <p align="center"><kbd><img src="assets/4b4wcxix0vh.png" width="80%"></kbd></p>
 
@@ -769,6 +905,9 @@
 <br>
 
 <a id="node-34n3b37"></a>
+
+###### Fibonacci sequence — trace and determinant of system matrix
+<sub>Dãy số Fibonacci — vết và định thức của ma trận hệ</sub>
 
 <p align="center"><kbd><img src="assets/msywiodb6sm.png" width="80%"></kbd></p>
 
@@ -797,6 +936,9 @@
 
 <a id="node-8u37bn9"></a>
 
+###### Fibonacci sequence — solving the characteristic equation
+<sub>Dãy số Fibonacci — giải phương trình đặc trưng</sub>
+
 <p align="center"><kbd><img src="assets/2qvamj687ah.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -807,6 +949,9 @@
 
 <a id="node-1o7nje7"></a>
 
+###### Fibonacci sequence — confirming two independent eigenvectors
+<sub>Dãy số Fibonacci — xác nhận hai vectơ riêng độc lập</sub>
+
 <p align="center"><kbd><img src="assets/45ew3ch2gvb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -816,6 +961,9 @@
 <br>
 
 <a id="node-8rnbawl"></a>
+
+###### Fibonacci sequence — asymptotic growth rate by dominant eigenvalue
+<sub>Dãy số Fibonacci — tốc độ tăng tiệm cận theo giá trị riêng trội</sub>
 
 <p align="center"><kbd><img src="assets/4jdp47tznv6.png" width="80%"></kbd></p>
 
@@ -841,6 +989,9 @@
 
 <a id="node-mfpw03f"></a>
 
+###### Fibonacci sequence — decay of the second eigenvalue component
+<sub>Dãy số Fibonacci — sự triệt tiêu của thành phần giá trị riêng thứ hai</sub>
+
 <p align="center"><kbd><img src="assets/pr8hnd46bxf.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -852,6 +1003,9 @@
 
 <a id="node-8ck241p"></a>
 
+###### Fibonacci sequence — computing eigenvectors x_1 and x_2
+<sub>Dãy số Fibonacci — tính các vectơ riêng x_1 và x_2</sub>
+
 <p align="center"><kbd><img src="assets/6gm62wdhwwq.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -862,6 +1016,9 @@
 
 <a id="node-7m7jlkz"></a>
 
+###### Fibonacci sequence — defining initial condition vector u_0
+<sub>Dãy số Fibonacci — xác định vectơ điều kiện ban đầu u_0</sub>
+
 <p align="center"><kbd><img src="assets/pn4mzl7w02d.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -871,6 +1028,9 @@
 <br>
 
 <a id="node-gn2ql0k"></a>
+
+###### Fibonacci sequence — solving for coefficients to compute u_100
+<sub>Dãy số Fibonacci — tìm hệ số để tính u_100</sub>
 
 <p align="center"><kbd><img src="assets/kph4nsavgep.png" width="80%"></kbd></p>
 
@@ -884,6 +1044,9 @@
 <br>
 
 <a id="node-u0perki"></a>
+
+###### Fibonacci sequence — summary of method for difference systems
+<sub>Dãy số Fibonacci — tóm tắt phương pháp cho hệ sai phân</sub>
 
 <p align="center"><kbd><img src="assets/mj8fmgzfgad.png" width="80%"></kbd></p>
 
