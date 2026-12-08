@@ -1,6 +1,6 @@
 # 2.1 Binary Variables
 
-📊 **Progress:** `16` Notes | `24` Screenshots | `15` AI Reviews
+📊 **Progress:** `14` Notes | `24` Screenshots | `14` AI Reviews
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**16 note · 5 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**14 note · 6 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
@@ -28,12 +28,10 @@
 | 10 | [Posterior and sequential — sequential Bayesian updating](#node-8tz9iz5)<br><sub>Hậu nghiệm và tuần tự — cập nhật Bayes tuần tự</sub> |  |
 | | **Bayesian prediction and asymptotics** · Dự đoán Bayes và tính chất tiệm cận | |
 | 11 | [Bayesian prediction — predictive distribution for new observations](#node-qdnf5ck)<br><sub>Dự đoán Bayes — phân phối dự đoán cho quan sát mới</sub> |  |
-| 12 | [Bayesian prediction — convergence to maximum likelihood estimate](#node-odl8u2x)<br><sub>Dự đoán Bayes — sự hội tụ về ước lượng hợp lý cực đại</sub> |  |
+| 12 | [Bayesian prediction — convergence to maximum likelihood estimate](#node-odl8u2x)<br><sub>Dự đoán Bayes — sự hội tụ về ước lượng hợp lý cực đại</sub> | [▶ Video 6](https://www.youtube.com/watch?v=bL84aeeNfUg)<br><sub>Luật Eve chứng minh độ bất định giảm khi thêm dữ liệu thế nào?</sub> |
 | 13 | [Bayesian prediction — reduction of posterior variance](#node-e6oik6z)<br><sub>Dự đoán Bayes — sự thu hẹp phương sai hậu nghiệm</sub> |  |
 | | **Frequentist properties of Bayesian estimators** · Tính chất tần suất của ước lượng Bayes | |
 | 14 | [Frequentist properties — law of total expectation](#node-uj4v7gz)<br><sub>Tính chất tần suất — luật kỳ vọng toàn phần</sub> |  |
-| 15 | [Frequentist properties — prior mean as expectation of posterior mean](#node-s6dn0fp)<br><sub>Tính chất tần suất — trung bình hậu nghiệm có kỳ vọng bằng tiên nghiệm</sub> |  |
-| 16 | [Frequentist properties — law of total variance and variance reduction](#node-gcen5bo)<br><sub>Tính chất tần suất — luật phương sai toàn phần và giảm phương sai</sub> |  |
 
 ---
 
@@ -46,7 +44,7 @@
 ## Bernoulli distribution — definition and basic properties
 <sub>Phân phối Bernoulli — định nghĩa và các tính chất cơ bản</sub>
 
-> ▶ **Video 1/5** bắt đầu ở note này (note 1/16) · [Video 2 ↓](#node-6ibllcz) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/6** bắt đầu ở note này (note 1/14) · [Video 2 ↓](#node-6ibllcz) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/5phyg9jgp38.png" width="80%"></kbd></p>
 
@@ -288,7 +286,7 @@ Deeper notes:
 ### Likelihood and binomial — likelihood function for binary data
 <sub>Hợp lý và nhị thức — hàm hợp lý cho dữ liệu nhị phân</sub>
 
-> ▶ **Video 2/5** bắt đầu ở note này (note 2/16) · [↑ Video 1](#node-vj69379) · [Video 3 ↓](#node-g9e6klg) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/6** bắt đầu ở note này (note 2/14) · [↑ Video 1](#node-vj69379) · [Video 3 ↓](#node-g9e6klg) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/qyaa4fic15b.png" width="80%"></kbd></p>
 
@@ -852,7 +850,7 @@ Deeper notes:
 ##### Likelihood and binomial — derivation of the binomial distribution
 <sub>Hợp lý và nhị thức — xây dựng phân phối nhị thức</sub>
 
-> ▶ **Video 3/5** bắt đầu ở note này (note 4/16) · [↑ Video 2](#node-6ibllcz) · [Video 4 ↓](#node-ixw17hk) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 3/6** bắt đầu ở note này (note 4/14) · [↑ Video 2](#node-6ibllcz) · [Video 4 ↓](#node-ixw17hk) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/uxf95xtl7n.png" width="80%"></kbd></p>
 
@@ -1132,7 +1130,7 @@ Deeper notes:
 ###### Beta distribution — motivation as conjugate prior
 <sub>Phân phối Beta — động lực làm tiên nghiệm liên hợp</sub>
 
-> ▶ **Video 4–5/5** bắt đầu ở note này (note 5/16) · [↑ Video 3](#node-g9e6klg) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 4–5/6** bắt đầu ở note này (note 5/14) · [↑ Video 3](#node-g9e6klg) · [Video 6 ↓](#node-odl8u2x) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/d98ha5xoraw.png" width="80%"></kbd></p>
 
@@ -1588,15 +1586,19 @@ Deeper notes:
 >
 >
 >
-> Thế thì thế này, X \~ f(x|θ), hay ở đây là X \~ Bern(μ).
+> ---
 >
 >
 >
-> Nên f(x|μ)|x=1 = P\_μ(X=1) = μ.
+> Thế thì, X \~ f(x|θ), hay ở đây là X \~ Bern(μ).
 >
 >
 >
-> Nhưng ta đâu có biết μ, ta chỉ vừa mới có posterior của μ: β(a+m,b+l) tức là ta có f(μ|a,b,m,l) = β(μ|a,b,m,l) thôi.
+> Nên f(x|μ)|x=1 (hay là dùng p như tác giả thì là p(x|μ)) = P\_μ(X=1) = μ.
+>
+>
+>
+> Nhưng ta đâu có biết μ, ta chỉ vừa mới có posterior của μ: β(a+m,b+l) tức là ta có f(μ|a,b,m,l) = Beta(μ|a,b,m,l) thôi.
 >
 >
 >
@@ -1608,15 +1610,23 @@ Deeper notes:
 >
 >
 >
+> ---
+>
+>
+>
 > Nhưng mà trong sách này, như đã thấy trong chap 1 (xem link), gs Bishop không làm kiểu đó. Mà thay vào đó, ông nói rằng vì trong bài toán machine learning, ta care nhiều hơn đến nhiệm vụ prediction, thay vì inference, tức là ta ko cần biết tham số của population distribution, mà chủ yếu là đưa ra dự đoán dựa trên tham số đó. Chính vì vậy, ví dụ như trong bài toán này, ta ko cần biết population parameter μ là bao nhiêu, mà ta cần dự đoán kết quả cho lần trial tiếp theo, thông qua việc tính xác suất của việc ra X = 1 hay X = 0. Do đó, thay vì dùng một point estimator của μ (ví dụ dùng posterior mean, hay median) ta sẽ lấy trung bình f(x|μ) over mọi possible value của μ với μ \~ posterior π(μ|𝐱), để có P(X=x|𝐱) gọi là **predictive distribution**
 >
 >
 >
-> Và hành động này cũng chính marginalizing joint pdf của x, μ: f(x, μ) với mọi giá trị khả dĩ của μ \~ posterior:α
+> Và hành động này cũng chính marginalizing joint pdf của x, μ: f(x, μ) với mọi giá trị khả dĩ của μ \~ posterior:
 >
 >
 >
-> X,Y: ∫f(x,y)dy = ∫f(x|y)f(y)dy = f(x) marginal pdf của X
+> Tương tự như với X,Y: ∫f(x,y)dy = ∫f(x|y)f(y)dy = f(x) marginal pdf của X
+>
+>
+>
+> hoặc với X rời rạc, Y liên tục:
 >
 >
 >
@@ -1628,23 +1638,17 @@ Deeper notes:
 >
 >
 >
-> P(X=x|𝐱) = ∫p(X=x, μ) dμ 
+> Vậy:
 >
 >
 >
-> = ∫p(X=x|μ) p(μ|𝒟) dμ
+> P(X=x|𝐱) = ∫p(X=x, μ|𝐱) dμ = ∫p(X=x|μ) p(μ|𝐱) dμ
 >
 >
 >
-> P(X=1|𝐱) = ∫μ p(μ|𝒟) dμ 
+> ⇒ P(X=1|𝐱) = ∫p(X=1|μ) p(μ|𝐱) dμ = ∫μ p(μ|𝐱) dμ = E\[μ|𝐱\]
 >
 >
->
-> = E\[μ|𝒟\]
->
->
->
-> μ \~ p(μ|𝒟), E\[μ\] = ∫μp(μ|𝒟)dx
 >
 >
 >
@@ -1727,24 +1731,17 @@ Deeper notes:
 > và trong trường hợp đặc biệt này (trường hợp khác thì chưa chắc) là khi f(x|μ) = μ thì E\[f(x|μ)|𝐱\] = ∫μ π(μ|𝐱)dμ và cái này chính là E\[μ|𝐱\], tức mean của posterior, như đã nói, cũng chính là Bayes esimator của μ khiến minimize Bayes risk với squared error loss function.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **95/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
 >
-> Ghi chú xuất sắc, thể hiện sự hiểu biết sâu sắc và kết nối chặt chẽ giữa lý thuyết ước lượng Bayes (Casella-Berger) với phân phối dự đoán (Bishop), đồng thời giải thích bản chất LOTUS rất trực quan.
->
-> **🟡 Minor issues**
->
-> **1.** *"∫f(x, μ|𝐱) dμ = ∫f(x|μ) π(μ|𝐱) dμ"*
->
-> Bước khai triển tích phân ngầm ẩn giả định tính độc lập có điều kiện: $p(x|\mu, \mathbf{x}) = p(x|\mu)$ (khi đã biết tham số $\mu$, kết quả của lần thử mới $x$ độc lập với dữ liệu quá khứ $\mathbf{x}$). Nên nêu rõ giả định này để lập luận toán học hoàn chỉnh.
->
+> Ghi chú thể hiện sự hiểu bài rất sâu sắc và mạch lạc. Bạn không chỉ giải thích trọn vẹn công thức (2.19) mà còn liên hệ xuất sắc giữa góc nhìn Bayes estimator (quyết định luận với hàm loss) và predictive distribution (marginalize tham số) qua LOTUS.
 >
 > **✓ Strengths**
-> - So sánh rất sâu sắc giữa việc chọn point estimator (như posterior mean dưới squared error loss) và việc lấy tích phân toàn phần (marginalization) để thu được predictive distribution.
-> - Giải thích chính xác và trực quan việc áp dụng định lý LOTUS khi coi $f(x|\mu)$ là một hàm ngẫu nhiên của $\mu$.
-> - Tự diễn giải và chứng minh lại công thức (2.19) mạch lạc từ các tiên đề xác suất thay vì chỉ chép lại.
+> - Phân biệt và kết nối rất rõ ràng giữa việc tìm point estimator cho tham số $\mu$ (dưới squared error loss) và việc marginalize $\mu$ để tìm predictive distribution.
+> - Chỉ ra được giả định cốt lõi $p(x|\mu, \mathcal{D}) = p(x|\mu)$ nhờ tính độc lập có điều kiện của các quan sát khi đã biết tham số.
+> - Nhận thức chính xác rằng việc $p(x=1|\mathcal{D}) = \mathbb{E}[\mu|\mathcal{D}]$ là trường hợp đặc biệt do tính chất tuyến tính của $p(x=1|\mu) = \mu$, không áp dụng đồng nhất cho mọi bài toán hay phân phối khác.
 >
 > **💡 Deeper notes**
-> - Trong trường hợp Bernoulli với $x=1$, phân phối dự đoán vô tình trùng với posterior mean $\mathbb{E}[\mu|\mathcal{D}]$. Tuy nhiên với các phân phối khác (ví dụ Gaussian dự đoán $x$ mới), predictive distribution $p(x|\mathcal{D})$ sẽ có độ biến thiên (variance) lớn hơn variance của posterior do cộng dồn cả độ bất định của tham số lẫn độ nhiễu nội tại của dữ liệu mới.
+> - Về mặt ký hiệu hợp chuẩn khi trộn biến ngẫu nhiên rời rạc $X$ và liên tục $Y$, đại lượng $p(X=x, y)$ thường được gọi là hàm mật độ kết hợp hỗn hợp (joint probability mass-density function), tích phân/tổng của nó cho ra marginal tương ứng.
 
 <br>
 
@@ -1753,57 +1750,80 @@ Deeper notes:
 ###### Bayesian prediction — convergence to maximum likelihood estimate
 <sub>Dự đoán Bayes — sự hội tụ về ước lượng hợp lý cực đại</sub>
 
+> ▶ **Video 6/6** bắt đầu ở note này (note 12/14) · [↑ Video 4](#node-ixw17hk) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/8hcojb24aob.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/1dq2nsxpmcc.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> kết quả 2.20 chính là mean của posterior, là một β(a+m, b+l) như mình vừa nói
-> trong note trước. Và với công thức mean của β(a,b) = a/a+b thì mean của 
-> posterior là (a+m)/(a+m+b+l)
+> P(X=1|μ) theo 2.19 cho ra E\[μ|𝒟\], và đây chính là mean của posterior distrubution
 >
 >
 >
-> Điểm đáng suy nghĩ là, gs cho biết khi m và l → inf, thì kết quả này nó sẽ
-> converge về kết quả của dự đoán nếu ta dùng maximum likelihood μ^_ML
+> p(μ|𝒟)
 >
 >
 >
-> Vì sao nhỉ? 
+> Mà như đã biết posterior distribution là Beta(a+m, b+l).
 >
 >
 >
-> À là vì ta đã derive μ^_ml rồi, cho ra kết quả chính là m / N, hay m / (m + l)
-> (cũng chính là sample mean).
+> Và với phân phối Beta thì công thức mean của Beta(a,b) = a/a+b ⇒ mean của posterior là 
 >
 >
 >
-> thì khi m, l càng lớn ảnh hưởng của a, và b trong (a+m)/(a+m+b+l) sẽ nhỏ
-> dần, (a+m)/(a+m+b+l) → m/(m+l)
+> (a+m)/(a+m+b+l)
 >
 >
 >
-> và gs nói, đây là tính chất mang tính khái quát, khi dataset càng lớn thì kết quả
-> của Bayesian và maximum likelihood sẽ trở nên giống nhau
+> a+m ≈ m
 >
 >
 >
-> Còn trong một bộ data hữu hạn, thì posterior mean của μ sẽ **luôn nằm đâu đó
-> giữa prior mean và μ_ML**
+> a+m+b+l ≈ m + l
 >
 >
 >
-> Đây là một nhận định mà có vẻ trong sách Casella đã nói, thông qua việc 
-> ông nói rằng Bayes estimator, nhờ có prior, nó sẽ khiến kết luận của Bayes
-> estimator luôn ít extreme hơn là của maximum likelihood, kiểu như nhờ có 
-> prior nên nó sẽ luôn có vai trò kìm hãm, kéo lại giúp tránh các estimate
-> quá extreme.
+> (a+m)/(a+m+b+l) ≈ m / (m + l) = m / N
 >
 >
 >
-> Với cách hiểu này, mình thấy nó y như vai trò của regularization, mà trong 
-> chap 1 quả thật ta đã thấy việc giải bài toán curve fitting có regularization 
-> theo Bayesian cũng chính là maximize posteriori
+> ---
+>
+>
+>
+> Điểm đáng suy nghĩ là, gs cho biết khi m và l → inf, thì kết quả này nó sẽ converge về kết quả của dự đoán nếu ta dùng maximum likelihood estimate μ̂\_ML
+>
+>
+>
+> Vì sao nhỉ?
+>
+>
+>
+> À là vì ta đã derive μ̂\_ml rồi, cho ra kết quả chính là m / N, hay m / (m + l) (cũng chính là sample mean).
+>
+>
+>
+> thì khi m, l càng lớn ảnh hưởng của a, và b trong (a+m)/(a+m+b+l) sẽ nhỏ dần, (a+m)/(a+m+b+l) → m/(m+l)
+>
+>
+>
+> và gs nói, đây là tính chất mang tính khái quát, khi dataset càng lớn thì kết quả của Bayesian và maximum likelihood sẽ trở nên giống nhau
+>
+>
+>
+> Còn trong một bộ data hữu hạn, thì posterior mean của μ sẽ luôn nằm đâu đó giữa prior mean và μ̂
+>
+>
+>
+> Đây là một nhận định mà có vẻ trong sách Casella đã nói, thông qua việc ông nói rằng Bayes estimator, nhờ có prior, nó sẽ khiến kết luận của Bayes estimator luôn ít extreme hơn là của maximum likelihood, kiểu như nhờ có prior nên nó sẽ luôn có vai trò kìm hãm, kéo lại giúp tránh các estimate quá extreme.
+>
+>
+>
+> Với cách hiểu này, mình thấy nó y như vai trò của regularization, mà trong chap 1 quả thật ta đã thấy việc giải bài toán curve fitting có regularization theo Bayesian cũng chính là maximize posteriori
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=bL84aeeNfUg)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
@@ -1829,8 +1849,7 @@ Deeper notes:
 <p align="center"><kbd><img src="assets/ijqvpckrls.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Đại khái là, dựa vào hình 2.2, ta có thể thấy khi số lượng quan sát tăng lên,
-> thì distribution ngày càng "nhọn" hơn. Là sao?
+> Đại khái là, dựa vào hình 2.2, ta có thể thấy khi số lượng quan sát tăng lên, thì distribution ngày càng "nhọn" (sharply peaked) hơn. Là sao?
 >
 >
 >
@@ -1838,36 +1857,27 @@ Deeper notes:
 >
 >
 >
-> Khi có thêm 3 observed data  với 1 success, 2 failure, thì posterior trở thành
-> β(2,3), bắt đầu có hình quả đồi.
+> Khi có thêm 3 observed data với 1 success, 2 failure, thì posterior trở thành β(2,3), bắt đầu có hình quả đồi.
 >
 >
 >
-> (ta nhớ lập luận theo chuỗi (sequential Bayesian) lúc nãy: tại mỗi mắt xích,
-> posterior đóng vai prior, để rồi cùng với likelihood để update lại posterior mới
-> ví dụ prior đang là β(a,b) quan sát thấy m+l observation với m success (X=1)
-> và l failure (X=0) thì posterior mới sẽ là β(a+m, b+l)
+> (ta nhớ lập luận theo chuỗi (sequential Bayesian) lúc nãy: tại mỗi mắt xích, posterior đóng vai prior, để rồi cùng với likelihood để update lại posterior mới ví dụ prior đang là β(a,b) quan sát thấy m+l observation với m success (X=1) và l failure (X=0) thì posterior mới sẽ là β(a+m, b+l)
 >
 >
 >
-> khi có thêm 7 observation với 6 success, 1 failure thì posterior trở thành β(8,
-> 4), có đỉnh nhọn hơn nữa.
+> khi có thêm 7 observation với 6 success, 1 failure thì posterior trở thành β(8, 4), có đỉnh nhọn hơn nữa.
 >
 >
 >
-> Bên cạnh đó công thức variance của β(a,b) (2.16) cũng cho thấy nếu a,b
-> càng lớn thì variance càng nhỏ, cũng giải thích hiện tượng nói trên (đồ thị pdf
-> càng nhọn, thì nó càng ốm → chính là variance càng nhỏ)
+> Bên cạnh đó công thức variance của β(a,b) (2.16) cũng cho thấy nếu a,b càng lớn thì variance càng nhỏ, cũng giải thích hiện tượng nói trên (đồ thị pdf càng nhọn, thì nó càng ốm → chính là variance càng nhỏ)
 >
 >
 >
-> -----
+> ---
 >
 >
 >
-> Thế thì, gs Bishop mới đặt vấn đề là, liệu đây có phải là tính chất khái quát
-> không, **rằng càng có nhiều data thì posteriori** sẽ **ngày càng có variance
-> nhỏ** **lại**, (variance cũng là thể hiện tính uncertainty) hay không?
+> Thế thì, gs Bishop mới đặt vấn đề là, liệu đây có phải là tính chất khái quát không, **rằng càng có nhiều data thì posteriori** sẽ **ngày càng có variance nhỏ** **lại**, (variance cũng là thể hiện tính uncertainty) hay không?
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
@@ -1892,12 +1902,12 @@ Deeper notes:
 
 <p align="center"><kbd><img src="assets/fagmx97j6jf.png" width="80%"></kbd></p>
 
+<p align="center"><kbd><img src="assets/5ag5oygy24b.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/o1ogkamytz8.png" width="80%"></kbd></p>
+
 > [!NOTE]
-> Thế thì để chứng minh rằng, tính chất vừa nói: khi càng có nhiều data thì độ
-> không chắc chắn (uncertainty) của param μ thể hiện bởi posterior  distribution
-> càng giảm sẽ càng, ta xét bài toán inference khái quát với  θ là population
-> parameter và D là dữ liệu quan sát được (y như trong Casella là 𝐗 - random
-> sample lấy từ distribution).
+> Thế thì để chứng minh rằng, tính chất vừa nói: khi càng có nhiều data thì độ không chắc chắn (uncertainty) của param μ thể hiện bởi posterior distribution càng giảm sẽ càng giảm, ta xét bài toán inference khái quát với 𝛉 là population parameter và 𝒟 là dữ liệu quan sát được (y như trong Casella là 𝐗 - random sample lấy từ distribution).
 >
 >
 >
@@ -1905,409 +1915,31 @@ Deeper notes:
 >
 >
 >
-> EX = E[E(X|Y)], thử chứng minh lại:
+> EX = E\[E(X|Y)\] (chứng minh cũng là bài tập 2.8, xem link)
 >
 >
 >
-> E(X|Y) là cái gì, hay nên nhìn nhận nó như thế nào? và vì sao lại lấy kì vọng
-> của cái này, và vì sao khi làm vậy lại ra EX.
+> Áp dụng cho 𝛉 và 𝒟 (𝒟 tương đương với 𝐗, tức random sample lấy (draw) từ population distribution trong bối cảnh thống kê dĩ nhiên cũng là random variable (vector)):
 >
 >
 >
-> Đầu tiên, để có thể lấy kì vọng của nó E[E(X|Y)], thì nó phải là một random
-> variable. Vậy thì có phải nó là random variable?
+> E\[𝛉\] = E\[E\[𝛉|𝒟\]\]
 >
 >
 >
-> Xét E(X|Y), bản chất của cái này là gì, thì trước tiên xét bản chất của EX là gì
-> trước.
+> cũng là:
 >
 >
 >
-> EX, theo định nghĩa mà thầy Joe trong Stat110 dạy rằng, nó chỉ là giá trị trung
-> bình. Vì X là random variable, vốn có bản chất là một hàm số map từ một
-> possible outcome trong original sample space sang một con số thực. Nên  với
-> các possible outcome khác nhau, ta có các possible value khác nhau của X. Và
-> EX chỉ là trung bình của đám này. Chấm hết. Có điều, khi tính trung bình, ta sẽ
-> gán trọng  số vào các giá trị, sao cho cái nào xuất hiện nhiều thì trọng số lớn,
-> và ngược lại. Và trọng số đó chính là xác suất possible value đó xảy ra, hay
-> pmf của X: P(X=x) Nên EX = Σ{mọi possible value x của X} P(X=x) x, hay viết
-> vầy cho gọn Σi xi f(xi) Với biến liên tục thì nó trở thành ∫xf(x)dx với f(x) là pdf của
-> X
+> E\[𝛉|𝒟\] = ∫𝛉p(𝛉|𝒟)d𝛉
 >
 >
 >
-> Vậy quay lại nói về E(X|Y). Thì hãy cho Y = một possible value y nào đó trước
-> rồi nói tiếp: E(X|Y=y), hay viết gọn là E(X|y), hoàn toàn tương tự theo định
-> nghĩa trên cũng chỉ là giá trị trung bình của X, chấm hết. Chỉ có điều ta cũng
-> gán trọng số, và lần này, trọng số là xác suất mà một possible value x nào đó
-> của X xuất hiện khi đã biết Y=10. Nên:
+> ∫𝛉p(𝛉)d𝛉 = ∫ E\[𝛉|𝒟\] p(𝒟)d𝒟
 >
 >
 >
-> E(X|Y=10) = Σ{mọi possible value x của X} x P(X=x|Y=10), hay viết gọn là Σi xi
-> f(xi|y)
->
->
->
-> Thế thì, kết quả này (E(X|10)) vì mình đã trung bình mọi possible value của X
-> rồi NÊN NÓ KHÔNG PHỤ THUỘC X NỮA, HAY NÓI CÁCH KHÁC, NÓ LÀ
-> MỘT CON SỐ CỐ ĐỊNH.
->
->
->
-> Tuy nhiên, nên nhớ là ta đang tính với Y=10, tức là đã biết giá trị của Y, nên kết
-> quả E(X|10) ra một con số cố định.
->
->
->
-> Chứ nếu thay 10 bằng y, thì bản thân E(X|y) dĩ nhiên sẽ là một  hàm theo y.
->
->
->
-> Vậy thì dừng lại đây, để nhớ một lời dạy khác của gs Joe trong Stat110: Bất kì
-> khi nào ta có hàm g(x), ví dụ g(x) = x² + 1. Và ta đem áp vào random variable
-> X: Để có g(X) = X² + 1, thì ta sẽ có MỘT RANDOM VARIABLE MỚI. Tức là
-> g(X) là một random variable.
->
->
->
-> Quay lại ý trên, ta đã nói E(X|y) là một hàm số theo biến y, ví dụ gọi là g(y)
->
->
->
-> Ta đem áp hàm số này vào random variable Y, để có g(Y) = E(X|Y), thì như vừa
-> nói, ta sẽ được một random variable mới.
->
->
->
-> Vậy, E(X|Y) chính là random variable có được khi áp hàm g(t) = E(X|y) vào
-> random variable Y. Và vì vậy, dĩ nhiên ta có thể bàn về kì vọng của nó:
-> E[E(X|Y)]
->
->
->
-> Và việc hiểu bản chất này cũng sẽ giúp ta chứng minh vì sao E[E(X|Y)] = EX
->
->
->
-> Cụ thể là: ta vừa kết luận E(X|Y) có bản chất chỉ là g(Y) với g(y) = E[X|y]. và
-> mình muốn tính kì vọng của g(Y). Thì trong Stat110, đã học LOTUS  tức Law Of
-> Unconscious Statistician cho phép ta tính kì vọng của một biến ngẫu nhiên
-> nhiên có được từ việc áp một hàm số lên biến ngẫu nhiên khác như sau:
->
->
->
-> Eg(Y) = Σ{mọi possible value y của Y} g(y)P(Y=y)
->
->
->
-> = Σ{mọi possible value y của Y} E[X|y] P(Y=y)
->
->
->
-> viết gọn lại Σ{mọi y} E[X|y] P(Y=y)
->
->
->
-> Đến đây thay E[X|y] ở trên vào, = Σ{mọi possible value x của X} xP(X=x|Y=y)
->
->
->
-> viết gọn Σ{mọi x} xP(X=x|Y=y)
->
->
->
-> ta có Eg(Y) = E[E[X|Y]] = Σ{mọi y} [Σ{mọi x} xP(X=x|Y=y)] P(Y=y)
->
->
->
-> = Σ{mọi y} P(Y=y) [Σ{mọi x} xP(X=x|Y=y)]
->
->
->
-> Đưa P(Y=y) đang đứng ngoài cái tổng ở trong vào trong cái tổng đó:
->
->
->
-> .. = Σ{mọi y} [ Σ{mọi x} xP(X=x|Y=y)P(Y=y) ]
->
->
->
-> Thay P(X=x|Y=y)P(Y=y) = P(X=x,Y=y), đây là định nghĩa của conditional
-> probability
->
->
->
-> = Σ{mọi y} [ Σ{mọi x} xP(X=x,Y=y)]
->
->
->
-> Đây là tổng của tổng, ta có thể đổi chỗ hai tổng:
->
->
->
-> = Σ{mọi x} [Σ{mọi y}xP(X=x,Y=y)]
->
->
->
-> x ở trong tổng y không phụ thuộc y, đưa ra
->
->
->
-> = Σ{mọi x} x [Σ{mọi y}P(X=x,Y=y)]
->
->
->
-> đến đây, cái tổng ở trong: Σ{mọi y}P(X=x,Y=y) chính là marginalizing joint pmf
-> của X,Y over mọi possible value của Y, ta biết một theorem nói rằng, nó chính là
-> marginal pmf của X, tức P(X=x). Cái này có thể chứng minh dễ dàng bằng
-> LOTP (Định lí xác suất toàn phần)
->
->
->
-> Vậy ta có Σ{mọi x} x P(X=x) và cái này chính là EX theo định nghĩa
->
->
->
-> -------
->
->
->
-> Như vậy ta đã tự chứng minh lại công thức mà trong Stat110 gs Jow gọi là
-> Adam's Law, áp dụng cho **θ** và D (D tương đương với 𝐗, tức random
-> sample lấy (draw) từ population distribution trong bối cảnh thống kê dĩ nhiên
-> cũng  là random variable (vector)):
->
->
->
-> E[θ] = E[E[θ|D]] chính là công thức 2.21, mà gs Bishop ghi rõ với chữ D hay θ
-> dưới chân là vì:
->
->
->
-> vì khi tính E[θ|D], dĩ nhiên ta coi θ là random variable cần tính trung bình, nên ta
-> sẽ dùng trọng số là phân phối của θ conditioned on observed  value của D, nên
-> gs Bishop kí hiệu θ dưới chân chữ E thứ 2
->
->
->
-> (y như ở trên ta tính E[X|y] = Σ{x} P(X=x|Y=y)
->
->
->
-> còn với E[E[θ|D]], ta tự hiểu E[θ|D] là random variable cần tính trung bình, nên
-> ta sẽ thông qua LOTUS, tính trung bình các giá trị của nó với phân phối của D,
-> nên  gs Bishop có kí hiệu chữ D ở dưới chữ E thứ nhất là vậy.
->
->
->
-> Và và phân tích bản chất ở trên cũng giúp ta hiểu 2.22 và 2.23:
->
->
->
-> i) 2.22: Y như E(X) = Σ{mọi x} xP(X=x) với biến discrete và ∫xf(x)dx với biến liên
-> tục có pdf f(x), thì ở đây cũng vậy, **θ** là random variable liên tục:
->
->
->
-> E[**θ**] = ∫**θ**f(**θ**)d**θ** 
->
->
->
-> Đúng hơn phải hiểu thêm đây là tích phân đa, vì θ đang kí hiệu chữ đậm, là random
-> vector.
->
->
->
-> ii) 2.23:
->
->
->
-> E[θ|D] thì y như E[X|Y=y] ở trên đã nói = Σ{mọi x} xP(X=x|Y=y)
->
->
->
-> với biến liên tục thì E[X|Y=y] = ∫xf(x|y)dx
->
->
->
-> ⇨ E[**θ**|D] = ∫**θ**f(**θ**|D)d**θ**
->
->
->
-> Và E[E[X|Y]] = Σ{mọi y} P(Y=y) [Σ{mọi x} xP(X=x|Y=y)]
->
->
->
-> với biến liên tục sẽ là ∫ [∫ xf(x|y)dx] f(y) dy
->
->
->
-> ⇨ E[E[**θ**|D]] = ∫ [∫**θ**f(**θ**|D)d**θ**] f(D) dD
-
-> [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
->
-> Ghi chú rất xuất sắc, hiểu sâu sắc bản chất kỳ vọng có điều kiện và tự chứng minh chặt chẽ Adam's Law (Law of Total Expectation) để làm sáng tỏ công thức (2.21)–(2.23). Chỉ có một nhầm lẫn nhỏ ở phần mở đầu khi gắn mục tiêu của (2.21) với việc giảm độ bất định thay vì bảo toàn kỳ vọng.
->
-> **🟡 Minor issues**
->
-> **1.** *"Thế thì để chứng minh rằng, tính chất vừa nói: khi càng có nhiều data thì độ không chắc chắn (uncertainty) của param μ thể hiện bởi posterior distribution càng giảm sẽ càng"*
->
-> Đoạn văn trong sách của Bishop đưa ra (2.21) để xem xét góc nhìn frequentist về tính không chệch (unbiasedness on average: kỳ vọng của posterior mean lấy trung bình theo data đúng bằng prior mean). Tính chất 'độ không chắc chắn trung bình giảm đi' (variance reduction) thực chất được chứng minh ở công thức (2.24) ngay sau đó thông qua Law of Total Variance (Eve's Law).
->
->
-> **✓ Strengths**
-> - Giải thích rất chuẩn xác bản chất của kỳ vọng có điều kiện E[X|Y]: là một hàm của biến ngẫu nhiên Y, do đó bản thân nó là một biến ngẫu nhiên mới g(Y).
-> - Tự thực hiện derivation từng bước cho Adam's Law (Law of Total Expectation) thông qua LOTUS, đổi thứ tự tổng và marginalization một cách mạch lạc và chính xác.
-> - Liên hệ rất tốt giữa lý thuyết xác suất trừu tượng với các ký hiệu tích phân và chỉ số dưới của Bishop trong (2.21)–(2.23).
->
-> **💡 Deeper notes**
-> - Việc tráo đổi thứ tự hai dấu tổng / tích phân trong phép chứng minh Adam's Law về mặt giải tích đòi hỏi điều kiện hội tụ tuyệt đối theo Định lý Fubini–Tonelli (đảm bảo khi E[|X|] < ∞).
-> - Ký hiệu tích phân ở (2.22) và (2.23) với vector tham số đậm θ là tích phân nhiều lớp (multivariate integral) trên toàn bộ không gian tham số.
-
-<br>
-
-<a id="node-s6dn0fp"></a>
-
-###### Frequentist properties — prior mean as expectation of posterior mean
-<sub>Tính chất tần suất — trung bình hậu nghiệm có kỳ vọng bằng tiên nghiệm</sub>
-
-<p align="center"><kbd><img src="assets/5ag5oygy24b.png" width="80%"></kbd></p>
-
-> [!NOTE]
-> Và mục đích của viện dẫn Adam's Law, là gs Bishop muốn nói rằng, nếu ta
-> có posterior mean. (E(**θ**|D=một observed value của D) rồi đem trung bình
-> ở mọi D  thì kết qủa sẽ chính là prior mean E[θ].
-
-<br>
-
-<a id="node-gcen5bo"></a>
-
-###### Frequentist properties — law of total variance and variance reduction
-<sub>Tính chất tần suất — luật phương sai toàn phần và giảm phương sai</sub>
-
-<p align="center"><kbd><img src="assets/o1ogkamytz8.png" width="80%"></kbd></p>
-
-> [!NOTE]
-> Tính chất thứ hai liên quan đến một tính chất của variance đã học trong Stat110: Eve's Law
->
->
->
-> Var(Y) = E\[Var(Y|X)\] + Var\[E(Y|X)\]
->
->
->
-> Var(Y) = E\[(Y - EY)²\] (định nghiã của variance)
->
->
->
-> = E\[(Y - E\[Y|X\] + E\[Y|X\] - EY)²\]
->
->
->
-> = E\[(Y - E\[Y|X\])² + 2(Y - E\[Y|X\])(E\[Y|X\] - EY) + (E\[Y|X\] - EY)²\]
->
->
->
-> = E\[(Y - E\[Y|X\])² + 2E\[(Y - E\[Y|X\])(E\[Y|X\] - EY)\] + E\[(E\[Y|X\] - EY)²\]
->
->
->
-> Xét hạng tử đầu tiên: E\[(Y - E\[Y|X\])²\], đặt Z = (Y - E\[Y|X\])²
->
->
->
-> Áp dụng Adam's Law: E\[Z\] = E\[E\[Z|X\]\]
->
->
->
-> = E\[E\[(Y - E\[Y|X\])²|X\]\]
->
->
->
-> cái này chính là E\[Var(Y|X)\]. vì sao?
->
->
->
-> Vì theo định nghĩa của variance của Y, Var(Y) = E\[(Y - EY)²\]
->
->
->
-> thì variance của Y conditioned on X sẽ là Var(Y|X) = E\[(Y - E(Y|X)²|X\]
->
->
->
-> Xét hạng tử thứ ba: E\[(E\[Y|X\] - EY)²\]
->
->
->
-> E\[Y|X\] là random variable có được bởi việc áp hàm E\[Y|X=x\] lên X.
->
->
->
-> Xét mean của nó E\[E\[Y|X\]\], theo Adam's law, chính là bằng EY.
->
->
->
-> vậy E\[(E\[Y|X\] - EY)²\] = E\[(E\[Y|X\] - E\[E\[Y|X\]\])²\] nhìn thì rối, nhưng nếu đặt cái random variable E\[Y|X\] là Z ta sẽ thấy nó là E\[(Z - EZ)²\] nên đây chính là Var(Z).
->
->
->
-> Vậy term thứ ba chính là Var\[E(Y|X)\]
->
->
->
-> Xét term thứ hai: 2E\[(Y - E\[Y|X\])(E\[Y|X\] - EY)\]
->
->
->
-> Coi nguyên cục trong kì vọng là U, thì term thứ 2 là 2E(U). Áp dụng Adam's law: EU = E\[E(U|X)\]
->
->
->
-> E\[U|X\] là random variable có được bởi việc áp hàm E\[U|X=x\] lên x.
->
->
->
-> ⇨ E\[E\[U|X\]\] = ∫ E\[U|X=x\] fX(x) dx
->
->
->
-> E\[U|X=x\] = E\[(Y - E\[Y|X\])(E\[Y|X\] - EY)|X=x\]
->
->
->
-> vì đã condition on X=x, nên E\[Y|X\] không còn là random variable, mà là fixed value E\[Y|X=x\]
->
->
->
-> = E\[(Y - E\[Y|X=x\])(E\[Y|X=x\] - EY)|X=x\]
->
->
->
-> dẫn đến E\[Y|X=x\] - EY trở thành fixed value, đưa ra ngoài kì vọng theo tính linearity
->
->
->
-> = (E\[Y|X=x\] - EY) E\[(Y - E\[Y|X=x\])|X=x\]
->
->
->
-> tới đây thừa số E\[(Y - E\[Y|X=x\])|X=x\], theo linearity = E(Y|X=x) - E\[E(Y|X=x)|X=x\]
->
->
->
-> = E(Y|X=x) - E(Y|X=x) = 0 (Do E(Y|X=x) là constant, nên E\[E(Y|X=x)|X=x\] = E(Y|X=x)
->
->
->
-> Như vậy term thứ hai = (E\[Y|X=x\] - EY) . 0 = 0
->
->
->
-> Kết luận Var(Y) = E\[Var(Y|X)\] + Var\[E(Y|X)\]
+> Và mục đích của viện dẫn Adam's Law, là gs Bishop muốn nói rằng, nếu ta có posterior mean (E(𝛉|𝒟=một observed value của 𝒟) rồi đem trung bình (marginalizing ở mọi 𝒟 thì kết qủa sẽ chính là prior mean E\[𝛉\].
 >
 >
 >
@@ -2315,43 +1947,79 @@ Deeper notes:
 >
 >
 >
-> Áp dụng vào đây giúp ta hiểu:
+>  Vì sao có 𝛉 dưới chân E: E\_𝛉\[𝛉\]? và E\_𝒟\[E\_𝛉\[𝛉|𝒟\]\]
 >
 >
 >
-> ⇨ Var(θ) = E\[Var(θ|D)\] + Var\[E(θ|D)\]
+> Ý đồ của tác giả chỉ là: E\_𝛉\[𝛉\] là đang tính kì vọng của random variable (vector) 𝛉, với 𝛉 \~ p(𝛉)
 >
 >
 >
-> Và xét Var\[E(θ|D)\]:
+> E\_𝛉\[𝛉|𝒟\] cũng là kì vọng của random variable (vector) 𝛉 nhưng với 𝛉 \~ p(𝛉|𝒟), và cái này, sẽ là một random variable có dạng là hàm của random variable (vector) 𝒟. Nên chữ 𝒟 dưới chân chữ E ở ngoài (E\_𝒟\[E\_𝛉\[𝛉|𝒟\]\]) ý nói đây là kì vọng theo phân phối của 𝒟.
 >
 >
 >
-> Nếu với D = một observed value d của D, ta có E\[θ|D=d\] là kì vọng của θ với θ \~ π(θ|D=d) dĩ nhiên chính là mean của posterior.
+> ---
 >
 >
 >
-> ⇨ E(θ|D) là random variable khi áp hàm E\[θ|D=d\] lên D, giá trị của nó mang ý nghĩa, với mean của posterior ứng với các possible value khác nhau của D,
+> Tiếp, theo Eve's Law: Var(Y) = E\[Var(Y|X)\] + Var\[E(Y|X)\], (nội dung bài tập 2.8b, xem link)
 >
 >
 >
-> Và Var(E(θ|D)) sẽ là variance của random variable này, do đó nó mang ý nghĩa là độ biến động của giá trị posterior mean khi giá trị của D thay đổi, do đó gs Bishop gọi nó là "variance in posterior mean", variance của posterior mean
+> Áp dụng vào đây:
 >
 >
 >
-> Chú ý, nó hoàn toàn không phải là variance của posterior distribution. Hiểu thế này: E\[θ|D=d\] là một point estimator của θ với θ \~ π(θ|D=d), tức là, một ước lượng điểm của θ, được tính bởi cách thức dùng mean của posterior distribution để ước lượng. Và vì tùy vào giá trị của D, ta có các posterior khác nhau, nên cái sự ước lượng ) này là một hàm số, hay, E\[θ|D\] cũng là một biến ngẫu nhiên. Tóm lại E\[θ|D\] là posterior mean, là một biến ngẫu nhiên và Var của nó là variance của posterior mean.
+> ⇨ Var(𝛉) = E\[Var(𝛉|𝒟)\] + Var\[E(𝛉|𝒟)\]
 >
 >
 >
-> Còn variance của posterior distribution thì phải kí hiệu là Var(θ|D=d), mang ý nghĩa là variance của θ với θ \~ π(θ|D=d).
+> ---
 >
 >
 >
-> Như vậy thì đây cũng là một hàm số phụ thuộc d, nên Var(θ|D) cũng là một random variable có được do áp hàm Var(θ|D=d) lên D.
+> Xét term thứ hai Var\[E(𝛉|𝒟)\]:
 >
 >
 >
-> Và E\[Var(θ|D)\] chính là lấy mean của random variable này, nên nó mang ý nghĩa là trung bình của \[variance của posterior distribution\]
+> Nếu với 𝒟 = một observed value d của 𝒟, ta có E\[𝛉|𝒟=d\] là kì vọng của 𝛉 với 𝛉 \~ π(𝛉|𝒟=d) dĩ nhiên chính là posterior mean
+>
+>
+>
+>
+>
+> ⇨ E(𝛉|𝒟) là random variable khi áp hàm E\[𝛉|𝒟=d\] lên 𝒟, giá trị của nó mang ý nghĩa: posterior mean ứng với các possible value khác nhau của 𝒟
+>
+>
+>
+> Và Var(E(𝛉|𝒟)) sẽ là variance của random variable này, do đó nó mang ý nghĩa là **độ biến động của giá trị posterior mean khi giá trị của 𝒟 thay đổi**, do đó gs Bishop gọi nó là "variance in posterior mean", variance của posterior mean
+>
+>
+>
+>
+>
+> ---
+>
+>
+>
+> Chú ý, nó hoàn toàn **không phải là variance của posterior distribution** (Var(𝛉|𝒟=d)). Hiểu thế này: E\[𝛉|𝒟=d\] là một point estimator của 𝛉 với 𝛉 \~ π(𝛉|𝒟=d), tức là, một ước lượng điểm của 𝛉, được tính bởi cách thức dùng mean của posterior distribution để ước lượng. Và vì tùy vào giá trị của 𝒟, ta có các posterior khác nhau, nên cái sự ước lượng ) này là một hàm số, hay, E\[𝛉|𝒟\] cũng là một biến ngẫu nhiên. Tóm lại E\[𝛉|𝒟\] là posterior mean, là một biến ngẫu nhiên và Var của nó là variance của posterior mean.
+>
+>
+>
+> Còn variance của posterior distribution thì phải kí hiệu là Var(𝛉|𝒟=d), mang ý nghĩa là variance của 𝛉 với 𝛉 \~ π(𝛉|𝒟=d).
+>
+>
+>
+> Như vậy thì đây cũng là một hàm số phụ thuộc d, nên Var(𝛉|𝒟) cũng là một random variable có được do áp hàm Var(𝛉|𝒟=d) lên 𝒟.
+>
+>
+>
+> Và E\[Var(𝛉|𝒟)\] chính là lấy mean của random variable này, nên nó mang ý nghĩa là **trung bình của \[variance của posterior distribution\]**
+>
+>
+>
+> ---
 >
 >
 >
@@ -2359,15 +2027,15 @@ Deeper notes:
 >
 >
 >
-> term thứ nhất, mang ý nghĩa: **trung bình / kì vọng của \[variance của posterior distribution\]**
->
->
->
 > term thứ hai mang ý nghĩa: **variance / độ biến động của \[posterior mean\]**
 >
 >
 >
-> Còn bên trái, Var(θ) dĩ nhiên là **\[variance / độ biến động của prior distribution\]**
+> term thứ nhất, mang ý nghĩa: **trung bình của \[variance / độ biến động của posterior distribution\]**
+>
+>
+>
+> Còn bên trái, Var(𝛉) dĩ nhiên là **\[variance / độ biến động của prior distribution\]**
 >
 >
 >
@@ -2379,11 +2047,11 @@ Deeper notes:
 >
 >
 >
-> variance / độ biến động của prior distribution = số k0 âm + trung bình / kì vọng của \[variance của posterior distribution\]
+> Var(𝛉) ≥ E\[Var(𝛉|𝒟)\]
 >
 >
 >
-> ⇨ **variance / độ biến động của prior distribution** ≥ **trung bình / kì vọng của \[variance của posterior distribution\]**
+> ⇨ **variance / độ biến động của prior distribution** ≥ **trung bình \[variance / độ biến động của posterior distribution\]**
 >
 >
 >
@@ -2391,38 +2059,54 @@ Deeper notes:
 >
 >
 >
-> Vậy thì cái kết luận vừa rồi cũng chính là (nói bằng lời): nói chung (lấy trung bình trên các bộ dataset D=d khác nhau) thì variance của posterior sẽ nhỏ hơn so với variance của prior. Cũng chính là nói: Khi ta chưa biết gì về D, chưa quan sát thấy data, lúc này chỉ dựa vào prior distribution, thì ta có variance của θ là nhiêu đó, ví dụ = a, thì sau khi có dữ liệu để rồi ta cập nhật lại distribution của θ, để có posterior distribution, thì variance của θ lúc này, ví dụ b, thì b sẽ NHỎ HƠN a Và độ giảm của variance, a - b, dĩ nhiên theo phương trình trên, chính là độ lớn của cái term thứ hai: variance / độ biến động của \[posterior mean\]
+> Vậy thì cái kết luận vừa rồi cũng chính là (nói bằng lời):
 >
 >
 >
-> Do đó gs Bishop mới nói trong sách rằng, mức độ giảm của variance sẽ càng lớn nếu như variance của posterior mean càng lớn ("The reduction in variance is greater if the variance in the posterior mean is greater").
+> nói chung (lấy trung bình trên các bộ dataset 𝒟=d khác nhau) thì variance của posterior sẽ nhỏ hơn so với variance của prior.
 >
 >
 >
-> Và điều này nhằm chứng minh cho nhận định mà gs Bishop đặt vấn đề lúc nãy: liệu đây có phải là tính chất khái quát không, rằng càng có nhiều data thì posteriori sẽ ngày càng có variance nhỏ lại, (variance cũng là thể hiện tính uncertainty) hay không?
+> Cũng chính là nói: Khi ta chưa biết gì về 𝒟, chưa quan sát thấy data, lúc này chỉ dựa vào prior distribution, thì ta có variance của 𝛉 Var(𝛉) là nhiêu đó, ví dụ = a.
+>
+>
+>
+> Sau khi có dữ liệu để rồi ta cập nhật lại distribution của 𝛉, để có posterior distribution, thì variance của 𝛉 lúc này, ví dụ b1, thì b1 sẽ có thể sẽ lớn hoặc nhỏ hơn a.
+>
+>
+>
+> Nhưnng nếu lấy trung bình (trên mọi bộ dữ liệu) để có **trung bình** của posterior variance Var(𝛉|𝒟), ví dụ b thì cái này sẽ nhỏ hơn prior variance
+>
+>
+>
+> ---
+>
+>
+>
+> Và độ giảm của variance, a - b, dĩ nhiên theo phương trình trên, chính là độ lớn của cái term thứ hai: variance / độ biến động của \[posterior mean\]
+>
+>
+>
+> Do đó gs Bishop mới nói trong sách rằng, **mức độ giảm của variance sẽ càng lớn nếu như variance của posterior mean càng lớn** ("The reduction in variance is greater if the variance in the posterior mean is greater").
+>
+>
+>
+> Và điều này nhằm chứng minh cho nhận định mà gs Bishop đặt vấn đề lúc nãy: liệu đây có phải là tính chất khái quát không, rằng **càng có nhiều data thì posteriori sẽ ngày càng có variance nhỏ lại**, (variance cũng là thể hiện tính uncertainty) hay không?
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
 >
-> Ghi chú rất xuất sắc khi tự chứng minh chi tiết Eve's Law và phân biệt rõ ràng giữa biến ngẫu nhiên và giá trị cụ thể khi condition. Tuy nhiên, ở phần diễn giải trực giác cuối bài, cần làm rõ rằng phương sai chỉ chắc chắn giảm 'trung bình trên mọi bộ dữ liệu', còn với một bộ dữ liệu cụ thể thì phương sai posterior hoàn toàn có thể tăng so với prior.
->
-> **🟡 Minor issues**
->
-> **1.** *"Cũng chính là nói: Khi ta chưa biết gì về D, chưa quan sát thấy data, lúc này chỉ dựa vào prior distribution, thì ta có variance của θ là nhiêu đó, ví dụ = a, thì sau khi có dữ liệu để rồi ta cập nhật lại distribution của θ, để có posterior distribution, thì variance của θ lúc này, ví dụ b, thì b sẽ NHỎ HƠN a"*
->
-> Cách diễn giải ví dụ này dễ gây ngộ nhận rằng cứ mỗi lần thu thập được một bộ dữ liệu cụ thể thì phương sai posterior b luôn nhỏ hơn prior a. Thực tế, như Bishop đã nhấn mạnh ở câu cuối ('for a particular observed data set it is possible for the posterior variance to be larger than the prior variance'), b chỉ nhỏ hơn hoặc bằng a khi b là 'phương sai posterior trung bình' E_D[Var(θ|D)], chứ không phải cho mọi bộ dữ liệu cụ thể D=d.
->
-> **2.** *"thì variance của Y conditioned on X sẽ là Var(Y|X) = E[(Y - E(Y|X)²|X]"*
->
-> Lỗi gõ dấu ngoặc trong biểu thức: thiếu đóng ngoặc vuông sau E(Y|X) và trước lũy thừa 2, đúng ra là E[(Y - E[Y|X])² | X].
->
+> Ghi chú xuất sắc, giải thích rất cặn kẽ và chính xác bản chất của Law of Total Expectation và Law of Total Variance (Eve's Law) trong bối cảnh suy diễn Bayes.
 >
 > **✓ Strengths**
-> - Tự triển khai và chứng minh đầy đủ, chính xác định lý phân rã phương sai (Eve's Law / Law of Total Variance) từ định nghĩa và Adam's Law.
-> - Phân biệt rất chuẩn xác bản chất của E[θ|D=d] (ước lượng điểm, giá trị cố định) với E[θ|D] (biến ngẫu nhiên là hàm của D), cũng như Var(θ|D=d) với Var(θ|D).
+> - Phân biệt rất rành mạch giữa biến ngẫu nhiên hàm theo dữ liệu E[θ|D], Var(θ|D) và các giá trị cụ thể E[θ|D=d], Var(θ|D=d).
+> - Hiểu chính xác ý nghĩa của từng số hạng trong phân rã Eve's Law: độ biến động của posterior mean so với trung bình của posterior variance.
+> - Nắm vững bản chất rằng tính chất giảm variance chỉ đúng 'on average' (trên kì vọng theo phân phối biên của dữ liệu), còn với một tập dữ liệu cụ thể thì posterior variance vẫn có thể lớn hơn prior variance.
 >
 > **💡 Deeper notes**
-> - Một trực giác thú vị về việc tại sao một dataset cụ thể có thể làm tăng phương sai: nếu dữ liệu quan sát được mâu thuẫn mạnh mẽ với niềm tin tiên nghiệm (hoặc dữ liệu bất ngờ làm phát sinh tính đa cực - multimodal posterior), sự không chắc chắn (uncertainty/variance) sau khi thấy dữ liệu đó có thể tạm thời cao hơn so với prior tập trung ban đầu.
+> - Phân phối p(D) dùng để lấy kỳ vọng ở đây chính là marginal distribution (prior predictive distribution) p(D) = ∫ p(D|θ)p(θ)dθ, nghĩa là kết quả 'on average' này phụ thuộc chặt chẽ vào chính mô hình xác suất chung p(θ, D) được đặt ra ban đầu.
+
+**🔗 See also:** [Ex 2.8 Adam's Law & Eve's Law](./26_excercises.md#node-ldzznae)
 
 <br>
 
