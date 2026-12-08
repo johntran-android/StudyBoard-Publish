@@ -8,33 +8,42 @@
 
 ### 🗺️ Bản đồ mục này
 
-**23 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**25 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Nghịch đảo tích ma trận](#node-mucx15u) |
-| 2 | [Nghịch đảo tích ma trận](#node-hoh4tph) |
-| 3 | [Nghịch đảo tích ma trận](#node-e6gf99i) |
-| 4 | [Transpose of an Inverse Matrix](#node-d1uoihy) |
-| 5 | [Inverse of Transpose Matrix](#node-h1jebsw) |
-| 6 | [Ma trận khử E21](#node-46g4o54) |
-| 7 | [Nghịch đảo ma trận khử](#node-v1t9ron) |
-| 8 | [Ma trận tam giác LU](#node-lgkwott) |
-| 9 | [Phân tích ma trận LDU](#node-p7d5pv5) |
-| 10 | [Phép khử ma trận 3x3](#node-4uvnf3v) |
-| 11 | [Ma trận L cỡ 3x3](#node-nxeypno) |
-| 12 | [Xây dựng ma trận L](#node-fx6m8tb) |
-| 13 | [Nghịch đảo ma trận E](#node-1cd08mx) |
-| 14 | [Chi phí phép khử Gauss](#node-igiuj79) |
-| 15 | [Số phép tính khử cột](#node-3a24uc8) |
-| 16 | [Operation Count in Gaussian Elimination](#node-tw056b1) |
-| 17 | [Gaussian Elimination Operation Count](#node-q0hdmo1) |
-| 18 | [Operation Count in Gaussian Elimination](#node-as80yh1) |
-| 19 | [Ước lượng tổng bình phương](#node-qly18l3) |
-| 20 | [Elimination Operation Count](#node-qhc9zhe) |
-| 21 | [Ma trận hoán vị hàng](#node-echzbau) |
-| 22 | [3x3 Permutation Matrices](#node-82ectl5) |
-| 23 | [Ma trận hoán vị](#node-gbf4mgt) |
+| | **Lecture introduction** · Mở đầu bài giảng |
+| 1 | [Introduction — lecture overview](#node-k26klqo)<br><sub>Mở đầu — tổng quan bài giảng</sub> |
+| | **Inverse of a matrix product** · Nghịch đảo của tích ma trận |
+| 2 | [Inverse of product — problem formulation](#node-mucx15u)<br><sub>Nghịch đảo tích — đặt vấn đề</sub> |
+| 3 | [Inverse of product — proof of (AB)⁻¹ = B⁻¹A⁻¹](#node-hoh4tph)<br><sub>Nghịch đảo tích — chứng minh (AB)⁻¹ = B⁻¹A⁻¹</sub> |
+| 4 | [Inverse of product — conclusion](#node-e6gf99i)<br><sub>Nghịch đảo tích — kết luận</sub> |
+| | **Inverse of a matrix transpose** · Nghịch đảo của ma trận chuyển vị |
+| 5 | [Inverse of transpose — derivation](#node-d1uoihy)<br><sub>Nghịch đảo chuyển vị — phép suy diễn</sub> |
+| 6 | [Inverse of transpose — conclusion (Aᵀ)⁻¹ = (A⁻¹)ᵀ](#node-h1jebsw)<br><sub>Nghịch đảo chuyển vị — kết luận (Aᵀ)⁻¹ = (A⁻¹)ᵀ</sub> |
+| | **A = LU factorization for 2×2 matrices** · Phân tích A = LU cho ma trận 2×2 |
+| 7 | [2×2 LU factorization — motivation and setup](#node-ddszm4r)<br><sub>Phân tích LU 2×2 — động lực và thiết lập</sub> |
+| 8 | [2×2 LU factorization — finding elimination matrix E₂₁](#node-46g4o54)<br><sub>Phân tích LU 2×2 — xác định ma trận khử E₂₁</sub> |
+| 9 | [2×2 LU factorization — inverting E₂₁ to obtain L](#node-v1t9ron)<br><sub>Phân tích LU 2×2 — nghịch đảo E₂₁ để tìm L</sub> |
+| 10 | [2×2 LU factorization — definitions of L and U](#node-lgkwott)<br><sub>Phân tích LU 2×2 — định nghĩa ma trận L và U</sub> |
+| 11 | [2×2 LU factorization — factoring pivots as LDU](#node-p7d5pv5)<br><sub>Phân tích LU 2×2 — tách phần tử chốt thành LDU</sub> |
+| | **A = LU factorization for 3×3 matrices** · Phân tích A = LU cho ma trận 3×3 |
+| 12 | [3×3 LU factorization — elimination sequence E₂₁, E₃₁, E₃₂](#node-4uvnf3v)<br><sub>Phân tích LU 3×3 — thứ tự khử E₂₁, E₃₁, E₃₂</sub> |
+| 13 | [3×3 LU factorization — formulating L for 3×3](#node-nxeypno)<br><sub>Phân tích LU 3×3 — đặt vấn đề tìm L cỡ 3×3</sub> |
+| 14 | [3×3 LU factorization — expressing L as product of inverses](#node-fx6m8tb)<br><sub>Phân tích LU 3×3 — biểu diễn L thành tích các nghịch đảo</sub> |
+| 15 | [3×3 LU factorization — direct placement of multipliers in L](#node-1cd08mx)<br><sub>Phân tích LU 3×3 — điền trực tiếp hệ số khử vào L</sub> |
+| | **Operation count of Gaussian elimination** · Số lượng phép tính trong phép khử Gauss |
+| 16 | [Operation count — definition of an operation](#node-igiuj79)<br><sub>Số phép tính — định nghĩa một phép toán</sub> |
+| 17 | [Operation count — cost to clear first column](#node-3a24uc8)<br><sub>Số phép tính — chi phí khử cột đầu tiên</sub> |
+| 18 | [Operation count — scaling with matrix size n](#node-tw056b1)<br><sub>Số phép tính — bậc tăng theo kích thước ma trận n</sub> |
+| 19 | [Operation count — step 1 operations approximately n²](#node-q0hdmo1)<br><sub>Số phép tính — bước 1 tốn xấp xỉ n² phép tính</sub> |
+| 20 | [Operation count — sum of squares across all steps](#node-as80yh1)<br><sub>Số phép tính — tổng bình phương qua các bước</sub> |
+| 21 | [Operation count — integral approximation n³/3 for matrix A](#node-qly18l3)<br><sub>Số phép tính — xấp xỉ tích phân n³/3 cho ma trận A</sub> |
+| 22 | [Operation count — cost n² operations for vector b](#node-qhc9zhe)<br><sub>Số phép tính — chi phí n² phép tính cho vector b</sub> |
+| | **Permutation matrices and row exchanges** · Ma trận hoán vị và phép đổi hàng |
+| 23 | [Permutation matrices — definition and row exchange P₁₂](#node-echzbau)<br><sub>Ma trận hoán vị — định nghĩa và phép đổi hàng P₁₂</sub> |
+| 24 | [Permutation matrices — the 3! = 6 matrices of size 3×3](#node-82ectl5)<br><sub>Ma trận hoán vị — tập hợp 3! = 6 ma trận cỡ 3×3</sub> |
+| 25 | [Permutation matrices — property P⁻¹ = Pᵀ](#node-gbf4mgt)<br><sub>Ma trận hoán vị — tính chất P⁻¹ = Pᵀ</sub> |
 
 ---
 
@@ -44,13 +53,17 @@
 
 <a id="node-k26klqo"></a>
 
+## Introduction — lecture overview
+<sub>Mở đầu — tổng quan bài giảng</sub>
+
 <p align="center"><kbd><img src="assets/0h4aqzbz8to.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-mucx15u"></a>
 
-### Nghịch đảo tích ma trận
+### Inverse of product — problem formulation
+<sub>Nghịch đảo tích — đặt vấn đề</sub>
 
 <p align="center"><kbd><img src="assets/wxbw5qg0g4j.png" width="80%"></kbd></p>
 
@@ -63,7 +76,8 @@
 
 <a id="node-hoh4tph"></a>
 
-#### Nghịch đảo tích ma trận
+#### Inverse of product — proof of (AB)⁻¹ = B⁻¹A⁻¹
+<sub>Nghịch đảo tích — chứng minh (AB)⁻¹ = B⁻¹A⁻¹</sub>
 
 <p align="center"><kbd><img src="assets/koixhifd69p.png" width="80%"></kbd></p>
 
@@ -84,7 +98,8 @@
 
 <a id="node-e6gf99i"></a>
 
-##### Nghịch đảo tích ma trận
+##### Inverse of product — conclusion
+<sub>Nghịch đảo tích — kết luận</sub>
 
 <p align="center"><kbd><img src="assets/3ipiy9tti9b.png" width="80%"></kbd></p>
 
@@ -96,7 +111,8 @@
 
 <a id="node-d1uoihy"></a>
 
-###### Transpose of an Inverse Matrix
+###### Inverse of transpose — derivation
+<sub>Nghịch đảo chuyển vị — phép suy diễn</sub>
 
 <p align="center"><kbd><img src="assets/agpzk6av9v.png" width="80%"></kbd></p>
 
@@ -111,7 +127,8 @@
 
 <a id="node-h1jebsw"></a>
 
-###### Inverse of Transpose Matrix
+###### Inverse of transpose — conclusion (Aᵀ)⁻¹ = (A⁻¹)ᵀ
+<sub>Nghịch đảo chuyển vị — kết luận (Aᵀ)⁻¹ = (A⁻¹)ᵀ</sub>
 
 <p align="center"><kbd><img src="assets/gno478o85d4.png" width="80%"></kbd></p>
 
@@ -129,13 +146,17 @@
 
 <a id="node-ddszm4r"></a>
 
+###### 2×2 LU factorization — motivation and setup
+<sub>Phân tích LU 2×2 — động lực và thiết lập</sub>
+
 <p align="center"><kbd><img src="assets/ptdsceoyis.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-46g4o54"></a>
 
-###### Ma trận khử E21
+###### 2×2 LU factorization — finding elimination matrix E₂₁
+<sub>Phân tích LU 2×2 — xác định ma trận khử E₂₁</sub>
 
 <p align="center"><kbd><img src="assets/hythx5beirq.png" width="80%"></kbd></p>
 
@@ -169,7 +190,8 @@
 
 <a id="node-v1t9ron"></a>
 
-###### Nghịch đảo ma trận khử
+###### 2×2 LU factorization — inverting E₂₁ to obtain L
+<sub>Phân tích LU 2×2 — nghịch đảo E₂₁ để tìm L</sub>
 
 <p align="center"><kbd><img src="assets/ftiibl0jwf.png" width="80%"></kbd></p>
 
@@ -225,7 +247,8 @@
 
 <a id="node-lgkwott"></a>
 
-###### Ma trận tam giác LU
+###### 2×2 LU factorization — definitions of L and U
+<sub>Phân tích LU 2×2 — định nghĩa ma trận L và U</sub>
 
 <p align="center"><kbd><img src="assets/z0yo3evdyg.png" width="80%"></kbd></p>
 
@@ -234,13 +257,14 @@
 > **bên dưới đường chéo là 0 hết**, **L** là **Lower Triangular**
 > (đường chéo là 1 hết, bên trên đường chéo là 0 hết)
 
-**🔗 See also:** [Ma trận tam giác trên](./lecture_7_solving_ax_0_pivot_variables_special_solutions.md#node-xhtpxlk)
+**🔗 See also:** [Example 2: nullspace — obtaining upper echelon matrix U](./lecture_7_solving_ax_0_pivot_variables_special_solutions.md#node-xhtpxlk)
 
 <br>
 
 <a id="node-p7d5pv5"></a>
 
-###### Phân tích ma trận LDU
+###### 2×2 LU factorization — factoring pivots as LDU
+<sub>Phân tích LU 2×2 — tách phần tử chốt thành LDU</sub>
 
 <p align="center"><kbd><img src="assets/x9h1v12yc7.png" width="80%"></kbd></p>
 
@@ -262,7 +286,8 @@
 
 <a id="node-4uvnf3v"></a>
 
-###### Phép khử ma trận 3x3
+###### 3×3 LU factorization — elimination sequence E₂₁, E₃₁, E₃₂
+<sub>Phân tích LU 3×3 — thứ tự khử E₂₁, E₃₁, E₃₂</sub>
 
 <p align="center"><kbd><img src="assets/0scgy3l80jer.png" width="80%"></kbd></p>
 
@@ -276,7 +301,8 @@
 
 <a id="node-nxeypno"></a>
 
-###### Ma trận L cỡ 3x3
+###### 3×3 LU factorization — formulating L for 3×3
+<sub>Phân tích LU 3×3 — đặt vấn đề tìm L cỡ 3×3</sub>
 
 <p align="center"><kbd><img src="assets/0f9s4n2i2kkv.png" width="80%"></kbd></p>
 
@@ -289,7 +315,8 @@
 
 <a id="node-fx6m8tb"></a>
 
-###### Xây dựng ma trận L
+###### 3×3 LU factorization — expressing L as product of inverses
+<sub>Phân tích LU 3×3 — biểu diễn L thành tích các nghịch đảo</sub>
 
 <p align="center"><kbd><img src="assets/x9ngjkhsl9.png" width="80%"></kbd></p>
 
@@ -330,7 +357,8 @@
 
 <a id="node-1cd08mx"></a>
 
-###### Nghịch đảo ma trận E
+###### 3×3 LU factorization — direct placement of multipliers in L
+<sub>Phân tích LU 3×3 — điền trực tiếp hệ số khử vào L</sub>
 
 <p align="center"><kbd><img src="assets/wwgxgg21bwl.png" width="80%"></kbd></p>
 
@@ -377,7 +405,8 @@
 
 <a id="node-igiuj79"></a>
 
-###### Chi phí phép khử Gauss
+###### Operation count — definition of an operation
+<sub>Số phép tính — định nghĩa một phép toán</sub>
 
 <p align="center"><kbd><img src="assets/vaw6pjr2wm.png" width="80%"></kbd></p>
 
@@ -398,7 +427,8 @@
 
 <a id="node-3a24uc8"></a>
 
-###### Số phép tính khử cột
+###### Operation count — cost to clear first column
+<sub>Số phép tính — chi phí khử cột đầu tiên</sub>
 
 <p align="center"><kbd><img src="assets/ougrcp5q8gg.png" width="80%"></kbd></p>
 
@@ -414,7 +444,8 @@
 
 <a id="node-tw056b1"></a>
 
-###### Operation Count in Gaussian Elimination
+###### Operation count — scaling with matrix size n
+<sub>Số phép tính — bậc tăng theo kích thước ma trận n</sub>
 
 <p align="center"><kbd><img src="assets/hn96lh2g0p8.png" width="80%"></kbd></p>
 
@@ -425,7 +456,8 @@
 
 <a id="node-q0hdmo1"></a>
 
-###### Gaussian Elimination Operation Count
+###### Operation count — step 1 operations approximately n²
+<sub>Số phép tính — bước 1 tốn xấp xỉ n² phép tính</sub>
 
 <p align="center"><kbd><img src="assets/9de7ddo2sea.png" width="80%"></kbd></p>
 
@@ -452,7 +484,8 @@
 
 <a id="node-as80yh1"></a>
 
-###### Operation Count in Gaussian Elimination
+###### Operation count — sum of squares across all steps
+<sub>Số phép tính — tổng bình phương qua các bước</sub>
 
 <p align="center"><kbd><img src="assets/ijzm5ky8sl.png" width="80%"></kbd></p>
 
@@ -481,7 +514,8 @@
 
 <a id="node-qly18l3"></a>
 
-###### Ước lượng tổng bình phương
+###### Operation count — integral approximation n³/3 for matrix A
+<sub>Số phép tính — xấp xỉ tích phân n³/3 cho ma trận A</sub>
 
 <p align="center"><kbd><img src="assets/3d8hzkq8kp.png" width="80%"></kbd></p>
 
@@ -518,7 +552,8 @@
 
 <a id="node-qhc9zhe"></a>
 
-###### Elimination Operation Count
+###### Operation count — cost n² operations for vector b
+<sub>Số phép tính — chi phí n² phép tính cho vector b</sub>
 
 <p align="center"><kbd><img src="assets/k2fo2mmo4k.png" width="80%"></kbd></p>
 
@@ -531,7 +566,8 @@
 
 <a id="node-echzbau"></a>
 
-###### Ma trận hoán vị hàng
+###### Permutation matrices — definition and row exchange P₁₂
+<sub>Ma trận hoán vị — định nghĩa và phép đổi hàng P₁₂</sub>
 
 <p align="center"><kbd><img src="assets/s8m0svfgdcd.png" width="80%"></kbd></p>
 
@@ -570,7 +606,8 @@
 
 <a id="node-82ectl5"></a>
 
-###### 3x3 Permutation Matrices
+###### Permutation matrices — the 3! = 6 matrices of size 3×3
+<sub>Ma trận hoán vị — tập hợp 3! = 6 ma trận cỡ 3×3</sub>
 
 <p align="center"><kbd><img src="assets/vld5sxzsahs.png" width="80%"></kbd></p>
 
@@ -589,7 +626,8 @@
 
 <a id="node-gbf4mgt"></a>
 
-###### Ma trận hoán vị
+###### Permutation matrices — property P⁻¹ = Pᵀ
+<sub>Ma trận hoán vị — tính chất P⁻¹ = Pᵀ</sub>
 
 <p align="center"><kbd><img src="assets/lvuwcw1lobb.png" width="80%"></kbd></p>
 
