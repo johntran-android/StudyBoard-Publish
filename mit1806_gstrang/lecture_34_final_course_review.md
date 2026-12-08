@@ -8,16 +8,52 @@
 
 ### 🗺️ Bản đồ mục này
 
-**6 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**33 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 33 note (bấm để mở)</summary>
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Properties of Aᵀ A and AAᵀ](#node-n3tyiq4) |
-| 2 | [Solutions to Transpose Linear System](#node-ae6pb78) |
-| 3 | [Markov Matrix Eigenvalues](#node-krjnvjz) |
-| 4 | [Powers of Markov Matrix](#node-1gnwljk) |
-| 5 | [Projection onto Column Space](#node-r2ib0as) |
-| 6 | [Projection onto Column Space](#node-sxueefz) |
+| | **Problem 1 — Solvability and properties of AᵀA and AAᵀ** · Bài toán 1 — Tính giải được và tính chất của AᵀA và AAᵀ |
+| 1 | [Problem 1 — statement on solvability of linear systems](#node-keiy2pu)<br><sub>Bài toán 1 — phát biểu bài toán về tính giải được của hệ</sub> |
+| 2 | [Problem 1 — deducing rank relation r = n m](#node-6bo2vau)<br><sub>Bài toán 1 — suy luận hệ thức hạng r = n m</sub> |
+| 3 | [Problem 1 — confirmation of full column rank](#node-d220qtp)<br><sub>Bài toán 1 — xác nhận hạng cột đầy đủ</sub> |
+| 4 | [Problem 1 — example matrix A (1/3): requirement for C(A)](#node-n06f9h0)<br><sub>Bài toán 1 — ví dụ ma trận A (1/3): yêu cầu cho C(A)</sub> |
+| 5 | [Problem 1 — example matrix A (2/3): one-column choice](#node-ow0fllx)<br><sub>Bài toán 1 — ví dụ ma trận A (2/3): lựa chọn một cột</sub> |
+| 6 | [Problem 1 — example matrix A (3/3): two-column choice](#node-zdeddxq)<br><sub>Bài toán 1 — ví dụ ma trận A (3/3): lựa chọn hai cột</sub> |
+| 7 | [Problem 1 — invertibility of AᵀA for full column rank](#node-gbqd1gb)<br><sub>Bài toán 1 — tính khả nghịch của AᵀA khi hạng cột đầy đủ</sub> |
+| 8 | [Problem 1 — computing AᵀA for the 2-column example](#node-47dc4sh)<br><sub>Bài toán 1 — tính AᵀA cho ví dụ 2 cột</sub> |
+| 9 | [Problem 1 — analysis of positive definiteness of AAᵀ](#node-n3tyiq4)<br><sub>Bài toán 1 — phân tích tính xác định dương của AAᵀ</sub> |
+| 10 | [Problem 1 — semi-definiteness and determinant of AAᵀ](#node-2n5yn0r)<br><sub>Bài toán 1 — tính nửa xác định dương và định thức AAᵀ</sub> |
+| 11 | [Problem 1 — condition for det(AAᵀ) = det(AᵀA)](#node-4htph55)<br><sub>Bài toán 1 — điều kiện để det(AAᵀ) = det(AᵀA)</sub> |
+| 12 | [Problem 1 — solvability of transpose system Aᵀy = c](#node-ae6pb78)<br><sub>Bài toán 1 — tính giải được của hệ chuyển vị Aᵀy = c</sub> |
+| 13 | [Problem 1 — confirmation of solvability of Aᵀy = c](#node-fayytk7)<br><sub>Bài toán 1 — xác nhận tính giải được của Aᵀy = c</sub> |
+| | **Problem 2 — Linear combinations and orthogonality** · Bài toán 2 — Tổ hợp tuyến tính và tính trực giao |
+| 14 | [Problem 2 — finding coefficients for a linear combination](#node-phcx17d)<br><sub>Bài toán 2 — tìm hệ số cho một tổ hợp tuyến tính</sub> |
+| 15 | [Problem 2 — non-uniqueness with dependent columns](#node-wi97iu3)<br><sub>Bài toán 2 — tính không duy nhất khi các cột phụ thuộc</sub> |
+| 16 | [Problem 2 — confirmation of non-uniqueness](#node-3cbbni9)<br><sub>Bài toán 2 — xác nhận tính không duy nhất của nghiệm</sub> |
+| 17 | [Problem 2 — closest combination of orthonormal vectors](#node-8nrbis3)<br><sub>Bài toán 2 — tổ hợp gần nhất giữa các vector trực chuẩn</sub> |
+| 18 | [Problem 2 — confirmation of zero projection](#node-lip5igq)<br><sub>Bài toán 2 — xác nhận kết quả hình chiếu bằng không</sub> |
+| | **Problem 3 — Markov matrices and steady state** · Bài toán 3 — Ma trận Markov và trạng thái dừng |
+| 19 | [Problem 3 — finding eigenvalues of a Markov matrix](#node-krjnvjz)<br><sub>Bài toán 3 — tìm các giá trị riêng của ma trận Markov</sub> |
+| 20 | [Problem 3 — confirmation of eigenvalues](#node-kz50c5k)<br><sub>Bài toán 3 — xác nhận các giá trị riêng</sub> |
+| 21 | [Problem 3 — matrix powers and steady state formula](#node-1gnwljk)<br><sub>Bài toán 3 — lũy thừa ma trận và công thức trạng thái dừng</sub> |
+| 22 | [Problem 3 — finding eigenvector for λ = 1](#node-v35thp3)<br><sub>Bài toán 3 — tìm vector riêng ứng với λ = 1</sub> |
+| 23 | [Problem 3 — solving (A - I)x = 0 for steady state vector](#node-lldcuve)<br><sub>Bài toán 3 — giải (A - I)x = 0 tìm vector trạng thái dừng</sub> |
+| 24 | [Problem 3 — finding steady state coefficient c2](#node-7gsizuj)<br><sub>Bài toán 3 — xác định hệ số trạng thái dừng c2</sub> |
+| | **Problem 4 — Review of projection, diagonalization, and symmetry** · Bài toán 4 — Ôn tập hình chiếu, chéo hóa và tính đối xứng |
+| 25 | [Problem 4 — projection matrix formula onto a line](#node-wvaawny)<br><sub>Bài toán 4 — công thức ma trận hình chiếu lên đường thẳng</sub> |
+| 26 | [Problem 4 — reconstructing matrix A from eigenvectors](#node-g3q38y8)<br><sub>Bài toán 4 — tái lập ma trận A từ các vector riêng</sub> |
+| 27 | [Problem 4 — diagonalization formula A = SΛS⁻¹](#node-4t341h2)<br><sub>Bài toán 4 — công thức chéo hóa A = SΛS⁻¹</sub> |
+| 28 | [Problem 4 — matrices with orthogonal eigenvectors](#node-em8crj6)<br><sub>Bài toán 4 — ma trận có các vector riêng trực giao</sub> |
+| | **Problem 5 — Projection matrix and least squares** · Bài toán 5 — Ma trận hình chiếu và bình phương tối thiểu |
+| 29 | [Problem 5 — derivation of projection matrix P](#node-r2ib0as)<br><sub>Bài toán 5 — thiết lập công thức ma trận hình chiếu P</sub> |
+| 30 | [Problem 5 — computing projection vector p = Ax̂](#node-sxueefz)<br><sub>Bài toán 5 — tính vector hình chiếu p = Ax̂</sub> |
+| 31 | [Problem 5 — geometric sketch of least squares fit](#node-m90946r)<br><sub>Bài toán 5 — vẽ hình học mô tả bình phương tối thiểu</sub> |
+| 32 | [Problem 5 — condition on b for zero least squares solution](#node-yv2faal)<br><sub>Bài toán 5 — điều kiện của b để nghiệm bình phương tối thiểu triệt tiêu</sub> |
+| 33 | [Problem 5 — confirmation: vector b in left nullspace](#node-ct53vj2)<br><sub>Bài toán 5 — xác nhận: vector b thuộc không gian hạt nhân trái</sub> |
+
+</details>
 
 ---
 
@@ -27,11 +63,17 @@
 
 <a id="node-keiy2pu"></a>
 
+## Problem 1 — statement on solvability of linear systems
+<sub>Bài toán 1 — phát biểu bài toán về tính giải được của hệ</sub>
+
 <p align="center"><kbd><img src="assets/80e03qll8sl.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-6bo2vau"></a>
+
+### Problem 1 — deducing rank relation r = n m
+<sub>Bài toán 1 — suy luận hệ thức hạng r = n m</sub>
 
 <p align="center"><kbd><img src="assets/8ur3d1p5x0v.png" width="80%"></kbd></p>
 
@@ -71,6 +113,9 @@
 
 <a id="node-d220qtp"></a>
 
+#### Problem 1 — confirmation of full column rank
+<sub>Bài toán 1 — xác nhận hạng cột đầy đủ</sub>
+
 <p align="center"><kbd><img src="assets/domgsxke4gr.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -79,6 +124,9 @@
 <br>
 
 <a id="node-n06f9h0"></a>
+
+##### Problem 1 — example matrix A (1/3): requirement for C(A)
+<sub>Bài toán 1 — ví dụ ma trận A (1/3): yêu cầu cho C(A)</sub>
 
 <p align="center"><kbd><img src="assets/9g1mi4pn61v.png" width="80%"></kbd></p>
 
@@ -95,6 +143,9 @@
 
 <a id="node-ow0fllx"></a>
 
+###### Problem 1 — example matrix A (2/3): one-column choice
+<sub>Bài toán 1 — ví dụ ma trận A (2/3): lựa chọn một cột</sub>
+
 <p align="center"><kbd><img src="assets/dnvmksmdmq8.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -106,6 +157,9 @@
 
 <a id="node-zdeddxq"></a>
 
+###### Problem 1 — example matrix A (3/3): two-column choice
+<sub>Bài toán 1 — ví dụ ma trận A (3/3): lựa chọn hai cột</sub>
+
 <p align="center"><kbd><img src="assets/0i2f5czpfgqq.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -115,6 +169,9 @@
 <br>
 
 <a id="node-gbqd1gb"></a>
+
+###### Problem 1 — invertibility of AᵀA for full column rank
+<sub>Bài toán 1 — tính khả nghịch của AᵀA khi hạng cột đầy đủ</sub>
 
 <p align="center"><kbd><img src="assets/ws5dm4v6o2j.png" width="80%"></kbd></p>
 
@@ -148,6 +205,9 @@
 
 <a id="node-47dc4sh"></a>
 
+###### Problem 1 — computing AᵀA for the 2-column example
+<sub>Bài toán 1 — tính AᵀA cho ví dụ 2 cột</sub>
+
 <p align="center"><kbd><img src="assets/xmi1zx2wz8.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -161,7 +221,8 @@
 
 <a id="node-n3tyiq4"></a>
 
-###### Properties of Aᵀ A and AAᵀ
+###### Problem 1 — analysis of positive definiteness of AAᵀ
+<sub>Bài toán 1 — phân tích tính xác định dương của AAᵀ</sub>
 
 <p align="center"><kbd><img src="assets/a7f04sa67n.png" width="80%"></kbd></p>
 
@@ -192,6 +253,9 @@
 
 <a id="node-2n5yn0r"></a>
 
+###### Problem 1 — semi-definiteness and determinant of AAᵀ
+<sub>Bài toán 1 — tính nửa xác định dương và định thức AAᵀ</sub>
+
 <p align="center"><kbd><img src="assets/e4zvqv6ze5a.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -220,6 +284,9 @@
 
 <a id="node-4htph55"></a>
 
+###### Problem 1 — condition for det(AAᵀ) = det(AᵀA)
+<sub>Bài toán 1 — điều kiện để det(AAᵀ) = det(AᵀA)</sub>
+
 <p align="center"><kbd><img src="assets/qglnzrggi3.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -236,7 +303,8 @@
 
 <a id="node-ae6pb78"></a>
 
-###### Solutions to Transpose Linear System
+###### Problem 1 — solvability of transpose system Aᵀy = c
+<sub>Bài toán 1 — tính giải được của hệ chuyển vị Aᵀy = c</sub>
 
 <p align="center"><kbd><img src="assets/hfffndx7sb.png" width="80%"></kbd></p>
 
@@ -276,6 +344,9 @@
 
 <a id="node-fayytk7"></a>
 
+###### Problem 1 — confirmation of solvability of Aᵀy = c
+<sub>Bài toán 1 — xác nhận tính giải được của Aᵀy = c</sub>
+
 <p align="center"><kbd><img src="assets/0clkez8xutak.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -284,6 +355,9 @@
 <br>
 
 <a id="node-phcx17d"></a>
+
+###### Problem 2 — finding coefficients for a linear combination
+<sub>Bài toán 2 — tìm hệ số cho một tổ hợp tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/stsfck105t.png" width="80%"></kbd></p>
 
@@ -299,6 +373,9 @@
 <br>
 
 <a id="node-wi97iu3"></a>
+
+###### Problem 2 — non-uniqueness with dependent columns
+<sub>Bài toán 2 — tính không duy nhất khi các cột phụ thuộc</sub>
 
 <p align="center"><kbd><img src="assets/rw9iv8o56qj.png" width="80%"></kbd></p>
 
@@ -320,6 +397,9 @@
 
 <a id="node-3cbbni9"></a>
 
+###### Problem 2 — confirmation of non-uniqueness
+<sub>Bài toán 2 — xác nhận tính không duy nhất của nghiệm</sub>
+
 <p align="center"><kbd><img src="assets/l1or0n4cak9.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -328,6 +408,9 @@
 <br>
 
 <a id="node-8nrbis3"></a>
+
+###### Problem 2 — closest combination of orthonormal vectors
+<sub>Bài toán 2 — tổ hợp gần nhất giữa các vector trực chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/eylhdo88mg.png" width="80%"></kbd></p>
 
@@ -371,6 +454,9 @@
 
 <a id="node-lip5igq"></a>
 
+###### Problem 2 — confirmation of zero projection
+<sub>Bài toán 2 — xác nhận kết quả hình chiếu bằng không</sub>
+
 <p align="center"><kbd><img src="assets/6dux3x6rnnq.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -380,7 +466,8 @@
 
 <a id="node-krjnvjz"></a>
 
-###### Markov Matrix Eigenvalues
+###### Problem 3 — finding eigenvalues of a Markov matrix
+<sub>Bài toán 3 — tìm các giá trị riêng của ma trận Markov</sub>
 
 <p align="center"><kbd><img src="assets/ylayzx74oqr.png" width="80%"></kbd></p>
 
@@ -450,6 +537,9 @@
 
 <a id="node-kz50c5k"></a>
 
+###### Problem 3 — confirmation of eigenvalues
+<sub>Bài toán 3 — xác nhận các giá trị riêng</sub>
+
 <p align="center"><kbd><img src="assets/nt7r6qs5fm8.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -459,7 +549,8 @@
 
 <a id="node-1gnwljk"></a>
 
-###### Powers of Markov Matrix
+###### Problem 3 — matrix powers and steady state formula
+<sub>Bài toán 3 — lũy thừa ma trận và công thức trạng thái dừng</sub>
 
 <p align="center"><kbd><img src="assets/qk2tghwy85.png" width="80%"></kbd></p>
 
@@ -518,6 +609,9 @@
 
 <a id="node-v35thp3"></a>
 
+###### Problem 3 — finding eigenvector for λ = 1
+<sub>Bài toán 3 — tìm vector riêng ứng với λ = 1</sub>
+
 <p align="center"><kbd><img src="assets/llvnp6k4twa.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -531,6 +625,9 @@
 <br>
 
 <a id="node-lldcuve"></a>
+
+###### Problem 3 — solving (A - I)x = 0 for steady state vector
+<sub>Bài toán 3 — giải (A - I)x = 0 tìm vector trạng thái dừng</sub>
 
 <p align="center"><kbd><img src="assets/in4en3qgh8.png" width="80%"></kbd></p>
 
@@ -551,6 +648,9 @@
 
 <a id="node-7gsizuj"></a>
 
+###### Problem 3 — finding steady state coefficient c2
+<sub>Bài toán 3 — xác định hệ số trạng thái dừng c2</sub>
+
 <p align="center"><kbd><img src="assets/o0k3z817t1g.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -561,6 +661,9 @@
 <br>
 
 <a id="node-wvaawny"></a>
+
+###### Problem 4 — projection matrix formula onto a line
+<sub>Bài toán 4 — công thức ma trận hình chiếu lên đường thẳng</sub>
 
 <p align="center"><kbd><img src="assets/nkunmohx2.png" width="80%"></kbd></p>
 
@@ -576,6 +679,9 @@
 
 <a id="node-g3q38y8"></a>
 
+###### Problem 4 — reconstructing matrix A from eigenvectors
+<sub>Bài toán 4 — tái lập ma trận A từ các vector riêng</sub>
+
 <p align="center"><kbd><img src="assets/mtxlu7y8pti.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -589,6 +695,9 @@
 
 <a id="node-4t341h2"></a>
 
+###### Problem 4 — diagonalization formula A = SΛS⁻¹
+<sub>Bài toán 4 — công thức chéo hóa A = SΛS⁻¹</sub>
+
 <p align="center"><kbd><img src="assets/m1s6fg0e2t.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -597,6 +706,9 @@
 <br>
 
 <a id="node-em8crj6"></a>
+
+###### Problem 4 — matrices with orthogonal eigenvectors
+<sub>Bài toán 4 — ma trận có các vector riêng trực giao</sub>
 
 <p align="center"><kbd><img src="assets/bir95tboug.png" width="80%"></kbd></p>
 
@@ -621,7 +733,8 @@
 
 <a id="node-r2ib0as"></a>
 
-###### Projection onto Column Space
+###### Problem 5 — derivation of projection matrix P
+<sub>Bài toán 5 — thiết lập công thức ma trận hình chiếu P</sub>
 
 <p align="center"><kbd><img src="assets/ps0476xrq9b.png" width="80%"></kbd></p>
 
@@ -648,7 +761,8 @@
 
 <a id="node-sxueefz"></a>
 
-###### Projection onto Column Space
+###### Problem 5 — computing projection vector p = Ax̂
+<sub>Bài toán 5 — tính vector hình chiếu p = Ax̂</sub>
 
 <p align="center"><kbd><img src="assets/bnwqa78hrm.png" width="80%"></kbd></p>
 
@@ -660,6 +774,9 @@
 
 <a id="node-m90946r"></a>
 
+###### Problem 5 — geometric sketch of least squares fit
+<sub>Bài toán 5 — vẽ hình học mô tả bình phương tối thiểu</sub>
+
 <p align="center"><kbd><img src="assets/wrdcm37akum.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -669,6 +786,9 @@
 <br>
 
 <a id="node-yv2faal"></a>
+
+###### Problem 5 — condition on b for zero least squares solution
+<sub>Bài toán 5 — điều kiện của b để nghiệm bình phương tối thiểu triệt tiêu</sub>
 
 <p align="center"><kbd><img src="assets/f2y6k5m0gk.png" width="80%"></kbd></p>
 
@@ -689,6 +809,9 @@
 <br>
 
 <a id="node-ct53vj2"></a>
+
+###### Problem 5 — confirmation: vector b in left nullspace
+<sub>Bài toán 5 — xác nhận: vector b thuộc không gian hạt nhân trái</sub>
 
 <p align="center"><kbd><img src="assets/w3qty9hr9j.png" width="80%"></kbd></p>
 
