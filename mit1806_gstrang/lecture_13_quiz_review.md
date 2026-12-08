@@ -14,44 +14,52 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Đại số tuyến tính](#node-3owvu21) |
-| 2 | [Subspaces and Dimension in R7](#node-4j8cjvb) |
-| 3 | [Null Space of Matrix U](#node-odvcq7l) |
-| 4 | [Null Space and Pivot Columns](#node-2heql81) |
-| 5 | [Echelon Form of Block Matrix](#node-p1pd0ay) |
-| 6 | [Echelon Form of Block Matrix](#node-u17h6ac) |
-| 7 | [Khử hàng ma trận C](#node-gyv0s61) |
-| 8 | [Phép khử ma trận khối](#node-215zqef) |
-| 9 | [Dạng bậc thang ma trận khối](#node-xpal9an) |
-| 10 | [Dạng bậc thang rút gọn](#node-tn83rxp) |
-| 11 | [Rank of Block Matrices](#node-mhdamh8) |
-| 12 | [Echelon Form of Block Matrices](#node-nif3d4c) |
-| 13 | [Ma trận dạng bậc thang](#node-tcqoecd) |
-| 14 | [Xác định kích thước ma trận](#node-k2tf2ug) |
-| 15 | [Tính Rank từ Nullspace](#node-tex123q) |
-| 16 | [Cột 1 ma trận A](#node-q9kno8g) |
-| 17 | [Tìm ma trận từ Nullspace](#node-y8seenn) |
-| 18 | [Nghiệm tổng quát hệ Ax=b](#node-48eflfw) |
-| 19 | [Conditions for Solving Ax = b](#node-6vl2lxf) |
-| 20 | [Null Space of A Transpose](#node-c2s0kvc) |
-| 21 | [Do They Form a Subspace](#node-imhf1gg) |
-| 22 | [Ma trận lũy linh](#node-9nz47jb) |
-| 23 | [Ma trận lũy linh](#node-fngpm3b) |
-| 24 | [Solvability of Linear Systems Ax = b](#node-xop82on) |
-| 25 | [Nullspace của ma trận tích](#node-ilexr06) |
-| 26 | [Nullspace của tích ma trận](#node-pl0qgd2) |
-| 27 | [Cơ sở của Nullspace](#node-088ce8a) |
-| 28 | [Nghiệm tổng quát của Bx](#node-oziqdlp) |
-| 29 | [Nghiệm riêng phương trình Bx=b](#node-1kyds2t) |
-| 30 | [Nghiệm tổng quát hệ phương trình](#node-nizfj45) |
-| 31 | [Bản chất nghiệm riêng](#node-j9ujlvr) |
-| 32 | [Tính khả nghịch ma trận](#node-vbp8zq3) |
-| 33 | [Subspace của A và -A](#node-k7m88ey) |
-| 34 | [Bốn không gian con cơ bản](#node-iitaxne) |
-| 35 | [Bốn không gian con cơ bản](#node-etkdvgy) |
-| 36 | [Subspace khi đổi hàng](#node-y6pf62i) |
-| 37 | [Trực giao Row và Nullspace](#node-38pnijs) |
-| 38 | [Row Space và Nullspace trực giao](#node-wbomung) |
+| | **Introduction** · Mở đầu |
+| 1 | [Introduction — lecture overview and quiz preparation](#node-3owvu21)<br><sub>Mở đầu — tổng quan bài giảng và ôn tập kiểm tra</sub> |
+| | **Quiz problem 1 — Subspace dimension in R⁷** · Câu hỏi ôn tập 1 — Số chiều của không gian con trong R⁷ |
+| 2 | [Quiz problem 1 — possible dimensions spanned by 3 vectors in R⁷](#node-4j8cjvb)<br><sub>Câu hỏi 1 — các số chiều có thể tạo bởi 3 vector trong R⁷</sub> |
+| | **Quiz problem 2 — Block matrices and fundamental subspaces** · Câu hỏi ôn tập 2 — Ma trận khối và các không gian con cơ bản |
+| 3 | [Quiz problem 2 — nullspace of a 5×3 matrix with full column rank](#node-odvcq7l)<br><sub>Câu hỏi 2 — không gian không của ma trận 5×3 hạng đủ cột</sub> |
+| 4 | [Quiz problem 2 — zero-dimensional nullspace contains only zero vector](#node-2heql81)<br><sub>Câu hỏi 2 — không gian không 0 chiều chỉ chứa vector không</sub> |
+| 5 | [Quiz problem 2 — echelon form of block matrix B = U; 2U](#node-p1pd0ay)<br><sub>Câu hỏi 2 — dạng bậc thang của ma trận khối B = U; 2U</sub> |
+| 6 | [Quiz problem 2 — eliminating dependent rows in matrix B](#node-u17h6ac)<br><sub>Câu hỏi 2 — khử các hàng phụ thuộc tuyến tính trong ma trận B</sub> |
+| 7 | [Quiz problem 2 — setting up elimination on block matrix C](#node-gyv0s61)<br><sub>Câu hỏi 2 — thiết lập phép khử trên ma trận khối C</sub> |
+| 8 | [Quiz problem 2 — row operations on block matrix C](#node-215zqef)<br><sub>Câu hỏi 2 — biến đổi hàng trên ma trận khối C</sub> |
+| 9 | [Quiz problem 2 — reducing upper blocks of matrix C](#node-xpal9an)<br><sub>Câu hỏi 2 — khử khối phía trên của ma trận C</sub> |
+| 10 | [Quiz problem 2 — reduced row echelon form of block matrix C](#node-tn83rxp)<br><sub>Câu hỏi 2 — dạng bậc thang rút gọn của ma trận khối C</sub> |
+| 11 | [Quiz problem 2 — determining rank of block matrices B and C](#node-mhdamh8)<br><sub>Câu hỏi 2 — xác định hạng của ma trận khối B và C</sub> |
+| 12 | [Quiz problem 2 — computing dimension of nullspace of Cᵀ](#node-nif3d4c)<br><sub>Câu hỏi 2 — tính số chiều không gian không của Cᵀ</sub> |
+| 13 | [Quiz problem 2 — confirmation of nullspace dimension of Cᵀ](#node-tcqoecd)<br><sub>Câu hỏi 2 — xác nhận kết quả số chiều không gian không Cᵀ</sub> |
+| | **Quiz problem 3 — Reconstructing matrix A from complete solution** · Câu hỏi ôn tập 3 — Tái dựng ma trận A từ nghiệm tổng quát |
+| 14 | [Quiz problem 3 — determining dimensions of matrix A](#node-k2tf2ug)<br><sub>Câu hỏi 3 — xác định kích thước của ma trận A</sub> |
+| 15 | [Quiz problem 3 — finding rank of A from nullspace dimension](#node-tex123q)<br><sub>Câu hỏi 3 — tìm hạng của A từ số chiều không gian không</sub> |
+| 16 | [Quiz problem 3 — determining column 1 from particular solution](#node-q9kno8g)<br><sub>Câu hỏi 3 — xác định cột 1 từ nghiệm riêng</sub> |
+| 17 | [Quiz problem 3 — finding remaining columns from nullspace vectors](#node-y8seenn)<br><sub>Câu hỏi 3 — tìm các cột còn lại từ vector không gian không</sub> |
+| 18 | [Quiz problem 3 — verifying reconstructed matrix A](#node-48eflfw)<br><sub>Câu hỏi 3 — xác nhận ma trận A vừa tìm được</sub> |
+| 19 | [Quiz problem 3 — solvability condition on vector b](#node-6vl2lxf)<br><sub>Câu hỏi 3 — điều kiện đối với vector b để hệ có nghiệm</sub> |
+| | **Conceptual quiz questions — Invertibility and subspaces** · Các câu hỏi lý thuyết — Tính khả nghịch và không gian con |
+| 20 | [Conceptual questions — nullspace of Aᵀ when N(A) is trivial](#node-c2s0kvc)<br><sub>Câu hỏi lý thuyết — không gian không của Aᵀ khi N(A) chỉ chứa zero</sub> |
+| 21 | [Conceptual questions — invertible matrices do not form a subspace](#node-imhf1gg)<br><sub>Câu hỏi lý thuyết — các ma trận khả nghịch không lập thành không gian con</sub> |
+| 22 | [Conceptual questions — nilpotent counterexample to B² = 0 implies B = 0](#node-9nz47jb)<br><sub>Câu hỏi lý thuyết — phản ví dụ ma trận lũy linh cho mệnh đề B² = 0</sub> |
+| 23 | [Conceptual questions — explicit 2×2 nonzero nilpotent matrix](#node-fngpm3b)<br><sub>Câu hỏi lý thuyết — ví dụ tường minh ma trận lũy linh 2×2 khác không</sub> |
+| 24 | [Conceptual questions — full column rank square matrix is always solvable](#node-xop82on)<br><sub>Câu hỏi lý thuyết — ma trận vuông đủ cột luôn có nghiệm với mọi b</sub> |
+| | **Quiz problem 4 — Solving Bx = b for product matrix B = CD** · Câu hỏi ôn tập 4 — Giải Bx = b với ma trận tích B = CD |
+| 25 | [Quiz problem 4 — nullspace of product B = CD with invertible C](#node-ilexr06)<br><sub>Câu hỏi 4 — không gian không của tích B = CD với C khả nghịch</sub> |
+| 26 | [Quiz problem 4 — alternative algebraic argument using C⁻¹](#node-pl0qgd2)<br><sub>Câu hỏi 4 — lập luận đại số bằng cách nhân C⁻¹</sub> |
+| 27 | [Quiz problem 4 — finding special solutions to form nullspace basis](#node-088ce8a)<br><sub>Câu hỏi 4 — tìm nghiệm đặc biệt lập thành cơ sở không gian không</sub> |
+| 28 | [Quiz problem 4 — setting up complete solution of Bx = b](#node-oziqdlp)<br><sub>Câu hỏi 4 — đặt bài toán tìm nghiệm tổng quát của Bx = b</sub> |
+| 29 | [Quiz problem 4 — inspecting columns to find particular solution](#node-1kyds2t)<br><sub>Câu hỏi 4 — quan sát các cột để tìm nghiệm riêng</sub> |
+| 30 | [Quiz problem 4 — writing complete solution as xp + xn](#node-nizfj45)<br><sub>Câu hỏi 4 — biểu diễn nghiệm tổng quát dạng xp + xn</sub> |
+| 31 | [Quiz problem 4 — non-uniqueness and choice of particular solution](#node-j9ujlvr)<br><sub>Câu hỏi 4 — tính không duy nhất và cách chọn nghiệm riêng</sub> |
+| | **Conceptual quiz questions — Four fundamental subspaces** · Các câu hỏi lý thuyết — Bốn không gian con cơ bản |
+| 32 | [Four subspaces questions — square condition does not guarantee invertibility](#node-vbp8zq3)<br><sub>Bốn không gian con — ma trận vuông không đảm bảo tính khả nghịch</sub> |
+| 33 | [Four subspaces questions — matrices A and -A share four subspaces](#node-k7m88ey)<br><sub>Bốn không gian con — ma trận A và -A có cùng 4 không gian con</sub> |
+| 34 | [Four subspaces questions — identical subspaces do not imply proportional matrices](#node-iitaxne)<br><sub>Bốn không gian con — cùng không gian con không suy ra ma trận tỷ lệ</sub> |
+| 35 | [Four subspaces questions — summary of four subspaces properties](#node-etkdvgy)<br><sub>Bốn không gian con — tổng kết các tính chất của 4 không gian con</sub> |
+| | **Quiz problem 5 — Row operations and orthogonality** · Câu hỏi ôn tập 5 — Biến đổi hàng và tính trực giao |
+| 36 | [Quiz problem 5 — subspaces invariant under row exchange](#node-y6pf62i)<br><sub>Câu hỏi 5 — các không gian con không đổi khi hoán vị hàng</sub> |
+| 37 | [Quiz problem 5 — trivial intersection of row space and nullspace](#node-38pnijs)<br><sub>Câu hỏi 5 — giao tầm thường giữa không gian hàng và không gian không</sub> |
+| 38 | [Quiz problem 5 — preview of orthogonality between row space and nullspace](#node-wbomung)<br><sub>Câu hỏi 5 — tiền đề về tính trực giao giữa không gian hàng và không gian không</sub> |
 
 </details>
 
@@ -63,7 +71,8 @@
 
 <a id="node-3owvu21"></a>
 
-## Đại số tuyến tính
+## Introduction — lecture overview and quiz preparation
+<sub>Mở đầu — tổng quan bài giảng và ôn tập kiểm tra</sub>
 
 <p align="center"><kbd><img src="assets/ed7ee8yzca5.png" width="80%"></kbd></p>
 
@@ -71,7 +80,8 @@
 
 <a id="node-4j8cjvb"></a>
 
-### Subspaces and Dimension in R7
+### Quiz problem 1 — possible dimensions spanned by 3 vectors in R⁷
+<sub>Câu hỏi 1 — các số chiều có thể tạo bởi 3 vector trong R⁷</sub>
 
 <p align="center"><kbd><img src="assets/d57llmk3d1p.png" width="80%"></kbd></p>
 
@@ -114,7 +124,8 @@
 
 <a id="node-odvcq7l"></a>
 
-#### Null Space of Matrix U
+#### Quiz problem 2 — nullspace of a 5×3 matrix with full column rank
+<sub>Câu hỏi 2 — không gian không của ma trận 5×3 hạng đủ cột</sub>
 
 <p align="center"><kbd><img src="assets/erniiu7cyb.png" width="80%"></kbd></p>
 
@@ -189,7 +200,8 @@
 
 <a id="node-2heql81"></a>
 
-##### Null Space and Pivot Columns
+##### Quiz problem 2 — zero-dimensional nullspace contains only zero vector
+<sub>Câu hỏi 2 — không gian không 0 chiều chỉ chứa vector không</sub>
 
 <p align="center"><kbd><img src="assets/fplqiymvgne.png" width="80%"></kbd></p>
 
@@ -208,7 +220,8 @@
 
 <a id="node-p1pd0ay"></a>
 
-###### Echelon Form of Block Matrix
+###### Quiz problem 2 — echelon form of block matrix B = [U; 2U]
+<sub>Câu hỏi 2 — dạng bậc thang của ma trận khối B = [U; 2U]</sub>
 
 <p align="center"><kbd><img src="assets/11dn7i6iego.png" width="80%"></kbd></p>
 
@@ -260,7 +273,8 @@
 
 <a id="node-u17h6ac"></a>
 
-###### Echelon Form of Block Matrix
+###### Quiz problem 2 — eliminating dependent rows in matrix B
+<sub>Câu hỏi 2 — khử các hàng phụ thuộc tuyến tính trong ma trận B</sub>
 
 <p align="center"><kbd><img src="assets/phx98qtsop.png" width="80%"></kbd></p>
 
@@ -277,7 +291,8 @@
 
 <a id="node-gyv0s61"></a>
 
-###### Khử hàng ma trận C
+###### Quiz problem 2 — setting up elimination on block matrix C
+<sub>Câu hỏi 2 — thiết lập phép khử trên ma trận khối C</sub>
 
 <p align="center"><kbd><img src="assets/bbu4taawjxq.png" width="80%"></kbd></p>
 
@@ -288,7 +303,8 @@
 
 <a id="node-215zqef"></a>
 
-###### Phép khử ma trận khối
+###### Quiz problem 2 — row operations on block matrix C
+<sub>Câu hỏi 2 — biến đổi hàng trên ma trận khối C</sub>
 
 <p align="center"><kbd><img src="assets/e2z2b2ohjb6.png" width="80%"></kbd></p>
 
@@ -302,7 +318,8 @@
 
 <a id="node-xpal9an"></a>
 
-###### Dạng bậc thang ma trận khối
+###### Quiz problem 2 — reducing upper blocks of matrix C
+<sub>Câu hỏi 2 — khử khối phía trên của ma trận C</sub>
 
 <p align="center"><kbd><img src="assets/84nmwpdaoqx.png" width="80%"></kbd></p>
 
@@ -314,7 +331,8 @@
 
 <a id="node-tn83rxp"></a>
 
-###### Dạng bậc thang rút gọn
+###### Quiz problem 2 — reduced row echelon form of block matrix C
+<sub>Câu hỏi 2 — dạng bậc thang rút gọn của ma trận khối C</sub>
 
 <p align="center"><kbd><img src="assets/2h8i4byl4ev.png" width="80%"></kbd></p>
 
@@ -334,7 +352,8 @@
 
 <a id="node-mhdamh8"></a>
 
-###### Rank of Block Matrices
+###### Quiz problem 2 — determining rank of block matrices B and C
+<sub>Câu hỏi 2 — xác định hạng của ma trận khối B và C</sub>
 
 <p align="center"><kbd><img src="assets/6daytim4y6n.png" width="80%"></kbd></p>
 
@@ -358,7 +377,8 @@
 
 <a id="node-nif3d4c"></a>
 
-###### Echelon Form of Block Matrices
+###### Quiz problem 2 — computing dimension of nullspace of Cᵀ
+<sub>Câu hỏi 2 — tính số chiều không gian không của Cᵀ</sub>
 
 <p align="center"><kbd><img src="assets/2t1ylms5wnu.png" width="80%"></kbd></p>
 
@@ -392,7 +412,8 @@
 
 <a id="node-tcqoecd"></a>
 
-###### Ma trận dạng bậc thang
+###### Quiz problem 2 — confirmation of nullspace dimension of Cᵀ
+<sub>Câu hỏi 2 — xác nhận kết quả số chiều không gian không Cᵀ</sub>
 
 <p align="center"><kbd><img src="assets/zwn19tszch.png" width="80%"></kbd></p>
 
@@ -403,7 +424,8 @@
 
 <a id="node-k2tf2ug"></a>
 
-###### Xác định kích thước ma trận
+###### Quiz problem 3 — determining dimensions of matrix A
+<sub>Câu hỏi 3 — xác định kích thước của ma trận A</sub>
 
 <p align="center"><kbd><img src="assets/gznwv2fgn2u.png" width="80%"></kbd></p>
 
@@ -430,13 +452,14 @@
 >
 > Rồi, kết luận A là 3x3 matrix.
 
-**🔗 See also:** [Nghiệm hoàn chỉnh của Ax=b](./lecture_8_solving_ax_b_row_reduced_form_r.md#node-9vdh965)
+**🔗 See also:** [Complete solution — definition of complete solution x_p + x_n](./lecture_8_solving_ax_b_row_reduced_form_r.md#node-9vdh965)
 
 <br>
 
 <a id="node-tex123q"></a>
 
-###### Tính Rank từ Nullspace
+###### Quiz problem 3 — finding rank of A from nullspace dimension
+<sub>Câu hỏi 3 — tìm hạng của A từ số chiều không gian không</sub>
 
 <p align="center"><kbd><img src="assets/ilmnttlj2l.png" width="80%"></kbd></p>
 
@@ -474,7 +497,8 @@
 
 <a id="node-q9kno8g"></a>
 
-###### Cột 1 ma trận A
+###### Quiz problem 3 — determining column 1 from particular solution
+<sub>Câu hỏi 3 — xác định cột 1 từ nghiệm riêng</sub>
 
 <p align="center"><kbd><img src="assets/vasfg4flnth.png" width="80%"></kbd></p>
 
@@ -491,7 +515,8 @@
 
 <a id="node-y8seenn"></a>
 
-###### Tìm ma trận từ Nullspace
+###### Quiz problem 3 — finding remaining columns from nullspace vectors
+<sub>Câu hỏi 3 — tìm các cột còn lại từ vector không gian không</sub>
 
 <p align="center"><kbd><img src="assets/pj920bhk7oc.png" width="80%"></kbd></p>
 
@@ -530,7 +555,8 @@
 
 <a id="node-48eflfw"></a>
 
-###### Nghiệm tổng quát hệ Ax=b
+###### Quiz problem 3 — verifying reconstructed matrix A
+<sub>Câu hỏi 3 — xác nhận ma trận A vừa tìm được</sub>
 
 <p align="center"><kbd><img src="assets/ahyul23fii.png" width="80%"></kbd></p>
 
@@ -541,7 +567,8 @@
 
 <a id="node-6vl2lxf"></a>
 
-###### Conditions for Solving Ax = b
+###### Quiz problem 3 — solvability condition on vector b
+<sub>Câu hỏi 3 — điều kiện đối với vector b để hệ có nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/fzs0txms93e.png" width="80%"></kbd></p>
 
@@ -566,7 +593,8 @@
 
 <a id="node-c2s0kvc"></a>
 
-###### Null Space of A Transpose
+###### Conceptual questions — nullspace of Aᵀ when N(A) is trivial
+<sub>Câu hỏi lý thuyết — không gian không của Aᵀ khi N(A) chỉ chứa zero</sub>
 
 <p align="center"><kbd><img src="assets/kmehbt39dg.png" width="80%"></kbd></p>
 
@@ -599,7 +627,8 @@
 
 <a id="node-imhf1gg"></a>
 
-###### Do They Form a Subspace
+###### Conceptual questions — invertible matrices do not form a subspace
+<sub>Câu hỏi lý thuyết — các ma trận khả nghịch không lập thành không gian con</sub>
 
 <p align="center"><kbd><img src="assets/27z25e98qgy.png" width="80%"></kbd></p>
 
@@ -663,7 +692,8 @@
 
 <a id="node-9nz47jb"></a>
 
-###### Ma trận lũy linh
+###### Conceptual questions — nilpotent counterexample to B² = 0 implies B = 0
+<sub>Câu hỏi lý thuyết — phản ví dụ ma trận lũy linh cho mệnh đề B² = 0</sub>
 
 <p align="center"><kbd><img src="assets/raga1q7gfxg.png" width="80%"></kbd></p>
 
@@ -705,7 +735,8 @@
 
 <a id="node-fngpm3b"></a>
 
-###### Ma trận lũy linh
+###### Conceptual questions — explicit 2×2 nonzero nilpotent matrix
+<sub>Câu hỏi lý thuyết — ví dụ tường minh ma trận lũy linh 2×2 khác không</sub>
 
 <p align="center"><kbd><img src="assets/lz0znurixs.png" width="80%"></kbd></p>
 
@@ -716,7 +747,8 @@
 
 <a id="node-xop82on"></a>
 
-###### Solvability of Linear Systems Ax = b
+###### Conceptual questions — full column rank square matrix is always solvable
+<sub>Câu hỏi lý thuyết — ma trận vuông đủ cột luôn có nghiệm với mọi b</sub>
 
 <p align="center"><kbd><img src="assets/lexy8sxugi.png" width="80%"></kbd></p>
 
@@ -819,7 +851,8 @@
 
 <a id="node-ilexr06"></a>
 
-###### Nullspace của ma trận tích
+###### Quiz problem 4 — nullspace of product B = CD with invertible C
+<sub>Câu hỏi 4 — không gian không của tích B = CD với C khả nghịch</sub>
 
 <p align="center"><kbd><img src="assets/vrg9cxutcin.png" width="80%"></kbd></p>
 
@@ -884,7 +917,8 @@
 
 <a id="node-pl0qgd2"></a>
 
-###### Nullspace của tích ma trận
+###### Quiz problem 4 — alternative algebraic argument using C⁻¹
+<sub>Câu hỏi 4 — lập luận đại số bằng cách nhân C⁻¹</sub>
 
 <p align="center"><kbd><img src="assets/20bqrfg37k1.png" width="80%"></kbd></p>
 
@@ -914,7 +948,8 @@
 
 <a id="node-088ce8a"></a>
 
-###### Cơ sở của Nullspace
+###### Quiz problem 4 — finding special solutions to form nullspace basis
+<sub>Câu hỏi 4 — tìm nghiệm đặc biệt lập thành cơ sở không gian không</sub>
 
 <p align="center"><kbd><img src="assets/pthl9phkmq9.png" width="80%"></kbd></p>
 
@@ -951,7 +986,8 @@
 
 <a id="node-oziqdlp"></a>
 
-###### Nghiệm tổng quát của Bx
+###### Quiz problem 4 — setting up complete solution of Bx = b
+<sub>Câu hỏi 4 — đặt bài toán tìm nghiệm tổng quát của Bx = b</sub>
 
 <p align="center"><kbd><img src="assets/u494hthe0xi.png" width="80%"></kbd></p>
 
@@ -963,7 +999,8 @@
 
 <a id="node-1kyds2t"></a>
 
-###### Nghiệm riêng phương trình Bx=b
+###### Quiz problem 4 — inspecting columns to find particular solution
+<sub>Câu hỏi 4 — quan sát các cột để tìm nghiệm riêng</sub>
 
 <p align="center"><kbd><img src="assets/9l1f3mkj5a.png" width="80%"></kbd></p>
 
@@ -1014,7 +1051,8 @@
 
 <a id="node-nizfj45"></a>
 
-###### Nghiệm tổng quát hệ phương trình
+###### Quiz problem 4 — writing complete solution as xp + xn
+<sub>Câu hỏi 4 — biểu diễn nghiệm tổng quát dạng xp + xn</sub>
 
 <p align="center"><kbd><img src="assets/ij65wq0smog.png" width="80%"></kbd></p>
 
@@ -1026,7 +1064,8 @@
 
 <a id="node-j9ujlvr"></a>
 
-###### Bản chất nghiệm riêng
+###### Quiz problem 4 — non-uniqueness and choice of particular solution
+<sub>Câu hỏi 4 — tính không duy nhất và cách chọn nghiệm riêng</sub>
 
 <p align="center"><kbd><img src="assets/oft5y9t0dl8.png" width="80%"></kbd></p>
 
@@ -1045,7 +1084,8 @@
 
 <a id="node-vbp8zq3"></a>
 
-###### Tính khả nghịch ma trận
+###### Four subspaces questions — square condition does not guarantee invertibility
+<sub>Bốn không gian con — ma trận vuông không đảm bảo tính khả nghịch</sub>
 
 <p align="center"><kbd><img src="assets/pu6wuex0d48.png" width="80%"></kbd></p>
 
@@ -1066,7 +1106,8 @@
 
 <a id="node-k7m88ey"></a>
 
-###### Subspace của A và -A
+###### Four subspaces questions — matrices A and -A share four subspaces
+<sub>Bốn không gian con — ma trận A và -A có cùng 4 không gian con</sub>
 
 <p align="center"><kbd><img src="assets/k2wiispv7m.png" width="80%"></kbd></p>
 
@@ -1092,7 +1133,8 @@
 
 <a id="node-iitaxne"></a>
 
-###### Bốn không gian con cơ bản
+###### Four subspaces questions — identical subspaces do not imply proportional matrices
+<sub>Bốn không gian con — cùng không gian con không suy ra ma trận tỷ lệ</sub>
 
 <p align="center"><kbd><img src="assets/rfp8qe21s8.png" width="80%"></kbd></p>
 
@@ -1118,7 +1160,8 @@
 
 <a id="node-etkdvgy"></a>
 
-###### Bốn không gian con cơ bản
+###### Four subspaces questions — summary of four subspaces properties
+<sub>Bốn không gian con — tổng kết các tính chất của 4 không gian con</sub>
 
 <p align="center"><kbd><img src="assets/y5mn5cr1syf.png" width="80%"></kbd></p>
 
@@ -1126,7 +1169,8 @@
 
 <a id="node-y6pf62i"></a>
 
-###### Subspace khi đổi hàng
+###### Quiz problem 5 — subspaces invariant under row exchange
+<sub>Câu hỏi 5 — các không gian con không đổi khi hoán vị hàng</sub>
 
 <p align="center"><kbd><img src="assets/gjezmc2uzub.png" width="80%"></kbd></p>
 
@@ -1141,7 +1185,8 @@
 
 <a id="node-38pnijs"></a>
 
-###### Trực giao Row và Nullspace
+###### Quiz problem 5 — trivial intersection of row space and nullspace
+<sub>Câu hỏi 5 — giao tầm thường giữa không gian hàng và không gian không</sub>
 
 <p align="center"><kbd><img src="assets/5ed5cuz3z5f.png" width="80%"></kbd></p>
 
@@ -1154,7 +1199,8 @@
 
 <a id="node-wbomung"></a>
 
-###### Row Space và Nullspace trực giao
+###### Quiz problem 5 — preview of orthogonality between row space and nullspace
+<sub>Câu hỏi 5 — tiền đề về tính trực giao giữa không gian hàng và không gian không</sub>
 
 <p align="center"><kbd><img src="assets/ga9xjscd7eb.png" width="80%"></kbd></p>
 
