@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**42 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**42 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 <details><summary>Bảng 42 note (bấm để mở)</summary>
 
@@ -32,7 +32,7 @@
 | 10 | [Theorem 10.1.6 — statement and properties of consistent MLEs](#node-d19dn75)<br><sub>Định lý 10.1.6 — phát biểu và tính chất nhất quán của MLE</sub> |  |
 | | **Limiting variance and Example 10.1.10** · Giới hạn phương sai và Ví dụ 10.1.10 | |
 | 11 | [Limiting variance — motivation from consistency to efficiency](#node-e2xtw8s)<br><sub>Giới hạn phương sai — động lực từ tính nhất quán sang hiệu quả</sub> |  |
-| 12 | [Limiting variance — definition and comparison with variance](#node-62aug4x)<br><sub>Giới hạn phương sai — định nghĩa và so sánh với phương sai</sub> |  |
+| 12 | [Limiting variance — definition and comparison with variance](#node-62aug4x)<br><sub>Giới hạn phương sai — định nghĩa và so sánh với phương sai</sub> | [▶ Video 3](https://www.youtube.com/watch?v=JvKaScaOCAg)<br><sub>Vì sao phương sai giới hạn của 1/X̄ lại bằng vô cùng?</sub> |
 | 13 | [Example 10.1.10 — large-sample mixture variances](#node-slkl4m8)<br><sub>Ví dụ 10.1.10 — phương sai trong mô hình hỗn hợp mẫu lớn</sub> |  |
 | | **Definition 10.1.11 — Asymptotic efficiency** · Định nghĩa 10.1.11 — Tính hiệu quả tiệm cận | |
 | 14 | [Definition 10.1.11 — attaining the Cramér-Rao lower bound](#node-bgijdqy)<br><sub>Định nghĩa 10.1.11 — đạt được chặn dưới Cramér-Rao</sub> |  |
@@ -151,7 +151,7 @@
 #### Definition 10.1.1 — concept of a sequence of estimators
 <sub>Định nghĩa 10.1.1 — khái niệm dãy các ước lượng</sub>
 
-> ▶ **Video 1/2** bắt đầu ở note này (note 3/42) · [Video 2 ↓](#node-u07qsmw) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/3** bắt đầu ở note này (note 3/42) · [Video 2 ↓](#node-u07qsmw) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/1djij1bol1i.png" width="80%"></kbd></p>
 
@@ -394,7 +394,7 @@
 ###### Theorem 10.1.3 — statement and Chebyshev inequality proof
 <sub>Định lý 10.1.3 — phát biểu và chứng minh bằng bất đẳng thức Chebyshev</sub>
 
-> ▶ **Video 2/2** bắt đầu ở note này (note 7/42) · [↑ Video 1](#node-eqqhqsv) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/3** bắt đầu ở note này (note 7/42) · [↑ Video 1](#node-eqqhqsv) · [Video 3 ↓](#node-62aug4x) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/rpgc3s7hqf.png" width="80%"></kbd></p>
 
@@ -682,6 +682,8 @@
 ###### Limiting variance — definition and comparison with variance
 <sub>Giới hạn phương sai — định nghĩa và so sánh với phương sai</sub>
 
+> ▶ **Video 3/3** bắt đầu ở note này (note 12/42) · [↑ Video 2](#node-u07qsmw) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/u9uk00unw4.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/uatx3rz9lok.png" width="80%"></kbd></p>
@@ -729,7 +731,7 @@
 >
 >
 >
-> Nhưng nếu ta quan tâm đến asymtotic variance của Tn = 1/X̄\_n, thì ta sẽ gặp vấn để vì Var(Tn) sẽ = inf, vì sao nhỉ?
+> Nhưng nếu ta quan tâm đến asymtotic variance của Tn = 1/X̄\_n, thì ta sẽ gặp vấn đề vì Var(Tn) sẽ = inf, vì sao nhỉ?
 >
 >
 >
@@ -853,6 +855,8 @@
 >
 > Và một điểm thú vị nữa, đó là asymptotic variance thì luôn ≤ hơn limiting variance.
 
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=JvKaScaOCAg)
+
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
 >
@@ -868,7 +872,7 @@
 > - Lưu ý ký hiệu k_n trong sách giáo khoa được dùng ở 2 định nghĩa với quy ước khác nhau: Ở Định nghĩa 10.1.7 (Limiting variance), k_n thường là bậc n vì nhân trực tiếp với Var(T_n) ~ O(1/n). Ở Định nghĩa 10.1.9 (Asymptotic variance), k_n thường là bậc √n vì nhân trực tiếp với biến ngẫu nhiên [T_n - τ(θ)], do đó khi tính phương sai của biến chuẩn hóa này thì hệ số phương sai thực chất được nhân bởi k_n^2 = n.
 > - Phát biểu 'asymptotic variance luôn nhỏ hơn hoặc bằng limiting variance' xuất phát từ Bất đẳng thức Fatou áp dụng cho dãy kỳ vọng bình phương của biến tiệm cận.
 
-**🔗 See also:** [Taylor approximations — variance of the odds estimator](./55_convergence_concepts.md#node-44z7xj9) · [Definition 10.1.11 — attaining the Cramér-Rao lower bound](#node-bgijdqy) · [ARE of median to mean — asymptotic normality of the median](./102_robustness.md#node-zvthtrd) · [Theorem 5.2.6 — statement: mean and variance of X̄ and S²](./52_of_random_variables_from_a_random_sample.md#node-411jdqg)
+**🔗 See also:** [Taylor approximations — variance of the odds estimator](./55_convergence_concepts.md#node-44z7xj9) · [Definition 10.1.11 — attaining the Cramér-Rao lower bound](#node-bgijdqy) · [ARE of median to mean — asymptotic normality of the median](./102_robustness.md#node-zvthtrd) · [Theorem 5.2.6 — statement: mean and variance of X̄ and S²](./52_of_random_variables_from_a_random_sample.md#node-411jdqg) · [Definition 7.1.1 — estimator vs. estimate](./71_introduction.md#node-x5zhf0j)
 
 <br>
 
@@ -884,7 +888,11 @@
 >
 >
 >
-> Yn|Wn = wn \~ n(0, wn + (1-wn)σn²)
+> Yn|Wn=wn \~ n(0, wn + (1-wn)σn²)
+>
+>
+>
+> (đọc là, dựa trên Wn mang giá trị cụ thể wn, thì Yn \~ n(0, wn + (1-wn)σn²))
 >
 >
 >
@@ -900,7 +908,7 @@
 >
 >
 >
-> Khái niệm mixture model, trong sách này (Casella) cho đến giờ chưa được nghe. Nhưng, qua chapter 2 của PRML của C.Bishop đã biết khái niệm mixture model, cũng đơn giản, đại khái như sau: f(x) = convex combination của các fi(x): ∑i αi fi(x). với fi(x) là các pdf của distribution. Ví dụ f(x|μ, σ²) = αi fi(x|μi, σi²) với fi là pdf của Normal(μi, σi²), và αi ≥ 0 ∀i, và ∑i αi = 1, thì ta sẽ có một Gaussian (normal) mixture.
+> Khái niệm mixture model, trong sách này (Casella) cho đến giờ chưa được nghe. Nhưng, qua chapter 2 của PRML của C.Bishop đã biết khái niệm mixture model, cũng đơn giản, đại khái như sau: f(x) = convex combination của các fi(x): ∑i αi fi(x). với fi(x) là các pdf của distribution. Ví dụ f(x|μ, σ²) = Σi αi fi(x|μi, σi²) với fi là pdf của Normal(μi, σi²), và αi ≥ 0 ∀i, và ∑i αi = 1, thì ta sẽ có một Gaussian (normal) mixture.
 >
 >
 >
@@ -908,7 +916,7 @@
 >
 >
 >
-> Chú ý là Yn|(Wn=wn) \~ n(0, wn + (1 - wn) σn²) & Wn \~ Bern(pn), cũng là cái Gaussian mixture nói trên, KHÔNG PHẢI LÀ MỘT NORMAL DISTRIBUTION có variance là wn + (1 - wn) σn². Mà cách viết n(0, wn + (1 - wn) σn²) chỉ có nghĩa là, nếu Wn = 1 (vốn là sự kiện có xác suất xảy ra là pn) thì Yn|Wn=1 sẽ là rv \~ normal(0,1), và nếu Wn = 0, là sự kiện có xác suất xảy ra là 1-pn, thì Yn|Wn=1 sẽ là rv \~ normal(0, σn²). Nên gs mới nói câu "ta quan sát thấy Yn \~n(0,1) với xác suất pn và Yn\~n(0, σn²) với xác suất 1-pn.
+> Chú ý là Yn|(Wn=wn) \~ n(0, wn + (1 - wn) σn²) & Wn \~ Bern(pn), cũng là cái Gaussian mixture nói trên, KHÔNG PHẢI LÀ MỘT NORMAL DISTRIBUTION có variance là wn + (1 - wn) σn². Mà cách viết n(0, wn + (1 - wn) σn²) chỉ có nghĩa là, nếu Wn = 1 (vốn là sự kiện có xác suất xảy ra là pn) thì Yn|Wn=1 sẽ là rv \~ normal(0,1), và nếu Wn = 0, là sự kiện có xác suất xảy ra là 1-pn, thì Yn|Wn=0 sẽ là rv \~ normal(0, σn²). Nên gs mới nói câu "ta quan sát thấy Yn \~n(0,1) với xác suất pn và Yn\~n(0, σn²) với xác suất 1-pn.
 >
 >
 >
@@ -917,6 +925,44 @@
 >
 >
 > Dùng công thức 4.4.7 (xem link) ta có thể có công thức của Var(Yn) = pn + (1 - pn)σn², để rồi ta sẽ nhận định rằng cái này tại limit (tức limiting variance) chỉ hữu hạn nếu giá trị tại limit của (1 - pn)σn² cũng hữu hạn.
+>
+>
+>
+> Var(Yn) = E\[Var(Yn|Wn)\] + Var\[E(Yn|Wn)\]
+>
+>
+>
+> Với Yn|Wn=wn \~ n(0, wn + (1-wn)σn²) thì:
+>
+>
+>
+> Var(Yn|Wn=wn) = wn + (1-wn)σn²
+>
+>
+>
+> ⇒ Var(Yn|Wn) = Wn + (1-Wn)σn²
+>
+>
+>
+> ⇒ E\[Var(Yn|Wn)\] = E\[Wn + (1-Wn)σn²\] = E\[Wn\] + E\[(1-Wn)\]σn² = pn + (1-pn)σn²
+>
+>
+>
+> Còn E(Yn|Wn) = 0, nên Var\[E(Yn|Wn)\] = 0
+>
+>
+>
+> Vậy Var(Yn) = pn + (1-pn)σn²
+>
+>
+>
+> limiting variance: cho n → ∞ thì Var(Yn) → ?
+>
+>
+>
+> asymptotic variance: cho n → ∞, Yn → (d) n(μ, σ²))
+>
+>
 >
 >
 >
@@ -932,7 +978,7 @@
 >
 >
 >
-> P(Yn &lt; a) tức là FYn(a) (cdf của Yn tại a)
+> P(Yn &lt; a) tức là F_Yn(a) (cdf của Yn tại a)
 >
 >
 >
@@ -972,7 +1018,7 @@
 >
 >
 >
-> Mà theo location scale theorem ta cũng biết W chính là Zσn, nên P(W &lt; a) = P(Zσn &lt; a) = P(Z &lt; a/σn)
+> Mà theo location scale theorem ta cũng biết W chính là Z σn, nên P(W ≤ a) = P(Zσn ≤ a) = P(Z ≤ a/σn)
 >
 >
 >
@@ -988,11 +1034,35 @@
 >
 >
 >
-> Vậy thì ở đây, ta thử cho (1-pn)σn² → inf luôn (bằng cách cho pn → 1 và σn → ∞, thì ta sẽ thấy khi đó:
+> Vậy thì ở đây, ta thử cho (1-pn)σn² → inf luôn (bằng cách cho pn → 1 và σn → ∞ sao cho (1-pn)σn² → inf), thì ta sẽ thấy khi đó:
 >
 >
 >
-> P(Yn &lt; a) = pn P(Z &lt; a) + (1-pn) P(Z &lt; a/σn) sẽ → 1 × P(Z &lt; a) + 0 × P(Z &lt; 0) = P(Z &lt; a)
+> pn → 1
+>
+>
+>
+> P(Z &lt; a) → P(Z &lt; a)
+>
+>
+>
+> ⇒ pn P(Z &lt; a) → 1 × P(Z &lt; a) = P(Z &lt; a)
+>
+>
+>
+> P(Z &lt; a/σn) → P(Z &lt; 0) = 1/2
+>
+>
+>
+> (1-pn) → 1 - 1 = 0
+>
+>
+>
+> ⇒ (1-pn) P(Z &lt; a/σn) → 0 × 1/2 = 0
+>
+>
+>
+> Vậy P(Yn &lt; a) → 1 × P(Z &lt; a) + 0 × (1/2) = P(Z &lt; a)
 >
 >
 >
@@ -1020,31 +1090,22 @@
 >
 >
 >
-> Cho pn → 1, tức là cho xác suất chọn được n(0,1) là rất rất lớn, đồng nghĩa rất rất hiếm xảy ra việc chọn được n(0, σn²). Nhưng đồng thời cho σn → ∞ tức là cho nó rất rất lớn. Thì cái limiting variance ngu ngốc ở chỗ, nó vẫn cho rằng có xác suất dương nào đó (dù vô cùng nhỏ) xảy ra việc chọn cái normal có variance khổng lồ, nên nó cho rằng variance tổng (ý là limiting variance) là khổng lồ. Trong khi đó, thực tế thì, thật ra với xác suất cực lớn của việc chọn được n(0,1) thì variance = 1 sẽ hợp lí hơn, cũng là nói asymptotic variance sẽ thực tế hơn.
+> Cho pn → 1, tức là cho xác suất chọn được n(0,1) là rất rất lớn, đồng nghĩa rất rất hiếm xảy ra việc chọn được n(0, σn²). Nhưng đồng thời cho σn → ∞ tức là cho nó rất rất lớn. Thì cái limiting variance dở ở chỗ, nó vẫn cho rằng có xác suất dương nào đó (dù vô cùng nhỏ) xảy ra việc chọn cái normal có variance khổng lồ, nên nó cho rằng variance tổng (ý là limiting variance) là khổng lồ. Trong khi đó, thực tế thì, thật ra với xác suất cực lớn của việc chọn được n(0,1) thì variance = 1 sẽ hợp lí hơn, cũng là nói asymptotic variance sẽ thực tế hơn.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
 >
-> Ghi chú rất xuất sắc, hiểu cặn kẽ bản chất của mô hình mixture, tự diễn giải chi tiết từng bước tính CDF và phân biệt rành mạch giữa limiting variance và asymptotic variance. Chỉ có một hạt sạn nhỏ về ký hiệu gõ nhầm (Wn=1 thay vì Wn=0) và cách diễn giải giới hạn của số hạng thứ hai.
->
-> **🟡 Minor issues**
->
-> **1.** *"và nếu Wn = 0, là sự kiện có xác suất xảy ra là 1-pn, thì Yn|Wn=1 sẽ là rv ~ normal(0, σn²)"*
->
-> Lỗi gõ nhầm điều kiện: viết 'Yn|Wn=1' thay vì 'Yn|Wn=0'.
->
-> **2.** *"P(Yn < a) = pn P(Z < a) + (1-pn) P(Z < a/σn) sẽ → 1 × P(Z < a) + 0 × P(Z < 0) = P(Z < a)"*
->
-> Khi σn → ∞, a/σn → 0 nên P(Z < a/σn) → P(Z < 0) = 1/2. Khi nhân với (1 - pn) → 0 thì cả số hạng này triệt tiêu về 0. Viết trực tiếp '0 × P(Z < 0)' dễ làm người đọc hiểu nhầm là P(Z < a/σn) → P(Z < 0), điều này đúng, nhưng cần lưu ý P(Z < 0) = 0.5 là một số hữu hạn bị triệt tiêu bởi hệ số 0.
->
+> Ghi chú rất xuất sắc, hiểu cặn kẽ từ bản chất phân phối hỗn hợp (mixture model) đến việc tự diễn giải chi tiết hai công thức tính Var(Yn) và hàm phân phối tích lũy P(Yn < a). Phần trực giác so sánh giữa limiting variance và asymptotic variance được giải thích rất gãy gọn và chính xác.
 >
 > **✓ Strengths**
-> - Liên kết xuất sắc giữa khái niệm hierarchical model trong sách với Gaussian mixture model trong PRML.
-> - Tự triển khai đầy đủ và chính xác derivation từ phân phối hỗn hợp (mixture) ra biểu thức CDF qua tích phân.
-> - Nắm rất vững và phân biệt chuẩn xác giữa limiting variance (giới hạn của phương sai) và asymptotic variance (phương sai của phân phối giới hạn).
+> - Hiểu đúng và làm rõ được biểu diễn phân cấp (hierarchical) tương đương với Gaussian mixture.
+> - Tự chứng minh chi tiết công thức định lý luật kỳ vọng toàn phần/phương sai toàn phần (Theorem 4.4.7) để ra Var(Yn).
+> - Diễn giải toán học rất mạch lạc về việc chuyển đổi CDF của Yn qua chuẩn hóa Normal standard và quy tắc tích phân phân phối hỗn hợp.
+> - Chứng minh chặt chẽ sự hội tụ theo phân phối Yn ->d N(0, 1) khi cho pn -> 1 và sigma_n -> inf, từ đó suy ra asymptotic variance = 1.
+> - Nêu bật được trực giác sâu sắc về sự khác biệt giữa limiting variance (giới hạn của phương sai) và asymptotic variance (phương sai của phân phối giới hạn).
 >
 > **💡 Deeper notes**
-> - Dù nhận xét thực tế về mặt ứng dụng rất tốt, cần lưu ý về mặt toán học limiting variance không hẳn là 'ngu ngốc' mà nó phản ánh đúng tính chất nhạy cảm của moment bậc hai trước các đuôi phân phối rất nặng (outliers/heavy tails) phát sinh khi σn tăng quá nhanh so với tốc độ pn tiến về 1.
+> - Về mặt bản chất thống kê, không hẳn là limiting variance 'dở' hơn asymptotic variance trong mọi trường hợp; việc variance thực tế phân kỳ phản ánh độ nhạy cực lớn với các giá trị ngoại lai (outliers / heavy tails), trong khi asymptotic distribution mô tả hành vi của phần lớn dữ liệu (bulk of the distribution). Cả hai đại lượng bổ trợ góc nhìn cho nhau.
 
 **🔗 See also:** [Theorem 4.4.7 — statement and proof](./44_hierarchical_model_mixture_distribution.md#node-ivmktz5)
 
