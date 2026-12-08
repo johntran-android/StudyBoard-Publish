@@ -8,14 +8,61 @@
 
 ### 🗺️ Bản đồ mục này
 
-**4 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**39 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 39 note (bấm để mở)</summary>
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Projection Matrix with Orthonormal Columns](#node-5qlg0pc) |
-| 2 | [Projection Matrix with Orthonormal Columns](#node-iuyrs14) |
-| 3 | [Least Squares with Orthonormal Columns](#node-kdggv4x) |
-| 4 | [Least Squares with Orthonormal Columns](#node-5z6qpxb) |
+| | **Introduction to orthonormal vectors** · Mở đầu về vector trực chuẩn |
+| 1 | [Orthonormal vectors — lecture overview and goals](#node-42iukw3)<br><sub>Vector trực chuẩn — tổng quan bài giảng và mục tiêu</sub> |
+| 2 | [Orthonormal vectors — definition](#node-a5hw9n3)<br><sub>Vector trực chuẩn — định nghĩa</sub> |
+| 3 | [Orthonormal vectors — motivation: transforming A into Q](#node-61l6ush)<br><sub>Vector trực chuẩn — động lực: biến đổi A thành Q</sub> |
+| | **Orthogonal matrices and QᵀQ = I** · Ma trận trực giao và QᵀQ = I |
+| 4 | [Orthogonal matrices — property: QᵀQ = I](#node-mydda54)<br><sub>Ma trận trực giao — tính chất: QᵀQ = I</sub> |
+| 5 | [Orthogonal matrices — meaning: QᵀQ = I holds for rectangular Q](#node-6ny63i9)<br><sub>Ma trận trực giao — ý nghĩa: QᵀQ = I đúng với cả Q không vuông</sub> |
+| 6 | [Orthogonal matrices — definition: square matrix with orthonormal columns](#node-7wr80wv)<br><sub>Ma trận trực giao — định nghĩa: ma trận vuông có các cột trực chuẩn</sub> |
+| 7 | [Orthogonal matrices — consequence: Q⁻¹ = Qᵀ for square Q](#node-9bg3l8w)<br><sub>Ma trận trực giao — hệ quả: Q⁻¹ = Qᵀ khi Q vuông</sub> |
+| | **Examples of orthogonal matrices** · Các ví dụ về ma trận trực giao |
+| 8 | [Orthogonal examples — example 1: permutation matrices](#node-otgfo5x)<br><sub>Ví dụ ma trận trực giao — ví dụ 1: ma trận hoán vị</sub> |
+| 9 | [Orthogonal examples — other orthogonal matrix examples](#node-3y8eqqt)<br><sub>Ví dụ ma trận trực giao — các ví dụ ma trận trực giao khác</sub> |
+| 10 | [Orthogonal examples — two orthonormal columns spanning a 2D subspace](#node-8e10cfj)<br><sub>Ví dụ ma trận trực giao — hai cột trực chuẩn sinh không gian con 2D</sub> |
+| 11 | [Orthogonal examples — completing the orthonormal basis](#node-87qoii9)<br><sub>Ví dụ ma trận trực giao — hoàn thành cơ sở trực chuẩn</sub> |
+| | **Projection onto the column space of Q** · Hình chiếu lên không gian cột của Q |
+| 12 | [Projection onto C(Q) — motivation: recall of general projection formula](#node-5qlg0pc)<br><sub>Hình chiếu lên C(Q) — động lực: nhắc lại công thức hình chiếu tổng quát</sub> |
+| 13 | [Projection onto C(Q) — formula: P = Q(QᵀQ)⁻¹Qᵀ](#node-monzuxw)<br><sub>Hình chiếu lên C(Q) — công thức: P = Q(QᵀQ)⁻¹Qᵀ</sub> |
+| 14 | [Projection onto C(Q) — simplification to P = QQᵀ and P = I](#node-9gx932h)<br><sub>Hình chiếu lên C(Q) — đơn giản hóa thành P = QQᵀ và P = I</sub> |
+| 15 | [Projection onto C(Q) — meaning: square Q gives P = I](#node-87ga99h)<br><sub>Hình chiếu lên C(Q) — ý nghĩa: Q vuông cho P = I</sub> |
+| 16 | [Projection onto C(Q) — verification of projection matrix properties](#node-iuyrs14)<br><sub>Hình chiếu lên C(Q) — kiểm tra các tính chất của ma trận hình chiếu</sub> |
+| | **Least squares with orthonormal columns** · Bình phương tối thiểu với các cột trực chuẩn |
+| 17 | [Least squares with Q — comparison: normal equations for general A](#node-kdggv4x)<br><sub>Bình phương tối thiểu với Q — so sánh: phương trình chính quy cho A tổng quát</sub> |
+| 18 | [Least squares with Q — simplified solution: x̂ = Qᵀb](#node-5z6qpxb)<br><sub>Bình phương tối thiểu với Q — nghiệm rút gọn: x̂ = Qᵀb</sub> |
+| | **The Gram-Schmidt process** · Thuật toán trực chuẩn hóa Gram-Schmidt |
+| 19 | [Gram-Schmidt process — goal: converting independent vectors to orthonormal](#node-9ex957h)<br><sub>Thuật toán Gram-Schmidt — mục tiêu: chuyển các vector độc lập thành trực chuẩn</sub> |
+| 20 | [Gram-Schmidt process — strategy for two vectors](#node-monpmju)<br><sub>Thuật toán Gram-Schmidt — chiến lược cho hai vector</sub> |
+| 21 | [Gram-Schmidt process — construction (1/3): setting A = a and projecting b](#node-lr2d6jv)<br><sub>Thuật toán Gram-Schmidt — xây dựng (1/3): chọn A = a và chiếu b</sub> |
+| 22 | [Gram-Schmidt process — construction (2/3): error formula e = b - p](#node-uipwaxi)<br><sub>Thuật toán Gram-Schmidt — xây dựng (2/3): công thức sai số e = b - p</sub> |
+| 23 | [Gram-Schmidt process — formula for orthogonal vector B](#node-22sogwm)<br><sub>Thuật toán Gram-Schmidt — công thức tìm vector trực giao B</sub> |
+| 24 | [Gram-Schmidt process — verification: checking AᵀB = 0](#node-ahz9gkc)<br><sub>Thuật toán Gram-Schmidt — kiểm tra: xác nhận AᵀB = 0</sub> |
+| 25 | [Gram-Schmidt process — extension: setting up the third vector c](#node-wkh5p8n)<br><sub>Thuật toán Gram-Schmidt — mở rộng: thiết lập cho vector thứ ba c</sub> |
+| 26 | [Gram-Schmidt process — construction (3/3): subtracting projection onto A](#node-bwgwfa0)<br><sub>Thuật toán Gram-Schmidt — xây dựng (3/3): trừ đi hình chiếu lên A</sub> |
+| 27 | [Gram-Schmidt process — formula for C: subtracting projection onto B](#node-eg5hiq6)<br><sub>Thuật toán Gram-Schmidt — công thức cho C: trừ đi hình chiếu lên B</sub> |
+| | **Gram-Schmidt example and column space** · Ví dụ Gram-Schmidt và không gian cột |
+| 28 | [Gram-Schmidt example — setting up two vectors in R³](#node-0ysq4zb)<br><sub>Ví dụ Gram-Schmidt — thiết lập hai vector trong R³</sub> |
+| 29 | [Gram-Schmidt example — computation of orthogonal vector B](#node-7sei60p)<br><sub>Ví dụ Gram-Schmidt — tính toán vector trực giao B</sub> |
+| 30 | [Gram-Schmidt example — verification of orthogonality AᵀB = 0](#node-ggv7ygf)<br><sub>Ví dụ Gram-Schmidt — kiểm tra tính trực giao AᵀB = 0</sub> |
+| 31 | [Gram-Schmidt example — normalization to obtain q1 and q2](#node-9rxi0qk)<br><sub>Ví dụ Gram-Schmidt — chuẩn hóa để thu được q1 và q2</sub> |
+| 32 | [Gram-Schmidt example — assembling matrix Q with orthonormal columns](#node-h4hs0lh)<br><sub>Ví dụ Gram-Schmidt — tạo ma trận Q với các cột trực chuẩn</sub> |
+| 33 | [Gram-Schmidt example — property: C(Q) = C(A)](#node-6ctua19)<br><sub>Ví dụ Gram-Schmidt — tính chất: C(Q) = C(A)</sub> |
+| 34 | [Gram-Schmidt example — meaning: span preserved under linear combinations](#node-igr2hzy)<br><sub>Ví dụ Gram-Schmidt — ý nghĩa: không gian sinh bảo toàn qua tổ hợp tuyến tính</sub> |
+| | **The QR factorization** · Phân tích QR |
+| 35 | [QR factorization — motivation: matrix factorization view from A = LU](#node-t28vmfw)<br><sub>Phân tích QR — động lực: góc nhìn phân tích ma trận từ A = LU</sub> |
+| 36 | [QR factorization — statement: expressing Gram-Schmidt as A = QR](#node-3rhmt7i)<br><sub>Phân tích QR — phát biểu: biểu diễn Gram-Schmidt dưới dạng A = QR</sub> |
+| 37 | [QR factorization — matrix formulation: relating columns of A and Q](#node-7fm1k4n)<br><sub>Phân tích QR — dạng ma trận: mối liên hệ giữa các cột của A và Q</sub> |
+| 38 | [QR factorization — why R is upper triangular](#node-8v7pa78)<br><sub>Phân tích QR — vì sao R là ma trận tam giác trên</sub> |
+| 39 | [QR factorization — summary: from independent columns to A = QR](#node-twmm3fp)<br><sub>Phân tích QR — tổng kết: từ các cột độc lập đến A = QR</sub> |
+
+</details>
 
 ---
 
@@ -24,6 +71,9 @@
 <br>
 
 <a id="node-42iukw3"></a>
+
+## Orthonormal vectors — lecture overview and goals
+<sub>Vector trực chuẩn — tổng quan bài giảng và mục tiêu</sub>
 
 <p align="center"><kbd><img src="assets/kjvn6ir8t5l.png" width="80%"></kbd></p>
 
@@ -41,6 +91,9 @@
 
 <a id="node-a5hw9n3"></a>
 
+### Orthonormal vectors — definition
+<sub>Vector trực chuẩn — định nghĩa</sub>
+
 <p align="center"><kbd><img src="assets/2rn3ezoqnch.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -50,6 +103,9 @@
 <br>
 
 <a id="node-61l6ush"></a>
+
+#### Orthonormal vectors — motivation: transforming A into Q
+<sub>Vector trực chuẩn — động lực: biến đổi A thành Q</sub>
 
 <p align="center"><kbd><img src="assets/we7uq6dqy38.png" width="80%"></kbd></p>
 
@@ -62,6 +118,9 @@
 <br>
 
 <a id="node-mydda54"></a>
+
+##### Orthogonal matrices — property: QᵀQ = I
+<sub>Ma trận trực giao — tính chất: QᵀQ = I</sub>
 
 <p align="center"><kbd><img src="assets/bybdxu21ce.png" width="80%"></kbd></p>
 
@@ -77,6 +136,9 @@
 <br>
 
 <a id="node-6ny63i9"></a>
+
+###### Orthogonal matrices — meaning: QᵀQ = I holds for rectangular Q
+<sub>Ma trận trực giao — ý nghĩa: QᵀQ = I đúng với cả Q không vuông</sub>
 
 <p align="center"><kbd><img src="assets/hlq5gsgeo39.png" width="80%"></kbd></p>
 
@@ -97,6 +159,9 @@
 <br>
 
 <a id="node-7wr80wv"></a>
+
+###### Orthogonal matrices — definition: square matrix with orthonormal columns
+<sub>Ma trận trực giao — định nghĩa: ma trận vuông có các cột trực chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/e7g242frnqu.png" width="80%"></kbd></p>
 
@@ -120,6 +185,9 @@
 
 <a id="node-9bg3l8w"></a>
 
+###### Orthogonal matrices — consequence: Q⁻¹ = Qᵀ for square Q
+<sub>Ma trận trực giao — hệ quả: Q⁻¹ = Qᵀ khi Q vuông</sub>
+
 <p align="center"><kbd><img src="assets/zwre6qhw1m.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -137,11 +205,14 @@
 > Cái này không cần chứng minh gì cả vì nếu Q vuông mà
 > QᵀQ = I thì ngay lập tức có thể kết luận Qᵀ = Q⁻¹
 
-**🔗 See also:** [linked note](./lecture_33_left_and_right_inverse_pseudoinverse.md#node-1e8cob4)
+**🔗 See also:** [Pseudoinverse via SVD — formula A⁺ = VΣ⁺Uᵀ](./lecture_33_left_and_right_inverse_pseudoinverse.md#node-1e8cob4)
 
 <br>
 
 <a id="node-otgfo5x"></a>
+
+###### Orthogonal examples — example 1: permutation matrices
+<sub>Ví dụ ma trận trực giao — ví dụ 1: ma trận hoán vị</sub>
 
 <p align="center"><kbd><img src="assets/67xqaq4a0is.png" width="80%"></kbd></p>
 
@@ -198,6 +269,9 @@
 
 <a id="node-3y8eqqt"></a>
 
+###### Orthogonal examples — other orthogonal matrix examples
+<sub>Ví dụ ma trận trực giao — các ví dụ ma trận trực giao khác</sub>
+
 <p align="center"><kbd><img src="assets/e8ll8corrp.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -207,6 +281,9 @@
 <br>
 
 <a id="node-8e10cfj"></a>
+
+###### Orthogonal examples — two orthonormal columns spanning a 2D subspace
+<sub>Ví dụ ma trận trực giao — hai cột trực chuẩn sinh không gian con 2D</sub>
 
 <p align="center"><kbd><img src="assets/qursr5nzfqs.png" width="80%"></kbd></p>
 
@@ -224,6 +301,9 @@
 
 <a id="node-87qoii9"></a>
 
+###### Orthogonal examples — completing the orthonormal basis
+<sub>Ví dụ ma trận trực giao — hoàn thành cơ sở trực chuẩn</sub>
+
 <p align="center"><kbd><img src="assets/sepbflvh79.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -235,7 +315,8 @@
 
 <a id="node-5qlg0pc"></a>
 
-###### Projection Matrix with Orthonormal Columns
+###### Projection onto C(Q) — motivation: recall of general projection formula
+<sub>Hình chiếu lên C(Q) — động lực: nhắc lại công thức hình chiếu tổng quát</sub>
 
 <p align="center"><kbd><img src="assets/7wj6jz1th7c.png" width="80%"></kbd></p>
 
@@ -286,6 +367,9 @@
 
 <a id="node-monzuxw"></a>
 
+###### Projection onto C(Q) — formula: P = Q(QᵀQ)⁻¹Qᵀ
+<sub>Hình chiếu lên C(Q) — công thức: P = Q(QᵀQ)⁻¹Qᵀ</sub>
+
 <p align="center"><kbd><img src="assets/6u55uu03xir.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -295,6 +379,9 @@
 <br>
 
 <a id="node-9gx932h"></a>
+
+###### Projection onto C(Q) — simplification to P = QQᵀ and P = I
+<sub>Hình chiếu lên C(Q) — đơn giản hóa thành P = QQᵀ và P = I</sub>
 
 <p align="center"><kbd><img src="assets/delvy8esb76.png" width="80%"></kbd></p>
 
@@ -336,6 +423,9 @@
 
 <a id="node-87ga99h"></a>
 
+###### Projection onto C(Q) — meaning: square Q gives P = I
+<sub>Hình chiếu lên C(Q) — ý nghĩa: Q vuông cho P = I</sub>
+
 <p align="center"><kbd><img src="assets/rso8bgrogx.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -346,7 +436,8 @@
 
 <a id="node-iuyrs14"></a>
 
-###### Projection Matrix with Orthonormal Columns
+###### Projection onto C(Q) — verification of projection matrix properties
+<sub>Hình chiếu lên C(Q) — kiểm tra các tính chất của ma trận hình chiếu</sub>
 
 <p align="center"><kbd><img src="assets/uwhujoj669d.png" width="80%"></kbd></p>
 
@@ -369,7 +460,8 @@
 
 <a id="node-kdggv4x"></a>
 
-###### Least Squares with Orthonormal Columns
+###### Least squares with Q — comparison: normal equations for general A
+<sub>Bình phương tối thiểu với Q — so sánh: phương trình chính quy cho A tổng quát</sub>
 
 <p align="center"><kbd><img src="assets/r4c6mvriaep.png" width="80%"></kbd></p>
 
@@ -384,7 +476,8 @@
 
 <a id="node-5z6qpxb"></a>
 
-###### Least Squares with Orthonormal Columns
+###### Least squares with Q — simplified solution: x̂ = Qᵀb
+<sub>Bình phương tối thiểu với Q — nghiệm rút gọn: x̂ = Qᵀb</sub>
 
 <p align="center"><kbd><img src="assets/wturhxqhoi.png" width="80%"></kbd></p>
 
@@ -409,6 +502,9 @@
 
 <a id="node-9ex957h"></a>
 
+###### Gram-Schmidt process — goal: converting independent vectors to orthonormal
+<sub>Thuật toán Gram-Schmidt — mục tiêu: chuyển các vector độc lập thành trực chuẩn</sub>
+
 <p align="center"><kbd><img src="assets/iarb8ope4dj.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -418,6 +514,9 @@
 <br>
 
 <a id="node-monpmju"></a>
+
+###### Gram-Schmidt process — strategy for two vectors
+<sub>Thuật toán Gram-Schmidt — chiến lược cho hai vector</sub>
 
 <p align="center"><kbd><img src="assets/vxucu661gu.png" width="80%"></kbd></p>
 
@@ -436,6 +535,9 @@
 <br>
 
 <a id="node-lr2d6jv"></a>
+
+###### Gram-Schmidt process — construction (1/3): setting A = a and projecting b
+<sub>Thuật toán Gram-Schmidt — xây dựng (1/3): chọn A = a và chiếu b</sub>
 
 <p align="center"><kbd><img src="assets/p575z8umltn.png" width="80%"></kbd></p>
 
@@ -456,6 +558,9 @@
 <br>
 
 <a id="node-uipwaxi"></a>
+
+###### Gram-Schmidt process — construction (2/3): error formula e = b - p
+<sub>Thuật toán Gram-Schmidt — xây dựng (2/3): công thức sai số e = b - p</sub>
 
 <p align="center"><kbd><img src="assets/wmzb908248d.png" width="80%"></kbd></p>
 
@@ -493,6 +598,9 @@
 
 <a id="node-22sogwm"></a>
 
+###### Gram-Schmidt process — formula for orthogonal vector B
+<sub>Thuật toán Gram-Schmidt — công thức tìm vector trực giao B</sub>
+
 <p align="center"><kbd><img src="assets/qy1tcr5p4t.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -502,6 +610,9 @@
 <br>
 
 <a id="node-ahz9gkc"></a>
+
+###### Gram-Schmidt process — verification: checking AᵀB = 0
+<sub>Thuật toán Gram-Schmidt — kiểm tra: xác nhận AᵀB = 0</sub>
 
 <p align="center"><kbd><img src="assets/j0h4vt0215c.png" width="80%"></kbd></p>
 
@@ -535,6 +646,9 @@
 <br>
 
 <a id="node-wkh5p8n"></a>
+
+###### Gram-Schmidt process — extension: setting up the third vector c
+<sub>Thuật toán Gram-Schmidt — mở rộng: thiết lập cho vector thứ ba c</sub>
 
 <p align="center"><kbd><img src="assets/fvtco784r1c.png" width="80%"></kbd></p>
 
@@ -573,6 +687,9 @@
 
 <a id="node-bwgwfa0"></a>
 
+###### Gram-Schmidt process — construction (3/3): subtracting projection onto A
+<sub>Thuật toán Gram-Schmidt — xây dựng (3/3): trừ đi hình chiếu lên A</sub>
+
 <p align="center"><kbd><img src="assets/0do871by49v.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -592,6 +709,9 @@
 <br>
 
 <a id="node-eg5hiq6"></a>
+
+###### Gram-Schmidt process — formula for C: subtracting projection onto B
+<sub>Thuật toán Gram-Schmidt — công thức cho C: trừ đi hình chiếu lên B</sub>
 
 <p align="center"><kbd><img src="assets/34t1xec0djr.png" width="80%"></kbd></p>
 
@@ -613,6 +733,9 @@
 
 <a id="node-0ysq4zb"></a>
 
+###### Gram-Schmidt example — setting up two vectors in R³
+<sub>Ví dụ Gram-Schmidt — thiết lập hai vector trong R³</sub>
+
 <p align="center"><kbd><img src="assets/bdze13ip8zr.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -623,6 +746,9 @@
 <br>
 
 <a id="node-7sei60p"></a>
+
+###### Gram-Schmidt example — computation of orthogonal vector B
+<sub>Ví dụ Gram-Schmidt — tính toán vector trực giao B</sub>
 
 <p align="center"><kbd><img src="assets/qg8dzka094.png" width="80%"></kbd></p>
 
@@ -650,6 +776,9 @@
 
 <a id="node-ggv7ygf"></a>
 
+###### Gram-Schmidt example — verification of orthogonality AᵀB = 0
+<sub>Ví dụ Gram-Schmidt — kiểm tra tính trực giao AᵀB = 0</sub>
+
 <p align="center"><kbd><img src="assets/dmlaiof5u6n.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -663,6 +792,9 @@
 
 <a id="node-9rxi0qk"></a>
 
+###### Gram-Schmidt example — normalization to obtain q1 and q2
+<sub>Ví dụ Gram-Schmidt — chuẩn hóa để thu được q1 và q2</sub>
+
 <p align="center"><kbd><img src="assets/q6x9ccjp71b.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -672,6 +804,9 @@
 <br>
 
 <a id="node-h4hs0lh"></a>
+
+###### Gram-Schmidt example — assembling matrix Q with orthonormal columns
+<sub>Ví dụ Gram-Schmidt — tạo ma trận Q với các cột trực chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/h8mdzcvxjcm.png" width="80%"></kbd></p>
 
@@ -684,6 +819,9 @@
 <br>
 
 <a id="node-6ctua19"></a>
+
+###### Gram-Schmidt example — property: C(Q) = C(A)
+<sub>Ví dụ Gram-Schmidt — tính chất: C(Q) = C(A)</sub>
 
 <p align="center"><kbd><img src="assets/5ie0dflavsa.png" width="80%"></kbd></p>
 
@@ -724,6 +862,9 @@
 
 <a id="node-igr2hzy"></a>
 
+###### Gram-Schmidt example — meaning: span preserved under linear combinations
+<sub>Ví dụ Gram-Schmidt — ý nghĩa: không gian sinh bảo toàn qua tổ hợp tuyến tính</sub>
+
 <p align="center"><kbd><img src="assets/plj8xzz866.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -734,6 +875,9 @@
 <br>
 
 <a id="node-t28vmfw"></a>
+
+###### QR factorization — motivation: matrix factorization view from A = LU
+<sub>Phân tích QR — động lực: góc nhìn phân tích ma trận từ A = LU</sub>
 
 <p align="center"><kbd><img src="assets/h07ljupzb54.png" width="80%"></kbd></p>
 
@@ -751,23 +895,32 @@
 
 <a id="node-3rhmt7i"></a>
 
+###### QR factorization — statement: expressing Gram-Schmidt as A = QR
+<sub>Phân tích QR — phát biểu: biểu diễn Gram-Schmidt dưới dạng A = QR</sub>
+
 <p align="center"><kbd><img src="assets/v3ssiuizs9.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > và tương tự quá trình **Gram Schmidt** giúp **biến A
 > thành Q** được thể hiện qua **A = QR**
 
-**🔗 See also:** [linked note](./lecture_22_diagonalization_and_powers_of_a.md#node-tvotgic)
+**🔗 See also:** [AS = SΛ — eigen-decomposition factorization A = SΛS⁻¹](./lecture_22_diagonalization_and_powers_of_a.md#node-tvotgic)
 
 <br>
 
 <a id="node-7fm1k4n"></a>
+
+###### QR factorization — matrix formulation: relating columns of A and Q
+<sub>Phân tích QR — dạng ma trận: mối liên hệ giữa các cột của A và Q</sub>
 
 <p align="center"><kbd><img src="assets/xup1vpy4jo.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-8v7pa78"></a>
+
+###### QR factorization — why R is upper triangular
+<sub>Phân tích QR — vì sao R là ma trận tam giác trên</sub>
 
 <p align="center"><kbd><img src="assets/vlm1fhqkyhn.png" width="80%"></kbd></p>
 
@@ -783,6 +936,9 @@
 <br>
 
 <a id="node-twmm3fp"></a>
+
+###### QR factorization — summary: from independent columns to A = QR
+<sub>Phân tích QR — tổng kết: từ các cột độc lập đến A = QR</sub>
 
 <p align="center"><kbd><img src="assets/4ld0gw8p7ko.png" width="80%"></kbd></p>
 
