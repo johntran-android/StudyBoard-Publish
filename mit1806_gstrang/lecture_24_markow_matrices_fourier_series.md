@@ -8,14 +8,56 @@
 
 ### 🗺️ Bản đồ mục này
 
-**4 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**35 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 35 note (bấm để mở)</summary>
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Singularity of A Minus I](#node-ueu3jed) |
-| 2 | [Eigenvalues of Transposed Matrices](#node-206k1i3) |
-| 3 | [Projections with Orthonormal Basis](#node-fv5ig2v) |
-| 4 | [Orthonormal Bases and Fourier Series](#node-8jcwpi3) |
+| | **Lecture overview: Markov matrices and Fourier series** · Tổng quan bài giảng: Ma trận Markov và chuỗi Fourier |
+| 1 | [Introduction — overview of Markov matrices and Fourier series](#node-h0flrxu)<br><sub>Mở đầu — tổng quan về ma trận Markov và chuỗi Fourier</sub> |
+| | **Markov matrices and steady state** · Ma trận Markov và trạng thái ổn định |
+| 2 | [Markov matrices — definition and closure under matrix powers](#node-k4murk1)<br><sub>Ma trận Markov — định nghĩa và tính đóng dưới lũy thừa</sub> |
+| 3 | [Markov matrices — steady state conditions in ODEs vs matrix powers](#node-6ie64kz)<br><sub>Ma trận Markov — điều kiện trạng thái ổn định ở PTVP so với lũy thừa</sub> |
+| 4 | [Markov matrices — steady state as the eigenvector for λ = 1](#node-w059ddz)<br><sub>Ma trận Markov — trạng thái ổn định là vector riêng ứng với λ = 1</sub> |
+| 5 | [Markov matrices — unit column sums imply an eigenvalue of 1](#node-mtj69kv)<br><sub>Ma trận Markov — tổng cột bằng 1 dẫn tới giá trị riêng bằng 1</sub> |
+| 6 | [Markov matrices — eigenvalue bounds with λ₁ = 1 and others \|λ\| ≤ 1](#node-5kurnv5)<br><sub>Ma trận Markov — chặn giá trị riêng với λ₁ = 1 và các \|λ\| khác ≤ 1</sub> |
+| 7 | [Markov matrices — expansion of powers u(k) = A^k u(0) via diagonalization](#node-iqngcv5)<br><sub>Ma trận Markov — khai triển lũy thừa u(k) = A^k u(0) qua chéo hóa</sub> |
+| 8 | [Markov matrices — requirement of n independent eigenvectors for diagonalization](#node-wytahw3)<br><sub>Ma trận Markov — điều kiện n vector riêng độc lập để chéo hóa</sub> |
+| 9 | [Markov matrices — convergence to steady state c₁x₁ as k → ∞](#node-z4ursfp)<br><sub>Ma trận Markov — sự hội tụ về trạng thái ổn định c₁x₁ khi k → ∞</sub> |
+| 10 | [Markov matrices — non-negative components of the steady-state eigenvector](#node-3qmj620)<br><sub>Ma trận Markov — các thành phần không âm của vector riêng ổn định</sub> |
+| | **Singularity of A − I** · Tính suy biến của A − I |
+| 11 | [Singularity of A − I — question: why column sums equal 1 implies λ = 1](#node-5vavlhi)<br><sub>Tính suy biến của A − I — câu hỏi: vì sao tổng cột bằng 1 dẫn tới λ = 1</sub> |
+| 12 | [Singularity of A − I — equivalence between λ = 1 and singular A − I](#node-mueh8k0)<br><sub>Tính suy biến của A − I — tính tương đương giữa λ = 1 và A − I suy biến</sub> |
+| 13 | [Singularity of A − I — zero row sums of A − I imply dependent rows](#node-nofrw61)<br><sub>Tính suy biến của A − I — tổng hàng bằng 0 chứng tỏ các hàng phụ thuộc</sub> |
+| 14 | [Singularity of A − I — vector (1,1,1) in nullspace of (A − I)ᵀ](#node-ueu3jed)<br><sub>Tính suy biến của A − I — vector (1,1,1) trong không gian hạt nhân (A − I)ᵀ</sub> |
+| 15 | [Singularity of A − I — finding the eigenvector in the nullspace of A − I](#node-2b3cfls)<br><sub>Tính suy biến của A − I — tìm vector riêng trong không gian hạt nhân A − I</sub> |
+| 16 | [Singularity of A − I — column dependence and eigenvector components](#node-ng9rs56)<br><sub>Tính suy biến của A − I — sự phụ thuộc tuyến tính của các cột và vector riêng</sub> |
+| | **Eigenvalues of transposed matrices** · Giá trị riêng của ma trận chuyển vị |
+| 17 | [Transposed eigenvalues — statement: A and Aᵀ have identical eigenvalues](#node-m45m63b)<br><sub>Giá trị riêng ma trận chuyển vị — phát biểu: A và Aᵀ có cùng giá trị riêng</sub> |
+| 18 | [Transposed eigenvalues — proof via determinant det(A − λI) = det(Aᵀ − λI)](#node-206k1i3)<br><sub>Giá trị riêng ma trận chuyển vị — chứng minh qua định thức det(A − λI) = det(Aᵀ − λI)</sub> |
+| 19 | [Transposed eigenvalues — corollary: λ = 1 for Aᵀ implies λ = 1 for A](#node-ulnm7rm)<br><sub>Giá trị riêng ma trận chuyển vị — hệ quả: λ = 1 của Aᵀ suy ra λ = 1 của A</sub> |
+| 20 | [Transposed eigenvalues — example: finding eigenvector x₁ in N(A − I)](#node-fevdeo4)<br><sub>Giá trị riêng ma trận chuyển vị — ví dụ: tìm vector riêng x₁ trong N(A − I)</sub> |
+| | **Example: population migration model** · Ví dụ: mô hình di cư dân số |
+| 21 | [Migration model — formulation of California-Massachusetts transition matrix](#node-npm1d53)<br><sub>Mô hình di cư — thiết lập ma trận chuyển dịch California-Massachusetts</sub> |
+| 22 | [Migration model — setting initial population and state evolution u_k](#node-yagah7w)<br><sub>Mô hình di cư — đặt dân số ban đầu và sự biến thiên trạng thái u_k</sub> |
+| 23 | [Migration model — computing eigenvalues using trace: λ₁ = 1, λ₂ = 0.7](#node-67n4a2f)<br><sub>Mô hình di cư — tính giá trị riêng qua vết: λ₁ = 1, λ₂ = 0.7</sub> |
+| 24 | [Migration model — finding eigenvector for λ₁ = 1 and steady state](#node-9q3ryte)<br><sub>Mô hình di cư — tìm vector riêng ứng với λ₁ = 1 và trạng thái ổn định</sub> |
+| 25 | [Migration model — finding eigenvector x₂ for λ₂ = 0.7](#node-palfq8g)<br><sub>Mô hình di cư — tìm vector riêng x₂ ứng với λ₂ = 0.7</sub> |
+| 26 | [Migration model — resolving initial condition u₀ = Sc to find u₁₀₀](#node-vlhaiy8)<br><sub>Mô hình di cư — giải điều kiện đầu u₀ = Sc để tính u₁₀₀</sub> |
+| 27 | [Migration model — remark on row-stochastic vs column-stochastic Markov matrices](#node-t33dour)<br><sub>Mô hình di cư — lưu ý về ma trận Markov theo hàng so với theo cột</sub> |
+| | **Projections with orthonormal basis** · Hình chiếu với cơ sở trực chuẩn |
+| 28 | [Orthonormal projection — expanding vector v in an orthonormal basis](#node-uqmqduv)<br><sub>Chiếu trực chuẩn — khai triển vector v theo cơ sở trực chuẩn</sub> |
+| 29 | [Orthonormal projection — determining coefficients via dot products xᵢ = qᵢᵀv](#node-fv5ig2v)<br><sub>Chiếu trực chuẩn — xác định hệ số qua tích vô hướng xᵢ = qᵢᵀv</sub> |
+| 30 | [Orthonormal projection — matrix formulation x = Qᵀv using orthogonal Q](#node-9fklg3n)<br><sub>Chiếu trực chuẩn — dạng ma trận x = Qᵀv sử dụng ma trận trực giao Q</sub> |
+| | **Fourier series as orthogonal projection** · Chuỗi Fourier dưới dạng hình chiếu trực giao |
+| 31 | [Fourier series — motivation: expanding functions in an infinite-dimensional basis](#node-atjbaiy)<br><sub>Chuỗi Fourier — động lực: khai triển hàm số trong cơ sở vô hạn chiều</sub> |
+| 32 | [Fourier series — inner product of functions defined by integration](#node-8jcwpi3)<br><sub>Chuỗi Fourier — tích vô hướng của các hàm số định nghĩa qua tích phân</sub> |
+| 33 | [Fourier series — orthogonality of trigonometric basis functions](#node-d2c1t8i)<br><sub>Chuỗi Fourier — tính trực giao của các hàm cơ sở lượng giác</sub> |
+| 34 | [Fourier series — computing Fourier coefficients via projection integrals](#node-0vrghum)<br><sub>Chuỗi Fourier — tính các hệ số Fourier thông qua tích phân hình chiếu</sub> |
+| 35 | [Fourier series — summary: fourier series as projection onto an orthonormal basis](#node-o1hvbtn)<br><sub>Chuỗi Fourier — tổng kết: chuỗi Fourier là phép chiếu lên cơ sở trực chuẩn</sub> |
+
+</details>
 
 ---
 
@@ -24,6 +66,9 @@
 <br>
 
 <a id="node-h0flrxu"></a>
+
+## Introduction — overview of Markov matrices and Fourier series
+<sub>Mở đầu — tổng quan về ma trận Markov và chuỗi Fourier</sub>
 
 <p align="center"><kbd><img src="assets/t3jf2rswqbj.png" width="80%"></kbd></p>
 
@@ -38,6 +83,9 @@
 <br>
 
 <a id="node-k4murk1"></a>
+
+### Markov matrices — definition and closure under matrix powers
+<sub>Ma trận Markov — định nghĩa và tính đóng dưới lũy thừa</sub>
 
 <p align="center"><kbd><img src="assets/51o2jic582q.png" width="80%"></kbd></p>
 
@@ -64,6 +112,9 @@
 
 <a id="node-6ie64kz"></a>
 
+#### Markov matrices — steady state conditions in ODEs vs matrix powers
+<sub>Ma trận Markov — điều kiện trạng thái ổn định ở PTVP so với lũy thừa</sub>
+
 <p align="center"><kbd><img src="assets/7yks2yp87ei.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -88,11 +139,14 @@
 > 1** (vì nếu nó < 1 thì sẽ dẫn tới tình trạng nhỏ dần, còn
 > nếu > 1 thì nó sẽ lớn dần)
 
-**🔗 See also:** [linked note](./lecture_23_differential_equations_and_expat.md#node-u8hhsmk)
+**🔗 See also:** [System stability — steady state vs blow up](./lecture_23_differential_equations_and_expat.md#node-u8hhsmk)
 
 <br>
 
 <a id="node-w059ddz"></a>
+
+##### Markov matrices — steady state as the eigenvector for λ = 1
+<sub>Ma trận Markov — trạng thái ổn định là vector riêng ứng với λ = 1</sub>
 
 <p align="center"><kbd><img src="assets/13b5l00so4zh.png" width="80%"></kbd></p>
 
@@ -103,6 +157,9 @@
 <br>
 
 <a id="node-mtj69kv"></a>
+
+###### Markov matrices — unit column sums imply an eigenvalue of 1
+<sub>Ma trận Markov — tổng cột bằng 1 dẫn tới giá trị riêng bằng 1</sub>
 
 <p align="center"><kbd><img src="assets/k5tjpknhf9.png" width="80%"></kbd></p>
 
@@ -115,6 +172,9 @@
 
 <a id="node-5kurnv5"></a>
 
+###### Markov matrices — eigenvalue bounds with λ₁ = 1 and others |λ| ≤ 1
+<sub>Ma trận Markov — chặn giá trị riêng với λ₁ = 1 và các |λ| khác ≤ 1</sub>
+
 <p align="center"><kbd><img src="assets/sb2czcbes9.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -124,6 +184,9 @@
 <br>
 
 <a id="node-iqngcv5"></a>
+
+###### Markov matrices — expansion of powers u(k) = A^k u(0) via diagonalization
+<sub>Ma trận Markov — khai triển lũy thừa u(k) = A^k u(0) qua chéo hóa</sub>
 
 <p align="center"><kbd><img src="assets/8rce7ubml9v.png" width="80%"></kbd></p>
 
@@ -199,11 +262,14 @@
 >
 > **c1*λ1^k × x1 + c2*λ2^k × x2......+cn*λn^k × xn**
 
-**🔗 See also:** [linked note](./lecture_22_diagonalization_and_powers_of_a.md#node-fmdbu9q)
+**🔗 See also:** [Difference equations — formulation u_{k+1} = A u_k](./lecture_22_diagonalization_and_powers_of_a.md#node-fmdbu9q)
 
 <br>
 
 <a id="node-wytahw3"></a>
+
+###### Markov matrices — requirement of n independent eigenvectors for diagonalization
+<sub>Ma trận Markov — điều kiện n vector riêng độc lập để chéo hóa</sub>
 
 <p align="center"><kbd><img src="assets/36kaoaf5bky.png" width="80%"></kbd></p>
 
@@ -232,6 +298,9 @@
 <br>
 
 <a id="node-z4ursfp"></a>
+
+###### Markov matrices — convergence to steady state c₁x₁ as k → ∞
+<sub>Ma trận Markov — sự hội tụ về trạng thái ổn định c₁x₁ khi k → ∞</sub>
 
 <p align="center"><kbd><img src="assets/fyu6ywj2w0m.png" width="80%"></kbd></p>
 
@@ -264,6 +333,9 @@
 
 <a id="node-3qmj620"></a>
 
+###### Markov matrices — non-negative components of the steady-state eigenvector
+<sub>Ma trận Markov — các thành phần không âm của vector riêng ổn định</sub>
+
 <p align="center"><kbd><img src="assets/ihbzih2gur.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/18rim3imv5y.png" width="80%"></kbd></p>
@@ -276,6 +348,9 @@
 
 <a id="node-5vavlhi"></a>
 
+###### Singularity of A − I — question: why column sums equal 1 implies λ = 1
+<sub>Tính suy biến của A − I — câu hỏi: vì sao tổng cột bằng 1 dẫn tới λ = 1</sub>
+
 <p align="center"><kbd><img src="assets/5qz6p1xgt2p.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -286,6 +361,9 @@
 <br>
 
 <a id="node-mueh8k0"></a>
+
+###### Singularity of A − I — equivalence between λ = 1 and singular A − I
+<sub>Tính suy biến của A − I — tính tương đương giữa λ = 1 và A − I suy biến</sub>
 
 <p align="center"><kbd><img src="assets/bv0fi653xt9.png" width="80%"></kbd></p>
 
@@ -314,6 +392,9 @@
 <br>
 
 <a id="node-nofrw61"></a>
+
+###### Singularity of A − I — zero row sums of A − I imply dependent rows
+<sub>Tính suy biến của A − I — tổng hàng bằng 0 chứng tỏ các hàng phụ thuộc</sub>
 
 <p align="center"><kbd><img src="assets/ntf5kid68s.png" width="80%"></kbd></p>
 
@@ -345,7 +426,8 @@
 
 <a id="node-ueu3jed"></a>
 
-###### Singularity of A Minus I
+###### Singularity of A − I — vector (1,1,1) in nullspace of (A − I)ᵀ
+<sub>Tính suy biến của A − I — vector (1,1,1) trong không gian hạt nhân (A − I)ᵀ</sub>
 
 <p align="center"><kbd><img src="assets/2svzof1e527.png" width="80%"></kbd></p>
 
@@ -383,11 +465,14 @@
 > (*): Chỗ này có vẻ như gs đang ghi nhầm là N(Aᵀ), bởi vì rõ
 > ràng là ta đang xét matrix (A - I)
 
-**🔗 See also:** [linked note](#node-ulnm7rm)
+**🔗 See also:** [Transposed eigenvalues — corollary: λ = 1 for Aᵀ implies λ = 1 for A](#node-ulnm7rm)
 
 <br>
 
 <a id="node-2b3cfls"></a>
+
+###### Singularity of A − I — finding the eigenvector in the nullspace of A − I
+<sub>Tính suy biến của A − I — tìm vector riêng trong không gian hạt nhân A − I</sub>
 
 <p align="center"><kbd><img src="assets/xho6t79wk5k.png" width="80%"></kbd></p>
 
@@ -415,6 +500,9 @@
 
 <a id="node-ng9rs56"></a>
 
+###### Singularity of A − I — column dependence and eigenvector components
+<sub>Tính suy biến của A − I — sự phụ thuộc tuyến tính của các cột và vector riêng</sub>
+
 <p align="center"><kbd><img src="assets/f1fmh6qz36g.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -425,6 +513,9 @@
 <br>
 
 <a id="node-m45m63b"></a>
+
+###### Transposed eigenvalues — statement: A and Aᵀ have identical eigenvalues
+<sub>Giá trị riêng ma trận chuyển vị — phát biểu: A và Aᵀ có cùng giá trị riêng</sub>
 
 <p align="center"><kbd><img src="assets/bygj9pg5d8.png" width="80%"></kbd></p>
 
@@ -437,7 +528,8 @@
 
 <a id="node-206k1i3"></a>
 
-###### Eigenvalues of Transposed Matrices
+###### Transposed eigenvalues — proof via determinant det(A − λI) = det(Aᵀ − λI)
+<sub>Giá trị riêng ma trận chuyển vị — chứng minh qua định thức det(A − λI) = det(Aᵀ − λI)</sub>
 
 <p align="center"><kbd><img src="assets/mloml2lpj2.png" width="80%"></kbd></p>
 
@@ -474,6 +566,9 @@
 
 <a id="node-ulnm7rm"></a>
 
+###### Transposed eigenvalues — corollary: λ = 1 for Aᵀ implies λ = 1 for A
+<sub>Giá trị riêng ma trận chuyển vị — hệ quả: λ = 1 của Aᵀ suy ra λ = 1 của A</sub>
+
 <p align="center"><kbd><img src="assets/a02s1t1edek.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -505,11 +600,14 @@
 > rồi. Đâu có cần phải dựa vào việc biết eigenvalue của Aᵀ
 > rồi suy ra nó cũng là eigenvalue của A
 
-**🔗 See also:** [Singularity of A Minus I](#node-ueu3jed)
+**🔗 See also:** [Singularity of A − I — vector (1,1,1) in nullspace of (A − I)ᵀ](#node-ueu3jed)
 
 <br>
 
 <a id="node-fevdeo4"></a>
+
+###### Transposed eigenvalues — example: finding eigenvector x₁ in N(A − I)
+<sub>Giá trị riêng ma trận chuyển vị — ví dụ: tìm vector riêng x₁ trong N(A − I)</sub>
 
 <p align="center"><kbd><img src="assets/s5ko3ud7sf.png" width="80%"></kbd></p>
 
@@ -525,6 +623,9 @@
 <br>
 
 <a id="node-npm1d53"></a>
+
+###### Migration model — formulation of California-Massachusetts transition matrix
+<sub>Mô hình di cư — thiết lập ma trận chuyển dịch California-Massachusetts</sub>
 
 <p align="center"><kbd><img src="assets/23fv22tpo2t.png" width="80%"></kbd></p>
 
@@ -551,6 +652,9 @@
 
 <a id="node-yagah7w"></a>
 
+###### Migration model — setting initial population and state evolution u_k
+<sub>Mô hình di cư — đặt dân số ban đầu và sự biến thiên trạng thái u_k</sub>
+
 <p align="center"><kbd><img src="assets/lz9o1v0nfo.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -576,6 +680,9 @@
 
 <a id="node-67n4a2f"></a>
 
+###### Migration model — computing eigenvalues using trace: λ₁ = 1, λ₂ = 0.7
+<sub>Mô hình di cư — tính giá trị riêng qua vết: λ₁ = 1, λ₂ = 0.7</sub>
+
 <p align="center"><kbd><img src="assets/qalpda845cl.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -590,6 +697,9 @@
 <br>
 
 <a id="node-9q3ryte"></a>
+
+###### Migration model — finding eigenvector for λ₁ = 1 and steady state
+<sub>Mô hình di cư — tìm vector riêng ứng với λ₁ = 1 và trạng thái ổn định</sub>
 
 <p align="center"><kbd><img src="assets/vlt2fhniks8.png" width="80%"></kbd></p>
 
@@ -654,6 +764,9 @@
 
 <a id="node-palfq8g"></a>
 
+###### Migration model — finding eigenvector x₂ for λ₂ = 0.7
+<sub>Mô hình di cư — tìm vector riêng x₂ ứng với λ₂ = 0.7</sub>
+
 <p align="center"><kbd><img src="assets/cdex7i8hfw6.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -683,6 +796,9 @@
 
 <a id="node-vlhaiy8"></a>
 
+###### Migration model — resolving initial condition u₀ = Sc to find u₁₀₀
+<sub>Mô hình di cư — giải điều kiện đầu u₀ = Sc để tính u₁₀₀</sub>
+
 <p align="center"><kbd><img src="assets/vvvgsdjxia.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -692,6 +808,9 @@
 <br>
 
 <a id="node-t33dour"></a>
+
+###### Migration model — remark on row-stochastic vs column-stochastic Markov matrices
+<sub>Mô hình di cư — lưu ý về ma trận Markov theo hàng so với theo cột</sub>
 
 <p align="center"><kbd><img src="assets/5yfz7go5wpv.png" width="80%"></kbd></p>
 
@@ -703,6 +822,9 @@
 <br>
 
 <a id="node-uqmqduv"></a>
+
+###### Orthonormal projection — expanding vector v in an orthonormal basis
+<sub>Chiếu trực chuẩn — khai triển vector v theo cơ sở trực chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/11eyuxqshp5i.png" width="80%"></kbd></p>
 
@@ -752,7 +874,8 @@
 
 <a id="node-fv5ig2v"></a>
 
-###### Projections with Orthonormal Basis
+###### Orthonormal projection — determining coefficients via dot products xᵢ = qᵢᵀv
+<sub>Chiếu trực chuẩn — xác định hệ số qua tích vô hướng xᵢ = qᵢᵀv</sub>
 
 <p align="center"><kbd><img src="assets/afqyt8u5tzg.png" width="80%"></kbd></p>
 
@@ -801,6 +924,9 @@
 
 <a id="node-9fklg3n"></a>
 
+###### Orthonormal projection — matrix formulation x = Qᵀv using orthogonal Q
+<sub>Chiếu trực chuẩn — dạng ma trận x = Qᵀv sử dụng ma trận trực giao Q</sub>
+
 <p align="center"><kbd><img src="assets/1qe93c39mon.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -825,6 +951,9 @@
 <br>
 
 <a id="node-atjbaiy"></a>
+
+###### Fourier series — motivation: expanding functions in an infinite-dimensional basis
+<sub>Chuỗi Fourier — động lực: khai triển hàm số trong cơ sở vô hạn chiều</sub>
 
 <p align="center"><kbd><img src="assets/k5l0o18w6qn.png" width="80%"></kbd></p>
 
@@ -879,7 +1008,8 @@
 
 <a id="node-8jcwpi3"></a>
 
-###### Orthonormal Bases and Fourier Series
+###### Fourier series — inner product of functions defined by integration
+<sub>Chuỗi Fourier — tích vô hướng của các hàm số định nghĩa qua tích phân</sub>
 
 <p align="center"><kbd><img src="assets/tnx5pcdyl6d.png" width="80%"></kbd></p>
 
@@ -926,6 +1056,9 @@
 
 <a id="node-d2c1t8i"></a>
 
+###### Fourier series — orthogonality of trigonometric basis functions
+<sub>Chuỗi Fourier — tính trực giao của các hàm cơ sở lượng giác</sub>
+
 <p align="center"><kbd><img src="assets/t8rb10klcb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -946,6 +1079,9 @@
 <br>
 
 <a id="node-0vrghum"></a>
+
+###### Fourier series — computing Fourier coefficients via projection integrals
+<sub>Chuỗi Fourier — tính các hệ số Fourier thông qua tích phân hình chiếu</sub>
 
 <p align="center"><kbd><img src="assets/3nub2jn233z.png" width="80%"></kbd></p>
 
@@ -986,6 +1122,9 @@
 <br>
 
 <a id="node-o1hvbtn"></a>
+
+###### Fourier series — summary: fourier series as projection onto an orthonormal basis
+<sub>Chuỗi Fourier — tổng kết: chuỗi Fourier là phép chiếu lên cơ sở trực chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/2ia4e24kv8c.png" width="80%"></kbd></p>
 
