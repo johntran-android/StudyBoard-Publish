@@ -8,17 +8,48 @@
 
 ### 🗺️ Bản đồ mục này
 
-**7 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**29 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 29 note (bấm để mở)</summary>
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Diagonalization of Symmetric Matrices](#node-by156v3) |
-| 2 | [Factorization of Symmetric Matrices](#node-jeo4tcj) |
-| 3 | [Proof of Real Eigenvalues](#node-tlpoiae) |
-| 4 | [Real Eigenvalues of Symmetric Matrices](#node-5tsdqv5) |
-| 5 | [Spectral Decomposition of Symmetric Matrices](#node-jjn8o5a) |
-| 6 | [Spectral Decomposition of Symmetric Matrix](#node-9mqrs37) |
-| 7 | [Spectral Theorem for Symmetric Matrices](#node-p41rf2c) |
+| | **Spectral theorem and diagonalization of symmetric matrices** · Định lý phổ và chéo hoá ma trận đối xứng |
+| 1 | [Spectral theorem — motivation: importance of symmetric matrices](#node-d9qrary)<br><sub>Định lý phổ — động lực: tầm quan trọng của ma trận đối xứng</sub> |
+| 2 | [Spectral theorem — statement: real eigenvalues and perpendicular eigenvectors](#node-tt6s6tw)<br><sub>Định lý phổ — phát biểu: giá trị riêng thực và vectơ riêng trực giao</sub> |
+| 3 | [Spectral theorem — remark: choosing orthogonal eigenvectors for repeated eigenvalues](#node-74adry6)<br><sub>Định lý phổ — nhận xét: chọn vectơ riêng trực giao khi có nghiệm lặp</sub> |
+| 4 | [Spectral theorem — property: full set of independent eigenvectors](#node-6ifom9q)<br><sub>Định lý phổ — tính chất: luôn có đủ hệ vectơ riêng độc lập</sub> |
+| 5 | [Spectral theorem — derivation: normalizing eigenvectors to form orthogonal matrix Q](#node-jbwmqmp)<br><sub>Định lý phổ — dẫn xuất: chuẩn hoá vectơ riêng để tạo ma trận trực giao Q</sub> |
+| 6 | [Spectral theorem — proof: eigenvectors of distinct eigenvalues are orthogonal](#node-by156v3)<br><sub>Định lý phổ — chứng minh: các vectơ riêng ứng với giá trị riêng khác nhau trực giao</sub> |
+| 7 | [Spectral theorem — factorization: A = QΛQᵀ](#node-jeo4tcj)<br><sub>Định lý phổ — phân tích: A = QΛQᵀ</sub> |
+| 8 | [Spectral theorem — meaning: analogy with the spectrum of light](#node-v3v0loc)<br><sub>Định lý phổ — ý nghĩa: liên hệ tương đồng với quang phổ ánh sáng</sub> |
+| | **Proof that eigenvalues of symmetric matrices are real** · Chứng minh giá trị riêng của ma trận đối xứng là số thực |
+| 9 | [Real eigenvalues — definition: complex conjugate and squared modulus](#node-0el7my9)<br><sub>Giá trị riêng thực — định nghĩa: số phức liên hợp và bình phương mô-đun</sub> |
+| 10 | [Real eigenvalues — lemma: conjugate pairs for real matrices](#node-x9kgd1j)<br><sub>Giá trị riêng thực — bổ đề: các cặp liên hợp đối với ma trận thực</sub> |
+| 11 | [Real eigenvalues — proof (1/4): setup from eigenvalue equation](#node-4fghxdb)<br><sub>Giá trị riêng thực — chứng minh (1/4): thiết lập từ phương trình giá trị riêng</sub> |
+| 12 | [Real eigenvalues — proof (2/4): equating expressions for x̄ᵀAx](#node-tlpoiae)<br><sub>Giá trị riêng thực — chứng minh (2/4): đồng nhất hai biểu thức của x̄ᵀAx</sub> |
+| 13 | [Real eigenvalues — proof (3/4): concluding λ equals its conjugate](#node-5tsdqv5)<br><sub>Giá trị riêng thực — chứng minh (3/4): kết luận λ bằng liên hợp của chính nó</sub> |
+| 14 | [Real eigenvalues — proof (4/4): positivity of x̄ᵀx for non-zero vectors](#node-rfbv3be)<br><sub>Giá trị riêng thực — chứng minh (4/4): tính dương của x̄ᵀx với vectơ khác không</sub> |
+| 15 | [Real eigenvalues — remark: outlook on complex vector spaces](#node-ksmup5x)<br><sub>Giá trị riêng thực — nhận xét: hướng tới không gian vectơ phức</sub> |
+| 16 | [Real eigenvalues — definition: real symmetric matrices satisfy A = Aᵀ](#node-g7u6yre)<br><sub>Giá trị riêng thực — định nghĩa: ma trận thực đối xứng thoả mãn A = Aᵀ</sub> |
+| 17 | [Real eigenvalues — extension: complex Hermitian matrices satisfy A = Āᵀ](#node-q608rwb)<br><sub>Giá trị riêng thực — mở rộng: ma trận Hermite phức thoả mãn A = Āᵀ</sub> |
+| 18 | [Real eigenvalues — corollary: general validity of real eigenvalues](#node-bgxmdvz)<br><sub>Giá trị riêng thực — hệ quả: tính tổng quát của giá trị riêng thực</sub> |
+| | **Spectral decomposition into projection matrices** · Khai triển phổ thành các ma trận chiếu |
+| 19 | [Spectral decomposition — review: factorization A = QΛQᵀ](#node-p8lf3i0)<br><sub>Khai triển phổ — ôn lại: phân tích A = QΛQᵀ</sub> |
+| 20 | [Spectral decomposition — derivation: row-by-row expansion of ΛQᵀ](#node-jjn8o5a)<br><sub>Khai triển phổ — dẫn xuất: khai triển theo hàng của tích ΛQᵀ</sub> |
+| 21 | [Spectral decomposition — definition: rank-one projection matrix qᵢqᵢᵀ](#node-9mqrs37)<br><sub>Khai triển phổ — định nghĩa: ma trận chiếu hạng một qᵢqᵢᵀ</sub> |
+| 22 | [Spectral decomposition — statement: A as combination of orthogonal projections](#node-p41rf2c)<br><sub>Khai triển phổ — phát biểu: biểu diễn A bằng tổ hợp các hình chiếu trực giao</sub> |
+| | **Pivots and signs of eigenvalues for symmetric matrices** · Pivot và dấu của giá trị riêng của ma trận đối xứng |
+| 23 | [Pivots and eigenvalues — motivation: computational difficulty of finding eigenvalues](#node-dhxsimm)<br><sub>Pivot và giá trị riêng — động lực: khó khăn khi tính giá trị riêng trực tiếp</sub> |
+| 24 | [Pivots and eigenvalues — property: signs of pivots match signs of eigenvalues](#node-83e30v4)<br><sub>Pivot và giá trị riêng — tính chất: dấu của pivot trùng với dấu của giá trị riêng</sub> |
+| 25 | [Pivots and eigenvalues — property: product of pivots equals determinant and eigenvalue product](#node-98g3d6e)<br><sub>Pivot và giá trị riêng — tính chất: tích các pivot bằng định thức và tích giá trị riêng</sub> |
+| | **Introduction to positive definite symmetric matrices** · Mở đầu về ma trận đối xứng xác định dương |
+| 26 | [Positive definite matrices — motivation: from good to excellent matrices](#node-olockqf)<br><sub>Ma trận xác định dương — động lực: từ ma trận tốt đến ma trận xuất sắc</sub> |
+| 27 | [Positive definite matrices — criterion: positive eigenvalues and positive pivots](#node-ocb9kxz)<br><sub>Ma trận xác định dương — tiêu chuẩn: giá trị riêng dương và pivot dương</sub> |
+| 28 | [Positive definite matrices — criterion: positivity of leading subdeterminants](#node-kiqr3vj)<br><sub>Ma trận xác định dương — tiêu chuẩn: tính dương của các định thức con chính</sub> |
+| 29 | [Positive definite matrices — summary: preview of upcoming lectures](#node-sjnibmp)<br><sub>Ma trận xác định dương — tổng kết: định hướng cho các bài giảng tiếp theo</sub> |
+
+</details>
 
 ---
 
@@ -27,6 +58,9 @@
 <br>
 
 <a id="node-d9qrary"></a>
+
+## Spectral theorem — motivation: importance of symmetric matrices
+<sub>Định lý phổ — động lực: tầm quan trọng của ma trận đối xứng</sub>
 
 <p align="center"><kbd><img src="assets/vpscx8f89t.png" width="80%"></kbd></p>
 
@@ -38,6 +72,9 @@
 <br>
 
 <a id="node-tt6s6tw"></a>
+
+### Spectral theorem — statement: real eigenvalues and perpendicular eigenvectors
+<sub>Định lý phổ — phát biểu: giá trị riêng thực và vectơ riêng trực giao</sub>
 
 <p align="center"><kbd><img src="assets/tnqddu2sa7.png" width="80%"></kbd></p>
 
@@ -52,6 +89,9 @@
 <br>
 
 <a id="node-74adry6"></a>
+
+#### Spectral theorem — remark: choosing orthogonal eigenvectors for repeated eigenvalues
+<sub>Định lý phổ — nhận xét: chọn vectơ riêng trực giao khi có nghiệm lặp</sub>
 
 <p align="center"><kbd><img src="assets/p785su0oob.png" width="80%"></kbd></p>
 
@@ -78,6 +118,9 @@
 
 <a id="node-6ifom9q"></a>
 
+##### Spectral theorem — property: full set of independent eigenvectors
+<sub>Định lý phổ — tính chất: luôn có đủ hệ vectơ riêng độc lập</sub>
+
 <p align="center"><kbd><img src="assets/abx30e13ds4.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -103,11 +146,14 @@
 > SYMMETRIC LUÔN CÓ ĐỦ BỘ (n, là số
 > column của A) EIGENVECTOR ĐỘC LẬP
 
-**🔗 See also:** [Matrix Diagonalization AS = SΛ](./lecture_22_diagonalization_and_powers_of_a.md#node-2jhlbd4)
+**🔗 See also:** [AS = SΛ — proof (5/5): invertibility condition of S](./lecture_22_diagonalization_and_powers_of_a.md#node-2jhlbd4)
 
 <br>
 
 <a id="node-jbwmqmp"></a>
+
+###### Spectral theorem — derivation: normalizing eigenvectors to form orthogonal matrix Q
+<sub>Định lý phổ — dẫn xuất: chuẩn hoá vectơ riêng để tạo ma trận trực giao Q</sub>
 
 <p align="center"><kbd><img src="assets/j5ftv50z82m.png" width="80%"></kbd></p>
 
@@ -151,7 +197,8 @@
 
 <a id="node-by156v3"></a>
 
-###### Diagonalization of Symmetric Matrices
+###### Spectral theorem — proof: eigenvectors of distinct eigenvalues are orthogonal
+<sub>Định lý phổ — chứng minh: các vectơ riêng ứng với giá trị riêng khác nhau trực giao</sub>
 
 <p align="center"><kbd><img src="assets/5xcu8yxdwnp.png" width="80%"></kbd></p>
 
@@ -216,7 +263,8 @@
 
 <a id="node-jeo4tcj"></a>
 
-###### Factorization of Symmetric Matrices
+###### Spectral theorem — factorization: A = QΛQᵀ
+<sub>Định lý phổ — phân tích: A = QΛQᵀ</sub>
 
 <p align="center"><kbd><img src="assets/ee3v0m6oavc.png" width="80%"></kbd></p>
 
@@ -259,6 +307,9 @@
 
 <a id="node-v3v0loc"></a>
 
+###### Spectral theorem — meaning: analogy with the spectrum of light
+<sub>Định lý phổ — ý nghĩa: liên hệ tương đồng với quang phổ ánh sáng</sub>
+
 <p align="center"><kbd><img src="assets/ondaticwmb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -278,6 +329,9 @@
 <br>
 
 <a id="node-0el7my9"></a>
+
+###### Real eigenvalues — definition: complex conjugate and squared modulus
+<sub>Giá trị riêng thực — định nghĩa: số phức liên hợp và bình phương mô-đun</sub>
 
 <p align="center"><kbd><img src="assets/hzcirkygge.png" width="80%"></kbd></p>
 
@@ -319,11 +373,14 @@
 >
 > = **u² + v² chính là square của modulus.**
 
-**🔗 See also:** [linked note](#node-rfbv3be)
+**🔗 See also:** [Real eigenvalues — proof (4/4): positivity of x̄ᵀx for non-zero vectors](#node-rfbv3be)
 
 <br>
 
 <a id="node-x9kgd1j"></a>
+
+###### Real eigenvalues — lemma: conjugate pairs for real matrices
+<sub>Giá trị riêng thực — bổ đề: các cặp liên hợp đối với ma trận thực</sub>
 
 <p align="center"><kbd><img src="assets/mdcb3lnzjt.png" width="80%"></kbd></p>
 
@@ -375,13 +432,17 @@
 
 <a id="node-4fghxdb"></a>
 
+###### Real eigenvalues — proof (1/4): setup from eigenvalue equation
+<sub>Giá trị riêng thực — chứng minh (1/4): thiết lập từ phương trình giá trị riêng</sub>
+
 <p align="center"><kbd><img src="assets/g5bvj6vzzsg.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-tlpoiae"></a>
 
-###### Proof of Real Eigenvalues
+###### Real eigenvalues — proof (2/4): equating expressions for x̄ᵀAx
+<sub>Giá trị riêng thực — chứng minh (2/4): đồng nhất hai biểu thức của x̄ᵀAx</sub>
 
 <p align="center"><kbd><img src="assets/51iqzrmghch.png" width="80%"></kbd></p>
 
@@ -436,7 +497,8 @@
 
 <a id="node-5tsdqv5"></a>
 
-###### Real Eigenvalues of Symmetric Matrices
+###### Real eigenvalues — proof (3/4): concluding λ equals its conjugate
+<sub>Giá trị riêng thực — chứng minh (3/4): kết luận λ bằng liên hợp của chính nó</sub>
 
 <p align="center"><kbd><img src="assets/zrhmjy77cu.png" width="80%"></kbd></p>
 
@@ -472,6 +534,9 @@
 <br>
 
 <a id="node-rfbv3be"></a>
+
+###### Real eigenvalues — proof (4/4): positivity of x̄ᵀx for non-zero vectors
+<sub>Giá trị riêng thực — chứng minh (4/4): tính dương của x̄ᵀx với vectơ khác không</sub>
 
 <p align="center"><kbd><img src="assets/0frta9r3thw.png" width="80%"></kbd></p>
 
@@ -512,11 +577,14 @@
 > đúng hơn chứ, vì norm vector có thể bằng 0), và **ta
 > có thể cancel out hai vế**
 
-**🔗 See also:** [linked note](#node-0el7my9)
+**🔗 See also:** [Real eigenvalues — definition: complex conjugate and squared modulus](#node-0el7my9)
 
 <br>
 
 <a id="node-ksmup5x"></a>
+
+###### Real eigenvalues — remark: outlook on complex vector spaces
+<sub>Giá trị riêng thực — nhận xét: hướng tới không gian vectơ phức</sub>
 
 <p align="center"><kbd><img src="assets/ngiufwn1lnr.png" width="80%"></kbd></p>
 
@@ -528,6 +596,9 @@
 
 <a id="node-g7u6yre"></a>
 
+###### Real eigenvalues — definition: real symmetric matrices satisfy A = Aᵀ
+<sub>Giá trị riêng thực — định nghĩa: ma trận thực đối xứng thoả mãn A = Aᵀ</sub>
+
 <p align="center"><kbd><img src="assets/hm2n19ir7nn.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -537,6 +608,9 @@
 <br>
 
 <a id="node-q608rwb"></a>
+
+###### Real eigenvalues — extension: complex Hermitian matrices satisfy A = Āᵀ
+<sub>Giá trị riêng thực — mở rộng: ma trận Hermite phức thoả mãn A = Āᵀ</sub>
 
 <p align="center"><kbd><img src="assets/pbkh5p2r78g.png" width="80%"></kbd></p>
 
@@ -548,6 +622,9 @@
 
 <a id="node-bgxmdvz"></a>
 
+###### Real eigenvalues — corollary: general validity of real eigenvalues
+<sub>Giá trị riêng thực — hệ quả: tính tổng quát của giá trị riêng thực</sub>
+
 <p align="center"><kbd><img src="assets/v5fby90ya6c.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -557,6 +634,9 @@
 <br>
 
 <a id="node-p8lf3i0"></a>
+
+###### Spectral decomposition — review: factorization A = QΛQᵀ
+<sub>Khai triển phổ — ôn lại: phân tích A = QΛQᵀ</sub>
 
 <p align="center"><kbd><img src="assets/kjmuoywxr7j.png" width="80%"></kbd></p>
 
@@ -573,13 +653,14 @@
 > qua khi A symmetric, **các eigenvectors trở nên orthogonal**
 > và unit norm, khiến cho S trở thành orthogonal matrix Q.
 
-**🔗 See also:** [Ex 3.21 Log Determinant Derivative Identity *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/37_exercises.md#node-3ldsqi5)
+**🔗 See also:** [Exercise 3.21 — proof using eigenvalues and eigenvectors *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/37_exercises.md#node-3ldsqi5)
 
 <br>
 
 <a id="node-jjn8o5a"></a>
 
-###### Spectral Decomposition of Symmetric Matrices
+###### Spectral decomposition — derivation: row-by-row expansion of ΛQᵀ
+<sub>Khai triển phổ — dẫn xuất: khai triển theo hàng của tích ΛQᵀ</sub>
 
 <p align="center"><kbd><img src="assets/u5dqnh5aaml.png" width="80%"></kbd></p>
 
@@ -643,7 +724,8 @@
 
 <a id="node-9mqrs37"></a>
 
-###### Spectral Decomposition of Symmetric Matrix
+###### Spectral decomposition — definition: rank-one projection matrix qᵢqᵢᵀ
+<sub>Khai triển phổ — định nghĩa: ma trận chiếu hạng một qᵢqᵢᵀ</sub>
 
 <p align="center"><kbd><img src="assets/5c6u08qgmpo.png" width="80%"></kbd></p>
 
@@ -679,7 +761,8 @@
 
 <a id="node-p41rf2c"></a>
 
-###### Spectral Theorem for Symmetric Matrices
+###### Spectral decomposition — statement: A as combination of orthogonal projections
+<sub>Khai triển phổ — phát biểu: biểu diễn A bằng tổ hợp các hình chiếu trực giao</sub>
 
 <p align="center"><kbd><img src="assets/7biirbhznai.png" width="80%"></kbd></p>
 
@@ -730,6 +813,9 @@
 
 <a id="node-dhxsimm"></a>
 
+###### Pivots and eigenvalues — motivation: computational difficulty of finding eigenvalues
+<sub>Pivot và giá trị riêng — động lực: khó khăn khi tính giá trị riêng trực tiếp</sub>
+
 <p align="center"><kbd><img src="assets/isjf9d70qy.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -742,6 +828,9 @@
 <br>
 
 <a id="node-83e30v4"></a>
+
+###### Pivots and eigenvalues — property: signs of pivots match signs of eigenvalues
+<sub>Pivot và giá trị riêng — tính chất: dấu của pivot trùng với dấu của giá trị riêng</sub>
 
 <p align="center"><kbd><img src="assets/stgljdncy1p.png" width="80%"></kbd></p>
 
@@ -773,6 +862,9 @@
 <br>
 
 <a id="node-98g3d6e"></a>
+
+###### Pivots and eigenvalues — property: product of pivots equals determinant and eigenvalue product
+<sub>Pivot và giá trị riêng — tính chất: tích các pivot bằng định thức và tích giá trị riêng</sub>
 
 <p align="center"><kbd><img src="assets/vrr7p3028yn.png" width="80%"></kbd></p>
 
@@ -810,6 +902,9 @@
 
 <a id="node-olockqf"></a>
 
+###### Positive definite matrices — motivation: from good to excellent matrices
+<sub>Ma trận xác định dương — động lực: từ ma trận tốt đến ma trận xuất sắc</sub>
+
 <p align="center"><kbd><img src="assets/ttupvms2j1k.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -820,6 +915,9 @@
 <br>
 
 <a id="node-ocb9kxz"></a>
+
+###### Positive definite matrices — criterion: positive eigenvalues and positive pivots
+<sub>Ma trận xác định dương — tiêu chuẩn: giá trị riêng dương và pivot dương</sub>
 
 <p align="center"><kbd><img src="assets/5mjt5g83133.png" width="80%"></kbd></p>
 
@@ -839,6 +937,9 @@
 <br>
 
 <a id="node-kiqr3vj"></a>
+
+###### Positive definite matrices — criterion: positivity of leading subdeterminants
+<sub>Ma trận xác định dương — tiêu chuẩn: tính dương của các định thức con chính</sub>
 
 <p align="center"><kbd><img src="assets/7wlqte2lfs3.png" width="80%"></kbd></p>
 
@@ -862,6 +963,9 @@
 <br>
 
 <a id="node-sjnibmp"></a>
+
+###### Positive definite matrices — summary: preview of upcoming lectures
+<sub>Ma trận xác định dương — tổng kết: định hướng cho các bài giảng tiếp theo</sub>
 
 <p align="center"><kbd><img src="assets/41tm0f1tqm8.png" width="80%"></kbd></p>
 
