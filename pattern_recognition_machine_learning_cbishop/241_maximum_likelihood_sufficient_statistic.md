@@ -1,6 +1,6 @@
 # 2.4.1 Maximum likelihood & sufficient statistic
 
-📊 **Progress:** `4` Notes | `4` Screenshots | `3` AI Reviews
+📊 **Progress:** `4` Notes | `4` Screenshots | `4` AI Reviews
 
 ---
 
@@ -239,6 +239,21 @@
 
 > [!NOTE]
 > Quay lại ý này sau
+
+> [!TIP]
+> 🤖 **AI Check** — 🔴 Critical issues — ❌ **0/100** · ✗ Fix first
+>
+> Ghi chú chưa có nội dung kiến thức nào — bạn mới chỉ ghi chú tạm hoãn mà chưa thực sự tiếp thu hay đúc kết nội dung từ tài liệu.
+>
+> **🔴 Critical issues**
+>
+> **1.** *"Quay lại ý này sau"*
+>
+> Ghi chú chưa chứa bất kỳ nội dung, phân tích hay tóm tắt nào liên quan đến việc tính hiệp phương sai hoặc các moment bậc cao thông qua đạo hàm của g(η) trong họ phân phối mũ.
+>
+>
+> **💡 Deeper notes**
+> - Trong họ phân phối lũy thừa (exponential family), hiệp phương sai của u(x) chính là ma trận Hessian của hàm log-partition (hoặc liên hệ trực tiếp qua đạo hàm cấp hai của g(η)), cho phép tính các moment chỉ bằng phép đạo hàm đơn giản thay vì phải tính tích phân phức tạp.
 
 <br>
 
@@ -532,9 +547,28 @@
 > khi đó thì chuỗi Wn(𝐗) được gọi là một sequence of **consistent** estimator của θ. Vậy thì ở đây, dựa trên kiến thức này, ta thấy ML estimator của **η**, tức **η**ML chính là một consistent estimator của **η**.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
 >
-> Bài phân tích rất chi tiết, sâu sắc và chính xác, chứng minh rõ ràng các khái niệm bằng Định lý Factorization và áp dụng cụ thể cho các phân phối. Bạn thể hiện sự hiểu biết vững chắc về lý thuyết, bao gồm cả việc bổ sung điều kiện lồi cho MLE, mặc dù có thể mở rộng thêm một chút về ứng dụng trong Bayesian inference.
+> Ghi chú rất xuất sắc, đào sâu bản chất toán học bằng cách kết nối với định lý nhân tử (Factorization Theorem) và tính nhất quán (Consistency) trong giáo trình Casella. Có một vài điểm sơ suất nhỏ về dấu và cách diễn đạt cực trị.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"Kết quả 2.226: ∇g(η)/g(η) = E[u(𝐗)]"*
+>
+> Bị thiếu dấu âm. Trong họ hàm mũ với dạng p(x|η) = h(x)g(η)exp(ηᵀu(x)), ta có ∇ln g(η) = ∇g(η)/g(η) = -E[u(x)], hay -∇g(η)/g(η) = E[u(x)]. Việc thiếu dấu âm khiến dòng so sánh giới hạn bên dưới 'lim [-∇g/g] = ∇g/g' bị lệch dấu giữa hai vế.
+>
+> **2.** *"hàm - ln likelihood, có thể chứng minh là convex, nên η này cũng chính là maximizer của nó"*
+>
+> Hàm lồi (convex) thì điểm stationary sẽ là điểm cực tiểu (minimizer), chứ không phải maximizer. Ý chuẩn xác là: log-likelihood là hàm lõm (concave) nên điểm dừng là maximizer của log-likelihood, hoặc negative log-likelihood là hàm lồi nên điểm dừng là minimizer của negative log-likelihood.
+>
+>
+> **✓ Strengths**
+> - Tự chứng minh tính sufficiency của ∑u(x_i) bằng định lý phân tích nhân tử (Fisher-Neyman Factorization Theorem) rất chuẩn xác.
+> - Tính toán minh họa chi tiết và chính xác cho cả phân phối Bernoulli và phân phối Chuẩn (Gaussian).
+> - Kết nối chính xác việc lim N→∞ của sample mean hội tụ về kỳ vọng (theo luật số lớn) với khái niệm tính nhất quán (consistency) của ước lượng MLE.
+>
+> **💡 Deeper notes**
+> - Để suy ra η_ML hội tụ theo xác suất về η từ việc -∇ln g(η_ML) hội tụ về -∇ln g(η), cần thêm điều kiện hàm ánh xạ η ↦ -∇ln g(η) là đơn ánh (injective) và liên tục (hàm này chính là đạo hàm của hàm log-partition/cumulant, và ma trận Hessian của nó chính là ma trận hiệp phương sai của u(x), xác định dương nếu mô hình là minimal exponential family).
 
 <br>
 
