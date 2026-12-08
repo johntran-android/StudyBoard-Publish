@@ -14,43 +14,49 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [Không gian con trực giao](#node-meitfuf) | [▶ Video 1](https://www.youtube.com/watch?v=GomcsySSQCw)<br><sub>Tại sao row space và null space luôn trực giao với nhau?</sub> |
-| 2 | [Bốn không gian con trực giao](#node-q0ahb9j) |  |
-| 3 | [Hai vector trực giao](#node-hhd9hzt) |  |
-| 4 | [Vector vuông góc và Pythagoras](#node-h3x2z1w) |  |
-| 5 | [Properties of Transpose Matrix A^T](#node-8p6a4lu) |  |
-| 6 | [Biểu diễn chuẩn qua xᵀx](#node-to2gtb3) |  |
-| 7 | [Ví dụ vector trực giao](#node-qso6by9) |  |
-| 8 | [Pythagorean Theorem in Linear Algebra](#node-bre0ecl) |  |
-| 9 | [Pythagoras và tích vô hướng](#node-v5cm2dp) |  |
-| 10 | [Trực giao của vector không](#node-drf45f3) |  |
-| 11 | [Không gian con trực giao](#node-vmuk5yp) |  |
-| 12 | [Không gian con trực giao](#node-pvr3bqz) |  |
-| 13 | [Không gian con trực giao](#node-cp4pwd5) |  |
-| 14 | [Orthogonal subspace trong R2](#node-9jgxsbm) |  |
-| 15 | [Trực giao Rowspace và Nullspace](#node-p3x0mh4) |  |
-| 16 | [Row space trực giao Nullspace](#node-jw7843g) |  |
-| 17 | [Row Space trực giao Nullspace](#node-u3tyh6t) |  |
-| 18 | [Orthogonality of Fundamental Subspaces](#node-h8zlxjg) |  |
-| 19 | [Bốn không gian con cơ bản](#node-sb1dwsz) |  |
-| 20 | [Số chiều Rowspace và Nullspace](#node-pojvq4a) | [▶ Video 2](https://www.youtube.com/watch?v=53VJU032wbM)<br><sub>Row space và null space có thể cùng là đường thẳng không?</sub> |
-| 21 | [Số chiều Rowspace và Nullspace](#node-wm23y80) |  |
-| 22 | [Dimension of Matrix Nullspace](#node-mp2yafb) |  |
-| 23 | [Phần bù trực giao trong R^n](#node-7q5uw9k) |  |
-| 24 | [Solving Ax=b With No Solution](#node-wrqltex) | [▶ Video 3](https://www.youtube.com/watch?v=gkxPk7hBGNE)<br><sub>Khi Ax=b vô nghiệm, điều kiện nào để A^T A khả nghịch?</sub> |
-| 25 | [Ý tưởng loại bỏ phương trình](#node-eyrvns1) |  |
-| 26 | [Matrix Multiplication A Transpose A](#node-kuaxxp9) |  |
-| 27 | [Symmetric Matrix A Transpose A](#node-yqftgl5) |  |
-| 28 | [Tính khả nghịch](#node-gha3tsf) |  |
-| 29 | [Least Squares Normal Equations](#node-0mymuub) |  |
-| 30 | [Least Squares Normal Equation](#node-7al9iez) |  |
-| 31 | [Normal Equations for Least Squares](#node-wmm3bkn) |  |
-| 32 | [Normal Equations for Least Squares](#node-30t8kt0) |  |
-| 33 | [Ma trận không khả nghịch](#node-bvqfsbw) |  |
-| 34 | [Rank of Matrix Product A Transpose A](#node-0jz8zbz) |  |
-| 35 | [Nullspace và Rank của AᵀA](#node-35vs8p7) |  |
-| 36 | [Invertibility of Aᵀ A](#node-3l4hkq3) |  |
-| 37 | [Tính chất ma trận AᵀA](#node-qfmvh45) |  |
+| | **Introduction — Orthogonality of subspaces** · Mở đầu — Trực giao của các không gian con | |
+| 1 | [Introduction — goal: orthogonal vector spaces](#node-meitfuf)<br><sub>Mở đầu — mục tiêu: các không gian vector trực giao</sub> | [▶ Video 1](https://www.youtube.com/watch?v=GomcsySSQCw)<br><sub>Tại sao row space và null space luôn trực giao với nhau?</sub> |
+| 2 | [Introduction — overview: orthogonality of the four subspaces](#node-q0ahb9j)<br><sub>Mở đầu — tổng quan: tính trực giao của bốn không gian con</sub> |  |
+| | **Orthogonal vectors and the Pythagorean theorem** · Vector trực giao và định lý Pythagoras | |
+| 3 | [Orthogonal vectors — definition: dot product equals zero](#node-hhd9hzt)<br><sub>Vector trực giao — định nghĩa: tích vô hướng bằng 0</sub> |  |
+| 4 | [Orthogonal vectors — question: connection to Pythagorean theorem](#node-h3x2z1w)<br><sub>Vector trực giao — câu hỏi: mối liên hệ với định lý Pythagoras</sub> |  |
+| 5 | [Orthogonal vectors — length squared of a vector](#node-8p6a4lu)<br><sub>Vector trực giao — bình phương độ dài của vector</sub> |  |
+| 6 | [Orthogonal vectors — expressing length squared as xᵀx](#node-to2gtb3)<br><sub>Vector trực giao — biểu diễn bình phương độ dài qua xᵀx</sub> |  |
+| 7 | [Orthogonal vectors — example of two orthogonal vectors](#node-qso6by9)<br><sub>Vector trực giao — ví dụ về hai vector trực giao</sub> |  |
+| 8 | [Orthogonal vectors — expanding the length squared \|\|x+y\|\|²](#node-bre0ecl)<br><sub>Vector trực giao — khai triển bình phương độ dài \|\|x+y\|\|²</sub> |  |
+| 9 | [Orthogonal vectors — deriving xᵀy = 0 from Pythagoras](#node-v5cm2dp)<br><sub>Vector trực giao — suy ra xᵀy = 0 từ định lý Pythagoras</sub> |  |
+| 10 | [Orthogonal vectors — zero vector is orthogonal to every vector](#node-drf45f3)<br><sub>Vector trực giao — vector không trực giao với mọi vector</sub> |  |
+| | **Definition and examples of orthogonal subspaces** · Định nghĩa và ví dụ về không gian con trực giao | |
+| 11 | [Orthogonal subspaces — question: are wall and floor orthogonal subspaces?](#node-vmuk5yp)<br><sub>Không gian con trực giao — câu hỏi: tường và sàn có trực giao?</sub> |  |
+| 12 | [Orthogonal subspaces — definition: every vector orthogonal to each other](#node-pvr3bqz)<br><sub>Không gian con trực giao — định nghĩa: mọi vector đều trực giao</sub> |  |
+| 13 | [Orthogonal subspaces — intersection of orthogonal subspaces is only {0}](#node-cp4pwd5)<br><sub>Không gian con trực giao — giao của các không gian trực giao chỉ là {0}</sub> |  |
+| 14 | [Orthogonal subspaces — examples of orthogonal subspaces in R²](#node-9jgxsbm)<br><sub>Không gian con trực giao — các ví dụ về không gian trực giao trong R²</sub> |  |
+| | **Orthogonality of the four fundamental subspaces** · Tính trực giao của bốn không gian con cơ bản | |
+| 15 | [Fundamental subspaces — statement: row space is orthogonal to nullspace](#node-p3x0mh4)<br><sub>Không gian con cơ bản — phát biểu: không gian hàng trực giao không gian null</sub> |  |
+| 16 | [Fundamental subspaces — proof: row view of Ax = 0](#node-jw7843g)<br><sub>Không gian con cơ bản — chứng minh: góc nhìn hàng của Ax = 0</sub> |  |
+| 17 | [Fundamental subspaces — confirmation: row space ⊥ nullspace](#node-u3tyh6t)<br><sub>Không gian con cơ bản — xác nhận: không gian hàng ⊥ không gian null</sub> |  |
+| 18 | [Fundamental subspaces — proof: column space ⊥ left nullspace](#node-h8zlxjg)<br><sub>Không gian con cơ bản — chứng minh: không gian cột ⊥ không gian null trái</sub> |  |
+| 19 | [Fundamental subspaces — orthogonal pairs decomposition of Rⁿ and Rᵐ](#node-sb1dwsz)<br><sub>Không gian con cơ bản — các cặp trực giao phân chia Rⁿ và Rᵐ</sub> |  |
+| 20 | [Fundamental subspaces — dimensions must add up: r + (n - r) = n](#node-pojvq4a)<br><sub>Không gian con cơ bản — tổng số chiều phải bằng n: r + (n - r) = n</sub> | [▶ Video 2](https://www.youtube.com/watch?v=53VJU032wbM)<br><sub>Row space và null space có thể cùng là đường thẳng không?</sub> |
+| 21 | [Fundamental subspaces — example: rank-1 matrix with line and plane](#node-wm23y80)<br><sub>Không gian con cơ bản — ví dụ: ma trận hạng 1 gồm đường và mặt phẳng</sub> |  |
+| 22 | [Fundamental subspaces — geometric view: normal vector and nullspace plane](#node-mp2yafb)<br><sub>Không gian con cơ bản — góc nhìn hình học: pháp tuyến và mặt phẳng null</sub> |  |
+| 23 | [Fundamental subspaces — definition: orthogonal complements in Rⁿ](#node-7q5uw9k)<br><sub>Không gian con cơ bản — định nghĩa: phần bù trực giao trong Rⁿ</sub> |  |
+| | **Motivation for least squares and normal equations** · Động lực cho bình phương tối thiểu và phương trình chuẩn tắc | |
+| 24 | [Normal equations — problem: inconsistent Ax = b when m n](#node-wrqltex)<br><sub>Phương trình chuẩn tắc — vấn đề: ax = b vô nghiệm khi m n</sub> | [▶ Video 3](https://www.youtube.com/watch?v=gkxPk7hBGNE)<br><sub>Khi Ax=b vô nghiệm, điều kiện nào để A^T A khả nghịch?</sub> |
+| 25 | [Normal equations — why discarding equations is an undesirable strategy](#node-eyrvns1)<br><sub>Phương trình chuẩn tắc — vì sao vứt bớt phương trình là cách tồi</sub> |  |
+| 26 | [Normal equations — properties of AᵀA: square and symmetric](#node-kuaxxp9)<br><sub>Phương trình chuẩn tắc — tính chất của AᵀA: vuông và đối xứng</sub> |  |
+| 27 | [Normal equations — proof: (AᵀA)ᵀ = AᵀA](#node-yqftgl5)<br><sub>Phương trình chuẩn tắc — chứng minh: (AᵀA)ᵀ = AᵀA</sub> |  |
+| 28 | [Normal equations — question: is AᵀA invertible?](#node-gha3tsf)<br><sub>Phương trình chuẩn tắc — câu hỏi: ma trận AᵀA có khả nghịch không?</sub> |  |
+| 29 | [Normal equations — motivation: multiplying Ax = b by Aᵀ](#node-0mymuub)<br><sub>Phương trình chuẩn tắc — động lực: nhân hai vế Ax = b với Aᵀ</sub> |  |
+| 30 | [Normal equations — formulation: normal equation AᵀAx̂ = Aᵀb](#node-7al9iez)<br><sub>Phương trình chuẩn tắc — công thức: phương trình chuẩn tắc AᵀAx̂ = Aᵀb</sub> |  |
+| | **Rank and invertibility of AᵀA** · Hạng và tính khả nghịch của AᵀA | |
+| 31 | [AᵀA invertibility — example: 3x2 matrix with rank 2](#node-wmm3bkn)<br><sub>Tính khả nghịch của AᵀA — ví dụ: ma trận 3x2 có hạng 2</sub> |  |
+| 32 | [AᵀA invertibility — computing AᵀA and finding it invertible](#node-30t8kt0)<br><sub>Tính khả nghịch của AᵀA — tính AᵀA và nhận thấy nó khả nghịch</sub> |  |
+| 33 | [AᵀA invertibility — counterexample: singular AᵀA when rank A is 1](#node-bvqfsbw)<br><sub>Tính khả nghịch của AᵀA — phản ví dụ: AᵀA suy biến khi hạng A bằng 1</sub> |  |
+| 34 | [AᵀA invertibility — theorem: rank(AᵀA) equals rank(A)](#node-0jz8zbz)<br><sub>Tính khả nghịch của AᵀA — định lý: hạng của AᵀA bằng hạng của A</sub> |  |
+| 35 | [AᵀA invertibility — key property: N(AᵀA) = N(A)](#node-35vs8p7)<br><sub>Tính khả nghịch của AᵀA — tính chất cốt lõi: N(AᵀA) = N(A)</sub> |  |
+| 36 | [AᵀA invertibility — equivalence: AᵀA is invertible iff A has independent columns](#node-3l4hkq3)<br><sub>Tính khả nghịch của AᵀA — tương đương: AᵀA khả nghịch khi các cột độc lập</sub> |  |
+| 37 | [AᵀA invertibility — preview of the role of AᵀA in projection](#node-qfmvh45)<br><sub>Tính khả nghịch của AᵀA — giới thiệu vai trò của AᵀA trong phép chiếu</sub> |  |
 
 </details>
 
@@ -62,7 +68,8 @@
 
 <a id="node-meitfuf"></a>
 
-## Không gian con trực giao
+## Introduction — goal: orthogonal vector spaces
+<sub>Mở đầu — mục tiêu: các không gian vector trực giao</sub>
 
 > ▶ **Video 1/3** bắt đầu ở note này (note 1/37) · [Video 2 ↓](#node-pojvq4a) · [🗺️ Bản đồ](#ban-do)
 
@@ -95,7 +102,8 @@
 
 <a id="node-q0ahb9j"></a>
 
-### Bốn không gian con trực giao
+### Introduction — overview: orthogonality of the four subspaces
+<sub>Mở đầu — tổng quan: tính trực giao của bốn không gian con</sub>
 
 <p align="center"><kbd><img src="assets/rlhdfb9izbs.png" width="80%"></kbd></p>
 
@@ -122,7 +130,8 @@
 
 <a id="node-hhd9hzt"></a>
 
-#### Hai vector trực giao
+#### Orthogonal vectors — definition: dot product equals zero
+<sub>Vector trực giao — định nghĩa: tích vô hướng bằng 0</sub>
 
 <p align="center"><kbd><img src="assets/vewfnh5n3m.png" width="80%"></kbd></p>
 
@@ -145,7 +154,8 @@
 
 <a id="node-h3x2z1w"></a>
 
-##### Vector vuông góc và Pythagoras
+##### Orthogonal vectors — question: connection to Pythagorean theorem
+<sub>Vector trực giao — câu hỏi: mối liên hệ với định lý Pythagoras</sub>
 
 <p align="center"><kbd><img src="assets/7w2fknh21gs.png" width="80%"></kbd></p>
 
@@ -167,7 +177,8 @@
 
 <a id="node-8p6a4lu"></a>
 
-###### Properties of Transpose Matrix A^T
+###### Orthogonal vectors — length squared of a vector
+<sub>Vector trực giao — bình phương độ dài của vector</sub>
 
 <p align="center"><kbd><img src="assets/ol4yte0s3qs.png" width="80%"></kbd></p>
 
@@ -194,7 +205,8 @@
 
 <a id="node-to2gtb3"></a>
 
-###### Biểu diễn chuẩn qua xᵀx
+###### Orthogonal vectors — expressing length squared as xᵀx
+<sub>Vector trực giao — biểu diễn bình phương độ dài qua xᵀx</sub>
 
 <p align="center"><kbd><img src="assets/5akqzowbay4.png" width="80%"></kbd></p>
 
@@ -205,7 +217,8 @@
 
 <a id="node-qso6by9"></a>
 
-###### Ví dụ vector trực giao
+###### Orthogonal vectors — example of two orthogonal vectors
+<sub>Vector trực giao — ví dụ về hai vector trực giao</sub>
 
 <p align="center"><kbd><img src="assets/1u957iq3xx7.png" width="80%"></kbd></p>
 
@@ -234,7 +247,8 @@
 
 <a id="node-bre0ecl"></a>
 
-###### Pythagorean Theorem in Linear Algebra
+###### Orthogonal vectors — expanding the length squared ||x+y||²
+<sub>Vector trực giao — khai triển bình phương độ dài ||x+y||²</sub>
 
 <p align="center"><kbd><img src="assets/zah494af62.png" width="80%"></kbd></p>
 
@@ -264,7 +278,8 @@
 
 <a id="node-v5cm2dp"></a>
 
-###### Pythagoras và tích vô hướng
+###### Orthogonal vectors — deriving xᵀy = 0 from Pythagoras
+<sub>Vector trực giao — suy ra xᵀy = 0 từ định lý Pythagoras</sub>
 
 <p align="center"><kbd><img src="assets/22nu6tm1ldk.png" width="80%"></kbd></p>
 
@@ -291,7 +306,8 @@
 
 <a id="node-drf45f3"></a>
 
-###### Trực giao của vector không
+###### Orthogonal vectors — zero vector is orthogonal to every vector
+<sub>Vector trực giao — vector không trực giao với mọi vector</sub>
 
 <p align="center"><kbd><img src="assets/lq3n18bvwhn.png" width="80%"></kbd></p>
 
@@ -317,7 +333,8 @@
 
 <a id="node-vmuk5yp"></a>
 
-###### Không gian con trực giao
+###### Orthogonal subspaces — question: are wall and floor orthogonal subspaces?
+<sub>Không gian con trực giao — câu hỏi: tường và sàn có trực giao?</sub>
 
 <p align="center"><kbd><img src="assets/uzev4fctsm.png" width="80%"></kbd></p>
 
@@ -344,7 +361,8 @@
 
 <a id="node-pvr3bqz"></a>
 
-###### Không gian con trực giao
+###### Orthogonal subspaces — definition: every vector orthogonal to each other
+<sub>Không gian con trực giao — định nghĩa: mọi vector đều trực giao</sub>
 
 <p align="center"><kbd><img src="assets/15u5dnomrqm.png" width="80%"></kbd></p>
 
@@ -368,7 +386,8 @@
 
 <a id="node-cp4pwd5"></a>
 
-###### Không gian con trực giao
+###### Orthogonal subspaces — intersection of orthogonal subspaces is only {0}
+<sub>Không gian con trực giao — giao của các không gian trực giao chỉ là {0}</sub>
 
 <p align="center"><kbd><img src="assets/bu6f3xuw22w.png" width="80%"></kbd></p>
 
@@ -404,7 +423,8 @@
 
 <a id="node-9jgxsbm"></a>
 
-###### Orthogonal subspace trong R2
+###### Orthogonal subspaces — examples of orthogonal subspaces in R²
+<sub>Không gian con trực giao — các ví dụ về không gian trực giao trong R²</sub>
 
 <p align="center"><kbd><img src="assets/f5wiv6uvmta.png" width="80%"></kbd></p>
 
@@ -441,7 +461,8 @@
 
 <a id="node-p3x0mh4"></a>
 
-###### Trực giao Rowspace và Nullspace
+###### Fundamental subspaces — statement: row space is orthogonal to nullspace
+<sub>Không gian con cơ bản — phát biểu: không gian hàng trực giao không gian null</sub>
 
 <p align="center"><kbd><img src="assets/lt4m5qneg0a.png" width="80%"></kbd></p>
 
@@ -471,7 +492,8 @@
 
 <a id="node-jw7843g"></a>
 
-###### Row space trực giao Nullspace
+###### Fundamental subspaces — proof: row view of Ax = 0
+<sub>Không gian con cơ bản — chứng minh: góc nhìn hàng của Ax = 0</sub>
 
 <p align="center"><kbd><img src="assets/8xbb95db7q.png" width="80%"></kbd></p>
 
@@ -551,7 +573,8 @@
 
 <a id="node-u3tyh6t"></a>
 
-###### Row Space trực giao Nullspace
+###### Fundamental subspaces — confirmation: row space ⊥ nullspace
+<sub>Không gian con cơ bản — xác nhận: không gian hàng ⊥ không gian null</sub>
 
 <p align="center"><kbd><img src="assets/y5y6z586op.png" width="80%"></kbd></p>
 
@@ -577,7 +600,8 @@
 
 <a id="node-h8zlxjg"></a>
 
-###### Orthogonality of Fundamental Subspaces
+###### Fundamental subspaces — proof: column space ⊥ left nullspace
+<sub>Không gian con cơ bản — chứng minh: không gian cột ⊥ không gian null trái</sub>
 
 <p align="center"><kbd><img src="assets/hjijrz0mwa5.png" width="80%"></kbd></p>
 
@@ -607,7 +631,8 @@
 
 <a id="node-sb1dwsz"></a>
 
-###### Bốn không gian con cơ bản
+###### Fundamental subspaces — orthogonal pairs decomposition of Rⁿ and Rᵐ
+<sub>Không gian con cơ bản — các cặp trực giao phân chia Rⁿ và Rᵐ</sub>
 
 <p align="center"><kbd><img src="assets/2q1ghk2ud6z.png" width="80%"></kbd></p>
 
@@ -646,7 +671,8 @@
 
 <a id="node-pojvq4a"></a>
 
-###### Số chiều Rowspace và Nullspace
+###### Fundamental subspaces — dimensions must add up: r + (n - r) = n
+<sub>Không gian con cơ bản — tổng số chiều phải bằng n: r + (n - r) = n</sub>
 
 > ▶ **Video 2/3** bắt đầu ở note này (note 20/37) · [↑ Video 1](#node-meitfuf) · [Video 3 ↓](#node-wrqltex) · [🗺️ Bản đồ](#ban-do)
 
@@ -685,7 +711,8 @@
 
 <a id="node-wm23y80"></a>
 
-###### Số chiều Rowspace và Nullspace
+###### Fundamental subspaces — example: rank-1 matrix with line and plane
+<sub>Không gian con cơ bản — ví dụ: ma trận hạng 1 gồm đường và mặt phẳng</sub>
 
 <p align="center"><kbd><img src="assets/mq6q62tsyt.png" width="80%"></kbd></p>
 
@@ -717,7 +744,8 @@
 
 <a id="node-mp2yafb"></a>
 
-###### Dimension of Matrix Nullspace
+###### Fundamental subspaces — geometric view: normal vector and nullspace plane
+<sub>Không gian con cơ bản — góc nhìn hình học: pháp tuyến và mặt phẳng null</sub>
 
 <p align="center"><kbd><img src="assets/z2tvt30yotk.png" width="80%"></kbd></p>
 
@@ -758,7 +786,8 @@
 
 <a id="node-7q5uw9k"></a>
 
-###### Phần bù trực giao trong R^n
+###### Fundamental subspaces — definition: orthogonal complements in Rⁿ
+<sub>Không gian con cơ bản — định nghĩa: phần bù trực giao trong Rⁿ</sub>
 
 <p align="center"><kbd><img src="assets/2zgcgkxe0mx.png" width="80%"></kbd></p>
 
@@ -786,7 +815,8 @@
 
 <a id="node-wrqltex"></a>
 
-###### Solving Ax=b With No Solution
+###### Normal equations — problem: inconsistent Ax = b when m n
+<sub>Phương trình chuẩn tắc — vấn đề: ax = b vô nghiệm khi m n</sub>
 
 > ▶ **Video 3/3** bắt đầu ở note này (note 24/37) · [↑ Video 2](#node-pojvq4a) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
@@ -834,7 +864,8 @@
 
 <a id="node-eyrvns1"></a>
 
-###### Ý tưởng loại bỏ phương trình
+###### Normal equations — why discarding equations is an undesirable strategy
+<sub>Phương trình chuẩn tắc — vì sao vứt bớt phương trình là cách tồi</sub>
 
 <p align="center"><kbd><img src="assets/8z7e5ppxnvb.png" width="80%"></kbd></p>
 
@@ -866,7 +897,8 @@
 
 <a id="node-kuaxxp9"></a>
 
-###### Matrix Multiplication A Transpose A
+###### Normal equations — properties of AᵀA: square and symmetric
+<sub>Phương trình chuẩn tắc — tính chất của AᵀA: vuông và đối xứng</sub>
 
 <p align="center"><kbd><img src="assets/m9qezlwotqo.png" width="80%"></kbd></p>
 
@@ -898,7 +930,8 @@
 
 <a id="node-yqftgl5"></a>
 
-###### Symmetric Matrix A Transpose A
+###### Normal equations — proof: (AᵀA)ᵀ = AᵀA
+<sub>Phương trình chuẩn tắc — chứng minh: (AᵀA)ᵀ = AᵀA</sub>
 
 <p align="center"><kbd><img src="assets/7np6fbubadb.png" width="80%"></kbd></p>
 
@@ -921,7 +954,8 @@
 
 <a id="node-gha3tsf"></a>
 
-###### Tính khả nghịch
+###### Normal equations — question: is AᵀA invertible?
+<sub>Phương trình chuẩn tắc — câu hỏi: ma trận AᵀA có khả nghịch không?</sub>
 
 <p align="center"><kbd><img src="assets/s5gasm7pwh.png" width="80%"></kbd></p>
 
@@ -944,7 +978,8 @@
 
 <a id="node-0mymuub"></a>
 
-###### Least Squares Normal Equations
+###### Normal equations — motivation: multiplying Ax = b by Aᵀ
+<sub>Phương trình chuẩn tắc — động lực: nhân hai vế Ax = b với Aᵀ</sub>
 
 <p align="center"><kbd><img src="assets/kcibi8tc8w.png" width="80%"></kbd></p>
 
@@ -978,7 +1013,8 @@
 
 <a id="node-7al9iez"></a>
 
-###### Least Squares Normal Equation
+###### Normal equations — formulation: normal equation AᵀAx̂ = Aᵀb
+<sub>Phương trình chuẩn tắc — công thức: phương trình chuẩn tắc AᵀAx̂ = Aᵀb</sub>
 
 <p align="center"><kbd><img src="assets/sri5jlz4kb.png" width="80%"></kbd></p>
 
@@ -1002,7 +1038,8 @@
 
 <a id="node-wmm3bkn"></a>
 
-###### Normal Equations for Least Squares
+###### AᵀA invertibility — example: 3x2 matrix with rank 2
+<sub>Tính khả nghịch của AᵀA — ví dụ: ma trận 3x2 có hạng 2</sub>
 
 <p align="center"><kbd><img src="assets/m3l6sddpvp8.png" width="80%"></kbd></p>
 
@@ -1029,7 +1066,8 @@
 
 <a id="node-30t8kt0"></a>
 
-###### Normal Equations for Least Squares
+###### AᵀA invertibility — computing AᵀA and finding it invertible
+<sub>Tính khả nghịch của AᵀA — tính AᵀA và nhận thấy nó khả nghịch</sub>
 
 <p align="center"><kbd><img src="assets/h09681vvdmg.png" width="80%"></kbd></p>
 
@@ -1059,13 +1097,14 @@
 > **💡 Deeper notes**
 > - Bản chất của tính chất này xuất phát từ việc $A$ và $A^T A$ có cùng không gian nghiệm: $N(A^T A) = N(A)$, do đó nếu $Ax = 0$ chỉ có nghiệm tầm thường $x = 0$ (cột độc lập tuyến tính) thì $A^T A x = 0$ cũng vậy, đảm bảo $A^T A$ khả nghịch.
 
-**🔗 See also:** [Invertibility of Aᵀ A](#node-3l4hkq3)
+**🔗 See also:** [AᵀA invertibility — equivalence: AᵀA is invertible iff A has independent columns](#node-3l4hkq3)
 
 <br>
 
 <a id="node-bvqfsbw"></a>
 
-###### Ma trận không khả nghịch
+###### AᵀA invertibility — counterexample: singular AᵀA when rank A is 1
+<sub>Tính khả nghịch của AᵀA — phản ví dụ: AᵀA suy biến khi hạng A bằng 1</sub>
 
 <p align="center"><kbd><img src="assets/rbe3ro3fe3j.png" width="80%"></kbd></p>
 
@@ -1089,7 +1128,8 @@
 
 <a id="node-0jz8zbz"></a>
 
-###### Rank of Matrix Product A Transpose A
+###### AᵀA invertibility — theorem: rank(AᵀA) equals rank(A)
+<sub>Tính khả nghịch của AᵀA — định lý: hạng của AᵀA bằng hạng của A</sub>
 
 <p align="center"><kbd><img src="assets/tq1x9etj3go.png" width="80%"></kbd></p>
 
@@ -1146,7 +1186,8 @@
 
 <a id="node-35vs8p7"></a>
 
-###### Nullspace và Rank của AᵀA
+###### AᵀA invertibility — key property: N(AᵀA) = N(A)
+<sub>Tính khả nghịch của AᵀA — tính chất cốt lõi: N(AᵀA) = N(A)</sub>
 
 <p align="center"><kbd><img src="assets/2pdzjt4h9e1.png" width="80%"></kbd></p>
 
@@ -1175,7 +1216,8 @@
 
 <a id="node-3l4hkq3"></a>
 
-###### Invertibility of Aᵀ A
+###### AᵀA invertibility — equivalence: AᵀA is invertible iff A has independent columns
+<sub>Tính khả nghịch của AᵀA — tương đương: AᵀA khả nghịch khi các cột độc lập</sub>
 
 <p align="center"><kbd><img src="assets/1o0i9aalgtn.png" width="80%"></kbd></p>
 
@@ -1222,13 +1264,14 @@
 > **💡 Deeper notes**
 > - Chứng minh xᵀAᵀAx = ||Ax||² = 0 suy ra Ax = 0 mặc định ma trận A có các phần tử thuộc trường số thực ℝ; đối với số phức ℂ, cần dùng ma trận liên hợp chuyển vị (Hermitian transpose Aᴴ) thay vì Aᵀ.
 
-**🔗 See also:** [Normal Equations for Least Squares](#node-30t8kt0) · [Tính khả nghịch của AᵀA](./lecture_16_projection_matrices_and_least_squares.md#node-ho17455)
+**🔗 See also:** [AᵀA invertibility — computing AᵀA and finding it invertible](#node-30t8kt0) · [Invertibility of AᵀA — proof (4/4): independent columns guarantee x = 0](./lecture_16_projection_matrices_and_least_squares.md#node-ho17455)
 
 <br>
 
 <a id="node-qfmvh45"></a>
 
-###### Tính chất ma trận AᵀA
+###### AᵀA invertibility — preview of the role of AᵀA in projection
+<sub>Tính khả nghịch của AᵀA — giới thiệu vai trò của AᵀA trong phép chiếu</sub>
 
 <p align="center"><kbd><img src="assets/v0zqqsjg2y.png" width="80%"></kbd></p>
 
