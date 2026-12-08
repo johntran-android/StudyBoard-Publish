@@ -8,51 +8,63 @@
 
 ### 🗺️ Bản đồ mục này
 
-**39 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**43 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-<details><summary>Bảng 39 note (bấm để mở)</summary>
+<details><summary>Bảng 43 note (bấm để mở)</summary>
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Phép biến đổi tuyến tính](#node-2ifu2ab) |
-| 2 | [Phép chiếu tuyến tính](#node-17j28cf) |
-| 3 | [Definition of Linear Transformation](#node-n59g2fq) |
-| 4 | [Phép chiếu tuyến tính](#node-2ewq5i7) |
-| 5 | [Linear Transformation Definition](#node-5ktt0ak) |
-| 6 | [Shifting the Plane by Vector](#node-w1s2trw) |
-| 7 | [Điều kiện T(0) = 0](#node-8mv83on) |
-| 8 | [Linear Transformations Definition and Examples](#node-zkwc39d) |
-| 9 | [Tính tuyến tính phép quay](#node-qb4rg1x) |
-| 10 | [Phép quay tuyến tính](#node-ddjs2et) |
-| 11 | [Biến đổi tuyến tính T(v)=Av](#node-4edxf5b) |
-| 12 | [Matrix as a Linear Transformation](#node-yyj98pn) |
-| 13 | [Phép biến đổi ma trận](#node-qni03lt) |
-| 14 | [Phép đối xứng trục x1](#node-x1h1ipi) |
-| 15 | [Linear Transformation và Ma trận A](#node-mmmf0ry) |
-| 16 | [Biến đổi tuyến tính R³-R²](#node-hq77v9o) |
-| 17 | [Thông tin xác định T(v)](#node-9m549zv) |
-| 18 | [Ánh xạ trên hệ cơ sở](#node-k383lp9) |
-| 19 | [Xác định T(v) từ cơ sở](#node-ejwe87r) |
-| 20 | [Bản chất tọa độ vector](#node-jwydmmm) |
-| 21 | [Tọa độ và cơ sở](#node-1xr0jg6) |
-| 22 | [Tọa độ theo cơ sở](#node-ha6l1ts) |
-| 23 | [Matrix of a Linear Transformation](#node-202axmm) |
-| 24 | [Ma trận biến đổi tuyến tính](#node-qq4gawx) |
-| 25 | [Ma trận phép chiếu](#node-tmk2dxd) |
-| 26 | [Ma trận biến đổi tọa độ](#node-obcha20) |
-| 27 | [Diagonal Matrix from Eigenvector Basis](#node-bq2tfnb) |
-| 28 | [Ma trận chiếu dạng chéo](#node-gpobtjy) |
-| 29 | [Ma trận chiếu Standard Basis](#node-qeuh56q) |
-| 30 | [Ma trận phép chiếu](#node-y66rkbv) |
-| 31 | [Cơ sở ma trận chiếu](#node-vfxfgb7) |
-| 32 | [Quy tắc tìm ma trận A](#node-pcg8p5q) |
-| 33 | [Cột của ma trận biến đổi](#node-91jmcck) |
-| 34 | [Ma trận biến đổi A](#node-b8webyn) |
-| 35 | [Ma trận phép chiếu](#node-yqgkqso) |
-| 36 | [Differentiation as a Linear Transformation](#node-k8fprb0) |
-| 37 | [Phép đạo hàm tuyến tính](#node-op1ny9h) |
-| 38 | [Matrix Representation of Differentiation](#node-4l7ui60) |
-| 39 | [Ma trận ánh xạ tuyến tính](#node-pqb9b9a) |
+| | **Definition of linear transformations** · Định nghĩa phép biến đổi tuyến tính |
+| 1 | [Linear transformation — motivation: linear transformations as the core concept](#node-2ifu2ab)<br><sub>Biến đổi tuyến tính — động lực: biến đổi tuyến tính là khái niệm cốt lõi</sub> |
+| 2 | [Linear transformation — example: projection as a mapping without matrices](#node-17j28cf)<br><sub>Biến đổi tuyến tính — ví dụ: phép chiếu là ánh xạ không cần ma trận</sub> |
+| 3 | [Linear transformation — definition: addition and scalar multiplication rules](#node-n59g2fq)<br><sub>Biến đổi tuyến tính — định nghĩa: quy tắc cộng và nhân vô hướng</sub> |
+| 4 | [Linear transformation — verification: projection preserves scaling and addition](#node-2ewq5i7)<br><sub>Biến đổi tuyến tính — kiểm tra: phép chiếu bảo toàn phép nhân và cộng</sub> |
+| 5 | [Linear transformation — meaning: preserving linear combinations T(cv+dw)](#node-5ktt0ak)<br><sub>Biến đổi tuyến tính — ý nghĩa: bảo toàn tổ hợp tuyến tính T(cv+dw)</sub> |
+| | **Non-examples and the zero condition** · Các phi ví dụ và điều kiện vector không |
+| 6 | [Non-examples — example 1: translation by a vector fails linearity](#node-w1s2trw)<br><sub>Phi ví dụ — ví dụ 1: phép tịnh tiến không có tính tuyến tính</sub> |
+| 7 | [Non-examples — condition: T(0) must equal 0](#node-8mv83on)<br><sub>Phi ví dụ — điều kiện: T(0) bắt buộc phải bằng 0</sub> |
+| 8 | [Non-examples — example 2: vector length fails linearity](#node-zkwc39d)<br><sub>Phi ví dụ — ví dụ 2: độ dài vector không có tính tuyến tính</sub> |
+| | **Geometric and matrix examples of transformations** · Các ví dụ hình học và ma trận của phép biến đổi |
+| 9 | [Transformation examples — example 1: rotation is a linear transformation](#node-qb4rg1x)<br><sub>Ví dụ biến đổi — ví dụ 1: phép quay là một biến đổi tuyến tính</sub> |
+| 10 | [Transformation examples — visualization: rotating every point of a house](#node-ddjs2et)<br><sub>Ví dụ biến đổi — hình dung: xoay toàn bộ các điểm của ngôi nhà</sub> |
+| 11 | [Transformation examples — example 2: matrix multiplication T(v) = Av](#node-4edxf5b)<br><sub>Ví dụ biến đổi — ví dụ 2: phép nhân ma trận T(v) = Av</sub> |
+| 12 | [Transformation examples — verification: av is linear, Av + b is affine](#node-yyj98pn)<br><sub>Ví dụ biến đổi — kiểm tra: av là tuyến tính, Av + b là afin</sub> |
+| 13 | [Transformation examples — meaning: transforming the entire space by A](#node-qni03lt)<br><sub>Ví dụ biến đổi — ý nghĩa: biến đổi toàn bộ không gian qua ma trận A</sub> |
+| 14 | [Transformation examples — example 3: reflection across the x1 axis](#node-x1h1ipi)<br><sub>Ví dụ biến đổi — ví dụ 3: phép đối xứng qua trục x1</sub> |
+| | **Determining a linear transformation on a basis** · Xác định phép biến đổi tuyến tính từ cơ sở |
+| 15 | [Action on a basis — goal: finding the matrix behind a transformation](#node-mmmf0ry)<br><sub>Tác động lên cơ sở — mục tiêu: tìm ma trận đứng sau phép biến đổi</sub> |
+| 16 | [Action on a basis — example: 2 by 3 matrix mapping R³ to R²](#node-hq77v9o)<br><sub>Tác động lên cơ sở — ví dụ: ma trận 2x3 ánh xạ R³ sang R²</sub> |
+| 17 | [Action on a basis — question: required information to determine T(v)](#node-9m549zv)<br><sub>Tác động lên cơ sở — câu hỏi: thông tin cần thiết để xác định T(v)</sub> |
+| 18 | [Action on a basis — derivation in R²: knowing T on basis determines T(v)](#node-k383lp9)<br><sub>Tác động lên cơ sở — dẫn xuất trong R²: biết T trên cơ sở xác định T(v)</sub> |
+| 19 | [Action on a basis — generalization: knowing T(v_i) on a basis of Rⁿ](#node-ejwe87r)<br><sub>Tác động lên cơ sở — tổng quát hóa: biết T(v_i) trên cơ sở của Rⁿ</sub> |
+| | **Coordinates and choice of basis** · Hệ tọa độ và sự lựa chọn cơ sở |
+| 20 | [Coordinates — definition: coordinates as coefficients in a basis expansion](#node-jwydmmm)<br><sub>Tọa độ — định nghĩa: tọa độ là các hệ số khai triển theo cơ sở</sub> |
+| 21 | [Coordinates — meaning: changing basis changes the coordinate vector](#node-1xr0jg6)<br><sub>Tọa độ — ý nghĩa: thay đổi cơ sở sẽ thay đổi vector tọa độ</sub> |
+| 22 | [Coordinates — default: standard basis i, j, k as default coordinates](#node-gutqt87)<br><sub>Tọa độ — mặc định: cơ sở chuẩn tắc là hệ tọa độ mặc định</sub> |
+| 23 | [Coordinates — alternative: eigenvector basis yields new coordinates](#node-ha6l1ts)<br><sub>Tọa độ — phương án khác: cơ sở vector riêng cho tọa độ mới</sub> |
+| | **Matrix of a projection transformation** · Ma trận của phép biến đổi chiếu |
+| 24 | [Projection matrix — setup: three steps to construct matrix A](#node-202axmm)<br><sub>Ma trận phép chiếu — thiết lập: ba bước để dựng ma trận A</sub> |
+| 25 | [Projection matrix — diagram: input basis to output basis mapping](#node-qq4gawx)<br><sub>Ma trận phép chiếu — sơ đồ: ánh xạ từ cơ sở đầu vào sang đầu ra</sub> |
+| 26 | [Projection matrix — example: projection onto a line in R²](#node-tmk2dxd)<br><sub>Ma trận phép chiếu — ví dụ: phép chiếu lên đường thẳng trong R²</sub> |
+| 27 | [Projection matrix — computation: transforming coordinates in eigenvector basis](#node-7cjvh7f)<br><sub>Ma trận phép chiếu — tính toán: biến đổi tọa độ theo cơ sở vector riêng</sub> |
+| 28 | [Projection matrix — result: diagonal matrix with eigenvalues 1 and 0](#node-obcha20)<br><sub>Ma trận phép chiếu — kết quả: ma trận đường chéo với trị riêng 1 và 0</sub> |
+| 29 | [Projection matrix — insight: eigenvector basis produces diagonal matrix Λ](#node-bq2tfnb)<br><sub>Ma trận phép chiếu — nhận xét: cơ sở vector riêng tạo ra ma trận chéo Λ</sub> |
+| 30 | [Projection matrix — summary: matrix representation in eigenvector basis](#node-edkybc4)<br><sub>Ma trận phép chiếu — tóm tắt: biểu diễn ma trận theo cơ sở vector riêng</sub> |
+| 31 | [Projection matrix — analysis: why only eigenvectors yield a diagonal matrix](#node-gpobtjy)<br><sub>Ma trận phép chiếu — phân tích: vì sao chỉ vector riêng mới cho ma trận chéo</sub> |
+| 32 | [Projection matrix — comparison: projection matrix in standard basis](#node-qeuh56q)<br><sub>Ma trận phép chiếu — so sánh: ma trận chiếu theo cơ sở chuẩn tắc</sub> |
+| 33 | [Projection matrix — formula: projection matrix P = aaᵀ / aᵀa](#node-y66rkbv)<br><sub>Ma trận phép chiếu — công thức: ma trận chiếu P = aaᵀ / aᵀa</sub> |
+| 34 | [Projection matrix — trade-off: standard basis vs eigenvector basis](#node-vfxfgb7)<br><sub>Ma trận phép chiếu — đánh đổi: cơ sở chuẩn tắc và cơ sở vector riêng</sub> |
+| | **General recipe for the matrix of a transformation** · Quy tắc tổng quát tìm ma trận của phép biến đổi |
+| 35 | [Construction recipe — column 1: expressing T(v1) in output basis](#node-pcg8p5q)<br><sub>Quy tắc dựng ma trận — cột 1: biểu diễn T(v1) theo cơ sở đầu ra</sub> |
+| 36 | [Construction recipe — column 2: expressing T(v2) in output basis](#node-91jmcck)<br><sub>Quy tắc dựng ma trận — cột 2: biểu diễn T(v2) theo cơ sở đầu ra</sub> |
+| 37 | [Construction recipe — meaning: matrix maps input coordinates to output coordinates](#node-x290g51)<br><sub>Quy tắc dựng ma trận — ý nghĩa: ma trận biến đổi tọa độ vào thành tọa độ ra</sub> |
+| 38 | [Construction recipe — justification: why column recipe transforms every vector](#node-b8webyn)<br><sub>Quy tắc dựng ma trận — giải thích: vì sao quy tắc cột biến đổi mọi vector</sub> |
+| 39 | [Construction recipe — example: standard input basis with eigenvector output basis](#node-yqgkqso)<br><sub>Quy tắc dựng ma trận — ví dụ: cơ sở chuẩn đầu vào với cơ sở riêng đầu ra</sub> |
+| | **Differentiation as a linear transformation** · Phép đạo hàm dưới dạng biến đổi tuyến tính |
+| 40 | [Derivative transformation — setup: polynomial spaces and basis choice](#node-k8fprb0)<br><sub>Biến đổi đạo hàm — thiết lập: không gian đa thức và lựa chọn cơ sở</sub> |
+| 41 | [Derivative transformation — property: linearity of the derivative operator](#node-op1ny9h)<br><sub>Biến đổi đạo hàm — tính chất: tính tuyến tính của toán tử đạo hàm</sub> |
+| 42 | [Derivative transformation — computation: constructing the 2 by 3 differentiation matrix](#node-4l7ui60)<br><sub>Biến đổi đạo hàm — tính toán: dựng ma trận đạo hàm kích thước 2x3</sub> |
+| 43 | [Derivative transformation — conclusion: verification of the derivative matrix](#node-pqb9b9a)<br><sub>Biến đổi đạo hàm — kết luận: kiểm chứng ma trận đạo hàm</sub> |
 
 </details>
 
@@ -64,7 +76,8 @@
 
 <a id="node-2ifu2ab"></a>
 
-## Phép biến đổi tuyến tính
+## Linear transformation — motivation: linear transformations as the core concept
+<sub>Biến đổi tuyến tính — động lực: biến đổi tuyến tính là khái niệm cốt lõi</sub>
 
 <p align="center"><kbd><img src="assets/mjfuj5aueef.png" width="80%"></kbd></p>
 
@@ -76,7 +89,8 @@
 
 <a id="node-17j28cf"></a>
 
-### Phép chiếu tuyến tính
+### Linear transformation — example: projection as a mapping without matrices
+<sub>Biến đổi tuyến tính — ví dụ: phép chiếu là ánh xạ không cần ma trận</sub>
 
 <p align="center"><kbd><img src="assets/fuwzo5ed4e.png" width="80%"></kbd></p>
 
@@ -94,7 +108,8 @@
 
 <a id="node-n59g2fq"></a>
 
-#### Definition of Linear Transformation
+#### Linear transformation — definition: addition and scalar multiplication rules
+<sub>Biến đổi tuyến tính — định nghĩa: quy tắc cộng và nhân vô hướng</sub>
 
 <p align="center"><kbd><img src="assets/v72h6gqkuu9.png" width="80%"></kbd></p>
 
@@ -114,7 +129,8 @@
 
 <a id="node-2ewq5i7"></a>
 
-##### Phép chiếu tuyến tính
+##### Linear transformation — verification: projection preserves scaling and addition
+<sub>Biến đổi tuyến tính — kiểm tra: phép chiếu bảo toàn phép nhân và cộng</sub>
 
 <p align="center"><kbd><img src="assets/slal7csf6j.png" width="80%"></kbd></p>
 
@@ -127,7 +143,8 @@
 
 <a id="node-5ktt0ak"></a>
 
-###### Linear Transformation Definition
+###### Linear transformation — meaning: preserving linear combinations T(cv+dw)
+<sub>Biến đổi tuyến tính — ý nghĩa: bảo toàn tổ hợp tuyến tính T(cv+dw)</sub>
 
 <p align="center"><kbd><img src="assets/krgme07db78.png" width="80%"></kbd></p>
 
@@ -173,7 +190,8 @@
 
 <a id="node-w1s2trw"></a>
 
-###### Shifting the Plane by Vector
+###### Non-examples — example 1: translation by a vector fails linearity
+<sub>Phi ví dụ — ví dụ 1: phép tịnh tiến không có tính tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/3py7yheu4jp.png" width="80%"></kbd></p>
 
@@ -191,7 +209,8 @@
 
 <a id="node-8mv83on"></a>
 
-###### Điều kiện T(0) = 0
+###### Non-examples — condition: T(0) must equal 0
+<sub>Phi ví dụ — điều kiện: T(0) bắt buộc phải bằng 0</sub>
 
 <p align="center"><kbd><img src="assets/ko6x3qhiusp.png" width="80%"></kbd></p>
 
@@ -220,7 +239,8 @@
 
 <a id="node-zkwc39d"></a>
 
-###### Linear Transformations Definition and Examples
+###### Non-examples — example 2: vector length fails linearity
+<sub>Phi ví dụ — ví dụ 2: độ dài vector không có tính tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/qujkrh3jt6k.png" width="80%"></kbd></p>
 
@@ -256,7 +276,8 @@
 
 <a id="node-qb4rg1x"></a>
 
-###### Tính tuyến tính phép quay
+###### Transformation examples — example 1: rotation is a linear transformation
+<sub>Ví dụ biến đổi — ví dụ 1: phép quay là một biến đổi tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/l1natn53jnd.png" width="80%"></kbd></p>
 
@@ -280,7 +301,8 @@
 
 <a id="node-ddjs2et"></a>
 
-###### Phép quay tuyến tính
+###### Transformation examples — visualization: rotating every point of a house
+<sub>Ví dụ biến đổi — hình dung: xoay toàn bộ các điểm của ngôi nhà</sub>
 
 <p align="center"><kbd><img src="assets/5g5yw9z175.png" width="80%"></kbd></p>
 
@@ -293,7 +315,8 @@
 
 <a id="node-4edxf5b"></a>
 
-###### Biến đổi tuyến tính T(v)=Av
+###### Transformation examples — example 2: matrix multiplication T(v) = Av
+<sub>Ví dụ biến đổi — ví dụ 2: phép nhân ma trận T(v) = Av</sub>
 
 <p align="center"><kbd><img src="assets/9iveoieqtl.png" width="80%"></kbd></p>
 
@@ -312,7 +335,8 @@
 
 <a id="node-yyj98pn"></a>
 
-###### Matrix as a Linear Transformation
+###### Transformation examples — verification: av is linear, Av + b is affine
+<sub>Ví dụ biến đổi — kiểm tra: av là tuyến tính, Av + b là afin</sub>
 
 <p align="center"><kbd><img src="assets/plrwimz3lpl.png" width="80%"></kbd></p>
 
@@ -365,7 +389,8 @@
 
 <a id="node-qni03lt"></a>
 
-###### Phép biến đổi ma trận
+###### Transformation examples — meaning: transforming the entire space by A
+<sub>Ví dụ biến đổi — ý nghĩa: biến đổi toàn bộ không gian qua ma trận A</sub>
 
 <p align="center"><kbd><img src="assets/ez1aki24bf.png" width="80%"></kbd></p>
 
@@ -377,7 +402,8 @@
 
 <a id="node-x1h1ipi"></a>
 
-###### Phép đối xứng trục x1
+###### Transformation examples — example 3: reflection across the x1 axis
+<sub>Ví dụ biến đổi — ví dụ 3: phép đối xứng qua trục x1</sub>
 
 <p align="center"><kbd><img src="assets/6dzp0r6zd46.png" width="80%"></kbd></p>
 
@@ -434,7 +460,8 @@
 
 <a id="node-mmmf0ry"></a>
 
-###### Linear Transformation và Ma trận A
+###### Action on a basis — goal: finding the matrix behind a transformation
+<sub>Tác động lên cơ sở — mục tiêu: tìm ma trận đứng sau phép biến đổi</sub>
 
 <p align="center"><kbd><img src="assets/8yrxy1b2ayi.png" width="80%"></kbd></p>
 
@@ -447,7 +474,8 @@
 
 <a id="node-hq77v9o"></a>
 
-###### Biến đổi tuyến tính R³-R²
+###### Action on a basis — example: 2 by 3 matrix mapping R³ to R²
+<sub>Tác động lên cơ sở — ví dụ: ma trận 2x3 ánh xạ R³ sang R²</sub>
 
 <p align="center"><kbd><img src="assets/7pcmtzgub0o.png" width="80%"></kbd></p>
 
@@ -507,7 +535,8 @@
 
 <a id="node-9m549zv"></a>
 
-###### Thông tin xác định T(v)
+###### Action on a basis — question: required information to determine T(v)
+<sub>Tác động lên cơ sở — câu hỏi: thông tin cần thiết để xác định T(v)</sub>
 
 <p align="center"><kbd><img src="assets/5eooeubsl9m.png" width="80%"></kbd></p>
 
@@ -538,7 +567,8 @@
 
 <a id="node-k383lp9"></a>
 
-###### Ánh xạ trên hệ cơ sở
+###### Action on a basis — derivation in R²: knowing T on basis determines T(v)
+<sub>Tác động lên cơ sở — dẫn xuất trong R²: biết T trên cơ sở xác định T(v)</sub>
 
 <p align="center"><kbd><img src="assets/lppxvd00vdo.png" width="80%"></kbd></p>
 
@@ -575,7 +605,8 @@
 
 <a id="node-ejwe87r"></a>
 
-###### Xác định T(v) từ cơ sở
+###### Action on a basis — generalization: knowing T(v_i) on a basis of Rⁿ
+<sub>Tác động lên cơ sở — tổng quát hóa: biết T(v_i) trên cơ sở của Rⁿ</sub>
 
 <p align="center"><kbd><img src="assets/mt1s3k96iqb.png" width="80%"></kbd></p>
 
@@ -622,7 +653,8 @@
 
 <a id="node-jwydmmm"></a>
 
-###### Bản chất tọa độ vector
+###### Coordinates — definition: coordinates as coefficients in a basis expansion
+<sub>Tọa độ — định nghĩa: tọa độ là các hệ số khai triển theo cơ sở</sub>
 
 <p align="center"><kbd><img src="assets/u9jajhi9we8.png" width="80%"></kbd></p>
 
@@ -655,7 +687,8 @@
 
 <a id="node-1xr0jg6"></a>
 
-###### Tọa độ và cơ sở
+###### Coordinates — meaning: changing basis changes the coordinate vector
+<sub>Tọa độ — ý nghĩa: thay đổi cơ sở sẽ thay đổi vector tọa độ</sub>
 
 <p align="center"><kbd><img src="assets/56sxvp81dyr.png" width="80%"></kbd></p>
 
@@ -680,6 +713,9 @@
 <br>
 
 <a id="node-gutqt87"></a>
+
+###### Coordinates — default: standard basis i, j, k as default coordinates
+<sub>Tọa độ — mặc định: cơ sở chuẩn tắc là hệ tọa độ mặc định</sub>
 
 <p align="center"><kbd><img src="assets/uqxg5iti8b.png" width="80%"></kbd></p>
 
@@ -717,7 +753,8 @@
 
 <a id="node-ha6l1ts"></a>
 
-###### Tọa độ theo cơ sở
+###### Coordinates — alternative: eigenvector basis yields new coordinates
+<sub>Tọa độ — phương án khác: cơ sở vector riêng cho tọa độ mới</sub>
 
 <p align="center"><kbd><img src="assets/hogcqf5nz99.png" width="80%"></kbd></p>
 
@@ -746,7 +783,8 @@
 
 <a id="node-202axmm"></a>
 
-###### Matrix of a Linear Transformation
+###### Projection matrix — setup: three steps to construct matrix A
+<sub>Ma trận phép chiếu — thiết lập: ba bước để dựng ma trận A</sub>
 
 <p align="center"><kbd><img src="assets/90fbw3w7086.png" width="80%"></kbd></p>
 
@@ -779,7 +817,8 @@
 
 <a id="node-qq4gawx"></a>
 
-###### Ma trận biến đổi tuyến tính
+###### Projection matrix — diagram: input basis to output basis mapping
+<sub>Ma trận phép chiếu — sơ đồ: ánh xạ từ cơ sở đầu vào sang đầu ra</sub>
 
 <p align="center"><kbd><img src="assets/s5h4on6up5.png" width="80%"></kbd></p>
 
@@ -787,7 +826,8 @@
 
 <a id="node-tmk2dxd"></a>
 
-###### Ma trận phép chiếu
+###### Projection matrix — example: projection onto a line in R²
+<sub>Ma trận phép chiếu — ví dụ: phép chiếu lên đường thẳng trong R²</sub>
 
 <p align="center"><kbd><img src="assets/kfexmm893jb.png" width="80%"></kbd></p>
 
@@ -815,6 +855,9 @@
 <br>
 
 <a id="node-7cjvh7f"></a>
+
+###### Projection matrix — computation: transforming coordinates in eigenvector basis
+<sub>Ma trận phép chiếu — tính toán: biến đổi tọa độ theo cơ sở vector riêng</sub>
 
 <p align="center"><kbd><img src="assets/l6y49kysspr.png" width="80%"></kbd></p>
 
@@ -883,7 +926,8 @@
 
 <a id="node-obcha20"></a>
 
-###### Ma trận biến đổi tọa độ
+###### Projection matrix — result: diagonal matrix with eigenvalues 1 and 0
+<sub>Ma trận phép chiếu — kết quả: ma trận đường chéo với trị riêng 1 và 0</sub>
 
 <p align="center"><kbd><img src="assets/cxvcf2tlwyf.png" width="80%"></kbd></p>
 
@@ -895,13 +939,14 @@
 >
 > Nhận xét nó là diagonal matrix**
 
-**🔗 See also:** [linked note](#node-x290g51)
+**🔗 See also:** [Construction recipe — meaning: matrix maps input coordinates to output coordinates](#node-x290g51)
 
 <br>
 
 <a id="node-bq2tfnb"></a>
 
-###### Diagonal Matrix from Eigenvector Basis
+###### Projection matrix — insight: eigenvector basis produces diagonal matrix Λ
+<sub>Ma trận phép chiếu — nhận xét: cơ sở vector riêng tạo ra ma trận chéo Λ</sub>
 
 <p align="center"><kbd><img src="assets/q9khpjgt0z.png" width="80%"></kbd></p>
 
@@ -1002,11 +1047,14 @@
 > project mọi điểm bất kì lên line vì A đã project đúng hai
 > basis vector rồi.**
 
-**🔗 See also:** [Matrix in Eigenvector Basis](./lecture_31_change_of_basis_image_compression.md#node-3y08di6)
+**🔗 See also:** [Eigenvector basis — diagonal representation in eigenvector basis](./lecture_31_change_of_basis_image_compression.md#node-3y08di6)
 
 <br>
 
 <a id="node-edkybc4"></a>
+
+###### Projection matrix — summary: matrix representation in eigenvector basis
+<sub>Ma trận phép chiếu — tóm tắt: biểu diễn ma trận theo cơ sở vector riêng</sub>
 
 <p align="center"><kbd><img src="assets/zxoh9nrvbei.png" width="80%"></kbd></p>
 
@@ -1029,7 +1077,8 @@
 
 <a id="node-gpobtjy"></a>
 
-###### Ma trận chiếu dạng chéo
+###### Projection matrix — analysis: why only eigenvectors yield a diagonal matrix
+<sub>Ma trận phép chiếu — phân tích: vì sao chỉ vector riêng mới cho ma trận chéo</sub>
 
 <p align="center"><kbd><img src="assets/28zb5c536a5.png" width="80%"></kbd></p>
 
@@ -1076,7 +1125,8 @@
 
 <a id="node-qeuh56q"></a>
 
-###### Ma trận chiếu Standard Basis
+###### Projection matrix — comparison: projection matrix in standard basis
+<sub>Ma trận phép chiếu — so sánh: ma trận chiếu theo cơ sở chuẩn tắc</sub>
 
 <p align="center"><kbd><img src="assets/c8qandw5ksj.png" width="80%"></kbd></p>
 
@@ -1114,7 +1164,8 @@
 
 <a id="node-y66rkbv"></a>
 
-###### Ma trận phép chiếu
+###### Projection matrix — formula: projection matrix P = aaᵀ / aᵀa
+<sub>Ma trận phép chiếu — công thức: ma trận chiếu P = aaᵀ / aᵀa</sub>
 
 <p align="center"><kbd><img src="assets/eaa8hwiru9s.png" width="80%"></kbd></p>
 
@@ -1134,7 +1185,8 @@
 
 <a id="node-vfxfgb7"></a>
 
-###### Cơ sở ma trận chiếu
+###### Projection matrix — trade-off: standard basis vs eigenvector basis
+<sub>Ma trận phép chiếu — đánh đổi: cơ sở chuẩn tắc và cơ sở vector riêng</sub>
 
 <p align="center"><kbd><img src="assets/4yzbw3xe02n.png" width="80%"></kbd></p>
 
@@ -1158,7 +1210,8 @@
 
 <a id="node-pcg8p5q"></a>
 
-###### Quy tắc tìm ma trận A
+###### Construction recipe — column 1: expressing T(v1) in output basis
+<sub>Quy tắc dựng ma trận — cột 1: biểu diễn T(v1) theo cơ sở đầu ra</sub>
 
 <p align="center"><kbd><img src="assets/q82khyyne0h.png" width="80%"></kbd></p>
 
@@ -1192,13 +1245,14 @@
 >
 > Thì **coefficient đó chính là cột thứ nhất của A: [a11, a21..]**
 
-**🔗 See also:** [linked note](./lecture_31_change_of_basis_image_compression.md#node-576moj7)
+**🔗 See also:** [Matrix of transformation — columns of A from coordinates of T(vᵢ)](./lecture_31_change_of_basis_image_compression.md#node-576moj7)
 
 <br>
 
 <a id="node-91jmcck"></a>
 
-###### Cột của ma trận biến đổi
+###### Construction recipe — column 2: expressing T(v2) in output basis
+<sub>Quy tắc dựng ma trận — cột 2: biểu diễn T(v2) theo cơ sở đầu ra</sub>
 
 <p align="center"><kbd><img src="assets/qq8bny5fp79.png" width="80%"></kbd></p>
 
@@ -1219,6 +1273,9 @@
 
 <a id="node-x290g51"></a>
 
+###### Construction recipe — meaning: matrix maps input coordinates to output coordinates
+<sub>Quy tắc dựng ma trận — ý nghĩa: ma trận biến đổi tọa độ vào thành tọa độ ra</sub>
+
 <p align="center"><kbd><img src="assets/p3q8bdfhmz8.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -1233,13 +1290,14 @@
 > matrix A trong ví dụ projection lên line hồi nãy mà khi đó là
 > ta chỉ đoán giá trị của A vì đây là trường hợp đơn giản
 
-**🔗 See also:** [Ma trận biến đổi tọa độ](#node-obcha20)
+**🔗 See also:** [Projection matrix — result: diagonal matrix with eigenvalues 1 and 0](#node-obcha20)
 
 <br>
 
 <a id="node-b8webyn"></a>
 
-###### Ma trận biến đổi A
+###### Construction recipe — justification: why column recipe transforms every vector
+<sub>Quy tắc dựng ma trận — giải thích: vì sao quy tắc cột biến đổi mọi vector</sub>
 
 <p align="center"><kbd><img src="assets/mqxmov0pph.png" width="80%"></kbd></p>
 
@@ -1308,7 +1366,8 @@
 
 <a id="node-yqgkqso"></a>
 
-###### Ma trận phép chiếu
+###### Construction recipe — example: standard input basis with eigenvector output basis
+<sub>Quy tắc dựng ma trận — ví dụ: cơ sở chuẩn đầu vào với cơ sở riêng đầu ra</sub>
 
 <p align="center"><kbd><img src="assets/gvfnmw36fhr.png" width="80%"></kbd></p>
 
@@ -1331,7 +1390,8 @@
 
 <a id="node-k8fprb0"></a>
 
-###### Differentiation as a Linear Transformation
+###### Derivative transformation — setup: polynomial spaces and basis choice
+<sub>Biến đổi đạo hàm — thiết lập: không gian đa thức và lựa chọn cơ sở</sub>
 
 <p align="center"><kbd><img src="assets/5fledrrsvpa.png" width="80%"></kbd></p>
 
@@ -1365,7 +1425,8 @@
 
 <a id="node-op1ny9h"></a>
 
-###### Phép đạo hàm tuyến tính
+###### Derivative transformation — property: linearity of the derivative operator
+<sub>Biến đổi đạo hàm — tính chất: tính tuyến tính của toán tử đạo hàm</sub>
 
 <p align="center"><kbd><img src="assets/y0n1d53ke5e.png" width="80%"></kbd></p>
 
@@ -1382,7 +1443,8 @@
 
 <a id="node-4l7ui60"></a>
 
-###### Matrix Representation of Differentiation
+###### Derivative transformation — computation: constructing the 2 by 3 differentiation matrix
+<sub>Biến đổi đạo hàm — tính toán: dựng ma trận đạo hàm kích thước 2x3</sub>
 
 <p align="center"><kbd><img src="assets/wobak4q23x9.png" width="80%"></kbd></p>
 
@@ -1422,7 +1484,8 @@
 
 <a id="node-pqb9b9a"></a>
 
-###### Ma trận ánh xạ tuyến tính
+###### Derivative transformation — conclusion: verification of the derivative matrix
+<sub>Biến đổi đạo hàm — kết luận: kiểm chứng ma trận đạo hàm</sub>
 
 <p align="center"><kbd><img src="assets/ji7j2ff4oh.png" width="80%"></kbd></p>
 
