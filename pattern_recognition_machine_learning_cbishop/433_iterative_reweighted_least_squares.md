@@ -676,7 +676,7 @@
 > **💡 Deeper notes**
 > - Nếu dữ liệu tách biệt tuyến tính (linearly separable), ||w|| sẽ tiến tới vô cùng, dẫn tới y_n tiến tới 0 hoặc 1 khiến R_nn → 0 và Hessian suy biến (singular). Khi đó cực tiểu không đạt được tại w hữu hạn trừ khi có điều chuẩn (regularization).
 
-**🔗 See also:** [Error function gradient — motivation and setup (1/2)](./432_logistic_regression.md#node-gvw6cdv) · [linked note *(Mit 18.06)*](../mit1806_gstrang/lecture_27_positive_definite_matrices_and_minima.md#node-au3l6fa) · [Error function gradient — derivation (2/2)](./432_logistic_regression.md#node-to86xxj) · [Interpretation of IRLS — meaning: connection to weighted least squares with unequal variances](#node-2ut4slh)
+**🔗 See also:** [Error function gradient — motivation and setup (1/2)](./432_logistic_regression.md#node-gvw6cdv) · [Positive definite tests — quadratic form test *(Mit 18.06)*](../mit1806_gstrang/lecture_27_positive_definite_matrices_and_minima.md#node-au3l6fa) · [Error function gradient — derivation (2/2)](./432_logistic_regression.md#node-to86xxj) · [Interpretation of IRLS — meaning: connection to weighted least squares with unequal variances](#node-2ut4slh)
 
 <br>
 
