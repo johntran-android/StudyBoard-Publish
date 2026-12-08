@@ -12,30 +12,36 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Không gian vector cốt lõi](#node-d4e9nj5) |
-| 2 | [Tính chất không gian vector](#node-1gmfgna) |
-| 3 | [Không gian con trong R³](#node-f7gi33v) |
-| 4 | [Hợp hai không gian con](#node-t2rhzz5) |
-| 5 | [Giao hai không gian con](#node-g016tfe) |
-| 6 | [Không gian cột ma trận](#node-n982soj) |
-| 7 | [Độ rộng không gian cột](#node-e7vsh8q) |
-| 8 | [Sự tồn tại nghiệm Ax=b](#node-pg48b1e) |
-| 9 | [Điều kiện có nghiệm Ax=b](#node-1l4280y) |
-| 10 | [Điều kiện có nghiệm Ax=b](#node-y52qsp1) |
-| 11 | [Số chiều không gian cột](#node-zwb0s52) |
-| 12 | [Khái niệm không gian NullSpace](#node-3pwjj2d) |
-| 13 | [Ý nghĩa kích thước ma trận](#node-ty82xvk) |
-| 14 | [Khái niệm Null Space](#node-hy1lb2i) |
-| 15 | [Vector không trong null space](#node-od7m1pa) |
-| 16 | [Nghiệm tổ hợp tuyến tính](#node-khvdugm) |
-| 17 | [Biểu diễn vector tổng quát](#node-lolsvyq) |
-| 18 | [Không gian con 1 chiều](#node-5fbf0rl) |
-| 19 | [Tính chất subspace của nullspace](#node-7k5gahr) |
-| 20 | [Luật phân phối ma trận](#node-e25n2xs) |
-| 21 | [Không gian vectơ của nullspace](#node-b73s95c) |
-| 22 | [Điều kiện không gian vector](#node-2737lqj) |
-| 23 | [Dạng hình học tập nghiệm](#node-dd9dcgo) |
-| 24 | [Định nghĩa không gian vector](#node-ul2wdfb) |
+| | **Subspaces and operations on subspaces** · Không gian con và các phép toán không gian con |
+| 1 | [Subspaces — introduction to core linear algebra concept](#node-d4e9nj5)<br><sub>Không gian con — giới thiệu khái niệm cốt lõi của đại số tuyến tính</sub> |
+| 2 | [Subspaces — closure under linear combinations](#node-1gmfgna)<br><sub>Không gian con — tính đóng đối với tổ hợp tuyến tính</sub> |
+| 3 | [Subspaces — examples of subspaces in R³](#node-f7gi33v)<br><sub>Không gian con — các ví dụ về không gian con trong R³</sub> |
+| 4 | [Subspaces — union of two subspaces is not a subspace](#node-t2rhzz5)<br><sub>Không gian con — hợp của hai không gian con không là không gian con</sub> |
+| 5 | [Subspaces — intersection of two subspaces is a subspace](#node-g016tfe)<br><sub>Không gian con — giao của hai không gian con là một không gian con</sub> |
+| | **Column space and solvability of Ax = b** · Không gian cột và điều kiện có nghiệm của Ax = b |
+| 6 | [Column space — definition as span of column vectors](#node-n982soj)<br><sub>Không gian cột — định nghĩa là span của các vector cột</sub> |
+| 7 | [Column space — subspace dimension and span limitation in R⁴](#node-e7vsh8q)<br><sub>Không gian cột — số chiều và giới hạn không gian con trong R⁴</sub> |
+| 8 | [Column space — existence of solutions to Ax = b](#node-pg48b1e)<br><sub>Không gian cột — sự tồn tại nghiệm của hệ Ax = b</sub> |
+| 9 | [Column space — solvability condition that b belongs to C(A)](#node-1l4280y)<br><sub>Không gian cột — điều kiện có nghiệm là b thuộc C(A)</sub> |
+| 10 | [Column space — characterisation of solvable right-hand sides b](#node-y52qsp1)<br><sub>Không gian cột — xác định các vector b để phương trình có nghiệm</sub> |
+| 11 | [Column space — dependent columns and dimension of C(A)](#node-zwb0s52)<br><sub>Không gian cột — cột phụ thuộc tuyến tính và số chiều của C(A)</sub> |
+| | **Nullspace of a matrix** · Không gian null của ma trận |
+| 12 | [Nullspace — definition as solution set of Ax = 0](#node-3pwjj2d)<br><sub>Không gian null — định nghĩa là tập nghiệm của Ax = 0</sub> |
+| 13 | [Nullspace — matrix dimensions m and n in relation to spaces](#node-ty82xvk)<br><sub>Không gian null — vai trò kích thước m và n đối với các không gian</sub> |
+| 14 | [Nullspace — finding solutions to example system Ax = 0](#node-hy1lb2i)<br><sub>Không gian null — tìm tập nghiệm của ví dụ Ax = 0</sub> |
+| 15 | [Nullspace — zero vector is always in the nullspace](#node-od7m1pa)<br><sub>Không gian null — vector không luôn thuộc không gian null</sub> |
+| 16 | [Nullspace — finding a particular non-zero solution](#node-khvdugm)<br><sub>Không gian null — tìm một nghiệm khác không cụ thể</sub> |
+| 17 | [Nullspace — complete solution as scalar multiples of a vector](#node-lolsvyq)<br><sub>Không gian null — nghiệm tổng quát là bội vô hướng của một vector</sub> |
+| 18 | [Nullspace — geometric interpretation as a line in R³](#node-5fbf0rl)<br><sub>Không gian null — biểu diễn hình học là đường thẳng trong R³</sub> |
+| | **Proof that nullspace is a subspace** · Chứng minh không gian null là một không gian con |
+| 19 | [Nullspace proof — checking vector space closure conditions](#node-7k5gahr)<br><sub>Chứng minh không gian null — kiểm tra điều kiện đóng của không gian vector</sub> |
+| 20 | [Nullspace proof — closure under addition via distributive law](#node-e25n2xs)<br><sub>Chứng minh không gian null — tính đóng với phép cộng qua luật phân phối</sub> |
+| 21 | [Nullspace proof — closure under scalar multiplication and conclusion](#node-b73s95c)<br><sub>Chứng minh không gian null — tính đóng với phép nhân vô hướng và kết luận</sub> |
+| | **Solution set of non-homogeneous system Ax = b** · Tập nghiệm của hệ phương trình không thuần nhất Ax = b |
+| 22 | [Non-homogeneous Ax = b — failure to contain origin](#node-2737lqj)<br><sub>Hệ không thuần nhất Ax = b — tập nghiệm không chứa gốc tọa độ</sub> |
+| 23 | [Non-homogeneous Ax = b — geometric shape not passing through origin](#node-dd9dcgo)<br><sub>Hệ không thuần nhất Ax = b — dạng hình học không đi qua gốc tọa độ</sub> |
+| | **Two ways to define a subspace** · Hai cách xác định một không gian con |
+| 24 | [Summary — span of vectors versus solutions to linear equations](#node-ul2wdfb)<br><sub>Tổng kết — span các vector so với tập nghiệm phương trình tuyến tính</sub> |
 
 ---
 
@@ -45,7 +51,8 @@
 
 <a id="node-d4e9nj5"></a>
 
-## Không gian vector cốt lõi
+## Subspaces — introduction to core linear algebra concept
+<sub>Không gian con — giới thiệu khái niệm cốt lõi của đại số tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/i0g29k5v4tf.png" width="80%"></kbd></p>
 
@@ -57,7 +64,8 @@
 
 <a id="node-1gmfgna"></a>
 
-### Tính chất không gian vector
+### Subspaces — closure under linear combinations
+<sub>Không gian con — tính đóng đối với tổ hợp tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/ahqrfk8u9sd.png" width="80%"></kbd></p>
 
@@ -75,7 +83,8 @@
 
 <a id="node-f7gi33v"></a>
 
-#### Không gian con trong R³
+#### Subspaces — examples of subspaces in R³
+<sub>Không gian con — các ví dụ về không gian con trong R³</sub>
 
 <p align="center"><kbd><img src="assets/zasmvz6naw.png" width="80%"></kbd></p>
 
@@ -95,7 +104,8 @@
 
 <a id="node-t2rhzz5"></a>
 
-##### Hợp hai không gian con
+##### Subspaces — union of two subspaces is not a subspace
+<sub>Không gian con — hợp của hai không gian con không là không gian con</sub>
 
 <p align="center"><kbd><img src="assets/9cwxgza221r.png" width="80%"></kbd></p>
 
@@ -123,7 +133,8 @@
 
 <a id="node-g016tfe"></a>
 
-###### Giao hai không gian con
+###### Subspaces — intersection of two subspaces is a subspace
+<sub>Không gian con — giao của hai không gian con là một không gian con</sub>
 
 <p align="center"><kbd><img src="assets/m9kmokrkoap.png" width="80%"></kbd></p>
 
@@ -150,7 +161,8 @@
 
 <a id="node-n982soj"></a>
 
-###### Không gian cột ma trận
+###### Column space — definition as span of column vectors
+<sub>Không gian cột — định nghĩa là span của các vector cột</sub>
 
 <p align="center"><kbd><img src="assets/9c9c9pdtdb5.png" width="80%"></kbd></p>
 
@@ -170,7 +182,8 @@
 
 <a id="node-e7vsh8q"></a>
 
-###### Độ rộng không gian cột
+###### Column space — subspace dimension and span limitation in R⁴
+<sub>Không gian cột — số chiều và giới hạn không gian con trong R⁴</sub>
 
 <p align="center"><kbd><img src="assets/3qcl7vtdamk.png" width="80%"></kbd></p>
 
@@ -195,7 +208,8 @@
 
 <a id="node-pg48b1e"></a>
 
-###### Sự tồn tại nghiệm Ax=b
+###### Column space — existence of solutions to Ax = b
+<sub>Không gian cột — sự tồn tại nghiệm của hệ Ax = b</sub>
 
 <p align="center"><kbd><img src="assets/zo3qo4jzfj.png" width="80%"></kbd></p>
 
@@ -211,7 +225,8 @@
 
 <a id="node-1l4280y"></a>
 
-###### Điều kiện có nghiệm Ax=b
+###### Column space — solvability condition that b belongs to C(A)
+<sub>Không gian cột — điều kiện có nghiệm là b thuộc C(A)</sub>
 
 <p align="center"><kbd><img src="assets/b6dv9lqwvvs.png" width="80%"></kbd></p>
 
@@ -241,7 +256,8 @@
 
 <a id="node-y52qsp1"></a>
 
-###### Điều kiện có nghiệm Ax=b
+###### Column space — characterisation of solvable right-hand sides b
+<sub>Không gian cột — xác định các vector b để phương trình có nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/dt9oqxsqgei.png" width="80%"></kbd></p>
 
@@ -279,7 +295,8 @@
 
 <a id="node-zwb0s52"></a>
 
-###### Số chiều không gian cột
+###### Column space — dependent columns and dimension of C(A)
+<sub>Không gian cột — cột phụ thuộc tuyến tính và số chiều của C(A)</sub>
 
 <p align="center"><kbd><img src="assets/g32hp1zij8j.png" width="80%"></kbd></p>
 
@@ -316,7 +333,8 @@
 
 <a id="node-3pwjj2d"></a>
 
-###### Khái niệm không gian NullSpace
+###### Nullspace — definition as solution set of Ax = 0
+<sub>Không gian null — định nghĩa là tập nghiệm của Ax = 0</sub>
 
 <p align="center"><kbd><img src="assets/mz3gco2m5t.png" width="80%"></kbd></p>
 
@@ -349,7 +367,8 @@
 
 <a id="node-ty82xvk"></a>
 
-###### Ý nghĩa kích thước ma trận
+###### Nullspace — matrix dimensions m and n in relation to spaces
+<sub>Không gian null — vai trò kích thước m và n đối với các không gian</sub>
 
 <p align="center"><kbd><img src="assets/hffvt09w5i.png" width="80%"></kbd></p>
 
@@ -362,7 +381,8 @@
 
 <a id="node-hy1lb2i"></a>
 
-###### Khái niệm Null Space
+###### Nullspace — finding solutions to example system Ax = 0
+<sub>Không gian null — tìm tập nghiệm của ví dụ Ax = 0</sub>
 
 <p align="center"><kbd><img src="assets/ml2uk64jw3.png" width="80%"></kbd></p>
 
@@ -374,7 +394,8 @@
 
 <a id="node-od7m1pa"></a>
 
-###### Vector không trong null space
+###### Nullspace — zero vector is always in the nullspace
+<sub>Không gian null — vector không luôn thuộc không gian null</sub>
 
 <p align="center"><kbd><img src="assets/ot4quvfckol.png" width="80%"></kbd></p>
 
@@ -389,13 +410,14 @@
 > vector space, subspace của R³ (vì như đã kết luận,
 > muốn là vector space thì nó đầu tiên phải chứa gốc O)**
 
-**🔗 See also:** [Gốc tọa độ trong subspace](./lecture_5_transpose_permutations_spaces_rn.md#node-47m7mjs)
+**🔗 See also:** [Subspaces — criterion: every subspace must contain the origin](./lecture_5_transpose_permutations_spaces_rn.md#node-47m7mjs)
 
 <br>
 
 <a id="node-khvdugm"></a>
 
-###### Nghiệm tổ hợp tuyến tính
+###### Nullspace — finding a particular non-zero solution
+<sub>Không gian null — tìm một nghiệm khác không cụ thể</sub>
 
 <p align="center"><kbd><img src="assets/m9gfbqw599.png" width="80%"></kbd></p>
 
@@ -410,7 +432,8 @@
 
 <a id="node-lolsvyq"></a>
 
-###### Biểu diễn vector tổng quát
+###### Nullspace — complete solution as scalar multiples of a vector
+<sub>Không gian null — nghiệm tổng quát là bội vô hướng của một vector</sub>
 
 <p align="center"><kbd><img src="assets/ciqeq019he4.png" width="80%"></kbd></p>
 
@@ -425,7 +448,8 @@
 
 <a id="node-5fbf0rl"></a>
 
-###### Không gian con 1 chiều
+###### Nullspace — geometric interpretation as a line in R³
+<sub>Không gian null — biểu diễn hình học là đường thẳng trong R³</sub>
 
 <p align="center"><kbd><img src="assets/2lfqjd2o4cw.png" width="80%"></kbd></p>
 
@@ -440,7 +464,8 @@
 
 <a id="node-7k5gahr"></a>
 
-###### Tính chất subspace của nullspace
+###### Nullspace proof — checking vector space closure conditions
+<sub>Chứng minh không gian null — kiểm tra điều kiện đóng của không gian vector</sub>
 
 <p align="center"><kbd><img src="assets/vg8ht3yo1p.png" width="80%"></kbd></p>
 
@@ -472,7 +497,8 @@
 
 <a id="node-e25n2xs"></a>
 
-###### Luật phân phối ma trận
+###### Nullspace proof — closure under addition via distributive law
+<sub>Chứng minh không gian null — tính đóng với phép cộng qua luật phân phối</sub>
 
 <p align="center"><kbd><img src="assets/frhwtqiesgf.png" width="80%"></kbd></p>
 
@@ -485,7 +511,8 @@
 
 <a id="node-b73s95c"></a>
 
-###### Không gian vectơ của nullspace
+###### Nullspace proof — closure under scalar multiplication and conclusion
+<sub>Chứng minh không gian null — tính đóng với phép nhân vô hướng và kết luận</sub>
 
 <p align="center"><kbd><img src="assets/eifv4m2s838.png" width="80%"></kbd></p>
 
@@ -497,7 +524,8 @@
 
 <a id="node-2737lqj"></a>
 
-###### Điều kiện không gian vector
+###### Non-homogeneous Ax = b — failure to contain origin
+<sub>Hệ không thuần nhất Ax = b — tập nghiệm không chứa gốc tọa độ</sub>
 
 <p align="center"><kbd><img src="assets/va9a23ajtrh.png" width="80%"></kbd></p>
 
@@ -523,13 +551,14 @@
 > solution space ⇒ solution space không thỏa điều kiện vector
 > space)
 
-**🔗 See also:** [Gốc tọa độ trong subspace](./lecture_5_transpose_permutations_spaces_rn.md#node-47m7mjs)
+**🔗 See also:** [Subspaces — criterion: every subspace must contain the origin](./lecture_5_transpose_permutations_spaces_rn.md#node-47m7mjs)
 
 <br>
 
 <a id="node-dd9dcgo"></a>
 
-###### Dạng hình học tập nghiệm
+###### Non-homogeneous Ax = b — geometric shape not passing through origin
+<sub>Hệ không thuần nhất Ax = b — dạng hình học không đi qua gốc tọa độ</sub>
 
 <p align="center"><kbd><img src="assets/28lk1fwxy8z.png" width="80%"></kbd></p>
 
@@ -547,7 +576,8 @@
 
 <a id="node-ul2wdfb"></a>
 
-###### Định nghĩa không gian vector
+###### Summary — span of vectors versus solutions to linear equations
+<sub>Tổng kết — span các vector so với tập nghiệm phương trình tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/yrfjsf2jucb.png" width="80%"></kbd></p>
 
