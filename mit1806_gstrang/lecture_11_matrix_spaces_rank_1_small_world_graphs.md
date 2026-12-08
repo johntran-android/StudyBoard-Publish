@@ -14,40 +14,48 @@
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Đại số tuyến tính Bài 11](#node-6yimf88) |
-| 2 | [Không gian ma trận](#node-q4jrt2z) |
-| 3 | [Không gian con ma trận](#node-rscfhbb) |
-| 4 | [Cơ sở không gian R³x3](#node-9ako3jo) |
-| 5 | [Số chiều không gian con](#node-8gda1z6) |
-| 6 | [Số chiều ma trận chéo](#node-dtpyrq9) |
-| 7 | [Hợp hai không gian con](#node-20agvz8) |
-| 8 | [Biểu diễn ma trận S+U](#node-ghiktqb) |
-| 9 | [Công thức cộng số chiều](#node-sxwwix6) |
-| 10 | [Công thức số chiều Grassmann](#node-ri2ahk4) |
-| 11 | [Nghiệm phương trình vi phân](#node-3yvsiaj) |
-| 12 | [Không gian vector hàm số](#node-08x65pz) |
-| 13 | [Hạng ma trận bằng một](#node-dsgo74o) |
-| 14 | [Không gian dòng và cột](#node-u7u0fel) |
-| 15 | [Tích ma trận cột-hàng](#node-tr5j7kf) |
-| 16 | [Ma trận rank-1 trong LoRA](#node-7gk57e5) |
-| 17 | [Ma trận hạng 1](#node-2dlvaq2) |
-| 18 | [Subspace ma trận hạng 4](#node-c01gf4n) |
-| 19 | [Hạng của tổng ma trận](#node-7kwg37n) |
-| 20 | [Ma trận rank và subspace](#node-pxve33a) |
-| 21 | [Không gian con của R4](#node-r8bu0wl) |
-| 22 | [Cơ sở và số chiều](#node-99doyu3) |
-| 23 | [Nullspace của tập hợp S](#node-k0vo80d) |
-| 24 | [Số chiều của Nullspace](#node-amu0lle) |
-| 25 | [Cơ sở của Nullspace](#node-30d7nqe) |
-| 26 | [Cơ sở không gian con S](#node-35iizs0) |
-| 27 | [Không gian cột C(A)](#node-heyh5a8) |
-| 28 | [Không gian cột C(A)](#node-lq805ld) |
-| 29 | [Left Nullspace N(Aᵀ)](#node-jy31k1q) |
-| 30 | [Nullspace của Aᵀ](#node-abdcf7y) |
-| 31 | [Fundamental Subspaces Matrix Dimensions](#node-i918k6o) |
-| 32 | [Đồ thị và Ma trận](#node-ddsi7qo) |
-| 33 | [Khái niệm đồ thị cơ bản](#node-kttqhwf) |
-| 34 | [Khoảng cách trong đồ thị](#node-ivf8ywo) |
+| | **Introduction** · Mở đầu |
+| 1 | [Introduction — overview of Lecture 11](#node-6yimf88)<br><sub>Mở đầu — tổng quan Bài 11</sub> |
+| | **Matrix spaces and bases** · Không gian ma trận và cơ sở |
+| 2 | [Matrix spaces — definition: matrices as elements of a vector space](#node-q4jrt2z)<br><sub>Không gian ma trận — định nghĩa: ma trận là phần tử của không gian vector</sub> |
+| 3 | [Matrix spaces — example: symmetric and upper triangular subspaces](#node-rscfhbb)<br><sub>Không gian ma trận — ví dụ: không gian con ma trận đối xứng và tam giác trên</sub> |
+| 4 | [Matrix spaces — standard basis and dimension of R^(3x3)](#node-9ako3jo)<br><sub>Không gian ma trận — cơ sở chuẩn và số chiều của R^(3x3)</sub> |
+| 5 | [Matrix spaces — dimensions of symmetric and upper triangular subspaces](#node-8gda1z6)<br><sub>Không gian ma trận — số chiều của không gian con đối xứng và tam giác trên</sub> |
+| 6 | [Matrix spaces — intersection of S and U as diagonal matrices](#node-dtpyrq9)<br><sub>Không gian ma trận — giao của S và U là các ma trận chéo</sub> |
+| | **Subspace intersection, sum, and dimension formula** · Giao, tổng của không gian con và công thức số chiều |
+| 7 | [Subspace dimensions — why union of subspaces is not a subspace](#node-20agvz8)<br><sub>Số chiều không gian con — tại sao hợp hai không gian con không là không gian con</sub> |
+| 8 | [Subspace dimensions — sum of subspaces S + U equals M](#node-ghiktqb)<br><sub>Số chiều không gian con — tổng không gian con S + U bằng M</sub> |
+| 9 | [Subspace dimensions — comparing dimensions of intersection and sum](#node-sxwwix6)<br><sub>Số chiều không gian con — so sánh số chiều của giao và tổng</sub> |
+| 10 | [Subspace dimensions — grassmann dimension formula for subspaces](#node-ri2ahk4)<br><sub>Số chiều không gian con — công thức số chiều Grassmann cho không gian con</sub> |
+| | **Function spaces and differential equations** · Không gian hàm và phương trình vi phân |
+| 11 | [Function spaces — solution space of a linear differential equation](#node-3yvsiaj)<br><sub>Không gian hàm — không gian nghiệm của phương trình vi phân tuyến tính</sub> |
+| 12 | [Function spaces — functions satisfying vector space axioms](#node-08x65pz)<br><sub>Không gian hàm — hàm số thỏa mãn các tiên đề không gian vector</sub> |
+| | **Rank-1 matrices as building blocks** · Ma trận hạng 1 làm khối xây dựng cơ bản |
+| 13 | [Rank-1 matrices — condition for a 2x3 matrix to have rank 1](#node-dsgo74o)<br><sub>Ma trận hạng 1 — điều kiện để ma trận 2x3 có hạng bằng 1</sub> |
+| 14 | [Rank-1 matrices — row space and column space of rank-1 matrix](#node-u7u0fel)<br><sub>Ma trận hạng 1 — không gian dòng và cột của ma trận hạng 1</sub> |
+| 15 | [Rank-1 matrices — outer product representation A = u vᵀ](#node-tr5j7kf)<br><sub>Ma trận hạng 1 — biểu diễn tích ngoài A = u vᵀ</sub> |
+| 16 | [Rank-1 matrices — application to low-rank matrices and LoRA](#node-7gk57e5)<br><sub>Ma trận hạng 1 — ứng dụng vào ma trận hạng thấp và LoRA</sub> |
+| 17 | [Rank-1 matrices — building blocks of arbitrary rank-k matrices](#node-2dlvaq2)<br><sub>Ma trận hạng 1 — khối xây dựng của ma trận hạng k bất kỳ</sub> |
+| | **Non-subspace of fixed-rank matrices** · Tập ma trận có hạng cố định không là không gian con |
+| 18 | [Rank subsets — question: do rank-4 matrices form a subspace?](#node-c01gf4n)<br><sub>Tập ma trận theo hạng — câu hỏi: ma trận hạng 4 có tạo thành không gian con?</sub> |
+| 19 | [Rank subsets — testing rank of the sum of two rank-4 matrices](#node-7kwg37n)<br><sub>Tập ma trận theo hạng — kiểm tra hạng của tổng hai ma trận hạng 4</sub> |
+| 20 | [Rank subsets — conclusion: fixed-rank matrices are not a subspace](#node-pxve33a)<br><sub>Tập ma trận theo hạng — kết luận: ma trận hạng cố định không là không gian con</sub> |
+| | **Subspace v1+v2+v3+v4=0 and the four fundamental subspaces** · Không gian con v1+v2+v3+v4=0 và bốn không gian con cơ bản |
+| 21 | [Four subspaces — verifying vectors with zero sum form a subspace](#node-r8bu0wl)<br><sub>Bốn không gian con — chứng minh vector có tổng bằng 0 tạo thành không gian con</sub> |
+| 22 | [Four subspaces — question: finding basis and dimension of S](#node-99doyu3)<br><sub>Bốn không gian con — câu hỏi: tìm cơ sở và số chiều của S</sub> |
+| 23 | [Four subspaces — framing S as the nullspace of matrix 1 1 1 1](#node-k0vo80d)<br><sub>Bốn không gian con — mô tả S là nullspace của ma trận 1 1 1 1</sub> |
+| 24 | [Four subspaces — computing dimension of nullspace via n - r](#node-amu0lle)<br><sub>Bốn không gian con — tính số chiều nullspace qua công thức n - r</sub> |
+| 25 | [Four subspaces — determining basis of N(A) using special solutions](#node-30d7nqe)<br><sub>Bốn không gian con — xác định cơ sở N(A) bằng nghiệm đặc biệt</sub> |
+| 26 | [Four subspaces — concluding the basis of subspace S](#node-35iizs0)<br><sub>Bốn không gian con — kết luận cơ sở của không gian con S</sub> |
+| 27 | [Four subspaces — column space C(A) as a subspace of R¹](#node-heyh5a8)<br><sub>Bốn không gian con — không gian cột C(A) là không gian con của R¹</sub> |
+| 28 | [Four subspaces — column space C(A) spans entire R¹](#node-lq805ld)<br><sub>Bốn không gian con — không gian cột C(A) bao phủ toàn bộ R¹</sub> |
+| 29 | [Four subspaces — left nullspace N(Aᵀ) definition and dimension](#node-jy31k1q)<br><sub>Bốn không gian con — định nghĩa và số chiều của left nullspace N(Aᵀ)</sub> |
+| 30 | [Four subspaces — confirming N(Aᵀ) contains only zero vector](#node-abdcf7y)<br><sub>Bốn không gian con — xác nhận N(Aᵀ) chỉ chứa vector không</sub> |
+| 31 | [Four subspaces — dimension check across all four fundamental subspaces](#node-i918k6o)<br><sub>Bốn không gian con — kiểm tra số chiều của cả bốn không gian con</sub> |
+| | **Introduction to graphs and small world graphs** · Giới thiệu về đồ thị và đồ thị thế giới nhỏ |
+| 32 | [Graphs — definition: nodes, edges, and incidence matrices](#node-ddsi7qo)<br><sub>Đồ thị — định nghĩa: nút, cạnh và ma trận liên kết</sub> |
+| 33 | [Graphs — example: social networks and degrees of separation](#node-kttqhwf)<br><sub>Đồ thị — ví dụ: mạng xã hội và các bậc liên kết</sub> |
+| 34 | [Graphs — preview of path distances in small world graphs](#node-ivf8ywo)<br><sub>Đồ thị — dự báo khoảng cách đường đi trong đồ thị thế giới nhỏ</sub> |
 
 </details>
 
@@ -59,7 +67,8 @@
 
 <a id="node-6yimf88"></a>
 
-## Đại số tuyến tính Bài 11
+## Introduction — overview of Lecture 11
+<sub>Mở đầu — tổng quan Bài 11</sub>
 
 <p align="center"><kbd><img src="assets/fit9yyiv9hd.png" width="80%"></kbd></p>
 
@@ -67,7 +76,8 @@
 
 <a id="node-q4jrt2z"></a>
 
-### Không gian ma trận
+### Matrix spaces — definition: matrices as elements of a vector space
+<sub>Không gian ma trận — định nghĩa: ma trận là phần tử của không gian vector</sub>
 
 <p align="center"><kbd><img src="assets/ubl7plwsm98.png" width="80%"></kbd></p>
 
@@ -108,7 +118,8 @@
 
 <a id="node-rscfhbb"></a>
 
-#### Không gian con ma trận
+#### Matrix spaces — example: symmetric and upper triangular subspaces
+<sub>Không gian ma trận — ví dụ: không gian con ma trận đối xứng và tam giác trên</sub>
 
 <p align="center"><kbd><img src="assets/zgk5hd3um6q.png" width="80%"></kbd></p>
 
@@ -136,7 +147,8 @@
 
 <a id="node-9ako3jo"></a>
 
-##### Cơ sở không gian R³x3
+##### Matrix spaces — standard basis and dimension of R^(3x3)
+<sub>Không gian ma trận — cơ sở chuẩn và số chiều của R^(3x3)</sub>
 
 <p align="center"><kbd><img src="assets/stsrtar8nn.png" width="80%"></kbd></p>
 
@@ -155,7 +167,8 @@
 
 <a id="node-8gda1z6"></a>
 
-###### Số chiều không gian con
+###### Matrix spaces — dimensions of symmetric and upper triangular subspaces
+<sub>Không gian ma trận — số chiều của không gian con đối xứng và tam giác trên</sub>
 
 <p align="center"><kbd><img src="assets/ebr21r10wh8.png" width="80%"></kbd></p>
 
@@ -180,7 +193,8 @@
 
 <a id="node-dtpyrq9"></a>
 
-###### Số chiều ma trận chéo
+###### Matrix spaces — intersection of S and U as diagonal matrices
+<sub>Không gian ma trận — giao của S và U là các ma trận chéo</sub>
 
 <p align="center"><kbd><img src="assets/tvbmm2idhh.png" width="80%"></kbd></p>
 
@@ -215,7 +229,8 @@
 
 <a id="node-20agvz8"></a>
 
-###### Hợp hai không gian con
+###### Subspace dimensions — why union of subspaces is not a subspace
+<sub>Số chiều không gian con — tại sao hợp hai không gian con không là không gian con</sub>
 
 <p align="center"><kbd><img src="assets/ewqlcavv94f.png" width="80%"></kbd></p>
 
@@ -254,7 +269,8 @@
 
 <a id="node-ghiktqb"></a>
 
-###### Biểu diễn ma trận S+U
+###### Subspace dimensions — sum of subspaces S + U equals M
+<sub>Số chiều không gian con — tổng không gian con S + U bằng M</sub>
 
 <p align="center"><kbd><img src="assets/a5kfpw8r29a.png" width="80%"></kbd></p>
 
@@ -297,7 +313,8 @@
 
 <a id="node-sxwwix6"></a>
 
-###### Công thức cộng số chiều
+###### Subspace dimensions — comparing dimensions of intersection and sum
+<sub>Số chiều không gian con — so sánh số chiều của giao và tổng</sub>
 
 <p align="center"><kbd><img src="assets/qfswe8ooss.png" width="80%"></kbd></p>
 
@@ -331,7 +348,8 @@
 
 <a id="node-ri2ahk4"></a>
 
-###### Công thức số chiều Grassmann
+###### Subspace dimensions — grassmann dimension formula for subspaces
+<sub>Số chiều không gian con — công thức số chiều Grassmann cho không gian con</sub>
 
 <p align="center"><kbd><img src="assets/k5xljn2v8v.png" width="80%"></kbd></p>
 
@@ -353,7 +371,8 @@
 
 <a id="node-3yvsiaj"></a>
 
-###### Nghiệm phương trình vi phân
+###### Function spaces — solution space of a linear differential equation
+<sub>Không gian hàm — không gian nghiệm của phương trình vi phân tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/hfg5y2tv2av.png" width="80%"></kbd></p>
 
@@ -370,7 +389,8 @@
 
 <a id="node-08x65pz"></a>
 
-###### Không gian vector hàm số
+###### Function spaces — functions satisfying vector space axioms
+<sub>Không gian hàm — hàm số thỏa mãn các tiên đề không gian vector</sub>
 
 <p align="center"><kbd><img src="assets/ionnpfg69v.png" width="80%"></kbd></p>
 
@@ -389,7 +409,8 @@
 
 <a id="node-dsgo74o"></a>
 
-###### Hạng ma trận bằng một
+###### Rank-1 matrices — condition for a 2x3 matrix to have rank 1
+<sub>Ma trận hạng 1 — điều kiện để ma trận 2x3 có hạng bằng 1</sub>
 
 <p align="center"><kbd><img src="assets/0ne51xfb6ful.png" width="80%"></kbd></p>
 
@@ -406,7 +427,8 @@
 
 <a id="node-u7u0fel"></a>
 
-###### Không gian dòng và cột
+###### Rank-1 matrices — row space and column space of rank-1 matrix
+<sub>Ma trận hạng 1 — không gian dòng và cột của ma trận hạng 1</sub>
 
 <p align="center"><kbd><img src="assets/6gvrnq39zc3.png" width="80%"></kbd></p>
 
@@ -443,7 +465,8 @@
 
 <a id="node-tr5j7kf"></a>
 
-###### Tích ma trận cột-hàng
+###### Rank-1 matrices — outer product representation A = u vᵀ
+<sub>Ma trận hạng 1 — biểu diễn tích ngoài A = u vᵀ</sub>
 
 <p align="center"><kbd><img src="assets/e0ealn577rt.png" width="80%"></kbd></p>
 
@@ -477,7 +500,8 @@
 
 <a id="node-7gk57e5"></a>
 
-###### Ma trận rank-1 trong LoRA
+###### Rank-1 matrices — application to low-rank matrices and LoRA
+<sub>Ma trận hạng 1 — ứng dụng vào ma trận hạng thấp và LoRA</sub>
 
 <p align="center"><kbd><img src="assets/gcaeqpxpuqt.png" width="80%"></kbd></p>
 
@@ -526,7 +550,8 @@
 
 <a id="node-2dlvaq2"></a>
 
-###### Ma trận hạng 1
+###### Rank-1 matrices — building blocks of arbitrary rank-k matrices
+<sub>Ma trận hạng 1 — khối xây dựng của ma trận hạng k bất kỳ</sub>
 
 <p align="center"><kbd><img src="assets/lb1ntrgcdz.png" width="80%"></kbd></p>
 
@@ -551,7 +576,8 @@
 
 <a id="node-c01gf4n"></a>
 
-###### Subspace ma trận hạng 4
+###### Rank subsets — question: do rank-4 matrices form a subspace?
+<sub>Tập ma trận theo hạng — câu hỏi: ma trận hạng 4 có tạo thành không gian con?</sub>
 
 <p align="center"><kbd><img src="assets/c4ewml14m25.png" width="80%"></kbd></p>
 
@@ -574,7 +600,8 @@
 
 <a id="node-7kwg37n"></a>
 
-###### Hạng của tổng ma trận
+###### Rank subsets — testing rank of the sum of two rank-4 matrices
+<sub>Tập ma trận theo hạng — kiểm tra hạng của tổng hai ma trận hạng 4</sub>
 
 <p align="center"><kbd><img src="assets/u47ae0jprhm.png" width="80%"></kbd></p>
 
@@ -632,7 +659,8 @@
 
 <a id="node-pxve33a"></a>
 
-###### Ma trận rank và subspace
+###### Rank subsets — conclusion: fixed-rank matrices are not a subspace
+<sub>Tập ma trận theo hạng — kết luận: ma trận hạng cố định không là không gian con</sub>
 
 <p align="center"><kbd><img src="assets/gipwl29zj8.png" width="80%"></kbd></p>
 
@@ -658,7 +686,8 @@
 
 <a id="node-r8bu0wl"></a>
 
-###### Không gian con của R4
+###### Four subspaces — verifying vectors with zero sum form a subspace
+<sub>Bốn không gian con — chứng minh vector có tổng bằng 0 tạo thành không gian con</sub>
 
 <p align="center"><kbd><img src="assets/zco4u7oxltg.png" width="80%"></kbd></p>
 
@@ -686,7 +715,8 @@
 
 <a id="node-99doyu3"></a>
 
-###### Cơ sở và số chiều
+###### Four subspaces — question: finding basis and dimension of S
+<sub>Bốn không gian con — câu hỏi: tìm cơ sở và số chiều của S</sub>
 
 <p align="center"><kbd><img src="assets/k0i4yvvbpfj.png" width="80%"></kbd></p>
 
@@ -697,7 +727,8 @@
 
 <a id="node-k0vo80d"></a>
 
-###### Nullspace của tập hợp S
+###### Four subspaces — framing S as the nullspace of matrix [1 1 1 1]
+<sub>Bốn không gian con — mô tả S là nullspace của ma trận [1 1 1 1]</sub>
 
 <p align="center"><kbd><img src="assets/9qkb9nsvhl5.png" width="80%"></kbd></p>
 
@@ -719,7 +750,8 @@
 
 <a id="node-amu0lle"></a>
 
-###### Số chiều của Nullspace
+###### Four subspaces — computing dimension of nullspace via n - r
+<sub>Bốn không gian con — tính số chiều nullspace qua công thức n - r</sub>
 
 <p align="center"><kbd><img src="assets/siq42li8pcm.png" width="80%"></kbd></p>
 
@@ -757,7 +789,8 @@
 
 <a id="node-30d7nqe"></a>
 
-###### Cơ sở của Nullspace
+###### Four subspaces — determining basis of N(A) using special solutions
+<sub>Bốn không gian con — xác định cơ sở N(A) bằng nghiệm đặc biệt</sub>
 
 <p align="center"><kbd><img src="assets/935q8h8ob7n.png" width="80%"></kbd></p>
 
@@ -778,7 +811,8 @@
 
 <a id="node-35iizs0"></a>
 
-###### Cơ sở không gian con S
+###### Four subspaces — concluding the basis of subspace S
+<sub>Bốn không gian con — kết luận cơ sở của không gian con S</sub>
 
 <p align="center"><kbd><img src="assets/azumikehpvm.png" width="80%"></kbd></p>
 
@@ -789,7 +823,8 @@
 
 <a id="node-heyh5a8"></a>
 
-###### Không gian cột C(A)
+###### Four subspaces — column space C(A) as a subspace of R¹
+<sub>Bốn không gian con — không gian cột C(A) là không gian con của R¹</sub>
 
 <p align="center"><kbd><img src="assets/kolboncoji.png" width="80%"></kbd></p>
 
@@ -829,7 +864,8 @@
 
 <a id="node-lq805ld"></a>
 
-###### Không gian cột C(A)
+###### Four subspaces — column space C(A) spans entire R¹
+<sub>Bốn không gian con — không gian cột C(A) bao phủ toàn bộ R¹</sub>
 
 <p align="center"><kbd><img src="assets/4v8kb2q7xa5.png" width="80%"></kbd></p>
 
@@ -841,7 +877,8 @@
 
 <a id="node-jy31k1q"></a>
 
-###### Left Nullspace N(Aᵀ)
+###### Four subspaces — left nullspace N(Aᵀ) definition and dimension
+<sub>Bốn không gian con — định nghĩa và số chiều của left nullspace N(Aᵀ)</sub>
 
 <p align="center"><kbd><img src="assets/qvho81949m8.png" width="80%"></kbd></p>
 
@@ -870,7 +907,8 @@
 
 <a id="node-abdcf7y"></a>
 
-###### Nullspace của Aᵀ
+###### Four subspaces — confirming N(Aᵀ) contains only zero vector
+<sub>Bốn không gian con — xác nhận N(Aᵀ) chỉ chứa vector không</sub>
 
 <p align="center"><kbd><img src="assets/wh4u2axc2bi.png" width="80%"></kbd></p>
 
@@ -882,7 +920,8 @@
 
 <a id="node-i918k6o"></a>
 
-###### Fundamental Subspaces Matrix Dimensions
+###### Four subspaces — dimension check across all four fundamental subspaces
+<sub>Bốn không gian con — kiểm tra số chiều của cả bốn không gian con</sub>
 
 <p align="center"><kbd><img src="assets/x5kcqe484q.png" width="80%"></kbd></p>
 
@@ -918,7 +957,8 @@
 
 <a id="node-ddsi7qo"></a>
 
-###### Đồ thị và Ma trận
+###### Graphs — definition: nodes, edges, and incidence matrices
+<sub>Đồ thị — định nghĩa: nút, cạnh và ma trận liên kết</sub>
 
 <p align="center"><kbd><img src="assets/66xwdhr8yvx.png" width="80%"></kbd></p>
 
@@ -931,7 +971,8 @@
 
 <a id="node-kttqhwf"></a>
 
-###### Khái niệm đồ thị cơ bản
+###### Graphs — example: social networks and degrees of separation
+<sub>Đồ thị — ví dụ: mạng xã hội và các bậc liên kết</sub>
 
 <p align="center"><kbd><img src="assets/xa6w4qsur6n.png" width="80%"></kbd></p>
 
@@ -954,7 +995,8 @@
 
 <a id="node-ivf8ywo"></a>
 
-###### Khoảng cách trong đồ thị
+###### Graphs — preview of path distances in small world graphs
+<sub>Đồ thị — dự báo khoảng cách đường đi trong đồ thị thế giới nhỏ</sub>
 
 <p align="center"><kbd><img src="assets/b8ibtt1tofv.png" width="80%"></kbd></p>
 
