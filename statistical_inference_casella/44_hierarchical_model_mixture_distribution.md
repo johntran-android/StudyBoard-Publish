@@ -1,6 +1,6 @@
 # 4.4 Hierarchical Model & Mixture Distribution
 
-📊 **Progress:** `11` Notes | `19` Screenshots | `1` AI Reviews
+📊 **Progress:** `11` Notes | `19` Screenshots | `2` AI Reviews
 
 ---
 
@@ -1077,6 +1077,32 @@
 >
 >
 > ....QUAY LẠI SAU
+
+> [!TIP]
+> 🤖 **AI Check** — 🔴 Critical issues — ❌ **50/100** · ✗ Fix first
+>
+> Ghi chú đã hiểu đúng việc áp dụng công thức Law of Total Variance và tính đúng thành phần Var(E[X|P]), nhưng phần tích phân E[Var(X|P)] bị viết thừa biểu thức p(1-p) và bài toán vẫn đang bị bỏ dở chưa tính ra kết quả cuối cùng.
+>
+> **🔴 Critical issues**
+>
+> **1.** *"= ∫0:1 p(1-p) Γ(α+β)/Γ(α)Γ(β) p(1-p) p^(α-1)(1-p)^(β-1)dp"*
+>
+> Biểu thức tích phân bị nhân lặp lại hai lần cụm p(1-p), khiến bậc của p và (1-p) tăng thêm 1 bậc sai lệch so với hàm mật độ Beta cần quy đổi. Đồng thời, bước giải bị dừng lại ở 'QUAY LẠI SAU' nên chưa hoàn thành tính toán E[Var(X|P)] và Var(X).
+>
+>
+> **🟡 Minor issues**
+>
+> **1.** *"X ~ binomial(n, P)"*
+>
+> Ở dòng mở đầu viết X ~ binomial(n, P) là chưa chặt chẽ về mặt ký hiệu, đây là phân phối có điều kiện X|P ~ Binomial(n, P) (mặc dù các dòng dưới bạn đã viết lại đúng điều kiện này).
+>
+>
+> **✓ Strengths**
+> - Áp dụng chính xác công thức Eve (Law of Total Variance) để phân rã Var(X).
+> - Tính toán thành phần thứ nhất Var(E(X|P)) hoàn toàn chính xác dựa trên tính chất kỳ vọng và phương sai của Beta distribution.
+>
+> **💡 Deeper notes**
+> - Hàm dưới dấu tích phân sau khi gộp p(1-p) với p^(α-1)(1-p)^(β-1) sẽ trở thành p^((α+1)-1)(1-p)^((β+1)-1), chính là kernel của Beta(α+1, β+1), cho phép tích phân thành tỷ số hàm Gamma mà không cần tính tích phân từng phần.
 
 <br>
 
