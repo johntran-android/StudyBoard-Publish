@@ -1051,7 +1051,7 @@
 > **💡 Deeper notes**
 > - Bước chia tử và mẫu cho lambda để đưa vào căn thức (lambda / sqrt(1 + lambda^2 sigma^2) = 1 / sqrt(lambda^-2 + sigma^2)) ngầm giả định lambda > 0 (trong PRML, hệ số lambda này thường là tham số thực dương, ví dụ lambda^2 = pi/8).
 
-**🔗 See also:** [Chứng minh tổng biến chuẩn *(Statistical Inference - Casella)*](../statistical_inference_casella/46_multi_variate_distribution.md#node-uaywczk)
+**🔗 See also:** [Corollary 4.6.9 — proof that linear combinations of normals are normal *(Statistical Inference - Casella)*](../statistical_inference_casella/46_multi_variate_distribution.md#node-uaywczk)
 
 <br>
 
