@@ -559,7 +559,7 @@
 > **💡 Deeper notes**
 > - Dù việc dùng Monte Carlo sample w rồi tính trung bình likelihood là trực giác tính toán hợp lý cho tích phân, việc hiểu theo nghĩa generative model (sample w trước, rồi dùng w đó sinh data) sẽ giúp bạn dễ nắm bắt bản chất của các mô hình sinh (Generative Models) sau này hơn.
 
-**🔗 See also:** [Luật số lớn yếu WLLN *(Statistical Inference - Casella)*](../statistical_inference_casella/55_convergence_concepts.md#node-j5m3pa1) · [Luật số lớn mạnh *(Statistical Inference - Casella)*](../statistical_inference_casella/55_convergence_concepts.md#node-0yeml4r)
+**🔗 See also:** [Theorem 5.5.2 — statement and Chebyshev proof *(Statistical Inference - Casella)*](../statistical_inference_casella/55_convergence_concepts.md#node-j5m3pa1) · [Theorem 5.5.9 — statement *(Statistical Inference - Casella)*](../statistical_inference_casella/55_convergence_concepts.md#node-0yeml4r)
 
 <br>
 
