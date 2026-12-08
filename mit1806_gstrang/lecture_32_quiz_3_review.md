@@ -8,21 +8,55 @@
 
 ### 🗺️ Bản đồ mục này
 
-**11 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**36 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 36 note (bấm để mở)</summary>
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Solving Linear Differential Equation du/dt = Au](#node-bh72n2j) |
-| 2 | [Systems of Linear Differential Equations](#node-jbnr5vv) |
-| 3 | [Differential Equations with Imaginary Eigenvalues](#node-3cilycu) |
-| 4 | [Normal Matrices and Orthogonal Eigenvectors](#node-w47ou86) |
-| 5 | [Matrix Properties from Eigenvalues](#node-p1cxqlu) |
-| 6 | [Singular Value Decomposition Definition](#node-e5fdx0v) |
-| 7 | [Singular Value Decomposition (SVD)](#node-cdvpdjs) |
-| 8 | [Singular Value Decomposition Derivation](#node-umse8ys) |
-| 9 | [Eigenvalues of Symmetric Orthogonal Matrices](#node-p26exdy) |
-| 10 | [Constructing a Projection Matrix](#node-p3i6h08) |
-| 11 | [Symmetric Orthogonal Matrices and Projections](#node-io8o5sr) |
+| | **Quiz 3 review overview** · Tổng quan ôn tập kiểm tra 3 |
+| 1 | [Review overview — topics covered for Quiz 3](#node-pv5tt1s)<br><sub>Tổng quan ôn tập — các chủ đề ôn tập kiểm tra 3</sub> |
+| | **Linear differential equations du/dt = Au** · Phương trình vi phân tuyến tính du/dt = Au |
+| 2 | [du/dt = Au — problem statement](#node-byxli8z)<br><sub>du/dt = Au — đặt bài toán</sub> |
+| 3 | [du/dt = Au — form of the general solution](#node-bh72n2j)<br><sub>du/dt = Au — dạng nghiệm tổng quát</sub> |
+| 4 | [du/dt = Au — checking singularity of matrix A](#node-d9krz69)<br><sub>du/dt = Au — kiểm tra tính suy biến của ma trận A</sub> |
+| 5 | [du/dt = Au — zero eigenvalue from nullspace](#node-jbnr5vv)<br><sub>du/dt = Au — giá trị riêng 0 từ không gian hạt nhân</sub> |
+| 6 | [du/dt = Au — characteristic equation setup](#node-gt8pn84)<br><sub>du/dt = Au — thiết lập phương trình đặc trưng</sub> |
+| 7 | [du/dt = Au — computing eigenvalues](#node-crab8ov)<br><sub>du/dt = Au — tính các giá trị riêng</sub> |
+| 8 | [du/dt = Au — stability analysis with imaginary eigenvalues](#node-3cilycu)<br><sub>du/dt = Au — phân tích độ ổn định với giá trị riêng thuần ảo</sub> |
+| 9 | [du/dt = Au — period of oscillation and normal matrices](#node-w47ou86)<br><sub>du/dt = Au — chu kỳ dao động và ma trận chuẩn tắc</sub> |
+| 10 | [du/dt = Au — normal matrix families with orthogonal eigenvectors](#node-nqo4v8j)<br><sub>du/dt = Au — các họ ma trận chuẩn tắc có vector riêng trực giao</sub> |
+| 11 | [du/dt = Au — summary of three special matrix families](#node-odi2stb)<br><sub>du/dt = Au — tóm tắt ba họ ma trận đặc biệt</sub> |
+| 12 | [du/dt = Au — matrix exponential e^(At) as solution](#node-6wf7d6p)<br><sub>du/dt = Au — hàm mũ ma trận e^(At) dưới dạng nghiệm</sub> |
+| | **Matrix properties from eigenvalues and eigenvectors** · Tính chất ma trận từ giá trị riêng và vector riêng |
+| 13 | [Matrix properties — diagonalizability condition](#node-e5dllgp)<br><sub>Tính chất ma trận — điều kiện chéo hóa được</sub> |
+| 14 | [Matrix properties — independence of eigenvectors via elimination](#node-5tamxuo)<br><sub>Tính chất ma trận — tính độc lập của vector riêng qua khử Gauss</sub> |
+| 15 | [Matrix properties — diagonalizability confirmed by orthogonality](#node-48e3tkj)<br><sub>Tính chất ma trận — khẳng định chéo hóa được từ tính trực giao</sub> |
+| 16 | [Matrix properties — condition on c for symmetry](#node-7drpopu)<br><sub>Tính chất ma trận — điều kiện của c để ma trận đối xứng</sub> |
+| 17 | [Matrix properties — real eigenvalues and orthogonal eigenvectors](#node-eod0diq)<br><sub>Tính chất ma trận — giá trị riêng thực và vector riêng trực giao</sub> |
+| 18 | [Matrix properties — condition on c for positive definiteness](#node-w71lmbl)<br><sub>Tính chất ma trận — điều kiện của c để xác định dương</sub> |
+| 19 | [Matrix properties — confirmation of positive semidefiniteness](#node-0gbydcu)<br><sub>Tính chất ma trận — xác nhận tính nửa xác định dương</sub> |
+| 20 | [Matrix properties — checking condition for Markov matrix](#node-0xmvdtv)<br><sub>Tính chất ma trận — kiểm tra điều kiện ma trận Markov</sub> |
+| 21 | [Matrix properties — markov matrix requirements](#node-qgkuo4y)<br><sub>Tính chất ma trận — các yêu cầu của ma trận Markov</sub> |
+| 22 | [Matrix properties — condition on c for A/2 to be projection](#node-p1cxqlu)<br><sub>Tính chất ma trận — điều kiện của c để A/2 là ma trận chiếu</sub> |
+| | **Singular value decomposition (SVD)** · Phân tích giá trị suy biến (SVD) |
+| 23 | [SVD — definition and factorization A = UΣVᵀ](#node-e5fdx0v)<br><sub>SVD — định nghĩa và phân tích A = UΣVᵀ</sub> |
+| 24 | [SVD — connection between SVD and AᵀA diagonalization](#node-cdvpdjs)<br><sub>SVD — mối liên hệ giữa SVD và chéo hóa AᵀA</sub> |
+| 25 | [SVD — computing singular values from eigenvalues of AᵀA](#node-t068nx6)<br><sub>SVD — tính các giá trị suy biến từ giá trị riêng của AᵀA</sub> |
+| 26 | [SVD — determining signs of U via AV = UΣ](#node-umse8ys)<br><sub>SVD — xác định dấu của U qua AV = UΣ</sub> |
+| 27 | [SVD — invertibility from non-zero singular values](#node-chel703)<br><sub>SVD — tính khả nghịch từ các giá trị suy biến khác không</sub> |
+| 28 | [SVD — non-negativity requirement for singular values](#node-2s6xp1z)<br><sub>SVD — yêu cầu không âm của các giá trị suy biến</sub> |
+| 29 | [SVD — nullspace identification when singular value is zero](#node-72xgjll)<br><sub>SVD — xác định không gian hạt nhân khi có giá trị suy biến bằng 0</sub> |
+| 30 | [SVD — confirmation of nullspace vector v2](#node-2qkwawz)<br><sub>SVD — xác nhận vector không gian hạt nhân v2</sub> |
+| | **Symmetric orthogonal matrices** · Ma trận đối xứng trực giao |
+| 31 | [Symmetric orthogonal matrices — eigenvalues must be ±1](#node-p26exdy)<br><sub>Ma trận đối xứng trực giao — giá trị riêng phải bằng ±1</sub> |
+| 32 | [Symmetric orthogonal matrices — definiteness and diagonalizability](#node-fwp39kn)<br><sub>Ma trận đối xứng trực giao — tính xác định và khả năng chéo hóa</sub> |
+| 33 | [Symmetric orthogonal matrices — non-singularity check](#node-5hsnv93)<br><sub>Ma trận đối xứng trực giao — kiểm tra tính không suy biến</sub> |
+| 34 | [Symmetric orthogonal matrices — problem: is 1/2(A+I) a projection?](#node-tg0j6c1)<br><sub>Ma trận đối xứng trực giao — bài toán: 1/2(A+I) có phải ma trận chiếu?</sub> |
+| 35 | [Symmetric orthogonal matrices — method 1: algebraic properties P² = P and P = Pᵀ](#node-p3i6h08)<br><sub>Ma trận đối xứng trực giao — cách 1: tính chất đại số P² = P và P = Pᵀ</sub> |
+| 36 | [Symmetric orthogonal matrices — method 2: eigenvalues are 0 and 1](#node-io8o5sr)<br><sub>Ma trận đối xứng trực giao — cách 2: giá trị riêng bằng 0 và 1</sub> |
+
+</details>
 
 ---
 
@@ -31,6 +65,9 @@
 <br>
 
 <a id="node-pv5tt1s"></a>
+
+## Review overview — topics covered for Quiz 3
+<sub>Tổng quan ôn tập — các chủ đề ôn tập kiểm tra 3</sub>
 
 <p align="center"><kbd><img src="assets/wvcjz32snx9.png" width="80%"></kbd></p>
 
@@ -73,6 +110,9 @@
 
 <a id="node-byxli8z"></a>
 
+### du/dt = Au — problem statement
+<sub>du/dt = Au — đặt bài toán</sub>
+
 <p align="center"><kbd><img src="assets/2l3vaakd55a.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -83,7 +123,8 @@
 
 <a id="node-bh72n2j"></a>
 
-#### Solving Linear Differential Equation du/dt = Au
+#### du/dt = Au — form of the general solution
+<sub>du/dt = Au — dạng nghiệm tổng quát</sub>
 
 <p align="center"><kbd><img src="assets/fibxd7sxwre.png" width="80%"></kbd></p>
 
@@ -105,6 +146,9 @@
 
 <a id="node-d9krz69"></a>
 
+##### du/dt = Au — checking singularity of matrix A
+<sub>du/dt = Au — kiểm tra tính suy biến của ma trận A</sub>
+
 <p align="center"><kbd><img src="assets/a8r0i9lafs.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/zhrxgsyo54d.png" width="80%"></kbd></p>
@@ -121,7 +165,8 @@
 
 <a id="node-jbnr5vv"></a>
 
-###### Systems of Linear Differential Equations
+###### du/dt = Au — zero eigenvalue from nullspace
+<sub>du/dt = Au — giá trị riêng 0 từ không gian hạt nhân</sub>
 
 <p align="center"><kbd><img src="assets/cakflbsq8uj.png" width="80%"></kbd></p>
 
@@ -227,11 +272,17 @@
 
 <a id="node-gt8pn84"></a>
 
+###### du/dt = Au — characteristic equation setup
+<sub>du/dt = Au — thiết lập phương trình đặc trưng</sub>
+
 <p align="center"><kbd><img src="assets/zl9tagdqfgo.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-crab8ov"></a>
+
+###### du/dt = Au — computing eigenvalues
+<sub>du/dt = Au — tính các giá trị riêng</sub>
 
 <p align="center"><kbd><img src="assets/ebldrho1lv4.png" width="80%"></kbd></p>
 
@@ -243,7 +294,8 @@
 
 <a id="node-3cilycu"></a>
 
-###### Differential Equations with Imaginary Eigenvalues
+###### du/dt = Au — stability analysis with imaginary eigenvalues
+<sub>du/dt = Au — phân tích độ ổn định với giá trị riêng thuần ảo</sub>
 
 <p align="center"><kbd><img src="assets/ue9ccku053o.png" width="80%"></kbd></p>
 
@@ -283,7 +335,8 @@
 
 <a id="node-w47ou86"></a>
 
-###### Normal Matrices and Orthogonal Eigenvectors
+###### du/dt = Au — period of oscillation and normal matrices
+<sub>du/dt = Au — chu kỳ dao động và ma trận chuẩn tắc</sub>
 
 <p align="center"><kbd><img src="assets/zlgge6t5hl.png" width="80%"></kbd></p>
 
@@ -305,6 +358,9 @@
 <br>
 
 <a id="node-nqo4v8j"></a>
+
+###### du/dt = Au — normal matrix families with orthogonal eigenvectors
+<sub>du/dt = Au — các họ ma trận chuẩn tắc có vector riêng trực giao</sub>
 
 <p align="center"><kbd><img src="assets/ki626rncp6.png" width="80%"></kbd></p>
 
@@ -330,6 +386,9 @@
 
 <a id="node-odi2stb"></a>
 
+###### du/dt = Au — summary of three special matrix families
+<sub>du/dt = Au — tóm tắt ba họ ma trận đặc biệt</sub>
+
 <p align="center"><kbd><img src="assets/059yx4r2ganm.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -339,6 +398,9 @@
 <br>
 
 <a id="node-6wf7d6p"></a>
+
+###### du/dt = Au — matrix exponential e^(At) as solution
+<sub>du/dt = Au — hàm mũ ma trận e^(At) dưới dạng nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/ytinck1t8sc.png" width="80%"></kbd></p>
 
@@ -501,6 +563,9 @@
 
 <a id="node-e5dllgp"></a>
 
+###### Matrix properties — diagonalizability condition
+<sub>Tính chất ma trận — điều kiện chéo hóa được</sub>
+
 <p align="center"><kbd><img src="assets/uh5i3lre7v8.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -533,6 +598,9 @@
 
 <a id="node-5tamxuo"></a>
 
+###### Matrix properties — independence of eigenvectors via elimination
+<sub>Tính chất ma trận — tính độc lập của vector riêng qua khử Gauss</sub>
+
 <p align="center"><kbd><img src="assets/xwjb7y35v1.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -549,6 +617,9 @@
 
 <a id="node-48e3tkj"></a>
 
+###### Matrix properties — diagonalizability confirmed by orthogonality
+<sub>Tính chất ma trận — khẳng định chéo hóa được từ tính trực giao</sub>
+
 <p align="center"><kbd><img src="assets/ymlw3ntzjvb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -560,6 +631,9 @@
 <br>
 
 <a id="node-7drpopu"></a>
+
+###### Matrix properties — condition on c for symmetry
+<sub>Tính chất ma trận — điều kiện của c để ma trận đối xứng</sub>
 
 <p align="center"><kbd><img src="assets/zbft7rqhkze.png" width="80%"></kbd></p>
 
@@ -581,6 +655,9 @@
 
 <a id="node-eod0diq"></a>
 
+###### Matrix properties — real eigenvalues and orthogonal eigenvectors
+<sub>Tính chất ma trận — giá trị riêng thực và vector riêng trực giao</sub>
+
 <p align="center"><kbd><img src="assets/sm27ztyz86.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -590,6 +667,9 @@
 <br>
 
 <a id="node-w71lmbl"></a>
+
+###### Matrix properties — condition on c for positive definiteness
+<sub>Tính chất ma trận — điều kiện của c để xác định dương</sub>
 
 <p align="center"><kbd><img src="assets/a6kfovufci7.png" width="80%"></kbd></p>
 
@@ -614,6 +694,9 @@
 
 <a id="node-0gbydcu"></a>
 
+###### Matrix properties — confirmation of positive semidefiniteness
+<sub>Tính chất ma trận — xác nhận tính nửa xác định dương</sub>
+
 <p align="center"><kbd><img src="assets/e2dv0ripjdm.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -622,6 +705,9 @@
 <br>
 
 <a id="node-0xmvdtv"></a>
+
+###### Matrix properties — checking condition for Markov matrix
+<sub>Tính chất ma trận — kiểm tra điều kiện ma trận Markov</sub>
 
 <p align="center"><kbd><img src="assets/t3qtjxzky.png" width="80%"></kbd></p>
 
@@ -657,6 +743,9 @@
 
 <a id="node-qgkuo4y"></a>
 
+###### Matrix properties — markov matrix requirements
+<sub>Tính chất ma trận — các yêu cầu của ma trận Markov</sub>
+
 <p align="center"><kbd><img src="assets/xij551zxpea.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -668,7 +757,8 @@
 
 <a id="node-p1cxqlu"></a>
 
-###### Matrix Properties from Eigenvalues
+###### Matrix properties — condition on c for A/2 to be projection
+<sub>Tính chất ma trận — điều kiện của c để A/2 là ma trận chiếu</sub>
 
 <p align="center"><kbd><img src="assets/f8801pj65mk.png" width="80%"></kbd></p>
 
@@ -709,7 +799,8 @@
 
 <a id="node-e5fdx0v"></a>
 
-###### Singular Value Decomposition Definition
+###### SVD — definition and factorization A = UΣVᵀ
+<sub>SVD — định nghĩa và phân tích A = UΣVᵀ</sub>
 
 <p align="center"><kbd><img src="assets/pj2jyxr6jar.png" width="80%"></kbd></p>
 
@@ -729,7 +820,8 @@
 
 <a id="node-cdvpdjs"></a>
 
-###### Singular Value Decomposition (SVD)
+###### SVD — connection between SVD and AᵀA diagonalization
+<sub>SVD — mối liên hệ giữa SVD và chéo hóa AᵀA</sub>
 
 <p align="center"><kbd><img src="assets/co1w4ctu0sq.png" width="80%"></kbd></p>
 
@@ -788,6 +880,9 @@
 
 <a id="node-t068nx6"></a>
 
+###### SVD — computing singular values from eigenvalues of AᵀA
+<sub>SVD — tính các giá trị suy biến từ giá trị riêng của AᵀA</sub>
+
 <p align="center"><kbd><img src="assets/4i761z9y93q.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -798,7 +893,8 @@
 
 <a id="node-umse8ys"></a>
 
-###### Singular Value Decomposition Derivation
+###### SVD — determining signs of U via AV = UΣ
+<sub>SVD — xác định dấu của U qua AV = UΣ</sub>
 
 <p align="center"><kbd><img src="assets/fskapc5miw8.png" width="80%"></kbd></p>
 
@@ -811,11 +907,14 @@
 > vector U nhưng sai dấu. Bởi lẽ một eigenvector chỉ nói
 > về phương, còn chiều nào cũng là eigenvector thôi,
 
-**🔗 See also:** [linked note](./lecture_29_singular_value_decomposition.md#node-zxzonui)
+**🔗 See also:** [Example 1 — resolving signs to verify A = UΣVᵀ](./lecture_29_singular_value_decomposition.md#node-zxzonui)
 
 <br>
 
 <a id="node-chel703"></a>
+
+###### SVD — invertibility from non-zero singular values
+<sub>SVD — tính khả nghịch từ các giá trị suy biến khác không</sub>
 
 <p align="center"><kbd><img src="assets/7xmhcv5lat9.png" width="80%"></kbd></p>
 
@@ -862,6 +961,9 @@
 
 <a id="node-2s6xp1z"></a>
 
+###### SVD — non-negativity requirement for singular values
+<sub>SVD — yêu cầu không âm của các giá trị suy biến</sub>
+
 <p align="center"><kbd><img src="assets/uh9tpou94b.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -872,6 +974,9 @@
 <br>
 
 <a id="node-72xgjll"></a>
+
+###### SVD — nullspace identification when singular value is zero
+<sub>SVD — xác định không gian hạt nhân khi có giá trị suy biến bằng 0</sub>
 
 <p align="center"><kbd><img src="assets/lqwfnqwsjbq.png" width="80%"></kbd></p>
 
@@ -900,6 +1005,9 @@
 
 <a id="node-2qkwawz"></a>
 
+###### SVD — confirmation of nullspace vector v2
+<sub>SVD — xác nhận vector không gian hạt nhân v2</sub>
+
 <p align="center"><kbd><img src="assets/wdwt3i3nuxb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -910,7 +1018,8 @@
 
 <a id="node-p26exdy"></a>
 
-###### Eigenvalues of Symmetric Orthogonal Matrices
+###### Symmetric orthogonal matrices — eigenvalues must be ±1
+<sub>Ma trận đối xứng trực giao — giá trị riêng phải bằng ±1</sub>
 
 <p align="center"><kbd><img src="assets/sj71tbo5dw.png" width="80%"></kbd></p>
 
@@ -957,6 +1066,9 @@
 
 <a id="node-fwp39kn"></a>
 
+###### Symmetric orthogonal matrices — definiteness and diagonalizability
+<sub>Ma trận đối xứng trực giao — tính xác định và khả năng chéo hóa</sub>
+
 <p align="center"><kbd><img src="assets/i5wk4u8kekq.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -988,6 +1100,9 @@
 
 <a id="node-5hsnv93"></a>
 
+###### Symmetric orthogonal matrices — non-singularity check
+<sub>Ma trận đối xứng trực giao — kiểm tra tính không suy biến</sub>
+
 <p align="center"><kbd><img src="assets/38dqnmqrvn.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -1009,6 +1124,9 @@
 
 <a id="node-tg0j6c1"></a>
 
+###### Symmetric orthogonal matrices — problem: is 1/2(A+I) a projection?
+<sub>Ma trận đối xứng trực giao — bài toán: 1/2(A+I) có phải ma trận chiếu?</sub>
+
 <p align="center"><kbd><img src="assets/f6czjhfh8h5.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -1019,7 +1137,8 @@
 
 <a id="node-p3i6h08"></a>
 
-###### Constructing a Projection Matrix
+###### Symmetric orthogonal matrices — method 1: algebraic properties P² = P and P = Pᵀ
+<sub>Ma trận đối xứng trực giao — cách 1: tính chất đại số P² = P và P = Pᵀ</sub>
 
 <p align="center"><kbd><img src="assets/kcqmo7azq3k.png" width="80%"></kbd></p>
 
@@ -1084,13 +1203,14 @@
 > Và vì projection matrix có P² = P nên P² = PᵀP ⇔ PP =
 > PᵀP suy ra P = Pᵀ
 
-**🔗 See also:** [First-Order Feasible Step Derivation *(Numerical Optimization_J.Nocedal)*](../numerical_optimization_jnocedal/121_examples.md#node-98w7rek)
+**🔗 See also:** [Example 12.1 — derivation of feasible descent directions *(Numerical Optimization_J.Nocedal)*](../numerical_optimization_jnocedal/121_examples.md#node-98w7rek)
 
 <br>
 
 <a id="node-io8o5sr"></a>
 
-###### Symmetric Orthogonal Matrices and Projections
+###### Symmetric orthogonal matrices — method 2: eigenvalues are 0 and 1
+<sub>Ma trận đối xứng trực giao — cách 2: giá trị riêng bằng 0 và 1</sub>
 
 <p align="center"><kbd><img src="assets/p39xj4jrosd.png" width="80%"></kbd></p>
 
