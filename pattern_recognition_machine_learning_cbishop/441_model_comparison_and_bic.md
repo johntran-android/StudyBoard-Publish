@@ -662,7 +662,7 @@
 > **💡 Deeper notes**
 > - Để số hạng $\ln|\mathbf{B}|$ bị chặn và đóng vai trò như một hằng số $O(1)$ khi so với $M\ln N$, sách có đưa ra giả định rằng ma trận Hessian phải có hạng đầy đủ (full rank), tức $|\mathbf{B}| > 0$ và khả nghịch.
 
-**🔗 See also:** [Occam's razor — evidence distribution over datasets](./34_bayesian_model_comparison.md#node-l55vqkg) · [Occam factor — evidence approximation (2/2): complexity penalty interpretation](./34_bayesian_model_comparison.md#node-3bm8r68) · [linked note *(Mit 18.06)*](../mit1806_gstrang/lecture_18_properties_of_determinants.md#node-0f0k4hm) · [Định nghĩa điểm ước lượng *(Statistical Inference - Casella)*](../statistical_inference_casella/71_introduction.md#node-c0xbdri)
+**🔗 See also:** [Occam's razor — evidence distribution over datasets](./34_bayesian_model_comparison.md#node-l55vqkg) · [Occam factor — evidence approximation (2/2): complexity penalty interpretation](./34_bayesian_model_comparison.md#node-3bm8r68) · [Property 3a — statement: factoring out a scalar from one row *(Mit 18.06)*](../mit1806_gstrang/lecture_18_properties_of_determinants.md#node-0f0k4hm) · [Definition 7.1.1 — definition *(Statistical Inference - Casella)*](../statistical_inference_casella/71_introduction.md#node-c0xbdri)
 
 <br>
 
