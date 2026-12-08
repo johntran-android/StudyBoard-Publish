@@ -8,42 +8,48 @@
 
 ### 🗺️ Bản đồ mục này
 
-**30 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**31 note** — mục này chưa có video. Bấm tên note để nhảy tới.
 
-<details><summary>Bảng 30 note (bấm để mở)</summary>
+<details><summary>Bảng 31 note (bấm để mở)</summary>
 
 | # | Ghi chú |
 |:-:|:--|
-| 1 | [Phương pháp khử hệ phương trình](#node-iu19hqa) |
-| 2 | [Pivot đầu tiên trong hệ phương trình](#node-jbt8gkh) |
-| 3 | [Bước (2,3) khử a21](#node-rf8yqmg) |
-| 4 | [Tạm bỏ vế phải](#node-h9qov8q) |
-| 5 | [Khử hệ số ma trận](#node-ftpzuie) |
-| 6 | [Tích pivot tính định thức](#node-5jfuigm) |
-| 7 | [Thất bại ma trận do số 0](#node-xw4qqql) |
-| 8 | [Chuyển đổi vế phải thành c](#node-wvucdql) |
-| 9 | [Hệ phương trình và thay thế ngược](#node-sgjdv0i) |
-| 10 | [Tích ma trận vector theo cột](#node-cbidsa4) |
-| 11 | [Phép nhân ma trận và tổ hợp](#node-596cn5u) |
-| 12 | [Ma trận biến đổi hàng sơ cấp](#node-bb6donm) |
-| 13 | [Tính hàng ma trận cần tìm](#node-cm4or4d) |
-| 14 | [Cách xác định hàng ma trận](#node-wi2iape) |
-| 15 | [Tính chất ma trận đơn vị](#node-ols4hv1) |
-| 16 | [Tổ hợp tuyến tính hàng ma trận](#node-vs9k0ap) |
-| 17 | [Phần tử ma trận tích](#node-zi97w9p) |
-| 18 | [Ma trận khử E_21](#node-115obvu) |
-| 19 | [Ma trận sơ cấp E32](#node-s9rlcic) |
-| 20 | [Biến đổi A thành U](#node-szgupqg) |
-| 21 | [Ma trận đưa về U](#node-pwjwrwl) |
-| 22 | [Luật kết hợp phép nhân ma trận](#node-gxgmk0r) |
-| 23 | [Ma trận đổi hai hàng](#node-rpr9msy) |
-| 24 | [Ma trận hoán vị](#node-swa33vs) |
-| 25 | [Ma trận hoán vị cột](#node-slwolcs) |
-| 26 | [Hoán vị cột ma trận](#node-b1vx0pe) |
-| 27 | [Thứ tự nhân ma trận](#node-bvqtt2v) |
-| 28 | [Ma trận khả nghịch](#node-c45tfqh) |
-| 29 | [Ma trận sơ cấp nghịch đảo](#node-5hkmnie) |
-| 30 | [Ký hiệu ma trận E⁻¹](#node-e8b965t) |
+| | **Gaussian elimination and back substitution** · Khử Gauss và phép thế ngược |
+| 1 | [Gaussian elimination — introduction: solving linear systems](#node-iu19hqa)<br><sub>Khử Gauss — mở đầu: giải hệ phương trình tuyến tính</sub> |
+| 2 | [Gaussian elimination — definition: first pivot](#node-jbt8gkh)<br><sub>Khử Gauss — định nghĩa: phần tử chốt đầu tiên</sub> |
+| 3 | [Gaussian elimination — step 1: eliminating entry (2,1)](#node-rf8yqmg)<br><sub>Khử Gauss — bước 1: khử phần tử (2,1)</sub> |
+| 4 | [Gaussian elimination — remark: temporarily ignoring right-hand side](#node-h9qov8q)<br><sub>Khử Gauss — lưu ý: tạm thời bỏ qua vế phải</sub> |
+| 5 | [Gaussian elimination — step 2: eliminating entry (3,2)](#node-ftpzuie)<br><sub>Khử Gauss — bước 2: khử phần tử (3,2)</sub> |
+| 6 | [Gaussian elimination — property: pivots and determinant](#node-5jfuigm)<br><sub>Khử Gauss — tính chất: các phần tử chốt và định thức</sub> |
+| 7 | [Gaussian elimination — breakdown: zero pivots and failure cases](#node-xw4qqql)<br><sub>Khử Gauss — sự cố: chốt bằng không và các trường hợp thất bại</sub> |
+| 8 | [Gaussian elimination — method: transforming right-hand side b](#node-wvucdql)<br><sub>Khử Gauss — phương pháp: biến đổi vế phải b</sub> |
+| 9 | [Gaussian elimination — method: back substitution for Ux = c](#node-sgjdv0i)<br><sub>Khử Gauss — phương pháp: phép thế ngược giải Ux = c</sub> |
+| | **Matrix multiplication as linear combinations** · Phép nhân ma trận dưới dạng tổ hợp tuyến tính |
+| 10 | [Matrix multiplication — column view: matrix times vector](#node-cbidsa4)<br><sub>Phép nhân ma trận — góc nhìn cột: ma trận nhân vectơ</sub> |
+| 11 | [Matrix multiplication — row view: vector times matrix](#node-596cn5u)<br><sub>Phép nhân ma trận — góc nhìn hàng: vectơ nhân ma trận</sub> |
+| | **Elimination matrices and matrix operations** · Ma trận khử và các phép toán ma trận |
+| 12 | [Elimination matrices — motivation: row operation as matrix multiplication](#node-bb6donm)<br><sub>Ma trận khử — động lực: biến đổi hàng dưới dạng nhân ma trận</sub> |
+| 13 | [Elimination matrices — construction (1/3): determining row 1](#node-cm4or4d)<br><sub>Ma trận khử — xây dựng (1/3): xác định hàng 1</sub> |
+| 14 | [Elimination matrices — construction (2/3): determining row 3](#node-wi2iape)<br><sub>Ma trận khử — xây dựng (2/3): xác định hàng 3</sub> |
+| 15 | [Elimination matrices — definition: identity matrix](#node-ols4hv1)<br><sub>Ma trận khử — định nghĩa: ma trận đơn vị</sub> |
+| 16 | [Elimination matrices — construction (3/3): determining row 2](#node-vs9k0ap)<br><sub>Ma trận khử — xây dựng (3/3): xác định hàng 2</sub> |
+| 17 | [Elimination matrices — formula: entry-by-entry dot product](#node-zi97w9p)<br><sub>Ma trận khử — công thức: tích vô hướng từng phần tử</sub> |
+| 18 | [Elimination matrices — definition: elementary matrix E₂₁](#node-115obvu)<br><sub>Ma trận khử — định nghĩa: ma trận sơ cấp E₂₁</sub> |
+| 19 | [Elimination matrices — example: elementary matrix E₃₂](#node-s9rlcic)<br><sub>Ma trận khử — ví dụ: ma trận sơ cấp E₃₂</sub> |
+| 20 | [Elimination matrices — summary: matrix elimination steps](#node-f5qp0jc)<br><sub>Ma trận khử — tóm tắt: các bước khử bằng ma trận</sub> |
+| 21 | [Elimination matrices — method: transforming A into U](#node-szgupqg)<br><sub>Ma trận khử — phương pháp: biến đổi A thành U</sub> |
+| 22 | [Elimination matrices — motivation: overall elimination matrix](#node-pwjwrwl)<br><sub>Ma trận khử — động lực: ma trận khử tổng thể</sub> |
+| 23 | [Elimination matrices — property: associative law](#node-gxgmk0r)<br><sub>Ma trận khử — tính chất: luật kết hợp</sub> |
+| | **Permutation matrices** · Ma trận hoán vị |
+| 24 | [Permutation matrices — motivation: matrix for row exchange](#node-rpr9msy)<br><sub>Ma trận hoán vị — động lực: ma trận đổi hàng</sub> |
+| 25 | [Permutation matrices — definition: row permutation matrix P](#node-swa33vs)<br><sub>Ma trận hoán vị — định nghĩa: ma trận hoán vị hàng P</sub> |
+| 26 | [Permutation matrices — question: switching matrix columns](#node-slwolcs)<br><sub>Ma trận hoán vị — câu hỏi: đổi chỗ các cột ma trận</sub> |
+| 27 | [Permutation matrices — method: column exchange via right multiplication](#node-b1vx0pe)<br><sub>Ma trận hoán vị — phương pháp: đổi cột bằng nhân bên phải</sub> |
+| 28 | [Permutation matrices — property: non-commutativity of matrix multiplication](#node-bvqtt2v)<br><sub>Ma trận hoán vị — tính chất: không có tính giao hoán</sub> |
+| | **Inverses of elimination matrices** · Nghịch đảo của ma trận khử |
+| 29 | [Matrix inverse — definition: invertible matrices and undoing elimination](#node-c45tfqh)<br><sub>Ma trận nghịch đảo — định nghĩa: ma trận khả nghịch và đảo ngược phép khử</sub> |
+| 30 | [Matrix inverse — construction: inverse of elimination matrix E₂₁](#node-5hkmnie)<br><sub>Ma trận nghịch đảo — xây dựng: nghịch đảo của ma trận khử E₂₁</sub> |
+| 31 | [Matrix inverse — notation: inverse matrix E⁻¹](#node-e8b965t)<br><sub>Ma trận nghịch đảo — ký hiệu: ma trận nghịch đảo E⁻¹</sub> |
 
 </details>
 
@@ -55,7 +61,8 @@
 
 <a id="node-iu19hqa"></a>
 
-## Phương pháp khử hệ phương trình
+## Gaussian elimination — introduction: solving linear systems
+<sub>Khử Gauss — mở đầu: giải hệ phương trình tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/grdqo554hs.png" width="80%"></kbd></p>
 
@@ -67,7 +74,8 @@
 
 <a id="node-jbt8gkh"></a>
 
-### Pivot đầu tiên trong hệ phương trình
+### Gaussian elimination — definition: first pivot
+<sub>Khử Gauss — định nghĩa: phần tử chốt đầu tiên</sub>
 
 <p align="center"><kbd><img src="assets/9i894g44484.png" width="80%"></kbd></p>
 
@@ -79,7 +87,8 @@
 
 <a id="node-rf8yqmg"></a>
 
-#### Bước (2,3) khử a21
+#### Gaussian elimination — step 1: eliminating entry (2,1)
+<sub>Khử Gauss — bước 1: khử phần tử (2,1)</sub>
 
 <p align="center"><kbd><img src="assets/p46h2pg9.png" width="80%"></kbd></p>
 
@@ -92,7 +101,8 @@
 
 <a id="node-h9qov8q"></a>
 
-##### Tạm bỏ vế phải
+##### Gaussian elimination — remark: temporarily ignoring right-hand side
+<sub>Khử Gauss — lưu ý: tạm thời bỏ qua vế phải</sub>
 
 <p align="center"><kbd><img src="assets/50dhc5hxr4g.png" width="80%"></kbd></p>
 
@@ -104,7 +114,8 @@
 
 <a id="node-ftpzuie"></a>
 
-###### Khử hệ số ma trận
+###### Gaussian elimination — step 2: eliminating entry (3,2)
+<sub>Khử Gauss — bước 2: khử phần tử (3,2)</sub>
 
 <p align="center"><kbd><img src="assets/bqk69rby1t.png" width="80%"></kbd></p>
 
@@ -121,7 +132,8 @@
 
 <a id="node-5jfuigm"></a>
 
-###### Tích pivot tính định thức
+###### Gaussian elimination — property: pivots and determinant
+<sub>Khử Gauss — tính chất: các phần tử chốt và định thức</sub>
 
 <p align="center"><kbd><img src="assets/7x33y001eqf.png" width="80%"></kbd></p>
 
@@ -139,13 +151,14 @@
 > (Thử trả lời: qua bài về determinant ta sẽ có chứng minh tại sao
 > det của triangular matrix là tích các pivot)
 
-**🔗 See also:** [linked note](./lecture_18_properties_of_determinants.md#node-o9kzca1)
+**🔗 See also:** [Proof — reducing triangular matrix to identity](./lecture_18_properties_of_determinants.md#node-o9kzca1)
 
 <br>
 
 <a id="node-xw4qqql"></a>
 
-###### Thất bại ma trận do số 0
+###### Gaussian elimination — breakdown: zero pivots and failure cases
+<sub>Khử Gauss — sự cố: chốt bằng không và các trường hợp thất bại</sub>
 
 <p align="center"><kbd><img src="assets/axm1kzoq207.png" width="80%"></kbd></p>
 
@@ -173,7 +186,8 @@
 
 <a id="node-wvucdql"></a>
 
-###### Chuyển đổi vế phải thành c
+###### Gaussian elimination — method: transforming right-hand side b
+<sub>Khử Gauss — phương pháp: biến đổi vế phải b</sub>
 
 <p align="center"><kbd><img src="assets/4nzpvu2eiuw.png" width="80%"></kbd></p>
 
@@ -185,7 +199,8 @@
 
 <a id="node-sgjdv0i"></a>
 
-###### Hệ phương trình và thay thế ngược
+###### Gaussian elimination — method: back substitution for Ux = c
+<sub>Khử Gauss — phương pháp: phép thế ngược giải Ux = c</sub>
 
 <p align="center"><kbd><img src="assets/bgwi7kgmsie.png" width="80%"></kbd></p>
 
@@ -200,7 +215,8 @@
 
 <a id="node-cbidsa4"></a>
 
-###### Tích ma trận vector theo cột
+###### Matrix multiplication — column view: matrix times vector
+<sub>Phép nhân ma trận — góc nhìn cột: ma trận nhân vectơ</sub>
 
 <p align="center"><kbd><img src="assets/g8u4s8fe74w.png" width="80%"></kbd></p>
 
@@ -214,7 +230,8 @@
 
 <a id="node-596cn5u"></a>
 
-###### Phép nhân ma trận và tổ hợp
+###### Matrix multiplication — row view: vector times matrix
+<sub>Phép nhân ma trận — góc nhìn hàng: vectơ nhân ma trận</sub>
 
 <p align="center"><kbd><img src="assets/xx032xuhcm.png" width="80%"></kbd></p>
 
@@ -229,13 +246,14 @@
 > row của matrix A** với **coeff là components của x**, nên
 > sẽ **được row.**
 
-**🔗 See also:** [Sự phụ thuộc tuyến tính](./lecture_7_solving_ax_0_pivot_variables_special_solutions.md#node-2hcturd)
+**🔗 See also:** [Example 2: nullspace — back-substitution and column interpretation of solution](./lecture_7_solving_ax_0_pivot_variables_special_solutions.md#node-2hcturd)
 
 <br>
 
 <a id="node-bb6donm"></a>
 
-###### Ma trận biến đổi hàng sơ cấp
+###### Elimination matrices — motivation: row operation as matrix multiplication
+<sub>Ma trận khử — động lực: biến đổi hàng dưới dạng nhân ma trận</sub>
 
 <p align="center"><kbd><img src="assets/5agbctfm3fo.png" width="80%"></kbd></p>
 
@@ -248,7 +266,8 @@
 
 <a id="node-cm4or4d"></a>
 
-###### Tính hàng ma trận cần tìm
+###### Elimination matrices — construction (1/3): determining row 1
+<sub>Ma trận khử — xây dựng (1/3): xác định hàng 1</sub>
 
 <p align="center"><kbd><img src="assets/xgka7nofqbf.png" width="80%"></kbd></p>
 
@@ -275,7 +294,8 @@
 
 <a id="node-wi2iape"></a>
 
-###### Cách xác định hàng ma trận
+###### Elimination matrices — construction (2/3): determining row 3
+<sub>Ma trận khử — xây dựng (2/3): xác định hàng 3</sub>
 
 <p align="center"><kbd><img src="assets/oiroe2o38c.png" width="80%"></kbd></p>
 
@@ -288,7 +308,8 @@
 
 <a id="node-ols4hv1"></a>
 
-###### Tính chất ma trận đơn vị
+###### Elimination matrices — definition: identity matrix
+<sub>Ma trận khử — định nghĩa: ma trận đơn vị</sub>
 
 <p align="center"><kbd><img src="assets/qv5q9seuh9.png" width="80%"></kbd></p>
 
@@ -300,7 +321,8 @@
 
 <a id="node-vs9k0ap"></a>
 
-###### Tổ hợp tuyến tính hàng ma trận
+###### Elimination matrices — construction (3/3): determining row 2
+<sub>Ma trận khử — xây dựng (3/3): xác định hàng 2</sub>
 
 <p align="center"><kbd><img src="assets/bqvwebml1o6.png" width="80%"></kbd></p>
 
@@ -313,7 +335,8 @@
 
 <a id="node-zi97w9p"></a>
 
-###### Phần tử ma trận tích
+###### Elimination matrices — formula: entry-by-entry dot product
+<sub>Ma trận khử — công thức: tích vô hướng từng phần tử</sub>
 
 <p align="center"><kbd><img src="assets/rm8craomt7.png" width="80%"></kbd></p>
 
@@ -337,7 +360,8 @@
 
 <a id="node-115obvu"></a>
 
-###### Ma trận khử E_21
+###### Elimination matrices — definition: elementary matrix E₂₁
+<sub>Ma trận khử — định nghĩa: ma trận sơ cấp E₂₁</sub>
 
 <p align="center"><kbd><img src="assets/0d8689pfw4k.png" width="80%"></kbd></p>
 
@@ -349,7 +373,8 @@
 
 <a id="node-s9rlcic"></a>
 
-###### Ma trận sơ cấp E32
+###### Elimination matrices — example: elementary matrix E₃₂
+<sub>Ma trận khử — ví dụ: ma trận sơ cấp E₃₂</sub>
 
 <p align="center"><kbd><img src="assets/rca1fducvm.png" width="80%"></kbd></p>
 
@@ -364,13 +389,17 @@
 
 <a id="node-f5qp0jc"></a>
 
+###### Elimination matrices — summary: matrix elimination steps
+<sub>Ma trận khử — tóm tắt: các bước khử bằng ma trận</sub>
+
 <p align="center"><kbd><img src="assets/zix92p8j43.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-szgupqg"></a>
 
-###### Biến đổi A thành U
+###### Elimination matrices — method: transforming A into U
+<sub>Ma trận khử — phương pháp: biến đổi A thành U</sub>
 
 <p align="center"><kbd><img src="assets/4wzwm7fvy0x.png" width="80%"></kbd></p>
 
@@ -390,7 +419,8 @@
 
 <a id="node-pwjwrwl"></a>
 
-###### Ma trận đưa về U
+###### Elimination matrices — motivation: overall elimination matrix
+<sub>Ma trận khử — động lực: ma trận khử tổng thể</sub>
 
 <p align="center"><kbd><img src="assets/d2kcqx0dzhw.png" width="80%"></kbd></p>
 
@@ -402,7 +432,8 @@
 
 <a id="node-gxgmk0r"></a>
 
-###### Luật kết hợp phép nhân ma trận
+###### Elimination matrices — property: associative law
+<sub>Ma trận khử — tính chất: luật kết hợp</sub>
 
 <p align="center"><kbd><img src="assets/khbabvgmv4.png" width="80%"></kbd></p>
 
@@ -418,7 +449,8 @@
 
 <a id="node-rpr9msy"></a>
 
-###### Ma trận đổi hai hàng
+###### Permutation matrices — motivation: matrix for row exchange
+<sub>Ma trận hoán vị — động lực: ma trận đổi hàng</sub>
 
 <p align="center"><kbd><img src="assets/ahmsa9of5mp.png" width="80%"></kbd></p>
 
@@ -440,7 +472,8 @@
 
 <a id="node-swa33vs"></a>
 
-###### Ma trận hoán vị
+###### Permutation matrices — definition: row permutation matrix P
+<sub>Ma trận hoán vị — định nghĩa: ma trận hoán vị hàng P</sub>
 
 <p align="center"><kbd><img src="assets/2brhnu6i75d.png" width="80%"></kbd></p>
 
@@ -452,7 +485,8 @@
 
 <a id="node-slwolcs"></a>
 
-###### Ma trận hoán vị cột
+###### Permutation matrices — question: switching matrix columns
+<sub>Ma trận hoán vị — câu hỏi: đổi chỗ các cột ma trận</sub>
 
 <p align="center"><kbd><img src="assets/9ztuihm86k.png" width="80%"></kbd></p>
 
@@ -464,7 +498,8 @@
 
 <a id="node-b1vx0pe"></a>
 
-###### Hoán vị cột ma trận
+###### Permutation matrices — method: column exchange via right multiplication
+<sub>Ma trận hoán vị — phương pháp: đổi cột bằng nhân bên phải</sub>
 
 <p align="center"><kbd><img src="assets/00tyz3tz8ems.png" width="80%"></kbd></p>
 
@@ -481,7 +516,8 @@
 
 <a id="node-bvqtt2v"></a>
 
-###### Thứ tự nhân ma trận
+###### Permutation matrices — property: non-commutativity of matrix multiplication
+<sub>Ma trận hoán vị — tính chất: không có tính giao hoán</sub>
 
 <p align="center"><kbd><img src="assets/tlqwlczu1h.png" width="80%"></kbd></p>
 
@@ -497,7 +533,8 @@
 
 <a id="node-c45tfqh"></a>
 
-###### Ma trận khả nghịch
+###### Matrix inverse — definition: invertible matrices and undoing elimination
+<sub>Ma trận nghịch đảo — định nghĩa: ma trận khả nghịch và đảo ngược phép khử</sub>
 
 <p align="center"><kbd><img src="assets/pnn7f37l3p.png" width="80%"></kbd></p>
 
@@ -510,7 +547,8 @@
 
 <a id="node-5hkmnie"></a>
 
-###### Ma trận sơ cấp nghịch đảo
+###### Matrix inverse — construction: inverse of elimination matrix E₂₁
+<sub>Ma trận nghịch đảo — xây dựng: nghịch đảo của ma trận khử E₂₁</sub>
 
 <p align="center"><kbd><img src="assets/i6ut9ryx9i.png" width="80%"></kbd></p>
 
@@ -539,7 +577,8 @@
 
 <a id="node-e8b965t"></a>
 
-###### Ký hiệu ma trận E⁻¹
+###### Matrix inverse — notation: inverse matrix E⁻¹
+<sub>Ma trận nghịch đảo — ký hiệu: ma trận nghịch đảo E⁻¹</sub>
 
 <p align="center"><kbd><img src="assets/wjb0j72lbvi.png" width="80%"></kbd></p>
 
