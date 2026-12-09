@@ -283,7 +283,7 @@
 > - Ma trận hiệp phương sai G là ma trận đối xứng bán xác định dương (positive semidefinite), điều này đảm bảo xᵀGx >= 0 với mọi x và làm cho bài toán tối ưu trở thành bài toán quy hoạch lồi (convex optimization / concave maximization) có cực trị toàn cục.
 > - Tham số kappa >= 0 thường được gọi là hệ số ngại rủi ro (risk aversion parameter); kappa càng lớn tương ứng với nhà đầu tư càng thận trọng (phạt nặng phần phương sai rủi ro).
 
-**🔗 See also:** [linked note *(STAT110_Havard)*](../stat110_havard/lec_21_covariance_correlation.md#node-v6hjfkl) · [linked note *(STAT110_Havard)*](../stat110_havard/lec_21_covariance_correlation.md#node-9v77cx4) · [linked note *(STAT110_Havard)*](../stat110_havard/lec_21_covariance_correlation.md#node-pzissvb)
+**🔗 See also:** [Variance of a sum — property 7: sum of n random variables *(STAT110_Havard)*](../stat110_havard/lec_21_covariance_correlation.md#node-v6hjfkl) · [Covariance properties — property 4: scaling Cov(cX, Y) = c Cov(X, Y) *(STAT110_Havard)*](../stat110_havard/lec_21_covariance_correlation.md#node-9v77cx4) · [Correlation — definition via standardized random variables *(STAT110_Havard)*](../stat110_havard/lec_21_covariance_correlation.md#node-pzissvb)
 
 <br>
 
