@@ -1,6 +1,6 @@
 {
   "title": "Statistical Inference - Casella",
-  "publishedAt": 1796804969272,
+  "publishedAt": 1796821191843,
   "sections": [
     {
       "title": "📋 Overview",
@@ -338,7 +338,7 @@
   "videos": [
     {
       "id": "6VEx9tZ_djo",
-      "title": "Làm sao xấp xỉ phương sai của 1/X̄ bằng phương pháp delta? (phần 3)",
+      "title": "Ôn lại phương sai giới hạn: vì sao Var(1/X̄) = ∞ nhưng phương pháp delta lại hữu hạn?",
       "uploadedAt": 1796778653859,
       "at": [
         "10.1 POINT ESTIMATION"
