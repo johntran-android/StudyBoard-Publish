@@ -1,6 +1,6 @@
 {
   "title": "Statistical Inference - Casella",
-  "publishedAt": 1796762987883,
+  "publishedAt": 1796804390397,
   "sections": [
     {
       "title": "📋 Overview",
@@ -337,8 +337,16 @@
   "totalImages": 1283,
   "videos": [
     {
+      "id": "lrqdnM_G9_Q",
+      "title": "Vì sao phương sai tiệm cận của Yn lại bằng 1? (phần 2)",
+      "uploadedAt": 1796778503436,
+      "at": [
+        "10.1 POINT ESTIMATION"
+      ]
+    },
+    {
       "id": "JvKaScaOCAg",
-      "title": "Vì sao phương sai giới hạn của 1/X̄ lại bằng vô cùng?",
+      "title": "Vì sao phương sai giới hạn của 1/X̄ lại bằng vô cùng? (phần 1)",
       "uploadedAt": 1796759782407,
       "at": [
         "10.1 POINT ESTIMATION"
