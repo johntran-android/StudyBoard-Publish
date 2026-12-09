@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**42 note · 5 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**42 note · 4 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 <details><summary>Bảng 42 note (bấm để mở)</summary>
 
@@ -32,8 +32,8 @@
 | 10 | [Theorem 10.1.6 — statement and properties of consistent MLEs](#node-d19dn75)<br><sub>Định lý 10.1.6 — phát biểu và tính chất nhất quán của MLE</sub> |  |
 | | **Limiting variance and Example 10.1.10** · Giới hạn phương sai và Ví dụ 10.1.10 | |
 | 11 | [Limiting variance — motivation from consistency to efficiency](#node-e2xtw8s)<br><sub>Giới hạn phương sai — động lực từ tính nhất quán sang hiệu quả</sub> |  |
-| 12 | [Limiting variance — definition and comparison with variance](#node-62aug4x)<br><sub>Giới hạn phương sai — định nghĩa và so sánh với phương sai</sub> | [▶ Video 3](https://www.youtube.com/watch?v=JvKaScaOCAg) · [▶ Video 4](https://www.youtube.com/watch?v=6VEx9tZ_djo)<br><sub>Vì sao phương sai giới hạn của 1/X̄ lại bằng vô cùng? (phần 1)</sub><br><sub>Ôn lại phương sai giới hạn: vì sao Var(1/X̄) = ∞ nhưng phương pháp delta lại hữu hạn?</sub> |
-| 13 | [Example 10.1.10 — large-sample mixture variances](#node-slkl4m8)<br><sub>Ví dụ 10.1.10 — phương sai trong mô hình hỗn hợp mẫu lớn</sub> | [▶ Video 5](https://www.youtube.com/watch?v=lrqdnM_G9_Q)<br><sub>Vì sao phương sai tiệm cận của Yn lại bằng 1? (phần 2)</sub> |
+| 12 | [Limiting variance — definition and comparison with variance](#node-62aug4x)<br><sub>Giới hạn phương sai — định nghĩa và so sánh với phương sai</sub> | [▶ Video 3](https://www.youtube.com/watch?v=6VEx9tZ_djo)<br><sub>Phương sai giới hạn vs tiệm cận: vì sao Var(1/X̄) = ∞ mà phương pháp delta lại hữu hạn?</sub> |
+| 13 | [Example 10.1.10 — large-sample mixture variances](#node-slkl4m8)<br><sub>Ví dụ 10.1.10 — phương sai trong mô hình hỗn hợp mẫu lớn</sub> | [▶ Video 4](https://www.youtube.com/watch?v=lrqdnM_G9_Q)<br><sub>Ví dụ 10.1.10: vì sao phương sai của Yn ra vô cùng mà phương sai tiệm cận vẫn bằng 1?</sub> |
 | | **Definition 10.1.11 — Asymptotic efficiency** · Định nghĩa 10.1.11 — Tính hiệu quả tiệm cận | |
 | 14 | [Definition 10.1.11 — attaining the Cramér-Rao lower bound](#node-bgijdqy)<br><sub>Định nghĩa 10.1.11 — đạt được chặn dưới Cramér-Rao</sub> |  |
 | | **Theorem 10.1.12 — Asymptotic efficiency of MLEs** · Định lý 10.1.12 — Tính hiệu quả tiệm cận của MLE | |
@@ -151,7 +151,7 @@
 #### Definition 10.1.1 — concept of a sequence of estimators
 <sub>Định nghĩa 10.1.1 — khái niệm dãy các ước lượng</sub>
 
-> ▶ **Video 1/5** bắt đầu ở note này (note 3/42) · [Video 2 ↓](#node-u07qsmw) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/4** bắt đầu ở note này (note 3/42) · [Video 2 ↓](#node-u07qsmw) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/1djij1bol1i.png" width="80%"></kbd></p>
 
@@ -394,7 +394,7 @@
 ###### Theorem 10.1.3 — statement and Chebyshev inequality proof
 <sub>Định lý 10.1.3 — phát biểu và chứng minh bằng bất đẳng thức Chebyshev</sub>
 
-> ▶ **Video 2/5** bắt đầu ở note này (note 7/42) · [↑ Video 1](#node-eqqhqsv) · [Video 3 ↓](#node-62aug4x) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/4** bắt đầu ở note này (note 7/42) · [↑ Video 1](#node-eqqhqsv) · [Video 3 ↓](#node-62aug4x) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/rpgc3s7hqf.png" width="80%"></kbd></p>
 
@@ -682,7 +682,7 @@
 ###### Limiting variance — definition and comparison with variance
 <sub>Giới hạn phương sai — định nghĩa và so sánh với phương sai</sub>
 
-> ▶ **Video 3–4/5** bắt đầu ở note này (note 12/42) · [↑ Video 2](#node-u07qsmw) · [Video 5 ↓](#node-slkl4m8) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 3/4** bắt đầu ở note này (note 12/42) · [↑ Video 2](#node-u07qsmw) · [Video 4 ↓](#node-slkl4m8) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/u9uk00unw4.png" width="80%"></kbd></p>
 
@@ -855,9 +855,7 @@
 >
 > Và một điểm thú vị nữa, đó là asymptotic variance thì luôn ≤ hơn limiting variance.
 
-📹 Video 1: [Vì sao phương sai giới hạn của 1/X̄ lại bằng vô cùng? (phần 1)](https://www.youtube.com/watch?v=JvKaScaOCAg)
-
-📹 Video 2: [Ôn lại phương sai giới hạn: vì sao Var(1/X̄) = ∞ nhưng phương pháp delta lại hữu hạn?](https://www.youtube.com/watch?v=6VEx9tZ_djo)
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=6VEx9tZ_djo)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
@@ -883,7 +881,7 @@
 ###### Example 10.1.10 — large-sample mixture variances
 <sub>Ví dụ 10.1.10 — phương sai trong mô hình hỗn hợp mẫu lớn</sub>
 
-> ▶ **Video 5/5** bắt đầu ở note này (note 13/42) · [↑ Video 3](#node-62aug4x) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 4/4** bắt đầu ở note này (note 13/42) · [↑ Video 3](#node-62aug4x) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/h6lw6s2q3q.png" width="80%"></kbd></p>
 
