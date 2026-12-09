@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1796804370848,
+  "publishedAt": 1796825027848,
   "sections": [
     {
       "title": "📋 Overview",
@@ -650,7 +650,7 @@
   "videos": [
     {
       "id": "Qg07gd_PD54",
-      "title": "Vì sao chuẩn hoá L2 tương đương phân phối tiên nghiệm Gauss?",
+      "title": "Ôn lại trước 5.7: Maximum Likelihood, MAP và Bayes đầy đủ cho neural net",
       "uploadedAt": 1796777421769,
       "at": [
         "Section 5.7 Bayesian Neural Networks",
