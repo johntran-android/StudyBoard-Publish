@@ -1,0 +1,30 @@
+{
+  "title": "CS229",
+  "publishedAt": 1796841854375,
+  "sections": [
+    {
+      "title": "📋 Overview",
+      "path": "cs229/_overview.md",
+      "noteCount": 1,
+      "imageCount": 1
+    },
+    {
+      "title": "1 Linear Regression",
+      "path": "cs229/1_linear_regression.md",
+      "noteCount": 2,
+      "imageCount": 7
+    }
+  ],
+  "totalNotes": 3,
+  "totalImages": 8,
+  "videos": [
+    {
+      "id": "9bqQuZJyQdk",
+      "title": "Tại sao cực tiểu tổng bình phương sai số tương đương MLE?",
+      "uploadedAt": 1796836262427,
+      "at": [
+        "1 Linear Regression"
+      ]
+    }
+  ]
+}
