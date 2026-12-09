@@ -1,6 +1,6 @@
 {
   "title": "Statistical Inference - Casella",
-  "publishedAt": 1796804390397,
+  "publishedAt": 1796804969272,
   "sections": [
     {
       "title": "📋 Overview",
@@ -336,6 +336,14 @@
   "totalNotes": 956,
   "totalImages": 1283,
   "videos": [
+    {
+      "id": "6VEx9tZ_djo",
+      "title": "Làm sao xấp xỉ phương sai của 1/X̄ bằng phương pháp delta? (phần 3)",
+      "uploadedAt": 1796778653859,
+      "at": [
+        "10.1 POINT ESTIMATION"
+      ]
+    },
     {
       "id": "lrqdnM_G9_Q",
       "title": "Vì sao phương sai tiệm cận của Yn lại bằng 1? (phần 2)",
