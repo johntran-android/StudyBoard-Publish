@@ -1,6 +1,6 @@
 {
   "title": "MIT 18.06",
-  "publishedAt": 1796701233505,
+  "publishedAt": 1796789959976,
   "sections": [
     {
       "title": "18.03 Lec 25",
@@ -102,7 +102,7 @@
       "title": "Lecture 16: Projection Matrices And Least Squares",
       "path": "mit1806_gstrang/lecture_16_projection_matrices_and_least_squares.md",
       "noteCount": 38,
-      "imageCount": 43
+      "imageCount": 45
     },
     {
       "title": "Lecture 17: Orthogonal Matrices And Gram-schmidt",
@@ -220,7 +220,7 @@
     }
   ],
   "totalNotes": 1181,
-  "totalImages": 1318,
+  "totalImages": 1320,
   "videos": [
     {
       "id": "PCZ6P7Jpni4",
