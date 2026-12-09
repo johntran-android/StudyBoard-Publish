@@ -1,6 +1,6 @@
 # Lecture 16: Projection Matrices And Least Squares
 
-📊 **Progress:** `38` Notes | `43` Screenshots
+📊 **Progress:** `38` Notes | `45` Screenshots | `23` AI Reviews
 
 ---
 
@@ -98,17 +98,108 @@
 > gs đề nghị ta nghĩ về **2 extreme case**:
 >
 >
-> − Nếuvector **b ĐÃ NẰM trong column space** thì khi
-> project b lên column space của A (bằng projection matrix
-> P) đương nhiên sẽ c**hẳng thay đổi g**ì: **Pb = b**
+>
+>   − Nếuvector **b ĐÃ NẰM trong column space** thì khi project b lên column space của A (bằng projection matrix P) đương nhiên sẽ c**hẳng thay đổi g**ì: **Pb = b**
 >
 >
-> − Nếu vector **b VUÔNG GÓC VỚI cols space của A**,  thì
-> dễ thấy sau khi project, ta sẽ **chỉ còn zero vector**. (hình
-> dung vector b, và đường thẳng đi qua gốc (vì phải như vậy
-> mới là subspace, nhớ không) thì nếu vector b vuông góc
-> với đường thẳng, đương nhiên khi project sẽ ngay tại zero,
-> tức kết quả projection chỉ là vector zero)
+>
+>   − Nếu vector **b VUÔNG GÓC VỚI cols space của A**, thì dễ thấy sau khi project, ta sẽ **chỉ còn zero vector**. (hình dung vector b, và đường thẳng đi qua gốc (vì phải như vậy mới là subspace, nhớ không) thì nếu vector b vuông góc với đường thẳng, đương nhiên khi project sẽ ngay tại zero, tức kết quả projection chỉ là vector zero)
+>
+>
+>
+> b
+>
+>
+>
+> tìm p là hình chiếu của b lên C(A)
+>
+>
+>
+> p ∈ C(A), do đó p là một tổ hợp tuyến tính nào của các vector cột của A: p = Ax̂
+>
+>
+>
+> e = b - p: e vuông góc với C(A)
+>
+>
+>
+> a1ᵀe = 0, a2ᵀe = 0,...
+>
+>
+>
+> Aᵀe = 0
+>
+>
+>
+> C(A) với N(Aᵀ): orthogonal complement
+>
+>
+>
+> e ∈ N(Aᵀ) do Aᵀe = 0
+>
+>
+>
+> nullspace của Aᵀ: {x: Aᵀx = 0}
+>
+>
+>
+> Aᵀ(b - Ax̂ ) = 0 ⇔ Aᵀb = AᵀAx̂ normal equation
+>
+>
+>
+> nếu AᵀA invertible, nhân hai vế cho (AᵀA)⁻¹:
+>
+>
+>
+> x̂ = (AᵀA)⁻¹Aᵀb
+>
+>
+>
+> p = Ax̂ = A(AᵀA)⁻¹Aᵀb
+>
+>
+>
+> P = A(AᵀA)⁻¹Aᵀ
+>
+>
+>
+> ---
+>
+>
+>
+> i) b ∈ C(A): b cũng phải là một tổ hợp tuyến tính của các vector ai:
+>
+>
+>
+> b = Ax
+>
+>
+>
+> p = Pb = A(AᵀA)⁻¹AᵀAx = Ax = b
+>
+>
+>
+> ii) b ⊥ C(A):
+>
+>
+>
+> ⇒ b ∈ N(Aᵀ) ⇔ Aᵀb = 0 
+>
+>
+>
+> p = Pb = A(AᵀA)⁻¹Aᵀb = 0
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú nắm rất chuẩn xác bản chất hình học và đại số của hai trường hợp cực trị khi chiếu một vector lên không gian cột.
+>
+> **✓ Strengths**
+> - Hiểu rõ trực giác hình học: vector đã nằm trong không gian con thì hình chiếu chính là nó, còn vector vuông góc thì hình chiếu triệt tiêu về vector 0.
+> - Liên hệ chính xác tính chất của không gian con (subspace) là luôn phải đi qua gốc tọa độ.
+>
+> **💡 Deeper notes**
+> - Về mặt đại số tuyến tính, việc b vuông góc với column space của A (C(A)) đồng nghĩa với việc b thuộc left nullspace của A (N(A^T)), khi đó A^T b = 0 nên Pb = A(A^T A)^(-1) A^T b = 0.
 
 <br>
 
@@ -150,6 +241,18 @@
 >
 > Thành ra Pb = A(AᵀA)⁻¹Aᵀb = A(AᵀA)⁻¹ 0 = 0 -&gt; kết quả projection của b lên C(A) ra 0
 
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú giải thích rất xuất sắc, chặt chẽ và chính xác về mặt đại số cho cả hai trường hợp từ công thức ma trận chiếu.
+>
+> **✓ Strengths**
+> - Biểu diễn chính xác điều kiện b thuộc C(A) thành b = Ax và chứng minh Pb = b qua việc triệt tiêu giữa nghịch đảo và tích AᵀA.
+> - Liên hệ chuẩn xác giữa việc b vuông góc với C(A) với không gian hạch N(Aᵀ), từ đó suy ra Aᵀb = 0 để chứng minh Pb = 0.
+>
+> **💡 Deeper notes**
+> - Công thức P = A(AᵀA)⁻¹Aᵀ ngầm giả định các cột của A độc lập tuyến tính để ma trận AᵀA khả nghịch.
+
 <br>
 
 <a id="node-he5ncdf"></a>
@@ -157,12 +260,30 @@
 ###### Extreme cases — verification summary
 <sub>Trường hợp đặc biệt — tổng kết kiểm chứng</sub>
 
+<p align="center"><kbd><img src="assets/wbb5b0u41t.png" width="80%"></kbd></p>
+
 <p align="center"><kbd><img src="assets/du8at1fllz.png" width="80%"></kbd></p>
 
-<p align="center"><kbd><img src="assets/wbb5b0u41t.png" width="80%"></kbd></p>
+<p align="center"><kbd><img src="assets/b7jy05egvl8.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > Gs: correct
+
+> [!TIP]
+> 🤖 **AI Check** — 🔴 Critical issues — ❌ **10/100** · ✗ Fix first
+>
+> Ghi chú quá sơ sài và chưa thể hiện bất kỳ nội dung hay kiến thức nào từ bài giảng về ma trận chiếu. Bạn cần ghi chép lại công thức và các tính chất cốt lõi của phép chiếu để phục vụ việc học tập.
+>
+> **🔴 Critical issues**
+>
+> **1.** *"Gs: correct"*
+>
+> Ghi chú hoàn toàn không ghi lại bất kỳ định nghĩa, công thức ma trận chiếu P = A(A^T A)^{-1}A^T hay tính chất nào được giảng trên bảng, khiến người học không lưu giữ được mô hình kiến thức bài học.
+>
+>
+> **💡 Deeper notes**
+> - Ma trận chiếu vuông P = A(A^T A)^{-1}A^T có hai tính chất đặc trưng cơ bản: đối xứng (P^T = P) và lũy thoái (P^2 = P).
+> - Nếu vector b nằm hoàn toàn trong không gian cột C(A) thì Pb = b; nếu b vuông góc với C(A) (tức nằm trong không gian hạch trái N(A^T)) thì hình chiếu Pb = 0.
 
 <br>
 
@@ -173,36 +294,40 @@
 
 <p align="center"><kbd><img src="assets/rpk5v1zr04l.png" width="80%"></kbd></p>
 
+<p align="center"><kbd><img src="assets/b7jy05egvl8.png" width="80%"></kbd></p>
+
 > [!NOTE]
-> Một hình ảnh **rất hay** và cũng có thể hiểu. Khi b nằm trong
-> Rm (không gian lớn, chứa cols space của A). Và cols space
-> của A, cùng với nullspace của Aᵀ sẽ có tổng dimension là m,
-> tức là chúng **hợp lại** sẽ là toàn bộ Rm
+> Một hình ảnh rất hay và cũng có thể hiểu. Khi b nằm trong R^m (không gian lớn, chứa cols space của A). Và cols space của A, cùng với nullspace của Aᵀ sẽ có tổng dimension là m, tức là basis của chúng sẽ tạo basis R^m chúng tổng lại sẽ là toàn bộ Rm
 >
 >
 >
-> (gọi là C(A) và N(Aᵀ) **ORTHOGONAL** **COMPLEMENT**)
+> (gọi là C(A) và N(Aᵀ) ORTHOGONAL COMPLEMENT)
 >
 >
 >
-> Vậy thì nếu ta project b lên C(A), để có p NẰM TRÊN C(A), thì
-> vì b = p + e **nên phần còn lại - e, CHÍNH LÀ NẰM TRÊN
-> NULLSPACE CỦA Aᵀ**
+> Vậy thì nếu ta project b lên C(A), để có p NẰM TRÊN C(A), thì vì b = p + e nên phần còn lại - e, CHÍNH LÀ NẰM TRÊN NULLSPACE CỦA Aᵀ
 >
 >
 >
-> Mà việc Aᵀe = 0 thể hiện **e vuông góc** **với các row của Aᵀ
-> cũng là vuông góc các cột của A**, vì theo hình học, chiếu b
-> xuống C(A) để có p thì e = b - p phải vuông góc với C(A), cũng
-> đồng nghĩa với việc nó vuông góc với mọi column của A) thì ý
-> chính là Aᵀe = 0 cũng thể hiện e là solution của Aᵀy = 0, mà
-> theo định nghĩa, đó chính là LEFT NULLSPACE.
+> Mà việc Aᵀe = 0 thể hiện e vuông góc với các row của Aᵀ cũng là vuông góc các cột của A, vì theo hình học, chiếu b xuống C(A) để có p thì e = b - p phải vuông góc với C(A), cũng đồng nghĩa với việc nó vuông góc với mọi column của A) thì ý chính là Aᵀe = 0 cũng thể hiện e là solution của Aᵀy = 0, mà theo định nghĩa, đó chính là LEFT NULLSPACE.
 >
 >
 >
-> Vậy ý nói, ngay từ định nghĩa đã cho thấy e thuộc left nullspace
-> để rồi khi project b lên C(A), để có p thuộc C(A) = Ax̂, và e là b− p thì ta đã tách b thành 2 vector: một thuộc C(A) và một thuộc
-> N(Aᵀ)
+> Vậy ý nói, ngay từ định nghĩa đã cho thấy e thuộc left nullspace để rồi khi project b lên C(A), để có p thuộc C(A) = Ax̂, và e là b− p thì ta đã tách b thành 2 vector: một thuộc C(A) và một thuộc N(Aᵀ)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+>
+> Ghi chú nắm bắt xuất sắc và chính xác bản chất hình học lẫn đại số của phép chiếu trực giao và phân rã vector trong định lý cơ bản của đại số tuyến tính.
+>
+> **✓ Strengths**
+> - Hiểu rõ bản chất $C(A)$ và $N(A^T)$ là hai không gian bù trực giao (orthogonal complements) của nhau trong $\mathbb{R}^m$, với tổng số chiều bằng $m$.
+> - Kết nối nhuần nhuyễn giữa trực giác hình học ($e \perp C(A)$) và đại số ($A^T e = 0$ nghĩa là $e$ trực giao với mọi cột của $A$).
+> - Nhận diện chính xác việc chiếu vector $b$ thực chất là phân rã $b$ thành tổng trực tiếp của hai thành phần: $p \in C(A)$ và $e \in N(A^T)$.
+>
+> **💡 Deeper notes**
+> - Hai không gian bù trực giao này tạo thành tổng trực tiếp (direct sum): $\mathbb{R}^m = C(A) \oplus N(A^T)$, bảo đảm rằng sự phân rã $b = p + e$ là duy nhất cho mọi vector $b$.
+> - Thành phần $p \in C(A)$ luôn viết được dưới dạng $p = A\hat{x}$, trong đó $\hat{x}$ chính là nghiệm bình phương tối thiểu (least squares solution) của hệ $Ax = b$ khi hệ vô nghiệm.
 
 <br>
 
@@ -226,6 +351,18 @@
 >
 > Bởi vì b = p + e suy ra e = b - p = Ib - Pb = **(I - P)b .**
 
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú hoàn toàn chính xác và nắm bắt trọn vẹn bản chất hình học lẫn đại số của ma trận bù (I - P) chiếu lên không gian hạch trái N(Aᵀ).
+>
+> **✓ Strengths**
+> - Hiểu chính xác mối quan hệ trực giao giữa không gian cột C(A) và không gian hạch trái N(Aᵀ).
+> - Biến đổi đại số e = b - p = (I - P)b rất mạch lạc và đúng với bài giảng của giáo sư Strang.
+>
+> **💡 Deeper notes**
+> - Ma trận (I - P) cũng thừa hưởng đầy đủ 2 tính chất cơ bản của một projection matrix: đối xứng ((I - P)ᵀ = I - P) và lũy đẳng ((I - P)² = I - P).
+
 <br>
 
 <a id="node-j2e9bro"></a>
@@ -236,14 +373,24 @@
 <p align="center"><kbd><img src="assets/dwr30lj8o7.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Và khái quát là nếu ta **project b lên một subspace bằng
-> matrix P** thì **I - P sẽ là matrix giúp project b lên cái
-> subspace vuông góc với cái subspace đầu tiên**
+> Và khái quát là nếu ta project b lên một subspace bằng matrix P thì I - P sẽ là matrix giúp project b lên cái subspace vuông góc với cái subspace đầu tiên
 >
 >
 >
-> Và I - P cũng thỏa các tính chất của projection matrix:
-> **(I-P)ᵀ = I-P** , (**I-P)**2 = I-P**
+> Và I - P cũng thỏa các tính chất của projection matrix: (I-P)ᵀ = I-P , (I-P)² = I-P
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú nắm rất chính xác và cô đọng nội dung bài giảng về ma trận chiếu I - P lên không gian trực giao cùng hai tính chất cốt lõi của nó.
+>
+> **✓ Strengths**
+> - Hiểu chính xác vai trò hình học của ma trận I - P là chiếu lên không gian trực giao với không gian chiếu ban đầu.
+> - Nắm vững hai tính chất đại số quan trọng của ma trận chiếu trực giao: tính đối xứng ((I - P)ᵀ = I - P) và tính lũy đẳng ((I - P)² = I - P).
+>
+> **💡 Deeper notes**
+> - Về thuật ngữ chuẩn trong đại số tuyến tính, 'cái subspace vuông góc' được gọi là không gian bù trực giao (orthogonal complement, ký hiệu là Sᗮ).
+> - Tính chất đối xứng (I - P)ᵀ = I - P dựa trên tiền đề P là ma trận chiếu trực giao (orthogonal projection, Pᵀ = P); nếu là phép chiếu xiên (oblique projection) thì chỉ có tính lũy đẳng P² = P chứ không nhất thiết đối xứng.
 
 <br>
 
@@ -289,6 +436,18 @@
 > qua việc giải bài toán gần nhất, ta **tìm đường thẳng đi sát
 > nhất** với các điểm, tối thiểu được error
 
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú giải thích rất chính xác và trực quan bản chất hình học của phương pháp bình phương tối tiểu thông qua phép chiếu trực giao.
+>
+> **✓ Strengths**
+> - Nắm vững nguyên nhân đại số tuyến tính khiến hệ phương trình không có nghiệm: ma trận có nhiều hàng hơn cột nên C(A) là không gian con thực sự của R^m và vector b không thuộc C(A).
+> - Hiểu chuẩn xác bản chất của nghiệm least squares x̂: chuyển từ bài toán vô nghiệm Ax = b sang bài toán luôn giải được A x̂ = p với p là hình chiếu trực giao của b lên C(A).
+>
+> **💡 Deeper notes**
+> - Cần lưu ý thêm rằng việc cực tiểu hóa sai số error ở đây cụ thể là cực tiểu hóa chuẩn bình phương khoảng cách theo phương thẳng đứng ||e||^2 = ||b - Ax||^2, tương ứng với việc vector sai số e vuông góc với C(A).
+
 <br>
 
 <a id="node-4kbw1yf"></a>
@@ -299,18 +458,29 @@
 <p align="center"><kbd><img src="assets/undl59rhyxp.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Chỗ này để ý gs ghi sai, b phải là [1,2,2].
+> chỗ này để ý gs ghi sai, b phải là \[1,2,2\].
 >
 >
 >
-> Nhưng như bài trước kết thúc khi đang nói rằng ta có
-> matrix A cao ốm thế này, b không nằm trong C(A) nên Ax=b
-> không có solution.
+> nhưng như bài trước kết thúc khi đang nói rằng ta có matrix a cao ốm thế này, b không nằm trong c(a) nên ax=b không có solution.
 >
 >
 >
-> Vậy thì như gs nói, ta **không có solution**, nhưng ta **có
-> thể có "best solution"** - là **c^, d^ sao cho minimize error**
+> vậy thì như gs nói, ta không có solution, nhưng ta có thể có "best solution" - là ĉ, d̂ sao cho minimize error
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú rất chuẩn xác và sắc bén khi nhận ra lỗi ghi chép của giảng viên trên bảng, đồng thời nắm bắt trọn vẹn bản chất bài toán bình phương tối thiểu (least squares).
+>
+> **✓ Strengths**
+> - Quan sát rất tinh tế khi phát hiện vector b trên bảng cần phải là [1, 2, 2] dựa trên hệ phương trình và các điểm dữ liệu.
+> - Nắm vững bản chất hình học không gian con: ma trận A 'cao ốm' (overdetermined system) và b không thuộc C(A) nên Ax = b vô nghiệm.
+> - Hiểu chính xác mục tiêu của phương pháp bình phương tối thiểu là tìm nghiệm tối ưu (best solution) x̂ = [Ĉ, D̂]^T để cực tiểu hóa chuẩn sai số ||e||^2.
+>
+> **💡 Deeper notes**
+> - Về mặt hình học, nghiệm tối ưu x̂ đạt được khi ta chiếu trực giao vector b lên không gian cột C(A) để thu được hình chiếu p = Ax̂, khi đó vector sai số e = b - Ax̂ sẽ vuông góc với C(A).
+> - Nghiệm x̂ là duy nhất nếu các cột của A độc lập tuyến tính, điều này bảo đảm ma trận A^T A khả nghịch và x̂ = (A^T A)^(-1) A^T b.
 
 <br>
 
@@ -332,6 +502,29 @@
 > least square lin, tức **là phần "sai khác" giữa nó (Ax)** và
 > **giá trị b** thực tế. Ta sẽ định nghĩa error là **tổng bình
 > phương các error**
+
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ⚠️ **88/100** · ✓ Move on
+>
+> Ghi chép đã nắm bắt chính xác bản chất sai số e là khoảng cách giữa Ax và b, cùng định nghĩa tổng bình phương sai số cần tối thiểu hóa.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"Thế thì gs cho rằng có 2 hình ảnh để ta **nghĩ về error**. Một là..."*
+>
+> Ghi chép mới chỉ dừng lại ở hình ảnh thứ nhất (khoảng cách trên đồ thị dữ liệu giữa các điểm và đường thẳng fitting) mà chưa hoàn thiện hình ảnh thứ hai (hình chiếu vuông góc của vector b lên không gian cột của A trong R^m).
+>
+> **2.** *"least square lin"*
+>
+> Lỗi chính tả nhỏ (thiếu chữ 'e' trong 'least squares line').
+>
+>
+> **✓ Strengths**
+> - Hiểu đúng bản chất vector sai số e là độ lệch giữa giá trị dự đoán Ax và quan sát thực tế b.
+> - Nắm đúng mục tiêu tối ưu của phương pháp bình phương bé nhất là cực tiểu hóa tổng bình phương các sai số (||e||^2 = e1^2 + e2^2 + e3^2).
+>
+> **💡 Deeper notes**
+> - Giáo sư thường phân biệt hai góc nhìn: góc nhìn thứ nhất là fitting đường thẳng qua n điểm trên mặt phẳng R^2 (đo sai số theo phương thẳng đứng), góc nhìn thứ hai là bài toán hình chiếu vuông góc của vector b trong R^m xuống không gian cột C(A).
 
 <br>
 
@@ -356,12 +549,22 @@
 <p align="center"><kbd><img src="assets/896w0mldn1v.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Và trong statistic người ta **quan tâm đến outlier**, vì **chỉ
-> cần 1 outlier** nó sẽ **khiến kết quả bị lệch rất đáng kể**.
+> Và trong statistic người ta **quan tâm đến outlier**, vì **chỉ cần 1 outlier** nó sẽ **khiến kết quả bị lệch rất đáng kể**.
 >
 >
 >
-> Do đó người ta dùng **squared error để detect outlier**.
+>  Và least square thì rất nhạy cảm với outlier
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú rất chính xác và nắm đúng trọng tâm bài giảng về tính nhạy cảm của phương pháp bình phương tối thiểu trước các điểm ngoại lai (outliers).
+>
+> **✓ Strengths**
+> - Nắm bắt chính xác đặc tính nhạy cảm của Least Squares đối với outlier: chỉ cần một điểm ngoại lai cũng có thể làm sai lệch đáng kể đường hồi quy.
+>
+> **💡 Deeper notes**
+> - Về mặt bản chất toán học, Least Squares nhạy cảm với outlier do hàm mục tiêu cực tiểu hóa tổng bình phương sai số, khiến các sai số lớn bị phóng đại và kéo đường thẳng về phía điểm đó; các phương pháp Robust Regression (như chuẩn L1 hoặc Huber loss) thường được dùng để khắc phục nhược điểm này.
 
 <br>
 
@@ -375,6 +578,17 @@
 > [!NOTE]
 > Ta sẽ giả sử là
 > không có outlier
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú nắm bắt chính xác ý của giáo sư khi tạm thời bỏ qua điểm ngoại lai (outlier) để xét mô hình hồi quy tiêu chuẩn.
+>
+> **✓ Strengths**
+> - Ghi chép chính xác bước giả định trong bài giảng khi loại bỏ điểm ngoại lai để tiến hành khớp đường thẳng.
+>
+> **💡 Deeper notes**
+> - Phương pháp bình phương tối thiểu (Least Squares) rất nhạy cảm với outlier; việc tạm thời bỏ qua giúp quan sát mô hình ban đầu trước khi đánh giá mức độ ảnh hưởng của sai số lớn.
 
 <br>
 
@@ -394,6 +608,25 @@
 > Và **khoảng cách từ p1 đến b1** là **error 1 (e1)**, tương
 > tự ta có e2, e3
 
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú nắm rất chính xác các khái niệm trên hình vẽ của giáo sư: p là các điểm nằm trên đường thẳng (hình chiếu) và e là sai số (độ lệch) giữa điểm dữ liệu b thực tế và p.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"khoảng cách từ p1 đến b1 là error 1 (e1)"*
+>
+> Về mặt toán học trong đại số tuyến tính, sai số vector e = b - p là độ lệch có dấu (signed error/residual theo phương thẳng đứng) chứ không đơn thuần chỉ là khoảng cách hình học luôn dương.
+>
+>
+> **✓ Strengths**
+> - Nhận diện chính xác p1, p2, p3 là các điểm dự đoán (nằm trên đường thẳng fit).
+> - Hiểu đúng bản chất của e1, e2, e3 là các sai số (errors/residuals) nối giữa điểm dữ liệu thực tế b và điểm tương ứng trên đường thẳng p.
+>
+> **💡 Deeper notes**
+> - Trong bài toán bình phương tối thiểu (least squares), các sai số e_i được đo theo phương thẳng đứng (vertical distance/residual), không phải khoảng cách vuông góc với đường thẳng.
+
 <br>
 
 <a id="node-zgpgk6i"></a>
@@ -404,36 +637,39 @@
 <p align="center"><kbd><img src="assets/utn8v62sfw8.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Thế thì gs hỏi là: **3 điểm p1, p2, p3 là gì**?
+> thế thì gs hỏi là: **3 điểm p1, p2, p3 là gì**?
 >
 >
 >
-> Gs: Nó là **3 điểm nằm trên line**, phải không.
+> gs: nó là **3 điểm nằm trên line**, phải không.
 >
 >
 >
-> Và hãy nhìn **matrix này**, **bên phải** của 3 equation, ta có
-> **b1, b2, b3**
+> và hãy nhìn **matrix này**, **bên phải** của 3 equation, ta có **b1, b2, b3**
 >
 >
 >
-> Và chính **vì b có giá trị như vậy**, nên nó tạo ra **3 ĐIỂM
-> KHÔNG NẰM TRÊN ĐƯỜNG THẲNG**. NÊN TA KHÔNG
-> THỂ TÌM  ĐƯỢC C, D GIÚP VẼ RA ĐƯỜNG THẰNG ĐI
-> QUA CẢ 3 ĐIỂM ĐƯỢC.
+> và chính **vì b có giá trị như vậy**, nên nó tạo ra **3 điểm không nằm trên đường thẳng**. nên ta không thể tìm được c, d giúp vẽ ra đường thằng đi qua cả 3 điểm được.
 >
 >
 >
-> Gs nói tiếp, thế thì SẼ NHƯ THẾ NÀO NẾU TÔI ĐỂ P1, P2,
-> P3 VÀO ĐÂY, THÌ KHI ĐÓ, CÓ THỂ TÌM RA C, D ĐƯỢC
-> HAY, CÓ THỂ VẼ MỘT ĐƯỜNG THẲNG QUA P1, P2, P3
-> được. Hay nói cách khác, CÓ THỂ SOLVE ĐƯỢC
-> EQUATION SYSTEM
+> gs nói tiếp, thế thì sẽ như thế nào nếu tôi để p1, p2, p3 vào đây, thì khi đó, có thể tìm ra c, d được hay, có thể vẽ một đường thẳng qua p1, p2, p3 được. hay nói cách khác, có thể solve được equation system
 >
 >
 >
-> (chú ý gs đang dùng b1, b2, b3 chỉ giá trị của bên phải của
-> equation, cũng là tên của mấy cái điểm trong đồ thị)
+> (chú ý gs đang dùng b1, b2, b3 chỉ giá trị của bên phải của equation, cũng là tên của mấy cái điểm trong đồ thị)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú nắm rất chính xác bản chất hình học và đại số của bài toán bình phương tối thiểu (least squares): hệ $Ax = b$ vô nghiệm do 3 điểm không thẳng hàng, nhưng nếu thay bằng hình chiếu $p$ thì hệ $A\hat{x} = p$ sẽ có nghiệm.
+>
+> **✓ Strengths**
+> - Hiểu chính xác lý do hệ phương trình vô nghiệm: 3 điểm thực tế không cùng nằm trên một đường thẳng nên không tồn tại cặp $(C, D)$ thoả mãn cả 3 phương trình.
+> - Nắm bắt đúng ý tưởng thay thế vector $b$ bằng vector hình chiếu $p$ để đưa về một hệ phương trình có nghiệm chính xác.
+>
+> **💡 Deeper notes**
+> - Cần lưu ý có 2 không gian hình học song song: không gian dữ liệu 2D $(t, y)$ nơi ta tìm đường thẳng khớp nhất qua các điểm, và không gian vector $\mathbb{R}^3$ nơi vector $b = (b_1, b_2, b_3)^T$ được chiếu vuông góc xuống không gian cột $C(A)$ để tạo thành $p$.
 
 <br>
 
@@ -445,16 +681,23 @@
 <p align="center"><kbd><img src="assets/2sf5fbt02wy.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Và bởi vì p1, p2, p3 đã nằm trong đường thẳng y = C + Dt
-> và vector P = (p1, p2, p3) khi đó **ĐÃ NẰM TRONG COLUMN
-> SPACE CỦA  MATRIX A**. Và nó **chính là vector trong column
-> space mà gần nhất với vector b** 
+> và bởi vì p1, p2, p3 đã nằm trong đường thẳng y = c + dt và vector p = (p1, p2, p3) khi đó **đã nằm trong column space của matrix a**. và nó **chính là vector trong column space mà gần nhất với vector b**
 >
 >
 >
-> CHÚ Ý: ĐỪNG LÚ LẪN NHÉ, **ĐƯỜNG THẰNG Y = C + Dt
-> KHÔNG LIÊN QUAN GÌ ĐẾN COLS SPACE CỦA A**, NÓ LÀ
-> MỘT 2D PLANE TRONG R³)
+> chú ý: đừng lú lẫn nhé, **đường thằng y = C + Dt không hề là một đường thẳng trong cols space của A**
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú nắm rất chính xác bản chất hình học của bài toán bình phương tối thiểu (least squares): phân biệt rõ ràng giữa hình vẽ dữ liệu 2D (đường thẳng t-y) và không gian vector 3D (phép chiếu vector p lên Column Space của A).
+>
+> **✓ Strengths**
+> - Hiểu chính xác vector hình chiếu p = (p1, p2, p3) nằm trong không gian cột C(A) và là vector gần nhất với vector quan sát b.
+> - Nắm bắt xuất sắc điểm nhấn cốt lõi của GS. Gilbert Strang: phân biệt rạch ròi đường thẳng hồi quy trong mặt phẳng 2D với không gian cột trong R^3 để tránh nhầm lẫn trực quan.
+>
+> **💡 Deeper notes**
+> - Cụ thể hơn về mặt số chiều: không gian dữ liệu vẽ trên bảng là 2D (trục t và y), trong khi không gian vector là R^3, trong đó Column Space của A là một mặt phẳng 2 chiều đi qua gốc tọa độ trong R^3 chứa vector p.
 
 <br>
 
@@ -466,26 +709,32 @@
 <p align="center"><kbd><img src="assets/f8bhrzisfx.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Theo gs, phải **NHỚ LÀ TA CÓ HAI PICTURE**, và picture **này** là
-> cái mà cho ta **hiểu rằng vector b, p nằm ở đâu**.
+> Theo gs, phải **NHỚ LÀ TA CÓ HAI PICTURE**, và picture **này** là cái mà cho ta **hiểu rằng vector b, p nằm ở đâu**.
 >
 >
 >
-> Thế thì **b là vector đang nằm ngòai column space của A**, là
-> subspace **span bởi hai cols vector** của A là (1,1,1) và (1,2,3)
+> Thế thì **b là vector đang nằm ngòai column space của A**, là subspace **span bởi hai cols vector** của A là (1,1,1) và (1,2,3)
 >
 >
 >
-> Ta **CHỌN P LÀ VECTOR NẰM TRONG C(A)** để **khiến hệ
-> phương trình solvable**. Và ta sẽ **CHỌN P SAO CHO NÓ
-> CHÍNH LÀ VECTOR NẰM TRONG C(A) MÀ GẦN NHẤT
-> VỚI B**
+> Ta **CHỌN P LÀ VECTOR NẰM TRONG C(A)** để **khiến hệ phương trình solvable**. Và ta sẽ **CHỌN p SAO CHO NÓ CHÍNH LÀ VECTOR NẰM TRONG C(A) MÀ GẦN NHẤT VỚI b**
 >
 >
 >
-> THÌ KHI ĐÓ **SOLVE RA C, D (tức component của x̂ khiến 
-> Ax̂ = p)** THÌ ĐÓ CHÍNH LÀ HAI HỆ SỐ LÀM NÊN LINE CÓ 
-> ERROR NHỎ NHẤT
+> THÌ KHI ĐÓ **SOLVE RA C, D (tức component của x̂ khiến Ax̂ = p)** THÌ ĐÓ CHÍNH LÀ HAI HỆ SỐ LÀM NÊN LINE CÓ ERROR NHỎ NHẤT
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú nắm rất chính xác bức tranh hình học của phương pháp bình phương tối thiểu (least squares) trong R^m và vai trò của hình chiếu p lên C(A).
+>
+> **✓ Strengths**
+> - Hiểu rõ sự khác biệt giữa hai bức tranh hình học (không gian dữ liệu 2D vs không gian vector R^3).
+> - Nắm chuẩn bản chất của vector hình chiếu p là vector gần b nhất nằm trong không gian cột C(A) để hệ Ax̂ = p khả giải.
+> - Liên hệ chính xác giữa nghiệm x̂ của hệ Ax̂ = p với các hệ số C, D của đường thẳng hồi quy có sai số tối thiểu.
+>
+> **💡 Deeper notes**
+> - Để vector p gần b nhất trong C(A), vector sai số e = b - p phải trực giao với C(A), tức là e nằm trong không gian hạch trái N(A^T), từ đó dẫn đến hệ phương trình chuẩn A^T A x̂ = A^T b.
 
 <br>
 
@@ -526,6 +775,18 @@
 >
 > ⇔ Aᵀ(b-Ax̂) = 0 ⇔ **Aᵀb = AᵀAx̂**
 
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú rất chuẩn xác và súc tích, tóm tắt đúng bản chất hình học của bài toán xấp xỉ bình phương tối thiểu và dẫn dắt ra Normal Equation từ quan hệ trực giao giữa error vector và column space.
+>
+> **✓ Strengths**
+> - Nắm rất vững ý nghĩa hình học: vector hình chiếu p nằm trong không gian cột C(A) nên biểu diễn được dưới dạng p = Ax̂.
+> - Lập luận chặt chẽ khi sử dụng tính chất trực giao e = b - p ⟂ C(A) để suy ra e ∈ N(Aᵀ) và dẫn tới phương trình chuẩn AᵀAx̂ = Aᵀb.
+>
+> **💡 Deeper notes**
+> - Để tìm được nghiệm duy nhất x̂ = (AᵀA)⁻¹Aᵀb, ma trận A phải có các cột độc lập tuyến tính (full column rank), khi đó ma trận AᵀA mới khả nghịch.
+
 <br>
 
 <a id="node-nir3uvv"></a>
@@ -546,6 +807,18 @@
 > của nó independent, vì bài trước ta đã chứng minh nếu
 > A full column rank tức mọi columns đều độc lập thì AᵀA
 > sẽ full rank)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú rất chính xác, nắm bắt đúng bản chất vấn đề và liên kết bài học cũ rất tốt về tính chất của ma trận AᵀA.
+>
+> **✓ Strengths**
+> - Nhận diện đúng tính chất đối xứng (symmetric) và khả nghịch (invertible) của ma trận AᵀA trong bài toán bình phương tối thiểu.
+> - Liên hệ chuẩn xác định lý từ bài trước: AᵀA khả nghịch khi và chỉ khi A có các cột độc lập tuyến tính (full column rank).
+>
+> **💡 Deeper notes**
+> - Cụ thể với ma trận A = [1 1; 1 2; 1 3], hai cột [1 1 1]ᵀ và [1 2 3]ᵀ rõ ràng độc lập tuyến tính, nên AᵀA = [3 6; 6 14] có det = 3·14 - 6² = 6 ≠ 0, suy ra khả nghịch và xác định dương (positive definite).
 
 **🔗 See also:** [Invertibility of AᵀA — motivation: checking when AᵀA is invertible](#node-taomu1c)
 
@@ -575,6 +848,18 @@
 >
 > 6C^ + 14D^ = 11
 
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú rất chính xác, nắm bắt đúng thủ thuật nhân ma trận khối $A^T[A \mid b] = [A^T A \mid A^T b]$ để tính đồng thời hai vế của phương trình chuẩn (normal equations).
+>
+> **✓ Strengths**
+> - Hiểu đúng mẹo ghép vector $b$ vào bên phải ma trận $A$ để tính nhanh cả $A^T A$ và $A^T b$ trong một phép nhân.
+> - Liên hệ chính xác kết quả phép nhân khối với hệ phương trình chuẩn $A^T A \hat{x} = A^T b$ tương ứng.
+>
+> **💡 Deeper notes**
+> - Về mặt ký hiệu chặt chẽ, vector $b$ ở đây là vector cột kích thước $3 \times 1$ ($b = [1, 2, 2]^T$) để ghép thành ma trận khối kích thước $3 \times 3$.
+
 <br>
 
 <a id="node-rpxfd96"></a>
@@ -585,10 +870,7 @@
 <p align="center"><kbd><img src="assets/um8lpii1qm.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Tiếp gs cho rằng tôi có thể dùng **Calculus** để **giải tìm C,
-> D bằng cách tính derivative của error function w.r.t C** và
-> **cho nó bằng 0**, và tính derivative của error function w.r.t
-> D và cho nó bằng 0
+> Tiếp gs cho rằng tôi có thể dùng **Calculus** để **giải tìm C, D bằng cách tính derivative của error function w.r.t C** và **cho nó bằng 0**, và tính derivative của error function w.r.t D và cho nó bằng 0
 >
 >
 >
@@ -596,13 +878,23 @@
 >
 >
 >
-> Dễ thấy df/dC = 2(C+D-1) + 2(C+2D-2) + 2(C+3D-2)
-> =2C+2D-2+2C+4D-4+2C+6D-4=6C+12D-10 nên df/dC = 0
-> ⇔ 6C+12D-10=0⇔**3C+6D=5**
+> Dễ thấy df/dC = 2(C+D-1) + 2(C+2D-2) + 2(C+3D-2) = 2C+2D-2+2C+4D-4+2C+6D-4=6C+12D-10 nên df/dC = 0 ⇔ 6C+12D-10=0 ⇔ **3C+6D=5**
 >
 >
 >
 > và tương tự df/dD = 0 cũng cho ta phương trình thứ 2 **6C + 14D = 11**
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú rất chính xác và đầy đủ. Bạn đã tự thực hiện phép tính đạo hàm riêng theo Calculus và rút ra đúng hệ phương trình chuẩn (normal equations).
+>
+> **✓ Strengths**
+> - Tính toán đạo hàm riêng chính xác tuyệt đối cho cả hai biến C và D.
+> - Liên kết tốt giữa ý tưởng tối thiểu hoá sai số bình phương bằng giải tích (calculus) và việc thiết lập hệ phương trình tuyến tính.
+>
+> **💡 Deeper notes**
+> - Hệ hai phương trình thu được từ giải tích (3C + 6D = 5 và 6C + 14D = 11) chính là hệ phương trình chuẩn A^T * A * x_hat = A^T * b trong đại số tuyến tính.
 
 <br>
 
@@ -614,23 +906,15 @@
 <p align="center"><kbd><img src="assets/f5ovmrbezti.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> VÀ HAI PHƯƠNG TRÌNH ĐÓ, CŨNG SẼ CHÍNH LÀ HAI
-> PHƯƠNG TRÌNH TA CÓ Ở ĐÂY. CÓ NGHĨA LÀ GS LIÊN
-> KẾT HAI THỨ:
+> vVà hai phương trình đó, cũng sẽ chính là hai phương trình ta có ở đây. có nghĩa là gs liên kết hai thứ:
 >
 >
 >
-> **C, D KHIẾN MEAN SQUARE ERROR NHỎ NHẤT** CŨNG
-> **CHÍNH LÀ** C, D **GIÚP COMBINE COLS CỦA A ĐỂ CHO
-> RA P** - VỐN LÀ **HÌNH CHIẾU CỦA b LÊN COLS SPACE
-> C(A)**
+> C, D khiến mean square error nhỏ nhất cũng chính là C, D giúp combine cols của A để cho ra p - vốn là hình chiếu của b lên cols space C(A)
 >
 >
 >
-> Hay BẰNG VIỆC **PROJECT B LÊN C(A) ĐỂ CÓ p** VÀ
-> **GIẢI HỆ PHƯƠNG TRÌNH THAY THẾ Ax̂ = p** thì solution
-> chính là **best solution** - là hệ số của đường thẳng đi qua
-> **gần nhất** với các điểm b (giúp giảm tối thiểu square error)
+> Hay bằng việc project b lên C(A) để có p và giải hệ phương trình thay thế Ax̂ = p thì solution chính là best solution - là hệ số của đường thẳng đi qua gần nhất với các điểm b (giúp giảm tối thiểu square error)
 
 <br>
 
@@ -703,6 +987,26 @@
 > và đ**iều này là đương nhiên** vì **p nằm trong C(A)** nên như
 > đã thấy e cũng perpendicular với p
 
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
+>
+> Ghi chú rất tốt, kiểm tra chính xác các phép tính số học về tính trực giao của p và e cũng như e với không gian cột C(A). Cần lưu ý làm rõ hơn chiều suy luận nhân quả về mặt hình học ở câu kết luận.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"và điều này là đương nhiên vì p nằm trong C(A) nên như đã thấy e cũng perpendicular với p"*
+>
+> Cách diễn đạt dễ gây hiểu nhầm về chiều nhân quả: Trong phép chiếu trực giao, tính chất nền tảng là sai số e vuông góc với toàn bộ không gian cột C(A) (e thuộc N(Aᵀ)); từ đó, do p là hình chiếu nằm trong C(A), việc e vuông góc với p mới là hệ quả tất yếu (chứ không phải việc trực giao với p kéo theo trực giao với cả C(A)).
+>
+>
+> **✓ Strengths**
+> - Thực hiện chính xác phép kiểm tra tính trực giao giữa p và e thông qua tích vô hướng.
+> - Chủ động kiểm tra trực giao giữa e và từng cột cơ sở của ma trận A để xác nhận e vuông góc với C(A).
+> - Ghi nhận đúng mối liên hệ cơ bản b = p + e từ bài giảng.
+>
+> **💡 Deeper notes**
+> - Về mặt bản chất đại số tuyến tính, e nằm trong không gian hạch trái N(Aᵀ) - phần bù trực giao của C(A). Vì p = A x_hat là một tổ hợp tuyến tính của các cột của A (thuộc C(A)), pᵀe = (x_hat)ᵀ(Aᵀe) = (x_hat)ᵀ(0) = 0.
+
 <br>
 
 <a id="node-qaulzr2"></a>
@@ -769,6 +1073,19 @@
 >
 >
 > Và ta sẽ thảo luận về điều này
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú tóm tắt rất chính xác định lý cốt lõi trên bảng và liên hệ đúng khái niệm cột độc lập với việc không có cột tự do.
+>
+> **✓ Strengths**
+> - Nắm bắt chính xác phát biểu của định lý: nếu ma trận A có các cột độc lập tuyến tính thì AᵀA khả nghịch.
+> - Liên hệ chính xác giữa các cột độc lập tuyến tính với việc không có cột tự do (no free columns/full column rank).
+>
+> **💡 Deeper notes**
+> - Về mặt bản chất, đây là mệnh đề hai chiều: AᵀA khả nghịch khi và chỉ khi các cột của A độc lập tuyến tính (vì N(AᵀA) = N(A)).
+> - Điều kiện A có các cột độc lập tuyến tính ngầm định rằng số hàng phải lớn hơn hoặc bằng số cột (m ≥ n).
 
 <br>
 
@@ -852,6 +1169,18 @@
 >
 > Vậy (Ax)ᵀ(Ax) luôn >= 0 nên dấu bằng chỉ xảy ra khi Ax=0
 
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú giải thích rất chính xác bản chất hình học và đại số của biểu thức (Ax)ᵀ(Ax) = ||Ax||² = 0 dẫn đến Ax = 0.
+>
+> **✓ Strengths**
+> - Hiểu đúng bản chất uᵀu là bình phương chuẩn L2 (tổng bình phương các phần tử) và luôn không âm.
+> - Rút ra kết luận chính xác rằng (Ax)ᵀ(Ax) = 0 tương đương với vector Ax = 0.
+>
+> **💡 Deeper notes**
+> - Để hoàn thành trọn vẹn chứng minh trên bảng (AᵀA khả nghịch khi A có các cột độc lập tuyến tính), bước tiếp theo từ Ax = 0 suy ra x = 0 dựa vào giả thiết A có các cột độc lập tuyến tính (tức không gian hạt nhân nullspace N(A) = {0}).
+
 <br>
 
 <a id="node-ho17455"></a>
@@ -934,6 +1263,19 @@
 >
 > Vậy N(AᵀA) cũng = {0} và với square matrix có Nullspace
 > chỉ chứa zero thì nó là matrix fullrank ⇒ invertible
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, nắm bắt trọn vẹn và giải thích logic chặt chẽ chứng minh của Thầy Strang từ việc $||Ax||^2 = 0 \Rightarrow Ax = 0$ đến kết luận về không gian hạt nhân và tính khả nghịch của $A^TA$.
+>
+> **✓ Strengths**
+> - Hiểu rất rõ và diễn giải rành mạch chuỗi suy luận: nhân vô hướng $x^T$ để đưa về độ dài bình phương của $Ax$, từ đó suy ra $Ax = 0$.
+> - Kết nối chính xác tính độc lập tuyến tính của các cột của $A$ với $N(A) = \{0\}$, từ đó suy ra $N(A^TA) = \{0\}$.
+> - Nhận diện đúng điều kiện $A^TA$ là ma trận vuông nên có nullspace chỉ chứa vector 0 tương đương với khả nghịch (full rank).
+>
+> **💡 Deeper notes**
+> - Về mặt trình bày logic: câu 'AᵀAx = 0 tương đương xᵀAᵀAx = 0' thực chất chiều thuận có được ngay do nhân $x^T$ vào bên trái, còn chiều ngược lại được bảo đảm nhờ chuỗi $x^T A^T A x = ||Ax||^2 = 0 \Rightarrow Ax = 0 \Rightarrow A^TAx = 0$.
 
 <br>
 
