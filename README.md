@@ -7,7 +7,7 @@
 Giải tích → Đại số tuyến tính → Xác suất → Thống kê → Tối ưu → Machine Learning.<br>
 Mỗi chủ đề là một ghi chú mình tự giải thích lại; nhiều chủ đề có video ngắn trả lời đúng một câu “tại sao”.
 
-**`~12,591 notes` · `~18,462 screenshots` · `18 notebooks`**
+**`~12,594 notes` · `~18,470 screenshots` · `19 notebooks`**
 
 <a href="https://johntran-android.github.io/ml-map/">
 <img src="docs/map-spin.gif" alt="Bản đồ 233 chủ đề nền móng Machine Learning đang xoay, mỗi môn một màu, chủ đề có video mang dấu ▶" width="100%">
@@ -129,8 +129,8 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 | [📂 **Calculus**](#group-calculus) | [MIT 18.01 — Single Variable Calculus](#nb-a0_mit1801)<br>[MIT 18.02](#nb-mit_1802)<br>[MIT 18S096 Matrix Calculus for ML](#nb-mit_18s096_matrix_calculus_for_ml) |
 | [📂 **Linear Algebra**](#group-linear-algebra) | [EE263A — Linear Dynamical Systems](#nb-ee263a)<br>[MIT 18.06 Book](#nb-mit_1806_book)<br>[MIT 18.06](#nb-mit1806_gstrang) |
 | [📂 **Machine Learning & Deep Learning**](#group-machine-learning-deep-learning) | [CS224N_Stanford](#nb-cs224n_stanford)<br>[CS231N_Stanford](#nb-cs231n_stanford)<br>[DL Spec Coursera](#nb-dl_spec_coursera)<br>[NLP Spec Coursera](#nb-nlp_spec_coursera) |
+| [📂 **Machine Learning Foundation**](#group-machine-learning-foundation) | [CS229](#nb-cs229)<br>[Pattern Recognition Machine Learning_C.Bishop](#nb-pattern_recognition_machine_learning_cbishop) |
 | [📂 **Optimization**](#group-optimization) | [EE364a, Convex Optim_S.Boyd](#nb-ee364a_convex_optim_sboyd)<br>[Numerical Optimization_J.Nocedal](#nb-numerical_optimization_jnocedal) |
-| [📂 **Machine Learning Foundation**](#group-machine-learning-foundation) | [Pattern Recognition Machine Learning_C.Bishop](#nb-pattern_recognition_machine_learning_cbishop) |
 | [📂 **Probability & Statistics**](#group-probability-statistics) | [STAT110_Havard](#nb-stat110_havard)<br>[Statistical Inference - Casella](#nb-statistical_inference_casella) |
 | [📂 **Other**](#group-other) | [LLM — Large Language Models](#nb-a1_llm)<br>[Deep Learning Specialization_Cousera_Andrew Ng](#nb-deep_learning_specialization_cousera_andrew_ng)<br>[Foundation of LLM](#nb-foundation_of_llm) |
 
@@ -564,113 +564,30 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 
 <sub>[↑ Back to navigation](#top-nav)</sub>
 
-<a id="group-optimization"></a>
-### 📂 Optimization
-
-<a id="nb-ee364a_convex_optim_sboyd"></a>
-### EE364a, Convex Optim_S.Boyd
-<!-- key: ee364a_convex_optim_sboyd -->
-<!-- group: Optimization -->
-`875 notes · 1,347 screenshots · 21 sections`
-
-> A comprehensive collection of study notes and lecture summaries for Stephen Boyd's Convex Optimization course (EE364a), covering fundamental concepts such as convex sets and functions, duality theory, KKT conditions, and optimization algorithms.
-> Bộ sưu tập chi tiết các ghi chép học tập và tóm tắt bài giảng cho khóa học Tối ưu hóa Lồi (EE364a) của Stephen Boyd, bao gồm các khái niệm nền tảng như tập hợp và hàm lồi, lý thuyết đối ngẫu, điều kiện KKT và các thuật toán tối ưu hóa.
-
-<details open>
-<summary>📖 21 sections</summary>
-
-| Section | Notes | Screenshots |
-|---|---:|---:|
-| [Appendix A](ee364a_convex_optim_sboyd/appendix_a.md) | 5 | 15 |
-| [Appendix C](ee364a_convex_optim_sboyd/appendix_c.md) | 43 | 63 |
-| [Chap 10](ee364a_convex_optim_sboyd/chap_10.md) | 60 | 99 |
-| [Chap 11:1,2,3,4,5](ee364a_convex_optim_sboyd/chap_1112345.md) | 53 | 95 |
-| [Chap 11.6](ee364a_convex_optim_sboyd/chap_116.md) | 32 | 60 |
-| [Chap 9.1 - 9.4](ee364a_convex_optim_sboyd/chap_91_94.md) | 34 | 68 |
-| [Chap 9.5](ee364a_convex_optim_sboyd/chap_95.md) | 44 | 81 |
-| [Lec 1](ee364a_convex_optim_sboyd/lec_1.md) | 51 | 63 |
-| [Lec 10](ee364a_convex_optim_sboyd/lec_10.md) | 35 | 64 |
-| [Lec 10b](ee364a_convex_optim_sboyd/lec_10b.md) | 33 | 60 |
-| [Lec 11](ee364a_convex_optim_sboyd/lec_11.md) | 48 | 92 |
-| [Lec 2](ee364a_convex_optim_sboyd/lec_2.md) | 34 | 49 |
-| [Lec 3](ee364a_convex_optim_sboyd/lec_3.md) | 60 | 76 |
-| [Lec 4](ee364a_convex_optim_sboyd/lec_4.md) | 39 | 43 |
-| [Lec 5](ee364a_convex_optim_sboyd/lec_5.md) | 61 | 82 |
-| [Lec 6](ee364a_convex_optim_sboyd/lec_6.md) | 31 | 36 |
-| [Lec 7](ee364a_convex_optim_sboyd/lec_7.md) | 56 | 77 |
-| [Lec 8 A](ee364a_convex_optim_sboyd/lec_8_a.md) | 45 | 59 |
-| [Lec 8 B](ee364a_convex_optim_sboyd/lec_8_b.md) | 37 | 51 |
-| [Lec 9](ee364a_convex_optim_sboyd/lec_9.md) | 48 | 64 |
-| [Lec 9b](ee364a_convex_optim_sboyd/lec_9b.md) | 26 | 50 |
-
-</details>
-
-<sub>[↑ Back to navigation](#top-nav)</sub>
-
-<a id="nb-numerical_optimization_jnocedal"></a>
-### Numerical Optimization_J.Nocedal
-<!-- key: numerical_optimization_jnocedal -->
-<!-- group: Optimization -->
-<!-- videos: [{"url":"https://youtu.be/dWWDrFxObGg","title":"Tại sao các vectơ liên hợp luôn độc lập tuyến tính?","videoId":"dWWDrFxObGg","uploadedAt":1794024830641},{"url":"https://www.youtube.com/watch?v=wgdR-pmFiBM","title":"Làm sao tính bước nhảy alpha trong phương pháp hướng liên hợp?","videoId":"wgdR-pmFiBM","uploadedAt":1794028313340},{"url":"https://www.youtube.com/watch?v=rqNag5i113c","title":"Tại sao Z^T G Z được gọi là Reduced Hessian?","videoId":"rqNag5i113c","uploadedAt":1793293237841},{"url":"https://www.youtube.com/watch?v=tsJJKkj2SoU","title":"Làm sao dùng thuật toán CG giải hệ thu gọn của QP?","videoId":"tsJJKkj2SoU","uploadedAt":1796522179697},{"url":"https://www.youtube.com/watch?v=PzLtTlIO-kE","title":"Khi nào minimizer của Lagrangian cho ra đúng nghiệm Primal x̄?","videoId":"PzLtTlIO-kE","uploadedAt":1790705388728},{"url":"https://www.youtube.com/watch?v=c6gBFtYkgSk","title":"Làm sao biểu diễn sai số conjugate gradient qua các trị riêng?","videoId":"c6gBFtYkgSk","uploadedAt":1795550668041},{"url":"https://www.youtube.com/watch?v=qSrfcPuiA4k","title":"Tại sao nghiệm KKT λ̃ làm cực đại hóa hàm đối ngẫu q(λ)?","videoId":"qSrfcPuiA4k","uploadedAt":1790430332543},{"url":"https://www.youtube.com/watch?v=oXPpOjqmydk","title":"Tại sao conjugate gradient hội tụ nhanh khi trị riêng co cụm? (phần 1)","videoId":"oXPpOjqmydk","uploadedAt":1795992595951},{"url":"https://www.youtube.com/watch?v=j85JoFMH0F0","title":"Tại sao bài toán đối ngẫu LP có ràng buộc ngầm A^T λ = c?","videoId":"j85JoFMH0F0","uploadedAt":1790911824364},{"url":"https://youtu.be/6g2qIzX9yO0","title":"Vì sao df/dε = -λ*||∇ci|| khi thay đổi ràng buộc ci(x)?","videoId":"6g2qIzX9yO0","uploadedAt":1789916409346},{"url":"https://www.youtube.com/watch?v=HB2-G1ppSjQ","title":"Vì Sao Nghiệm Primal (x̄, ƛ) Cũng Là Nghiệm Của Wolfe Dual?","videoId":"HB2-G1ppSjQ","uploadedAt":1790828129254},{"url":"https://www.youtube.com/watch?v=LqnLjjuFg2k","title":"Chứng minh theorem 5.3 (Conjugate Gradient)","videoId":"LqnLjjuFg2k","uploadedAt":1795288146319},{"url":"https://www.youtube.com/watch?v=wy_PaBOEbnY","title":"Tại sao nhân tử Lagrange λ* = 0 khi ràng buộc không active?","videoId":"wy_PaBOEbnY","uploadedAt":1789858516690},{"url":"https://www.youtube.com/watch?v=y32g58ig4uE","title":"Thuật toán Preconditioned CG","videoId":"y32g58ig4uE","uploadedAt":1796176327549},{"url":"https://youtu.be/oS8uhtEOI9w","title":"Vì sao Projected Hessian Zᵀ∇²LZ giúp kiểm tra cực tiểu dễ hơn?","videoId":"oS8uhtEOI9w","uploadedAt":1789916587155},{"url":"https://www.youtube.com/watch?v=V688_8gu1X4","title":"Vì sao x = Yb + ZxN trượt trên Null Space?","videoId":"V688_8gu1X4","uploadedAt":1792259640410},{"url":"https://youtu.be/V3qSJFNY3HM","title":"Vì sao phương pháp hướng liên hợp hội tụ sau tối đa n bước?","videoId":"V3qSJFNY3HM","uploadedAt":1794374219628},{"url":"https://www.youtube.com/watch?v=4pAJlcx-stw","title":"Schur-Complement Method","videoId":"4pAJlcx-stw","uploadedAt":1793417776447},{"url":"https://www.youtube.com/watch?v=fuxN3Abpx2M","title":"Thuật toán 5.2 Practical Conjugate Gradient","videoId":"fuxN3Abpx2M","uploadedAt":1795287545095},{"url":"https://www.youtube.com/watch?v=0ANvAfw43UE","title":"Vì sao conjugate gradient chỉ mất r bước với r trị riêng?","videoId":"0ANvAfw43UE","uploadedAt":1795705971752},{"url":"https://www.youtube.com/watch?v=Gl4aCDchTAs","title":"Làm sao khử ràng buộc Ax = b đưa về tối ưu không ràng buộc?","videoId":"Gl4aCDchTAs","uploadedAt":1791491686650},{"url":"https://www.youtube.com/watch?v=63NedgBej6I","title":"Tại sao chọn cột 3 và 6 để tìm B⁻¹ dễ nhất?","videoId":"63NedgBej6I","uploadedAt":1791647917033},{"url":"https://www.youtube.com/watch?v=zjAzLlTsl44","title":"Vì sao nghiệm Y(AY)⁻¹b từ phân rã QR là Least-Norm?","videoId":"zjAzLlTsl44","uploadedAt":1792685292570},{"url":"https://www.youtube.com/watch?v=JyhO5lX_IZQ","title":"Phép chiếu Gram Schmidt và QR factor","videoId":"JyhO5lX_IZQ","uploadedAt":1792686105800},{"url":"https://www.youtube.com/watch?v=-9nfMosuj58","title":"Tại sao Z = [-B⁻¹N; I] là basis của Nullspace?","videoId":"-9nfMosuj58","uploadedAt":1791657693355},{"url":"https://www.youtube.com/watch?v=zUdZtRFHlYg","title":"Vì sao AY khả nghịch khi phân tách nghiệm x = Yx_Y + Zx_Z?","videoId":"zUdZtRFHlYg","uploadedAt":1792469693852},{"url":"https://www.youtube.com/watch?v=rdfTaWa_d8w","title":"Thuật toán CG sơ bộ.","videoId":"rdfTaWa_d8w","uploadedAt":1794975097563},{"url":"https://youtu.be/otwKnGhj1vE","title":"Tại sao rank(AB) = rank(A) khi ma trận B khả nghịch?","videoId":"otwKnGhj1vE","uploadedAt":1793733491163},{"url":"https://www.youtube.com/watch?v=pia4HYygkUo","title":"Làm sao dùng phương pháp null-space để giải hệ KKT?","videoId":"pia4HYygkUo","uploadedAt":1793858493951},{"url":"https://www.youtube.com/watch?v=GtOATZjDGQs","title":"Theorem 12.11 Weak Duality","videoId":"GtOATZjDGQs","uploadedAt":1790393266298},{"url":"https://www.youtube.com/watch?v=UGddFxbogXU","title":"Tại sao hàm dual objective q(λ) luôn concave và domain 𝒟 lồi?","videoId":"UGddFxbogXU","uploadedAt":1790306878388},{"url":"https://www.youtube.com/watch?v=h9LjOsBxP8s","title":"Ôn lại condition number và tỷ số (√κ - 1)/(√κ + 1) đánh giá sai số conjugate gradient thế nào?","videoId":"h9LjOsBxP8s","uploadedAt":1796143435583},{"url":"https://youtu.be/zYeJv7A0Hns","title":"Vì sao ma trận SᵀAS là ma trận đường chéo?","videoId":"zYeJv7A0Hns","uploadedAt":1794514466822},{"url":"https://www.youtube.com/watch?v=LdqakqsyBRY","title":"Làm sao xây dựng ma trận chuyển cơ sở S⁻¹V?","videoId":"LdqakqsyBRY","uploadedAt":1794416066575},{"url":"https://www.youtube.com/watch?v=SyvGCGAjrtQ","title":"Vì sao A full row rank đảm bảo hệ Ax=b luôn có nghiệm?","videoId":"SyvGCGAjrtQ","uploadedAt":1791258118869},{"url":"https://www.youtube.com/watch?v=sNjOXBKz0YM","title":"Mượn bài toán  lập hệ ma trận KKT để ôn cách tìm gradient và Hessian hàm bậc hai.","videoId":"sNjOXBKz0YM","uploadedAt":1792856418435},{"url":"https://www.youtube.com/watch?v=2u9U3nA1768","title":"Mượn bài toán tối ưu để ôn lại vài kiến thức đại số tuyến tính.","videoId":"2u9U3nA1768","uploadedAt":1792860207679},{"url":"https://www.youtube.com/watch?v=jg7rbTIx6Wk","title":"Ví dụ 16.2 minh họa một bài toán QP có nghiệm duy nhất.","videoId":"jg7rbTIx6Wk","uploadedAt":1792863324417},{"url":"https://www.youtube.com/watch?v=t6pKTKzIX_o","title":"Vì sao phương sai danh mục đầu tư là xᵀGx?","videoId":"t6pKTKzIX_o","uploadedAt":1791149804497},{"url":"https://www.youtube.com/watch?v=QpNTm5otibM","title":"Tại sao cực tiểu hóa phi tương đương r_x vuông góc p_i?","videoId":"QpNTm5otibM","uploadedAt":1794718274523},{"url":"https://www.youtube.com/watch?v=TYA0HbfhlHQ","title":"Vì sao ma trận KKT khả nghịch khi ZᵀGZ xác định dương?","videoId":"TYA0HbfhlHQ","uploadedAt":1792726769059}] -->
-`455 notes · 713 screenshots · 42 sections`
-
-> This notebook delves into core numerical optimization algorithms like line search, trust-region, quasi-Newton, and conjugate gradient methods, alongside essential concepts such as automatic differentiation, convergence analysis, and numerical linear algebra techniques.
-> Sổ tay này đi sâu vào các thuật toán tối ưu hóa số cốt lõi như tìm kiếm đường thẳng, vùng tin cậy, quasi-Newton và gradient liên hợp, cùng các khái niệm thiết yếu như đạo hàm tự động, phân tích hội tụ và kỹ thuật đại số tuyến tính số.
-
-<details open>
-<summary>📖 42 sections</summary>
-
-| Section | Notes | Screenshots |
-|---|---:|---:|
-| [📋 Overview](numerical_optimization_jnocedal/_overview.md) | 1 | 1 |
-| [2.1 Funds of Unconstrained Optim - What's Solution](numerical_optimization_jnocedal/21_funds_of_unconstrained_optim_whats_solution.md) | 15 | 21 |
-| [2.2 Funds of Unconstrained Optim - Overview of Algorithms](numerical_optimization_jnocedal/22_funds_of_unconstrained_optim_overview_of_algorithms.md) | 24 | 36 |
-| [3.1 Line Search Method: Step Length](numerical_optimization_jnocedal/31_line_search_method_step_length.md) | 13 | 20 |
-| [3.2 Line Search Method: Convergence of Line Search Methods](numerical_optimization_jnocedal/32_line_search_method_convergence_of_line_search_methods.md) | 10 | 13 |
-| [3.3 Line Search Method: Rate of Convergence](numerical_optimization_jnocedal/33_line_search_method_rate_of_convergence.md) | 19 | 23 |
-| [3.4 Line Search Method: Newton’s Method with Hessian Modification](numerical_optimization_jnocedal/34_line_search_method_newtons_method_with_hessian_modification.md) | 24 | 29 |
-| [3.5 Line Search Method: Step-Length Selection Algorithms](numerical_optimization_jnocedal/35_line_search_method_step_length_selection_algorithms.md) | 12 | 17 |
-| [4.0 Trust-Region Methods: Outline of the Trust-Region Approach](numerical_optimization_jnocedal/40_trust_region_methods_outline_of_the_trust_region_approach.md) | 12 | 11 |
-| [4.1 Trust-Region Methods: Algorithms Based on the Cauchy Point](numerical_optimization_jnocedal/41_trust_region_methods_algorithms_based_on_the_cauchy_point.md) | 11 | 17 |
-| [4.2 Trust-Region Methods: Global Convergence](numerical_optimization_jnocedal/42_trust_region_methods_global_convergence.md) | 13 | 16 |
-| [4.3 Trust-Region Methods: Iterative Solution of the Subproblem](numerical_optimization_jnocedal/43_trust_region_methods_iterative_solution_of_the_subproblem.md) | 16 | 26 |
-| [4.4 Trust-Region Methods: Local Convergence of Trust-Region Newton Method](numerical_optimization_jnocedal/44_trust_region_methods_local_convergence_of_trust_region_newton_method.md) | 1 | 0 |
-| [4.5 Trust-Region Methods: Other Enhancements](numerical_optimization_jnocedal/45_trust_region_methods_other_enhancements.md) | 5 | 8 |
-| [5.1 Linear Conjugate Gradient](numerical_optimization_jnocedal/51_linear_conjugate_gradient.md) | 23 | 72 |
-| [6.1 The BFGS Method](numerical_optimization_jnocedal/61_the_bfgs_method.md) | 20 | 27 |
-| [6.2 The SR1 Method](numerical_optimization_jnocedal/62_the_sr1_method.md) | 6 | 15 |
-| [6.4 Convergence Analysis](numerical_optimization_jnocedal/64_convergence_analysis.md) | 5 | 6 |
-| [7.1 Inexact Newton Methods](numerical_optimization_jnocedal/71_inexact_newton_methods.md) | 22 | 28 |
-| [7.2 Limited-Memory Quasi-Newton Methods](numerical_optimization_jnocedal/72_limited_memory_quasi_newton_methods.md) | 19 | 23 |
-| [8.1 Finite-Difference Derivative Approx](numerical_optimization_jnocedal/81_finite_difference_derivative_approx.md) | 20 | 29 |
-| [8.2 Automatic differentiation](numerical_optimization_jnocedal/82_automatic_differentiation.md) | 36 | 46 |
-| [10.1 Least-square problem](numerical_optimization_jnocedal/101_least_square_problem.md) | 11 | 13 |
-| [10.2 Linear Least-Square Problem](numerical_optimization_jnocedal/102_linear_least_square_problem.md) | 9 | 11 |
-| [10.3 Algorithms for nonlinear least-squares problem](numerical_optimization_jnocedal/103_algorithms_for_nonlinear_least_squares_problem.md) | 14 | 23 |
-| [10.4 Orthogonal Distance Regression (bỏ qua)](numerical_optimization_jnocedal/104_orthogonal_distance_regression_b_qua.md) | 1 | 1 |
-| [12.0 Theory of Constrained Optimization](numerical_optimization_jnocedal/120_theory_of_constrained_optimization.md) | 5 | 8 |
-| [12.1 Examples](numerical_optimization_jnocedal/121_examples.md) | 9 | 17 |
-| [12.2 Tangent Cone & Constraint Qualification](numerical_optimization_jnocedal/122_tangent_cone_constraint_qualification.md) | 6 | 14 |
-| [12.3 First Order Optimality Condition](numerical_optimization_jnocedal/123_first_order_optimality_condition.md) | 3 | 5 |
-| [12.5  Second-Order Conditions](numerical_optimization_jnocedal/125_second_order_conditions.md) | 14 | 26 |
-| [12.6 Other constraint qualification](numerical_optimization_jnocedal/126_other_constraint_qualification.md) | 2 | 2 |
-| [12.8 Lagrange Multipliers and Sensitiviᵀy](numerical_optimization_jnocedal/128_lagrange_multipliers_and_sensitiviy.md) | 3 | 5 |
-| [12.9 Duality](numerical_optimization_jnocedal/129_duality.md) | 8 | 12 |
-| [15.3 Elimination of variables](numerical_optimization_jnocedal/153_elimination_of_variables.md) | 9 | 27 |
-| [16.0 Quadratic Programming](numerical_optimization_jnocedal/160_quadratic_programming.md) | 3 | 6 |
-| [16.1 Equality-constrained Quadratic Programs](numerical_optimization_jnocedal/161_equality_constrained_quadratic_programs.md) | 5 | 16 |
-| [16.2 Direct solution of KKT system](numerical_optimization_jnocedal/162_direct_solution_of_kkt_system.md) | 6 | 16 |
-| [16.3 Iterative method solve KKT system](numerical_optimization_jnocedal/163_iterative_method_solve_kkt_system.md) | 2 | 5 |
-| [Appendix A](numerical_optimization_jnocedal/appendix_a.md) | 1 | 1 |
-| [A.1 Error Analysis & Floating-Point Arithmetic](numerical_optimization_jnocedal/a1_error_analysis_floating_point_arithmetic.md) | 8 | 10 |
-| [A.1 Matrix Factorizations: Cholesky, LU, QR](numerical_optimization_jnocedal/a1_matrix_factorizations_cholesky_lu_qr.md) | 9 | 11 |
-
-</details>
-
-<sub>[↑ Back to navigation](#top-nav)</sub>
-
 <a id="group-machine-learning-foundation"></a>
 ### 📂 Machine Learning Foundation
+
+<a id="nb-cs229"></a>
+### CS229
+<!-- key: cs229 -->
+<!-- group: Machine Learning Foundation -->
+<!-- videos: [{"url":"https://www.youtube.com/watch?v=9bqQuZJyQdk","title":"Tại sao cực tiểu tổng bình phương sai số tương đương MLE?","videoId":"9bqQuZJyQdk","uploadedAt":1796836262427,"thumb":"https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2F9bqQuZJyQdk.jpg?alt=media&token=ea23242d-ce3e-4fdf-a7df-a47897ed156f"}] -->
+`3 notes · 8 screenshots · 2 sections`
+
+> Personal study notes covering foundational machine learning concepts and algorithms from Stanford's CS229 course, including linear regression and the LMS algorithm.
+> Ghi chép học tập cá nhân về các khái niệm và thuật toán học máy nền tảng từ khóa học CS229 của Stanford, bao gồm hồi quy tuyến tính và thuật toán LMS.
+
+<details open>
+<summary>📖 2 sections</summary>
+
+| Section | Notes | Screenshots |
+|---|---:|---:|
+| [📋 Overview](cs229/_overview.md) | 1 | 1 |
+| [1 Linear Regression](cs229/1_linear_regression.md) | 2 | 7 |
+
+</details>
+
+<sub>[↑ Back to navigation](#top-nav)</sub>
 
 <a id="nb-pattern_recognition_machine_learning_cbishop"></a>
 ### Pattern Recognition Machine Learning_C.Bishop
@@ -798,6 +715,111 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 
 <sub>[↑ Back to navigation](#top-nav)</sub>
 
+<a id="group-optimization"></a>
+### 📂 Optimization
+
+<a id="nb-ee364a_convex_optim_sboyd"></a>
+### EE364a, Convex Optim_S.Boyd
+<!-- key: ee364a_convex_optim_sboyd -->
+<!-- group: Optimization -->
+`875 notes · 1,347 screenshots · 21 sections`
+
+> A comprehensive collection of study notes and lecture summaries for Stephen Boyd's Convex Optimization course (EE364a), covering fundamental concepts such as convex sets and functions, duality theory, KKT conditions, and optimization algorithms.
+> Bộ sưu tập chi tiết các ghi chép học tập và tóm tắt bài giảng cho khóa học Tối ưu hóa Lồi (EE364a) của Stephen Boyd, bao gồm các khái niệm nền tảng như tập hợp và hàm lồi, lý thuyết đối ngẫu, điều kiện KKT và các thuật toán tối ưu hóa.
+
+<details open>
+<summary>📖 21 sections</summary>
+
+| Section | Notes | Screenshots |
+|---|---:|---:|
+| [Appendix A](ee364a_convex_optim_sboyd/appendix_a.md) | 5 | 15 |
+| [Appendix C](ee364a_convex_optim_sboyd/appendix_c.md) | 43 | 63 |
+| [Chap 10](ee364a_convex_optim_sboyd/chap_10.md) | 60 | 99 |
+| [Chap 11:1,2,3,4,5](ee364a_convex_optim_sboyd/chap_1112345.md) | 53 | 95 |
+| [Chap 11.6](ee364a_convex_optim_sboyd/chap_116.md) | 32 | 60 |
+| [Chap 9.1 - 9.4](ee364a_convex_optim_sboyd/chap_91_94.md) | 34 | 68 |
+| [Chap 9.5](ee364a_convex_optim_sboyd/chap_95.md) | 44 | 81 |
+| [Lec 1](ee364a_convex_optim_sboyd/lec_1.md) | 51 | 63 |
+| [Lec 10](ee364a_convex_optim_sboyd/lec_10.md) | 35 | 64 |
+| [Lec 10b](ee364a_convex_optim_sboyd/lec_10b.md) | 33 | 60 |
+| [Lec 11](ee364a_convex_optim_sboyd/lec_11.md) | 48 | 92 |
+| [Lec 2](ee364a_convex_optim_sboyd/lec_2.md) | 34 | 49 |
+| [Lec 3](ee364a_convex_optim_sboyd/lec_3.md) | 60 | 76 |
+| [Lec 4](ee364a_convex_optim_sboyd/lec_4.md) | 39 | 43 |
+| [Lec 5](ee364a_convex_optim_sboyd/lec_5.md) | 61 | 82 |
+| [Lec 6](ee364a_convex_optim_sboyd/lec_6.md) | 31 | 36 |
+| [Lec 7](ee364a_convex_optim_sboyd/lec_7.md) | 56 | 77 |
+| [Lec 8 A](ee364a_convex_optim_sboyd/lec_8_a.md) | 45 | 59 |
+| [Lec 8 B](ee364a_convex_optim_sboyd/lec_8_b.md) | 37 | 51 |
+| [Lec 9](ee364a_convex_optim_sboyd/lec_9.md) | 48 | 64 |
+| [Lec 9b](ee364a_convex_optim_sboyd/lec_9b.md) | 26 | 50 |
+
+</details>
+
+<sub>[↑ Back to navigation](#top-nav)</sub>
+
+<a id="nb-numerical_optimization_jnocedal"></a>
+### Numerical Optimization_J.Nocedal
+<!-- key: numerical_optimization_jnocedal -->
+<!-- group: Optimization -->
+<!-- videos: [{"url":"https://youtu.be/dWWDrFxObGg","title":"Tại sao các vectơ liên hợp luôn độc lập tuyến tính?","videoId":"dWWDrFxObGg","uploadedAt":1794024830641},{"url":"https://www.youtube.com/watch?v=wgdR-pmFiBM","title":"Làm sao tính bước nhảy alpha trong phương pháp hướng liên hợp?","videoId":"wgdR-pmFiBM","uploadedAt":1794028313340},{"url":"https://www.youtube.com/watch?v=rqNag5i113c","title":"Tại sao Z^T G Z được gọi là Reduced Hessian?","videoId":"rqNag5i113c","uploadedAt":1793293237841},{"url":"https://www.youtube.com/watch?v=tsJJKkj2SoU","title":"Làm sao dùng thuật toán CG giải hệ thu gọn của QP?","videoId":"tsJJKkj2SoU","uploadedAt":1796522179697},{"url":"https://www.youtube.com/watch?v=PzLtTlIO-kE","title":"Khi nào minimizer của Lagrangian cho ra đúng nghiệm Primal x̄?","videoId":"PzLtTlIO-kE","uploadedAt":1790705388728},{"url":"https://www.youtube.com/watch?v=c6gBFtYkgSk","title":"Làm sao biểu diễn sai số conjugate gradient qua các trị riêng?","videoId":"c6gBFtYkgSk","uploadedAt":1795550668041},{"url":"https://www.youtube.com/watch?v=qSrfcPuiA4k","title":"Tại sao nghiệm KKT λ̃ làm cực đại hóa hàm đối ngẫu q(λ)?","videoId":"qSrfcPuiA4k","uploadedAt":1790430332543},{"url":"https://www.youtube.com/watch?v=oXPpOjqmydk","title":"Tại sao conjugate gradient hội tụ nhanh khi trị riêng co cụm? (phần 1)","videoId":"oXPpOjqmydk","uploadedAt":1795992595951},{"url":"https://www.youtube.com/watch?v=j85JoFMH0F0","title":"Tại sao bài toán đối ngẫu LP có ràng buộc ngầm A^T λ = c?","videoId":"j85JoFMH0F0","uploadedAt":1790911824364},{"url":"https://youtu.be/6g2qIzX9yO0","title":"Vì sao df/dε = -λ*||∇ci|| khi thay đổi ràng buộc ci(x)?","videoId":"6g2qIzX9yO0","uploadedAt":1789916409346},{"url":"https://www.youtube.com/watch?v=HB2-G1ppSjQ","title":"Vì Sao Nghiệm Primal (x̄, ƛ) Cũng Là Nghiệm Của Wolfe Dual?","videoId":"HB2-G1ppSjQ","uploadedAt":1790828129254},{"url":"https://www.youtube.com/watch?v=LqnLjjuFg2k","title":"Chứng minh theorem 5.3 (Conjugate Gradient)","videoId":"LqnLjjuFg2k","uploadedAt":1795288146319},{"url":"https://www.youtube.com/watch?v=wy_PaBOEbnY","title":"Tại sao nhân tử Lagrange λ* = 0 khi ràng buộc không active?","videoId":"wy_PaBOEbnY","uploadedAt":1789858516690},{"url":"https://www.youtube.com/watch?v=y32g58ig4uE","title":"Thuật toán Preconditioned CG","videoId":"y32g58ig4uE","uploadedAt":1796176327549},{"url":"https://youtu.be/oS8uhtEOI9w","title":"Vì sao Projected Hessian Zᵀ∇²LZ giúp kiểm tra cực tiểu dễ hơn?","videoId":"oS8uhtEOI9w","uploadedAt":1789916587155},{"url":"https://www.youtube.com/watch?v=V688_8gu1X4","title":"Vì sao x = Yb + ZxN trượt trên Null Space?","videoId":"V688_8gu1X4","uploadedAt":1792259640410},{"url":"https://youtu.be/V3qSJFNY3HM","title":"Vì sao phương pháp hướng liên hợp hội tụ sau tối đa n bước?","videoId":"V3qSJFNY3HM","uploadedAt":1794374219628},{"url":"https://www.youtube.com/watch?v=4pAJlcx-stw","title":"Schur-Complement Method","videoId":"4pAJlcx-stw","uploadedAt":1793417776447},{"url":"https://www.youtube.com/watch?v=fuxN3Abpx2M","title":"Thuật toán 5.2 Practical Conjugate Gradient","videoId":"fuxN3Abpx2M","uploadedAt":1795287545095},{"url":"https://www.youtube.com/watch?v=0ANvAfw43UE","title":"Vì sao conjugate gradient chỉ mất r bước với r trị riêng?","videoId":"0ANvAfw43UE","uploadedAt":1795705971752},{"url":"https://www.youtube.com/watch?v=Gl4aCDchTAs","title":"Làm sao khử ràng buộc Ax = b đưa về tối ưu không ràng buộc?","videoId":"Gl4aCDchTAs","uploadedAt":1791491686650},{"url":"https://www.youtube.com/watch?v=63NedgBej6I","title":"Tại sao chọn cột 3 và 6 để tìm B⁻¹ dễ nhất?","videoId":"63NedgBej6I","uploadedAt":1791647917033},{"url":"https://www.youtube.com/watch?v=zjAzLlTsl44","title":"Vì sao nghiệm Y(AY)⁻¹b từ phân rã QR là Least-Norm?","videoId":"zjAzLlTsl44","uploadedAt":1792685292570},{"url":"https://www.youtube.com/watch?v=JyhO5lX_IZQ","title":"Phép chiếu Gram Schmidt và QR factor","videoId":"JyhO5lX_IZQ","uploadedAt":1792686105800},{"url":"https://www.youtube.com/watch?v=-9nfMosuj58","title":"Tại sao Z = [-B⁻¹N; I] là basis của Nullspace?","videoId":"-9nfMosuj58","uploadedAt":1791657693355},{"url":"https://www.youtube.com/watch?v=zUdZtRFHlYg","title":"Vì sao AY khả nghịch khi phân tách nghiệm x = Yx_Y + Zx_Z?","videoId":"zUdZtRFHlYg","uploadedAt":1792469693852},{"url":"https://www.youtube.com/watch?v=rdfTaWa_d8w","title":"Thuật toán CG sơ bộ.","videoId":"rdfTaWa_d8w","uploadedAt":1794975097563},{"url":"https://youtu.be/otwKnGhj1vE","title":"Tại sao rank(AB) = rank(A) khi ma trận B khả nghịch?","videoId":"otwKnGhj1vE","uploadedAt":1793733491163},{"url":"https://www.youtube.com/watch?v=pia4HYygkUo","title":"Làm sao dùng phương pháp null-space để giải hệ KKT?","videoId":"pia4HYygkUo","uploadedAt":1793858493951},{"url":"https://www.youtube.com/watch?v=GtOATZjDGQs","title":"Theorem 12.11 Weak Duality","videoId":"GtOATZjDGQs","uploadedAt":1790393266298},{"url":"https://www.youtube.com/watch?v=UGddFxbogXU","title":"Tại sao hàm dual objective q(λ) luôn concave và domain 𝒟 lồi?","videoId":"UGddFxbogXU","uploadedAt":1790306878388},{"url":"https://www.youtube.com/watch?v=h9LjOsBxP8s","title":"Ôn lại condition number và tỷ số (√κ - 1)/(√κ + 1) đánh giá sai số conjugate gradient thế nào?","videoId":"h9LjOsBxP8s","uploadedAt":1796143435583},{"url":"https://youtu.be/zYeJv7A0Hns","title":"Vì sao ma trận SᵀAS là ma trận đường chéo?","videoId":"zYeJv7A0Hns","uploadedAt":1794514466822},{"url":"https://www.youtube.com/watch?v=LdqakqsyBRY","title":"Làm sao xây dựng ma trận chuyển cơ sở S⁻¹V?","videoId":"LdqakqsyBRY","uploadedAt":1794416066575},{"url":"https://www.youtube.com/watch?v=SyvGCGAjrtQ","title":"Vì sao A full row rank đảm bảo hệ Ax=b luôn có nghiệm?","videoId":"SyvGCGAjrtQ","uploadedAt":1791258118869},{"url":"https://www.youtube.com/watch?v=sNjOXBKz0YM","title":"Mượn bài toán  lập hệ ma trận KKT để ôn cách tìm gradient và Hessian hàm bậc hai.","videoId":"sNjOXBKz0YM","uploadedAt":1792856418435},{"url":"https://www.youtube.com/watch?v=2u9U3nA1768","title":"Mượn bài toán tối ưu để ôn lại vài kiến thức đại số tuyến tính.","videoId":"2u9U3nA1768","uploadedAt":1792860207679},{"url":"https://www.youtube.com/watch?v=jg7rbTIx6Wk","title":"Ví dụ 16.2 minh họa một bài toán QP có nghiệm duy nhất.","videoId":"jg7rbTIx6Wk","uploadedAt":1792863324417},{"url":"https://www.youtube.com/watch?v=t6pKTKzIX_o","title":"Vì sao phương sai danh mục đầu tư là xᵀGx?","videoId":"t6pKTKzIX_o","uploadedAt":1791149804497},{"url":"https://www.youtube.com/watch?v=QpNTm5otibM","title":"Tại sao cực tiểu hóa phi tương đương r_x vuông góc p_i?","videoId":"QpNTm5otibM","uploadedAt":1794718274523},{"url":"https://www.youtube.com/watch?v=TYA0HbfhlHQ","title":"Vì sao ma trận KKT khả nghịch khi ZᵀGZ xác định dương?","videoId":"TYA0HbfhlHQ","uploadedAt":1792726769059}] -->
+`455 notes · 713 screenshots · 42 sections`
+
+> This notebook delves into core numerical optimization algorithms like line search, trust-region, quasi-Newton, and conjugate gradient methods, alongside essential concepts such as automatic differentiation, convergence analysis, and numerical linear algebra techniques.
+> Sổ tay này đi sâu vào các thuật toán tối ưu hóa số cốt lõi như tìm kiếm đường thẳng, vùng tin cậy, quasi-Newton và gradient liên hợp, cùng các khái niệm thiết yếu như đạo hàm tự động, phân tích hội tụ và kỹ thuật đại số tuyến tính số.
+
+<details open>
+<summary>📖 42 sections</summary>
+
+| Section | Notes | Screenshots |
+|---|---:|---:|
+| [📋 Overview](numerical_optimization_jnocedal/_overview.md) | 1 | 1 |
+| [2.1 Funds of Unconstrained Optim - What's Solution](numerical_optimization_jnocedal/21_funds_of_unconstrained_optim_whats_solution.md) | 15 | 21 |
+| [2.2 Funds of Unconstrained Optim - Overview of Algorithms](numerical_optimization_jnocedal/22_funds_of_unconstrained_optim_overview_of_algorithms.md) | 24 | 36 |
+| [3.1 Line Search Method: Step Length](numerical_optimization_jnocedal/31_line_search_method_step_length.md) | 13 | 20 |
+| [3.2 Line Search Method: Convergence of Line Search Methods](numerical_optimization_jnocedal/32_line_search_method_convergence_of_line_search_methods.md) | 10 | 13 |
+| [3.3 Line Search Method: Rate of Convergence](numerical_optimization_jnocedal/33_line_search_method_rate_of_convergence.md) | 19 | 23 |
+| [3.4 Line Search Method: Newton’s Method with Hessian Modification](numerical_optimization_jnocedal/34_line_search_method_newtons_method_with_hessian_modification.md) | 24 | 29 |
+| [3.5 Line Search Method: Step-Length Selection Algorithms](numerical_optimization_jnocedal/35_line_search_method_step_length_selection_algorithms.md) | 12 | 17 |
+| [4.0 Trust-Region Methods: Outline of the Trust-Region Approach](numerical_optimization_jnocedal/40_trust_region_methods_outline_of_the_trust_region_approach.md) | 12 | 11 |
+| [4.1 Trust-Region Methods: Algorithms Based on the Cauchy Point](numerical_optimization_jnocedal/41_trust_region_methods_algorithms_based_on_the_cauchy_point.md) | 11 | 17 |
+| [4.2 Trust-Region Methods: Global Convergence](numerical_optimization_jnocedal/42_trust_region_methods_global_convergence.md) | 13 | 16 |
+| [4.3 Trust-Region Methods: Iterative Solution of the Subproblem](numerical_optimization_jnocedal/43_trust_region_methods_iterative_solution_of_the_subproblem.md) | 16 | 26 |
+| [4.4 Trust-Region Methods: Local Convergence of Trust-Region Newton Method](numerical_optimization_jnocedal/44_trust_region_methods_local_convergence_of_trust_region_newton_method.md) | 1 | 0 |
+| [4.5 Trust-Region Methods: Other Enhancements](numerical_optimization_jnocedal/45_trust_region_methods_other_enhancements.md) | 5 | 8 |
+| [5.1 Linear Conjugate Gradient](numerical_optimization_jnocedal/51_linear_conjugate_gradient.md) | 23 | 72 |
+| [6.1 The BFGS Method](numerical_optimization_jnocedal/61_the_bfgs_method.md) | 20 | 27 |
+| [6.2 The SR1 Method](numerical_optimization_jnocedal/62_the_sr1_method.md) | 6 | 15 |
+| [6.4 Convergence Analysis](numerical_optimization_jnocedal/64_convergence_analysis.md) | 5 | 6 |
+| [7.1 Inexact Newton Methods](numerical_optimization_jnocedal/71_inexact_newton_methods.md) | 22 | 28 |
+| [7.2 Limited-Memory Quasi-Newton Methods](numerical_optimization_jnocedal/72_limited_memory_quasi_newton_methods.md) | 19 | 23 |
+| [8.1 Finite-Difference Derivative Approx](numerical_optimization_jnocedal/81_finite_difference_derivative_approx.md) | 20 | 29 |
+| [8.2 Automatic differentiation](numerical_optimization_jnocedal/82_automatic_differentiation.md) | 36 | 46 |
+| [10.1 Least-square problem](numerical_optimization_jnocedal/101_least_square_problem.md) | 11 | 13 |
+| [10.2 Linear Least-Square Problem](numerical_optimization_jnocedal/102_linear_least_square_problem.md) | 9 | 11 |
+| [10.3 Algorithms for nonlinear least-squares problem](numerical_optimization_jnocedal/103_algorithms_for_nonlinear_least_squares_problem.md) | 14 | 23 |
+| [10.4 Orthogonal Distance Regression (bỏ qua)](numerical_optimization_jnocedal/104_orthogonal_distance_regression_b_qua.md) | 1 | 1 |
+| [12.0 Theory of Constrained Optimization](numerical_optimization_jnocedal/120_theory_of_constrained_optimization.md) | 5 | 8 |
+| [12.1 Examples](numerical_optimization_jnocedal/121_examples.md) | 9 | 17 |
+| [12.2 Tangent Cone & Constraint Qualification](numerical_optimization_jnocedal/122_tangent_cone_constraint_qualification.md) | 6 | 14 |
+| [12.3 First Order Optimality Condition](numerical_optimization_jnocedal/123_first_order_optimality_condition.md) | 3 | 5 |
+| [12.5  Second-Order Conditions](numerical_optimization_jnocedal/125_second_order_conditions.md) | 14 | 26 |
+| [12.6 Other constraint qualification](numerical_optimization_jnocedal/126_other_constraint_qualification.md) | 2 | 2 |
+| [12.8 Lagrange Multipliers and Sensitiviᵀy](numerical_optimization_jnocedal/128_lagrange_multipliers_and_sensitiviy.md) | 3 | 5 |
+| [12.9 Duality](numerical_optimization_jnocedal/129_duality.md) | 8 | 12 |
+| [15.3 Elimination of variables](numerical_optimization_jnocedal/153_elimination_of_variables.md) | 9 | 27 |
+| [16.0 Quadratic Programming](numerical_optimization_jnocedal/160_quadratic_programming.md) | 3 | 6 |
+| [16.1 Equality-constrained Quadratic Programs](numerical_optimization_jnocedal/161_equality_constrained_quadratic_programs.md) | 5 | 16 |
+| [16.2 Direct solution of KKT system](numerical_optimization_jnocedal/162_direct_solution_of_kkt_system.md) | 6 | 16 |
+| [16.3 Iterative method solve KKT system](numerical_optimization_jnocedal/163_iterative_method_solve_kkt_system.md) | 2 | 5 |
+| [Appendix A](numerical_optimization_jnocedal/appendix_a.md) | 1 | 1 |
+| [A.1 Error Analysis & Floating-Point Arithmetic](numerical_optimization_jnocedal/a1_error_analysis_floating_point_arithmetic.md) | 8 | 10 |
+| [A.1 Matrix Factorizations: Cholesky, LU, QR](numerical_optimization_jnocedal/a1_matrix_factorizations_cholesky_lu_qr.md) | 9 | 11 |
+
+</details>
+
+<sub>[↑ Back to navigation](#top-nav)</sub>
+
 <a id="group-probability-statistics"></a>
 ### 📂 Probability & Statistics
 
@@ -860,7 +882,6 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 `956 notes · 1,283 screenshots · 55 sections`
 
 > This notebook contains detailed study notes and proofs based on Casella and Berger's *Statistical Inference*, covering key topics in probability theory, estimation methods, hypothesis testing, and asymptotic properties.
-> 
 > Sổ tay học tập này tổng hợp các ghi chép và chứng minh chi tiết dựa trên giáo trình *Statistical Inference* của Casella và Berger, bao gồm các chủ đề cốt lõi về lý thuyết xác suất, phương pháp ước lượng, kiểm định giả thuyết và tính chất tiệm cận.
 
 <details open>
@@ -999,26 +1020,26 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 <a id="video-library"></a>
 ### 🎬 Video Library
 
-**`235 videos · 4 topics`**
+**`236 videos · 4 topics`**
 
-[![235 video trên StudyBoard](https://img.shields.io/badge/%E2%96%B6%20Xem%20235%20video%20tr%C3%AAn%20StudyBoard-111827?style=for-the-badge)](https://studyboard.app/lectures/)
+[![236 video trên StudyBoard](https://img.shields.io/badge/%E2%96%B6%20Xem%20236%20video%20tr%C3%AAn%20StudyBoard-111827?style=for-the-badge)](https://studyboard.app/lectures/)
 
 #### 🆕 Mới nhất
 
 <table>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=6VEx9tZ_djo"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2F6VEx9tZ_djo.jpg?alt=media&amp;token=72a93b4d-d739-4b03-b5fc-68e10d7191bc" alt="" width="100%"><br><b>Phương sai giới hạn vs tiệm cận: vì sao Var(1/X̄) = ∞ mà phương pháp delta lại hữu hạn?</b></a><br><sub>09/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=lrqdnM_G9_Q"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FlrqdnM_G9_Q.jpg?alt=media&amp;token=c69a2cea-115d-41bd-a42c-5e0b3c5331ea" alt="" width="100%"><br><b>Ví dụ 10.1.10: vì sao phương sai của Yn ra vô cùng mà phương sai tiệm cận vẫn bằng 1?</b></a><br><sub>09/12/2026</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=Qg07gd_PD54"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FQg07gd_PD54.jpg?alt=media&amp;token=dab5e2b2-986d-4394-8c6b-0d30abd3536f" alt="" width="100%"><br><b>Ôn lại trước 5.7: Maximum Likelihood, MAP và Bayes đầy đủ cho neural net</b></a><br><sub>09/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=bL84aeeNfUg"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FbL84aeeNfUg.jpg?alt=media&amp;token=3095f15b-6779-4058-b433-7e9f9a79e2e8" alt="" width="100%"><br><b>Luật Eve chứng minh độ bất định giảm khi thêm dữ liệu thế nào?</b></a><br><sub>08/12/2026</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=3NWxyJ2ZEG8"><img src="https://i.ytimg.com/vi/3NWxyJ2ZEG8/mqdefault.jpg" alt="" width="100%"><br><b>Làm sao chứng minh luật Eve Var(X) = E[Var(X|Y)] + Var(E[X|Y])?</b></a><br><sub>07/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=OV40HUr1rCE"><img src="https://i.ytimg.com/vi/OV40HUr1rCE/mqdefault.jpg" alt="" width="100%"><br><b>Làm sao chứng minh luật Adam E[X] = E[E[X|Y]]? (phần 1)</b></a><br><sub>07/12/2026</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=poSnFMbZrPE"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FpoSnFMbZrPE.jpg?alt=media&amp;token=8041ac71-38bc-4eac-8c4f-7f99ca1e9d2d" alt="" width="100%"><br><b>Làm sao chứng minh ước lượng nhất quán thông qua phương sai và bias?</b></a><br><sub>06/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=tsJJKkj2SoU"><img src="https://i.ytimg.com/vi/tsJJKkj2SoU/mqdefault.jpg" alt="" width="100%"><br><b>Làm sao dùng thuật toán CG giải hệ thu gọn của QP?</b></a><br><sub>06/12/2026</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=kpRtOrq1TBo"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FkpRtOrq1TBo.jpg?alt=media&amp;token=b0aba9c0-ab37-4399-800b-89b1cc00a5a9" alt="" width="100%"><br><b>Làm sao tính phương sai có điều kiện s²(x) trong MDN?</b></a><br><sub>05/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=r-wInH289Eg"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2Fr-wInH289Eg.jpg?alt=media&amp;token=684b5014-49b7-4625-9087-8271ba0e6e61" alt="" width="100%"><br><b>How Do MDN Mixing Coefficients and Means Fit Multimodal Data?</b></a><br><sub>04/12/2026</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=0VsNJwvCuyc"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2F0VsNJwvCuyc.jpg?alt=media&amp;token=3b79898b-0f86-4e8e-bc05-25f72aafb56f" alt="" width="100%"><br><b>Vì sao trung bình mẫu là ước lượng nhất quán của theta?</b></a><br><sub>04/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=PCZ6P7Jpni4"><img src="https://i.ytimg.com/vi/PCZ6P7Jpni4/mqdefault.jpg" alt="" width="100%"><br><b>Vì sao rút gọn (AᵀA)⁻¹ lại biến ma trận chiếu thành I?</b></a><br><sub>04/12/2026</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=XF-PenyJ0TA"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FXF-PenyJ0TA.jpg?alt=media&amp;token=ccbded53-7da5-4290-b916-1859434b29bb" alt="" width="100%"><br><b>Làm sao tính đạo hàm hàm lỗi trong MDN? (part 1)</b></a><br><sub>03/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=aq29nFWtdRM"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2Faq29nFWtdRM.jpg?alt=media&amp;token=a48098bb-391f-45df-a981-3f32474ecf49" alt="" width="100%"><br><b>Tại sao giả định Gaussian thất bại trong bài toán ngược?</b></a><br><sub>03/12/2026</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=y32g58ig4uE"><img src="https://i.ytimg.com/vi/y32g58ig4uE/mqdefault.jpg" alt="" width="100%"><br><b>Thuật toán Preconditioned CG</b></a><br><sub>02/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=h9LjOsBxP8s"><img src="https://i.ytimg.com/vi/h9LjOsBxP8s/mqdefault.jpg" alt="" width="100%"><br><b>Ôn lại condition number và tỷ số (√κ - 1)/(√κ + 1) đánh giá sai số conjugate gradient thế nào?</b></a><br><sub>01/12/2026</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=ep2pXPzn1IQ"><img src="https://i.ytimg.com/vi/ep2pXPzn1IQ/mqdefault.jpg" alt="" width="100%"><br><b>Làm sao logistic regression dự đoán thảm họa tàu Challenger ở 31°F?</b></a><br><sub>30/11/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=oXPpOjqmydk"><img src="https://i.ytimg.com/vi/oXPpOjqmydk/mqdefault.jpg" alt="" width="100%"><br><b>Tại sao conjugate gradient hội tụ nhanh khi trị riêng co cụm? (phần 1)</b></a><br><sub>29/11/2026</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=GaugfLdPv3I"><img src="https://i.ytimg.com/vi/GaugfLdPv3I/mqdefault.jpg" alt="" width="100%"><br><b>Làm sao tìm ma trận chiếu lên không gian cột C(A)?</b></a><br><sub>28/11/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=ciIfBvGwo9w"><img src="https://i.ytimg.com/vi/ciIfBvGwo9w/mqdefault.jpg" alt="" width="100%"><br><b>Vì sao MLE của Logistic Regression không tồn tại với extreme data?</b></a><br><sub>28/11/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=9bqQuZJyQdk"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2F9bqQuZJyQdk.jpg?alt=media&amp;token=ea23242d-ce3e-4fdf-a7df-a47897ed156f" alt="" width="100%"><br><b>Tại sao cực tiểu tổng bình phương sai số tương đương MLE?</b></a><br><sub>09/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=6VEx9tZ_djo"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2F6VEx9tZ_djo.jpg?alt=media&amp;token=72a93b4d-d739-4b03-b5fc-68e10d7191bc" alt="" width="100%"><br><b>Phương sai giới hạn vs tiệm cận: vì sao Var(1/X̄) = ∞ mà phương pháp delta lại hữu hạn?</b></a><br><sub>09/12/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=lrqdnM_G9_Q"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FlrqdnM_G9_Q.jpg?alt=media&amp;token=c69a2cea-115d-41bd-a42c-5e0b3c5331ea" alt="" width="100%"><br><b>Ví dụ 10.1.10: vì sao phương sai của Yn ra vô cùng mà phương sai tiệm cận vẫn bằng 1?</b></a><br><sub>09/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=Qg07gd_PD54"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FQg07gd_PD54.jpg?alt=media&amp;token=dab5e2b2-986d-4394-8c6b-0d30abd3536f" alt="" width="100%"><br><b>Ôn lại trước 5.7: Maximum Likelihood, MAP và Bayes đầy đủ cho neural net</b></a><br><sub>09/12/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=bL84aeeNfUg"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FbL84aeeNfUg.jpg?alt=media&amp;token=3095f15b-6779-4058-b433-7e9f9a79e2e8" alt="" width="100%"><br><b>Luật Eve chứng minh độ bất định giảm khi thêm dữ liệu thế nào?</b></a><br><sub>08/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=3NWxyJ2ZEG8"><img src="https://i.ytimg.com/vi/3NWxyJ2ZEG8/mqdefault.jpg" alt="" width="100%"><br><b>Làm sao chứng minh luật Eve Var(X) = E[Var(X|Y)] + Var(E[X|Y])?</b></a><br><sub>07/12/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=OV40HUr1rCE"><img src="https://i.ytimg.com/vi/OV40HUr1rCE/mqdefault.jpg" alt="" width="100%"><br><b>Làm sao chứng minh luật Adam E[X] = E[E[X|Y]]? (phần 1)</b></a><br><sub>07/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=poSnFMbZrPE"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FpoSnFMbZrPE.jpg?alt=media&amp;token=8041ac71-38bc-4eac-8c4f-7f99ca1e9d2d" alt="" width="100%"><br><b>Làm sao chứng minh ước lượng nhất quán thông qua phương sai và bias?</b></a><br><sub>06/12/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=tsJJKkj2SoU"><img src="https://i.ytimg.com/vi/tsJJKkj2SoU/mqdefault.jpg" alt="" width="100%"><br><b>Làm sao dùng thuật toán CG giải hệ thu gọn của QP?</b></a><br><sub>06/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=kpRtOrq1TBo"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FkpRtOrq1TBo.jpg?alt=media&amp;token=b0aba9c0-ab37-4399-800b-89b1cc00a5a9" alt="" width="100%"><br><b>Làm sao tính phương sai có điều kiện s²(x) trong MDN?</b></a><br><sub>05/12/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=r-wInH289Eg"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2Fr-wInH289Eg.jpg?alt=media&amp;token=684b5014-49b7-4625-9087-8271ba0e6e61" alt="" width="100%"><br><b>How Do MDN Mixing Coefficients and Means Fit Multimodal Data?</b></a><br><sub>04/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=0VsNJwvCuyc"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2F0VsNJwvCuyc.jpg?alt=media&amp;token=3b79898b-0f86-4e8e-bc05-25f72aafb56f" alt="" width="100%"><br><b>Vì sao trung bình mẫu là ước lượng nhất quán của theta?</b></a><br><sub>04/12/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=PCZ6P7Jpni4"><img src="https://i.ytimg.com/vi/PCZ6P7Jpni4/mqdefault.jpg" alt="" width="100%"><br><b>Vì sao rút gọn (AᵀA)⁻¹ lại biến ma trận chiếu thành I?</b></a><br><sub>04/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=XF-PenyJ0TA"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FXF-PenyJ0TA.jpg?alt=media&amp;token=ccbded53-7da5-4290-b916-1859434b29bb" alt="" width="100%"><br><b>Làm sao tính đạo hàm hàm lỗi trong MDN? (part 1)</b></a><br><sub>03/12/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=aq29nFWtdRM"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2Faq29nFWtdRM.jpg?alt=media&amp;token=a48098bb-391f-45df-a981-3f32474ecf49" alt="" width="100%"><br><b>Tại sao giả định Gaussian thất bại trong bài toán ngược?</b></a><br><sub>03/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=y32g58ig4uE"><img src="https://i.ytimg.com/vi/y32g58ig4uE/mqdefault.jpg" alt="" width="100%"><br><b>Thuật toán Preconditioned CG</b></a><br><sub>02/12/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=h9LjOsBxP8s"><img src="https://i.ytimg.com/vi/h9LjOsBxP8s/mqdefault.jpg" alt="" width="100%"><br><b>Ôn lại condition number và tỷ số (√κ - 1)/(√κ + 1) đánh giá sai số conjugate gradient thế nào?</b></a><br><sub>01/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=ep2pXPzn1IQ"><img src="https://i.ytimg.com/vi/ep2pXPzn1IQ/mqdefault.jpg" alt="" width="100%"><br><b>Làm sao logistic regression dự đoán thảm họa tàu Challenger ở 31°F?</b></a><br><sub>30/11/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=oXPpOjqmydk"><img src="https://i.ytimg.com/vi/oXPpOjqmydk/mqdefault.jpg" alt="" width="100%"><br><b>Tại sao conjugate gradient hội tụ nhanh khi trị riêng co cụm? (phần 1)</b></a><br><sub>29/11/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=GaugfLdPv3I"><img src="https://i.ytimg.com/vi/GaugfLdPv3I/mqdefault.jpg" alt="" width="100%"><br><b>Làm sao tìm ma trận chiếu lên không gian cột C(A)?</b></a><br><sub>28/11/2026</sub></td></tr>
 </table>
 
-<p align="center"><a href="https://studyboard.app/lectures/"><b>▶ Xem tất cả 235 video trên StudyBoard →</b></a></p>
+<p align="center"><a href="https://studyboard.app/lectures/"><b>▶ Xem tất cả 236 video trên StudyBoard →</b></a></p>
 
 #### Tất cả video, theo chủ đề
 
@@ -1051,66 +1072,15 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 
 </details>
 
-<a id="videos-optimization"></a>
-#### 📂 Optimization
-
-<details open>
-<summary>🎬 41 videos</summary>
-
-| Video | Ngày đăng |
-|---|---|
-| [Làm sao dùng thuật toán CG giải hệ thu gọn của QP?](https://www.youtube.com/watch?v=tsJJKkj2SoU) | 06/12/2026 |
-| [Thuật toán Preconditioned CG](https://www.youtube.com/watch?v=y32g58ig4uE) | 02/12/2026 |
-| [Ôn lại condition number và tỷ số (√κ - 1)/(√κ + 1) đánh giá sai số conjugate gradient thế nào?](https://www.youtube.com/watch?v=h9LjOsBxP8s) | 01/12/2026 |
-| [Tại sao conjugate gradient hội tụ nhanh khi trị riêng co cụm? (phần 1)](https://www.youtube.com/watch?v=oXPpOjqmydk) | 29/11/2026 |
-| [Vì sao conjugate gradient chỉ mất r bước với r trị riêng?](https://www.youtube.com/watch?v=0ANvAfw43UE) | 26/11/2026 |
-| [Làm sao biểu diễn sai số conjugate gradient qua các trị riêng?](https://www.youtube.com/watch?v=c6gBFtYkgSk) | 24/11/2026 |
-| [Chứng minh theorem 5.3 (Conjugate Gradient)](https://www.youtube.com/watch?v=LqnLjjuFg2k) | 21/11/2026 |
-| [Thuật toán 5.2 Practical Conjugate Gradient](https://www.youtube.com/watch?v=fuxN3Abpx2M) | 21/11/2026 |
-| [Thuật toán CG sơ bộ.](https://www.youtube.com/watch?v=rdfTaWa_d8w) | 18/11/2026 |
-| [Tại sao cực tiểu hóa phi tương đương r\_x vuông góc p\_i?](https://www.youtube.com/watch?v=QpNTm5otibM) | 15/11/2026 |
-| [Vì sao ma trận SᵀAS là ma trận đường chéo?](https://youtu.be/zYeJv7A0Hns) | 12/11/2026 |
-| [Làm sao xây dựng ma trận chuyển cơ sở S⁻¹V?](https://www.youtube.com/watch?v=LdqakqsyBRY) | 11/11/2026 |
-| [Vì sao phương pháp hướng liên hợp hội tụ sau tối đa n bước?](https://youtu.be/V3qSJFNY3HM) | 11/11/2026 |
-| [Làm sao tính bước nhảy alpha trong phương pháp hướng liên hợp?](https://www.youtube.com/watch?v=wgdR-pmFiBM) | 07/11/2026 |
-| [Tại sao các vectơ liên hợp luôn độc lập tuyến tính?](https://youtu.be/dWWDrFxObGg) | 07/11/2026 |
-| [Làm sao dùng phương pháp null-space để giải hệ KKT?](https://www.youtube.com/watch?v=pia4HYygkUo) | 05/11/2026 |
-| [Tại sao rank(AB) = rank(A) khi ma trận B khả nghịch?](https://youtu.be/otwKnGhj1vE) | 03/11/2026 |
-| [Schur-Complement Method](https://www.youtube.com/watch?v=4pAJlcx-stw) | 31/10/2026 |
-| [Tại sao Z^T G Z được gọi là Reduced Hessian?](https://www.youtube.com/watch?v=rqNag5i113c) | 29/10/2026 |
-| [Ví dụ 16.2 minh họa một bài toán QP có nghiệm duy nhất.](https://www.youtube.com/watch?v=jg7rbTIx6Wk) | 24/10/2026 |
-| [Mượn bài toán tối ưu để ôn lại vài kiến thức đại số tuyến tính.](https://www.youtube.com/watch?v=2u9U3nA1768) | 24/10/2026 |
-| [Mượn bài toán  lập hệ ma trận KKT để ôn cách tìm gradient và Hessian hàm bậc hai.](https://www.youtube.com/watch?v=sNjOXBKz0YM) | 24/10/2026 |
-| [Vì sao ma trận KKT khả nghịch khi ZᵀGZ xác định dương?](https://www.youtube.com/watch?v=TYA0HbfhlHQ) | 23/10/2026 |
-| [Phép chiếu Gram Schmidt và QR factor](https://www.youtube.com/watch?v=JyhO5lX_IZQ) | 22/10/2026 |
-| [Vì sao nghiệm Y(AY)⁻¹b từ phân rã QR là Least-Norm?](https://www.youtube.com/watch?v=zjAzLlTsl44) | 22/10/2026 |
-| [Vì sao AY khả nghịch khi phân tách nghiệm x = Yx\_Y + Zx\_Z?](https://www.youtube.com/watch?v=zUdZtRFHlYg) | 20/10/2026 |
-| [Vì sao x = Yb + ZxN trượt trên Null Space?](https://www.youtube.com/watch?v=V688_8gu1X4) | 17/10/2026 |
-| [Tại sao Z = \[-B⁻¹N; I\] là basis của Nullspace?](https://www.youtube.com/watch?v=-9nfMosuj58) | 10/10/2026 |
-| [Tại sao chọn cột 3 và 6 để tìm B⁻¹ dễ nhất?](https://www.youtube.com/watch?v=63NedgBej6I) | 10/10/2026 |
-| [Làm sao khử ràng buộc Ax = b đưa về tối ưu không ràng buộc?](https://www.youtube.com/watch?v=Gl4aCDchTAs) | 08/10/2026 |
-| [Vì sao A full row rank đảm bảo hệ Ax=b luôn có nghiệm?](https://www.youtube.com/watch?v=SyvGCGAjrtQ) | 06/10/2026 |
-| [Vì sao phương sai danh mục đầu tư là xᵀGx?](https://www.youtube.com/watch?v=t6pKTKzIX_o) | 04/10/2026 |
-| [Tại sao bài toán đối ngẫu LP có ràng buộc ngầm A^T λ = c?](https://www.youtube.com/watch?v=j85JoFMH0F0) | 02/10/2026 |
-| [Vì Sao Nghiệm Primal (x̄, ƛ) Cũng Là Nghiệm Của Wolfe Dual?](https://www.youtube.com/watch?v=HB2-G1ppSjQ) | 01/10/2026 |
-| [Khi nào minimizer của Lagrangian cho ra đúng nghiệm Primal x̄?](https://www.youtube.com/watch?v=PzLtTlIO-kE) | 29/09/2026 |
-| [Tại sao nghiệm KKT λ̃ làm cực đại hóa hàm đối ngẫu q(λ)?](https://www.youtube.com/watch?v=qSrfcPuiA4k) | 26/09/2026 |
-| [Theorem 12.11 Weak Duality](https://www.youtube.com/watch?v=GtOATZjDGQs) | 26/09/2026 |
-| [Tại sao hàm dual objective q(λ) luôn concave và domain 𝒟 lồi?](https://www.youtube.com/watch?v=UGddFxbogXU) | 25/09/2026 |
-| [Vì sao Projected Hessian Zᵀ∇²LZ giúp kiểm tra cực tiểu dễ hơn?](https://youtu.be/oS8uhtEOI9w) | 20/09/2026 |
-| [Vì sao df/dε = -λ\*\|\|∇ci\|\| khi thay đổi ràng buộc ci(x)?](https://youtu.be/6g2qIzX9yO0) | 20/09/2026 |
-| [Tại sao nhân tử Lagrange λ\* = 0 khi ràng buộc không active?](https://www.youtube.com/watch?v=wy_PaBOEbnY) | 19/09/2026 |
-
-</details>
-
 <a id="videos-machine-learning-foundation"></a>
 #### 📂 Machine Learning Foundation
 
 <details open>
-<summary>🎬 132 videos</summary>
+<summary>🎬 133 videos</summary>
 
 | Video | Ngày đăng |
 |---|---|
+| [Tại sao cực tiểu tổng bình phương sai số tương đương MLE?](https://www.youtube.com/watch?v=9bqQuZJyQdk) | 09/12/2026 |
 | [Ôn lại trước 5.7: Maximum Likelihood, MAP và Bayes đầy đủ cho neural net](https://www.youtube.com/watch?v=Qg07gd_PD54) | 09/12/2026 |
 | [Luật Eve chứng minh độ bất định giảm khi thêm dữ liệu thế nào?](https://www.youtube.com/watch?v=bL84aeeNfUg) | 08/12/2026 |
 | [Làm sao tính phương sai có điều kiện s²(x) trong MDN?](https://www.youtube.com/watch?v=kpRtOrq1TBo) | 05/12/2026 |
@@ -1243,6 +1213,58 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 | [Tại sao vectơ chiếu w phải song song với đường nối hai tâm?](https://www.youtube.com/watch?v=9rn2c18KCbI) | 05/09/2026 |
 | [Vì sao Least Squares phân loại kém do giả định Gaussian?](https://www.youtube.com/watch?v=TSv9sh-O1Os) | 05/09/2026 |
 | [Dự đoán "Quá đúng" lại bị SSE phạt nặng, hạn chế của mô hình phân loại tuyến tính theo least square](https://www.youtube.com/watch?v=D1LgZ77Hxgs) | 04/09/2026 |
+
+</details>
+
+<a id="videos-optimization"></a>
+#### 📂 Optimization
+
+<details open>
+<summary>🎬 41 videos</summary>
+
+| Video | Ngày đăng |
+|---|---|
+| [Làm sao dùng thuật toán CG giải hệ thu gọn của QP?](https://www.youtube.com/watch?v=tsJJKkj2SoU) | 06/12/2026 |
+| [Thuật toán Preconditioned CG](https://www.youtube.com/watch?v=y32g58ig4uE) | 02/12/2026 |
+| [Ôn lại condition number và tỷ số (√κ - 1)/(√κ + 1) đánh giá sai số conjugate gradient thế nào?](https://www.youtube.com/watch?v=h9LjOsBxP8s) | 01/12/2026 |
+| [Tại sao conjugate gradient hội tụ nhanh khi trị riêng co cụm? (phần 1)](https://www.youtube.com/watch?v=oXPpOjqmydk) | 29/11/2026 |
+| [Vì sao conjugate gradient chỉ mất r bước với r trị riêng?](https://www.youtube.com/watch?v=0ANvAfw43UE) | 26/11/2026 |
+| [Làm sao biểu diễn sai số conjugate gradient qua các trị riêng?](https://www.youtube.com/watch?v=c6gBFtYkgSk) | 24/11/2026 |
+| [Chứng minh theorem 5.3 (Conjugate Gradient)](https://www.youtube.com/watch?v=LqnLjjuFg2k) | 21/11/2026 |
+| [Thuật toán 5.2 Practical Conjugate Gradient](https://www.youtube.com/watch?v=fuxN3Abpx2M) | 21/11/2026 |
+| [Thuật toán CG sơ bộ.](https://www.youtube.com/watch?v=rdfTaWa_d8w) | 18/11/2026 |
+| [Tại sao cực tiểu hóa phi tương đương r\_x vuông góc p\_i?](https://www.youtube.com/watch?v=QpNTm5otibM) | 15/11/2026 |
+| [Vì sao ma trận SᵀAS là ma trận đường chéo?](https://youtu.be/zYeJv7A0Hns) | 12/11/2026 |
+| [Làm sao xây dựng ma trận chuyển cơ sở S⁻¹V?](https://www.youtube.com/watch?v=LdqakqsyBRY) | 11/11/2026 |
+| [Vì sao phương pháp hướng liên hợp hội tụ sau tối đa n bước?](https://youtu.be/V3qSJFNY3HM) | 11/11/2026 |
+| [Làm sao tính bước nhảy alpha trong phương pháp hướng liên hợp?](https://www.youtube.com/watch?v=wgdR-pmFiBM) | 07/11/2026 |
+| [Tại sao các vectơ liên hợp luôn độc lập tuyến tính?](https://youtu.be/dWWDrFxObGg) | 07/11/2026 |
+| [Làm sao dùng phương pháp null-space để giải hệ KKT?](https://www.youtube.com/watch?v=pia4HYygkUo) | 05/11/2026 |
+| [Tại sao rank(AB) = rank(A) khi ma trận B khả nghịch?](https://youtu.be/otwKnGhj1vE) | 03/11/2026 |
+| [Schur-Complement Method](https://www.youtube.com/watch?v=4pAJlcx-stw) | 31/10/2026 |
+| [Tại sao Z^T G Z được gọi là Reduced Hessian?](https://www.youtube.com/watch?v=rqNag5i113c) | 29/10/2026 |
+| [Ví dụ 16.2 minh họa một bài toán QP có nghiệm duy nhất.](https://www.youtube.com/watch?v=jg7rbTIx6Wk) | 24/10/2026 |
+| [Mượn bài toán tối ưu để ôn lại vài kiến thức đại số tuyến tính.](https://www.youtube.com/watch?v=2u9U3nA1768) | 24/10/2026 |
+| [Mượn bài toán  lập hệ ma trận KKT để ôn cách tìm gradient và Hessian hàm bậc hai.](https://www.youtube.com/watch?v=sNjOXBKz0YM) | 24/10/2026 |
+| [Vì sao ma trận KKT khả nghịch khi ZᵀGZ xác định dương?](https://www.youtube.com/watch?v=TYA0HbfhlHQ) | 23/10/2026 |
+| [Phép chiếu Gram Schmidt và QR factor](https://www.youtube.com/watch?v=JyhO5lX_IZQ) | 22/10/2026 |
+| [Vì sao nghiệm Y(AY)⁻¹b từ phân rã QR là Least-Norm?](https://www.youtube.com/watch?v=zjAzLlTsl44) | 22/10/2026 |
+| [Vì sao AY khả nghịch khi phân tách nghiệm x = Yx\_Y + Zx\_Z?](https://www.youtube.com/watch?v=zUdZtRFHlYg) | 20/10/2026 |
+| [Vì sao x = Yb + ZxN trượt trên Null Space?](https://www.youtube.com/watch?v=V688_8gu1X4) | 17/10/2026 |
+| [Tại sao Z = \[-B⁻¹N; I\] là basis của Nullspace?](https://www.youtube.com/watch?v=-9nfMosuj58) | 10/10/2026 |
+| [Tại sao chọn cột 3 và 6 để tìm B⁻¹ dễ nhất?](https://www.youtube.com/watch?v=63NedgBej6I) | 10/10/2026 |
+| [Làm sao khử ràng buộc Ax = b đưa về tối ưu không ràng buộc?](https://www.youtube.com/watch?v=Gl4aCDchTAs) | 08/10/2026 |
+| [Vì sao A full row rank đảm bảo hệ Ax=b luôn có nghiệm?](https://www.youtube.com/watch?v=SyvGCGAjrtQ) | 06/10/2026 |
+| [Vì sao phương sai danh mục đầu tư là xᵀGx?](https://www.youtube.com/watch?v=t6pKTKzIX_o) | 04/10/2026 |
+| [Tại sao bài toán đối ngẫu LP có ràng buộc ngầm A^T λ = c?](https://www.youtube.com/watch?v=j85JoFMH0F0) | 02/10/2026 |
+| [Vì Sao Nghiệm Primal (x̄, ƛ) Cũng Là Nghiệm Của Wolfe Dual?](https://www.youtube.com/watch?v=HB2-G1ppSjQ) | 01/10/2026 |
+| [Khi nào minimizer của Lagrangian cho ra đúng nghiệm Primal x̄?](https://www.youtube.com/watch?v=PzLtTlIO-kE) | 29/09/2026 |
+| [Tại sao nghiệm KKT λ̃ làm cực đại hóa hàm đối ngẫu q(λ)?](https://www.youtube.com/watch?v=qSrfcPuiA4k) | 26/09/2026 |
+| [Theorem 12.11 Weak Duality](https://www.youtube.com/watch?v=GtOATZjDGQs) | 26/09/2026 |
+| [Tại sao hàm dual objective q(λ) luôn concave và domain 𝒟 lồi?](https://www.youtube.com/watch?v=UGddFxbogXU) | 25/09/2026 |
+| [Vì sao Projected Hessian Zᵀ∇²LZ giúp kiểm tra cực tiểu dễ hơn?](https://youtu.be/oS8uhtEOI9w) | 20/09/2026 |
+| [Vì sao df/dε = -λ\*\|\|∇ci\|\| khi thay đổi ràng buộc ci(x)?](https://youtu.be/6g2qIzX9yO0) | 20/09/2026 |
+| [Tại sao nhân tử Lagrange λ\* = 0 khi ràng buộc không active?](https://www.youtube.com/watch?v=wy_PaBOEbnY) | 19/09/2026 |
 
 </details>
 
