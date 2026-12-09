@@ -32,7 +32,7 @@
 | 10 | [Theorem 10.1.6 — statement and properties of consistent MLEs](#node-d19dn75)<br><sub>Định lý 10.1.6 — phát biểu và tính chất nhất quán của MLE</sub> |  |
 | | **Limiting variance and Example 10.1.10** · Giới hạn phương sai và Ví dụ 10.1.10 | |
 | 11 | [Limiting variance — motivation from consistency to efficiency](#node-e2xtw8s)<br><sub>Giới hạn phương sai — động lực từ tính nhất quán sang hiệu quả</sub> |  |
-| 12 | [Limiting variance — definition and comparison with variance](#node-62aug4x)<br><sub>Giới hạn phương sai — định nghĩa và so sánh với phương sai</sub> | [▶ Video 3](https://www.youtube.com/watch?v=JvKaScaOCAg) · [▶ Video 4](https://www.youtube.com/watch?v=6VEx9tZ_djo)<br><sub>Vì sao phương sai giới hạn của 1/X̄ lại bằng vô cùng? (phần 1)</sub><br><sub>Làm sao xấp xỉ phương sai của 1/X̄ bằng phương pháp delta? (phần 3)</sub> |
+| 12 | [Limiting variance — definition and comparison with variance](#node-62aug4x)<br><sub>Giới hạn phương sai — định nghĩa và so sánh với phương sai</sub> | [▶ Video 3](https://www.youtube.com/watch?v=JvKaScaOCAg) · [▶ Video 4](https://www.youtube.com/watch?v=6VEx9tZ_djo)<br><sub>Vì sao phương sai giới hạn của 1/X̄ lại bằng vô cùng? (phần 1)</sub><br><sub>Ôn lại phương sai giới hạn: vì sao Var(1/X̄) = ∞ nhưng phương pháp delta lại hữu hạn?</sub> |
 | 13 | [Example 10.1.10 — large-sample mixture variances](#node-slkl4m8)<br><sub>Ví dụ 10.1.10 — phương sai trong mô hình hỗn hợp mẫu lớn</sub> | [▶ Video 5](https://www.youtube.com/watch?v=lrqdnM_G9_Q)<br><sub>Vì sao phương sai tiệm cận của Yn lại bằng 1? (phần 2)</sub> |
 | | **Definition 10.1.11 — Asymptotic efficiency** · Định nghĩa 10.1.11 — Tính hiệu quả tiệm cận | |
 | 14 | [Definition 10.1.11 — attaining the Cramér-Rao lower bound](#node-bgijdqy)<br><sub>Định nghĩa 10.1.11 — đạt được chặn dưới Cramér-Rao</sub> |  |
@@ -857,7 +857,7 @@
 
 📹 Video 1: [Vì sao phương sai giới hạn của 1/X̄ lại bằng vô cùng? (phần 1)](https://www.youtube.com/watch?v=JvKaScaOCAg)
 
-📹 Video 2: [Làm sao xấp xỉ phương sai của 1/X̄ bằng phương pháp delta? (phần 3)](https://www.youtube.com/watch?v=6VEx9tZ_djo)
+📹 Video 2: [Ôn lại phương sai giới hạn: vì sao Var(1/X̄) = ∞ nhưng phương pháp delta lại hữu hạn?](https://www.youtube.com/watch?v=6VEx9tZ_djo)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
