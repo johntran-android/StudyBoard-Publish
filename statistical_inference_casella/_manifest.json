@@ -1,6 +1,6 @@
 {
   "title": "Statistical Inference - Casella",
-  "publishedAt": 1796823293707,
+  "publishedAt": 1796825017354,
   "sections": [
     {
       "title": "📋 Overview",
@@ -338,7 +338,7 @@
   "videos": [
     {
       "id": "6VEx9tZ_djo",
-      "title": "Ôn lại phương sai giới hạn: vì sao Var(1/X̄) = ∞ nhưng phương pháp delta lại hữu hạn?",
+      "title": "Phương sai giới hạn vs tiệm cận: vì sao Var(1/X̄) = ∞ mà phương pháp delta lại hữu hạn?",
       "uploadedAt": 1796778653859,
       "at": [
         "10.1 POINT ESTIMATION"
@@ -346,16 +346,8 @@
     },
     {
       "id": "lrqdnM_G9_Q",
-      "title": "Vì sao phương sai tiệm cận của Yn lại bằng 1? (phần 2)",
+      "title": "Ví dụ 10.1.10: vì sao phương sai của Yn ra vô cùng mà phương sai tiệm cận vẫn bằng 1?",
       "uploadedAt": 1796778503436,
-      "at": [
-        "10.1 POINT ESTIMATION"
-      ]
-    },
-    {
-      "id": "JvKaScaOCAg",
-      "title": "Vì sao phương sai giới hạn của 1/X̄ lại bằng vô cùng? (phần 1)",
-      "uploadedAt": 1796759782407,
       "at": [
         "10.1 POINT ESTIMATION"
       ]
