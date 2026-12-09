@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1796768102740,
+  "publishedAt": 1796804370848,
   "sections": [
     {
       "title": "📋 Overview",
@@ -648,6 +648,15 @@
   "totalNotes": 547,
   "totalImages": 951,
   "videos": [
+    {
+      "id": "Qg07gd_PD54",
+      "title": "Vì sao chuẩn hoá L2 tương đương phân phối tiên nghiệm Gauss?",
+      "uploadedAt": 1796777421769,
+      "at": [
+        "Section 5.7 Bayesian Neural Networks",
+        "5.7 Bayesian Neural Networks"
+      ]
+    },
     {
       "id": "bL84aeeNfUg",
       "title": "Luật Eve chứng minh độ bất định giảm khi thêm dữ liệu thế nào?",
