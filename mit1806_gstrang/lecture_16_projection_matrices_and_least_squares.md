@@ -1,6 +1,6 @@
 # Lecture 16: Projection Matrices And Least Squares
 
-📊 **Progress:** `38` Notes | `45` Screenshots | `23` AI Reviews
+📊 **Progress:** `38` Notes | `47` Screenshots | `24` AI Reviews
 
 ---
 
@@ -8,58 +8,58 @@
 
 ### 🗺️ Bản đồ mục này
 
-**40 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**40 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 <details><summary>Bảng 40 note (bấm để mở)</summary>
 
-| # | Ghi chú |
-|:-:|:--|
-| | **Extreme cases of projection matrices** · Các trường hợp đặc biệt của ma trận chiếu |
-| 1 | [Extreme cases — recap of projection matrix formula](#node-cseeud1)<br><sub>Trường hợp đặc biệt — nhắc lại công thức ma trận chiếu</sub> |
-| 2 | [Extreme cases — projection formula recap continued](#node-k5ojfq0)<br><sub>Trường hợp đặc biệt — tiếp tục nhắc lại công thức chiếu</sub> |
-| 3 | [Extreme cases — geometric intuition for b in C(A) and b ⟂ C(A)](#node-6a96qa7)<br><sub>Trường hợp đặc biệt — trực giác hình học khi b in C(A) và b ⟂ C(A)</sub> |
-| 4 | [Extreme cases — algebraic verification of Pb = b and Pb = 0](#node-yg6paoj)<br><sub>Trường hợp đặc biệt — kiểm chứng đại số Pb = b và Pb = 0</sub> |
-| 5 | [Extreme cases — verification summary](#node-he5ncdf)<br><sub>Trường hợp đặc biệt — tổng kết kiểm chứng</sub> |
-| | **Projection onto the left nullspace and matrix I - P** · Phép chiếu lên left nullspace và ma trận I - P |
-| 6 | [Matrix I - P — orthogonal decomposition b = p + e into C(A) and N(Aᵀ)](#node-kov66sh)<br><sub>Ma trận I - P — phân tích trực giao b = p + e vào C(A) và N(Aᵀ)</sub> |
-| 7 | [Matrix I - P — projecting onto the left nullspace with I - P](#node-3b7wnzq)<br><sub>Ma trận I - P — chiếu lên left nullspace bằng ma trận I - P</sub> |
-| 8 | [Matrix I - P — symmetry and idempotence properties of I - P](#node-j2e9bro)<br><sub>Ma trận I - P — tính chất đối xứng và lũy đẳng của I - P</sub> |
-| | **Least squares fitting and the two geometric pictures** · Khớp bình phương cực tiểu và hai hình ảnh hình học |
-| 9 | [Least squares problem — motivation: finding the best-fit line](#node-w9nkjfp)<br><sub>Bài toán bình phương cực tiểu — động lực: tìm đường thẳng khớp nhất</sub> |
-| 10 | [Least squares problem — best approximate solution when Ax = b has no solution](#node-4kbw1yf)<br><sub>Bài toán bình phương cực tiểu — nghiệm xấp xỉ tốt nhất khi Ax = b vô nghiệm</sub> |
-| 11 | [Least squares problem — defining the sum of squared errors](#node-f0131ga)<br><sub>Bài toán bình phương cực tiểu — định nghĩa tổng bình phương sai số</sub> |
-| 12 | [Least squares problem — connection to linear regression in statistics](#node-qybrvyy)<br><sub>Bài toán bình phương cực tiểu — liên hệ với hồi quy tuyến tính trong thống kê</sub> |
-| 13 | [Least squares problem — squared errors and sensitivity to outliers](#node-eth529a)<br><sub>Bài toán bình phương cực tiểu — sai số bình phương và độ nhạy với ngoại lai</sub> |
-| 14 | [Least squares problem — assumption of data without outliers](#node-01672jn)<br><sub>Bài toán bình phương cực tiểu — giả định dữ liệu không có điểm ngoại lai</sub> |
-| 15 | [Least squares problem — vertical errors e_i in the data space](#node-7674oyq)<br><sub>Bài toán bình phương cực tiểu — sai số thẳng đứng e_i trong không gian dữ liệu</sub> |
-| 16 | [Least squares problem — replacing b with solvable projection vector p](#node-zgpgk6i)<br><sub>Bài toán bình phương cực tiểu — thay b bằng vector hình chiếu p để giải được</sub> |
-| 17 | [Least squares problem — first picture: fitting line in 2D data space](#node-onzn0v0)<br><sub>Bài toán bình phương cực tiểu — hình ảnh thứ nhất: đường thẳng trong không gian 2D</sub> |
-| 18 | [Least squares problem — second picture: projection onto C(A) in R^m](#node-9n4dt3v)<br><sub>Bài toán bình phương cực tiểu — hình ảnh thứ hai: phép chiếu lên C(A) trong R^m</sub> |
-| | **Normal equations and fitting a line to data** · Hệ phương trình chuẩn và khớp đường thẳng dữ liệu |
-| 19 | [Normal equations — derivation of AᵀAx̂ = Aᵀb from orthogonality](#node-gpz01cc)<br><sub>Hệ phương trình chuẩn — suy dẫn AᵀAx̂ = Aᵀb từ tính trực giao</sub> |
-| 20 | [Normal equations — symmetry and invertibility of matrix AᵀA](#node-nir3uvv)<br><sub>Hệ phương trình chuẩn — tính đối xứng và khả nghịch của ma trận AᵀA</sub> |
-| 21 | [Normal equations — example: setting up 2x2 system for 3 data points](#node-rigclww)<br><sub>Hệ phương trình chuẩn — ví dụ: lập hệ 2x2 cho 3 điểm dữ liệu</sub> |
-| 22 | [Normal equations — alternative derivation via calculus partial derivatives](#node-rpxfd96)<br><sub>Hệ phương trình chuẩn — cách suy dẫn khác bằng đạo hàm riêng trong giải tích</sub> |
-| 23 | [Normal equations — equivalence between calculus and linear projection](#node-jmdgmei)<br><sub>Hệ phương trình chuẩn — sự tương đương giữa giải tích và phép chiếu tuyến tính</sub> |
-| 24 | [Normal equations — example: solving the 2x2 system for coefficients C and D](#node-078cpvr)<br><sub>Hệ phương trình chuẩn — ví dụ: giải hệ 2x2 tìm hệ số C và D</sub> |
-| 25 | [Normal equations — example: resulting best-fit line equation](#node-81mcedt)<br><sub>Hệ phương trình chuẩn — ví dụ: phương trình đường thẳng khớp nhất thu được</sub> |
-| 26 | [Normal equations — example: computing projection p and error vector e](#node-f4eju4e)<br><sub>Hệ phương trình chuẩn — ví dụ: tính vector hình chiếu p và vector sai số e</sub> |
-| 27 | [Normal equations — example: verifying orthogonality p ⟂ e and e ⟂ C(A)](#node-6eofzkb)<br><sub>Hệ phương trình chuẩn — ví dụ: kiểm tra trực giao p ⟂ e và e ⟂ C(A)</sub> |
-| 28 | [Normal equations — contrasting line coefficients with vector components](#node-qaulzr2)<br><sub>Hệ phương trình chuẩn — phân biệt hệ số đường thẳng và thành phần vector</sub> |
-| 29 | [Normal equations — summary of least squares solution method](#node-ld4nqy7)<br><sub>Hệ phương trình chuẩn — tổng kết phương pháp giải bình phương cực tiểu</sub> |
-| | **Invertibility of AᵀA for independent columns** · Tính khả nghịch của AᵀA khi các cột độc lập |
-| 30 | [Invertibility of AᵀA — motivation: checking when AᵀA is invertible](#node-taomu1c)<br><sub>Tính khả nghịch của AᵀA — động lực: khảo sát điều kiện AᵀA khả nghịch</sub> |
-| 31 | [Invertibility of AᵀA — statement: independent columns of A imply AᵀA invertible](#node-lsrpf0x)<br><sub>Tính khả nghịch của AᵀA — phát biểu: các cột của A độc lập thì AᵀA khả nghịch</sub> |
-| 32 | [Invertibility of AᵀA — proof (1/4): strategy showing AᵀAx = 0 implies x = 0](#node-erki4wx)<br><sub>Tính khả nghịch của AᵀA — chứng minh (1/4): chiến lược chỉ ra AᵀAx = 0 suy ra x = 0</sub> |
-| 33 | [Invertibility of AᵀA — proof (2/4): multiplying by xᵀ to obtain xᵀAᵀAx = 0](#node-m61e6dh)<br><sub>Tính khả nghịch của AᵀA — chứng minh (2/4): nhân xᵀ để có xᵀAᵀAx = 0</sub> |
-| 34 | [Invertibility of AᵀA — proof (3/4): equating \|\|Ax\|\|² = 0 to conclude Ax = 0](#node-54qkul5)<br><sub>Tính khả nghịch của AᵀA — chứng minh (3/4): biến đổi \|\|Ax\|\|² = 0 để suy ra Ax = 0</sub> |
-| 35 | [Invertibility of AᵀA — proof (4/4): independent columns guarantee x = 0](#node-ho17455)<br><sub>Tính khả nghịch của AᵀA — chứng minh (4/4): các cột độc lập tuyến tính dẫn tới x = 0</sub> |
-| 36 | [Invertibility of AᵀA — summary: N(AᵀA) = N(A) = {0} implies invertibility](#node-jpltfxn)<br><sub>Tính khả nghịch của AᵀA — tổng kết: N(AᵀA) = N(A) = {0} dẫn tới tính khả nghịch</sub> |
-| 37 | [Invertibility of AᵀA — application: confirming AᵀA is invertible in the example](#node-4cpzh0f)<br><sub>Tính khả nghịch của AᵀA — ứng dụng: xác nhận AᵀA khả nghịch trong ví dụ</sub> |
-| | **Introduction to orthonormal vectors and bases** · Giới thiệu về các vector và cơ sở trực chuẩn |
-| 38 | [Orthonormal vectors — preview: orthogonal columns guarantee linear independence](#node-qq18y6p)<br><sub>Vector trực chuẩn — giới thiệu: các cột trực giao luôn độc lập tuyến tính</sub> |
-| 39 | [Orthonormal vectors — example: orthogonal unit vectors](#node-5k1xpy3)<br><sub>Vector trực chuẩn — ví dụ: các vector đơn vị trực giao</sub> |
-| 40 | [Orthonormal vectors — outlook: advantages of choosing an orthonormal basis](#node-ohso8c3)<br><sub>Vector trực chuẩn — hướng tiếp cận: ưu điểm khi chọn cơ sở trực chuẩn</sub> |
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| | **Extreme cases of projection matrices** · Các trường hợp đặc biệt của ma trận chiếu | |
+| 1 | [Extreme cases — recap of projection matrix formula](#node-cseeud1)<br><sub>Trường hợp đặc biệt — nhắc lại công thức ma trận chiếu</sub> |  |
+| 2 | [Extreme cases — projection formula recap continued](#node-k5ojfq0)<br><sub>Trường hợp đặc biệt — tiếp tục nhắc lại công thức chiếu</sub> |  |
+| 3 | [Extreme cases — geometric intuition for b in C(A) and b ⟂ C(A)](#node-6a96qa7)<br><sub>Trường hợp đặc biệt — trực giác hình học khi b in C(A) và b ⟂ C(A)</sub> | [▶ Video 1](https://www.youtube.com/watch?v=ZmxPWbZiJHs)<br><sub>Tại sao hình chiếu bằng 0 khi vector b vuông góc C(A)?</sub> |
+| 4 | [Extreme cases — algebraic verification of Pb = b and Pb = 0](#node-yg6paoj)<br><sub>Trường hợp đặc biệt — kiểm chứng đại số Pb = b và Pb = 0</sub> |  |
+| 5 | [Extreme cases — verification summary](#node-he5ncdf)<br><sub>Trường hợp đặc biệt — tổng kết kiểm chứng</sub> |  |
+| | **Projection onto the left nullspace and matrix I - P** · Phép chiếu lên left nullspace và ma trận I - P | |
+| 6 | [Matrix I - P — orthogonal decomposition b = p + e into C(A) and N(Aᵀ)](#node-kov66sh)<br><sub>Ma trận I - P — phân tích trực giao b = p + e vào C(A) và N(Aᵀ)</sub> |  |
+| 7 | [Matrix I - P — projecting onto the left nullspace with I - P](#node-3b7wnzq)<br><sub>Ma trận I - P — chiếu lên left nullspace bằng ma trận I - P</sub> |  |
+| 8 | [Matrix I - P — symmetry and idempotence properties of I - P](#node-j2e9bro)<br><sub>Ma trận I - P — tính chất đối xứng và lũy đẳng của I - P</sub> |  |
+| | **Least squares fitting and the two geometric pictures** · Khớp bình phương cực tiểu và hai hình ảnh hình học | |
+| 9 | [Least squares problem — motivation: finding the best-fit line](#node-w9nkjfp)<br><sub>Bài toán bình phương cực tiểu — động lực: tìm đường thẳng khớp nhất</sub> |  |
+| 10 | [Least squares problem — best approximate solution when Ax = b has no solution](#node-4kbw1yf)<br><sub>Bài toán bình phương cực tiểu — nghiệm xấp xỉ tốt nhất khi Ax = b vô nghiệm</sub> |  |
+| 11 | [Least squares problem — defining the sum of squared errors](#node-f0131ga)<br><sub>Bài toán bình phương cực tiểu — định nghĩa tổng bình phương sai số</sub> |  |
+| 12 | [Least squares problem — connection to linear regression in statistics](#node-qybrvyy)<br><sub>Bài toán bình phương cực tiểu — liên hệ với hồi quy tuyến tính trong thống kê</sub> |  |
+| 13 | [Least squares problem — squared errors and sensitivity to outliers](#node-eth529a)<br><sub>Bài toán bình phương cực tiểu — sai số bình phương và độ nhạy với ngoại lai</sub> |  |
+| 14 | [Least squares problem — assumption of data without outliers](#node-01672jn)<br><sub>Bài toán bình phương cực tiểu — giả định dữ liệu không có điểm ngoại lai</sub> |  |
+| 15 | [Least squares problem — vertical errors e_i in the data space](#node-7674oyq)<br><sub>Bài toán bình phương cực tiểu — sai số thẳng đứng e_i trong không gian dữ liệu</sub> |  |
+| 16 | [Least squares problem — replacing b with solvable projection vector p](#node-zgpgk6i)<br><sub>Bài toán bình phương cực tiểu — thay b bằng vector hình chiếu p để giải được</sub> |  |
+| 17 | [Least squares problem — first picture: fitting line in 2D data space](#node-onzn0v0)<br><sub>Bài toán bình phương cực tiểu — hình ảnh thứ nhất: đường thẳng trong không gian 2D</sub> |  |
+| 18 | [Least squares problem — second picture: projection onto C(A) in R^m](#node-9n4dt3v)<br><sub>Bài toán bình phương cực tiểu — hình ảnh thứ hai: phép chiếu lên C(A) trong R^m</sub> |  |
+| | **Normal equations and fitting a line to data** · Hệ phương trình chuẩn và khớp đường thẳng dữ liệu | |
+| 19 | [Normal equations — derivation of AᵀAx̂ = Aᵀb from orthogonality](#node-gpz01cc)<br><sub>Hệ phương trình chuẩn — suy dẫn AᵀAx̂ = Aᵀb từ tính trực giao</sub> |  |
+| 20 | [Normal equations — symmetry and invertibility of matrix AᵀA](#node-nir3uvv)<br><sub>Hệ phương trình chuẩn — tính đối xứng và khả nghịch của ma trận AᵀA</sub> |  |
+| 21 | [Normal equations — example: setting up 2x2 system for 3 data points](#node-rigclww)<br><sub>Hệ phương trình chuẩn — ví dụ: lập hệ 2x2 cho 3 điểm dữ liệu</sub> |  |
+| 22 | [Normal equations — alternative derivation via calculus partial derivatives](#node-rpxfd96)<br><sub>Hệ phương trình chuẩn — cách suy dẫn khác bằng đạo hàm riêng trong giải tích</sub> |  |
+| 23 | [Normal equations — equivalence between calculus and linear projection](#node-jmdgmei)<br><sub>Hệ phương trình chuẩn — sự tương đương giữa giải tích và phép chiếu tuyến tính</sub> |  |
+| 24 | [Normal equations — example: solving the 2x2 system for coefficients C and D](#node-078cpvr)<br><sub>Hệ phương trình chuẩn — ví dụ: giải hệ 2x2 tìm hệ số C và D</sub> |  |
+| 25 | [Normal equations — example: resulting best-fit line equation](#node-81mcedt)<br><sub>Hệ phương trình chuẩn — ví dụ: phương trình đường thẳng khớp nhất thu được</sub> |  |
+| 26 | [Normal equations — example: computing projection p and error vector e](#node-f4eju4e)<br><sub>Hệ phương trình chuẩn — ví dụ: tính vector hình chiếu p và vector sai số e</sub> |  |
+| 27 | [Normal equations — example: verifying orthogonality p ⟂ e and e ⟂ C(A)](#node-6eofzkb)<br><sub>Hệ phương trình chuẩn — ví dụ: kiểm tra trực giao p ⟂ e và e ⟂ C(A)</sub> |  |
+| 28 | [Normal equations — contrasting line coefficients with vector components](#node-qaulzr2)<br><sub>Hệ phương trình chuẩn — phân biệt hệ số đường thẳng và thành phần vector</sub> |  |
+| 29 | [Normal equations — summary of least squares solution method](#node-ld4nqy7)<br><sub>Hệ phương trình chuẩn — tổng kết phương pháp giải bình phương cực tiểu</sub> |  |
+| | **Invertibility of AᵀA for independent columns** · Tính khả nghịch của AᵀA khi các cột độc lập | |
+| 30 | [Invertibility of AᵀA — motivation: checking when AᵀA is invertible](#node-taomu1c)<br><sub>Tính khả nghịch của AᵀA — động lực: khảo sát điều kiện AᵀA khả nghịch</sub> |  |
+| 31 | [Invertibility of AᵀA — statement: independent columns of A imply AᵀA invertible](#node-lsrpf0x)<br><sub>Tính khả nghịch của AᵀA — phát biểu: các cột của A độc lập thì AᵀA khả nghịch</sub> |  |
+| 32 | [Invertibility of AᵀA — proof (1/4): strategy showing AᵀAx = 0 implies x = 0](#node-erki4wx)<br><sub>Tính khả nghịch của AᵀA — chứng minh (1/4): chiến lược chỉ ra AᵀAx = 0 suy ra x = 0</sub> |  |
+| 33 | [Invertibility of AᵀA — proof (2/4): multiplying by xᵀ to obtain xᵀAᵀAx = 0](#node-m61e6dh)<br><sub>Tính khả nghịch của AᵀA — chứng minh (2/4): nhân xᵀ để có xᵀAᵀAx = 0</sub> |  |
+| 34 | [Invertibility of AᵀA — proof (3/4): equating \|\|Ax\|\|² = 0 to conclude Ax = 0](#node-54qkul5)<br><sub>Tính khả nghịch của AᵀA — chứng minh (3/4): biến đổi \|\|Ax\|\|² = 0 để suy ra Ax = 0</sub> |  |
+| 35 | [Invertibility of AᵀA — proof (4/4): independent columns guarantee x = 0](#node-ho17455)<br><sub>Tính khả nghịch của AᵀA — chứng minh (4/4): các cột độc lập tuyến tính dẫn tới x = 0</sub> |  |
+| 36 | [Invertibility of AᵀA — summary: N(AᵀA) = N(A) = {0} implies invertibility](#node-jpltfxn)<br><sub>Tính khả nghịch của AᵀA — tổng kết: N(AᵀA) = N(A) = {0} dẫn tới tính khả nghịch</sub> |  |
+| 37 | [Invertibility of AᵀA — application: confirming AᵀA is invertible in the example](#node-4cpzh0f)<br><sub>Tính khả nghịch của AᵀA — ứng dụng: xác nhận AᵀA khả nghịch trong ví dụ</sub> |  |
+| | **Introduction to orthonormal vectors and bases** · Giới thiệu về các vector và cơ sở trực chuẩn | |
+| 38 | [Orthonormal vectors — preview: orthogonal columns guarantee linear independence](#node-qq18y6p)<br><sub>Vector trực chuẩn — giới thiệu: các cột trực giao luôn độc lập tuyến tính</sub> |  |
+| 39 | [Orthonormal vectors — example: orthogonal unit vectors](#node-5k1xpy3)<br><sub>Vector trực chuẩn — ví dụ: các vector đơn vị trực giao</sub> |  |
+| 40 | [Orthonormal vectors — outlook: advantages of choosing an orthonormal basis](#node-ohso8c3)<br><sub>Vector trực chuẩn — hướng tiếp cận: ưu điểm khi chọn cơ sở trực chuẩn</sub> |  |
 
 </details>
 
@@ -91,6 +91,8 @@
 
 #### Extreme cases — geometric intuition for b in C(A) and b ⟂ C(A)
 <sub>Trường hợp đặc biệt — trực giác hình học khi b in C(A) và b ⟂ C(A)</sub>
+
+> ▶ **Video 1/1** bắt đầu ở note này (note 3/40) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/aqub9celwln.png" width="80%"></kbd></p>
 
@@ -188,6 +190,8 @@
 >
 >
 > p = Pb = A(AᵀA)⁻¹Aᵀb = 0
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=ZmxPWbZiJHs)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
@@ -296,6 +300,10 @@
 
 <p align="center"><kbd><img src="assets/b7jy05egvl8.png" width="80%"></kbd></p>
 
+<p align="center"><kbd><img src="assets/iyxsnfe9ca.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/75ecp9k6065.png" width="80%"></kbd></p>
+
 > [!NOTE]
 > Một hình ảnh rất hay và cũng có thể hiểu. Khi b nằm trong R^m (không gian lớn, chứa cols space của A). Và cols space của A, cùng với nullspace của Aᵀ sẽ có tổng dimension là m, tức là basis của chúng sẽ tạo basis R^m chúng tổng lại sẽ là toàn bộ Rm
 >
@@ -377,7 +385,11 @@
 >
 >
 >
-> Và I - P cũng thỏa các tính chất của projection matrix: (I-P)ᵀ = I-P , (I-P)² = I-P
+> Và I - P cũng thỏa các tính chất của projection matrix: 
+>
+>
+>
+> (I-P)ᵀ =  I-P , (I-P)² = I-P
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
@@ -538,6 +550,17 @@
 > [!NOTE]
 > Gs nói thêm trong **statistic**, đây là
 > bài toán **linear regression.**
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú hoàn toàn chính xác khi liên hệ bài toán xấp xỉ đường thẳng theo phương pháp bình phương tối thiểu trong đại số tuyến tính với bài toán hồi quy tuyến tính (linear regression) trong thống kê.
+>
+> **✓ Strengths**
+> - Nắm bắt chính xác bản chất và tên gọi của bài toán trong lĩnh vực xác suất thống kê là hồi quy tuyến tính (linear regression).
+>
+> **💡 Deeper notes**
+> - Trong hồi quy tuyến tính cổ điển (OLS), bài toán tối thiểu hóa tổng bình phương các sai số theo phương thẳng đứng (e1, e2, e3) tương đương về mặt hình học đại số tuyến tính với việc tìm hình chiếu trực giao của vector b lên không gian cột C(A).
 
 <br>
 
