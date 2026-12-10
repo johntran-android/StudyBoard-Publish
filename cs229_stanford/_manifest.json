@@ -1,0 +1,39 @@
+{
+  "title": "CS229_Stanford",
+  "publishedAt": 1796874113498,
+  "sections": [
+    {
+      "title": "📋 Overview",
+      "path": "cs229_stanford/_overview.md",
+      "noteCount": 1,
+      "imageCount": 1
+    },
+    {
+      "title": "1 Linear Regression",
+      "path": "cs229_stanford/1_linear_regression.md",
+      "noteCount": 2,
+      "imageCount": 8
+    }
+  ],
+  "totalNotes": 3,
+  "totalImages": 9,
+  "videos": [
+    {
+      "id": "sqzGZXxg4dU",
+      "title": "Làm sao suy ra quy tắc cập nhật LMS từ gradient descent?",
+      "uploadedAt": 1796870612734,
+      "at": [
+        "1.1 LMS Algorithm",
+        "1 Linear Regression"
+      ]
+    },
+    {
+      "id": "9bqQuZJyQdk",
+      "title": "Tại sao cực tiểu tổng bình phương sai số tương đương MLE? (phần 1)",
+      "uploadedAt": 1796836262427,
+      "at": [
+        "1 Linear Regression"
+      ]
+    }
+  ]
+}
