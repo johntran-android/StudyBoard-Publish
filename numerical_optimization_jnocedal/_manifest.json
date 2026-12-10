@@ -1,6 +1,6 @@
 {
   "title": "Numerical Optimization_J.Nocedal",
-  "publishedAt": 1796825596925,
+  "publishedAt": 1796945333805,
   "sections": [
     {
       "title": "📋 Overview",
@@ -233,8 +233,8 @@
     {
       "title": "16.3 Iterative method solve KKT system",
       "path": "numerical_optimization_jnocedal/163_iterative_method_solve_kkt_system.md",
-      "noteCount": 2,
-      "imageCount": 5
+      "noteCount": 3,
+      "imageCount": 11
     },
     {
       "title": "Appendix A",
@@ -255,9 +255,18 @@
       "imageCount": 11
     }
   ],
-  "totalNotes": 455,
-  "totalImages": 713,
+  "totalNotes": 456,
+  "totalImages": 719,
   "videos": [
+    {
+      "id": "5bPRwGjoTIs",
+      "title": "Làm sao projected CG tìm x mà không cần ma trận Z?",
+      "uploadedAt": 1796943557200,
+      "at": [
+        "Section 16.3 — motivation: indefinite KKT matrix and iterative approaches",
+        "16.3 Iterative method solve KKT system"
+      ]
+    },
     {
       "id": "tsJJKkj2SoU",
       "title": "Làm sao dùng thuật toán CG giải hệ thu gọn của QP?",
