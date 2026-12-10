@@ -2104,7 +2104,7 @@
 > **💡 Deeper notes**
 > - Ký hiệu hàm chỉ số $\mathbb{I}_{i=k}$ trong toán học và các sách giáo trình (như Bishop) thường được biểu diễn gọn gàng hơn bằng delta Kronecker $I_{ik}$ (hoặc $\delta_{ik}$).
 
-**🔗 See also:** [Exercise 5.3 — derivative with respect to activation](./57_ex.md#node-p2ztaoo) · [Error derivatives — additional exercise problems](./57_ex.md#node-xxadbu9) · [Jacobian matrix — derivation: chain rule w.r.t. network inputs](./534_the_jacobian_matrix.md#node-lf81kas)
+**🔗 See also:** [Exercise 5.3 — derivative with respect to activation](./58_excersice.md#node-p2ztaoo) · [Error derivatives — additional exercise problems](./58_excersice.md#node-xxadbu9) · [Jacobian matrix — derivation: chain rule w.r.t. network inputs](./534_the_jacobian_matrix.md#node-lf81kas)
 
 <br>
 
