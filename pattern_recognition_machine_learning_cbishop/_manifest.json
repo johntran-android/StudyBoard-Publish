@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1796825027848,
+  "publishedAt": 1796868838152,
   "sections": [
     {
       "title": "📋 Overview",
@@ -621,16 +621,16 @@
       "imageCount": 23
     },
     {
-      "title": "5.7 Ex",
-      "path": "pattern_recognition_machine_learning_cbishop/57_ex.md",
-      "noteCount": 1,
-      "imageCount": 5
-    },
-    {
       "title": "5.7 Bayesian Neural Networks",
       "path": "pattern_recognition_machine_learning_cbishop/57_bayesian_neural_networks.md",
+      "noteCount": 4,
+      "imageCount": 6
+    },
+    {
+      "title": "5.8 Excersice",
+      "path": "pattern_recognition_machine_learning_cbishop/58_excersice.md",
       "noteCount": 1,
-      "imageCount": 1
+      "imageCount": 5
     },
     {
       "title": "Appendix C. Matrices",
@@ -645,12 +645,21 @@
       "imageCount": 7
     }
   ],
-  "totalNotes": 547,
-  "totalImages": 951,
+  "totalNotes": 550,
+  "totalImages": 956,
   "videos": [
     {
+      "id": "mHawPnU2Jlo",
+      "title": "Tại sao phân phối hậu nghiệm neural net cần xấp xỉ Laplace? (phần 2)",
+      "uploadedAt": 1796865505783,
+      "at": [
+        "Section 5.7 Bayesian Neural Networks",
+        "5.7 Bayesian Neural Networks"
+      ]
+    },
+    {
       "id": "Qg07gd_PD54",
-      "title": "Ôn lại trước 5.7: Maximum Likelihood, MAP và Bayes đầy đủ cho neural net",
+      "title": "Ôn lại trước 5.7: Maximum Likelihood, MAP và Bayes đầy đủ cho neural net (phần 1)",
       "uploadedAt": 1796777421769,
       "at": [
         "Section 5.7 Bayesian Neural Networks",
