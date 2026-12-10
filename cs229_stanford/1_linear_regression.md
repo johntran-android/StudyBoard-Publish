@@ -12,7 +12,7 @@
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
-| 1 | [1 Linear Regression](#node-lgqrv79) | [▶ Video 1](https://www.youtube.com/watch?v=9bqQuZJyQdk)<br><sub>Tại sao cực tiểu tổng bình phương sai số tương đương MLE? (phần 1)</sub> |
+| 1 | [1 Linear Regression](#node-lgqrv79) | [▶ Video 1](https://www.youtube.com/watch?v=9bqQuZJyQdk)<br><sub>Tại sao cực tiểu tổng bình phương sai số tương đương MLE?</sub> |
 | 2 | [1.1 LMS Algorithm](#node-hysxlho) | [▶ Video 2](https://www.youtube.com/watch?v=sqzGZXxg4dU)<br><sub>Làm sao suy ra quy tắc cập nhật LMS từ gradient descent? (phần 2)</sub> |
 
 ---
