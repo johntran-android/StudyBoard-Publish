@@ -7,7 +7,7 @@
 Giải tích → Đại số tuyến tính → Xác suất → Thống kê → Tối ưu → Machine Learning.<br>
 Mỗi chủ đề là một ghi chú mình tự giải thích lại; nhiều chủ đề có video ngắn trả lời đúng một câu “tại sao”.
 
-**`~12,597 notes` · `~18,475 screenshots` · `19 notebooks`**
+**`~12,600 notes` · `~18,484 screenshots` · `20 notebooks`**
 
 <a href="https://johntran-android.github.io/ml-map/">
 <img src="docs/map-spin.gif" alt="Bản đồ 233 chủ đề nền móng Machine Learning đang xoay, mỗi môn một màu, chủ đề có video mang dấu ▶" width="100%">
@@ -129,7 +129,7 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 | [📂 **Calculus**](#group-calculus) | [MIT 18.01 — Single Variable Calculus](#nb-a0_mit1801)<br>[MIT 18.02](#nb-mit_1802)<br>[MIT 18S096 Matrix Calculus for ML](#nb-mit_18s096_matrix_calculus_for_ml) |
 | [📂 **Linear Algebra**](#group-linear-algebra) | [EE263A — Linear Dynamical Systems](#nb-ee263a)<br>[MIT 18.06 Book](#nb-mit_1806_book)<br>[MIT 18.06](#nb-mit1806_gstrang) |
 | [📂 **Machine Learning & Deep Learning**](#group-machine-learning-deep-learning) | [CS224N_Stanford](#nb-cs224n_stanford)<br>[CS231N_Stanford](#nb-cs231n_stanford)<br>[DL Spec Coursera](#nb-dl_spec_coursera)<br>[NLP Spec Coursera](#nb-nlp_spec_coursera) |
-| [📂 **Machine Learning Foundation**](#group-machine-learning-foundation) | [CS229](#nb-cs229)<br>[Pattern Recognition Machine Learning_C.Bishop](#nb-pattern_recognition_machine_learning_cbishop) |
+| [📂 **Machine Learning Foundation**](#group-machine-learning-foundation) | [CS229](#nb-cs229)<br>[CS229_Stanford](#nb-cs229_stanford)<br>[Pattern Recognition Machine Learning_C.Bishop](#nb-pattern_recognition_machine_learning_cbishop) |
 | [📂 **Optimization**](#group-optimization) | [EE364a, Convex Optim_S.Boyd](#nb-ee364a_convex_optim_sboyd)<br>[Numerical Optimization_J.Nocedal](#nb-numerical_optimization_jnocedal) |
 | [📂 **Probability & Statistics**](#group-probability-statistics) | [STAT110_Havard](#nb-stat110_havard)<br>[Statistical Inference - Casella](#nb-statistical_inference_casella) |
 | [📂 **Other**](#group-other) | [LLM — Large Language Models](#nb-a1_llm)<br>[Deep Learning Specialization_Cousera_Andrew Ng](#nb-deep_learning_specialization_cousera_andrew_ng)<br>[Foundation of LLM](#nb-foundation_of_llm) |
@@ -589,6 +589,28 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 
 <sub>[↑ Back to navigation](#top-nav)</sub>
 
+<a id="nb-cs229_stanford"></a>
+### CS229_Stanford
+<!-- key: cs229_stanford -->
+<!-- group: Machine Learning Foundation -->
+<!-- videos: [{"url":"https://www.youtube.com/watch?v=sqzGZXxg4dU","title":"Làm sao suy ra quy tắc cập nhật LMS từ gradient descent?","videoId":"sqzGZXxg4dU","uploadedAt":1796870612734,"thumb":"https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FsqzGZXxg4dU.jpg?alt=media&token=c5ffd3ad-c1b2-4200-93e8-263ad8f67ea5"},{"url":"https://www.youtube.com/watch?v=9bqQuZJyQdk","title":"Tại sao cực tiểu tổng bình phương sai số tương đương MLE? (phần 1)","videoId":"9bqQuZJyQdk","uploadedAt":1796836262427,"thumb":"https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2F9bqQuZJyQdk.jpg?alt=media&token=2b82d315-963a-4638-a6ff-4c8027e218e2"}] -->
+`3 notes · 9 screenshots · 2 sections`
+
+> Personal study notes covering foundational machine learning concepts and algorithms from Stanford's CS229 course, including linear regression and the LMS algorithm.
+> Ghi chép học tập cá nhân về các khái niệm và thuật toán học máy nền tảng từ khóa học CS229 của Stanford, bao gồm hồi quy tuyến tính và thuật toán LMS.
+
+<details open>
+<summary>📖 2 sections</summary>
+
+| Section | Notes | Screenshots |
+|---|---:|---:|
+| [📋 Overview](cs229_stanford/_overview.md) | 1 | 1 |
+| [1 Linear Regression](cs229_stanford/1_linear_regression.md) | 2 | 8 |
+
+</details>
+
+<sub>[↑ Back to navigation](#top-nav)</sub>
+
 <a id="nb-pattern_recognition_machine_learning_cbishop"></a>
 ### Pattern Recognition Machine Learning_C.Bishop
 <!-- key: pattern_recognition_machine_learning_cbishop -->
@@ -597,7 +619,6 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 `550 notes · 956 screenshots · 106 sections`
 
 > This notebook summarizes key concepts from C. Bishop's 'Pattern Recognition and Machine Learning,' covering foundational probability theory, Bayesian inference, common machine learning models, and essential mathematical tools.
-> 
 > Sổ tay này tóm tắt các khái niệm chính từ sách 'Pattern Recognition and Machine Learning' của C. Bishop, bao gồm lý thuyết xác suất nền tảng, suy luận Bayes, các mô hình học máy phổ biến và những công cụ toán học thiết yếu.
 
 <details open>
@@ -1021,26 +1042,26 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 <a id="video-library"></a>
 ### 🎬 Video Library
 
-**`237 videos · 4 topics`**
+**`239 videos · 4 topics`**
 
-[![237 video trên StudyBoard](https://img.shields.io/badge/%E2%96%B6%20Xem%20237%20video%20tr%C3%AAn%20StudyBoard-111827?style=for-the-badge)](https://studyboard.app/lectures/)
+[![239 video trên StudyBoard](https://img.shields.io/badge/%E2%96%B6%20Xem%20239%20video%20tr%C3%AAn%20StudyBoard-111827?style=for-the-badge)](https://studyboard.app/lectures/)
 
 #### 🆕 Mới nhất
 
 <table>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=mHawPnU2Jlo"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2FautopilotThumbs%2FmHawPnU2Jlo.jpg?alt=media&amp;token=4d4efc1a-2a5a-4fd9-8397-6b991b790bbc" alt="" width="100%"><br><b>Tại sao phân phối hậu nghiệm neural net cần xấp xỉ Laplace?</b></a><br><sub>10/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=9bqQuZJyQdk"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2F9bqQuZJyQdk.jpg?alt=media&amp;token=ea23242d-ce3e-4fdf-a7df-a47897ed156f" alt="" width="100%"><br><b>Tại sao cực tiểu tổng bình phương sai số tương đương MLE?</b></a><br><sub>09/12/2026</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=6VEx9tZ_djo"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2F6VEx9tZ_djo.jpg?alt=media&amp;token=72a93b4d-d739-4b03-b5fc-68e10d7191bc" alt="" width="100%"><br><b>Phương sai giới hạn vs tiệm cận: vì sao Var(1/X̄) = ∞ mà phương pháp delta lại hữu hạn?</b></a><br><sub>09/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=lrqdnM_G9_Q"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FlrqdnM_G9_Q.jpg?alt=media&amp;token=c69a2cea-115d-41bd-a42c-5e0b3c5331ea" alt="" width="100%"><br><b>Ví dụ 10.1.10: vì sao phương sai của Yn ra vô cùng mà phương sai tiệm cận vẫn bằng 1?</b></a><br><sub>09/12/2026</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=Qg07gd_PD54"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FQg07gd_PD54.jpg?alt=media&amp;token=c2c97e53-d800-433a-8c52-4233c08d24d1" alt="" width="100%"><br><b>Ôn lại trước 5.7: Maximum Likelihood, MAP và Bayes đầy đủ cho neural net (phần 1)</b></a><br><sub>09/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=bL84aeeNfUg"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FbL84aeeNfUg.jpg?alt=media&amp;token=3095f15b-6779-4058-b433-7e9f9a79e2e8" alt="" width="100%"><br><b>Luật Eve chứng minh độ bất định giảm khi thêm dữ liệu thế nào?</b></a><br><sub>08/12/2026</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=3NWxyJ2ZEG8"><img src="https://i.ytimg.com/vi/3NWxyJ2ZEG8/mqdefault.jpg" alt="" width="100%"><br><b>Làm sao chứng minh luật Eve Var(X) = E[Var(X|Y)] + Var(E[X|Y])?</b></a><br><sub>07/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=OV40HUr1rCE"><img src="https://i.ytimg.com/vi/OV40HUr1rCE/mqdefault.jpg" alt="" width="100%"><br><b>Làm sao chứng minh luật Adam E[X] = E[E[X|Y]]? (phần 1)</b></a><br><sub>07/12/2026</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=poSnFMbZrPE"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FpoSnFMbZrPE.jpg?alt=media&amp;token=8041ac71-38bc-4eac-8c4f-7f99ca1e9d2d" alt="" width="100%"><br><b>Làm sao chứng minh ước lượng nhất quán thông qua phương sai và bias?</b></a><br><sub>06/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=tsJJKkj2SoU"><img src="https://i.ytimg.com/vi/tsJJKkj2SoU/mqdefault.jpg" alt="" width="100%"><br><b>Làm sao dùng thuật toán CG giải hệ thu gọn của QP?</b></a><br><sub>06/12/2026</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=kpRtOrq1TBo"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FkpRtOrq1TBo.jpg?alt=media&amp;token=b0aba9c0-ab37-4399-800b-89b1cc00a5a9" alt="" width="100%"><br><b>Làm sao tính phương sai có điều kiện s²(x) trong MDN?</b></a><br><sub>05/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=r-wInH289Eg"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2Fr-wInH289Eg.jpg?alt=media&amp;token=684b5014-49b7-4625-9087-8271ba0e6e61" alt="" width="100%"><br><b>How Do MDN Mixing Coefficients and Means Fit Multimodal Data?</b></a><br><sub>04/12/2026</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=0VsNJwvCuyc"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2F0VsNJwvCuyc.jpg?alt=media&amp;token=3b79898b-0f86-4e8e-bc05-25f72aafb56f" alt="" width="100%"><br><b>Vì sao trung bình mẫu là ước lượng nhất quán của theta?</b></a><br><sub>04/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=PCZ6P7Jpni4"><img src="https://i.ytimg.com/vi/PCZ6P7Jpni4/mqdefault.jpg" alt="" width="100%"><br><b>Vì sao rút gọn (AᵀA)⁻¹ lại biến ma trận chiếu thành I?</b></a><br><sub>04/12/2026</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=XF-PenyJ0TA"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FXF-PenyJ0TA.jpg?alt=media&amp;token=ccbded53-7da5-4290-b916-1859434b29bb" alt="" width="100%"><br><b>Làm sao tính đạo hàm hàm lỗi trong MDN? (part 1)</b></a><br><sub>03/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=aq29nFWtdRM"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2Faq29nFWtdRM.jpg?alt=media&amp;token=a48098bb-391f-45df-a981-3f32474ecf49" alt="" width="100%"><br><b>Tại sao giả định Gaussian thất bại trong bài toán ngược?</b></a><br><sub>03/12/2026</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=y32g58ig4uE"><img src="https://i.ytimg.com/vi/y32g58ig4uE/mqdefault.jpg" alt="" width="100%"><br><b>Thuật toán Preconditioned CG</b></a><br><sub>02/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=h9LjOsBxP8s"><img src="https://i.ytimg.com/vi/h9LjOsBxP8s/mqdefault.jpg" alt="" width="100%"><br><b>Ôn lại condition number và tỷ số (√κ - 1)/(√κ + 1) đánh giá sai số conjugate gradient thế nào?</b></a><br><sub>01/12/2026</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=ep2pXPzn1IQ"><img src="https://i.ytimg.com/vi/ep2pXPzn1IQ/mqdefault.jpg" alt="" width="100%"><br><b>Làm sao logistic regression dự đoán thảm họa tàu Challenger ở 31°F?</b></a><br><sub>30/11/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=oXPpOjqmydk"><img src="https://i.ytimg.com/vi/oXPpOjqmydk/mqdefault.jpg" alt="" width="100%"><br><b>Tại sao conjugate gradient hội tụ nhanh khi trị riêng co cụm? (phần 1)</b></a><br><sub>29/11/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=sqzGZXxg4dU"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FsqzGZXxg4dU.jpg?alt=media&amp;token=c5ffd3ad-c1b2-4200-93e8-263ad8f67ea5" alt="" width="100%"><br><b>Làm sao suy ra quy tắc cập nhật LMS từ gradient descent?</b></a><br><sub>10/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=mHawPnU2Jlo"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2FautopilotThumbs%2FmHawPnU2Jlo.jpg?alt=media&amp;token=4d4efc1a-2a5a-4fd9-8397-6b991b790bbc" alt="" width="100%"><br><b>Tại sao phân phối hậu nghiệm neural net cần xấp xỉ Laplace?</b></a><br><sub>10/12/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=9bqQuZJyQdk"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2F9bqQuZJyQdk.jpg?alt=media&amp;token=ea23242d-ce3e-4fdf-a7df-a47897ed156f" alt="" width="100%"><br><b>Tại sao cực tiểu tổng bình phương sai số tương đương MLE?</b></a><br><sub>09/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=6VEx9tZ_djo"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2F6VEx9tZ_djo.jpg?alt=media&amp;token=72a93b4d-d739-4b03-b5fc-68e10d7191bc" alt="" width="100%"><br><b>Phương sai giới hạn vs tiệm cận: vì sao Var(1/X̄) = ∞ mà phương pháp delta lại hữu hạn?</b></a><br><sub>09/12/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=lrqdnM_G9_Q"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FlrqdnM_G9_Q.jpg?alt=media&amp;token=c69a2cea-115d-41bd-a42c-5e0b3c5331ea" alt="" width="100%"><br><b>Ví dụ 10.1.10: vì sao phương sai của Yn ra vô cùng mà phương sai tiệm cận vẫn bằng 1?</b></a><br><sub>09/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=Qg07gd_PD54"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FQg07gd_PD54.jpg?alt=media&amp;token=c2c97e53-d800-433a-8c52-4233c08d24d1" alt="" width="100%"><br><b>Ôn lại trước 5.7: Maximum Likelihood, MAP và Bayes đầy đủ cho neural net (phần 1)</b></a><br><sub>09/12/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=bL84aeeNfUg"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FbL84aeeNfUg.jpg?alt=media&amp;token=3095f15b-6779-4058-b433-7e9f9a79e2e8" alt="" width="100%"><br><b>Luật Eve chứng minh độ bất định giảm khi thêm dữ liệu thế nào?</b></a><br><sub>08/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=3NWxyJ2ZEG8"><img src="https://i.ytimg.com/vi/3NWxyJ2ZEG8/mqdefault.jpg" alt="" width="100%"><br><b>Làm sao chứng minh luật Eve Var(X) = E[Var(X|Y)] + Var(E[X|Y])?</b></a><br><sub>07/12/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=OV40HUr1rCE"><img src="https://i.ytimg.com/vi/OV40HUr1rCE/mqdefault.jpg" alt="" width="100%"><br><b>Làm sao chứng minh luật Adam E[X] = E[E[X|Y]]? (phần 1)</b></a><br><sub>07/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=poSnFMbZrPE"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FpoSnFMbZrPE.jpg?alt=media&amp;token=8041ac71-38bc-4eac-8c4f-7f99ca1e9d2d" alt="" width="100%"><br><b>Làm sao chứng minh ước lượng nhất quán thông qua phương sai và bias?</b></a><br><sub>06/12/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=tsJJKkj2SoU"><img src="https://i.ytimg.com/vi/tsJJKkj2SoU/mqdefault.jpg" alt="" width="100%"><br><b>Làm sao dùng thuật toán CG giải hệ thu gọn của QP?</b></a><br><sub>06/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=kpRtOrq1TBo"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FkpRtOrq1TBo.jpg?alt=media&amp;token=b0aba9c0-ab37-4399-800b-89b1cc00a5a9" alt="" width="100%"><br><b>Làm sao tính phương sai có điều kiện s²(x) trong MDN?</b></a><br><sub>05/12/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=r-wInH289Eg"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2Fr-wInH289Eg.jpg?alt=media&amp;token=684b5014-49b7-4625-9087-8271ba0e6e61" alt="" width="100%"><br><b>How Do MDN Mixing Coefficients and Means Fit Multimodal Data?</b></a><br><sub>04/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=0VsNJwvCuyc"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2F0VsNJwvCuyc.jpg?alt=media&amp;token=3b79898b-0f86-4e8e-bc05-25f72aafb56f" alt="" width="100%"><br><b>Vì sao trung bình mẫu là ước lượng nhất quán của theta?</b></a><br><sub>04/12/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=PCZ6P7Jpni4"><img src="https://i.ytimg.com/vi/PCZ6P7Jpni4/mqdefault.jpg" alt="" width="100%"><br><b>Vì sao rút gọn (AᵀA)⁻¹ lại biến ma trận chiếu thành I?</b></a><br><sub>04/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=XF-PenyJ0TA"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FXF-PenyJ0TA.jpg?alt=media&amp;token=ccbded53-7da5-4290-b916-1859434b29bb" alt="" width="100%"><br><b>Làm sao tính đạo hàm hàm lỗi trong MDN? (part 1)</b></a><br><sub>03/12/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=aq29nFWtdRM"><img src="https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2Faq29nFWtdRM.jpg?alt=media&amp;token=a48098bb-391f-45df-a981-3f32474ecf49" alt="" width="100%"><br><b>Tại sao giả định Gaussian thất bại trong bài toán ngược?</b></a><br><sub>03/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=y32g58ig4uE"><img src="https://i.ytimg.com/vi/y32g58ig4uE/mqdefault.jpg" alt="" width="100%"><br><b>Thuật toán Preconditioned CG</b></a><br><sub>02/12/2026</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=h9LjOsBxP8s"><img src="https://i.ytimg.com/vi/h9LjOsBxP8s/mqdefault.jpg" alt="" width="100%"><br><b>Ôn lại condition number và tỷ số (√κ - 1)/(√κ + 1) đánh giá sai số conjugate gradient thế nào?</b></a><br><sub>01/12/2026</sub></td><td width="50%" valign="top"><a href="https://www.youtube.com/watch?v=ep2pXPzn1IQ"><img src="https://i.ytimg.com/vi/ep2pXPzn1IQ/mqdefault.jpg" alt="" width="100%"><br><b>Làm sao logistic regression dự đoán thảm họa tàu Challenger ở 31°F?</b></a><br><sub>30/11/2026</sub></td></tr>
 </table>
 
-<p align="center"><a href="https://studyboard.app/lectures/"><b>▶ Xem tất cả 237 video trên StudyBoard →</b></a></p>
+<p align="center"><a href="https://studyboard.app/lectures/"><b>▶ Xem tất cả 239 video trên StudyBoard →</b></a></p>
 
 #### Tất cả video, theo chủ đề
 
@@ -1077,12 +1098,14 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 #### 📂 Machine Learning Foundation
 
 <details open>
-<summary>🎬 134 videos</summary>
+<summary>🎬 136 videos</summary>
 
 | Video | Ngày đăng |
 |---|---|
+| [Làm sao suy ra quy tắc cập nhật LMS từ gradient descent?](https://www.youtube.com/watch?v=sqzGZXxg4dU) | 10/12/2026 |
 | [Tại sao phân phối hậu nghiệm neural net cần xấp xỉ Laplace?](https://www.youtube.com/watch?v=mHawPnU2Jlo) | 10/12/2026 |
 | [Tại sao cực tiểu tổng bình phương sai số tương đương MLE?](https://www.youtube.com/watch?v=9bqQuZJyQdk) | 09/12/2026 |
+| [Tại sao cực tiểu tổng bình phương sai số tương đương MLE? (phần 1)](https://www.youtube.com/watch?v=9bqQuZJyQdk) | 09/12/2026 |
 | [Ôn lại trước 5.7: Maximum Likelihood, MAP và Bayes đầy đủ cho neural net (phần 1)](https://www.youtube.com/watch?v=Qg07gd_PD54) | 09/12/2026 |
 | [Luật Eve chứng minh độ bất định giảm khi thêm dữ liệu thế nào?](https://www.youtube.com/watch?v=bL84aeeNfUg) | 08/12/2026 |
 | [Làm sao tính phương sai có điều kiện s²(x) trong MDN?](https://www.youtube.com/watch?v=kpRtOrq1TBo) | 05/12/2026 |
