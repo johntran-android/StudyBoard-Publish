@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1796868838152,
+  "publishedAt": 1796870311311,
   "sections": [
     {
       "title": "📋 Overview",
@@ -650,7 +650,7 @@
   "videos": [
     {
       "id": "mHawPnU2Jlo",
-      "title": "Tại sao phân phối hậu nghiệm neural net cần xấp xỉ Laplace? (phần 2)",
+      "title": "Tại sao phân phối hậu nghiệm neural net cần xấp xỉ Laplace?",
       "uploadedAt": 1796865505783,
       "at": [
         "Section 5.7 Bayesian Neural Networks",
