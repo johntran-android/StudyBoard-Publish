@@ -1,6 +1,6 @@
 # 16.3 Iterative method solve KKT system
 
-📊 **Progress:** `2` Notes | `5` Screenshots | `2` AI Reviews
+📊 **Progress:** `3` Notes | `11` Screenshots | `3` AI Reviews
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**2 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**3 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
@@ -16,6 +16,7 @@
 | 1 | [Section 16.3 — motivation: indefinite KKT matrix and iterative approaches](#node-fyrr63y)<br><sub>Mục 16.3 — động lực: tính không xác định dương của hệ KKT và hướng tiếp cận</sub> |  |
 | | **CG applied to the reduced system** · Áp dụng CG cho hệ thu gọn | |
 | 2 | [Reduced CG — derivation: null-space formulation for x_z](#node-3dvcjcc)<br><sub>CG hệ thu gọn — thiết lập: biểu diễn bài toán theo không gian hạt nhân cho x_z</sub> | [▶ Video 1](https://www.youtube.com/watch?v=tsJJKkj2SoU)<br><sub>Làm sao dùng thuật toán CG giải hệ thu gọn của QP?</sub> |
+| 3 | [The Projected CG Method](#node-jo0nhtl) | [▶ Video 2](https://www.youtube.com/watch?v=5bPRwGjoTIs)<br><sub>Làm sao projected CG tìm x mà không cần ma trận Z?</sub> |
 
 ---
 
@@ -61,7 +62,7 @@
 ### Reduced CG — derivation: null-space formulation for x_z
 <sub>CG hệ thu gọn — thiết lập: biểu diễn bài toán theo không gian hạt nhân cho x_z</sub>
 
-> ▶ **Video 1/1** bắt đầu ở note này (note 2/2) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/2** bắt đầu ở note này (note 2/3) · [Video 2 ↓](#node-jo0nhtl) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/3eyrevo0caa.png" width="80%"></kbd></p>
 
@@ -70,6 +71,10 @@
 <p align="center"><kbd><img src="assets/iar5zl7tkl.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/az257uzapdf.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/1b909xqzchs.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/pxgs1beezr.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > Hiểu phần này thế nào?
@@ -160,7 +165,7 @@
 >
 >
 >
-> Gradient = 0 ⇔ (ZᵀGZ) x_z = -cz 
+> Gradient = 0 ⇔ (ZᵀGZ) x_z = -cz
 >
 >
 >
@@ -281,4 +286,245 @@
 **🔗 See also:** [Problem formulation — definition and assumptions](./161_equality_constrained_quadratic_programs.md#node-twtaw8f) · [Preconditioning — derivation of the preconditioned CG algorithm](./51_linear_conjugate_gradient.md#node-f79h1dw)
 
 <br>
+
+<a id="node-jo0nhtl"></a>
+
+#### The Projected CG Method
+
+> ▶ **Video 2/2** bắt đầu ở note này (note 3/3) · [↑ Video 1](#node-3dvcjcc) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
+<p align="center"><kbd><img src="assets/6oy1ysmis3q.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/ybhkeytplfp.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/nvjad8y38i.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/okj846xn0pp.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Đại khái là, với thuật toán 16.1. Sau khi chạy xong, ta có x_z (tức x_z\*).
+>
+>
+>
+> Nhưng x\* = Y x_y\* + Z x_z\* với x_y\* là nghiệm của 16.22.
+>
+>
+>
+> Do đó, ta sẽ cần nhân Z với x_z\* và tính theo công thức trên để có x\*, vì đây mới là nghiệm của bài toán QP (nhớ lại: dùng CG giải tìm x_z thật ra là đang giải bài toán unconstrain problem có được khi dùng cách thể hiện x = Yx_y + Z x_z và thế vào Ax = b để có quan hệ ràng buộc giữa x_y và x_z giúp x (= Y x_y + Z x_z) feasible, cái này hóa ra chính là x_y phải thỏa 16.22, từ đó bài toán chỉ là tìm x_z để minimize f(\[x_y; x_z\]) - là minimize hàm bậc 2 với Hessian là ZᵀGZ, vốn dĩ đảm bảo đối xứng xác định dương nên có thể dùng CG để giải.
+>
+>
+>
+> Vậy thì, như nói ở trên, giải ra x_z (tức x_z\* hoặc cũng có thể hiểu là solution đủ tốt, ko nhất thiết là x_z\*) bằng CG, ta cần nhân với Z để có Z x_z\*, thì bước này yêu cầu có Z. Thế nhưng có thể tiết kiệm hơn, bằng cách vẫn dùng thuật toán 16.1, nhưng biến đổi tí xíu để ngay trong quá trình, nó đã tính ra sẵn chuỗi {x} = Y x_y + Z {x_z} luôn và trong đó, ta sẽ ko cần matrix Z một cách tường minh.
+>
+>
+>
+> Vậy thì lập luận như sau, cứ bám vào 16.1:
+>
+>
+>
+> Thay Chọn initial x_z
+>
+>
+>
+> bằng Chọn initial x thỏa Ax = b
+>
+>
+>
+> ---
+>
+>
+>
+> Thay r_z = ZᵀGZx_z + c_z
+>
+>
+>
+> bằng r = Gx + c
+>
+>
+>
+> Xét r_z = ZᵀGZx_z + Z ᵀ GY x_y + Zᵀc
+>
+>
+>
+> = ZᵀG(Zx_z + Y x_y) + Zᵀc
+>
+>
+>
+> = ZᵀGx + Zᵀc
+>
+>
+>
+> = Zᵀ(Gx + c) = Zᵀr
+>
+>
+>
+> Vậy r_z = Zᵀr
+>
+>
+>
+> ---
+>
+>
+>
+> Thay g_z = Wzz⁻¹ r_z
+>
+>
+>
+> bằng g = ZWzz⁻¹ Zᵀr = Pr 
+>
+>
+>
+> ---
+>
+>
+>
+> Thay d_z = -g_z ⇔ Zd_z = -Zg_z
+>
+>
+>
+> bằng d = -g
+>
+>
+>
+> ---
+>
+>
+>
+> Thay 16.25a: α = r_zᵀg_z / d_zᵀZᵀGZd_z
+>
+>
+>
+> bằng α = rᵀZg_z / dᵀGd = rᵀg / dᵀGd
+>
+>
+>
+> ---
+>
+>
+>
+> 16.25b: x_z⁺ = x_z + α d_z
+>
+>
+>
+> ⇔ Y x_y + Zx_z⁺ = Y x_y + Z(x_z + α d_z)
+>
+>
+>
+> ⇔ x⁺ = x + α Zd_z = x + αd (đặt d = Zd_z)
+>
+>
+>
+> Vậy, thay x_z⁺ = x_z + α d_z
+>
+>
+>
+> bằng x⁺ = x + αd
+>
+>
+>
+> ---
+>
+>
+>
+> Thay 16.25c: r_z⁺ = r_z + α ZᵀGZd_z
+>
+>
+>
+> r⁺ = Gx⁺ + c = G(x + αd) + c
+>
+>
+>
+> ⇔ r⁺ = r + αGd
+>
+>
+>
+> bằng r⁺ = r + αGd
+>
+>
+>
+> ---
+>
+>
+>
+> Thay 16.25d: g_z⁺ = Wzz⁻¹ r_z⁺
+>
+>
+>
+> bằng g⁺ = ZWzz⁻¹ Zᵀr⁺ = Pr⁺
+>
+>
+>
+> ---
+>
+>
+>
+> Thay 16.25e: β = (r_z⁺)ᵀg_z⁺/r_zᵀg_z
+>
+>
+>
+> (Zᵀr⁺)ᵀg_z⁺ / (Zᵀr)ᵀg_z
+>
+>
+>
+> = r⁺ᵀg⁺ / rᵀg
+>
+>
+>
+> bằng r⁺ᵀg⁺ / rᵀg
+>
+>
+>
+> ---
+>
+> Thay 16.25f: d_z⁺ = - g_z⁺ + β d_z
+>
+>
+>
+> Zd_z⁺ = - Zg_z⁺ + βZ d_z
+>
+>
+>
+> bằng d⁺ = - g⁺ + βd
+>
+>
+>
+> ---
+>
+>
+>
+> 16.25g:
+>
+>
+>
+> g_z := g_z⁺
+>
+>
+>
+> r_z := r_z⁺
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=5bPRwGjoTIs)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+>
+> Ghi chú xuất sắc! Bạn đã biến đổi và chứng minh từng bước một cách rất logic và chính xác từ Thuật toán 16.1 sang Thuật toán 16.2 (Projected CG).
+>
+> **🟡 Minor issues**
+>
+> **1.** *"bằng g = ZWzz⁻¹ Zᵀr = Pr"*
+>
+> Nên chú thích rõ sự tương ứng $W_{zz} = Z^T H Z$ theo công thức (16.27) để thấy rõ ma trận chiếu có trọng số $P = Z(Z^T H Z)^{-1}Z^T$ tương đương với $Z W_{zz}^{-1} Z^T$.
+>
+>
+> **✓ Strengths**
+> - Hiểu rất rõ bản chất của phép đổi biến không gian con $x = Yx_y + Zx_z$ để chuyển bài toán QP có ràng buộc đẳng thức về không ràng buộc.
+> - Tự biến đổi chi tiết và chính xác từng bước lặp từ biến trong không gian rút gọn ($x_z, r_z, g_z, d_z$) sang không gian gốc ($x, r, g, d$).
+> - Chứng minh chặt chẽ mối liên hệ $r_z = Z^T r$ bằng cách phân tích tường minh số hạng $c_z = Z^T(c + GYx_y)$.
+>
+> **💡 Deeper notes**
+> - Trong thực tế, phép nhân $g = Pr$ không tính trực tiếp bằng cách nhân với $Z$ và $Z^T$ mà thường giải thông qua hệ KKT phụ (hoặc hệ ma trận khối) tương đương để hoàn toàn tránh việc xây dựng tường minh cơ sở $Z$.
+
+<br>
+
+<a id="node-v2r666w"></a>
 
