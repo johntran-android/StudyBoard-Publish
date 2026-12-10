@@ -17,7 +17,7 @@
 | | **Extreme cases of projection matrices** · Các trường hợp đặc biệt của ma trận chiếu | |
 | 1 | [Extreme cases — recap of projection matrix formula](#node-cseeud1)<br><sub>Trường hợp đặc biệt — nhắc lại công thức ma trận chiếu</sub> |  |
 | 2 | [Extreme cases — projection formula recap continued](#node-k5ojfq0)<br><sub>Trường hợp đặc biệt — tiếp tục nhắc lại công thức chiếu</sub> |  |
-| 3 | [Extreme cases — geometric intuition for b in C(A) and b ⟂ C(A)](#node-6a96qa7)<br><sub>Trường hợp đặc biệt — trực giác hình học khi b in C(A) và b ⟂ C(A)</sub> | [▶ Video 1](https://www.youtube.com/watch?v=ZmxPWbZiJHs)<br><sub>Tại sao hình chiếu bằng 0 khi vector b vuông góc C(A)?</sub> |
+| 3 | [Extreme cases — geometric intuition for b in C(A) and b ⟂ C(A)](#node-6a96qa7)<br><sub>Trường hợp đặc biệt — trực giác hình học khi b in C(A) và b ⟂ C(A)</sub> | [▶ Video 1](https://www.youtube.com/watch?v=ZmxPWbZiJHs)<br><sub>Vì sao b ∈ C(A) thì Pb = b, b ⟂ C(A) thì Pb = 0, và I − P chiếu lên N(Aᵀ)?</sub> |
 | 4 | [Extreme cases — algebraic verification of Pb = b and Pb = 0](#node-yg6paoj)<br><sub>Trường hợp đặc biệt — kiểm chứng đại số Pb = b và Pb = 0</sub> |  |
 | 5 | [Extreme cases — verification summary](#node-he5ncdf)<br><sub>Trường hợp đặc biệt — tổng kết kiểm chứng</sub> |  |
 | | **Projection onto the left nullspace and matrix I - P** · Phép chiếu lên left nullspace và ma trận I - P | |
