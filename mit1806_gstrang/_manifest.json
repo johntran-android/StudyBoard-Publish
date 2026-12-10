@@ -1,6 +1,6 @@
 {
   "title": "MIT 18.06",
-  "publishedAt": 1796825605295,
+  "publishedAt": 1796912322909,
   "sections": [
     {
       "title": "18.03 Lec 25",
@@ -102,7 +102,7 @@
       "title": "Lecture 16: Projection Matrices And Least Squares",
       "path": "mit1806_gstrang/lecture_16_projection_matrices_and_least_squares.md",
       "noteCount": 38,
-      "imageCount": 45
+      "imageCount": 47
     },
     {
       "title": "Lecture 17: Orthogonal Matrices And Gram-schmidt",
@@ -220,8 +220,16 @@
     }
   ],
   "totalNotes": 1181,
-  "totalImages": 1320,
+  "totalImages": 1322,
   "videos": [
+    {
+      "id": "ZmxPWbZiJHs",
+      "title": "Tại sao hình chiếu bằng 0 khi vector b vuông góc C(A)?",
+      "uploadedAt": 1796910887514,
+      "at": [
+        "LECTURE 16: PROJECTION MATRICES AND LEAST SQUARES"
+      ]
+    },
     {
       "id": "PCZ6P7Jpni4",
       "title": "Vì sao rút gọn (AᵀA)⁻¹ lại biến ma trận chiếu thành I?",
