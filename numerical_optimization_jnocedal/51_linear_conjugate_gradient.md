@@ -46,6 +46,8 @@
 
 <a id="node-ezxbb8s"></a>
 
+**🔗 See also:** [5.7 Bayesian Neural Networks *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/57_bayesian_neural_networks.md#node-ek7fo10)
+
 <br>
 
 <a id="node-5lfpgbu"></a>
