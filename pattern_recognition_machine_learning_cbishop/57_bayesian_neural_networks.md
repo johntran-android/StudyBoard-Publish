@@ -1,8 +1,24 @@
 # 5.7 Bayesian Neural Networks
 
-📊 **Progress:** `1` Notes | `1` Screenshots | `1` AI Reviews
+📊 **Progress:** `4` Notes | `6` Screenshots | `4` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**4 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Section 5.7 Bayesian Neural Networks](#node-4sr4fq1) | [▶ Video 1](https://www.youtube.com/watch?v=Qg07gd_PD54)<br><sub>Ôn lại trước 5.7: Maximum Likelihood, MAP và Bayes đầy đủ cho neural net (phần 1)</sub> |
+| 2 | [Bayesian Treatment of Neural Networks](#node-ltn2u8d) | [▶ Video 2](https://www.youtube.com/watch?v=mHawPnU2Jlo)<br><sub>Tại sao phân phối hậu nghiệm neural net cần xấp xỉ Laplace? (phần 2)</sub> |
+| 3 | [5.7 Bayesian Neural Networks](#node-ek7fo10) |  |
+| 4 | [Gaussian Approximation to Posterior](#node-q7v0xpl) |  |
+
+---
+
 <a id="node-a87cndq"></a>
 
 <br>
@@ -10,6 +26,8 @@
 <a id="node-4sr4fq1"></a>
 
 ## Section 5.7 Bayesian Neural Networks
+
+> ▶ **Video 1/2** bắt đầu ở note này (note 1/4) · [Video 2 ↓](#node-ltn2u8d) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/1yv4dul188z.png" width="80%"></kbd></p>
 
@@ -146,4 +164,277 @@
 <br>
 
 <a id="node-ltn2u8d"></a>
+
+### Bayesian Treatment of Neural Networks
+
+> ▶ **Video 2/2** bắt đầu ở note này (note 2/4) · [↑ Video 1](#node-4sr4fq1) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
+<p align="center"><kbd><img src="assets/wh95lr428x.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/68q60xq5zde.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/58lfz5dp8wp.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Đại ý là trong chương 3 - linear regression model, với giả định Gaussian (Ti|𝐱i độc lập và có phân phối 𝒩(𝐰ᵀφ(𝐱i), 1/β)) thì khi tiếp cận theo Bayesian, với prior distribution của 𝐰 là 𝒩(𝟎, (1/α)𝐈) thì posterior distribution của 𝐰 hóa ra cũng là Gaussian: 𝒩(𝐦, 𝐒).
+>
+>
+>
+> Khi đó, ta có thể dùng point estimate 𝐰MAP = 𝐦. Hoặc marginalizing p(t|𝐱,𝐰) theo p(𝐰|𝒟) để có predictive distribution không phụ thuộc 𝐰 nữa. Và cái chính đó là, việc tính tích phân này là khả thi, cũng như nhờ posteriori là Gaussian nên ta có thể có mean của nó = 𝐰MAP
+>
+>
+>
+> Tuy nhiên, chuyển qua neural net regression, khi ta không còn biểu diễn conditional mean E\[T|𝐱\] bởi linear function của 𝐰 nữa, mà lúc này là hàm phi tuyến biểu diễn bởi neural network, thì cho dù vẫn là chọn prior distribution của 𝐰 là 𝒩(𝟎, (1/α) 𝐈) nhưng có thể hình dung rằng khi xây dựng posterior: p(𝐰|𝒟) ∝ p(𝐭|𝐰)p(𝐰) thì bên phải sẽ có dạng exp(hàm phi tuyến phức tạp của 𝐰) chứ không còn là exp(hàm bậc hai của 𝐰), do đó, posterior distribution không còn là Gaussian nữa.
+>
+>
+>
+> Ngoài ra, càng không thể tích phân để có predictive distribution không phụ thuộc 𝐰.
+>
+>
+>
+> Ta đã gặp tình trạng tương tự khi xét logistic regression theo Bayesian, và ở đó được học một cách giải quyết là dùng Laplace approximation. Kĩ thuật này đại khái là ta sẽ xấp xỉ hàm p(𝐰|𝒟) bởi một phân phối Gaussian, có đỉnh tại 𝐰MAP. Và từ đó, dùng cái Gaussian xấp xỉ này để marginalizing.
+>
+>
+>
+> Vậy thì ở đây, ta cũng sẽ làm như vậy, có thêm một giả định về covariance của Gaussian nữa (sẽ hiểu rõ hơn sau), giúp có thể xấp xỉ tuyến tính hàm neural net, và từ đó, ta lại có thể có một mô hình tương tự như linear regression, để rồi dùng các kết qủa của chương 3.
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=mHawPnU2Jlo)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, nắm bắt chính xác và trực quan bản chất chuyển tiếp từ Bayesian Linear Regression sang Bayesian Neural Networks cũng như lý do áp dụng Laplace approximation.
+>
+> **✓ Strengths**
+> - Hiểu rõ tại sao sự phi tuyến của hàm mạng theo tham số w dẫn đến posterior không còn là Gaussian (số mũ không còn là hàm bậc hai theo w).
+> - Nắm chắc vai trò của phép xấp xỉ Laplace và mục đích của giả định hiệp phương sai nhỏ (để xấp xỉ tuyến tính hàm mạng quanh mode, tận dụng lại kết quả của linear regression).
+>
+> **💡 Deeper notes**
+> - Khác với Bayesian Logistic Regression (hàm log-posterior thường là hàm lõm strictly concave, chỉ có một cực đại duy nhất), đối với Neural Network hàm lỗi có nhiều cực tiểu cục bộ nên log-posterior là non-convex; do đó xấp xỉ Laplace ở đây chỉ tập trung vào một mode (cực đại cục bộ) cụ thể chứ không bao quát toàn bộ posterior.
+
+**🔗 See also:** [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj)
+
+<br>
+
+<a id="node-ek7fo10"></a>
+
+#### 5.7 Bayesian Neural Networks
+
+<p align="center"><kbd><img src="assets/67xpus7p52h.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Thế thì như đã nói, việc (tìm một Gaussian) xấp xỉ posterior bao gồm bước đầu tiên là tìm một đỉnh của posterior distribution để mà dùng làm tâm của Gaussian. Như vậy, ta sẽ giải bài toán maximize\_𝐰 p(𝐰|𝒟), và (như đã biết, đây chính là đi minimize hàm sse với L2 regularization)
+>
+>
+>
+> maximize\_𝐰 p(𝐰|𝒟)
+>
+>
+>
+> ≡ maximize\_𝐰 p(𝒟|𝐰)p(𝐰)
+>
+>
+>
+> ≡ maximize\_𝐰 log p(𝒟|𝐰)p(𝐰)
+>
+>
+>
+> ≡ maximize\_𝐰 log p(𝒟|𝐰) + log p(𝐰)
+>
+>
+>
+> ≡ maximize\_𝐰 log L(𝐰|𝒟) + log \[c1 exp\[-(α/2)𝐰ᵀ𝐰\]\]
+>
+>
+>
+> ≡ maximize\_𝐰 Σi log c2 exp\[(-β/2)(ti - y(𝐰, 𝐱i))²\] + log exp\[-(α/2)𝐰ᵀ𝐰\] + const
+>
+>
+>
+> ≡ maximize\_𝐰 Σi log c2 + Σi log exp\[(-β/2)(ti - y(𝐰, 𝐱i))²\] - (α/2)𝐰ᵀ𝐰\] + const
+>
+>
+>
+> ≡ maximize\_𝐰 Σi \[(-β/2)(ti - y(𝐰, 𝐱i))²\] - (α/2)𝐰ᵀ𝐰 + const
+>
+>
+>
+> ≡ maximize\_𝐰 - (β/2) Σi (ti - y(𝐰, 𝐱i))² - (α/2)𝐰ᵀ𝐰 + const → 5.165
+>
+>
+>
+> ≡ minimize\_𝐰 (β/2) Σi (ti - y(𝐰, 𝐱i))² + (α/2)𝐰ᵀ𝐰 + const
+>
+>
+>
+> ≡ minimize\_𝐰 (1/2) Σi (ti - y(𝐰, 𝐱i))² + (λ/2)𝐰ᵀ𝐰 với λ = α/β
+>
+>
+>
+> Và để giải cái này, ta sẽ phải dùng thuật toán tối ưu như CG, đã học bên Nocedal (Phần 5.2 CG phi tuyến)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, bạn đã tự suy diễn chi tiết từng bước từ phân phối tiên nghiệm và hàm hợp lý để ra được công thức (5.165) cùng mối liên hệ chặt chẽ với hàm mất mát MSE có L2 regularization.
+>
+> **✓ Strengths**
+> - Tự triển khai đầy đủ các bước đại số biến đổi từ p(w|D) sang hàm regularized sum-of-squares thay vì chỉ chép lại công thức của sách.
+> - Nắm vững bản chất bước đầu tiên của xấp xỉ Laplace là tìm nghiệm MAP làm tâm (kỳ vọng) cho phân phối Gaussian.
+> - Liên hệ thực hành tốt với các thuật toán tối ưu phi tuyến (Nonlinear Conjugate Gradients) từ giáo trình tối ưu.
+>
+> **💡 Deeper notes**
+> - Trong mạng nơ-ron, hàm mục tiêu là phi lồi (non-convex), do đó việc tìm cực đại posterior bằng thuật toán lặp số học chỉ đảm bảo hội tụ về cực trị địa phương (local maximum/w_MAP), và xấp xỉ Laplace sẽ mang tính cục bộ quanh đỉnh tìm được đó.
+
+**🔗 See also:** [5.1 Linear Conjugate Gradient *(Numerical Optimization_J.Nocedal)*](../numerical_optimization_jnocedal/51_linear_conjugate_gradient.md#node-ezxbb8s)
+
+<br>
+
+<a id="node-q7v0xpl"></a>
+
+##### Gaussian Approximation to Posterior
+
+<p align="center"><kbd><img src="assets/qalxdkrutqg.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> negative log posteriori: (β/2) Σi (ti - y(𝐰, 𝐱i))² + (α/2)𝐰ᵀ𝐰 + const
+>
+>
+>
+> Hessian của negative log posteriori:
+>
+>
+>
+> ∇² \[-log p(𝐰|𝒟)\] = ∇² \[(β/2) Σi (ti - y(𝐰, 𝐱i))² + (α/2)𝐰ᵀ𝐰 + const\]
+>
+>
+>
+> = β ∇²\[(1/2) Σi (ti - y(𝐰, 𝐱i))²\] + α∇²\[(1/2)𝐰ᵀ𝐰\]
+>
+>
+>
+> (f(𝐱) = (1/2) 𝐱ᵀ𝐏𝐱 + 𝐪ᵀ𝐱 + r nếu 𝐏 đối xứng thì ∇f(𝐱) = 𝐏𝐱 + 𝐪, ∇²f(𝐱) = 𝐏)
+>
+>
+>
+> = β𝐇 + α𝐈
+>
+>
+>
+> ∇² \[-log p(𝐰|𝒟)\] = 𝐀
+>
+>
+>
+> hay - ∇²\[log p(𝐰|𝒟)\] = 𝐀
+>
+>
+>
+> ---
+>
+>
+>
+> Ôn nhanh lập luận xây dựng xấp xỉ Laplace:
+>
+>
+>
+> Ý tưởng là: với f(𝐱), có đỉnh tại 𝐱0, ta làm như sau:
+>
+>
+>
+> Xấp xỉ bậc hai hàm g(𝐱) = log f(𝐱) tại 𝐱0:
+>
+>
+>
+> g(x), second approx: x0: g(x) ≈ g(x0) + g'(x0)(x-x0) + (1/2)g''(x0)(x-x0)²
+>
+>
+>
+> g(𝐱) ≈ g(𝐱0) + ∇g(𝐱0)ᵀ(𝐱-𝐱0) + (1/2)(𝐱-𝐱0)ᵀ∇²g(𝐱0)(𝐱-𝐱0)
+>
+>
+>
+> g(𝐱) = log f(𝐱)
+>
+>
+>
+> (tìm ∇g(𝐱): Coi g như hàm của f: g(f) = log f: dg = g'(f)df = (1/f)df = (1/f) ∇f(𝐱)ᵀd𝐱
+>
+>
+>
+> dg = (1/f(𝐱)) ∇f(𝐱)ᵀd𝐱 = \[∇f(𝐱)/f(𝐱)\]ᵀd𝐱  ⇒ ∇g(𝐱) = ∇f(𝐱)/f(𝐱))
+>
+>
+>
+> Nếu 𝐱0 là đỉnh của g(𝐱), thì tại đó gradient vanish:  ∇g(𝐱0) = 0, ta có:
+>
+>
+>
+>  g(𝐱) ≈ g(𝐱0) + (1/2)(𝐱-𝐱0)ᵀ∇²g(𝐱0)(𝐱-𝐱0)
+>
+>
+>
+> ⇔ log f(𝐱) ≈ log f(𝐱0) + (1/2)(𝐱-𝐱0)ᵀ∇²g(𝐱0)(𝐱-𝐱0)
+>
+>
+>
+> ⇔ exp log f(𝐱) ≈ exp \[log f(𝐱0) + (1/2)(𝐱-𝐱0)ᵀ∇²g(𝐱0)(𝐱-𝐱0)\]
+>
+>
+>
+> ⇔ exp log f(𝐱) ≈ exp log f(𝐱0) × exp (1/2)(𝐱-𝐱0)ᵀ∇²g(𝐱0)(𝐱-𝐱0)
+>
+>
+>
+> ⇔ f(𝐱) ≈ f(𝐱0) exp \[(1/2)(𝐱-𝐱0)ᵀ∇²g(𝐱0)(𝐱-𝐱0)\]
+>
+>
+>
+> ⇔ f(𝐱) ≈ f(𝐱0) exp \[(-1/2)(𝐱-𝐱0)ᵀ\[-∇²g(𝐱0)\](𝐱-𝐱0)\]
+>
+>
+>
+>  ⇔ f(𝐱) ≈ f(𝐱0) exp \[(-1/2)(𝐱-𝐱0)ᵀ\[-\[∇²g(𝐱0)\]⁻¹\]⁻¹(𝐱-𝐱0)\]
+>
+>
+>
+> vế phải có dạng pdf của 𝒩(𝐱0, -∇²g(𝐱0)⁻¹)
+>
+>
+>
+> như vậy Gaussian approx của f(𝐱) (đã normalized) là 𝒩(𝐱0, -∇²g(𝐱0)⁻¹)
+>
+>
+>
+> ---
+>
+>
+>
+> Vậy ở trên ta đã có p(𝐰|𝒟) có đỉnh tại 𝐰MAP, và -∇²\[log p(𝐰|𝒟)\] = 𝐀
+>
+>
+>
+> nên 𝒩(𝐰MAP, 𝐀⁻¹) chính là Gaussian xấp xỉ của posterior p(𝐰|𝒟):
+>
+>
+>
+> q(𝐰|𝒟) = 𝒩(𝐰|𝐰MAP, 𝐀⁻¹)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, bạn đã tự suy diễn và giải thích tường minh từ nguồn gốc ma trận Hessian A cho đến bản chất của phép xấp xỉ Laplace.
+>
+> **✓ Strengths**
+> - Tự triển khai chi tiết cách lấy đạo hàm bậc hai của negative log posterior để ra A = αI + βH thay vì chỉ chép lại công thức.
+> - Trình bày rõ ràng, mạch lạc bản chất của xấp xỉ Laplace qua khai triển Taylor bậc hai của log-density quanh điểm cực đại (mode).
+>
+> **💡 Deeper notes**
+> - Để xấp xỉ Gaussian N(w_MAP, A⁻¹) hợp lệ, ma trận Hessian A = -∇² log p(w|D) tại w_MAP phải là ma trận xác định dương (positive definite), tương ứng với việc w_MAP là một cực đại địa phương thực sự.
+> - Khi chuẩn hóa hàm xấp xỉ f(x) về dạng pdf Gaussian, hằng số f(x₀) sẽ được thay thế bằng hệ số chuẩn hóa (2π)^(-D/2) |A|^(1/2).
+
+**🔗 See also:** [Laplace derivation — derivation (2/2): multivariate extension](./44_laplace_approximation.md#node-x9ndslg)
+
+<br>
+
+<a id="node-ivyl9h8"></a>
 
