@@ -593,7 +593,7 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 ### CS229_Stanford
 <!-- key: cs229_stanford -->
 <!-- group: Machine Learning Foundation -->
-<!-- videos: [{"url":"https://www.youtube.com/watch?v=sqzGZXxg4dU","title":"Làm sao suy ra quy tắc cập nhật LMS từ gradient descent?","videoId":"sqzGZXxg4dU","uploadedAt":1796870612734,"thumb":"https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FsqzGZXxg4dU.jpg?alt=media&token=c5ffd3ad-c1b2-4200-93e8-263ad8f67ea5"},{"url":"https://www.youtube.com/watch?v=9bqQuZJyQdk","title":"Tại sao cực tiểu tổng bình phương sai số tương đương MLE? (phần 1)","videoId":"9bqQuZJyQdk","uploadedAt":1796836262427,"thumb":"https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2F9bqQuZJyQdk.jpg?alt=media&token=2b82d315-963a-4638-a6ff-4c8027e218e2"}] -->
+<!-- videos: [{"url":"https://www.youtube.com/watch?v=sqzGZXxg4dU","title":"Làm sao suy ra quy tắc cập nhật LMS từ gradient descent?","videoId":"sqzGZXxg4dU","uploadedAt":1796870612734,"thumb":"https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2FsqzGZXxg4dU.jpg?alt=media&token=c5ffd3ad-c1b2-4200-93e8-263ad8f67ea5"},{"url":"https://www.youtube.com/watch?v=9bqQuZJyQdk","title":"Tại sao cực tiểu tổng bình phương sai số tương đương MLE?","videoId":"9bqQuZJyQdk","uploadedAt":1796836262427,"thumb":"https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2F9bqQuZJyQdk.jpg?alt=media&token=2b82d315-963a-4638-a6ff-4c8027e218e2"}] -->
 `3 notes · 9 screenshots · 2 sections`
 
 > Personal study notes covering foundational machine learning concepts and algorithms from Stanford's CS229 course, including linear regression and the LMS algorithm.
@@ -1105,7 +1105,7 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 | [Làm sao suy ra quy tắc cập nhật LMS từ gradient descent?](https://www.youtube.com/watch?v=sqzGZXxg4dU) | 10/12/2026 |
 | [Tại sao phân phối hậu nghiệm neural net cần xấp xỉ Laplace?](https://www.youtube.com/watch?v=mHawPnU2Jlo) | 10/12/2026 |
 | [Tại sao cực tiểu tổng bình phương sai số tương đương MLE?](https://www.youtube.com/watch?v=9bqQuZJyQdk) | 09/12/2026 |
-| [Tại sao cực tiểu tổng bình phương sai số tương đương MLE? (phần 1)](https://www.youtube.com/watch?v=9bqQuZJyQdk) | 09/12/2026 |
+| [Tại sao cực tiểu tổng bình phương sai số tương đương MLE?](https://www.youtube.com/watch?v=9bqQuZJyQdk) | 09/12/2026 |
 | [Ôn lại trước 5.7: Maximum Likelihood, MAP và Bayes đầy đủ cho neural net (phần 1)](https://www.youtube.com/watch?v=Qg07gd_PD54) | 09/12/2026 |
 | [Luật Eve chứng minh độ bất định giảm khi thêm dữ liệu thế nào?](https://www.youtube.com/watch?v=bL84aeeNfUg) | 08/12/2026 |
 | [Làm sao tính phương sai có điều kiện s²(x) trong MDN?](https://www.youtube.com/watch?v=kpRtOrq1TBo) | 05/12/2026 |
