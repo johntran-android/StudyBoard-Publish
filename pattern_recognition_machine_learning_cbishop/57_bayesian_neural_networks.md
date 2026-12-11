@@ -1,6 +1,6 @@
 # 5.7 Bayesian Neural Networks
 
-📊 **Progress:** `4` Notes | `6` Screenshots | `4` AI Reviews
+📊 **Progress:** `5` Notes | `12` Screenshots | `5` AI Reviews
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**4 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**5 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
@@ -16,6 +16,7 @@
 | 2 | [Bayesian Treatment of Neural Networks](#node-ltn2u8d) | [▶ Video 2](https://www.youtube.com/watch?v=mHawPnU2Jlo)<br><sub>Tại sao phân phối hậu nghiệm neural net cần xấp xỉ Laplace?</sub> |
 | 3 | [5.7 Bayesian Neural Networks](#node-ek7fo10) |  |
 | 4 | [Gaussian Approximation to Posterior](#node-q7v0xpl) |  |
+| 5 | [Linear-Gaussian Approximation via Taylor Expansion](#node-ivyl9h8) | [▶ Video 3](https://www.youtube.com/watch?v=0VPYiAh9Nic)<br><sub>Vì sao tuyến tính hoá mạng quanh w_MAP, và phân phối dự đoán 𝒩(y, β⁻¹ + gᵀA⁻¹g) từ đâu ra?</sub> |
 
 ---
 
@@ -27,7 +28,7 @@
 
 ## Section 5.7 Bayesian Neural Networks
 
-> ▶ **Video 1/2** bắt đầu ở note này (note 1/4) · [Video 2 ↓](#node-ltn2u8d) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/3** bắt đầu ở note này (note 1/5) · [Video 2 ↓](#node-ltn2u8d) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/1yv4dul188z.png" width="80%"></kbd></p>
 
@@ -167,7 +168,7 @@
 
 ### Bayesian Treatment of Neural Networks
 
-> ▶ **Video 2/2** bắt đầu ở note này (note 2/4) · [↑ Video 1](#node-4sr4fq1) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/3** bắt đầu ở note này (note 2/5) · [↑ Video 1](#node-4sr4fq1) · [Video 3 ↓](#node-ivyl9h8) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/wh95lr428x.png" width="80%"></kbd></p>
 
@@ -437,4 +438,218 @@
 <br>
 
 <a id="node-ivyl9h8"></a>
+
+###### Linear-Gaussian Approximation via Taylor Expansion
+
+> ▶ **Video 3/3** bắt đầu ở note này (note 5/5) · [↑ Video 2](#node-ltn2u8d) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
+<p align="center"><kbd><img src="assets/n3awg3b2q1.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/byijpdvxk9b.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/s35307093zd.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/lexqfzeey0e.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/5o7n91fm7w8.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/b3bh5n4p4si.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Với q(𝐰|𝒟) là hàm pdf của Gaussian xấp xỉ cho posterior p(𝐰|𝒟), ta thay nó cho p trong predictive probability:
+>
+>
+>
+> p(t|𝐱,𝒟) = ∫p(t|𝐱,𝐰) 𝒩(𝐰|𝐰MAP, 𝐀⁻¹) d𝐰
+>
+>
+>
+> = ∫𝒩(t|y(𝐱,𝐰), (1/β)) 𝒩(𝐰|𝐰MAP, 𝐀⁻¹) d𝐰
+>
+>
+>
+> Tuy nhiên, tơi đây vẫn chỉ giải quyết được một vấn đề: Thay p(𝐰|𝒟), là cái pdf mà ta ko biết chính xác, cũng ko biết là phân phối gì, nay đã thay bởi pdf một Gaussian đã biết tham số.
+>
+>
+>
+> Vấn đề vẫn còn đó là: Tích phân này vẫn ko tính được: Để hiểu, ta cần nhớ, trong chapter 3, sở dĩ tính được là vì, khi gom hai cái normal pdf này lại, thì bên trong exp(..) sẽ vẫn là hàm bậc hai của 𝐰, mà yếu tố quyết định là do mean của cái normal đứng trước là một hàm tuyến tính theo 𝐰. Và từ đó, ta có thể làm theo kiểu khớp mẫu (cũng là hoàn thành bình phương) để thêm bớt hằng số chuẩn hóa, rồi dùng tính chất valid của pdf, giúp biến tích phân thành 1, từ đó, không còn tích phân nữa, chỉ còn một hàm số ko phụ thuộc 𝐰.
+>
+>
+>
+> Nhưng nay, với việc mean của normal này là hàm biểu diễn bởi neural net, khiến khi gom lại thì bên trong exp(...) ko còn là hàm bậc hai theo 𝐰, không còn có thể làm như vừa nói được nữa.
+>
+>
+>
+> Chính vì vậy, ta phải xấp xỉ hàm phi tuyến y(𝐰, 𝐱) bởi một hàm tuyến tính.
+>
+>
+>
+> Nhưng xấp xỉ tuyến tính thì xấp xỉ ở đâu và nó cũng chỉ được phép xấp xỉ quanh lân cận một điểm đó.
+>
+>
+>
+> Thì điểm đó là 𝐰MAP. 
+>
+>
+>
+> p(t|𝐱, 𝒟) = ∫𝒩(t|y(𝐱,𝐰), (1/β)) 𝒩(𝐰|𝐰MAP, 𝐀⁻¹) d𝐰 (1)
+>
+>
+>
+> = ∫c exp(-(β/2)\[t - y(𝐱,𝐰)\]²) 𝒩(𝐰|𝐰MAP, 𝐀⁻¹) d𝐰
+>
+>
+>
+> = ∫c exp(-(β/2) \[t - (y(𝐱, 𝐰MAP) + ∇y(𝐱, 𝐰MAP)ᵀ(𝐰-𝐰MAP) + (1/2)(..) + .. \]²) 𝒩(𝐰|𝐰MAP, 𝐀⁻¹) d𝐰
+>
+>
+>
+> nếu giả định phương sai của posterior (và q) rất nhỏ thì:
+>
+>
+>
+> Ta biết tích phân, ví dụ hàm đơn biến, có bản chất chỉ là tính diện tích bên dưới đồ thị hàm số.
+>
+>
+>
+> nên ở đây, là diện tích bên dưới đồ thị hàm số trong tích phân, với 𝐰 tính trên toàn miền.
+>
+>
+>
+> nhìn như góc nhìn của tổng Reiman, thì ta có vô số các hình chữ nhật có chiều cao bằng chiều cao hàm số, bề rộng vi phân.
+>
+>
+>
+> Thế thì nếu như hàm số có dạng g(w) f(w) với f(w) là pdf của một normal mean w0 có phương sai rất nhỏ, thì cơ bản là các hình chữ nhật đều có chiều cao ≈ 0 ở mọi nơi trừ các vị trí lân cận w0. Khi đó, tích phân này coi như bằng các cái hình chữ nhật quanh lân cận w0.
+>
+>
+>
+> Thế thì, như vậy nếu g(w) khai triển Taylor thành g(w0) + g'(w0)(w-w0) + (1/2)g''(w0)(w-w0)² + .., thì vì cái tích phân cơ bản chỉ tính bởi diện tích cái hình chữ nhật tại w0, nên hàm g(w) cũng chỉ xấp xỉ bởi g(w0) + g'(w0)(w-w0), bởi giá trị của nó khi đi xa hơn w chỉ tham gia tính các diện tích các hình chữ nhật khác, mà khi đó vì f(w) nhỏ, nên cũng bị vô hiệu.
+>
+>
+>
+> Do đó, bằng cách giả định posterior có phương sai nhỏ, ta có thể thay y(𝐱, 𝐰) bởi xấp xỉ tuyến tính của nó tại 𝐰MAP: y(𝐱, 𝐰MAP) + ∇y(𝐱, 𝐰MAP)ᵀ(𝐰-𝐰MAP)
+>
+>
+>
+> = ∫c exp(c2 \[t - (y(𝐱, 𝐰MAP) + ∇y(𝐱, 𝐰MAP)ᵀ(𝐰-𝐰MAP)\]²) 𝒩(𝐰|𝐰MAP, 𝐀⁻¹) d𝐰
+>
+>
+>
+> và từ đó, normal này lại là một normal có mean là hàm tuyến tính theo 𝐰 (linear normal)
+>
+>
+>
+> viết lại (1)
+>
+>
+>
+> p(t|𝐱, 𝒟) = ∫𝒩(t|y(𝐱,𝐰MAP) + ∇y(𝐱, 𝐰MAP)ᵀ(𝐰-𝐰MAP), (1/β)) 𝒩(𝐰|𝐰MAP, 𝐀⁻¹) d𝐰
+>
+>
+>
+> = ∫𝒩(t|y(𝐱,𝐰MAP) + 𝐠ᵀ(𝐰-𝐰MAP), (1/β)) 𝒩(𝐰|𝐰MAP, 𝐀⁻¹) d𝐰
+>
+>
+>
+> và như vậy, ta lại có thể làm theo cách của chương 3 nói trên, và chỉ cần áp dụng kết quả chương 3. (chính xác là chương 2: 2.115)
+>
+>
+>
+> p(𝐱) = 𝒩(𝐱|𝛍, 𝚲⁻¹)
+>
+>
+>
+> p(𝐲|𝐱) = 𝒩(𝐲|𝐀𝐱 + 𝐛, 𝐋⁻¹)
+>
+>
+>
+> ⇒ p(𝐲) = 𝒩(𝐲|𝐀𝛍 + 𝐛, 𝐋⁻¹ + 𝐀𝚲⁻¹𝐀ᵀ)
+>
+>
+>
+> Ở đây:
+>
+>
+>
+> p(𝐱) tương đương q(𝐰|𝒟) = 𝒩(𝐰|𝐰MAP, 𝐀⁻¹)
+>
+>
+>
+> → 𝛍 ≡ 𝐰MAP, 𝚲 ≡ 𝐀 (mô hình)
+>
+>
+>
+> p(𝐲|𝐱) tương đương p(t|𝐱, 𝐰) = 𝒩(t|y(𝐱, 𝐰MAP) + 𝐠ᵀ(𝐰-𝐰MAP), β⁻¹)
+>
+>
+>
+> → 𝐀𝐱 + 𝐛 tương đương 𝐠ᵀ𝐰 - 𝐠ᵀ𝐰MAP + y(𝐱, 𝐰MAP)
+>
+>
+>
+> = 𝐠ᵀ𝐰 + \[-𝐠ᵀ𝐰MAP + y(𝐱, 𝐰MAP)\]
+>
+>
+>
+> → 𝐀 ≡ 𝐠ᵀ, 𝐛 tương đương \[-𝐠ᵀ𝐰MAP + y(𝐱, 𝐰MAP)\]
+>
+>
+>
+> Và 𝐋⁻¹ tương đương β⁻¹
+>
+>
+>
+> ---
+>
+>
+>
+> ⇒ p(𝐲) = 𝒩(𝐲|𝐀𝛍 + 𝐛, 𝐋⁻¹ + 𝐀𝚲⁻¹𝐀ᵀ)
+>
+>
+>
+> sẽ tương đương p(t|𝐱): là 𝒩(t| mean, variance)
+>
+>
+>
+> Mean: 𝐀𝛍 + 𝐛
+>
+>
+>
+> tương đương 𝐠ᵀ𝐰MAP + \[-𝐠ᵀ𝐰MAP + y(𝐱, 𝐰MAP)\]
+>
+>
+>
+> cũng chính là y(𝐱, 𝐰MAP)
+>
+>
+>
+> Variance: 𝐋⁻¹ + 𝐀𝚲⁻¹𝐀ᵀ
+>
+>
+>
+> tương đương β⁻¹ + 𝐠ᵀ𝐀⁻¹(𝐠ᵀ)ᵀ = β⁻¹ + 𝐠ᵀ𝐀⁻¹𝐠
+>
+>
+>
+> Vậy p(t|𝐱, 𝒟) = 𝒩(t|y(𝐱, 𝐰MAP), β⁻¹ + 𝐠ᵀ𝐀⁻¹𝐠)
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=0VPYiAh9Nic)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, nắm rất vững bản chất tại sao tích phân không giải được dạng giải tích và tại sao xấp xỉ Taylor bậc 1 cho hàm mạng lại đưa về mô hình tuyến tính - Gauss để áp dụng công thức 2.115.
+>
+> **✓ Strengths**
+> - Giải thích rất trực quan và chính xác lý do cần khai triển Taylor tại w_MAP nhờ giả định posterior có phương sai nhỏ.
+> - Khớp nối các thành phần vào công thức biên tuyến tính - Gauss (2.115) rất mạch lạc, xử lý tốt việc trùng ký hiệu ma trận A.
+> - Hình vẽ minh họa trực quan tốt tư duy tích phân diện tích khi nhân một hàm với một phân phối có độ tập trung cao.
+>
+> **💡 Deeper notes**
+> - Cần lưu ý phân biệt: ta khai triển Taylor bậc 1 cho hàm đầu ra mạng nơ-ron y(x, w) theo w chứ không phải khai triển trực tiếp toàn bộ hàm likelihood p(t|x, w) như mô hình đồ họa g(w)f(w) mà bạn vẽ phác thảo, dù trực giác về việc phân phối tập trung quanh lân cận hẹp là hoàn toàn tương đương.
+
+**🔗 See also:** [Bayes' theorem — prior to posterior summary](./233_bayess_theorem_for_gaussian_variables.md#node-zswmsts)
+
+<br>
 
