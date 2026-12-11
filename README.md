@@ -7,7 +7,7 @@
 Giải tích → Đại số tuyến tính → Xác suất → Thống kê → Tối ưu → Machine Learning.<br>
 Mỗi chủ đề là một ghi chú mình tự giải thích lại; nhiều chủ đề có video ngắn trả lời đúng một câu “tại sao”.
 
-**`~12,604 notes` · `~18,509 screenshots` · `20 notebooks`**
+**`~12,601 notes` · `~18,501 screenshots` · `19 notebooks`**
 
 <a href="https://johntran-android.github.io/ml-map/">
 <img src="docs/map-spin.gif" alt="Bản đồ 233 chủ đề nền móng Machine Learning đang xoay, mỗi môn một màu, chủ đề có video mang dấu ▶" width="100%">
@@ -129,7 +129,7 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 | [📂 **Calculus**](#group-calculus) | [MIT 18.01 — Single Variable Calculus](#nb-a0_mit1801)<br>[MIT 18.02](#nb-mit_1802)<br>[MIT 18S096 Matrix Calculus for ML](#nb-mit_18s096_matrix_calculus_for_ml) |
 | [📂 **Linear Algebra**](#group-linear-algebra) | [EE263A — Linear Dynamical Systems](#nb-ee263a)<br>[MIT 18.06 Book](#nb-mit_1806_book)<br>[MIT 18.06](#nb-mit1806_gstrang) |
 | [📂 **Machine Learning & Deep Learning**](#group-machine-learning-deep-learning) | [CS224N_Stanford](#nb-cs224n_stanford)<br>[CS231N_Stanford](#nb-cs231n_stanford)<br>[DL Spec Coursera](#nb-dl_spec_coursera)<br>[NLP Spec Coursera](#nb-nlp_spec_coursera) |
-| [📂 **Machine Learning Foundation**](#group-machine-learning-foundation) | [CS229](#nb-cs229)<br>[CS229_Stanford](#nb-cs229_stanford)<br>[Pattern Recognition Machine Learning_C.Bishop](#nb-pattern_recognition_machine_learning_cbishop) |
+| [📂 **Machine Learning Foundation**](#group-machine-learning-foundation) | [CS229_Stanford](#nb-cs229_stanford)<br>[Pattern Recognition Machine Learning_C.Bishop](#nb-pattern_recognition_machine_learning_cbishop) |
 | [📂 **Optimization**](#group-optimization) | [EE364a, Convex Optim_S.Boyd](#nb-ee364a_convex_optim_sboyd)<br>[Numerical Optimization_J.Nocedal](#nb-numerical_optimization_jnocedal) |
 | [📂 **Probability & Statistics**](#group-probability-statistics) | [STAT110_Havard](#nb-stat110_havard)<br>[Statistical Inference - Casella](#nb-statistical_inference_casella) |
 | [📂 **Other**](#group-other) | [LLM — Large Language Models](#nb-a1_llm)<br>[Deep Learning Specialization_Cousera_Andrew Ng](#nb-deep_learning_specialization_cousera_andrew_ng)<br>[Foundation of LLM](#nb-foundation_of_llm) |
@@ -566,28 +566,6 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 
 <a id="group-machine-learning-foundation"></a>
 ### 📂 Machine Learning Foundation
-
-<a id="nb-cs229"></a>
-### CS229
-<!-- key: cs229 -->
-<!-- group: Machine Learning Foundation -->
-<!-- videos: [{"url":"https://www.youtube.com/watch?v=9bqQuZJyQdk","title":"Tại sao cực tiểu tổng bình phương sai số tương đương MLE?","videoId":"9bqQuZJyQdk","uploadedAt":1796836262427,"thumb":"https://firebasestorage.googleapis.com/v0/b/the-studying-board.firebasestorage.app/o/users%2FB9vR650VTGZL36LvnXujA7Hka072%2Fthumbnails%2F9bqQuZJyQdk.jpg?alt=media&token=ea23242d-ce3e-4fdf-a7df-a47897ed156f"}] -->
-`3 notes · 8 screenshots · 2 sections`
-
-> Personal study notes covering foundational machine learning concepts and algorithms from Stanford's CS229 course, including linear regression and the LMS algorithm.
-> Ghi chép học tập cá nhân về các khái niệm và thuật toán học máy nền tảng từ khóa học CS229 của Stanford, bao gồm hồi quy tuyến tính và thuật toán LMS.
-
-<details open>
-<summary>📖 2 sections</summary>
-
-| Section | Notes | Screenshots |
-|---|---:|---:|
-| [📋 Overview](cs229/_overview.md) | 1 | 1 |
-| [1 Linear Regression](cs229/1_linear_regression.md) | 2 | 7 |
-
-</details>
-
-<sub>[↑ Back to navigation](#top-nav)</sub>
 
 <a id="nb-cs229_stanford"></a>
 ### CS229_Stanford
