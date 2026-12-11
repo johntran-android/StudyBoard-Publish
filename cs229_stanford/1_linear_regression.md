@@ -14,9 +14,9 @@
 |:-:|:--|:--|
 | 1 | [1 Linear Regression](#node-lgqrv79) | [▶ Video 1](https://www.youtube.com/watch?v=9bqQuZJyQdk)<br><sub>Tại sao cực tiểu tổng bình phương sai số tương đương MLE?</sub> |
 | 2 | [1.1 LMS Algorithm](#node-hysxlho) | [▶ Video 2](https://www.youtube.com/watch?v=sqzGZXxg4dU)<br><sub>Làm sao suy ra quy tắc cập nhật LMS từ gradient descent? (phần 2)</sub> |
-| 3 | [Batch Gradient Descent Fitting](#node-y3hhliw) |  |
+| 3 | [Batch Gradient Descent Fitting](#node-y3hhliw) | [▶ Video 3](https://youtu.be/7CkjGmaO5UA)<br><sub>Vì sao Stochastic Gradient Descent nhanh hơn Batch Gradient Descent?</sub> |
 | 4 | [1.2 The normal equations](#node-lit3wmx) |  |
-| 5 | [Matrix Derivatives for Normal Equations](#node-pnl1rq5) | [▶ Video 3](https://youtu.be/7CkjGmaO5UA)<br><sub>Vì sao Stochastic Gradient Descent nhanh hơn Batch Gradient Descent?</sub> |
+| 5 | [Matrix Derivatives for Normal Equations](#node-pnl1rq5) |  |
 
 ---
 
@@ -167,7 +167,7 @@
 
 ## 1.1 LMS Algorithm
 
-> ▶ **Video 2/3** bắt đầu ở note này (note 2/5) · [↑ Video 1](#node-lgqrv79) · [Video 3 ↓](#node-pnl1rq5) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/3** bắt đầu ở note này (note 2/5) · [↑ Video 1](#node-lgqrv79) · [Video 3 ↓](#node-y3hhliw) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/752vt6ztp19.png" width="80%"></kbd></p>
 
@@ -396,6 +396,8 @@
 
 ### Batch Gradient Descent Fitting
 
+> ▶ **Video 3/3** bắt đầu ở note này (note 3/5) · [↑ Video 2](#node-hysxlho) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/my0s7xs4sgp.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/xoiib7grdy.png" width="80%"></kbd></p>
@@ -414,6 +416,8 @@
 >
 >
 > Khi train với large dataset, stochastic GD thường được dùng hơn vì nó tiếp cận vùng gần minimum nhanh hơn, tuy nhược điểm là có thể sẽ không bao giờ hội tụ chính xác về minimum nhưng thường như vậy là đủ tốt rồi. Còn batch gradient decent tuy sẽ đảm bảo hội tụ về minimum nhưng chậm hơn và chi phí tính toán cao hơn khi large dataset.
+
+📹 [Xem video trên YouTube](https://youtu.be/7CkjGmaO5UA)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
@@ -438,8 +442,6 @@
 <a id="node-pnl1rq5"></a>
 
 ### Matrix Derivatives for Normal Equations
-
-> ▶ **Video 3/3** bắt đầu ở note này (note 5/5) · [↑ Video 2](#node-hysxlho) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/qb8iqpvfolc.png" width="80%"></kbd></p>
 
@@ -524,7 +526,7 @@
 >
 >
 >
-> = (1/2)(𝐱ᵀ𝐏𝐱) + (1/2)𝐱ᵀ(𝐏ᵀ + 𝐏)d𝐱) + 𝐪ᵀd𝐱 - (1/2)𝐱ᵀ𝐏𝐱
+> = (1/2)(𝐱ᵀ𝐏𝐱) + (1/2)𝐱ᵀ(𝐏ᵀ + 𝐏)d𝐱 + 𝐪ᵀd𝐱 - (1/2)𝐱ᵀ𝐏𝐱
 >
 >
 >
@@ -560,28 +562,42 @@
 >
 >
 >
-> Theo điều kiện cần tối ưu bậc nhất:
-
-📹 [Xem video trên YouTube](https://youtu.be/7CkjGmaO5UA)
+> Theo điều kiện cần tối ưu bậc nhất: 
+>
+>
+>
+> 𝐗ᵀ𝐗𝛉 - 𝐗ᵀ𝐲 = 0 ⇔ 𝐗ᵀ𝐗𝛉 = 𝐗ᵀ𝐲
+>
+>
+>
+> Giả định 𝐗ᵀ𝐗 invertible: nhân hai vế cho (𝐗ᵀ𝐗)⁻¹
+>
+>
+>
+> (𝐗ᵀ𝐗)⁻¹𝐗ᵀ𝐗𝛉 = (𝐗ᵀ𝐗)⁻¹𝐗ᵀ𝐲
+>
+>
+>
+> ⇔ 𝐈𝛉 = (𝐗ᵀ𝐗)⁻¹𝐗ᵀ𝐲
+>
+>
+>
+> ⇔ 𝛉 = (𝐗ᵀ𝐗)⁻¹𝐗ᵀ𝐲
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
 >
-> Ghi chú đã biểu diễn rất tốt việc vector hóa hàm mất mát J(θ) từ dạng tổng sang dạng ma trận/vector và hình vẽ minh họa phép nhân ma trận Xθ rất trực quan.
->
-> **🟡 Minor issues**
->
-> **1.** *"Σi (hi - ui)² = ||𝐡 - 𝐲||²"*
->
-> Có một lỗi nhỏ ở ký hiệu biến: vế trái viết nhầm 'ui' thay vì 'yi', mặc dù sau đó bạn đã viết đúng thành ||h - y||².
->
+> Ghi chú xuất sắc! Bạn không chỉ nắm vững cách chuyển biểu thức tổng sang dạng ma trận/vector mà còn tự chứng minh gradient của hàm bậc hai tổng quát bằng vi phân một cách rất chặt chẽ.
 >
 > **✓ Strengths**
-> - Bạn đã hiểu bản chất việc chuyển đổi tổng bình phương sai số thành chuẩn Euclid bậc hai và dạng tích vô hướng uᵀu.
-> - Hình vẽ tay minh họa rõ ràng cách ma trận thiết kế X nhân với vector trọng số θ để cho ra vector dự đoán h.
+> - Biểu diễn bài toán bình phương tối thiểu sang dạng ma trận rất rõ ràng và chuẩn xác.
+> - Chứng minh công thức đạo hàm hàm bậc hai nhiều biến f(x) = (1/2)x^T P x + q^T x + r qua vi phân df rất chặt chẽ và tổng quát.
+> - Nhận diện chính xác tính chất đối xứng của ma trận P (ở đây là X^T X) để suy ra đạo hàm rút gọn Px + q.
+> - Ghi chú rõ giả định X^T X khả nghịch khi nhân ma trận nghịch đảo để tìm nghiệm theta.
 >
 > **💡 Deeper notes**
-> - Theo quy ước trong tài liệu, vector đặc trưng của mẫu thứ i thường là vector cột x^(i), do đó mỗi hàng của X là (x^(i))ᵀ và h_θ(x^(i)) = (x^(i))ᵀθ = θᵀx^(i).
+> - Điều kiện để X^T X khả nghịch trong thực tế đòi hỏi ma trận X phải có đủ hạng cột (full column rank), tức các đặc trưng (features) độc lập tuyến tính và số mẫu n >= d + 1.
+> - Nếu X^T X không khả nghịch (do đa cộng tuyến hoặc n < d), ta vẫn có thể tìm nghiệm chuẩn tối thiểu thông qua giả nghịch đảo Moore-Penrose (pseudoinverse).
 
 **🔗 See also:** [1.1 LMS Algorithm](#node-hysxlho)
 
