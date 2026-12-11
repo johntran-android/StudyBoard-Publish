@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1796870311311,
+  "publishedAt": 1796958808134,
   "sections": [
     {
       "title": "📋 Overview",
@@ -606,7 +606,7 @@
       "title": "5.5.6 Convolutional networks",
       "path": "pattern_recognition_machine_learning_cbishop/556_convolutional_networks.md",
       "noteCount": 3,
-      "imageCount": 12
+      "imageCount": 14
     },
     {
       "title": "5.5.7 Soft weight sharing",
@@ -623,8 +623,8 @@
     {
       "title": "5.7 Bayesian Neural Networks",
       "path": "pattern_recognition_machine_learning_cbishop/57_bayesian_neural_networks.md",
-      "noteCount": 4,
-      "imageCount": 6
+      "noteCount": 5,
+      "imageCount": 12
     },
     {
       "title": "5.8 Excersice",
@@ -645,9 +645,19 @@
       "imageCount": 7
     }
   ],
-  "totalNotes": 550,
-  "totalImages": 956,
+  "totalNotes": 551,
+  "totalImages": 964,
   "videos": [
+    {
+      "id": "0VPYiAh9Nic",
+      "title": "Vì sao tuyến tính hoá mạng quanh w_MAP, và phân phối dự đoán 𝒩(y, β⁻¹ + gᵀA⁻¹g) từ đâu ra?",
+      "uploadedAt": 1796955575664,
+      "at": [
+        "5.7 Bayesian Neural Networks",
+        "Section 5.7 Bayesian Neural Networks",
+        "5.7 Bayesian Neural Networks"
+      ]
+    },
     {
       "id": "mHawPnU2Jlo",
       "title": "Tại sao phân phối hậu nghiệm neural net cần xấp xỉ Laplace?",
