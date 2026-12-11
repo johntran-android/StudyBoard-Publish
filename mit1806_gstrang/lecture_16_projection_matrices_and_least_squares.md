@@ -1,6 +1,6 @@
 # Lecture 16: Projection Matrices And Least Squares
 
-📊 **Progress:** `38` Notes | `47` Screenshots | `24` AI Reviews
+📊 **Progress:** `38` Notes | `50` Screenshots | `30` AI Reviews
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**40 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**40 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 <details><summary>Bảng 40 note (bấm để mở)</summary>
 
@@ -25,7 +25,7 @@
 | 7 | [Matrix I - P — projecting onto the left nullspace with I - P](#node-3b7wnzq)<br><sub>Ma trận I - P — chiếu lên left nullspace bằng ma trận I - P</sub> |  |
 | 8 | [Matrix I - P — symmetry and idempotence properties of I - P](#node-j2e9bro)<br><sub>Ma trận I - P — tính chất đối xứng và lũy đẳng của I - P</sub> |  |
 | | **Least squares fitting and the two geometric pictures** · Khớp bình phương cực tiểu và hai hình ảnh hình học | |
-| 9 | [Least squares problem — motivation: finding the best-fit line](#node-w9nkjfp)<br><sub>Bài toán bình phương cực tiểu — động lực: tìm đường thẳng khớp nhất</sub> |  |
+| 9 | [Least squares problem — motivation: finding the best-fit line](#node-w9nkjfp)<br><sub>Bài toán bình phương cực tiểu — động lực: tìm đường thẳng khớp nhất</sub> | [▶ Video 2](https://www.youtube.com/watch?v=c83yY6-ViMo)<br><sub>Vì sao hình chiếu và giải tích cho cùng nghiệm least squares?</sub> |
 | 10 | [Least squares problem — best approximate solution when Ax = b has no solution](#node-4kbw1yf)<br><sub>Bài toán bình phương cực tiểu — nghiệm xấp xỉ tốt nhất khi Ax = b vô nghiệm</sub> |  |
 | 11 | [Least squares problem — defining the sum of squared errors](#node-f0131ga)<br><sub>Bài toán bình phương cực tiểu — định nghĩa tổng bình phương sai số</sub> |  |
 | 12 | [Least squares problem — connection to linear regression in statistics](#node-qybrvyy)<br><sub>Bài toán bình phương cực tiểu — liên hệ với hồi quy tuyến tính trong thống kê</sub> |  |
@@ -92,7 +92,7 @@
 #### Extreme cases — geometric intuition for b in C(A) and b ⟂ C(A)
 <sub>Trường hợp đặc biệt — trực giác hình học khi b in C(A) và b ⟂ C(A)</sub>
 
-> ▶ **Video 1/1** bắt đầu ở note này (note 3/40) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/2** bắt đầu ở note này (note 3/40) · [Video 2 ↓](#node-w9nkjfp) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/aqub9celwln.png" width="80%"></kbd></p>
 
@@ -411,42 +411,106 @@
 ###### Least squares problem — motivation: finding the best-fit line
 <sub>Bài toán bình phương cực tiểu — động lực: tìm đường thẳng khớp nhất</sub>
 
+> ▶ **Video 2/2** bắt đầu ở note này (note 9/40) · [↑ Video 1](#node-6a96qa7) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/yntqh9bbw7e.png" width="80%"></kbd></p>
 
+<p align="center"><kbd><img src="assets/qgclcwop5f.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/kv4n05mvqbj.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/fqn3m8qmcv5.png" width="80%"></kbd></p>
+
 > [!NOTE]
-> Tiếp, ta sẽ tiếp tục dùng **projection matrix** để **giải bài
-> toán least square** này: **Tìm đường thẳng** sao cho **giảm
-> thiểu error** khi tìm cách đi qua 3 điểm này
+> Tiếp, ta sẽ tiếp tục dùng **projection matrix** để **giải bài toán least square** này: **Tìm đường thẳng** sao cho **giảm thiểu error** khi tìm cách đi qua 3 điểm này
 >
 >
 >
-> Nhắc lại rằng ta đang ở **trong tình huống** mà **không thể
-> tìm được C,D sao cho đường thẳng đi qua hẳn 3 điểm**.
+> Nhắc lại rằng ta đang ở **trong tình huống** mà **không thể tìm được C,D sao cho đường thẳng đi qua hẳn 3 điểm**.
 >
 >
 >
-> Mà biểu hiện là ta có **Ax=b với A có nhiều row hơn cols
-> (khiến C(A) không bao trùm Rm)** và **b lại không nằm
-> trong cols space**, dẫn đến không thể solve được.
+> Mà biểu hiện là ta có **Ax=b với A có nhiều row hơn cols (khiến C(A) không bao trùm Rm)** và **b lại không nằm trong cols space**, dẫn đến không thể solve được.
 >
 >
 >
-> Nhưng ta sẽ **cố gắng làm tốt nhất có thể**, bằng cách
-> **project b lên colums space của A**, mang ý nghĩa là **tìm
-> điểm p nằm trong C(A) sao cho nó gần nhất với b**.
+> Nhưng ta sẽ **cố gắng làm tốt nhất có thể**, bằng cách **project b lên colums space của A**, mang ý nghĩa là **tìm điểm p nằm trong C(A) sao cho nó gần nhất với b**.
 >
 >
 >
-> Để rồi ta **tìm solution của bài toán Ax̂ = p** (vốn lúc này đã
-> có thể **solvable do p đã nằm trong C(A)**) thì solution đó là
-> một **solution của bài toán gần nhất** với bài toán đầu
-> không thể giải.
+> Để rồi ta **tìm solution của bài toán Ax̂ = p** (vốn lúc này đã có thể **solvable do p đã nằm trong C(A)**) thì solution đó là một **solution của bài toán gần nhất** với bài toán đầu không thể giải.
 >
 >
 >
-> Trong trường hợp này C, D không thể tìm được, thì thông
-> qua việc giải bài toán gần nhất, ta **tìm đường thẳng đi sát
-> nhất** với các điểm, tối thiểu được error
+> Trong trường hợp này C, D không thể tìm được, thì thông qua việc giải bài toán gần nhất, ta **tìm đường thẳng đi sát nhất** với các điểm, tối thiểu được error
+>
+>
+>
+>
+>
+> minimize theo 𝐮 ∈ C(A): 𝐮ᵀ𝐮 - 2𝐛ᵀ𝐮 + 𝐛ᵀ𝐛
+>
+>
+>
+> minimize 𝐱 : f(𝐱) = (1/2)(𝐀𝐱)ᵀ𝐀𝐱 - 𝐛ᵀ(𝐀𝐱) + (1/2)𝐛ᵀ𝐛
+>
+>
+>
+> = (1/2)𝐱ᵀ𝐀ᵀ𝐀𝐱 - 𝐛ᵀ𝐀𝐱 + (1/2)𝐛ᵀ𝐛
+>
+>
+>
+> = (1/2)𝐱ᵀ𝐀ᵀ𝐀𝐱 + (-𝐀ᵀ𝐛)ᵀ𝐱 + (1/2)𝐛ᵀ𝐛
+>
+>
+>
+> Với hàm f(𝐱) = (1/2) 𝐱ᵀ𝐏𝐱 + 𝐪ᵀ𝐱 + r, 𝐏 đối xứng
+>
+>
+>
+> ∇f(𝐱) = 𝐏𝐱 + 𝐪
+>
+>
+>
+> Áp dụng ở đây, ∇f(𝐱) = 𝐀ᵀ𝐀𝐱 - 𝐀ᵀ𝐛
+>
+>
+>
+> Theo điều kiện cần tối ưu bậc nhất:
+>
+>
+>
+> 𝐀ᵀ𝐀𝐱 - 𝐀ᵀ𝐛 = 0
+>
+>
+>
+> ⇔ 𝐀ᵀ𝐀𝐱 = 𝐀ᵀ𝐛
+>
+>
+>
+> Nếu 𝐀 full column rank, giúp 𝐀ᵀ𝐀 invertible, nhân hai vế cho (𝐀ᵀ𝐀)⁻¹
+>
+>
+>
+> (𝐀ᵀ𝐀)⁻¹𝐀ᵀ𝐀𝐱 = (𝐀ᵀ𝐀)⁻¹𝐀ᵀ𝐛
+>
+>
+>
+> ⇔ 𝐈𝐱 = (𝐀ᵀ𝐀)⁻¹𝐀ᵀ𝐛
+>
+>
+>
+> ⇔ 𝐱 = (𝐀ᵀ𝐀)⁻¹𝐀ᵀ𝐛
+>
+>
+>
+> Đó là 𝐱 giúp cho 𝐮 = 𝐀𝐱: là vector trong C(𝐀) mà gần với 𝐛 nhất ⇒ 𝐮 = 𝐩 = 𝐀(𝐀ᵀ𝐀)⁻¹𝐀ᵀ𝐛 chính là hình chiếu vuông góc của 𝐛 lên C(𝐀)
+>
+>
+>
+> ⇒ matrix chiếu 𝐏 = 𝐀(𝐀ᵀ𝐀)⁻¹𝐀ᵀ
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=c83yY6-ViMo)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
@@ -510,33 +574,19 @@
 >
 >
 >
-> Một là, error là **các sai sót khi ta dùng best solution** -
-> least square lin, tức **là phần "sai khác" giữa nó (Ax)** và
-> **giá trị b** thực tế. Ta sẽ định nghĩa error là **tổng bình
-> phương các error**
+> Một là, error là **các sai sót khi ta dùng best solution** - least square, tức **là phần "sai khác" giữa nó (Ax)** và **giá trị b** thực tế. Ta sẽ định nghĩa error là **tổng bình phương các error**
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ⚠️ **88/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **90/100** · ✓ Move on
 >
-> Ghi chép đã nắm bắt chính xác bản chất sai số e là khoảng cách giữa Ax và b, cùng định nghĩa tổng bình phương sai số cần tối thiểu hóa.
->
-> **🟡 Minor issues**
->
-> **1.** *"Thế thì gs cho rằng có 2 hình ảnh để ta **nghĩ về error**. Một là..."*
->
-> Ghi chép mới chỉ dừng lại ở hình ảnh thứ nhất (khoảng cách trên đồ thị dữ liệu giữa các điểm và đường thẳng fitting) mà chưa hoàn thiện hình ảnh thứ hai (hình chiếu vuông góc của vector b lên không gian cột của A trong R^m).
->
-> **2.** *"least square lin"*
->
-> Lỗi chính tả nhỏ (thiếu chữ 'e' trong 'least squares line').
->
+> Ghi chú nắm rất tốt bản chất sai số tổng thể trong bài toán bình phương tối thiểu (least squares) theo góc nhìn sai khác giữa mô hình Ax và dữ liệu thực tế b.
 >
 > **✓ Strengths**
-> - Hiểu đúng bản chất vector sai số e là độ lệch giữa giá trị dự đoán Ax và quan sát thực tế b.
-> - Nắm đúng mục tiêu tối ưu của phương pháp bình phương bé nhất là cực tiểu hóa tổng bình phương các sai số (||e||^2 = e1^2 + e2^2 + e3^2).
+> - Nắm chính xác khái niệm vector sai số e là độ lệch giữa vector dự đoán Ax và vector thực tế b.
+> - Hiểu đúng mục tiêu tối ưu hóa (overall error) là cực tiểu hóa tổng bình phương các sai số thành phần (squared norm ||e||^2 = e_1^2 + e_2^2 + e_3^2).
 >
 > **💡 Deeper notes**
-> - Giáo sư thường phân biệt hai góc nhìn: góc nhìn thứ nhất là fitting đường thẳng qua n điểm trên mặt phẳng R^2 (đo sai số theo phương thẳng đứng), góc nhìn thứ hai là bài toán hình chiếu vuông góc của vector b trong R^m xuống không gian cột C(A).
+> - Bạn mới đề cập đến hình ảnh thứ nhất (góc nhìn đại số/dữ liệu điểm: khoảng cách thẳng đứng từ điểm đến đường thẳng). Hình ảnh thứ hai mà giáo sư Strang thường nhấn mạnh là hình học vector trong R^m: vector b được chiếu trực giao vuông góc lên không gian cột C(A) để tìm nghiệm p = Ax̂ gần nhất.
 
 <br>
 
@@ -939,6 +989,25 @@
 >
 > Hay bằng việc project b lên C(A) để có p và giải hệ phương trình thay thế Ax̂ = p thì solution chính là best solution - là hệ số của đường thẳng đi qua gần nhất với các điểm b (giúp giảm tối thiểu square error)
 
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú nắm rất chắc và sâu sắc mối liên hệ cốt lõi giữa hai góc nhìn: giải tích (đạo hàm riêng cực tiểu hóa tổng bình phương sai số) và đại số tuyến tính (phép chiếu trực giao lên không gian cột C(A)).
+>
+> **🟡 Minor issues**
+>
+> **1.** *"mean square error nhỏ nhất"*
+>
+> Về mặt thuật ngữ chính xác ở bài giảng này, hàm mục tiêu đang xét là tổng bình phương sai số (sum of squared errors: ||Ax - b||^2 = ||e||^2) chứ chưa chia cho số mẫu N để thành sai số toàn phương trung bình (MSE). Dù nghiệm tối ưu (C, D) không đổi giữa hai trường hợp, việc phân biệt rõ hai khái niệm này sẽ chặt chẽ hơn.
+>
+>
+> **✓ Strengths**
+> - Hiểu chính xác bản chất: nghiệm giải từ hệ phương trình đạo hàm riêng triệt tiêu trùng khớp hoàn toàn với nghiệm của hệ phương trình pháp tuyến (normal equations A^T A x̂ = A^T b).
+> - Kết nối trực giác hình học rất tốt: vector p = Ax̂ chính là hình chiếu trực giao của b lên không gian cột C(A), biến bài toán không có nghiệm thành bài toán tìm nghiệm xấp xỉ tốt nhất.
+>
+> **💡 Deeper notes**
+> - Hệ phương trình Ax̂ = p luôn có nghiệm duy nhất khi và chỉ khi các cột của ma trận A độc lập tuyến tính (tức A^T A khả nghịch). Khi đó nghiệm giải ra x̂ = (A^T A)^(-1) A^T b là nghiệm duy nhất.
+
 <br>
 
 <a id="node-078cpvr"></a>
@@ -951,6 +1020,24 @@
 > [!NOTE]
 > Xong, gs giải ra C, D
 
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ⚠️ **70/100** · ✓ Move on
+>
+> Ghi chú đúng về mặt diễn biến bài giảng nhưng quá ngắn gọn, chưa ghi lại kết quả số cụ thể và hệ phương trình chuẩn mà giáo sư đã giải.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"Xong, gs giải ra C, D"*
+>
+> Ghi chú lược bỏ các giá trị nghiệm cụ thể ($D = 1/2, C = 2/3$) và hệ phương trình chuẩn ($3C + 6D = 5$ và $6C + 14D = 11$) từ bài toán bình phương tối thiểu $A^T A \hat{x} = A^T b$.
+>
+>
+> **✓ Strengths**
+> - Theo dõi đúng tiến trình giải bài toán tìm hệ số đường thẳng tối ưu của bài giảng.
+>
+> **💡 Deeper notes**
+> - Hệ phương trình này xuất phát từ phương trình chuẩn (normal equations) $A^T A \hat{x} = A^T b$, dùng để tìm nghiệm bình phương tối thiểu (least squares solution) tối thiểu hóa tổng bình phương phần dư $\|Ax - b\|^2$.
+
 <br>
 
 <a id="node-81mcedt"></a>
@@ -962,6 +1049,24 @@
 
 > [!NOTE]
 > Và ta có hai **coefficient** cho **best line**
+
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ⚠️ **75/100** · ✓ Move on
+>
+> Ghi chú nhận định chính xác rằng đường thẳng tối ưu có hai hệ số cần tìm, tuy nhiên bạn nên bổ sung giá trị cụ thể của hai hệ số này để ghi chép đầy đủ hơn.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"Và ta có hai **coefficient** cho **best line**"*
+>
+> Ghi chú chưa nêu rõ giá trị cụ thể của 2 hệ số (hệ số chặn C = 2/3 và hệ số góc D = 1/2) cũng như phương trình đường thẳng tìm được là 2/3 + 1/2t như trên bảng.
+>
+>
+> **✓ Strengths**
+> - Xác định đúng mô hình đường thẳng tối ưu (best line) quy về việc tìm 2 hệ số tham số (C và D).
+>
+> **💡 Deeper notes**
+> - Hai hệ số C và D được tìm ra bằng cách giải hệ phương trình chuẩn tắc (normal equations) A^T * A * x_hat = A^T * b thu được từ phương pháp bình phương tối thiểu (least squares).
 
 <br>
 
@@ -1049,6 +1154,18 @@
 > **coefficient giúp combine hai cols của A để cho ra
 > vector p**.
 
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú nắm bắt rất chính xác và sâu sắc sự khác biệt cốt lõi giữa hai góc nhìn (bức tranh vector trong không gian R^m và bức tranh đường hồi quy trong R^2) mà Giáo sư Gilbert Strang giảng dạy.
+>
+> **✓ Strengths**
+> - Phân biệt chính xác giữa bức tranh dữ liệu (best line) và bức tranh không gian vector (projection).
+> - Hiểu đúng bản chất của các hệ số C và D là trọng số tổ hợp tuyến tính các cột của ma trận A để tạo ra vector hình chiếu p (p = C*col1 + D*col2).
+>
+> **💡 Deeper notes**
+> - Trong bức tranh vector thuộc R^m (ở đây là R^3), vector quan sát b được chiếu vuông góc lên không gian cột Col(A) để thu được p, còn vector sai số e = b - p nằm trong không gian hạch trái (left nullspace) N(A^T).
+
 <br>
 
 <a id="node-ld4nqy7"></a>
@@ -1077,6 +1194,17 @@
 > Bây giờ gs muốn quay lại **xem xét matrix AᵀA** mà hồi
 > nãy ông nhận định rằng ta sẽ kì vọng nó **invertible**,
 > và xa hơn là **positive definite**
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú nắm bắt chính xác mạch bài giảng và định hướng tiếp theo của giáo sư về các tính chất quan trọng của ma trận AᵀA (khả nghịch và xác định dương).
+>
+> **✓ Strengths**
+> - Xác định đúng trọng tâm chuyển tiếp của bài học hướng về tính chất khả nghịch và xác định dương của AᵀA.
+>
+> **💡 Deeper notes**
+> - Ma trận AᵀA luôn luôn đối xứng và nửa xác định dương (positive semi-definite); điều kiện cần và đủ để AᵀA khả nghịch và trở thành xác định dương (positive definite) là ma trận A phải có các cột độc lập tuyến tính (full column rank).
 
 **🔗 See also:** [Normal equations — symmetry and invertibility of matrix AᵀA](#node-nir3uvv)
 
@@ -1149,6 +1277,26 @@
 >
 >
 > hint search: AᵀA full rank
+
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
+>
+> Ghi chú giải thích rất tốt tư duy logic đằng sau việc tại sao chỉ cần chứng minh x = 0 là đủ để kết luận AᵀA khả nghịch. Chỉ có một điểm nhỏ về mặt lập luận là tính chất 'vuông' (square) mới là điều kiện then chốt kết hợp với full rank để suy ra khả nghịch, chứ không nhất thiết là đối xứng.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"Và vì AᵀA là symmetric, mà lại có mọi cols đều là pivot nữa tức là nó full rank → invertible"*
+>
+> Để một ma trận có mọi cột là pivot (full column rank) trở thành khả nghịch (invertible), điều kiện cốt lõi là ma trận đó phải là ma trận vuông (n × n). Dù AᵀA luôn đối xứng (và ma trận đối xứng thì vuông), nhưng nguyên nhân trực tiếp dẫn tới tính khả nghịch ở đây là do AᵀA vuông và có n pivot.
+>
+>
+> **✓ Strengths**
+> - Hiểu rất rõ mối liên hệ giữa phương trình thuần nhất có nghiệm duy nhất x = 0, nullspace chỉ chứa zero vector, và các cột độc lập tuyến tính.
+> - Lập luận chuẩn xác về việc không có vector tự do / mọi cột đều là cột pivot thì các cột độc lập tuyến tính.
+>
+> **💡 Deeper notes**
+> - Nếu A có kích thước m × n thì AᵀA luôn là ma trận vuông n × n; do đó khi rank(AᵀA) = n (full column rank) thì nó tự động đạt full rank và khả nghịch.
+> - Bước tiếp theo của bài toán (chưa đề cập trong hình) sẽ là nhân xᵀ vào bên trái: xᵀAᵀAx = 0 ⇔ (Ax)ᵀ(Ax) = 0 ⇔ ‖Ax‖² = 0 ⇔ Ax = 0, rồi dùng tính độc lập tuyến tính của các cột của A để suy ra x = 0.
 
 <br>
 
