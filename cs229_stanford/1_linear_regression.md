@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**5 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**5 note · 4 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
@@ -16,13 +16,13 @@
 | 2 | [1.1 LMS Algorithm](#node-hysxlho) | [▶ Video 2](https://www.youtube.com/watch?v=sqzGZXxg4dU)<br><sub>Làm sao suy ra quy tắc cập nhật LMS từ gradient descent? (phần 2)</sub> |
 | 3 | [Batch Gradient Descent Fitting](#node-y3hhliw) | [▶ Video 3](https://youtu.be/7CkjGmaO5UA)<br><sub>Vì sao Stochastic Gradient Descent nhanh hơn Batch Gradient Descent?</sub> |
 | 4 | [1.2 The normal equations](#node-lit3wmx) |  |
-| 5 | [Matrix Derivatives for Normal Equations](#node-pnl1rq5) |  |
+| 5 | [Matrix Derivatives for Normal Equations](#node-pnl1rq5) | [▶ Video 4](https://www.youtube.com/watch?v=kcJ_nArR8b4)<br><sub>Làm sao dùng vi phân ma trận để tìm nghiệm normal equation?</sub> |
 
 ---
 
 <a id="node-lgqrv79"></a>
 
-> ▶ **Video 1/3** bắt đầu ở note này (note 1/5) · [Video 2 ↓](#node-hysxlho) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/4** bắt đầu ở note này (note 1/5) · [Video 2 ↓](#node-hysxlho) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/m28vml7cyeh.png" width="80%"></kbd></p>
 
@@ -167,7 +167,7 @@
 
 ## 1.1 LMS Algorithm
 
-> ▶ **Video 2/3** bắt đầu ở note này (note 2/5) · [↑ Video 1](#node-lgqrv79) · [Video 3 ↓](#node-y3hhliw) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/4** bắt đầu ở note này (note 2/5) · [↑ Video 1](#node-lgqrv79) · [Video 3 ↓](#node-y3hhliw) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/752vt6ztp19.png" width="80%"></kbd></p>
 
@@ -396,7 +396,7 @@
 
 ### Batch Gradient Descent Fitting
 
-> ▶ **Video 3/3** bắt đầu ở note này (note 3/5) · [↑ Video 2](#node-hysxlho) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 3/4** bắt đầu ở note này (note 3/5) · [↑ Video 2](#node-hysxlho) · [Video 4 ↓](#node-pnl1rq5) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/my0s7xs4sgp.png" width="80%"></kbd></p>
 
@@ -442,6 +442,8 @@
 <a id="node-pnl1rq5"></a>
 
 ### Matrix Derivatives for Normal Equations
+
+> ▶ **Video 4/4** bắt đầu ở note này (note 5/5) · [↑ Video 3](#node-y3hhliw) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/qb8iqpvfolc.png" width="80%"></kbd></p>
 
@@ -583,6 +585,8 @@
 >
 >
 > ⇔ 𝛉 = (𝐗ᵀ𝐗)⁻¹𝐗ᵀ𝐲
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=kcJ_nArR8b4)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
