@@ -1,6 +1,6 @@
 {
   "title": "CS229_Stanford",
-  "publishedAt": 1797014641631,
+  "publishedAt": 1797015866359,
   "sections": [
     {
       "title": "📋 Overview",
@@ -23,7 +23,7 @@
       "title": "Vì sao Stochastic Gradient Descent nhanh hơn Batch Gradient Descent?",
       "uploadedAt": 1797012273173,
       "at": [
-        "1.2 The normal equations",
+        "1.1 LMS Algorithm",
         "1 Linear Regression"
       ]
     },
