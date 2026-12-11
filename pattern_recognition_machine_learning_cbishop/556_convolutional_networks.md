@@ -1,6 +1,6 @@
 # 5.5.6 Convolutional networks
 
-📊 **Progress:** `3` Notes | `12` Screenshots | `3` AI Reviews
+📊 **Progress:** `3` Notes | `14` Screenshots | `3` AI Reviews
 
 ---
 
@@ -158,6 +158,10 @@
 <p align="center"><kbd><img src="assets/6os0jq5upi.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/fzjtfv3b8b.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/wb1o3vpx7ae.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/8sx3uzffb5e.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > Theo sau mỗi convolutional layer (lớp tích chập), sẽ là một subsampling layer, (mà người ta có thể gọi là pooling layer): Nó cũng làm tương tự: mỗi unit sẽ tính từ một vùng cục bộ của input (là feature map của conv layer trước đó), nhưng nó không có tính một phép tổng trọng số, mà chỉ là tính trung bình hoặc sau này có thể max pooling - lấy max. 
