@@ -1,6 +1,6 @@
 # 1 Linear Regression
 
-📊 **Progress:** `2` Notes | `8` Screenshots | `2` AI Reviews
+📊 **Progress:** `4` Notes | `17` Screenshots | `4` AI Reviews
 
 ---
 
@@ -8,18 +8,21 @@
 
 ### 🗺️ Bản đồ mục này
 
-**2 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**5 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
 | 1 | [1 Linear Regression](#node-lgqrv79) | [▶ Video 1](https://www.youtube.com/watch?v=9bqQuZJyQdk)<br><sub>Tại sao cực tiểu tổng bình phương sai số tương đương MLE?</sub> |
 | 2 | [1.1 LMS Algorithm](#node-hysxlho) | [▶ Video 2](https://www.youtube.com/watch?v=sqzGZXxg4dU)<br><sub>Làm sao suy ra quy tắc cập nhật LMS từ gradient descent? (phần 2)</sub> |
+| 3 | [Batch Gradient Descent Fitting](#node-y3hhliw) |  |
+| 4 | [1.2 The normal equations](#node-lit3wmx) |  |
+| 5 | [Matrix Derivatives for Normal Equations](#node-pnl1rq5) | [▶ Video 3](https://youtu.be/7CkjGmaO5UA)<br><sub>Vì sao Stochastic Gradient Descent nhanh hơn Batch Gradient Descent?</sub> |
 
 ---
 
 <a id="node-lgqrv79"></a>
 
-> ▶ **Video 1/2** bắt đầu ở note này (note 1/2) · [Video 2 ↓](#node-hysxlho) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/3** bắt đầu ở note này (note 1/5) · [Video 2 ↓](#node-hysxlho) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/m28vml7cyeh.png" width="80%"></kbd></p>
 
@@ -164,7 +167,7 @@
 
 ## 1.1 LMS Algorithm
 
-> ▶ **Video 2/2** bắt đầu ở note này (note 2/2) · [↑ Video 1](#node-lgqrv79) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/3** bắt đầu ở note này (note 2/5) · [↑ Video 1](#node-lgqrv79) · [Video 3 ↓](#node-pnl1rq5) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/752vt6ztp19.png" width="80%"></kbd></p>
 
@@ -283,7 +286,7 @@
 >
 >
 >
-> Vậy: 
+> Vậy:
 >
 >
 >
@@ -303,7 +306,7 @@
 >
 >
 >
-> (toàn bộ vector) 𝛉 := 𝛉 + α(-∇J) = 𝛉 + α Σi (-∇Ji) 
+> (toàn bộ vector) 𝛉 := 𝛉 + α(-∇J) = 𝛉 + α Σi (-∇Ji)
 >
 >
 >
@@ -311,11 +314,11 @@
 >
 >
 >
-> = 𝛉 + α { \[y1 - h(𝐱1)\] 𝐱1 +  \[y2 - h(𝐱2)\] 𝐱2 + ....\]
+> = 𝛉 + α { \[y1 - h(𝐱1)\] 𝐱1 + \[y2 - h(𝐱2)\] 𝐱2 + ....\]
 >
 >
 >
-> = 𝛉 +  α\[y1 - h(𝐱1)\] 𝐱1 +  α\[y2 - h(𝐱2)\] 𝐱2 + ....
+> = 𝛉 + α\[y1 - h(𝐱1)\] 𝐱1 + α\[y2 - h(𝐱2)\] 𝐱2 + ....
 >
 >
 >
@@ -333,7 +336,7 @@
 >
 >
 >
-> J = (1/2) Σi (h(𝐱i) - yi)² 
+> J = (1/2) Σi (h(𝐱i) - yi)²
 >
 >
 >
@@ -384,6 +387,203 @@
 > **💡 Deeper notes**
 > - Quy tắc LMS (Widrow-Hoff) ở trang 2 áp dụng cho từng mẫu (online/stochastic gradient descent), trong khi ở trang 3 tính tổng qua toàn bộ $n$ mẫu là Batch Gradient Descent.
 > - Điều kiện hội tụ của Gradient Descent đối với hàm toàn phương lồi ngặt yêu cầu learning rate $\alpha < 2 / \lambda_{\max}(X^TX)$.
+
+**🔗 See also:** [Matrix Derivatives for Normal Equations](#node-pnl1rq5)
+
+<br>
+
+<a id="node-y3hhliw"></a>
+
+### Batch Gradient Descent Fitting
+
+<p align="center"><kbd><img src="assets/my0s7xs4sgp.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/xoiib7grdy.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/2ebur11geek.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/aqhj1xsdg9g.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Đại ý: nếu dùng gradient từ error của toàn bộ training set để update 𝛉, đó gọi là batch gradient descent.
+>
+>
+>
+> Còn nếu mỗi lần update chỉ dùng gradient của error từ một training sample, thì gọi là stochastic gradient descent.
+>
+>
+>
+> Khi train với large dataset, stochastic GD thường được dùng hơn vì nó tiếp cận vùng gần minimum nhanh hơn, tuy nhược điểm là có thể sẽ không bao giờ hội tụ chính xác về minimum nhưng thường như vậy là đủ tốt rồi. Còn batch gradient decent tuy sẽ đảm bảo hội tụ về minimum nhưng chậm hơn và chi phí tính toán cao hơn khi large dataset.
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú tóm tắt rất chính xác và đầy đủ sự khác biệt cốt lõi giữa Batch Gradient Descent và Stochastic Gradient Descent theo tài liệu học.
+>
+> **✓ Strengths**
+> - Phân biệt chuẩn xác cơ chế cập nhật tham số: BGD dùng toàn bộ tập dữ liệu cho mỗi bước, còn SGD cập nhật ngay trên từng mẫu dữ liệu riêng lẻ.
+> - Nêu bật được đánh đổi thực tế (trade-off) về tốc độ tính toán trên tập dữ liệu lớn và đặc tính hội tụ (SGD dao động quanh cực tiểu thay vì hội tụ tuyệt đối).
+>
+> **💡 Deeper notes**
+> - Để giúp SGD thực sự hội tụ về điểm cực tiểu thay vì dao động mãi xung quanh nó, trong thực tế người ta thường áp dụng kỹ thuật giảm dần tốc độ học (learning rate decay / annealing) theo thời gian.
+
+<br>
+
+<a id="node-lit3wmx"></a>
+
+## 1.2 The normal equations
+
+<br>
+
+<a id="node-pnl1rq5"></a>
+
+### Matrix Derivatives for Normal Equations
+
+> ▶ **Video 3/3** bắt đầu ở note này (note 5/5) · [↑ Video 2](#node-hysxlho) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
+<p align="center"><kbd><img src="assets/qb8iqpvfolc.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/z8gzjcknoki.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/hmt4c85k3tn.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/kn69tek789b.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/wiy8xvh7o6o.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> J(𝛉) = (1/2) Σi (hi - yi)² = Σi Ji(𝛉)
+>
+>
+>
+> Xét Σi (ui)² = ||𝐮||² = 𝐮ᵀ𝐮
+>
+>
+>
+> ⇒ Σi (hi - yi)² = ||𝐡 - 𝐲||² = (𝐡 - 𝐲)ᵀ(𝐡 - 𝐲)
+>
+>
+>
+> với 𝐲 = (y1, y2,....)ᵀ
+>
+>
+>
+> và 𝐡 = (h1, h2,....)ᵀ = (h(𝐱1), h(𝐱2),...)ᵀ
+>
+>
+>
+> = (𝛉ᵀ𝐱1, 𝛉ᵀ𝐱2,...)ᵀ = 𝐗𝛉
+>
+>
+>
+> Nên J(𝛉) = (1/2)(𝐗𝛉 - 𝐲)ᵀ(𝐗𝛉 - 𝐲)
+>
+>
+>
+> biến đổi tí xíu 
+>
+>
+>
+>  J(𝛉) = (1/2) 𝛉ᵀ𝐗ᵀ𝐗𝛉 - 𝐲ᵀ𝐗𝛉 + (1/2)(𝐲ᵀ𝐲)
+>
+>
+>
+> Xét dạng tổng quát của hàm bậc hai đa biến:
+>
+>
+>
+> f(𝐱) = (1/2)𝐱ᵀ𝐏𝐱 + 𝐪ᵀ𝐱 + r
+>
+>
+>
+> ∇f(𝐱):
+>
+>
+>
+> df = f(𝐱 + d𝐱) - f(𝐱)
+>
+>
+>
+> = \[(1/2)(𝐱 + d𝐱)ᵀ𝐏(𝐱 + d𝐱) + 𝐪ᵀ(𝐱 + d𝐱) + r\] - (1/2)𝐱ᵀ𝐏𝐱 - 𝐪ᵀ𝐱 - r
+>
+>
+>
+> = \[(1/2)(𝐱ᵀ𝐏 + d𝐱ᵀ𝐏)(𝐱 + d𝐱) + 𝐪ᵀ(𝐱 + d𝐱) + r\] - (1/2)𝐱ᵀ𝐏𝐱 - 𝐪ᵀ𝐱 - r
+>
+>
+>
+> = \[(1/2)(𝐱ᵀ𝐏𝐱 + (d𝐱ᵀ𝐏𝐱)ᵀ + 𝐱ᵀ𝐏d𝐱 + d𝐱ᵀ𝐏d𝐱) + 𝐪ᵀ𝐱 + 𝐪ᵀd𝐱 + r\] - (1/2)𝐱ᵀ𝐏𝐱 - 𝐪ᵀ𝐱 - r
+>
+>
+>
+> = (1/2)(𝐱ᵀ𝐏𝐱 + 𝐱ᵀ(𝐏ᵀ + 𝐏)d𝐱 + d𝐱ᵀ𝐏d𝐱) + 𝐪ᵀd𝐱 - (1/2)𝐱ᵀ𝐏𝐱 
+>
+>
+>
+> = (1/2)(𝐱ᵀ𝐏𝐱 + 𝐱ᵀ(𝐏ᵀ + 𝐏)d𝐱) + 𝐪ᵀd𝐱 - (1/2)𝐱ᵀ𝐏𝐱  (bỏ hạng tử bậc cao của d𝐱)
+>
+>
+>
+> = (1/2)(𝐱ᵀ𝐏𝐱) + (1/2)𝐱ᵀ(𝐏ᵀ + 𝐏)d𝐱) + 𝐪ᵀd𝐱 - (1/2)𝐱ᵀ𝐏𝐱
+>
+>
+>
+> = (1/2)𝐱ᵀ(𝐏ᵀ + 𝐏)d𝐱) + 𝐪ᵀd𝐱 
+>
+>
+>
+> = \[(1/2)(𝐏 + 𝐏ᵀ)𝐱 + 𝐪\]ᵀd𝐱 
+>
+>
+>
+> ⇒ ∇f(𝐱) = (1/2)(𝐏 + 𝐏ᵀ)𝐱 + 𝐪
+>
+>
+>
+> nếu 𝐏 đối xứng, ∇f(𝐱) = 𝐏𝐱 + 𝐪
+>
+>
+>
+> f(𝐱) = (1/2)𝐱ᵀ𝐏𝐱 + 𝐪ᵀ𝐱 + r
+>
+>
+>
+> Áp dụng  J(𝛉) = (1/2) 𝛉ᵀ𝐗ᵀ𝐗𝛉 + (-𝐗ᵀ𝐲)ᵀ𝛉 + (1/2)(𝐲ᵀ𝐲)
+>
+>
+>
+> ⇒ ∇J(𝛉) = 𝐗ᵀ𝐗𝛉 - 𝐗ᵀ𝐲
+>
+>
+>
+> ---
+>
+>
+>
+> Theo điều kiện cần tối ưu bậc nhất:
+
+📹 [Xem video trên YouTube](https://youtu.be/7CkjGmaO5UA)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
+>
+> Ghi chú đã biểu diễn rất tốt việc vector hóa hàm mất mát J(θ) từ dạng tổng sang dạng ma trận/vector và hình vẽ minh họa phép nhân ma trận Xθ rất trực quan.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"Σi (hi - ui)² = ||𝐡 - 𝐲||²"*
+>
+> Có một lỗi nhỏ ở ký hiệu biến: vế trái viết nhầm 'ui' thay vì 'yi', mặc dù sau đó bạn đã viết đúng thành ||h - y||².
+>
+>
+> **✓ Strengths**
+> - Bạn đã hiểu bản chất việc chuyển đổi tổng bình phương sai số thành chuẩn Euclid bậc hai và dạng tích vô hướng uᵀu.
+> - Hình vẽ tay minh họa rõ ràng cách ma trận thiết kế X nhân với vector trọng số θ để cho ra vector dự đoán h.
+>
+> **💡 Deeper notes**
+> - Theo quy ước trong tài liệu, vector đặc trưng của mẫu thứ i thường là vector cột x^(i), do đó mỗi hàng của X là (x^(i))ᵀ và h_θ(x^(i)) = (x^(i))ᵀθ = θᵀx^(i).
+
+**🔗 See also:** [1.1 LMS Algorithm](#node-hysxlho)
 
 <br>
 
