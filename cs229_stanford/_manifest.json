@@ -1,6 +1,6 @@
 {
   "title": "CS229_Stanford",
-  "publishedAt": 1796890706488,
+  "publishedAt": 1797014641631,
   "sections": [
     {
       "title": "📋 Overview",
@@ -11,13 +11,22 @@
     {
       "title": "1 Linear Regression",
       "path": "cs229_stanford/1_linear_regression.md",
-      "noteCount": 2,
-      "imageCount": 8
+      "noteCount": 4,
+      "imageCount": 17
     }
   ],
-  "totalNotes": 3,
-  "totalImages": 9,
+  "totalNotes": 5,
+  "totalImages": 18,
   "videos": [
+    {
+      "id": "7CkjGmaO5UA",
+      "title": "Vì sao Stochastic Gradient Descent nhanh hơn Batch Gradient Descent?",
+      "uploadedAt": 1797012273173,
+      "at": [
+        "1.2 The normal equations",
+        "1 Linear Regression"
+      ]
+    },
     {
       "id": "sqzGZXxg4dU",
       "title": "Làm sao suy ra quy tắc cập nhật LMS từ gradient descent?",
