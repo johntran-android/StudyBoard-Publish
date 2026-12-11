@@ -1,6 +1,6 @@
 {
   "title": "CS229_Stanford",
-  "publishedAt": 1797015866359,
+  "publishedAt": 1797018877386,
   "sections": [
     {
       "title": "📋 Overview",
@@ -18,6 +18,15 @@
   "totalNotes": 5,
   "totalImages": 18,
   "videos": [
+    {
+      "id": "kcJ_nArR8b4",
+      "title": "Làm sao dùng vi phân ma trận để tìm nghiệm normal equation?",
+      "uploadedAt": 1797015918999,
+      "at": [
+        "1.2 The normal equations",
+        "1 Linear Regression"
+      ]
+    },
     {
       "id": "7CkjGmaO5UA",
       "title": "Vì sao Stochastic Gradient Descent nhanh hơn Batch Gradient Descent?",
