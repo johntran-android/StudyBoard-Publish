@@ -1,6 +1,6 @@
 # 2.3.3 Bayes's theorem for Gaussian variables
 
-📊 **Progress:** `6` Notes | `9` Screenshots | `4` AI Reviews
+📊 **Progress:** `6` Notes | `9` Screenshots | `5` AI Reviews
 
 ---
 
@@ -549,7 +549,18 @@
 >
 > Và tóm tắt lại các kết quả ta đã tự làm trong bảng sau.
 
-**🔗 See also:** [Posterior distribution — derivation: conjugate Gaussian update](./331_bayesian_linear_regression.md#node-fv65lte) · [3.3.2 Predictive distribution](./332_predictive_distribution.md#node-wdjepxb) · [Marginal likelihood — definition and integral over parameters](./351_evaluation_of_the_evidence_function.md#node-u15ayc8)
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú nắm rất chính xác góc nhìn Bayes đối với phân phối biên duyên (prior) và phân phối có điều kiện (posterior) dựa trên tài liệu tham khảo.
+>
+> **✓ Strengths**
+> - Diễn giải chuẩn xác p(x) đóng vai trò là phân phối tiên nghiệm (prior) và p(x|y) là phân phối hậu nghiệm (posterior) khi quan sát được y theo định lý Bayes.
+>
+> **💡 Deeper notes**
+> - Dưới góc nhìn Bayes đầy đủ, phân phối có điều kiện p(y|x) chính là thành phần likelihood (hàm hợp lý) giúp cập nhật từ prior p(x) sang posterior p(x|y).
+
+**🔗 See also:** [Posterior distribution — derivation: conjugate Gaussian update](./331_bayesian_linear_regression.md#node-fv65lte) · [3.3.2 Predictive distribution](./332_predictive_distribution.md#node-wdjepxb) · [Marginal likelihood — definition and integral over parameters](./351_evaluation_of_the_evidence_function.md#node-u15ayc8) · [Linear-Gaussian Approximation via Taylor Expansion](./57_bayesian_neural_networks.md#node-ivyl9h8)
 
 <br>
 
