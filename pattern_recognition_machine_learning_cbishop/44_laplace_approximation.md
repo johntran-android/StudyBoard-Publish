@@ -380,7 +380,7 @@
 > **💡 Deeper notes**
 > - Số hạng đạo hàm bậc nhất triệt tiêu vì theo quy tắc chuỗi ∇ ln f(z₀) = ∇f(z₀)/f(z₀) = 0 khi ∇f(z₀) = 0.
 
-**🔗 See also:** [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj) · [Normalizing constant — derivation via Laplace approximation](./441_model_comparison_and_bic.md#node-lln8f53) · [Gaussian Approximation to Posterior](./57_bayesian_neural_networks.md#node-q7v0xpl)
+**🔗 See also:** [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj) · [Normalizing constant — derivation via Laplace approximation](./441_model_comparison_and_bic.md#node-lln8f53) · [Gaussian Approximation to Posterior](./571_bayesian_neural_networks.md#node-q7v0xpl)
 
 <br>
 
