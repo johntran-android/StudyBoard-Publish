@@ -385,7 +385,7 @@
 >
 >
 >
-> Từ đó, đổi biến 𝐗 = A𝐙 + **μ** để E𝐗 = μ và covariance matrix Cov(𝐗) = Σ
+> Từ đó, đổi biến 𝐗 = A𝐙 + 𝛍 để E𝐗 = μ và covariance matrix Cov(𝐗) = Σ
 >
 >
 >
@@ -449,7 +449,7 @@
 >
 >
 >
-> Đổi biến 𝐗 = g(𝐙) = **AZ** + **μ** với **Σ = AA**ᵀ là covariance matrix mong muốn, **μ** là vector \[μ1, ...,μn\]. Và ta sẽ xây dựng pdf của 𝐗, mà ta cho rằng nó sẽ chính là pdf của multivariate Normal(**μ**, **Σ**)
+> Đổi biến 𝐗 = g(𝐙) = **AZ** + 𝛍 với **Σ = AA**ᵀ là covariance matrix mong muốn, 𝛍 là vector \[μ1, ...,μn\]. Và ta sẽ xây dựng pdf của 𝐗, mà ta cho rằng nó sẽ chính là pdf của multivariate Normal(𝛍, **Σ**)
 >
 >
 >
@@ -461,7 +461,7 @@
 >
 >
 >
-> 2. Mean và covariance có phải là **μ** và **Σ** không.
+> 2. Mean và covariance có phải là 𝛍 và **Σ** không.
 >
 >
 >
@@ -473,7 +473,7 @@
 >
 >
 >
-> Với 𝐗 = **AZ** + **μ**, Xi = \[hàng i của A\]ᵀZ + μi
+> Với 𝐗 = **AZ** + 𝛍, Xi = \[hàng i của A\]ᵀZ + μi
 >
 >
 >
@@ -597,7 +597,7 @@
 >
 >
 >
-> Với Xi \~ normal(μi, Σj aij) ⇨ E\[𝐗\] = \[EX1,...EXd\] = \[μ1, ..μd\] = **μ**.
+> Với Xi \~ normal(μi, Σj aij) ⇨ E\[𝐗\] = \[EX1,...EXd\] = \[μ1, ..μd\] = 𝛍.
 >
 >
 >
@@ -609,7 +609,7 @@
 >
 >
 >
-> = E\[(A𝐙 + **μ** - **μ**)((A𝐙 + **μ**)ᵀ - **μ**ᵀ)\]
+> = E\[(A𝐙 + 𝛍 - 𝛍)((A𝐙 + 𝛍)ᵀ - 𝛍ᵀ)\]
 >
 >
 >
@@ -645,7 +645,7 @@
 >
 >
 >
-> Tới đây ta đã chứng minh xong 𝐗 sẽ là normal(**μ**, **Σ**). Việc bây giờ là xây dựng pdf của X
+> Tới đây ta đã chứng minh xong 𝐗 sẽ là normal(𝛍, **Σ**). Việc bây giờ là xây dựng pdf của X
 >
 >
 >
@@ -753,19 +753,19 @@
 >
 >
 >
-> Với 𝐱 = A𝐳 + **μ** ⇨ z = A⁻¹𝐱 - A⁻¹**μ**
+> Với 𝐱 = A𝐳 + 𝛍 ⇨ z = A⁻¹𝐱 - A⁻¹𝛍
 >
 >
 >
-> ⇨ 𝐳ᵀ𝐳 = (A⁻¹𝐱 - A⁻¹**μ**)ᵀ(A⁻¹𝐱 - A⁻¹**μ**)
+> ⇨ 𝐳ᵀ𝐳 = (A⁻¹𝐱 - A⁻¹𝛍)ᵀ(A⁻¹𝐱 - A⁻¹𝛍)
 >
 >
 >
-> = (𝐱ᵀA⁻¹ - **μ**ᵀA⁻¹ᵀ)(A⁻¹𝐱 - A⁻¹**μ**)
+> = (𝐱ᵀA⁻¹ - 𝛍ᵀA⁻¹ᵀ)(A⁻¹𝐱 - A⁻¹𝛍)
 >
 >
 >
-> = 𝐱ᵀA⁻¹ᵀA⁻¹𝐱 - **μ**ᵀA⁻¹ᵀA⁻¹𝐱 - 𝐱ᵀA⁻¹ᵀA⁻¹**μ** + **μ**ᵀA⁻¹ᵀA⁻¹**μ**
+> = 𝐱ᵀA⁻¹ᵀA⁻¹𝐱 - 𝛍ᵀA⁻¹ᵀA⁻¹𝐱 - 𝐱ᵀA⁻¹ᵀA⁻¹𝛍 + 𝛍ᵀA⁻¹ᵀA⁻¹𝛍
 >
 >
 >
@@ -781,35 +781,35 @@
 >
 >
 >
-> ⇨ A⁻¹ᵀA⁻¹ = (Aᵀ)⁻¹A⁻¹ = (AAᵀ)⁻¹ = Σ⁻¹
+> ⇨ A⁻¹ᵀA⁻¹ = (Aᵀ)⁻¹A⁻¹ = (AAᵀ)⁻¹ = 𝚺⁻¹
 >
 >
 >
-> ⇨ 𝐱ᵀA⁻¹ᵀA⁻¹𝐱 - μTA⁻¹ᵀA⁻¹𝐱 - 𝐱ᵀA⁻¹ᵀA⁻¹**μ** + **μ**ᵀA⁻¹ᵀA⁻¹**μ**
+> ⇨ 𝐱ᵀA⁻¹ᵀA⁻¹𝐱 - μTA⁻¹ᵀA⁻¹𝐱 - 𝐱ᵀA⁻¹ᵀA⁻¹𝛍 + 𝛍ᵀA⁻¹ᵀA⁻¹𝛍
 >
 >
 >
-> = (𝐱ᵀ - μT)Σ⁻¹𝐱 - (𝐱ᵀ- **μ**ᵀ)Σ⁻¹**μ**
+> = (𝐱ᵀ - μT)𝚺⁻¹𝐱 - (𝐱ᵀ- 𝛍ᵀ)𝚺⁻¹𝛍
 >
 >
 >
-> = (𝐱ᵀ - **μ**ᵀ)(Σ⁻¹𝐱 - Σ⁻¹**μ**)
+> = (𝐱ᵀ - 𝛍ᵀ)(𝚺⁻¹𝐱 - 𝚺⁻¹𝛍)
 >
 >
 >
-> = (𝐱ᵀ - **μ**ᵀ)Σ⁻¹(𝐱 - **μ**)
+> = (𝐱ᵀ - 𝛍ᵀ)𝚺⁻¹(𝐱 - 𝛍)
 >
 >
 >
-> = (𝐱 - **μ**)ᵀΣ⁻¹(𝐱 - **μ**)
+> = (𝐱 - 𝛍)ᵀ𝚺⁻¹(𝐱 - 𝛍)
 >
 >
 >
-> Vậy f𝐗(𝐱) = \[(2π)^-d/2\] exp\[-(𝐱 - **μ**)ᵀΣ⁻¹(𝐱 - **μ**)/2\] \[1 / |det A|\]
+> Vậy f𝐗(𝐱) = \[(2π)^-d/2\] exp\[-(𝐱 - 𝛍)ᵀ𝚺⁻¹(𝐱 - 𝛍)/2\] \[1 / |det A|\]
 >
 >
 >
-> = \[(2π)^-d/2\] \[1/|det A|\] exp\[-(𝐱 - **μ**)ᵀΣ⁻¹(𝐱 - **μ**)/2\]
+> = \[(2π)^-d/2\] \[1/|det A|\] exp\[-(𝐱 - 𝛍)ᵀ𝚺⁻¹(𝐱 - 𝛍)/2\]
 >
 >
 >
@@ -857,7 +857,7 @@
 >
 >
 >
-> Và kết quả cuối cùng là f𝐗(𝐱) = \[(2π)^-d/2\] \[1/(det Σ)^1/2\] exp\[-(𝐱 - **μ**)ᵀΣ⁻¹(𝐱 - **μ**)/2\]
+> Và kết quả cuối cùng là f𝐗(𝐱) = \[(2π)^-d/2\] \[1/(det Σ)^1/2\] exp\[-(𝐱 - 𝛍)ᵀ𝚺⁻¹(𝐱 - 𝛍)/2\]
 >
 >
 >
@@ -869,7 +869,7 @@
 >
 >
 >
-> \[(2π)^-D/2\] \[1/|Σ|^1/2\] exp\[-(𝐱 - **μ**)ᵀΣ⁻¹(𝐱 - μ)/2\]
+> \[(2π)^-D/2\] \[1/|Σ|^1/2\] exp\[-(𝐱 - 𝛍)ᵀ𝚺⁻¹(𝐱 - μ)/2\]
 >
 >
 >
@@ -907,7 +907,7 @@
 > **💡 Deeper notes**
 > - Khi Σ là ma trận hiệp phương sai thực, đối xứng và xác định dương (positive definite), ta luôn tồn tại duy nhất ma trận tam giác dưới A với đường chéo dương sao cho Σ = AAᵀ (đây chính là phân rã Cholesky). Nếu Σ chỉ là nửa xác định dương (positive semi-definite / suy biến), det(Σ) = 0 và phân phối chuẩn nhiều chiều không có dạng hàm mật độ thông thường trên R^D (phân phối suy biến).
 
-**🔗 See also:** [Marginal likelihood — definition and integral over parameters](./351_evaluation_of_the_evidence_function.md#node-u15ayc8) · [Log marginal likelihood — step 2/2: gaussian integration](./351_evaluation_of_the_evidence_function.md#node-ddcs0pi) · [Effective parameters γ — likelihood contours in eigenvector coordinates](./353_effective_number_of_parameters.md#node-2wanjgv) · [Exercise 3.6 — MLE derivation for matrix parameter W](./37_exercises.md#node-cq8t94f) · [Exercise 3.7 — derivation via completing the square](./37_exercises.md#node-97teyoh) · [Shared covariance — two-class linear boundary derivation](./421_continuous_inputs.md#node-gsbsdud) · [Class means — derivation: maximizing likelihood for μ1](./422_maximum_likelihood_solution.md#node-71dks0j) · [Multiclass logistic model — generative motivation and softmax posterior](./434_multiclass_logistic_regression.md#node-fbzfqyw) · [Laplace derivation — derivation (2/2): multivariate extension](./44_laplace_approximation.md#node-x9ndslg) · [Normalizing constant — derivation via Laplace approximation](./441_model_comparison_and_bic.md#node-lln8f53) · [Regression error — maximum likelihood estimate of noise precision](./52_training.md#node-8uvuv10) · [Mixture density networks — training: negative log-likelihood error function](./56_mixture_density_networks.md#node-zbmbv9s) · [Bayesian Treatment of Neural Networks](./57_bayesian_neural_networks.md#node-ltn2u8d)
+**🔗 See also:** [Marginal likelihood — definition and integral over parameters](./351_evaluation_of_the_evidence_function.md#node-u15ayc8) · [Log marginal likelihood — step 2/2: gaussian integration](./351_evaluation_of_the_evidence_function.md#node-ddcs0pi) · [Effective parameters γ — likelihood contours in eigenvector coordinates](./353_effective_number_of_parameters.md#node-2wanjgv) · [Exercise 3.6 — MLE derivation for matrix parameter W](./37_exercises.md#node-cq8t94f) · [Exercise 3.7 — derivation via completing the square](./37_exercises.md#node-97teyoh) · [Shared covariance — two-class linear boundary derivation](./421_continuous_inputs.md#node-gsbsdud) · [Class means — derivation: maximizing likelihood for μ1](./422_maximum_likelihood_solution.md#node-71dks0j) · [Multiclass logistic model — generative motivation and softmax posterior](./434_multiclass_logistic_regression.md#node-fbzfqyw) · [Laplace derivation — derivation (2/2): multivariate extension](./44_laplace_approximation.md#node-x9ndslg) · [Normalizing constant — derivation via Laplace approximation](./441_model_comparison_and_bic.md#node-lln8f53) · [Regression error — maximum likelihood estimate of noise precision](./52_training.md#node-8uvuv10) · [Mixture density networks — training: negative log-likelihood error function](./56_mixture_density_networks.md#node-zbmbv9s) · [Bayesian Treatment of Neural Networks](./571_bayesian_neural_networks.md#node-ltn2u8d)
 
 <br>
 
@@ -947,14 +947,14 @@
 >
 >
 >
-> Hồi nãy, khi xây dựng công thức multivariate Gaussian (**μ**, **Σ**), mình đã bắt đầu với
+> Hồi nãy, khi xây dựng công thức multivariate Gaussian (𝛍, **Σ**), mình đã bắt đầu với
 > 𝐙 = (Z1,...ZD) là random variable vector, với Zi ~ normal(0,1). Để rồi đổi biến với X =
-> A𝐙 + **μ** ta có 𝐗 là vector (X1,...XD)
+> A𝐙 + 𝛍 ta có 𝐗 là vector (X1,...XD)
 >
 >
 >
 > Thế thì theo đó (x1,...xD) đúng là một observed value của 𝐗, là một R-D dimensional
-> random variable vector ~ Normal(**μ**, **Σ**).
+> random variable vector ~ Normal(𝛍, **Σ**).
 >
 >
 >
@@ -1512,7 +1512,7 @@
 >
 >
 >
-> ⇔ (Σixi-nμ) = 0 ⇔ Σixi = nμ ⇔ μ =Σixi/n ⇨ μ = xbar
+> ⇔ (Σixi-nμ) = 0 ⇔ Σixi = nμ ⇔ μ =Σixi/n ⇨ μ = X̄
 >
 >
 >
@@ -1520,35 +1520,35 @@
 >
 >
 >
-> Thay μ = xbar
+> Thay μ = X̄
 >
 >
 >
-> ⇔ -(1/2σ⁴) n σ² - (1/2σ⁴) [Σi-(xi - xbar)²] = 0
+> ⇔ -(1/2σ⁴) n σ² - (1/2σ⁴) [Σi-(xi - X̄)²] = 0
 >
 >
 >
-> ⇔ -(1/2σ⁴) [n σ² + Σi-(xi - xbar)²] = 0
+> ⇔ -(1/2σ⁴) [n σ² + Σi-(xi - X̄)²] = 0
 >
 >
 >
-> ⇨ n σ² + Σi-(xi - xbar)² = 0
+> ⇨ n σ² + Σi-(xi - X̄)² = 0
 >
 >
 >
-> ⇔ n σ² = Σi(xi - xbar)²
+> ⇔ n σ² = Σi(xi - X̄)²
 >
 >
 >
-> ⇔ σ² = Σi(xi - xbar)² / n
+> ⇔ σ² = Σi(xi - X̄)² / n
 >
 >
 >
-> Và đây chính là công thức **biased sample variance**: [Σi (Xi - Xbar)²] / n
+> Và đây chính là công thức **biased sample variance**: [Σi (Xi - X̄)²] / n
 >
 >
 >
-> vs **unbiased sample variance** S² = [Σi (Xi - Xbar)²] / (n - 1)
+> vs **unbiased sample variance** S² = [Σi (Xi - X̄)²] / (n - 1)
 >
 >
 >
@@ -1575,12 +1575,12 @@
 >
 >
 >
-> μ_ML(𝐗) = Xbar, sample mean
+> μ_ML(𝐗) = X̄, sample mean
 >
 >
 >
-> (Mình cũng có thể viết Xbar(𝐗), viết vậy để nhớ trong Casella từng nói, Xbar chỉ là viết tắt của
-> Xbar(𝐗) vì nó là một hàm của sample 𝐗)
+> (Mình cũng có thể viết X̄(𝐗), viết vậy để nhớ trong Casella từng nói, X̄ chỉ là viết tắt của
+> X̄(𝐗) vì nó là một hàm của sample 𝐗)
 >
 >
 >
@@ -1592,7 +1592,7 @@
 >
 >
 >
-> (σ²)_ml = [Σi (Xi - Xbar)²] / n
+> (σ²)_ml = [Σi (Xi - X̄)²] / n
 >
 >
 >
@@ -1626,8 +1626,8 @@
 
 > [!NOTE]
 > Đạon này ông nói về việc MLE có những hạn chế. Cụ thể là như mình vừa làm
-> xong, μ_ML(𝐗) = Xbar, theo Casella đã biết, gọi là unbiased estimator của
-> μ, còn (σ²)_ML(𝐗) = (1/n) Σi (Xi - Xbar)² thì lại là biased estimator của σ².
+> xong, μ_ML(𝐗) = X̄, theo Casella đã biết, gọi là unbiased estimator của
+> μ, còn (σ²)_ML(𝐗) = (1/n) Σi (Xi - X̄)² thì lại là biased estimator của σ².
 >
 >
 >
@@ -1653,7 +1653,7 @@
 >
 >
 >
-> Nên Bias_μ[Xbar] = E_μ,σ²[Xbar] - μ = E_μ[(ΣiXi)/n] - μ 
+> Nên Bias_μ[X̄] = E_μ,σ²[X̄] - μ = E_μ[(ΣiXi)/n] - μ 
 >
 >
 >
@@ -1661,7 +1661,7 @@
 >
 >
 >
-> = (Σiμ) /n - μ = μ - μ = 0 Do đó **Xbar** là **unbiased** **estimator của μ** 
+> = (Σiμ) /n - μ = μ - μ = 0 Do đó **X̄** là **unbiased** **estimator của μ** 
 >
 >
 >
@@ -1669,11 +1669,11 @@
 >
 >
 >
-> Bias_σ²[(σ²)_ML] = E_μ,σ²[(1/n) Σi (Xi - Xbar)²] - σ²
+> Bias_σ²[(σ²)_ML] = E_μ,σ²[(1/n) Σi (Xi - X̄)²] - σ²
 >
 >
 >
-> Để tính kì vọng của (1/n) Σi (Xi - Xbar)², theo sách Casella, sẽ 
+> Để tính kì vọng của (1/n) Σi (Xi - X̄)², theo sách Casella, sẽ 
 >
 >
 >
@@ -1681,48 +1681,48 @@
 >
 >
 >
-> Σi (xi - a)² = Σi (xi - xbar + xbar - a)² 
+> Σi (xi - a)² = Σi (xi - X̄ + X̄ - a)² 
 >
 >
 >
-> = Σi [(xi - xbar)² + 2(xi - xbar)(xbar - a) + (xbar - a)²]
+> = Σi [(xi - X̄)² + 2(xi - X̄)(X̄ - a) + (X̄ - a)²]
 >
 >
 >
-> =  Σi (xi - xbar)² + 2Σi [(xi - xbar)(xbar - a)] + Σi (xbar - a)²
+> =  Σi (xi - X̄)² + 2Σi [(xi - X̄)(X̄ - a)] + Σi (X̄ - a)²
 >
 >
 >
-> =  Σi (xi - xbar)² + 2(xbar - a) Σi [(xi - xbar)] + Σi (xbar - a)²
+> =  Σi (xi - X̄)² + 2(X̄ - a) Σi [(xi - X̄)] + Σi (X̄ - a)²
 >
 >
 >
-> =  Σi (xi - xbar)² + 2(xbar - a) [(n xbar - n xbar)] + Σi (xbar - a)²
+> =  Σi (xi - X̄)² + 2(X̄ - a) [(n X̄ - n X̄)] + Σi (X̄ - a)²
 >
 >
 >
-> =  Σi (xi - xbar)² + 2(xbar - a) * 0 + Σi (xbar - a)²
+> =  Σi (xi - X̄)² + 2(X̄ - a) * 0 + Σi (X̄ - a)²
 >
 >
 >
-> =  Σi (xi - xbar)² + Σi (xbar - a)²
+> =  Σi (xi - X̄)² + Σi (X̄ - a)²
 >
 >
 >
-> Viết lại: Σi (xi - a)² = Σi (xi - xbar)² + Σi (xbar - a)²
+> Viết lại: Σi (xi - a)² = Σi (xi - X̄)² + Σi (X̄ - a)²
 >
 >
 >
-> Từ đây, nếu muốn cái này nhỏ nhất thì a chính là xbar, đó là ý a) của Thereom
+> Từ đây, nếu muốn cái này nhỏ nhất thì a chính là X̄, đó là ý a) của Thereom
 > 5.2.4 Casella
 >
 >
 >
-> Và áp dụng a = 0, thì ta sẽ có công thức: Σi (xi)² = Σi (xi - xbar)² + Σi (xbar)²
+> Và áp dụng a = 0, thì ta sẽ có công thức: Σi (xi)² = Σi (xi - X̄)² + Σi (X̄)²
 >
 >
 >
-> ⇔ Σi (xi - xbar)² = Σi (xi)² - Σi (xbar)², đây là ý b) của Theorem 5.2.4 Casella.
+> ⇔ Σi (xi - X̄)² = Σi (xi)² - Σi (X̄)², đây là ý b) của Theorem 5.2.4 Casella.
 >
 >
 >
@@ -1730,23 +1730,23 @@
 >
 >
 >
-> Như vậy E[(1/n) Σi (Xi - Xbar)²]
+> Như vậy E[(1/n) Σi (Xi - X̄)²]
 >
 >
 >
-> = E[(1/n) [Σi (Xi)² - Σi (Xbar)²]]
+> = E[(1/n) [Σi (Xi)² - Σi (X̄)²]]
 >
 >
 >
-> = (1/n) E[Σi (Xi)² - Σi (Xbar)²] | linearity E[cX] = cEX
+> = (1/n) E[Σi (Xi)² - Σi (X̄)²] | linearity E[cX] = cEX
 >
 >
 >
-> = (1/n) [Σi E(Xi)² - Σi E(Xbar)²] | linearity E[X + Y] = EX + EY (1)
+> = (1/n) [Σi E(Xi)² - Σi E(X̄)²] | linearity E[X + Y] = EX + EY (1)
 >
 >
 >
-> Tới đây ta cần E(Xi)² và E(Xbar)²
+> Tới đây ta cần E(Xi)² và E(X̄)²
 >
 >
 >
@@ -1766,23 +1766,23 @@
 >
 >
 >
-> Tương tự E(Xbar)² = Var(Xbar) + [E(Xbar)]²
+> Tương tự E(X̄)² = Var(X̄) + [E(X̄)]²
 >
 >
 >
-> Với Xbar, Casella cho ta theorem 5.2.6:
+> Với X̄, Casella cho ta theorem 5.2.6:
 >
 >
 >
-> EXbar = μ, Var(Xbar) = σ²/n, chứng minh dễ:
+> EX̄ = μ, Var(X̄) = σ²/n, chứng minh dễ:
 >
 >
 >
-> EXbar = E[(Σi Xi) / n] = (Σi EXi) / n = n μ / n = μ 
+> EX̄ = E[(Σi Xi) / n] = (Σi EXi) / n = n μ / n = μ 
 >
 >
 >
-> Var[Xbar] = E[Xbar - EXbar]² = E[Xbar - μ]² = E[(Σi Xi) / n - μ]²
+> Var[X̄] = E[X̄ - EX̄]² = E[X̄ - μ]² = E[(Σi Xi) / n - μ]²
 >
 >
 >
@@ -1806,7 +1806,7 @@
 >
 >
 >
-> ⇨ E(Xbar)² = Var(Xbar) + [E(Xbar)]²
+> ⇨ E(X̄)² = Var(X̄) + [E(X̄)]²
 >
 >
 >
@@ -1818,7 +1818,7 @@
 >
 >
 >
-> (1/n) [Σi E(Xi)² - Σi E(Xbar)²]
+> (1/n) [Σi E(Xi)² - Σi E(X̄)²]
 >
 >
 >
@@ -1838,7 +1838,7 @@
 >
 >
 >
-> Vậy Bias_σ²[(σ²)_ML] = E_μ,σ²[(1/n) Σi (Xi - Xbar)²] - σ²
+> Vậy Bias_σ²[(σ²)_ML] = E_μ,σ²[(1/n) Σi (Xi - X̄)²] - σ²
 >
 >
 >
@@ -1846,7 +1846,7 @@
 >
 >
 >
-> Phiên bản unbiased như đã biết, chính là S², sample variance = (1/n-1) Σi (Xi - Xbar)²
+> Phiên bản unbiased như đã biết, chính là S², sample variance = (1/n-1) Σi (Xi - X̄)²
 > (nếu tính kì vọng sẽ ra đúng bằng σ²)
 >
 >
@@ -1874,7 +1874,7 @@
 <p align="center"><kbd><img src="assets/o106u371tb.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Như vừa nói,  (1/(n-1))Σi (Xi - Xbar), tức sample variance (theo sách Casella) mới là **unbiased estimator cho σ²**
+> Như vừa nói,  (1/(n-1))Σi (Xi - X̄), tức sample variance (theo sách Casella) mới là **unbiased estimator cho σ²**
 >
 >
 >
