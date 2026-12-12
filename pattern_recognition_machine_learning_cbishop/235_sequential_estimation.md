@@ -37,15 +37,15 @@
 <p align="center"><kbd><img src="assets/9y0bfpfz5jt.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Phần này, đại ý là, gs cho rằng, việc thảo luận về ml estimation của Gaussian parameter (**μ** và **Σ**) trong phần trước giúp ta tiện thể nói về cái gọi là **sequential estimation for maximum likelihood**, mà ông nói đại khái là cái này sẽ mở ra khả năng cho phép xây dựng một mô hình trong đó nó sẽ đưa ra estimate cho parameter dựa trên từng data point một, giúp cho ta ứng dụng cho những ứng dụng on-line (nơi data xuất hiện liên tục, khác với việc có một cục data cùng một lúc), hoặc cũng giúp ích trong những case mà data lớn, không thể nào xử lí mọi data cùng lúc được.
+> Phần này, đại ý là, gs cho rằng, việc thảo luận về ml estimation của Gaussian parameter (𝛍 và **Σ**) trong phần trước giúp ta tiện thể nói về cái gọi là **sequential estimation for maximum likelihood**, mà ông nói đại khái là cái này sẽ mở ra khả năng cho phép xây dựng một mô hình trong đó nó sẽ đưa ra estimate cho parameter dựa trên từng data point một, giúp cho ta ứng dụng cho những ứng dụng on-line (nơi data xuất hiện liên tục, khác với việc có một cục data cùng một lúc), hoặc cũng giúp ích trong những case mà data lớn, không thể nào xử lí mọi data cùng lúc được.
 >
 >
 >
-> Trước tiên ông mượn kết quả **μml**, như đã biết, chính là **Xbar**, = (Σi Xi) / N. Và gọi nó là **μml^(N)**, tức sample mean từ sample size N.
+> Trước tiên ông mượn kết quả **μml**, như đã biết, chính là **X̄**, = (Σi Xi) / N. Và gọi nó là **μml^(N)**, tức sample mean từ sample size N.
 >
 >
 >
-> **μml**^(N) = **xbar** = (Σi=1:N-1 𝐱i) + 𝐱N\] / N
+> **μml**^(N) = **X̄** = (Σi=1:N-1 𝐱i) + 𝐱N\] / N
 >
 >
 >
@@ -318,7 +318,7 @@
 >
 >
 >
-> Nhớ lại trong Stat110 đã học **Week Law Of Large Number**, với random sample X1,...Xn \~ f(x|θ) với θ là population mean và Xbar là sample mean, WLLN nói rằng ta đã biết, khi N → ∞, Tbar sẽ hội tụ in probability về true population mean của Ti, cũng chính là nói rằng sample mean khi xét ở limit N → ∞ chính là true mean E\[Xi\] = θ.
+> Nhớ lại trong Stat110 đã học **Week Law Of Large Number**, với random sample X1,...Xn \~ f(x|θ) với θ là population mean và X̄ là sample mean, WLLN nói rằng ta đã biết, khi N → ∞, Tbar sẽ hội tụ in probability về true population mean của Ti, cũng chính là nói rằng sample mean khi xét ở limit N → ∞ chính là true mean E\[Xi\] = θ.
 >
 >
 >
