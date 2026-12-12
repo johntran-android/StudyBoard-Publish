@@ -209,7 +209,7 @@
 >
 >
 >
-> Với f(𝐱) = N(𝐱|**μ**, **Λ**inv)
+> Với f(𝐱) = N(𝐱|𝛍, **Λ**inv)
 >
 >
 >
@@ -233,7 +233,7 @@
 >
 >
 >
-> (cái này tương ứng với f(𝐱) = N(𝐱|**μ**, **Λ**inv)) với **μ** tương ứng 𝐦N, **Λ**inv tương ứng 𝐒N)
+> (cái này tương ứng với f(𝐱) = N(𝐱|𝛍, **Λ**inv)) với 𝛍 tương ứng 𝐦N, **Λ**inv tương ứng 𝐒N)
 >
 >
 >
@@ -249,7 +249,7 @@
 >
 >
 >
-> thay 𝐀, 𝐛, **μ**, 𝐋inv, **Λ**inv vào
+> thay 𝐀, 𝐛, 𝛍, 𝐋inv, **Λ**inv vào
 >
 >
 >
