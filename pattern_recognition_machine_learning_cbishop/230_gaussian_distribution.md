@@ -1,6 +1,6 @@
 # 2.3.0 Gaussian Distribution
 
-📊 **Progress:** `16` Notes | `28` Screenshots | `16` AI Reviews
+📊 **Progress:** `16` Notes | `30` Screenshots | `16` AI Reviews
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**16 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**16 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
@@ -18,7 +18,7 @@
 | | **Section 2.3 — Geometry of the Gaussian distribution** · Mục 2.3 — Dạng hình học của phân phối Gaussian | |
 | 3 | [Gaussian geometry — quadratic form of the density](#node-ee1i4nk)<br><sub>Hình học Gaussian — dạng toàn phương của hàm mật độ</sub> |  |
 | 4 | [Gaussian geometry — symmetry of the covariance matrix](#node-ubkik90)<br><sub>Hình học Gaussian — tính đối xứng của ma trận hiệp phương sai</sub> | [▶ Video 1](https://www.youtube.com/watch?v=B_vTvxb-xfg)<br><sub>Vì sao ma trận hiệp phương sai Gaussian luôn đối xứng?</sub> |
-| 5 | [Gaussian geometry — eigendecomposition of covariance matrix](#node-ulmctg7)<br><sub>Hình học Gaussian — phân rã riêng của ma trận hiệp phương sai</sub> |  |
+| 5 | [Gaussian geometry — eigendecomposition of covariance matrix](#node-ulmctg7)<br><sub>Hình học Gaussian — phân rã riêng của ma trận hiệp phương sai</sub> | [▶ Video 2](https://www.youtube.com/watch?v=3E3zto9T59Y)<br><sub>Làm sao phân rã trị riêng ma trận hiệp phương sai Gaussian?</sub> |
 | 6 | [Gaussian geometry — coordinate transformation into eigenvector basis](#node-c9cpfzj)<br><sub>Hình học Gaussian — đổi tọa độ sang cơ sở vector riêng</sub> |  |
 | 7 | [Gaussian geometry — elliptical contours of constant density](#node-ucnx12w)<br><sub>Hình học Gaussian — đường đồng mức elip của hàm mật độ</sub> |  |
 | 8 | [Gaussian geometry — positivity of eigenvalues and positive definiteness](#node-1mvawof)<br><sub>Hình học Gaussian — tính dương của giá trị riêng và tính xác định dương</sub> |  |
@@ -170,7 +170,7 @@
 ##### Gaussian geometry — symmetry of the covariance matrix
 <sub>Hình học Gaussian — tính đối xứng của ma trận hiệp phương sai</sub>
 
-> ▶ **Video 1/1** bắt đầu ở note này (note 4/16) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/2** bắt đầu ở note này (note 4/16) · [Video 2 ↓](#node-ulmctg7) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/cdbd2fg9wmk.png" width="80%"></kbd></p>
 
@@ -340,32 +340,38 @@
 ###### Gaussian geometry — eigendecomposition of covariance matrix
 <sub>Hình học Gaussian — phân rã riêng của ma trận hiệp phương sai</sub>
 
+> ▶ **Video 2/2** bắt đầu ở note này (note 5/16) · [↑ Video 1](#node-ubkik90) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/efqvqjj52w5.png" width="80%"></kbd></p>
 
+<p align="center"><kbd><img src="assets/z8rhl3g1q7k.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/ryfo2t3dg9a.png" width="80%"></kbd></p>
+
 > [!NOTE]
-> Tiếp theo, nhờ MIT 1806 cũng như kiến thức về đại số tuyến tính mà gs Bishop cung cấp ở Appendix C, ko có gì khó hiểu ở đoạn này. Là như vầy:
+> Tiếp theo, nhờ MIT 1806 cũng như kiến thức về đại số tuyến tính mà gs Bishop cung cấp ở appendix C, ko có gì khó hiểu ở đoạn này. Là như vầy:
 >
 >
 >
-> Như đã biết, nếu gọi ui và λi, i = 1,....D là các eigenvector và eigenvalue tương ứng của Σ, thì vì định nghĩa của eigenvector/value, ta có Σui = λiui.
+> Như đã biết, nếu gọi 𝐮i và λi, i = 1,....D là các eigenvector và eigenvalue tương ứng của 𝚺, thì vì định nghĩa của eigenvector/value, ta có Σ𝐮i = λi𝐮i.
 >
 >
 >
-> Nhưng với Σ, là matrix số thực, và đối xứng thì ta cũng biết rằng nó có tính chất đặc biệt hơn đó là mọi eigenvalue sẽ đều là số thực, và tồn tại, có thể chọn một bộ eigenvector orthogonal, và bộ vector này đương nhiên là độc lập nhau, nhưng hơn thế nữa, nó còn đủ số lượng (theo cách nói của gs Strang trong MIT 1806: matrix đối xứng A shape nxn, luôn có đủ n eigenvector độc lập, và điều này có nghĩa là chúng sẽ đủ sức tạo một basis của Rⁿ) để tạo một basis của R^D, hay, nói cách khác: span được toàn bộ R^D.
+> Nhưng với Σ, là matrix số thực, và đối xứng thì ta cũng biết rằng nó có tính chất đặc biệt hơn đó là mọi eigenvalue sẽ đều là số thực, và tồn tại, có thể chọn một bộ eigenvector orthogonal, và bộ vector này đương nhiên là độc lập nhau, nhưng hơn thế nữa, nó còn đủ số lượng (theo cách nói của gs Strang trong MIT 1806: matrix đối xứng 𝐀 shape nxn, luôn có đủ n eigenvector độc lập, và điều này có nghĩa là chúng sẽ đủ sức tạo một basis của Rⁿ) để tạo một basis của R^D, hay, nói cách khác: span được toàn bộ R^D.
 >
-> Và cũng nên tự hiểu là chúng được normalize để có unit norm (length = 1), để vừa orthogonal + unit norm = orthonormal. Tóm lại, với Σ, các eigenvector ui của chúng có tính chất: 
->
->
->
-> Unit norm ⇨ ||ui|| = 1, cũng là ||ui||² = 1 ⇔ uiᵀui = 1. 
+> Và cũng nên tự hiểu là chúng được normalize để có unit norm (length = 1), để vừa orthogonal + unit norm = orthonormal. Tóm lại, với Σ, các eigenvector 𝐮i của chúng có tính chất:
 >
 >
 >
-> Orthogonal: uiᵀuj = 0, i ≠ j → đây chính là 2.46
+> Unit norm ⇨ ||𝐮i|| = 1, cũng là ||𝐮i||² = 1 ⇔ 𝐮iᵀ𝐮i = 1.
 >
 >
 >
-> Và như trong MIT18.06 đã học, ta gom ui thành các cột của matrix U thì U là một orthogonal matrix: UᵀU = UUᵀ = I ⇨ Uᵀ = U⁻¹.
+> Orthogonal: 𝐮iᵀ𝐮j = 0, i ≠ j → đây chính là 2.46
+>
+>
+>
+> Và như trong MIT18.06 đã học, ta gom 𝐮i thành các cột của matrix 𝐔 thì 𝐔 là một orthogonal matrix: 𝐔ᵀ𝐔 = 𝐔𝐔ᵀ = I ⇨ 𝐔ᵀ = 𝐔⁻¹.
 >
 >
 >
@@ -373,35 +379,35 @@
 >
 >
 >
-> Là vầy: Bản chất là từ các equation Σu1 = λ1u1, Σu2 = λ2u2, ...ΣuD = λDuD.
+> Là vầy: Bản chất là từ các equation 𝚺𝐮1 = λ1𝐮1, 𝚺𝐮2 = λ2𝐮2, ...𝚺𝐮D = λD𝐮D.
 >
 >
 >
-> Thì nếu ta gom các u1,...uD thành các cột của matrix U nói trên, và λ1u1, λ2u2,...là các cột của matrix V khi đó, dựa vào góc nhìn thứ 3 khi nhân hai matrix AB: cột j của AB = linear combination các cột của A bởi bộ hệ số là cột j của B, thì ta sẽ thấy ngay rằng hệ các phương trình trên có thể được thể hiện compact bởi: AU = V.
+> Thì nếu ta gom các 𝐮1,...𝐮D thành các cột của matrix 𝐔 nói trên, và λ1𝐮1, λ2𝐮2,...là các cột của matrix 𝐕 khi đó, dựa vào góc nhìn thứ 3 khi nhân hai matrix 𝐀𝐁: cột j của 𝐀𝐁 = linear combination các cột của 𝐀 bởi bộ hệ số là cột j của 𝐁, thì ta sẽ thấy ngay rằng hệ các phương trình trên có thể được thể hiện compact bởi: 𝚺𝐔 = 𝐕.
 >
 >
 >
-> Và tương tự, cũng dựa vào góc nhìn đó, ta sẽ thấy cột j của V, tức λj uj chính là linear combination các cột u1,..uD với bộ hệ số là 0,0...1,..0 với số 1 nằm ở vị trí thứ j, Để từ đó có thể thấy V = U diag(λ1,..λD), đặt diag(λ1,..λD) = Λ, ta có:
+> Và tương tự, cũng dựa vào góc nhìn đó, ta sẽ thấy cột j của 𝐕, tức λj 𝐮j chính là linear combination các cột 𝐮1,..uD với bộ hệ số là 0,0...1,..0 với số 1 nằm ở vị trí thứ j, Để từ đó có thể thấy 𝐕 = 𝐔 diag(λ1,..λD), đặt diag(λ1,..λD) = 𝚲, ta có:
 >
 >
 >
-> Vậy AU = UΛ, đây chính là identity của phân rã eigenvalue (eigenvalue decomposition).
+> Vậy 𝚺𝐔 = 𝐔𝚲, đây chính là identity của phân rã eigenvalue (eigenvalue decomposition).
 >
 >
 >
-> Rồi, vì Uᵀ = U⁻¹, nên nhân bên phải hai vế cho Uᵀ, ta có A = U Λ Uᵀ.
+> Rồi, vì 𝐔ᵀ = 𝐔⁻¹, nên nhân bên phải hai vế cho 𝐔ᵀ, ta có 𝚺 = 𝐔 𝚲 𝐔ᵀ.
 >
 >
 >
-> Tiếp, với phân tích cái vế phải,  theo góc nhìn là nhân hai matrix: (U Λ) với Uᵀ theo góc nhìn thứ 4: tổng các rank 1 matrix. Theo góc nhìn đó, giả sử ta có AB, thì có thể xem nó là tổng các rank 1 matrix tạo bởi \[cột j của A\] outer product \[hàng j của B\], j = 1,2,...
+> Tiếp, với phân tích cái vế phải, theo góc nhìn là nhân hai matrix: (𝐔 𝚲) với 𝐔ᵀ theo góc nhìn thứ 4: tổng các rank 1 matrix. Theo góc nhìn đó, giả sử ta có 𝐀𝐁, thì có thể xem nó là tổng các rank 1 matrix tạo bởi \[cột j của 𝐀\] outer product \[hàng j của 𝐁\], j = 1,2,...
 >
 >
 >
-> Nên A = Σj=1:D \[cột j của UΛ\] outer product \[hàng j của Uᵀ\]
+> Nên 𝚺 = Σj=1:D \[cột j của 𝐔𝚲\] outer product \[hàng j của 𝐔ᵀ\]
 >
 >
 >
-> Mà cột j của UΛ chính là λjuj. và hàng j của Uᵀ thì cũng là \[cột j của U lật ngang lại\], tức \[cột j của U\]ᵀ, hay ujᵀ. Vậy A = Σj=1:D λjujujᵀ, → 2.48.
+> Mà cột j của 𝐔𝚲 chính là λj𝐮j. và hàng j của 𝐔ᵀ thì cũng là \[cột j của 𝐔 lật ngang lại\], tức \[cột j của 𝐔\]ᵀ, hay 𝐮jᵀ. Vậy 𝚺 = Σj=1:D λj𝐮j𝐮jᵀ, → 2.48.
 >
 >
 >
@@ -409,35 +415,26 @@
 >
 >
 >
-> Hoàn toàn tương tự với 𝚺⁻¹: Ta dùng kiến thức, nếu u,λ là eigenvector/value của A thì u, 1/λ chính là eigenvector/value của A⁻¹. Nên eigenvalue và vector của 𝚺⁻¹ chính là u1, 1/λi, i=1,2...D.
+> Hoàn toàn tương tự với 𝚺⁻¹: Ta dùng kiến thức, nếu 𝐮,λ là eigenvector/value của 𝐀 thì 𝐮, 1/λ chính là eigenvector/value của 𝐀⁻¹ (đương nhiên để 𝐀⁻¹ tồn tại thì λ phải khác 0). Nên eigenvalue và vector của 𝚺⁻¹ chính là 𝐮1, 1/λi, i=1,2...D.
 >
 >
 >
-> Nên áp dụng lập luận tương tự, ta sẽ thấy A⁻¹ = Σj=1:D ujujᵀ/λj
+> Nên áp dụng lập luận tương tự, ta sẽ thấy 𝚺⁻¹ = Σj=1:D 𝐮j𝐮jᵀ/λj
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=3E3zto9T59Y)
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
 >
-> Ghi chú rất tốt, thể hiện sự hiểu biết sâu sắc về bản chất đại số tuyến tính (định lý phổ, phân rã phổ thành tổng các ma trận rank 1) đằng sau các công thức 2.45 - 2.49.
->
-> **🟡 Minor issues**
->
-> **1.** *"hệ các phương trình trên có thể được thể hiện compact bởi: AU = V"*
->
-> Đang phân tích cho ma trận hiệp phương sai Σ, ghi chú đột ngột chuyển sang ký hiệu A (AU = UΛ, A = UΛUᵀ) mà không nêu rõ A ở đây đại diện cho Σ, dù người đọc vẫn có thể ngầm hiểu.
->
-> **2.** *"nếu u,λ là eigenvector/value của A thì u, 1/λ chính là eigenvector/value của A⁻¹"*
->
-> Cần lưu ý thêm điều kiện tồn tại ma trận nghịch đảo: toàn bộ các trị riêng λi phải khác 0 (với ma trận hiệp phương sai nói riêng thì cần xác định dương, tức λi > 0).
->
+> Ghi chú xuất sắc, giải thích cặn kẽ và chính xác bản chất đại số tuyến tính của phân rã phổ (spectral decomposition) từ các góc nhìn nhân ma trận của Strang (MIT 18.06).
 >
 > **✓ Strengths**
-> - Nắm rất vững định lý phổ (Spectral Theorem) cho ma trận thực đối xứng: trị riêng thực, tồn tại hệ trực chuẩn các vector riêng tạo thành cơ sở của R^D.
-> - Chứng minh công thức 2.48 bằng góc nhìn nhân ma trận dạng tổng ma trận rank 1 (outer product của cột và hàng) rất trực quan và đúng bản chất đại số tuyến tính.
+> - Diễn giải trực quan và chặt chẽ cách gom phương trình trị riêng thành dạng ma trận ΣU = UΛ.
+> - Sử dụng chính xác góc nhìn tích ngoài (outer product) để chứng minh dạng khai triển ma trận hạng 1 của Σ và Σ⁻¹.
+> - Nắm vững định lý phổ (Spectral Theorem) cho ma trận thực đối xứng và điều kiện trực chuẩn của hệ vector riêng.
 >
 > **💡 Deeper notes**
-> - Ma trận hiệp phương sai tổng quát vốn là nửa xác định dương (positive semi-definite, λi ≥ 0); nó chỉ khả nghịch để có công thức 2.49 khi là xác định dương (strictly positive definite, λi > 0).
-> - Ma trận trực giao U xây dựng từ hệ vector riêng trực chuẩn thỏa mãn UᵀU = I, và vì U là ma trận vuông nên tự động kéo theo UUᵀ = I (toàn vẹn không gian).
+> - Đối với ma trận hiệp phương sai Σ của một phân phối chuẩn đa biến không suy biến (non-degenerate Gaussian), ma trận không chỉ khả nghịch (λ ≠ 0) mà còn là xác định dương (positive definite), tức mọi λ_i > 0.
 
 <br>
 
@@ -451,19 +448,19 @@
 <p align="center"><kbd><img src="assets/bjy16glpx1.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Thay 𝚺⁻¹ = Σj=1:D ujujᵀ/λj vào (𝐱 - 𝛍)ᵀ 𝚺⁻¹ (𝐱 - 𝛍) ta có:
+> Thay 𝚺⁻¹ = Σj=1:D 𝐮j𝐮jᵀ/λj vào (𝐱 - 𝛍)ᵀ 𝚺⁻¹ (𝐱 - 𝛍) ta có:
 >
 >
 >
-> = (𝐱 - 𝛍)ᵀ \[Σj ujujᵀ/λj\] (𝐱 - 𝛍)
+> = (𝐱 - 𝛍)ᵀ \[Σj 𝐮j𝐮jᵀ/λj\] (𝐱 - 𝛍)
 >
 >
 >
-> = Σj \[(𝐱 - 𝛍)ᵀujujᵀ(𝐱 - 𝛍)/λj\] | đưa (𝐱 - 𝛍)ᵀ và (𝐱 - 𝛍) vào trong tổng.
+> = Σj \[(𝐱 - 𝛍)ᵀ𝐮j𝐮jᵀ(𝐱 - 𝛍)/λj\] | đưa (𝐱 - 𝛍)ᵀ và (𝐱 - 𝛍) vào trong tổng.
 >
 >
 >
-> Đặt yj = (𝐱 - 𝛍)ᵀuj (cũng là ujᵀ(𝐱 - 𝛍) vì cái này là scalar), ta có:
+> Đặt yj = (𝐱 - 𝛍)ᵀ𝐮j (cũng là 𝐮jᵀ(𝐱 - 𝛍) vì cái này là scalar), ta có:
 >
 >
 >
@@ -471,9 +468,11 @@
 >
 >
 >
-> Thế thì với y1 = (𝐱 - 𝛍)ᵀu1, y2 = (𝐱 - 𝛍)ᵀu2,...mình có thể thấy: y1 = dot product của 𝐱 - 𝛍 với u1, y2 là dot product của 𝐱 - 𝛍 với y2,...thì với việc gs Bishop đặt U là matrix có các hàng là u1, u2,...để rồi Uᵀ là matrix có các cột là u1, u2... Thì ta sẽ thấy 𝐲 = (y1, y2...)ᵀ chính là U(𝐱-𝛍).  
+> Thế thì với y1 = (𝐱 - 𝛍)ᵀ𝐮1, y2 = (𝐱 - 𝛍)ᵀ𝐮2,...mình có thể thấy: y1 = dot product của 𝐱 - 𝛍 với 𝐮1, y2 là dot product của 𝐱 - 𝛍 với 𝐮2,...thì với việc gs Bishop đặt 𝐔 là matrix có các hàng là 𝐮1, 𝐮2,...để rồi 𝐔ᵀ là matrix có các cột là 𝐮1, 𝐮2... Thì ta sẽ thấy 𝐲 = (y1, y2...)ᵀ chính là 𝐔(𝐱-𝛍).  
 >
-> ⇨ 𝐲 = U(𝐱 - 𝛍)
+>
+>
+> ⇨ 𝐲 = 𝐔(𝐱 - 𝛍)
 >
 >
 >
@@ -501,7 +500,7 @@
 >
 >
 >
-> T(𝐱) = Σj=1:m T(𝐱)j \* **uj**
+> T(𝐱) = Σj=1:m T(𝐱)j \* 𝐮j
 >
 >
 >
@@ -533,7 +532,7 @@
 >
 >
 >
-> Tiếp, xét cụm \[Σi=1:n xi T(𝐯i)j\] 𝐮j ở bên trong tổng j. ta có thể đưa uj vào trong tổng i, vì nó chỉ là thừa số chung:
+> Tiếp, xét cụm \[Σi=1:n xi T(𝐯i)j\] 𝐮j ở bên trong tổng j. ta có thể đưa 𝐮j vào trong tổng i, vì nó chỉ là thừa số chung:
 >
 >
 >
@@ -565,7 +564,7 @@
 >
 >
 >
-> ⇨ 𝐚i = Σj=1:m T(𝐯i) 𝐮j
+> ⇨ 𝐚i = Σj=1:m T(𝐯i)j 𝐮j
 >
 >
 >
@@ -587,7 +586,7 @@
 >
 > Vì đã nói cột i của A là tọa độ của T(𝐯i) trong basis u's, nên: \
 > \
-> T(𝐯i) = linear combination các 𝐮1,...𝐮m bởi các hệ số là cột i của A, đặt U là matrix các cột 𝐮1,..𝐮m thì ta có T(𝐯i) = U \[cột i của A\]
+> T(𝐯i) = linear combination các 𝐮1,...𝐮m bởi các hệ số là cột i của A, đặt 𝐔 là matrix các cột 𝐮1,..𝐮m thì ta có T(𝐯i) = 𝐔 \[cột i của A\]
 >
 >
 >
@@ -595,15 +594,15 @@
 >
 >
 >
-> 𝐯i = U\[cột i của A\], i = 1,..n 
+> 𝐯i = 𝐔\[cột i của A\], i = 1,..n 
 >
 >
 >
-> Gom 𝐯1, 𝐯2...𝐯n thành các cột của V, thì 𝐯i = U\[cột i của A\], i = 1,..n chính là V = UA
+> Gom 𝐯1, 𝐯2...𝐯n thành các cột của V, thì 𝐯i = 𝐔\[cột i của A\], i = 1,..n chính là V = 𝐔A
 >
 >
 >
-> Và nhân hai vế cho U⁻¹: U⁻¹V = A, đây chính là công thức của "change of basis" / matrix chuyển cơ sở từ cơ sở v's sang cơ sở u's: A = U⁻¹V.
+> Và nhân hai vế cho 𝐔⁻¹: 𝐔⁻¹V = A, đây chính là công thức của "change of basis" / matrix chuyển cơ sở từ cơ sở v's sang cơ sở u's: A = 𝐔⁻¹V.
 >
 >
 >
@@ -611,7 +610,7 @@
 >
 >
 >
-> A = U⁻¹ I = U⁻¹. Từ đây giúp kết luận, khi có **x là vector có tọa độ trong standard basis**, thì A𝐱 = U⁻¹ 𝐱, chính là động tác tính ra tọa độ của nó trong basis 𝐮's.
+> A = 𝐔⁻¹ I = 𝐔⁻¹. Từ đây giúp kết luận, khi có **x là vector có tọa độ trong standard basis**, thì A𝐱 = 𝐔⁻¹ 𝐱, chính là động tác tính ra tọa độ của nó trong basis 𝐮's.
 >
 >
 >
@@ -619,19 +618,19 @@
 >
 >
 >
-> Rồi, quay lại công thức y = U(𝐱-𝛍):
+> Rồi, quay lại công thức y = 𝐔(𝐱-𝛍):
 >
 >
 >
-> Đầu tiên chú ý là trong phần ôn lại ở trên, mình nói U là vector tạo bởi các **cột** là các basis u's.
+> Đầu tiên chú ý là trong phần ôn lại ở trên, mình nói 𝐔 là matrix tạo bởi các **cột** là các basis u's.
 >
 >
 >
-> Còn trong bài này, U ở đây được gs Bishop định nghĩa là là **matrix có các các hàng là các orthogonal eigenvector ui**. Như vậy **Uᵀ là orthogonal matrix**, **có các cột là orthogonal eigenvector ui.** Và với orthogonal matrix Q thì Qᵀ = Q⁻¹, nên (Uᵀ)ᵀ = Uᵀinv ⇔ U = (Uᵀ)⁻¹
+> Còn trong bài này, 𝐔 ở đây được gs Bishop định nghĩa là là matrix có các các hàng là các orthogonal eigenvector 𝐮i. Như vậy 𝐔ᵀ là orthogonal matrix, có các cột là orthogonal eigenvector ui. Và với orthogonal matrix 𝐐 thì 𝐐ᵀ = 𝐐⁻¹, nên (𝐔ᵀ)ᵀ = (𝐔ᵀ)⁻¹ ⇔ 𝐔 = (𝐔ᵀ)⁻¹
 >
 >
 >
-> ⇨ 𝐲 = U(𝐱-𝛍) = (Uᵀ)⁻¹(𝐱-𝛍)
+> ⇨ 𝐲 = 𝐔(𝐱-𝛍) = (𝐔ᵀ)⁻¹(𝐱-𝛍)
 >
 >
 >
@@ -639,11 +638,11 @@
 >
 >
 >
-> **CHUYỂN TỌA ĐỘ CỦA** **x (SAU KHI SHIFT BỞI μ) TỪ CƠ SỞ CHUẨN (BASIS e's) SANG HỆ TỌA ĐỘ CƠ SỞ LÀ CÁC CỘT CỦA Uᵀ, CHÍNH LÀ ui = CÁC EIGENVECᵀOR CỦA Σ!**
+> Chuyển tọa độ của 𝐱 (sau khi shift bởi μ𝐱) từ cơ sở chuẩn (basis e's) sang hệ tọa độ cơ sở là các cột của 𝐔ᵀ, chính là 𝐮i = các eigenvector của 𝚺!
 >
 >
 >
-> Hơn nữa, với Uᵀ là orthogonal matrix,  (để rồi U = (Uᵀ)⁻¹) thì UᵀU = Uᵀ (Uᵀ)⁻¹ = I, điều này cho thấy U cũng là orthogonal matrix. Và ta biết với orthogonal matrix, thì phép biến đổi bởi nó thực chất là phép xoay trục.
+> Hơn nữa, với 𝐔ᵀ là orthogonal matrix,  (để rồi 𝐔 = (𝐔ᵀ)⁻¹) thì 𝐔ᵀ𝐔 = 𝐔ᵀ (𝐔ᵀ)⁻¹ = 𝐈, điều này cho thấy 𝐔 cũng là orthogonal matrix. Và ta biết với orthogonal matrix, thì phép biến đổi bởi nó thực chất là phép xoay trục 
 >
 >
 >
@@ -651,48 +650,28 @@
 >
 >
 >
-> i) y = U(𝐱-𝛍) = (Uᵀ)⁻¹(𝐱-𝛍) có bản chất là: **chuyển tọa độ của (x-μ) từ basis e's sang basis tạo bởi các cột của Uᵀ, chính là các vector ui, là eigenvector của Σ**.
+> i) y = 𝐔(𝐱-𝛍) = (𝐔ᵀ)⁻¹(𝐱-𝛍) có bản chất là: chuyển tọa độ của (𝐱-𝛍) từ basis e's sang basis tạo bởi các cột của 𝐔ᵀ, chính là các vector 𝐮i, là eigenvector của 𝚺.
 >
 >
 >
-> ii) Và Uᵀ là orthogonal matrix thì U cũng vậy, nên đây cũng là **phép xoay hệ trục tọa độ**.
+> ii) Và 𝐔ᵀ là orthogonal matrix thì 𝐔 cũng vậy, nên đây cũng là **phép xoay hệ trục tọa độ**.
 >
 >
 >
-> Gom lại hai ý này, ta sẽ hình dung **bản chất chỉ là tính lại tọa độ của x-μ bằng cách xoay trục tọa độ thẳng góc với các eigenvector của Σ.**
+> Gom lại hai ý này, ta sẽ hình dung bản chất chỉ là tính lại tọa độ của 𝐱-𝛍 bằng cách xoay trục tọa độ song song với các eigenvector của 𝚺.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
 >
-> Ghi chú rất xuất sắc, hiểu sâu bản chất biến đổi toạ độ (change of basis) và phép xoay/tịnh tiến hệ trục từ đại số tuyến tính sang mô hình Gaussian. Có một vài lỗi gõ nhỏ (typo) không ảnh hưởng tới bản chất suy luận.
->
-> **🟡 Minor issues**
->
-> **1.** *"y1 = dot product của 𝐱 - μ với u1, y2 là dot product của 𝐱 - μ với y2,..."*
->
-> Lỗi gõ nhầm ký hiệu: 'với y2' đúng ra phải là 'với u2'.
->
-> **2.** *"⇨ 𝐚i = Σj=1:m T(𝐯i) 𝐮j"*
->
-> Thiếu chỉ số thành phần tọa độ: đúng chuẩn phải là T(𝐯i)j 𝐮j như biểu thức ngay trước đó.
->
-> **3.** *"mình nói U là vector tạo bởi các cột là các basis u's."*
->
-> Nói nhầm 'U là vector', thực tế U là ma trận (matrix).
->
-> **4.** *"các hàng là các orthogonal eigenvector ui"*
->
-> Nên dùng chính xác thuật ngữ 'orthonormal' (trực chuẩn, tức vừa trực giao vừa có độ dài bằng 1) thay vì chỉ 'orthogonal' (trực giao), vì độ dài bằng 1 mới đảm bảo UUᵀ = I.
->
+> Ghi chú xuất sắc! Bạn không chỉ biến đổi tường minh công thức mà còn kết nối rất sâu sắc với bản chất đổi cơ sở (change of basis) trong đại số tuyến tính.
 >
 > **✓ Strengths**
-> - Biến đổi đại số từ dạng toàn phương sang tổng bình phương chia cho các eigenvalue λi rất rõ ràng và chuẩn xác.
-> - Liên kết xuất sắc giữa ma trận biến đổi toạ độ U = (Uᵀ)⁻¹ với kiến thức change of basis trong đại số tuyến tính.
-> - Nắm chắc ý nghĩa hình học: phép dịch tâm bởi μ và xoay hệ trục toạ độ sao cho các trục mới trùng với các eigenvector của ma trận hiệp phương sai Σ.
+> - Khai triển đại số từ dạng toàn phương ra tổng bình phương chuẩn hóa rất chính xác và rõ ràng.
+> - Tự chứng minh lại công thức ma trận chuyển cơ sở từ định nghĩa biến đổi tuyến tính một cách chặt chẽ theo góc nhìn MIT 18.06.
+> - Hiểu rõ sự khác biệt giữa ma trận xếp vector theo cột và cách Bishop định nghĩa ma trận U xếp theo hàng, từ đó suy luận chính xác U = (U^T)^(-1).
 >
 > **💡 Deeper notes**
-> - Về mặt toán học, ma trận trực giao (orthogonal matrix) có định thức bằng +1 hoặc -1; do đó phép biến đổi toạ độ tổng quát có thể bao gồm cả phép phản xạ (reflection) ngoài phép xoay thuần túy (pure rotation).
-> - Cụm từ 'xoay trục tọa độ thẳng góc với các eigenvector' diễn đạt chuẩn xác hơn nên là 'xoay hệ trục tọa độ trùng với/dọc theo hướng các eigenvector của Σ'.
+> - Về mặt hình học, ma trận trực giao (orthogonal matrix) đại diện cho phép quay (rotation) khi det(U) = 1, hoặc kết hợp giữa phép quay và phép phản xạ (reflection) qua một siêu phẳng khi det(U) = -1. Ta thường có thể chọn chiều các vector riêng để đảm bảo đây là phép quay thuần túy (thuộc nhóm SO(D)).
 
 **🔗 See also:** [Effective parameters γ — likelihood contours in eigenvector coordinates](./353_effective_number_of_parameters.md#node-2wanjgv)
 
@@ -706,7 +685,7 @@
 <p align="center"><kbd><img src="assets/74bjy2kdpz.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Nhờ việc phân tích ở note trước, ta có thể hiểu đoạn sau: Đại ý là như trước đây đã nói, pdf của multivariate Gaussian sẽ phụ thuộc **x chỉ thông qua cái cụm quadratic form (x-μ)ᵀ 𝚺⁻¹ (x-μ), nên dĩ nhiên tập hợp các điểm x trong input space sao cho cụm này bằng constant, thì tương ứng sẽ chính là những điểm có cùng mật độ xác suất pdf.**
+> Nhờ việc phân tích ở note trước, ta có thể hiểu đoạn sau: Đại ý là như trước đây đã nói, pdf của multivariate Gaussian sẽ phụ thuộc 𝐱 chỉ thông qua cái cụm quadratic form (𝐱-𝛍)ᵀ 𝚺⁻¹ (𝐱-𝛍), nên dĩ nhiên tập hợp các điểm 𝐱 trong input space sao cho cụm này bằng constant, thì tương ứng sẽ chính là những điểm có cùng mật độ xác suất pdf.
 >
 >
 >
@@ -734,19 +713,19 @@
 >
 >
 >
-> y là tọa độ của x-μ trong hệ trục tọa độ eigenvector u1, u2.
+> y là tọa độ của 𝐱-𝛍 trong hệ trục tọa độ eigenvector 𝐮1, 𝐮2.
 >
 >
 >
-> Vậy ọa độ của tâm ellipse, là 0,0 trong hệ trục này, chính là ứng với điểm nào trong hệ tọa độ gốc (basis e's)?
+> Vậy tọa độ của tâm ellipse, là 0,0 trong hệ trục này, chính là ứng với điểm nào trong hệ tọa độ gốc (basis e's)?
 >
 >
 >
-> Dùng công thức chuỷển ngược lại thôi: Nãy ta dùng (Uᵀ)⁻¹ để chuyển từ basis e's về basis eigenvector u's thì ((Uᵀ)⁻¹)⁻¹ = Uᵀ sẽ chuyển ngược lại: đương nhiên Uᵀ**0** (ý là U tranpose nhân vector zero **O**) cũng bằng **0**, Nhưng sau đó ta sẽ phải shift lại: + 𝛍: 0 + 𝛍 = 𝛍 Vậy, tâm của ellipse chính là tại 𝐱 = 𝛍 trong hệ tọa độ ban đầu.
+> Dùng công thức chuỷển ngược lại thôi: Nãy ta dùng (𝐔ᵀ)⁻¹ để chuyển từ basis e's về basis eigenvector u's thì ((𝐔ᵀ)⁻¹)⁻¹ = 𝐔ᵀ sẽ chuyển ngược lại: đương nhiên 𝐔ᵀ𝟎 (ý là 𝐔 tranpose nhân vector zero 𝟎) cũng bằng 𝟎, Nhưng sau đó ta sẽ phải shift lại: + 𝛍: 𝟎 + 𝛍 = 𝛍 Vậy, tâm của ellipse chính là tại 𝐱 = 𝛍 trong hệ tọa độ ban đầu.
 >
 >
 >
-> Còn trục của ellipse? Như đã nói, chính là hai vector u1, u2.
+> Còn trục của ellipse? Như đã nói, chính là hai vector 𝐮1, 𝐮2.
 >
 >
 >
@@ -754,7 +733,7 @@
 >
 >
 >
-> Khái quát lên n-D, nó là ellipsoid trong không gian n chiều, cũng có tâm tại μ và trục trùng với eigenvector.
+> Khái quát lên n-D, nó là ellipsoid trong không gian n chiều, cũng có tâm tại 𝛍 và trục trùng với eigenvector.
 >
 >
 >
@@ -766,7 +745,7 @@
 >
 >
 >
-> Ta có exp {-\[y1² / λ1 + y2² / λ2\]} = exp(-1/2)
+> Ta có exp {(-1/2)\[y1² / λ1 + y2² / λ2\]} = exp(-1/2)
 >
 >
 >
@@ -774,41 +753,24 @@
 >
 >
 >
-> ⇔ -{y1² / λ1 + y2² / λ2} = -1/2
+> ⇔ y1² / λ1 + y2² / λ2 = 1
 >
 >
 >
-> ⇔ y1² / (λ1/2) + y2² / (λ2/2) = 1
->
->
->
-> và ông vẽ cái đường màu đỏ chính là hình ellipse với a = λ1/2, b = λ2/2
+> và ông vẽ cái đường màu đỏ chính là hình ellipse với a = √λ1, b = √λ2
 
 > [!TIP]
-> 🤖 **AI Check** — 🔴 Critical issues — ❌ **68/100** · ✗ Fix first
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
 >
-> Bạn đã hiểu đúng bản chất hình học về tâm μ và các trục theo eigenvector, nhưng phần biến đổi cuối bị sai công thức hàm mật độ Gaussian (thiếu hệ số 1/2) và nhầm lẫn cách xác định bán trục elip, dẫn đến kết quả bán trục là λ/2 thay vì λ^(1/2) như trong hình 2.7.
->
-> **🔴 Critical issues**
->
-> **1.** *"Ta có exp {-[y1² / λ1 + y2² / λ2]} = exp(-1/2) ... ⇔ y1² / (λ1/2) + y2² / (λ2/2) = 1 và ông vẽ cái đường màu đỏ chính là hình ellipse với a = λ1/2, b = λ2/2"*
->
-> Đoạn biến đổi này mắc 2 lỗi toán học nghiêm trọng: (1) Số mũ của hàm mật độ Gaussian chuẩn là -(1/2)(x-μ)ᵀΣ⁻¹(x-μ), tức có sẵn thừa số 1/2. Khi mật độ bằng exp(-1/2) giá trị tại đỉnh, ta có -(1/2) * [y1²/λ1 + y2²/λ2] = -1/2 ⇔ y1²/λ1 + y2²/λ2 = 1. (2) Phương trình elip chuẩn là y1²/a² + y2²/b² = 1, do đó độ dài bán trục phải là căn bậc hai của mẫu số (a = λ1^(1/2), b = λ2^(1/2) đúng như hình 2.7), chứ không phải lấy luôn mẫu số a = λ1/2.
->
->
-> **🟡 Minor issues**
->
-> **1.** *"Dùng công thức chuỷển ngược lại thôi: Nãy ta dùng (Uᵀ)⁻¹ để chuyển từ basis e's về basis eigenvector u's thì ((Uᵀ)⁻¹)⁻¹ = Uᵀ sẽ chuyển ngược lại"*
->
-> Diễn đạt hơi rườm rà. Vì U là ma trận trực giao (orthonormal rows), U⁻¹ = Uᵀ, nên việc đổi cơ sở ngược/xuôi giữa hai hệ tọa độ trực chuẩn chỉ đơn giản là nhân với U hoặc Uᵀ.
->
+> Ghi chú rất xuất sắc, hiểu cặn kẽ bản chất hình học của hàm mật độ Gaussian nhiều chiều từ dạng toàn phương đến hệ tọa độ riêng và giải thích chính xác đường ellipse trong Hình 2.7.
 >
 > **✓ Strengths**
-> - Nắm rất vững trực giác hình học: level set của phân phối Gaussian nhiều chiều tạo thành các hình elip/ellipsoid đồng tâm tại μ.
-> - Hiểu chính xác vai trò của ma trận hiệp phương sai: hướng của các trục elip trùng với các eigenvector của ma trận hiệp phương sai.
+> - Giải thích rất trực quan và chính xác cách chuyển dạng toàn phương về phương trình chính tắc của ellipse thông qua hệ tọa độ trục riêng (eigenbasis).
+> - Hiểu đúng ý nghĩa giá trị exp(-1/2) trong Hình 2.7 tương ứng với giá trị dạng toàn phương bằng 1, dẫn đến bán trục có độ dài là căn bậc hai của các trị riêng (sqrt(lambda_i)).
+> - Lập luận chặt chẽ về việc tịnh tiến tâm ellipse về mu trong hệ tọa độ gốc.
 >
 > **💡 Deeper notes**
-> - Điều kiện để các mặt đồng mức tạo thành ellipsoid thực sự là ma trận hiệp phương sai Σ phải xác định dương (toàn bộ các eigenvalue λi > 0); nếu có λi = 0 thì phân phối bị suy biến (degenerate Gaussian).
+> - Để mặt đồng mức thực sự là một hình ellipse (hoặc ellipsoid trong n chiều), ma trận hiệp phương sai Sigma phải là ma trận xác định dương (tất cả các trị riêng lambda_i > 0), như được nhắc đến trong đoạn text của tài liệu gốc: 'If all of the eigenvalues lambda_i are positive'.
 
 <br>
 
