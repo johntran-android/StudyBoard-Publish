@@ -40,7 +40,7 @@
 >
 >
 >
-> Lấy ví dụ ta sẽ xét random vector 𝐗 có D-dimensions, dĩ nhiên có nghĩa là ta có D random variable X1,...XD. Và 𝐗 \~ Normal(**μ**, **Σ**), tức X1,...XD có joint distribution là Normal(**μ**, **Σ**).
+> Lấy ví dụ ta sẽ xét random vector 𝐗 có D-dimensions, dĩ nhiên có nghĩa là ta có D random variable X1,...XD. Và 𝐗 \~ Normal(𝛍, **Σ**), tức X1,...XD có joint distribution là Normal(𝛍, **Σ**).
 >
 >
 >
@@ -48,15 +48,15 @@
 >
 >
 >
-> Tiếp, ta mới define vector **μ**, cũng tách thành hai phần, **μa** và **μb**. Cũng như covariance matrix **Σ** sẽ có dạng block matrix: \[**Σaa Σab; Σba Σbb**\]
+> Tiếp, ta mới define vector 𝛍, cũng tách thành hai phần, **μa** và **μb**. Cũng như covariance matrix **Σ** sẽ có dạng block matrix: \[**Σaa Σab; Σba Σbb**\]
 >
 >
 >
-> Suy ngẫm chút xíu: Vì sao 𝐗 = \[**Xa**; **Xb**\] thì **μ** = \[**μa; μb**\] và **Σ =** \[**Σaa Σab; Σba Σbb**\]
+> Suy ngẫm chút xíu: Vì sao 𝐗 = \[**Xa**; **Xb**\] thì 𝛍 = \[**μa; μb**\] và **Σ =** \[**Σaa Σab; Σba Σbb**\]
 >
 >
 >
-> **μ** là location của distribution Normal(**μ**, **Σ**), và ta đã chứng minh nó chính là mean của X: E𝐗 = **μ**, nên khi X tách ra thành Xa và Xb, để 𝐗 = \[**Xa**; **Xb**\] thì EX dĩ nhiên cũng tách thành E\[**Xa**; **Xb**\] = \[E(**Xa**); E(**Xb**)\] và người ta đặt E(**Xa**) là **μa**, E(**Xa**) là **μb**. Nên **μ** = \[**μa; μb**\]
+> 𝛍 là location của distribution Normal(𝛍, **Σ**), và ta đã chứng minh nó chính là mean của X: E𝐗 = 𝛍, nên khi X tách ra thành Xa và Xb, để 𝐗 = \[**Xa**; **Xb**\] thì EX dĩ nhiên cũng tách thành E\[**Xa**; **Xb**\] = \[E(**Xa**); E(**Xb**)\] và người ta đặt E(**Xa**) là **μa**, E(**Xa**) là **μb**. Nên 𝛍 = \[**μa; μb**\]
 >
 >
 >
@@ -131,23 +131,23 @@
 >
 >
 >
-> Thế thì phần kernel của pdf của 𝐗 là exp\[-(1/2)(𝐱-**μ**)ᵀ **Σ⁻¹** (𝐱-**μ**)\]
+> Thế thì phần kernel của pdf của 𝐗 là exp\[-(1/2)(𝐱-𝛍)ᵀ **𝚺⁻¹** (𝐱-𝛍)\]
 >
 >
 >
-> Xét cái quaratic form: -(1/2)(𝐱-**μ**)ᵀ **Σ⁻¹** (𝐱-**μ**)
+> Xét cái quaratic form: -(1/2)(𝐱-𝛍)ᵀ **𝚺⁻¹** (𝐱-𝛍)
 >
 >
 >
-> = -(1/2)(𝐱-**μ**)ᵀ **Λ** (𝐱-**μ**)
+> = -(1/2)(𝐱-𝛍)ᵀ **Λ** (𝐱-𝛍)
 >
 >
 >
-> = -(1/2)(𝐱-**μ**)ᵀ \[**Λaa**, **Λab**; **Λba**, **Λbb**\] (𝐱-**μ**)
+> = -(1/2)(𝐱-𝛍)ᵀ \[**Λaa**, **Λab**; **Λba**, **Λbb**\] (𝐱-𝛍)
 >
 >
 >
-> = -(1/2)(𝐱-**μ**)ᵀ \[**Λaa**, **Λab**; **Λba**, **Λbb**\] (𝐱-**μ**)
+> = -(1/2)(𝐱-𝛍)ᵀ \[**Λaa**, **Λab**; **Λba**, **Λbb**\] (𝐱-𝛍)
 >
 >
 >
@@ -234,15 +234,15 @@
 >
 >
 >
-> Tới đây, ta mới xét... cái kernel của multi Normal (**μ**, **Σ**): exp\[-(1/2)(𝐱-**μ**)ᵀ Σ⁻¹ (𝐱-**μ**)\] và triển khai cái cụm -(1/2)(𝐱-**μ**)ᵀ Σ⁻¹ (𝐱-**μ**) này ra:
+> Tới đây, ta mới xét... cái kernel của multi Normal (𝛍, **Σ**): exp\[-(1/2)(𝐱-𝛍)ᵀ 𝚺⁻¹ (𝐱-𝛍)\] và triển khai cái cụm -(1/2)(𝐱-𝛍)ᵀ 𝚺⁻¹ (𝐱-𝛍) này ra:
 >
 >
 >
-> \-(1/2)(𝐱-**μ**)ᵀ Σ⁻¹ (𝐱-**μ**) = -(1/2)(𝐱ᵀ**Σ⁻¹x** - **μ**ᵀ**Σ⁻¹x** - 𝐱ᵀ**Σ⁻¹μ** + **μ**ᵀ**Σ⁻¹μ**)
+> \-(1/2)(𝐱-𝛍)ᵀ 𝚺⁻¹ (𝐱-𝛍) = -(1/2)(𝐱ᵀ**𝚺⁻¹x** - 𝛍ᵀ**𝚺⁻¹x** - 𝐱ᵀ**𝚺⁻¹μ** + 𝛍ᵀ**𝚺⁻¹μ**)
 >
 >
 >
-> = -(1/2)(𝐱ᵀ**Σ⁻¹x** - 2**μ**ᵀ**Σ⁻¹x** + **μ**ᵀ**Σ⁻¹μ**) (2)
+> = -(1/2)(𝐱ᵀ**𝚺⁻¹x** - 2𝛍ᵀ**𝚺⁻¹x** + 𝛍ᵀ**𝚺⁻¹μ**) (2)
 >
 >
 >
@@ -254,19 +254,19 @@
 >
 >
 >
-> exp{-(1/2)(𝐱ᵀ**Σ⁻¹x** - 2**μ**ᵀ**Σ⁻¹x** + **μ**ᵀ**Σ⁻¹μ**)}
+> exp{-(1/2)(𝐱ᵀ**𝚺⁻¹x** - 2𝛍ᵀ**𝚺⁻¹x** + 𝛍ᵀ**𝚺⁻¹μ**)}
 >
 >
 >
-> Thì ta sẽ thấy **Λaa** tương ứng với **Σ⁻¹**, và **xb**ᵀ**Λba** - **μa**ᵀ**Λaa** - **μb**ᵀ**Λba** tương ứng với -**μ**ᵀ**Σ⁻¹ ⇨ μ**ᵀ ứng với -(**xb**ᵀ**Λba** - **μa**ᵀ**Λaa** - **μb**ᵀ**Λba**)(**Λaa**\_**inv**)
+> Thì ta sẽ thấy **Λaa** tương ứng với **𝚺⁻¹**, và **xb**ᵀ**Λba** - **μa**ᵀ**Λaa** - **μb**ᵀ**Λba** tương ứng với -𝛍ᵀ**𝚺⁻¹ ⇨ μ**ᵀ ứng với -(**xb**ᵀ**Λba** - **μa**ᵀ**Λaa** - **μb**ᵀ**Λba**)(**Λaa**\_**inv**)
 >
 >
 >
-> Nói chung là từ đó, ta có thể cộng thêm và trừ bớt cho cụm **μ**ᵀ**Σ⁻¹μ**, và đưa phần dư ra ngoài lại, ta sẽ có thể đưa cái cụm trong exp về dạng quadratic form. Và từ đó kết luận đây là một multi-Normal.
+> Nói chung là từ đó, ta có thể cộng thêm và trừ bớt cho cụm 𝛍ᵀ**𝚺⁻¹μ**, và đưa phần dư ra ngoài lại, ta sẽ có thể đưa cái cụm trong exp về dạng quadratic form. Và từ đó kết luận đây là một multi-Normal.
 >
 >
 >
-> Và để xác định tham số, thì thật ra cũng là cái ta vừa làm đó. Gọi **μa|b**, và **Σa|b** là mean và covariance matrix của distribution Gaussian này, thì với việc **Λaa** khớp với **Σ⁻¹**, ta có thể kết luận:
+> Và để xác định tham số, thì thật ra cũng là cái ta vừa làm đó. Gọi **μa|b**, và **Σa|b** là mean và covariance matrix của distribution Gaussian này, thì với việc **Λaa** khớp với **𝚺⁻¹**, ta có thể kết luận:
 >
 >
 >
