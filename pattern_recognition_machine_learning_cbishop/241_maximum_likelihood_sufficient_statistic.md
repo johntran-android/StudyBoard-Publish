@@ -524,7 +524,7 @@
 >
 >
 >
-> Vế phải, cái ta có chính là sample mean size n: u_bar_n, theo luật số lớn (WLLN, Weak Law Of Large Number đã học trong Casella), bất kì Xbar_n = (Σi=1:n Xi)/n nào đều hội tự về population mean E\[Xi\].
+> Vế phải, cái ta có chính là sample mean size n: u_bar_n, theo luật số lớn (WLLN, Weak Law Of Large Number đã học trong Casella), bất kì X̄_n = (Σi=1:n Xi)/n nào đều hội tự về population mean E\[Xi\].
 >
 >
 >
