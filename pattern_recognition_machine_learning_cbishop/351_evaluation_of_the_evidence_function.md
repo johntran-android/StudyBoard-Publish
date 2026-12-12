@@ -96,7 +96,7 @@
 >
 >
 >
-> Rồi, tiếp, để mà tính cái tích phân này, tác giả cho rằng ta có thể xài kết quả 2.115 (xem link), mà đại khái trong đó mình đã kết luận về công thức tham số của mô hình Normal là kết quả của nhân hai (pdf của) normal với nhau. Cụ thể là khi f(𝐱) = 𝒩(𝐱|**μ**, **Λ**inv), f(𝐲|𝐱) = 𝒩(𝐲|**Ax**+𝐛, 𝐋inv). Thì f(𝐲) sẽ là 𝒩(𝐲|**Aμ** + 𝐛, 𝐋inv + 𝐀 **Λ**inv 𝐀ᵀ)
+> Rồi, tiếp, để mà tính cái tích phân này, tác giả cho rằng ta có thể xài kết quả 2.115 (xem link), mà đại khái trong đó mình đã kết luận về công thức tham số của mô hình Normal là kết quả của nhân hai (pdf của) normal với nhau. Cụ thể là khi f(𝐱) = 𝒩(𝐱|𝛍, **Λ**inv), f(𝐲|𝐱) = 𝒩(𝐲|**Ax**+𝐛, 𝐋inv). Thì f(𝐲) sẽ là 𝒩(𝐲|**Aμ** + 𝐛, 𝐋inv + 𝐀 **Λ**inv 𝐀ᵀ)
 >
 >
 >
@@ -104,11 +104,11 @@
 >
 >
 >
-> f(𝐰|α) = 𝒩(𝐰|**0**,(1/α)𝐈) (chính là 3.52), cái này tương ứng với f(𝐱) = 𝒩(𝐱|**μ**, **Λ**inv)
+> f(𝐰|α) = 𝒩(𝐰|**0**,(1/α)𝐈) (chính là 3.52), cái này tương ứng với f(𝐱) = 𝒩(𝐱|𝛍, **Λ**inv)
 >
 >
 >
-> Tức **μ** = **0**, **Λ**inv = (1/α)𝐈
+> Tức 𝛍 = **0**, **Λ**inv = (1/α)𝐈
 >
 >
 >
@@ -164,7 +164,7 @@
 >
 >
 >
-> Thay pdf của multivariate normal (1.52 xem link, nói rằng 𝒩(𝐱|**μ**, **Σ**) = \[1/(2π)^D/2\] \[1/|**Σ**|^1/2\] exp {-0.5(𝐱-**μ**)ᵀ **Σ**inv (𝐱-**μ**)}
+> Thay pdf của multivariate normal (1.52 xem link, nói rằng 𝒩(𝐱|𝛍, **Σ**) = \[1/(2π)^D/2\] \[1/|**Σ**|^1/2\] exp {-0.5(𝐱-𝛍)ᵀ **Σ**inv (𝐱-𝛍)}
 >
 >
 >
@@ -212,7 +212,7 @@
 >
 >
 >
-> Còn 𝒩(𝐰|**0**,(1/α)𝐈) = 𝒩(𝐱|**μ**, **Σ**) = \[1/(2π)^M/2\] \[1/|(1/α)𝐈|^1/2\] exp {-0.5(𝐰-**0**)ᵀ ((1/α)𝐈)⁻¹ (𝐰-**0**)}
+> Còn 𝒩(𝐰|**0**,(1/α)𝐈) = 𝒩(𝐱|𝛍, **Σ**) = \[1/(2π)^M/2\] \[1/|(1/α)𝐈|^1/2\] exp {-0.5(𝐰-**0**)ᵀ ((1/α)𝐈)⁻¹ (𝐰-**0**)}
 >
 >
 >
@@ -603,7 +603,7 @@
 >
 >
 >
-> theo công thức pdf D-dimensional Normal(𝐱|**μ**, **Σ**) = \[(2π)^-D/2\] \[1/|**Σ**|^1/2\] exp\[(𝐱 - **μ**)ᵀ**Σ**inv(𝐱 - μ)/2\], thì normalizing constant C1 của M-dimensional Normal (vì 𝐰 có M phần tử) ở đây chính là:
+> theo công thức pdf D-dimensional Normal(𝐱|𝛍, **Σ**) = \[(2π)^-D/2\] \[1/|**Σ**|^1/2\] exp\[(𝐱 - 𝛍)ᵀ**Σ**inv(𝐱 - μ)/2\], thì normalizing constant C1 của M-dimensional Normal (vì 𝐰 có M phần tử) ở đây chính là:
 >
 >
 >
