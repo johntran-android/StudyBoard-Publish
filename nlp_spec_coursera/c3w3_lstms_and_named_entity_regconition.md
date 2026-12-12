@@ -1360,10 +1360,10 @@
 
 > [!NOTE]
 > tag_map dictionary map tag với index. Chỉ có cái đặc biệt là I- hay B-.
-> Thì đại khái là nếu có cái tên Anh Tran is learning.. thì Anh là B-name (ví
+> Thì đại khái là nếu có cái tên Minh Nguyen is learning.. thì Anh là B-name (ví
 > dụ vậy, là Entity class "Name", nhưng Trần sẽ là I-name thể hiện nó
 > cũng là "Name" nhưng không đứng trước như "Anh" mà đứng "trong"
-> - trong ở đây hiểu là trong một "Name" lớn hơn là "Anh Tran".
+> - trong ở đây hiểu là trong một "Name" lớn hơn là "Minh Nguyen".
 
 <br>
 
