@@ -742,7 +742,7 @@
 >
 >
 >
-> Như vậy MLE của θ chính là: sample mean: θ^_mle(𝐗) = Xbar
+> Như vậy MLE của θ chính là: sample mean: θ^_mle(𝐗) = X̄
 >
 >
 >
