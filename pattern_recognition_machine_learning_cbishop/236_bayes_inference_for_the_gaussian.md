@@ -366,11 +366,11 @@
 >
 >
 >
-> Rất dễ hiểu thôi, đầu tiên nhớ lại một chút, với Bayesian, điểm mấu chốt khác với trường phái Frequentiest / Classical đó là, ta sẽ coi parameter θ, hay ở đây là μ, LÀ MỘT RANDOM VARIABLE. Từ đó, ta sẽ đi tìm distribution của nó, điều này khác với Frequentist, điển hình là việc tìm ML estimation của **μ**, thì ta không coi **μ** là random variable, mà chỉ là một giá trị chưa biết nằm đâu đó trong không gian parameter space, và ta đi tìm thông qua việc giải bài toán tối ưu: tìm **μ** khiến maximize hàm likelihood mà thôi. Thế thì, mục đích chính là đi tìm distribution của μ dựa trên observed data 𝐗 = 𝐱, và Bayes theorem cho ta một công cụ: Bằng cách chọn một prior distribution của **μ**: π(**μ**), thì posterio π(**μ**|𝐱) = f(𝐱|μ)π(**μ**) / f(𝐱). Như đã nói trong note trước, f(𝐱) sẽ chỉ là một constant, đóp góp vào normalizing constant của posterior. Nên ta sẽ chuyển sang kí hiệu ∝:
+> Rất dễ hiểu thôi, đầu tiên nhớ lại một chút, với Bayesian, điểm mấu chốt khác với trường phái Frequentiest / Classical đó là, ta sẽ coi parameter θ, hay ở đây là μ, LÀ MỘT RANDOM VARIABLE. Từ đó, ta sẽ đi tìm distribution của nó, điều này khác với Frequentist, điển hình là việc tìm ML estimation của 𝛍, thì ta không coi 𝛍 là random variable, mà chỉ là một giá trị chưa biết nằm đâu đó trong không gian parameter space, và ta đi tìm thông qua việc giải bài toán tối ưu: tìm 𝛍 khiến maximize hàm likelihood mà thôi. Thế thì, mục đích chính là đi tìm distribution của μ dựa trên observed data 𝐗 = 𝐱, và Bayes theorem cho ta một công cụ: Bằng cách chọn một prior distribution của 𝛍: π(𝛍), thì posterio π(𝛍|𝐱) = f(𝐱|μ)π(𝛍) / f(𝐱). Như đã nói trong note trước, f(𝐱) sẽ chỉ là một constant, đóp góp vào normalizing constant của posterior. Nên ta sẽ chuyển sang kí hiệu ∝:
 >
 >
 >
-> π(μ|𝐱) **∝** f(𝐱|**μ**)π(**μ**)
+> π(μ|𝐱) **∝** f(𝐱|𝛍)π(𝛍)
 >
 >
 >
@@ -378,36 +378,36 @@
 >
 >
 >
-> ...= Πi=1:N f(**xi**|μ) π(**μ**)
+> ...= Πi=1:N f(**xi**|μ) π(𝛍)
 >
 >
 >
-> (Thế thì ở đây cần ghi chú rõ xíu một cái có thể gây khó hiểu về kí hiệu 𝐱 trong π(**μ**|𝐱) (hay D trong p(**μ**|D) trong sách, mang ý nghĩa là toàn bộ data / observed value của N samples), ta có thể coi nó là matrix mà mỗi hàng là một observed value của một random variable vector **Xi**.)
+> (Thế thì ở đây cần ghi chú rõ xíu một cái có thể gây khó hiểu về kí hiệu 𝐱 trong π(𝛍|𝐱) (hay D trong p(𝛍|D) trong sách, mang ý nghĩa là toàn bộ data / observed value của N samples), ta có thể coi nó là matrix mà mỗi hàng là một observed value của một random variable vector **Xi**.)
 >
 >
 >
-> Bayes theorem giúp ta từ việc ban đầu chỉ có prior distribution của **μ**, tức π(**μ**), mang ý nghĩa là distribution ban đầu, khi ta chưa biết data 𝐗 (hay D) là gì, thì ta sẽ chỉ kiểu như dựa vào kinh nghiệm để chọn ra một distribution cho **μ**. để rồi sau khi có data 𝐗, thì Bayes theorem giúp ta cập nhật thêm thông tin về distribution của **μ** cho chính xác hơn.
+> Bayes theorem giúp ta từ việc ban đầu chỉ có prior distribution của 𝛍, tức π(𝛍), mang ý nghĩa là distribution ban đầu, khi ta chưa biết data 𝐗 (hay D) là gì, thì ta sẽ chỉ kiểu như dựa vào kinh nghiệm để chọn ra một distribution cho 𝛍. để rồi sau khi có data 𝐗, thì Bayes theorem giúp ta cập nhật thêm thông tin về distribution của 𝛍 cho chính xác hơn.
 >
 >
 >
-> Nhưng cái chínnh muốn nói ở đoạn này là, ta cũng có thể nhìn nhận theo cách sequential, bằng cách tách cái tích của N marginal pdf f(**xi**|**μ**) thành tích của N-1 cái từ x1 → x(N-1) và một cái xN\
+> Nhưng cái chínnh muốn nói ở đoạn này là, ta cũng có thể nhìn nhận theo cách sequential, bằng cách tách cái tích của N marginal pdf f(**xi**|𝛍) thành tích của N-1 cái từ x1 → x(N-1) và một cái xN\
 > \
-> π(**μ**|𝐱) **∝** f(𝐱|**μ**)π(**μ**) = Πi=1:N-1 f(**xi**|**μ**) f(**xN**|**μ**) π(**μ**)
+> π(𝛍|𝐱) **∝** f(𝐱|𝛍)π(𝛍) = Πi=1:N-1 f(**xi**|𝛍) f(**xN**|𝛍) π(𝛍)
 >
 >
 >
-> gom cái prior π(**μ**) và Πi=1:N-1 f(**xi**|**μ**) lại:
+> gom cái prior π(𝛍) và Πi=1:N-1 f(**xi**|𝛍) lại:
 >
 >
 >
-> > π(**μ**|𝐱) = \[ Πi=1:N-1 f(xi|**μ**) π(**μ**) \] f(**xN**|**μ**)
+> > π(𝛍|𝐱) = \[ Πi=1:N-1 f(xi|𝛍) π(𝛍) \] f(**xN**|𝛍)
 >
 >
 >
-> Thì đến đây đại ý là: Ta có thể nhìn nhận posterior π(**μ**|𝐱) theo cách khác: Là coi Πi=1:N-1 f(**xi**|**μ**) π(**μ**) là prior distribution, và dùng Bayes theorem để cập nhật thêm distribution của **μ** sau khi quan sát thấy data thứ N: **xN**. Và như vậy, rõ ràng là Bayesian approach cho ta một cách giải thích theo kiểu sequential estimation rất tự nhiên: Ban đầu chưa biết gì (chưa có data), ta đoán **μ** có distribution π(**μ**). Sau đó, có một data sample **X1** = **x1**: Ta cập nhận lại distribution, để có posterior distribution π(**μ**|x1) = π(**μ**) f(x1|**μ**). Có thêm quan sát mới **X2** = **x2**, ta lại coi posterior trước đó là prior, cập nhật lại với posterior mới: π(**μ**|**x1**,**x2**) = \[π(**μ**) f(**x1**|**μ**)\] f(**x2**|**μ**). Cứ thế tiếp tục.
+> Thì đến đây đại ý là: Ta có thể nhìn nhận posterior π(𝛍|𝐱) theo cách khác: Là coi Πi=1:N-1 f(**xi**|𝛍) π(𝛍) là prior distribution, và dùng Bayes theorem để cập nhật thêm distribution của 𝛍 sau khi quan sát thấy data thứ N: **xN**. Và như vậy, rõ ràng là Bayesian approach cho ta một cách giải thích theo kiểu sequential estimation rất tự nhiên: Ban đầu chưa biết gì (chưa có data), ta đoán 𝛍 có distribution π(𝛍). Sau đó, có một data sample **X1** = **x1**: Ta cập nhận lại distribution, để có posterior distribution π(𝛍|x1) = π(𝛍) f(x1|𝛍). Có thêm quan sát mới **X2** = **x2**, ta lại coi posterior trước đó là prior, cập nhật lại với posterior mới: π(𝛍|**x1**,**x2**) = \[π(𝛍) f(**x1**|𝛍)\] f(**x2**|𝛍). Cứ thế tiếp tục.
 >
 > \
-> Và một điểm mình cần nhận ra, sở dĩ có thể làm được vậy, mấu chốt là nhờ có thể tách cái joint pdf f(𝐱|μ), tức f(**x1**,**x2**,...**xN**|**μ**) thành tích f(**x1**|**μ**)f(**x2**|**μ**)...f(**xN**|**μ**). Do đó, ta sẽ hiểu vì sao gs Bishop nói cái ý này:
+> Và một điểm mình cần nhận ra, sở dĩ có thể làm được vậy, mấu chốt là nhờ có thể tách cái joint pdf f(𝐱|μ), tức f(**x1**,**x2**,...**xN**|𝛍) thành tích f(**x1**|𝛍)f(**x2**|𝛍)...f(**xN**|𝛍). Do đó, ta sẽ hiểu vì sao gs Bishop nói cái ý này:
 >
 >
 >
