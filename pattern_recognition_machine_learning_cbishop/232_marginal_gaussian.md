@@ -48,7 +48,7 @@
 >
 >
 >
-> Với f(**xa**, **xb**), là công thức dài dòng bữa trước đã biết, ta tạm không quan tâm chi tiết, chỉ cần thấy nó có dạng \[normalizing constant\] exp\[-(1/2)...\] và phần trong exp\[-(1/2)...\] là quadratic form (𝐱-**μ**)ᵀ**Λ**(𝐱-**μ**) và thể hiện nó dưới dạng:
+> Với f(**xa**, **xb**), là công thức dài dòng bữa trước đã biết, ta tạm không quan tâm chi tiết, chỉ cần thấy nó có dạng \[normalizing constant\] exp\[-(1/2)...\] và phần trong exp\[-(1/2)...\] là quadratic form (𝐱-𝛍)ᵀ**Λ**(𝐱-𝛍) và thể hiện nó dưới dạng:
 >
 >
 >
@@ -184,19 +184,19 @@
 >
 >
 >
-> Đến đây, làm lại cái vụ ta phân tích cái kernel của multi Normal (**μ**, **Σ**): exp\[-(1/2)(𝐱-**μ**)ᵀ Σ⁻¹ (𝐱-**μ**)\] và triển khai cái cụm -(1/2)(𝐱-**μ**)ᵀ Σ⁻¹ (𝐱-**μ**) này ra:
+> Đến đây, làm lại cái vụ ta phân tích cái kernel của multi Normal (𝛍, **Σ**): exp\[-(1/2)(𝐱-𝛍)ᵀ 𝚺⁻¹ (𝐱-𝛍)\] và triển khai cái cụm -(1/2)(𝐱-𝛍)ᵀ 𝚺⁻¹ (𝐱-𝛍) này ra:
 >
 >
 >
-> exp\[-(1/2)(𝐱-**μ**)ᵀ Σ⁻¹ (𝐱-**μ**) = -(1/2)(𝐱ᵀ**Σ⁻¹x** - **μ**ᵀ**Σ⁻¹x** - 𝐱ᵀ**Σ⁻¹μ** + **μ**ᵀ**Σ⁻¹μ**)\]
+> exp\[-(1/2)(𝐱-𝛍)ᵀ 𝚺⁻¹ (𝐱-𝛍) = -(1/2)(𝐱ᵀ**𝚺⁻¹x** - 𝛍ᵀ**𝚺⁻¹x** - 𝐱ᵀ**𝚺⁻¹μ** + 𝛍ᵀ**𝚺⁻¹μ**)\]
 >
 >
 >
-> = exp\[-(1/2)(𝐱ᵀ**Σ⁻¹x** - 2**μ**ᵀ**Σ⁻¹x** + **μ**ᵀ**Σ⁻¹μ**)\]
+> = exp\[-(1/2)(𝐱ᵀ**𝚺⁻¹x** - 2𝛍ᵀ**𝚺⁻¹x** + 𝛍ᵀ**𝚺⁻¹μ**)\]
 >
 >
 >
-> = exp\[-(1/2)𝐱ᵀ**Σ⁻¹x** + **μ**ᵀ**Σ⁻¹x** -(1/2)**μ**ᵀ**Σ⁻¹μ**)\]
+> = exp\[-(1/2)𝐱ᵀ**𝚺⁻¹x** + 𝛍ᵀ**𝚺⁻¹x** -(1/2)𝛍ᵀ**𝚺⁻¹μ**)\]
 >
 >
 >
@@ -204,11 +204,11 @@
 >
 >
 >
-> i) Khớp **Λbb với Σ⁻¹**
+> i) Khớp **Λbb với 𝚺⁻¹**
 >
 >
 >
-> ii) Khớp **μb**ᵀ**Λbb** - **xa**ᵀ**Λab** + **μa**ᵀ**Λab** với **μ**ᵀ**Σ⁻¹**
+> ii) Khớp **μb**ᵀ**Λbb** - **xa**ᵀ**Λab** + **μa**ᵀ**Λab** với 𝛍ᵀ**𝚺⁻¹**
 >
 >
 >
@@ -216,7 +216,7 @@
 >
 >
 >
-> Để rồi, ta sẽ cộng thêm và trừ bớt cho một hằng số tương ứng với **μ**ᵀ**Σ⁻¹μ**, tức là:
+> Để rồi, ta sẽ cộng thêm và trừ bớt cho một hằng số tương ứng với 𝛍ᵀ**𝚺⁻¹μ**, tức là:
 >
 >
 >
@@ -284,7 +284,7 @@
 >
 >
 >
-> Còn constant 3, vì ta nhớ rằng, normalizing constant của Normal (**μ**, **Σ**) chỉ dính tới **Σ**, nên constant 3 chỉ dính tới **Λbb⁻¹**, không dính tới **xa**, nên ta cũng tiếp tục mặc kệ nó.
+> Còn constant 3, vì ta nhớ rằng, normalizing constant của Normal (𝛍, **Σ**) chỉ dính tới **Σ**, nên constant 3 chỉ dính tới **Λbb⁻¹**, không dính tới **xa**, nên ta cũng tiếp tục mặc kệ nó.
 >
 >
 >
@@ -432,11 +432,11 @@
 <p align="center"><kbd><img src="assets/77kiwab961a.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Cuối cùng, tóm tắt lại việc ta chứng minh rằng với random variable vector 𝐗 có phân phối Normal(**μ**, **Σ**) phân tách thành hai random variable vector \[**Xa**; **Xb**\].
+> Cuối cùng, tóm tắt lại việc ta chứng minh rằng với random variable vector 𝐗 có phân phối Normal(𝛍, **Σ**) phân tách thành hai random variable vector \[**Xa**; **Xb**\].
 >
 >
 >
-> (nói là Partitioned Gaussians, có ý nghĩa chỉ là. ta có D-dimensional random vector 𝐗, mà dĩ nhiên cũng chỉ là một bộ các random vector X1,...XD, có joint distribution là thuộc loại Normal(**μ**, **Σ**). Nay ta tách ra (partition) làm hai bộ X1,..XM (đặt là vector **Xa**) và và XM+1,...XD (đặt là vector **Xb**)). Thì dĩ nhiên vẫn có thể nói hai random variable vector **Xa** và **Xb** có joint distribution là Normal(**μ**, **Σ**). Nên gọi là partitioned Gaussian, ko có gì ghê gớm cả)
+> (nói là Partitioned Gaussians, có ý nghĩa chỉ là. ta có D-dimensional random vector 𝐗, mà dĩ nhiên cũng chỉ là một bộ các random vector X1,...XD, có joint distribution là thuộc loại Normal(𝛍, **Σ**). Nay ta tách ra (partition) làm hai bộ X1,..XM (đặt là vector **Xa**) và và XM+1,...XD (đặt là vector **Xb**)). Thì dĩ nhiên vẫn có thể nói hai random variable vector **Xa** và **Xb** có joint distribution là Normal(𝛍, **Σ**). Nên gọi là partitioned Gaussian, ko có gì ghê gớm cả)
 >
 >
 >
