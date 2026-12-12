@@ -86,19 +86,19 @@
 >
 >
 >
-> ⇔ P_**μ**(𝐗=[1,0,0,0,0,0]ᵀ) = μ1
+> ⇔ P_𝛍(𝐗=[1,0,0,0,0,0]ᵀ) = μ1
 >
 >
 >
-> ⇔ P_**μ**(X1=1,X2=0,...,X6=0) = μ1.
+> ⇔ P_𝛍(X1=1,X2=0,...,X6=0) = μ1.
 >
 >
 >
-> Tương tự P_**μ**(X1=0,X2=1,...,X6=0) = μ2
+> Tương tự P_𝛍(X1=0,X2=1,...,X6=0) = μ2
 >
 >
 >
-> Vậy thì thể hiện khái quát là P_**μ**(𝐗=𝐱) = Πk=1:K μk^𝐱k
+> Vậy thì thể hiện khái quát là P_𝛍(𝐗=𝐱) = Πk=1:K μk^𝐱k
 >
 >
 >
@@ -132,11 +132,11 @@
 >
 >
 >
-> Còn xem thử E\[𝐗|**μ**\] là sao ? Câu trả lời là theo định nghĩa của kì vọng thôi - là weighted average các possible value của 𝐗 với weight là pmf tương ứng:
+> Còn xem thử E\[𝐗|𝛍\] là sao ? Câu trả lời là theo định nghĩa của kì vọng thôi - là weighted average các possible value của 𝐗 với weight là pmf tương ứng:
 >
 >
 >
-> E\[𝐗|**μ**\] = Σ\_{xi=𝐱1,..𝐱K} 𝐱iP(𝐗=𝐱i) ( × 𝐱i là các one-hot vector, hay cũng dễ nhận dưới góc nhìn đại số tuyến tính, đây chính là các standard basis 𝐞i )
+> E\[𝐗|𝛍\] = Σ\_{xi=𝐱1,..𝐱K} 𝐱iP(𝐗=𝐱i) ( × 𝐱i là các one-hot vector, hay cũng dễ nhận dưới góc nhìn đại số tuyến tính, đây chính là các standard basis 𝐞i )
 >
 >
 >
@@ -144,7 +144,7 @@
 >
 >
 >
-> Và cái này chính là gì? ⇨ linear combination các vector 𝐱i với hệ số μi. và dễ hiểu kết quả là vector **μ** (vì μ1 × \[1,0,..0\]ᵀ + μ2 × (\[0,1,0..\]ᵀ + .. = \[μ1, μ2,..\]ᵀ = **μ**)
+> Và cái này chính là gì? ⇨ linear combination các vector 𝐱i với hệ số μi. và dễ hiểu kết quả là vector 𝛍 (vì μ1 × \[1,0,..0\]ᵀ + μ2 × (\[0,1,0..\]ᵀ + .. = \[μ1, μ2,..\]ᵀ = 𝛍)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
@@ -212,11 +212,11 @@
 >
 >
 > Quay lại đây, bối cảnh là ta cũng đang có D = **X1**, **X2**,...**XN** iid ~
-> f(𝐱|**μ**).
+> f(𝐱|𝛍).
 >
 >
 >
-> L(**μ**|D) = f(D|**μ**) = Πi=1:N f(**xi**|**μ**)
+> L(𝛍|D) = f(D|𝛍) = Πi=1:N f(**xi**|𝛍)
 >
 >
 >
@@ -257,7 +257,7 @@
 >
 >
 >
-> có dạng g(T(𝐱)|**μ**)h(𝐱) với h(𝐱) = 1, g(T(𝐱)|**μ**) = Πk=1:K μk^{T(𝐱)_k}
+> có dạng g(T(𝐱)|𝛍)h(𝐱) với h(𝐱) = 1, g(T(𝐱)|𝛍) = Πk=1:K μk^{T(𝐱)_k}
 >
 >
 >
@@ -309,7 +309,7 @@
 <p align="center"><kbd><img src="assets/8icdj799im.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> L(**μ**|D) = f(D|**μ**) = Πk=1:K μk^mk
+> L(𝛍|D) = f(D|𝛍) = Πk=1:K μk^mk
 >
 >
 >
@@ -317,12 +317,12 @@
 >
 >
 >
-> Tiếp theo, đại khái là ta sẽ nói về việc tìm ML estimator của **μ**, **μ**^_ML, là solution
+> Tiếp theo, đại khái là ta sẽ nói về việc tìm ML estimator của 𝛍, 𝛍^_ML, là solution
 > của bài toán:
 >
 >
 >
-> maximize_**μ** L(**μ**|D) constraint Σk μk = 1
+> maximize_𝛍 L(𝛍|D) constraint Σk μk = 1
 >
 >
 >
@@ -334,11 +334,11 @@
 >
 >
 >
-> maximize ln L(**μ**|D) s.t Σk μk = 1
+> maximize ln L(𝛍|D) s.t Σk μk = 1
 >
 >
 >
-> Xét objective ln L(**μ**|D) = ln { Πk=1:K μk^mk }
+> Xét objective ln L(𝛍|D) = ln { Πk=1:K μk^mk }
 >
 >
 >
@@ -350,11 +350,11 @@
 >
 >
 >
-> Lagrangian: L(**μ**, λ) = Σk mk ln μk + λ (Σk μk - 1)
+> Lagrangian: L(𝛍, λ) = Σk mk ln μk + λ (Σk μk - 1)
 >
 >
 >
-> = 𝐦ᵀln(**μ**) + λ(**μ**ᵀ**1**-1)
+> = 𝐦ᵀln(𝛍) + λ(𝛍ᵀ**1**-1)
 >
 >
 >
@@ -362,23 +362,23 @@
 >
 >
 >
-> ∇_μ L(**μ**, λ) = d/d**μ** [𝐦ᵀln(**μ**) + λ(**μ**ᵀ**1**-1)]
+> ∇_μ L(𝛍, λ) = d/d𝛍 [𝐦ᵀln(𝛍) + λ(𝛍ᵀ**1**-1)]
 >
 >
 >
-> = d/d**μ** [𝐦ᵀln(**μ**)] +  d/d**μ** [λ(**μ**ᵀ**1**-1)]
+> = d/d𝛍 [𝐦ᵀln(𝛍)] +  d/d𝛍 [λ(𝛍ᵀ**1**-1)]
 >
 >
 >
-> = d/d**μ** [𝐦ᵀln(**μ**)] +  λ d/d**μ** (**μ**ᵀ**1**-1)
+> = d/d𝛍 [𝐦ᵀln(𝛍)] +  λ d/d𝛍 (𝛍ᵀ**1**-1)
 >
 >
 >
-> Xét d/dμ [𝐦ᵀln(**μ**)], tính gradient theo cách đã học trong MIᵀ 18.s096:
+> Xét d/dμ [𝐦ᵀln(𝛍)], tính gradient theo cách đã học trong MIᵀ 18.s096:
 >
 >
 >
-> d[𝐦ᵀln(**μ**)] = 𝐦ᵀln(**μ**+d**μ**) - mᵀln(**μ**)
+> d[𝐦ᵀln(𝛍)] = 𝐦ᵀln(𝛍+d𝛍) - mᵀln(𝛍)
 >
 >
 >
@@ -410,32 +410,32 @@
 >
 >
 >
-> = (m1/μ1,...mK/μK)ᵀd**μ**
+> = (m1/μ1,...mK/μK)ᵀd𝛍
 >
 >
 >
-> ⇨ ∇_**μ** [𝐦ᵀln(**μ**)] = (m1/μ1,...mK/μK)
+> ⇨ ∇_𝛍 [𝐦ᵀln(𝛍)] = (m1/μ1,...mK/μK)
 >
 >
 >
-> Xét d/dμ (**μ**ᵀ**1**-1)
+> Xét d/dμ (𝛍ᵀ**1**-1)
 >
 >
 >
-> d(**μ**ᵀ1-1) = (**μ**+d**μ**)ᵀ**1**-1) - (**μ**ᵀ**1**-1) = dμT**1** = **1**ᵀd**μ**
+> d(𝛍ᵀ1-1) = (𝛍+d𝛍)ᵀ**1**-1) - (𝛍ᵀ**1**-1) = dμT**1** = **1**ᵀd𝛍
 >
 >
 >
-> ⇨ ∇_**μ** [**μ**ᵀ**1**-1]= **1**
+> ⇨ ∇_𝛍 [𝛍ᵀ**1**-1]= **1**
 >
 >
 >
-> Vậy ∇_μ L(**μ**, λ) = (m1/μ1,...mK/μK) + λ **1** (chú ý **1** là K-dimensional vector
+> Vậy ∇_μ L(𝛍, λ) = (m1/μ1,...mK/μK) + λ **1** (chú ý **1** là K-dimensional vector
 > **1** = (1,1,...1)ᵀ)=(m1/μ1 + λ ,...,mK/μK + λ)
 >
 >
 >
-> Stationary condition: ∇_μ L(**μ**, λ) = 0
+> Stationary condition: ∇_μ L(𝛍, λ) = 0
 >
 >
 >
@@ -456,11 +456,11 @@
 >
 >
 >
-> Objective = 𝐦ᵀln(**μ**)
+> Objective = 𝐦ᵀln(𝛍)
 >
 >
 >
-> ln(.) là hàm concave ⇨ mᵀln(**μ**) là tổng các mk ln(μk) với mk = Σi=1:N **xi**k chắc
+> ln(.) là hàm concave ⇨ mᵀln(𝛍) là tổng các mk ln(μk) với mk = Σi=1:N **xi**k chắc
 > chắn là không âm ⇨  cũng là hàm concave, và tổng của chúng cũng sẽ là hàm
 > concave.
 >
@@ -475,11 +475,11 @@
 >
 >
 >
-> d/d**μ** (d/d μ Σk mk ln μk)
+> d/d𝛍 (d/d μ Σk mk ln μk)
 >
 >
 >
-> = d/d**μ** [(m1/μ1,...mK/μK)ᵀ]
+> = d/d𝛍 [(m1/μ1,...mK/μK)ᵀ]
 >
 >
 >
@@ -509,7 +509,7 @@
 >
 >
 >
-> Thế optimal point **μ*** vào constraint (Σk μk - 1) = 0 để giải tìm λ (Lagrange multiplier
+> Thế optimal point 𝛍* vào constraint (Σk μk - 1) = 0 để giải tìm λ (Lagrange multiplier
 > hay như trong ee364a  cũng gọi là dual variable):
 >
 >
@@ -539,7 +539,7 @@
 >
 >
 >
-> ⇨ Maximizer, tức **μ**^_ML = [-m1/-N, -m2/-N,...,-mK/-N]
+> ⇨ Maximizer, tức 𝛍^_ML = [-m1/-N, -m2/-N,...,-mK/-N]
 >
 >
 >
@@ -547,7 +547,7 @@
 >
 >
 >
-> Điều này có nghĩa là. Theo maximum likelihood estimator của parameter **μ** = (μ1, μ2, ...μK)
+> Điều này có nghĩa là. Theo maximum likelihood estimator của parameter 𝛍 = (μ1, μ2, ...μK)
 > thì ML estimate của μi chính là tỉ lệ của sample / observed data thuộc class i trong dataset.
 
 <br>
@@ -841,7 +841,7 @@
 >
 >
 >
-> f(𝐦|**μ**,N) = P\_**μ**(M1,M2,..MK =m1,m2,...mK) = N!/(m1!m2!...mK!) (Πi=1:K μk^mk)
+> f(𝐦|𝛍,N) = P\_𝛍(M1,M2,..MK =m1,m2,...mK) = N!/(m1!m2!...mK!) (Πi=1:K μk^mk)
 >
 >
 >
@@ -849,11 +849,11 @@
 >
 >
 >
-> Thế thì nhìn vào đó ta thấy để mà posterior có cùng dạng với prior thì prior phải có dạng là tích của các lũy thừa của μ: Πk=1:K μk^(something). Vì khi đó, khi nhân với cái cụm ở trên, để tạo ra kernel của posterior, thì nó cũng sẽ có dạng Πk=1:K μk^(something). Đây là lí do gs Bishop nói p(**μ**|**α**) ∝ Πk=1:K μk^(αk-1) với αk-1 chính là something, dĩ nhiên **α** = (α1, α2,...αK)ᵀ là parameter của prior.
+> Thế thì nhìn vào đó ta thấy để mà posterior có cùng dạng với prior thì prior phải có dạng là tích của các lũy thừa của μ: Πk=1:K μk^(something). Vì khi đó, khi nhân với cái cụm ở trên, để tạo ra kernel của posterior, thì nó cũng sẽ có dạng Πk=1:K μk^(something). Đây là lí do gs Bishop nói p(𝛍|**α**) ∝ Πk=1:K μk^(αk-1) với αk-1 chính là something, dĩ nhiên **α** = (α1, α2,...αK)ᵀ là parameter của prior.
 >
 >
 >
-> Thế thì vì sao Σk μk = 1?, à thì là vì đây vẫn là do điều kiện valid của pdf của multinomial thôi. Nên bây giờ do prior là distribution của **μ** tức, là cũng là joint distribution của μ1,...μK
+> Thế thì vì sao Σk μk = 1?, à thì là vì đây vẫn là do điều kiện valid của pdf của multinomial thôi. Nên bây giờ do prior là distribution của 𝛍 tức, là cũng là joint distribution của μ1,...μK
 >
 >
 >
@@ -908,11 +908,11 @@
 <p align="center"><kbd><img src="assets/9py872ahamh.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Thế thì như đã nói, với việc dùng Dirichlet Dir(**α**) làm prior cho **μ**. Thì posterior sẽ có kernel có dạng:
+> Thế thì như đã nói, với việc dùng Dirichlet Dir(**α**) làm prior cho 𝛍. Thì posterior sẽ có kernel có dạng:
 >
 >
 >
-> π(**μ**|D) = f(D|**μ**) π(**μ**) / f(D) ∝ f(D|**μ**) π(**μ**)
+> π(𝛍|D) = f(D|𝛍) π(𝛍) / f(D) ∝ f(D|𝛍) π(𝛍)
 >
 >
 >
@@ -928,7 +928,7 @@
 >
 >
 >
-> Và cái này lại có dạng kernel của một Dirichlet có tham số là (α1+m1, α2+m2,....), tức Dir(**α** + 𝐦) Và dĩ nhiên mình hiểu là tất cả các cụm constant \[N!/(m1!m2!...mK!)\] \[Γ(α0)/ Γ(α1)...Γ(αK)\] / f(**μ**) sẽ làm thành normalizing constant của distribution này, nên ta biết chắc nó phải
+> Và cái này lại có dạng kernel của một Dirichlet có tham số là (α1+m1, α2+m2,....), tức Dir(**α** + 𝐦) Và dĩ nhiên mình hiểu là tất cả các cụm constant \[N!/(m1!m2!...mK!)\] \[Γ(α0)/ Γ(α1)...Γ(αK)\] / f(𝛍) sẽ làm thành normalizing constant của distribution này, nên ta biết chắc nó phải
 >
 >
 >
