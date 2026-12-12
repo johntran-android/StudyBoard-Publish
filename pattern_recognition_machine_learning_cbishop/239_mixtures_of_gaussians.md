@@ -100,11 +100,11 @@
 >
 >
 >
-> f(𝐱) = Σk=1:K πk N(𝐱| **μ**k, **Σ**k)
+> f(𝐱) = Σk=1:K πk N(𝐱| 𝛍k, **Σ**k)
 >
 >
 >
-> Và cái này, gọi là **ΜIXTURE OF GAUSSIAN**, là linear combination của các component k là các Gaussian, với **μ**k, **Σ**k.
+> Và cái này, gọi là **ΜIXTURE OF GAUSSIAN**, là linear combination của các component k là các Gaussian, với 𝛍k, **Σ**k.
 >
 >
 >
@@ -146,15 +146,15 @@
 >
 >
 >
-> f(𝐱) = Σk=1:K πk N(𝐱| **μ**k, **Σ**k)
+> f(𝐱) = Σk=1:K πk N(𝐱| 𝛍k, **Σ**k)
 >
 >
 >
-> ⇔ ∫f(𝐱)d𝐱 = ∫Σk=1:K πk N(𝐱| **μ**k, **Σ**k) d𝐱
+> ⇔ ∫f(𝐱)d𝐱 = ∫Σk=1:K πk N(𝐱| 𝛍k, **Σ**k) d𝐱
 >
 >
 >
-> ⇔ ∫f(𝐱)d𝐱 = Σk=1:K πk ∫N(𝐱| **μ**k, **Σ**k)d𝐱
+> ⇔ ∫f(𝐱)d𝐱 = Σk=1:K πk ∫N(𝐱| 𝛍k, **Σ**k)d𝐱
 >
 >
 >
@@ -219,7 +219,7 @@
 >
 >
 >
-> Và nếu ta coi pmf của Y là P(K=k) = πk, tức coi các coefficient πk chính là giá trị của pmf của K tại k, và đồng thời coi f(𝐱|k) là pdf của Normal(**μ**k, **Σ**k), hay ghi la N(𝐱|**μ**k, **Σ**k) thì
+> Và nếu ta coi pmf của Y là P(K=k) = πk, tức coi các coefficient πk chính là giá trị của pmf của K tại k, và đồng thời coi f(𝐱|k) là pdf của Normal(𝛍k, **Σ**k), hay ghi la N(𝐱|𝛍k, **Σ**k) thì
 >
 >
 >
@@ -251,7 +251,7 @@
 >
 >
 >
-> = πk N(𝐱|**μ**k, **Σ**k) / Σl=1:K \[πl N(𝐱|**μ**l, **Σ**l)\] → 2.192
+> = πk N(𝐱|𝛍k, **Σ**k) / Σl=1:K \[πl N(𝐱|𝛍l, **Σ**l)\] → 2.192
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
@@ -268,7 +268,7 @@
 <p align="center"><kbd><img src="assets/2j92ki9mpou.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Đại ý là, ko khó để thấy distribution của Gaussian mixtures (f(𝐱) = Σk=1:K πk N(𝐱| **μ**k, **Σ**k)) sẽ phụ thuộc vào các tham số: πk, **μ**k, **Σ**k với k = 1,2,...K (Gom lại thành **π** = {π1, π2,...πK}, **μ** = {**μ**1, **μ**2,...**μ**K}, **Σ** = {**Σ**1, **Σ**2,....**Σ**K})
+> Đại ý là, ko khó để thấy distribution của Gaussian mixtures (f(𝐱) = Σk=1:K πk N(𝐱| 𝛍k, **Σ**k)) sẽ phụ thuộc vào các tham số: πk, 𝛍k, **Σ**k với k = 1,2,...K (Gom lại thành **π** = {π1, π2,...πK}, 𝛍 = {𝛍1, 𝛍2,...𝛍K}, **Σ** = {**Σ**1, **Σ**2,....**Σ**K})
 >
 >
 >
@@ -276,11 +276,11 @@
 >
 >
 >
-> maximize (over **π**, **μ**, **Σ**) {likelihood function}
+> maximize (over **π**, 𝛍, **Σ**) {likelihood function}
 >
 >
 >
-> Nói về likelihood function, như đã nói nhiều, theo định nghĩa, nó là hàm của tham số (θ, hay cụ thể ở đây là cả cụm **π**, **μ**, **Σ**) có giá trị (được định nghĩa) bằng giá trị của joint pdf/pmf của toàn bộ các random variable trong sample tại observed data của nó, chính là **matrix** 𝐗 (data / hay sample gồm N random vector 𝐗1,𝐗2,... có observed value là x1,x2,..., gom lại làm thành random \[**matrix** 𝐗\] (hay D) có observed value là \[**matrix** 𝐱\].
+> Nói về likelihood function, như đã nói nhiều, theo định nghĩa, nó là hàm của tham số (θ, hay cụ thể ở đây là cả cụm **π**, 𝛍, **Σ**) có giá trị (được định nghĩa) bằng giá trị của joint pdf/pmf của toàn bộ các random variable trong sample tại observed data của nó, chính là **matrix** 𝐗 (data / hay sample gồm N random vector 𝐗1,𝐗2,... có observed value là x1,x2,..., gom lại làm thành random \[**matrix** 𝐗\] (hay D) có observed value là \[**matrix** 𝐱\].
 >
 > (chỗ này phải nói lại vì rất lằng nhằng trong cách kí hiệu mà xuất phát cũng vì ông Bishop khi viết sách này ko tuân thủ quy tắc kí hiệu trong toán thống kê thông thường:
 >
@@ -330,7 +330,7 @@
 >
 >
 >
-> Nên L(**π**, **μ**, **Σ**|**matrix** 𝐱) = f(**matrix** 𝐱|**π**, **μ**, **Σ**)
+> Nên L(**π**, 𝛍, **Σ**|**matrix** 𝐱) = f(**matrix** 𝐱|**π**, 𝛍, **Σ**)
 >
 >
 >
@@ -338,11 +338,11 @@
 >
 >
 >
-> = Πn=1:N f(𝐱n|**π**, **μ**, **Σ**)
+> = Πn=1:N f(𝐱n|**π**, 𝛍, **Σ**)
 >
 >
 >
-> = Πn=1:N { Σk=1:K πk N(𝐱n|**μ**k, **Σ**k) }
+> = Πn=1:N { Σk=1:K πk N(𝐱n|𝛍k, **Σ**k) }
 >
 >
 >
@@ -350,11 +350,11 @@
 >
 >
 >
-> ln L(**π**, **μ**, **Σ**|𝐱) = ln {Πn=1:N { Σk=1:K πk N(𝐱n|**μ**k, **Σ**k) }}
+> ln L(**π**, 𝛍, **Σ**|𝐱) = ln {Πn=1:N { Σk=1:K πk N(𝐱n|𝛍k, **Σ**k) }}
 >
 >
 >
-> = Σn=1:N ln {Σk=1:K πk N(𝐱n|**μ**k, **Σ**k) } → Đây chính là 2.193
+> = Σn=1:N ln {Σk=1:K πk N(𝐱n|𝛍k, **Σ**k) } → Đây chính là 2.193
 >
 >
 >
