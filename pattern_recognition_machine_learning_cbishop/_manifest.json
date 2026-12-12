@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1797034637442,
+  "publishedAt": 1797054081544,
   "sections": [
     {
       "title": "📋 Overview",
@@ -108,7 +108,7 @@
       "title": "2.3.0 Gaussian Distribution",
       "path": "pattern_recognition_machine_learning_cbishop/230_gaussian_distribution.md",
       "noteCount": 16,
-      "imageCount": 28
+      "imageCount": 30
     },
     {
       "title": "2.3.1 Conditional Gaussian",
@@ -652,8 +652,16 @@
     }
   ],
   "totalNotes": 552,
-  "totalImages": 967,
+  "totalImages": 969,
   "videos": [
+    {
+      "id": "3E3zto9T59Y",
+      "title": "Làm sao phân rã trị riêng ma trận hiệp phương sai Gaussian?",
+      "uploadedAt": 1797052510423,
+      "at": [
+        "2.3.0 Gaussian Distribution"
+      ]
+    },
     {
       "id": "B_vTvxb-xfg",
       "title": "Vì sao ma trận hiệp phương sai Gaussian luôn đối xứng?",
