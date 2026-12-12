@@ -2375,12 +2375,12 @@
 >
 >
 >
-> Vì sao lại approx như vậy? Mình có thể liên tưởng đến Xbar, vì ta ko biết θ
+> Vì sao lại approx như vậy? Mình có thể liên tưởng đến X̄, vì ta ko biết θ
 > của population f(x|θ, σ²), tức có mean θ, variance σ², nơi sinh ra các giá trị
-> quan sát được của random sample X1,..Xn. Thì ta mới dùng Xbar = (Σi Xi)/n để
-> estimator cho θ. Và quả thật, đây là một unbiased estimator của θ khi E(Xbar)
-> = θ và theo LLN (law of large number) khi kích thước mẫu n → inf thì Xbar  sẽ
-> converge in probability về θ: lim n→inf P(|Xbar - θ| < ε) = 1 ∀ε
+> quan sát được của random sample X1,..Xn. Thì ta mới dùng X̄ = (Σi Xi)/n để
+> estimator cho θ. Và quả thật, đây là một unbiased estimator của θ khi E(X̄)
+> = θ và theo LLN (law of large number) khi kích thước mẫu n → inf thì X̄  sẽ
+> converge in probability về θ: lim n→inf P(|X̄ - θ| < ε) = 1 ∀ε
 >
 >
 >
