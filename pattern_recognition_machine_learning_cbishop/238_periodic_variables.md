@@ -78,7 +78,7 @@
 >
 >
 >
-> **xbar** = (𝐱bar_1, 𝐱bar_2) = (rbar × cos(θbar), rbar × sin(θbar)).
+> **X̄** = (𝐱bar_1, 𝐱bar_2) = (rbar × cos(θbar), rbar × sin(θbar)).
 >
 >
 >
@@ -143,7 +143,7 @@
 >
 >
 >
-> Và ta sẽ bắt đầu việc derive ra công thức của pdf von Mises như sau: Xét một phân phối Normal 2D: 𝐗 \~ Normal(**μ**, **Σ**) có mean là **μ** = (μ1, μ2), covariance là σ² 𝐈 (là 2x2 matrix).
+> Và ta sẽ bắt đầu việc derive ra công thức của pdf von Mises như sau: Xét một phân phối Normal 2D: 𝐗 \~ Normal(𝛍, **Σ**) có mean là 𝛍 = (μ1, μ2), covariance là σ² 𝐈 (là 2x2 matrix).
 >
 >
 >
@@ -155,7 +155,7 @@
 >
 >
 >
-> f𝐗(𝐱|**μ**,Σ) = công thức 2.43 = \[1/(2π)^(D/2)\] \[1/|**Σ**|^1/2\] exp\[-1/2(𝐱-**μ**)ᵀ **Σ**inv(𝐱-**μ**)\]
+> f𝐗(𝐱|𝛍,Σ) = công thức 2.43 = \[1/(2π)^(D/2)\] \[1/|**Σ**|^1/2\] exp\[-1/2(𝐱-𝛍)ᵀ **Σ**inv(𝐱-𝛍)\]
 >
 >
 >
@@ -163,11 +163,11 @@
 >
 >
 >
-> Và **Σ⁻¹** sẽ là (1/σ²) **I ⇨ Σ**inv(𝐱-**μ**) = \[(x1-μ1)/σ²; (x2-μ2)/σ²\]ᵀ
+> Và **𝚺⁻¹** sẽ là (1/σ²) **I ⇨ Σ**inv(𝐱-𝛍) = \[(x1-μ1)/σ²; (x2-μ2)/σ²\]ᵀ
 >
 >
 >
-> ⇨ (𝐱-**μ**)ᵀ **Σ**inv(𝐱-**μ**) = \[x1-μ1; x2-μ2\] dot product \[(x1-μ1)/σ²; (x2-μ2)/σ²\]
+> ⇨ (𝐱-𝛍)ᵀ **Σ**inv(𝐱-𝛍) = \[x1-μ1; x2-μ2\] dot product \[(x1-μ1)/σ²; (x2-μ2)/σ²\]
 >
 >
 >
@@ -179,7 +179,7 @@
 >
 >
 >
-> Thay vào ta sẽ có f(𝐱|**μ**,**Σ**) = (1/2πσ²) exp{-(1/2σ²)\[(x1-μ1)² + (x2-μ2)²\]}
+> Thay vào ta sẽ có f(𝐱|𝛍,**Σ**) = (1/2πσ²) exp{-(1/2σ²)\[(x1-μ1)² + (x2-μ2)²\]}
 >
 >
 >
@@ -232,7 +232,7 @@
 <p align="center"><kbd><img src="assets/az9ecki9hz7.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Từ note trước ta đã hiểu f(𝐱|**μ**,**Σ**) = (1/2πσ²) exp{-(1/2σ²)\[(x1-μ1)² + (x2-μ2)²\]}
+> Từ note trước ta đã hiểu f(𝐱|𝛍,**Σ**) = (1/2πσ²) exp{-(1/2σ²)\[(x1-μ1)² + (x2-μ2)²\]}
 >
 >
 >
@@ -455,11 +455,11 @@
 >
 >
 >
-> Và đại ý là, khi ta đi xây dựng một phân phối Chuẩn dành cho biến periodic, ta sẽ thấy đây chính là công thức của ML estimator của mean θ của phân phối đó (y như Xbar, tức sample mean cũng là ML estimator của μ vậy)
+> Và đại ý là, khi ta đi xây dựng một phân phối Chuẩn dành cho biến periodic, ta sẽ thấy đây chính là công thức của ML estimator của mean θ của phân phối đó (y như X̄, tức sample mean cũng là ML estimator của μ vậy)
 >
 >
 >
-> Thế rồi, để đi xây dựng một phân phối chuẩn nhưng dành cho biến chu kì (periodic variable), người ta có ý tưởng làm như sau: Lôi một phân phối 2D Normal(**μ**, σ² × 𝐈), và phương hướng làm (xây dựng một hàm density có tính chất của một phân phối Normal hình chuông nhưng lại có tính chu kì, đó là pdf tại θ + 2π phải bằng pdf tại θ (theo quy ước, người ta dùng chu kì 2π) như sau: CHUYỂN HÀM NORMAL SANG BIẾN θ, r (dùng change of variable, để xây dựng pdf của θ, r từ pdf của X1, X2), sau đó, GIỚI HẠN NÓ TRÊN RÀNG BUỘC R = 1. Lúc này, ta được một cái hàm density có tính chất chu kì (có được là do ràng buộc r = 1, khiến khi θ thay đổi, sẽ tương ứng ta chạy vòng quanh đường tròn đơn vị → mang lại tính chu kì) và đồng thời thừa hưởng đặc điểm của phân phối Normal, vì kiểu như khi chạy một vòng quanh đường tròn đơn vị, giá trị hàm số cũng thay đổi theo hình chuông: cao khi tới gần góc phần tư thứ 1, giảm khi đi xa ra khỏi đó.
+> Thế rồi, để đi xây dựng một phân phối chuẩn nhưng dành cho biến chu kì (periodic variable), người ta có ý tưởng làm như sau: Lôi một phân phối 2D Normal(𝛍, σ² × 𝐈), và phương hướng làm (xây dựng một hàm density có tính chất của một phân phối Normal hình chuông nhưng lại có tính chu kì, đó là pdf tại θ + 2π phải bằng pdf tại θ (theo quy ước, người ta dùng chu kì 2π) như sau: CHUYỂN HÀM NORMAL SANG BIẾN θ, r (dùng change of variable, để xây dựng pdf của θ, r từ pdf của X1, X2), sau đó, GIỚI HẠN NÓ TRÊN RÀNG BUỘC R = 1. Lúc này, ta được một cái hàm density có tính chất chu kì (có được là do ràng buộc r = 1, khiến khi θ thay đổi, sẽ tương ứng ta chạy vòng quanh đường tròn đơn vị → mang lại tính chu kì) và đồng thời thừa hưởng đặc điểm của phân phối Normal, vì kiểu như khi chạy một vòng quanh đường tròn đơn vị, giá trị hàm số cũng thay đổi theo hình chuông: cao khi tới gần góc phần tư thứ 1, giảm khi đi xa ra khỏi đó.
 >
 >
 >
