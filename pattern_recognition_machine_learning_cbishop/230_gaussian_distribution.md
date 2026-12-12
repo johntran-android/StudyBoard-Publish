@@ -1,6 +1,6 @@
 # 2.3.0 Gaussian Distribution
 
-📊 **Progress:** `16` Notes | `27` Screenshots | `15` AI Reviews
+📊 **Progress:** `16` Notes | `28` Screenshots | `16` AI Reviews
 
 ---
 
@@ -8,31 +8,31 @@
 
 ### 🗺️ Bản đồ mục này
 
-**16 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**16 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-| # | Ghi chú |
-|:-:|:--|
-| | **Section 2.3 — Motivation for the Gaussian distribution** · Mục 2.3 — Động lực của phân phối Gaussian |
-| 1 | [Gaussian motivation — maximum entropy property](#node-arii2cl)<br><sub>Động lực Gaussian — tính chất entropy cực đại</sub> |
-| 2 | [Gaussian motivation — central limit theorem](#node-cp5ac1u)<br><sub>Động lực Gaussian — định lý giới hạn trung tâm</sub> |
-| | **Section 2.3 — Geometry of the Gaussian distribution** · Mục 2.3 — Dạng hình học của phân phối Gaussian |
-| 3 | [Gaussian geometry — quadratic form of the density](#node-ee1i4nk)<br><sub>Hình học Gaussian — dạng toàn phương của hàm mật độ</sub> |
-| 4 | [Gaussian geometry — symmetry of the covariance matrix](#node-ubkik90)<br><sub>Hình học Gaussian — tính đối xứng của ma trận hiệp phương sai</sub> |
-| 5 | [Gaussian geometry — eigendecomposition of covariance matrix](#node-ulmctg7)<br><sub>Hình học Gaussian — phân rã riêng của ma trận hiệp phương sai</sub> |
-| 6 | [Gaussian geometry — coordinate transformation into eigenvector basis](#node-c9cpfzj)<br><sub>Hình học Gaussian — đổi tọa độ sang cơ sở vector riêng</sub> |
-| 7 | [Gaussian geometry — elliptical contours of constant density](#node-ucnx12w)<br><sub>Hình học Gaussian — đường đồng mức elip của hàm mật độ</sub> |
-| 8 | [Gaussian geometry — positivity of eigenvalues and positive definiteness](#node-1mvawof)<br><sub>Hình học Gaussian — tính dương của giá trị riêng và tính xác định dương</sub> |
-| | **Section 2.3 — Normalization via coordinate transformation** · Mục 2.3 — Chuẩn hóa qua phép đổi biến tọa độ |
-| 9 | [Gaussian normalization — jacobian of the orthogonal transformation](#node-1j3i0ue)<br><sub>Chuẩn hóa Gaussian — định thức Jacobian của phép đổi biến trực giao</sub> |
-| 10 | [Gaussian normalization — factorization into independent 1D Gaussians](#node-1vavixz)<br><sub>Chuẩn hóa Gaussian — phân tích thành tích các Gaussian 1 chiều độc lập</sub> |
-| | **Section 2.3 — Moments of the Gaussian distribution** · Mục 2.3 — Các moment của phân phối Gaussian |
-| 11 | [Gaussian moments — first moment: expectation Ex = μ](#node-tx5105q)<br><sub>Moment Gaussian — moment bậc một: kỳ vọng Ex = μ</sub> |
-| 12 | [Gaussian moments — second moments: outer product matrix Exxᵀ](#node-b5enpfj)<br><sub>Moment Gaussian — moment bậc hai: ma trận tích ngoài Exxᵀ</sub> |
-| 13 | [Gaussian moments — evaluating Ezzᵀ via symmetry and eigendecomposition](#node-4n8u0a8)<br><sub>Moment Gaussian — tính Ezzᵀ bằng tính đối xứng và phân rã riêng</sub> |
-| 14 | [Gaussian moments — covariance matrix covx = Σ](#node-gig7x9a)<br><sub>Moment Gaussian — ma trận hiệp phương sai covx = Σ</sub> |
-| | **Section 2.3 — Limitations of the Gaussian distribution** · Mục 2.3 — Các hạn chế của phân phối Gaussian |
-| 15 | [Gaussian limitations — quadratic parameter growth and restricted covariances](#node-35ylf7v)<br><sub>Hạn chế Gaussian — số tham số tăng bậc hai và ma trận hiệp phương sai thu gọn</sub> |
-| 16 | [Gaussian limitations — unimodality restriction and need for latent variables](#node-56jy7fs)<br><sub>Hạn chế Gaussian — giới hạn đơn mốt và nhu cầu sử dụng biến ẩn</sub> |
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| | **Section 2.3 — Motivation for the Gaussian distribution** · Mục 2.3 — Động lực của phân phối Gaussian | |
+| 1 | [Gaussian motivation — maximum entropy property](#node-arii2cl)<br><sub>Động lực Gaussian — tính chất entropy cực đại</sub> |  |
+| 2 | [Gaussian motivation — central limit theorem](#node-cp5ac1u)<br><sub>Động lực Gaussian — định lý giới hạn trung tâm</sub> |  |
+| | **Section 2.3 — Geometry of the Gaussian distribution** · Mục 2.3 — Dạng hình học của phân phối Gaussian | |
+| 3 | [Gaussian geometry — quadratic form of the density](#node-ee1i4nk)<br><sub>Hình học Gaussian — dạng toàn phương của hàm mật độ</sub> |  |
+| 4 | [Gaussian geometry — symmetry of the covariance matrix](#node-ubkik90)<br><sub>Hình học Gaussian — tính đối xứng của ma trận hiệp phương sai</sub> | [▶ Video 1](https://www.youtube.com/watch?v=B_vTvxb-xfg)<br><sub>Vì sao ma trận hiệp phương sai Gaussian luôn đối xứng?</sub> |
+| 5 | [Gaussian geometry — eigendecomposition of covariance matrix](#node-ulmctg7)<br><sub>Hình học Gaussian — phân rã riêng của ma trận hiệp phương sai</sub> |  |
+| 6 | [Gaussian geometry — coordinate transformation into eigenvector basis](#node-c9cpfzj)<br><sub>Hình học Gaussian — đổi tọa độ sang cơ sở vector riêng</sub> |  |
+| 7 | [Gaussian geometry — elliptical contours of constant density](#node-ucnx12w)<br><sub>Hình học Gaussian — đường đồng mức elip của hàm mật độ</sub> |  |
+| 8 | [Gaussian geometry — positivity of eigenvalues and positive definiteness](#node-1mvawof)<br><sub>Hình học Gaussian — tính dương của giá trị riêng và tính xác định dương</sub> |  |
+| | **Section 2.3 — Normalization via coordinate transformation** · Mục 2.3 — Chuẩn hóa qua phép đổi biến tọa độ | |
+| 9 | [Gaussian normalization — jacobian of the orthogonal transformation](#node-1j3i0ue)<br><sub>Chuẩn hóa Gaussian — định thức Jacobian của phép đổi biến trực giao</sub> |  |
+| 10 | [Gaussian normalization — factorization into independent 1D Gaussians](#node-1vavixz)<br><sub>Chuẩn hóa Gaussian — phân tích thành tích các Gaussian 1 chiều độc lập</sub> |  |
+| | **Section 2.3 — Moments of the Gaussian distribution** · Mục 2.3 — Các moment của phân phối Gaussian | |
+| 11 | [Gaussian moments — first moment: expectation Ex = μ](#node-tx5105q)<br><sub>Moment Gaussian — moment bậc một: kỳ vọng Ex = μ</sub> |  |
+| 12 | [Gaussian moments — second moments: outer product matrix Exxᵀ](#node-b5enpfj)<br><sub>Moment Gaussian — moment bậc hai: ma trận tích ngoài Exxᵀ</sub> |  |
+| 13 | [Gaussian moments — evaluating Ezzᵀ via symmetry and eigendecomposition](#node-4n8u0a8)<br><sub>Moment Gaussian — tính Ezzᵀ bằng tính đối xứng và phân rã riêng</sub> |  |
+| 14 | [Gaussian moments — covariance matrix covx = Σ](#node-gig7x9a)<br><sub>Moment Gaussian — ma trận hiệp phương sai covx = Σ</sub> |  |
+| | **Section 2.3 — Limitations of the Gaussian distribution** · Mục 2.3 — Các hạn chế của phân phối Gaussian | |
+| 15 | [Gaussian limitations — quadratic parameter growth and restricted covariances](#node-35ylf7v)<br><sub>Hạn chế Gaussian — số tham số tăng bậc hai và ma trận hiệp phương sai thu gọn</sub> |  |
+| 16 | [Gaussian limitations — unimodality restriction and need for latent variables](#node-56jy7fs)<br><sub>Hạn chế Gaussian — giới hạn đơn mốt và nhu cầu sử dụng biến ẩn</sub> |  |
 
 ---
 
@@ -55,9 +55,16 @@
 > Thế thì gs nói đây là distribution hay dùng, và nó xuất hiện trong nhiều bối cảnh. Ví dụ như trong chap 1 mình đã thấy nó chính là **distribution có entropy lớn nhất**.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ⚠️ **80/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **92/100** · ✓ Move on
 >
-> Ghi chú đã nắm bắt chính xác các thuộc tính chính của phân phối Gaussian, bao gồm tên gọi khác, ứng dụng rộng rãi và đặc biệt là đặc tính cực đại hóa entropy. Để tăng cường độ sâu, bạn có thể bổ sung các định nghĩa về tham số (như μ, σ², Σ) và lưu ý về việc phân phối này áp dụng cho "biến liên tục" từ văn bản.
+> Ghi chú nắm đúng tinh thần giới thiệu về phân phối Gaussian và liên hệ tốt với kiến thức đã học ở Chương 1. Bạn chỉ cần chú ý thêm điều kiện ràng buộc khi phát biểu về tính chất cực đại hoá entropy.
+>
+> **✓ Strengths**
+> - Liên hệ chính xác tính chất cực đại hóa entropy (maximum entropy) đã được nhắc đến ở Chương 1.
+> - Nắm rõ ngữ cảnh giới thiệu và nhận diện tốt cả hai dạng đơn biến và đa biến của phân phối chuẩn.
+>
+> **💡 Deeper notes**
+> - Phân phối Gaussian chỉ tối đa hóa vi phân entropy (differential entropy) khi có ràng buộc cố định kỳ vọng và phương sai (hoặc ma trận hiệp phương sai trong trường hợp đa biến); nếu không có ràng buộc về phương sai, entropy có thể lớn vô hạn.
 
 **🔗 See also:** [Maximum entropy — derivation: lagrange multipliers for uniform distribution](./16_information_theory.md#node-hhyh07u) · [Differential entropy — problem: maximizing differential entropy under constraints](./16_information_theory.md#node-71bnwai) · [Gaussian normalization — factorization into independent 1D Gaussians](#node-1vavixz) · [3.1.5 Multiple outputs](./315_multiple_outputs.md#node-5d9hd8j)
 
@@ -75,40 +82,41 @@
 <p align="center"><kbd><img src="assets/nudldnc307.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> đại khái là gs Bishop nói một trường hợp nữa mà ta thấy sự xuất hiện của
+> đại khái là gs Bishop nói một trường hợp nữa mà ta thấy sự xuất hiện của Normal đó là, Central Limit Theorem, còn nhớ trong Stat110 và Casella,
 >
-> Normal đó là, Central Limit Theorem, còn nhớ trong Stat110 và Casella,
->
-> theorem này nói rằng, xét một random sample size n X1,X2,...Xn \~ distribution
->
-> có mean μ và variance σ² thì sample mean  Xbar sẽ converge in distribution
->
-> về một normal(μ, σ²/n).
+> theorem này nói rằng, xét một random sample size n X1,X2,...Xn \~ distribution có mean μ và variance σ² thì sample mean X̄  sẽ converge in distribution về một normal(μ, σ²/n).
 >
 >
 >
-> Và hình ảnh minh họa cho thấy, X1, ..Xn là uniform, và người ta plot giá trị của
->
-> sample mean Xbar.
+> Và hình ảnh minh họa cho thấy, X1, ..Xn là uniform, và người ta plot giá trị của sample mean X̄.
 >
 >
 >
-> Hiểu như sau. Ban đầu ta sẽ chỉ in Xbar của sample size N=1: tức là lấy
->
-> random sample size N = 1 nhiều lần, mỗi lần tính ra Xbar, và plot ra, khi đó có
->
-> thể thấy distribution của Xbar cũng chỉ là uniform.
+> Hiểu như sau. Ban đầu ta sẽ chỉ in X̄ của sample size N=1: tức là lấy random sample size N = 1 nhiều lần, mỗi lần tính ra X̄, và plot ra, khi đó có thể thấy distribution của X̄ cũng chỉ là uniform.
 >
 >
 >
-> Nhưng ta làm vậy với N lớn dần thì sẽ thấy distribution của Xbar dần dần có
->
-> dạng của normal.
+> Nhưng ta làm vậy với N lớn dần thì sẽ thấy distribution của X̄ dần dần có dạng của normal.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **95/100** · ✓ Move on
 >
-> Ghi chú của bạn giải thích rất chính xác và chi tiết về Định lý Giới hạn Trung tâm, bao gồm cả công thức cụ thể cho phân phối của trung bình mẫu. Để toàn diện hơn, bạn có thể bổ sung thêm về sự hội tụ của phân phối nhị thức đã được đề cập.
+> Ghi chú nắm rất chắc và diễn giải trực quan chính xác nội dung của Định lý Giới hạn Trung tâm (CLT) cùng minh họa mô phỏng trong sách. Chỉ có một điểm không hoàn toàn chặt chẽ về mặt toán học giải tích xác suất khi viết hội tụ phân phối phụ thuộc vào n.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"sample mean  Xbar sẽ converge in distribution về một normal(μ, σ²/n)"*
+>
+> Về mặt giải tích xác suất chuẩn mực, phân phối giới hạn không thể phụ thuộc vào n (nếu n tiến ra vô cùng thì phương sai σ²/n tiến về 0, tức Xbar hội tụ xác suất về hằng số μ). Phát biểu CLT chuẩn xác định cho biến chuẩn hóa: √n(Xbar - μ)/σ converge in distribution về N(0, 1). Cách viết Xbar ~ N(μ, σ²/n) là cách diễn giải xấp xỉ ứng dụng thường dùng trong thực hành.
+>
+>
+> **✓ Strengths**
+> - Liên hệ rất tốt kiến thức nền tảng (Stat110, Casella) với phần trình bày của GS Bishop.
+> - Hiểu chính xác cơ chế tạo ra đồ thị mô phỏng phân phối của sample mean bằng cách lấy mẫu lặp lại nhiều lần cho mỗi giá trị N.
+>
+> **💡 Deeper notes**
+> - Sách đề cập cả 'sum' và 'mean' (vì mean chỉ là sum nhân tỉ lệ 1/N nên hình dạng phân phối tương đương).
+> - Với phân phối gốc là Uniform[0, 1], tính chất đối xứng qua 0.5 giúp tốc độ hội tụ về Gaussian cực kỳ nhanh: ngay ở N=2 đã tạo thành phân phối tam giác đối xứng, và tới N=10 đã gần như trùng khớp với hàm Gaussian.
 
 **🔗 See also:** [Section 2.5.1 — definition and normalisation of histogram estimator](./25_non_parametric_model.md#node-qmfgqko)
 
@@ -128,24 +136,32 @@
 >
 >
 >
-> Đầu tiên ta sẽ xem xét khía cạnh hình học của phân phối Gaussian. 
+> Đầu tiên ta sẽ xem xét khía cạnh hình học của phân phối Gaussian.
 >
 >
 >
-> Thế thì, ông nói, đại khái là, phân phối Gaussian sẽ phụ thuộc vào x thông qua quadratic form (𝐱 - **μ**)ᵀ Σ⁻¹ (𝐱 - **μ**), đặt là Δ². Ý ông nói vậy có nghĩa là, ta thấy trong pdf của multivariate Normal, thì có thể thấy nó phụ thuộc với x thông qua cái cụm này, chỉ vậy thôi. Và cụm này, có dạng của zᵀAz, như đã biết trong MIT 1806, gọi là quadratic form (cũng chính là cái mà nếu ta có thể chỉ ra zᵀAz &gt; 0 với mọi z thì ta sẽ kết luận A là positive definite matrix đó).
+> Thế thì, ông nói, đại khái là, phân phối Gaussian sẽ phụ thuộc vào 𝐱 thông qua quadratic form (𝐱 - 𝛍)ᵀ 𝚺⁻¹ (𝐱 - **𝛍**), đặt là Δ². Ý ông nói vậy có nghĩa là, ta thấy trong pdf của multivariate Normal, thì có thể thấy nó phụ thuộc với 𝐱 thông qua cái cụm này, chỉ vậy thôi. Và cụm này, có dạng của zᵀAz, như đã biết trong MIT 1806, gọi là quadratic form (cũng chính là cái mà nếu ta có thể chỉ ra zᵀAz &gt; 0 với mọi z khác 0 thì ta sẽ kết luận A là positive definite matrix đó).
 >
 >
 >
-> Rồi, ở đây mình được biết một ý mới, rằng Δ được gọi là Mahalanobis distance của **μ** và 𝐱. Và khi Σ là identity matrix I, thì Δ trở thành (𝐱 - **μ**)ᵀ(𝐱 - **μ**), dĩ nhiên đây chính là ||𝐱 - **μ**||², là L2 hay Eucledean distance của 𝐱 và **μ**.
+> Rồi, ở đây mình được biết một ý mới, rằng Δ được gọi là Mahalanobis distance của 𝛍 và 𝐱. Và khi 𝚺 là identity matrix 𝐈, thì Δ² trở thành (𝐱 - 𝛍)ᵀ(𝐱 - 𝛍) = ||𝐱 - 𝛍||².
 >
 >
 >
 > Cuối cùng, đương nhiên ta cũng hiểu ý cuối, là nếu cái cụm này mà là constant, thì dĩ nhiên hàm pdf Gaussian cũng là constant theo 𝐱.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
 >
-> Ghi chú của bạn rất chi tiết, chính xác và thể hiện sự hiểu sâu sắc về nội dung, bao gồm cả khả năng liên hệ kiến thức với các môn học khác. Tiếp tục duy trì cách phân tích và ghi chú này để củng cố kiến thức một cách vững chắc.
+> Ghi chú rất chuẩn xác, nắm bắt trọn vẹn cả nội dung đoạn văn lẫn trực giác toán học và liên hệ tốt với kiến thức đại số tuyến tính.
+>
+> **✓ Strengths**
+> - Hiểu chính xác vai trò của dạng toàn phương (quadratic form) trong số mũ của hàm mật độ phân phối chuẩn nhiều chiều.
+> - Liên hệ rất tốt định nghĩa Mahalanobis distance và trường hợp suy biến về khoảng cách Euclid khi ma trận hiệp phương sai là ma trận đơn vị.
+> - Nắm bắt đúng tính chất hình học: các mặt mà dạng toàn phương không đổi thì hàm mật độ xác suất cũng có giá trị không đổi.
+>
+> **💡 Deeper notes**
+> - Để khoảng cách Mahalanobis $\Delta$ thực sự là một metric hợp lệ và các mặt đẳng mật độ tạo thành hình elip (hoặc ellipsoid) đóng, ma trận hiệp phương sai $\mathbf{\Sigma}$ bắt buộc phải đối xứng và xác định dương (positive definite), đảm bảo $\mathbf{\Sigma}^{-1}$ cũng xác định dương.
 
 <br>
 
@@ -154,18 +170,26 @@
 ##### Gaussian geometry — symmetry of the covariance matrix
 <sub>Hình học Gaussian — tính đối xứng của ma trận hiệp phương sai</sub>
 
+> ▶ **Video 1/1** bắt đầu ở note này (note 4/16) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/cdbd2fg9wmk.png" width="80%"></kbd></p>
 
+<p align="center"><kbd><img src="assets/mm6rh9dzptk.png" width="80%"></kbd></p>
+
 > [!NOTE]
-> Thế thì chỗ này gs nói matrix 𝚺 có thể coi như là symmetric (đối xứng), mà không mất tính tổng quát vì mọi thành phần bất đối xứng đều bị biến mất bởi exponent. Là sao ta? 
+> Thế thì chỗ này gs nói matrix 𝚺 có thể coi như là symmetric (đối xứng), mà không mất tính tổng quát vì **mọi thành phần bất đối xứng đều bị biến mất bởi exponent**. Là sao ta?
 >
 >
 >
-> Sau khi thảo luận với gemini, mình hiểu thế này: Một matrix 𝐀 được gọi là đối xứng khi 𝐀ᵀ = 𝐀 (𝐀 tranpose, chuyển vị, bằng chính nó). Còn nếu 𝐀ᵀ = -𝐀 thì nó gọi là anti-symmetric matrix.
+> Hiểu thế này: Một matrix 𝐀 được gọi là đối xứng khi 𝐀ᵀ = 𝐀 (𝐀 tranpose, chuyển vị, bằng chính nó). Còn nếu 𝐀ᵀ = -𝐀 thì nó gọi là anti-symmetric matrix.
 >
 >
 >
-> Thế thì giả sử ta xét một matrix 𝐀 bình thường (bất kì, bằng cách biến đổi chút ta sẽ có: 𝐀 = (1/2)𝐀 + (1/2)𝐀
+> Thế thì giả sử ta xét một matrix 𝐀 bình thường (bất kì, bằng cách biến đổi chút ta sẽ có:
+>
+>
+>
+> 𝐀 = (1/2)𝐀 + (1/2)𝐀
 >
 >
 >
@@ -185,19 +209,23 @@
 >
 >
 >
-> Như vậy có thể hiểu mọi matrix 𝚺 bất kì đều có thể thể hiện bởi tổng của một matrix symmetric và một matrix antisymmetric.
+> Như vậy có thể hiểu mọi matrix 𝚺 bất kì đều có thể thể hiện bởi tổng của một matrix symmetric và một matrix anti-symmetric.
 >
 >
 >
-> Thế thì như vậy, nếu ta xét 𝚺 trong Gaussian là matrix bất kì, thì cái cụm quadratic form sẽ trở thành (𝐱 - **μ**)ᵀ 𝚺⁻¹ (𝐱 - **μ**)
+> Thế thì như vậy, nếu ta xét 𝚺 trong Gaussian là matrix bất kì, thì cái cụm quadratic form sẽ trở thành (𝐱 - 𝛍)ᵀ 𝚺⁻¹ (𝐱 - 𝛍)
 >
 >
 >
-> = (𝐱 - **μ**)ᵀ \[𝚺⁻¹\_sym + 𝚺⁻¹\_asym\] (𝐱 - **μ**)
+> = (𝐱 - 𝛍)ᵀ \[𝚺⁻¹\_sym + 𝚺⁻¹\_asym\] (𝐱 - 𝛍)
 >
 >
 >
-> = (𝐱 - **μ**)ᵀ 𝚺⁻¹\_sym (𝐱 - **μ**) + (𝐱 - **μ**)ᵀ 𝚺⁻¹\_asym (𝐱 - **μ**)
+> = (𝐱 - 𝛍)ᵀ 𝚺⁻¹\_sym (𝐱 - 𝛍) + (𝐱 - 𝛍)ᵀ 𝚺⁻¹\_asym (𝐱 - 𝛍)
+>
+>
+>
+> ---
 >
 >
 >
@@ -205,7 +233,7 @@
 >
 >
 >
-> (𝐱 - **μ**)ᵀ 𝚺⁻¹\_asym (𝐱 - **μ**)
+> (𝐱 - 𝛍)ᵀ 𝚺⁻¹\_asym (𝐱 - 𝛍)
 >
 >
 >
@@ -213,19 +241,19 @@
 >
 >
 >
-> (𝐱 - **μ**)ᵀ 𝚺⁻¹\_asym (𝐱 - **μ**) = \[(𝐱 - **μ**)ᵀ 𝚺⁻¹\_asym (𝐱 - **μ**)\]ᵀ
+> (𝐱 - 𝛍)ᵀ 𝚺⁻¹\_asym (𝐱 - 𝛍) = \[(𝐱 - 𝛍)ᵀ 𝚺⁻¹\_asym (𝐱 - 𝛍)\]ᵀ
 >
 >
 >
-> ⇔ (𝐱 - **μ**)ᵀ 𝚺⁻¹\_asym (𝐱 - **μ**) = (𝐱 - **μ**)ᵀ (𝚺⁻¹\_asym)ᵀ (𝐱 - **μ**)
+> ⇔ (𝐱 - 𝛍)ᵀ 𝚺⁻¹\_asym (𝐱 - 𝛍) = (𝐱 - 𝛍)ᵀ (𝚺⁻¹\_asym)ᵀ (𝐱 - 𝛍)
 >
 >
 >
-> ⇔ (𝐱 - **μ**)ᵀ 𝚺⁻¹\_asym (𝐱 - **μ**) = (𝐱 - **μ**)ᵀ (-𝚺⁻¹\_asym) (𝐱 - **μ**)
+> ⇔ (𝐱 - 𝛍)ᵀ 𝚺⁻¹\_asym (𝐱 - 𝛍) = (𝐱 - 𝛍)ᵀ (-𝚺⁻¹\_asym) (𝐱 - 𝛍)
 >
 >
 >
-> ⇔ (𝐱 - **μ**)ᵀ 𝚺⁻¹\_asym (𝐱 - **μ**) = -(𝐱 - **μ**)ᵀ (𝚺⁻¹\_asym) (𝐱 - **μ**)
+> ⇔ (𝐱 - 𝛍)ᵀ 𝚺⁻¹\_asym (𝐱 - 𝛍) = -(𝐱 - 𝛍)ᵀ (𝚺⁻¹\_asym) (𝐱 - 𝛍)
 >
 >
 >
@@ -233,32 +261,77 @@
 >
 >
 >
-> Vậy (𝐱 - **μ**)ᵀ 𝚺⁻¹\_asym (𝐱 - **μ**) = 0
+> Vậy (𝐱 - 𝛍)ᵀ 𝚺⁻¹\_asym (𝐱 - 𝛍) = 0
 >
 >
 >
-> ⇨ (𝐱 - **μ**)ᵀ 𝚺⁻¹\_sym (𝐱 - **μ**) + (𝐱 - **μ**)ᵀ 𝚺⁻¹\_asym (𝐱 - **μ**)
+> ⇨ (𝐱 - 𝛍)ᵀ 𝚺⁻¹\_sym (𝐱 - 𝛍) + (𝐱 - 𝛍)ᵀ 𝚺⁻¹\_asym (𝐱 - 𝛍)
 >
 >
 >
-> = (𝐱 - **μ**)ᵀ 𝚺⁻¹\_sym (𝐱 - **μ**)
+> = (𝐱 - 𝛍)ᵀ 𝚺⁻¹\_sym (𝐱 - 𝛍)
 >
 >
 >
-> Do đó, dù có xét 𝚺 có không đối xứng thì quadratic form (𝐱 - **μ**)ᵀ 𝚺⁻¹ (𝐱 - **μ**) cũng chỉ còn lại phần đối xứng của nó. Thành ra gs mới nói là ta coi 𝚺 là matrix đối xứng mà không sợ mất tính tổng quát (loss of generality)
+> ---
+>
+>
+>
+> Chứng minh nghịch đảo của matrix đối xứng cũng đối xứng (cũng là Ex 2.22):
+>
+>
+>
+> Rất dễ: 𝐀𝐀⁻¹ = 𝐈, và 𝐀ᵀ = 𝐀
+>
+>
+>
+> Cần chứng minh (𝐀⁻¹)ᵀ = 𝐀⁻¹:
+>
+>
+>
+> 𝐀𝐀⁻¹ = 𝐈 ⇔ (𝐀𝐀⁻¹)ᵀ = 𝐈ᵀ
+>
+>
+>
+> ⇔ (𝐀⁻¹)ᵀ𝐀ᵀ = 𝐈 (do 𝐈ᵀ = 𝐈)
+>
+>
+>
+> ⇔ (𝐀⁻¹)ᵀ𝐀 = 𝐈 (do 𝐀ᵀ = 𝐀)
+>
+>
+>
+> Lặp lại tương tự với 𝐀⁻¹𝐀 = 𝐈, ta cũng sẽ có 𝐀(𝐀⁻¹)ᵀ = 𝐈
+>
+>
+>
+> Từ đó suy ra 𝐀⁻¹ = (𝐀⁻¹)ᵀ và suy ra 𝐀⁻¹ đối xứng
+>
+>
+>
+> ---
+>
+>
+>
+> Do đó, dù có xét 𝚺 có không đối xứng thì quadratic form (𝐱 - 𝛍)ᵀ 𝚺⁻¹ (𝐱 - 𝛍) cũng chỉ còn lại phần đối xứng của nó. Thành ra gs mới nói là ta coi 𝚺 là matrix đối xứng mà không sợ mất tính tổng quát (loss of generality). Và cũng coi như đã làm bài tập 2.17
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=B_vTvxb-xfg)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
 >
-> Ghi chú xuất sắc! Bạn đã chứng minh rất chặt chẽ và rõ ràng tại sao thành phần phản đối xứng (anti-symmetric) triệt tiêu trong dạng toàn phương của số mũ Gaussian.
+> Ghi chú xuất sắc, giải quyết trọn vẹn và chính xác từng bước của Bài tập 2.17 cũng như chứng minh bổ trợ trong Bài tập 2.22.
 >
 > **✓ Strengths**
-> - Phân tích đúng đắn việc mọi ma trận vuông luôn phân tích được thành tổng của một ma trận đối xứng và một ma trận phản đối xứng.
-> - Chứng minh chuẩn xác tính chất vector-ma trận: với ma trận phản đối xứng K và vector v bất kỳ, vᵀ K v = 0 dựa trên tính chất chuyển vị của một scalar (c = cᵀ).
+> - Phân tích chuẩn xác việc phân rã ma trận vuông bất kỳ thành tổng của phần đối xứng và phản đối xứng (anti-symmetric).
+> - Chứng minh rõ ràng dạng toàn phương (quadratic form) của ma trận phản đối xứng bằng 0 dựa trên tính chất vô hướng (scalar) và phép chuyển vị.
+> - Tự chứng minh hoàn chỉnh bài tập 2.22 (nghịch đảo của ma trận đối xứng cũng là ma trận đối xứng) với lập luận chặt chẽ.
 >
 > **💡 Deeper notes**
-> - Phân tích ma trận thành phần đối xứng và phản đối xứng chỉ áp dụng cho ma trận vuông (điều này luôn thỏa mãn với ma trận hiệp phương sai n x n).
-> - Lưu ý nhỏ về mặt đại số: phần đối xứng của ma trận nghịch đảo (Σ⁻¹)_sym nói chung không bằng nghịch đảo của phần đối xứng (Σ_sym)⁻¹. Tuy nhiên, vì hàm mật độ xác suất chỉ phụ thuộc vào (Σ⁻¹)_sym, ta có thể quy ước chọn ma trận chính xác (precision matrix) đối xứng ngay từ đầu, kéo theo Σ cũng là ma trận đối xứng mà không làm mất tính tổng quát.
+> - Để phân rã $A = \frac{1}{2}(A + A^T) + \frac{1}{2}(A - A^T)$, điều kiện ngầm định là ma trận $A$ phải là ma trận vuông (điều này luôn thỏa mãn với ma trận hiệp phương sai $\mathbf{\Sigma}$ kích thước $D \times D$).
+> - Từ đẳng thức $(A^{-1})^T A = I$, bạn có thể nhân cả hai vế bên phải với $A^{-1}$ để lập tức suy ra $(A^{-1})^T = A^{-1}$ dựa trên tính duy nhất của ma trận nghịch đảo, mà không nhất thiết phải xét thêm chiều $A (A^{-1})^T = I$.
+
+**🔗 See also:** [Ex 2.17 + 2.22 Symmetry of Gaussian Precision Matrix](./26_excercises.md#node-30i8g3x)
 
 <br>
 
@@ -336,16 +409,35 @@
 >
 >
 >
-> Hoàn toàn tương tự với Σ⁻¹: Ta dùng kiến thức, nếu u,λ là eigenvector/value của A thì u, 1/λ chính là eigenvector/value của A⁻¹. Nên eigenvalue và vector của Σ⁻¹ chính là u1, 1/λi, i=1,2...D.
+> Hoàn toàn tương tự với 𝚺⁻¹: Ta dùng kiến thức, nếu u,λ là eigenvector/value của A thì u, 1/λ chính là eigenvector/value của A⁻¹. Nên eigenvalue và vector của 𝚺⁻¹ chính là u1, 1/λi, i=1,2...D.
 >
 >
 >
 > Nên áp dụng lập luận tương tự, ta sẽ thấy A⁻¹ = Σj=1:D ujujᵀ/λj
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
 >
-> Bạn đã giải thích các khái niệm và công thức một cách cực kỳ chi tiết và chính xác, thể hiện sự hiểu biết sâu sắc về đại số tuyến tính. Cách bạn liên hệ các kiến thức từ MIT 18.06 và các tính chất của ma trận đối xứng để chứng minh các công thức 2.48 và 2.49 là rất ấn tượng và có giá trị.
+> Ghi chú rất tốt, thể hiện sự hiểu biết sâu sắc về bản chất đại số tuyến tính (định lý phổ, phân rã phổ thành tổng các ma trận rank 1) đằng sau các công thức 2.45 - 2.49.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"hệ các phương trình trên có thể được thể hiện compact bởi: AU = V"*
+>
+> Đang phân tích cho ma trận hiệp phương sai Σ, ghi chú đột ngột chuyển sang ký hiệu A (AU = UΛ, A = UΛUᵀ) mà không nêu rõ A ở đây đại diện cho Σ, dù người đọc vẫn có thể ngầm hiểu.
+>
+> **2.** *"nếu u,λ là eigenvector/value của A thì u, 1/λ chính là eigenvector/value của A⁻¹"*
+>
+> Cần lưu ý thêm điều kiện tồn tại ma trận nghịch đảo: toàn bộ các trị riêng λi phải khác 0 (với ma trận hiệp phương sai nói riêng thì cần xác định dương, tức λi > 0).
+>
+>
+> **✓ Strengths**
+> - Nắm rất vững định lý phổ (Spectral Theorem) cho ma trận thực đối xứng: trị riêng thực, tồn tại hệ trực chuẩn các vector riêng tạo thành cơ sở của R^D.
+> - Chứng minh công thức 2.48 bằng góc nhìn nhân ma trận dạng tổng ma trận rank 1 (outer product của cột và hàng) rất trực quan và đúng bản chất đại số tuyến tính.
+>
+> **💡 Deeper notes**
+> - Ma trận hiệp phương sai tổng quát vốn là nửa xác định dương (positive semi-definite, λi ≥ 0); nó chỉ khả nghịch để có công thức 2.49 khi là xác định dương (strictly positive definite, λi > 0).
+> - Ma trận trực giao U xây dựng từ hệ vector riêng trực chuẩn thỏa mãn UᵀU = I, và vì U là ma trận vuông nên tự động kéo theo UUᵀ = I (toàn vẹn không gian).
 
 <br>
 
@@ -359,19 +451,19 @@
 <p align="center"><kbd><img src="assets/bjy16glpx1.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Thay Σ⁻¹ = Σj=1:D ujujᵀ/λj vào (𝐱 - **μ**)ᵀ Σ⁻¹ (𝐱 - **μ**) ta có:
+> Thay 𝚺⁻¹ = Σj=1:D ujujᵀ/λj vào (𝐱 - 𝛍)ᵀ 𝚺⁻¹ (𝐱 - 𝛍) ta có:
 >
 >
 >
-> = (𝐱 - **μ**)ᵀ \[Σj ujujᵀ/λj\] (𝐱 - **μ**)
+> = (𝐱 - 𝛍)ᵀ \[Σj ujujᵀ/λj\] (𝐱 - 𝛍)
 >
 >
 >
-> = Σj \[(𝐱 - **μ**)ᵀujujᵀ(𝐱 - **μ**)/λj\] | đưa (𝐱 - **μ**)ᵀ và (𝐱 - **μ**) vào trong tổng.
+> = Σj \[(𝐱 - 𝛍)ᵀujujᵀ(𝐱 - 𝛍)/λj\] | đưa (𝐱 - 𝛍)ᵀ và (𝐱 - 𝛍) vào trong tổng.
 >
 >
 >
-> Đặt yj = (𝐱 - **μ**)ᵀuj (cũng là ujᵀ(𝐱 - **μ**) vì cái này là scalar), ta có:
+> Đặt yj = (𝐱 - 𝛍)ᵀuj (cũng là ujᵀ(𝐱 - 𝛍) vì cái này là scalar), ta có:
 >
 >
 >
@@ -379,9 +471,9 @@
 >
 >
 >
-> Thế thì với y1 = (𝐱 - **μ**)ᵀu1, y2 = (𝐱 - **μ**)ᵀu2,...mình có thể thấy: y1 = dot product của 𝐱 - **μ** với u1, y2 là dot product của 𝐱 - **μ** với y2,...thì với việc gs Bishop đặt U là matrix có các hàng là u1, u2,...để rồi Uᵀ là matrix có các cột là u1, u2... Thì ta sẽ thấy 𝐲 = (y1, y2...)ᵀ chính là U(𝐱-**μ**).  
+> Thế thì với y1 = (𝐱 - 𝛍)ᵀu1, y2 = (𝐱 - 𝛍)ᵀu2,...mình có thể thấy: y1 = dot product của 𝐱 - 𝛍 với u1, y2 là dot product của 𝐱 - 𝛍 với y2,...thì với việc gs Bishop đặt U là matrix có các hàng là u1, u2,...để rồi Uᵀ là matrix có các cột là u1, u2... Thì ta sẽ thấy 𝐲 = (y1, y2...)ᵀ chính là U(𝐱-𝛍).  
 >
-> ⇨ 𝐲 = U(𝐱 - **μ**)
+> ⇨ 𝐲 = U(𝐱 - 𝛍)
 >
 >
 >
@@ -527,7 +619,7 @@
 >
 >
 >
-> Rồi, quay lại công thức y = U(𝐱-**μ**):
+> Rồi, quay lại công thức y = U(𝐱-𝛍):
 >
 >
 >
@@ -539,7 +631,7 @@
 >
 >
 >
-> ⇨ 𝐲 = U(𝐱-**μ**) = (Uᵀ)⁻¹(𝐱-**μ**)
+> ⇨ 𝐲 = U(𝐱-𝛍) = (Uᵀ)⁻¹(𝐱-𝛍)
 >
 >
 >
@@ -559,7 +651,7 @@
 >
 >
 >
-> i) y = U(𝐱-**μ**) = (Uᵀ)⁻¹(𝐱-**μ**) có bản chất là: **chuyển tọa độ của (x-μ) từ basis e's sang basis tạo bởi các cột của Uᵀ, chính là các vector ui, là eigenvector của Σ**.
+> i) y = U(𝐱-𝛍) = (Uᵀ)⁻¹(𝐱-𝛍) có bản chất là: **chuyển tọa độ của (x-μ) từ basis e's sang basis tạo bởi các cột của Uᵀ, chính là các vector ui, là eigenvector của Σ**.
 >
 >
 >
@@ -570,9 +662,37 @@
 > Gom lại hai ý này, ta sẽ hình dung **bản chất chỉ là tính lại tọa độ của x-μ bằng cách xoay trục tọa độ thẳng góc với các eigenvector của Σ.**
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ⚠️ **75/100** · ✓ Move on
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
 >
-> Bạn đã thể hiện sự hiểu biết sâu sắc về đại số tuyến tính qua việc phân tích chuyển đổi dạng toàn phương và khái niệm thay đổi cơ sở. Tuy nhiên, kết luận về lỗi của công thức (2.52) trong sách là không chính xác do bạn đã bỏ qua định nghĩa tường minh của tác giả Bishop về ma trận U (các hàng của U là u_i^T).
+> Ghi chú rất xuất sắc, hiểu sâu bản chất biến đổi toạ độ (change of basis) và phép xoay/tịnh tiến hệ trục từ đại số tuyến tính sang mô hình Gaussian. Có một vài lỗi gõ nhỏ (typo) không ảnh hưởng tới bản chất suy luận.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"y1 = dot product của 𝐱 - μ với u1, y2 là dot product của 𝐱 - μ với y2,..."*
+>
+> Lỗi gõ nhầm ký hiệu: 'với y2' đúng ra phải là 'với u2'.
+>
+> **2.** *"⇨ 𝐚i = Σj=1:m T(𝐯i) 𝐮j"*
+>
+> Thiếu chỉ số thành phần tọa độ: đúng chuẩn phải là T(𝐯i)j 𝐮j như biểu thức ngay trước đó.
+>
+> **3.** *"mình nói U là vector tạo bởi các cột là các basis u's."*
+>
+> Nói nhầm 'U là vector', thực tế U là ma trận (matrix).
+>
+> **4.** *"các hàng là các orthogonal eigenvector ui"*
+>
+> Nên dùng chính xác thuật ngữ 'orthonormal' (trực chuẩn, tức vừa trực giao vừa có độ dài bằng 1) thay vì chỉ 'orthogonal' (trực giao), vì độ dài bằng 1 mới đảm bảo UUᵀ = I.
+>
+>
+> **✓ Strengths**
+> - Biến đổi đại số từ dạng toàn phương sang tổng bình phương chia cho các eigenvalue λi rất rõ ràng và chuẩn xác.
+> - Liên kết xuất sắc giữa ma trận biến đổi toạ độ U = (Uᵀ)⁻¹ với kiến thức change of basis trong đại số tuyến tính.
+> - Nắm chắc ý nghĩa hình học: phép dịch tâm bởi μ và xoay hệ trục toạ độ sao cho các trục mới trùng với các eigenvector của ma trận hiệp phương sai Σ.
+>
+> **💡 Deeper notes**
+> - Về mặt toán học, ma trận trực giao (orthogonal matrix) có định thức bằng +1 hoặc -1; do đó phép biến đổi toạ độ tổng quát có thể bao gồm cả phép phản xạ (reflection) ngoài phép xoay thuần túy (pure rotation).
+> - Cụm từ 'xoay trục tọa độ thẳng góc với các eigenvector' diễn đạt chuẩn xác hơn nên là 'xoay hệ trục tọa độ trùng với/dọc theo hướng các eigenvector của Σ'.
 
 **🔗 See also:** [Effective parameters γ — likelihood contours in eigenvector coordinates](./353_effective_number_of_parameters.md#node-2wanjgv)
 
@@ -586,15 +706,15 @@
 <p align="center"><kbd><img src="assets/74bjy2kdpz.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Nhờ việc phân tích ở note trước, ta có thể hiểu đoạn sau: Đại ý là như trước đây đã nói, pdf của multivariate Gaussian sẽ phụ thuộc **x chỉ thông qua cái cụm quadratic form (x-μ)ᵀ Σ⁻¹ (x-μ), nên dĩ nhiên tập hợp các điểm x trong input space sao cho cụm này bằng constant, thì tương ứng sẽ chính là những điểm có cùng mật độ xác suất pdf.**
+> Nhờ việc phân tích ở note trước, ta có thể hiểu đoạn sau: Đại ý là như trước đây đã nói, pdf của multivariate Gaussian sẽ phụ thuộc **x chỉ thông qua cái cụm quadratic form (x-μ)ᵀ 𝚺⁻¹ (x-μ), nên dĩ nhiên tập hợp các điểm x trong input space sao cho cụm này bằng constant, thì tương ứng sẽ chính là những điểm có cùng mật độ xác suất pdf.**
 >
 >
 >
-> Thế thì xét một tập hợp như vậy: (𝐱-**μ**)ᵀ Σ⁻¹ (𝐱-**μ**) = constant c, thì như vừa nói sẽ tương ứng với một level set (tập các điểm của f(𝐱|**μ**, **Σ**), hay N(𝐱|**μ**, **Σ**)), câu hỏi đặt ra là nó có hình dạng thế nào.
+> Thế thì xét một tập hợp như vậy: (𝐱-𝛍)ᵀ 𝚺⁻¹ (𝐱-𝛍) = constant c, thì như vừa nói sẽ tương ứng với một level set (tập các điểm của f(𝐱|𝛍, **Σ**), hay N(𝐱|𝛍, **Σ**)), câu hỏi đặt ra là nó có hình dạng thế nào.
 >
 >
 >
-> Thế thì như note trước, (𝐱-**μ**)ᵀ Σ⁻¹ (𝐱-**μ**) = constant c
+> Thế thì như note trước, (𝐱-𝛍)ᵀ 𝚺⁻¹ (𝐱-𝛍) = constant c
 >
 >
 >
@@ -622,7 +742,7 @@
 >
 >
 >
-> Dùng công thức chuỷển ngược lại thôi: Nãy ta dùng (Uᵀ)⁻¹ để chuyển từ basis e's về basis eigenvector u's thì ((Uᵀ)⁻¹)⁻¹ = Uᵀ sẽ chuyển ngược lại: đương nhiên Uᵀ**0** (ý là U tranpose nhân vector zero **O**) cũng bằng **0**, Nhưng sau đó ta sẽ phải shift lại: + **μ**: 0 + **μ** = **μ** Vậy, tâm của ellipse chính là tại 𝐱 = **μ** trong hệ tọa độ ban đầu.
+> Dùng công thức chuỷển ngược lại thôi: Nãy ta dùng (Uᵀ)⁻¹ để chuyển từ basis e's về basis eigenvector u's thì ((Uᵀ)⁻¹)⁻¹ = Uᵀ sẽ chuyển ngược lại: đương nhiên Uᵀ**0** (ý là U tranpose nhân vector zero **O**) cũng bằng **0**, Nhưng sau đó ta sẽ phải shift lại: + 𝛍: 0 + 𝛍 = 𝛍 Vậy, tâm của ellipse chính là tại 𝐱 = 𝛍 trong hệ tọa độ ban đầu.
 >
 >
 >
@@ -630,7 +750,7 @@
 >
 >
 >
-> Tóm lại, đường đồng mức của Gaussian (level set, nơi có giá trị hàm pdf bằng nhau) trong case 2D, sẽ chính là một đường elipse có trục trùng với phương của các eigenvector của Σ, và tâm thì nằm tại **μ**
+> Tóm lại, đường đồng mức của Gaussian (level set, nơi có giá trị hàm pdf bằng nhau) trong case 2D, sẽ chính là một đường elipse có trục trùng với phương của các eigenvector của Σ, và tâm thì nằm tại 𝛍
 >
 >
 >
@@ -664,6 +784,32 @@
 >
 > và ông vẽ cái đường màu đỏ chính là hình ellipse với a = λ1/2, b = λ2/2
 
+> [!TIP]
+> 🤖 **AI Check** — 🔴 Critical issues — ❌ **68/100** · ✗ Fix first
+>
+> Bạn đã hiểu đúng bản chất hình học về tâm μ và các trục theo eigenvector, nhưng phần biến đổi cuối bị sai công thức hàm mật độ Gaussian (thiếu hệ số 1/2) và nhầm lẫn cách xác định bán trục elip, dẫn đến kết quả bán trục là λ/2 thay vì λ^(1/2) như trong hình 2.7.
+>
+> **🔴 Critical issues**
+>
+> **1.** *"Ta có exp {-[y1² / λ1 + y2² / λ2]} = exp(-1/2) ... ⇔ y1² / (λ1/2) + y2² / (λ2/2) = 1 và ông vẽ cái đường màu đỏ chính là hình ellipse với a = λ1/2, b = λ2/2"*
+>
+> Đoạn biến đổi này mắc 2 lỗi toán học nghiêm trọng: (1) Số mũ của hàm mật độ Gaussian chuẩn là -(1/2)(x-μ)ᵀΣ⁻¹(x-μ), tức có sẵn thừa số 1/2. Khi mật độ bằng exp(-1/2) giá trị tại đỉnh, ta có -(1/2) * [y1²/λ1 + y2²/λ2] = -1/2 ⇔ y1²/λ1 + y2²/λ2 = 1. (2) Phương trình elip chuẩn là y1²/a² + y2²/b² = 1, do đó độ dài bán trục phải là căn bậc hai của mẫu số (a = λ1^(1/2), b = λ2^(1/2) đúng như hình 2.7), chứ không phải lấy luôn mẫu số a = λ1/2.
+>
+>
+> **🟡 Minor issues**
+>
+> **1.** *"Dùng công thức chuỷển ngược lại thôi: Nãy ta dùng (Uᵀ)⁻¹ để chuyển từ basis e's về basis eigenvector u's thì ((Uᵀ)⁻¹)⁻¹ = Uᵀ sẽ chuyển ngược lại"*
+>
+> Diễn đạt hơi rườm rà. Vì U là ma trận trực giao (orthonormal rows), U⁻¹ = Uᵀ, nên việc đổi cơ sở ngược/xuôi giữa hai hệ tọa độ trực chuẩn chỉ đơn giản là nhân với U hoặc Uᵀ.
+>
+>
+> **✓ Strengths**
+> - Nắm rất vững trực giác hình học: level set của phân phối Gaussian nhiều chiều tạo thành các hình elip/ellipsoid đồng tâm tại μ.
+> - Hiểu chính xác vai trò của ma trận hiệp phương sai: hướng của các trục elip trùng với các eigenvector của ma trận hiệp phương sai.
+>
+> **💡 Deeper notes**
+> - Điều kiện để các mặt đồng mức tạo thành ellipsoid thực sự là ma trận hiệp phương sai Σ phải xác định dương (toàn bộ các eigenvalue λi > 0); nếu có λi = 0 thì phân phối bị suy biến (degenerate Gaussian).
+
 <br>
 
 <a id="node-1mvawof"></a>
@@ -678,7 +824,7 @@
 >
 >
 >
-> **Vì sao**? Ở đây có một ý rất hay mà gs Bishop không nói kĩ: Như trong note trước, ta đã hiểu cái level set (đường đồng mức của hàm 2D Gaussian là một đường ellipse) ứng với exp(-1/2) có tâm tại **μ** và có trục ellipse theo phương của các eigenvector với độ dài bán trục là λ1/2 và λ2/2.
+> **Vì sao**? Ở đây có một ý rất hay mà gs Bishop không nói kĩ: Như trong note trước, ta đã hiểu cái level set (đường đồng mức của hàm 2D Gaussian là một đường ellipse) ứng với exp(-1/2) có tâm tại 𝛍 và có trục ellipse theo phương của các eigenvector với độ dài bán trục là λ1/2 và λ2/2.
 >
 >
 >
@@ -690,11 +836,11 @@
 >
 >
 >
-> Ở đây tạm quay lại kí hiệu chuẩn toán với việc dùng **X viết hoa** để chỉ random variable vector 𝐗. (**μ**, hay 𝐮 thì cũng là vector như là vector fixed value, không phải random variable)
+> Ở đây tạm quay lại kí hiệu chuẩn toán với việc dùng **X viết hoa** để chỉ random variable vector 𝐗. (𝛍, hay 𝐮 thì cũng là vector như là vector fixed value, không phải random variable)
 >
 >
 >
-> Theo định nghĩa, Σ = Cov(𝐗, 𝐗) = E\[(𝐱 - **μ**)(𝐱 - **μ**)ᵀ\]
+> Theo định nghĩa, Σ = Cov(𝐗, 𝐗) = E\[(𝐱 - 𝛍)(𝐱 - 𝛍)ᵀ\]
 >
 >
 >
@@ -717,7 +863,7 @@
 >
 >
 >
-> ⇔ 𝐮ᵀ E\[(𝐗-**μ**)(𝐗-**μ**)ᵀ\] 𝐮 = λ
+> ⇔ 𝐮ᵀ E\[(𝐗-𝛍)(𝐗-𝛍)ᵀ\] 𝐮 = λ
 >
 >
 >
@@ -725,11 +871,11 @@
 >
 >
 >
-> ⇔ E\[𝐮ᵀ(𝐗-**μ**)(𝐗-**μ**)ᵀ𝐮\] = λ
+> ⇔ E\[𝐮ᵀ(𝐗-𝛍)(𝐗-𝛍)ᵀ𝐮\] = λ
 >
 >
 >
-> Tới đây, ta đặt Z = (𝐗 - **μ**)ᵀ**u ⇨** E\[ZᵀZ\] = E\[Z²\] = λ 
+> Tới đây, ta đặt Z = (𝐗 - 𝛍)ᵀ**u ⇨** E\[ZᵀZ\] = E\[Z²\] = λ 
 >
 >
 >
@@ -747,25 +893,25 @@
 >
 >
 >
-> ii) Ý thứ hai quan trọng hơn nhiều: λ = E\[Z²\], mà Z = (𝐗 - **μ**)ᵀ𝐮 có bản chất hình học là gì?
+> ii) Ý thứ hai quan trọng hơn nhiều: λ = E\[Z²\], mà Z = (𝐗 - 𝛍)ᵀ𝐮 có bản chất hình học là gì?
 >
 >
 >
->  → Ta biết trong đại số tuyến tính phép tích vô hướng aᵀb chính là ||a|| ||b|| cos(a,b), và nếu b là unit vector q, thì aᵀq chính là hình chiếu của a lên q, có giá trị là tọa độ của a theo trục q. Như vậy ở đây u là unit vector. Chính là **hình chiếu** của (𝐱-**μ**) lên trục tọa độ là **eigenvector** 𝐮.
+>  → Ta biết trong đại số tuyến tính phép tích vô hướng aᵀb chính là ||a|| ||b|| cos(a,b), và nếu b là unit vector q, thì aᵀq chính là hình chiếu của a lên q, có giá trị là tọa độ của a theo trục q. Như vậy ở đây u là unit vector. Chính là **hình chiếu** của (𝐱-𝛍) lên trục tọa độ là **eigenvector** 𝐮.
 >
 >
 >
-> Và thật ra ta đã có cùng kết luận này từ trong note trước, khi ta làm phân tích cái quadratic form (𝐱-**μ**) Σ⁻¹ (𝐱-**μ**) = Σi (yiᵀyi/λi) = Σi yi²/λi với yi = uiᵀ(𝐱-**μ**), cũng là vector 𝐲 = U(𝐱-**μ**). Thì ta đã hiểu ý nghĩa của cái này chính là chuyển tọa độ 𝐱 bằng cách dời hệ trục về gốc tại **μ**, sau đó xoay hệ trục để trùng với các eigenvector ui. Nên y1, y2,...chính là tọa độ của x trong hệ trục mới: tâm tại mu, trục trùng với eigenvector **u1**, **u2**,..Mà điều này dĩ nhiên có nghĩa là y1 chính là hình chiếu của vector 𝐗 - **μ** lên trục **u1**,  y2 là hình chiếu của vector 𝐗 - **μ** lên trục **u2**,...Cùng chính là cùng kết luận ở trên.
+> Và thật ra ta đã có cùng kết luận này từ trong note trước, khi ta làm phân tích cái quadratic form (𝐱-𝛍) 𝚺⁻¹ (𝐱-𝛍) = Σi (yiᵀyi/λi) = Σi yi²/λi với yi = uiᵀ(𝐱-𝛍), cũng là vector 𝐲 = U(𝐱-𝛍). Thì ta đã hiểu ý nghĩa của cái này chính là chuyển tọa độ 𝐱 bằng cách dời hệ trục về gốc tại 𝛍, sau đó xoay hệ trục để trùng với các eigenvector ui. Nên y1, y2,...chính là tọa độ của x trong hệ trục mới: tâm tại mu, trục trùng với eigenvector **u1**, **u2**,..Mà điều này dĩ nhiên có nghĩa là y1 chính là hình chiếu của vector 𝐗 - 𝛍 lên trục **u1**,  y2 là hình chiếu của vector 𝐗 - 𝛍 lên trục **u2**,...Cùng chính là cùng kết luận ở trên.
 >
 >
 >
-> Xét tiếp EZ = E\[(𝐗-μ)ᵀ𝐮\] = E\[𝐗-μ\]ᵀ𝐮 = (E𝐗-E**μ**)ᵀ𝐮 = (**μ**-**μ**)ᵀ𝐮 = **0**ᵀ𝐮 = 0.
+> Xét tiếp EZ = E\[(𝐗-μ)ᵀ𝐮\] = E\[𝐗-μ\]ᵀ𝐮 = (E𝐗-E𝛍)ᵀ𝐮 = (𝛍-𝛍)ᵀ𝐮 = **0**ᵀ𝐮 = 0.
 >
 >
 >
 > Như vậy E\[Z²\] thật ra chính là E\[Z² - (EZ)²\] và đây chính là **VARIANCE** của **Z:** Var(𝐙).
 >
-> Và với ý nghĩa của Z là hình chiếu của (𝐗 - **μ**) lên trục eigenvector 𝐮, thì như vậy ta có thể hiểu vì sao E\[Z²\], **CŨNG LÀ** **EIGENVALUE** **λ**, **CHÍNH LÀ PHƯƠNG SAI CỦA DISTRIBUTION THEO PHƯƠNG EIGENVECTOR** 𝐮, và dĩ nhiên, again, phương sai thì không âm cũng giúp khẳng định lại λ phải không âm.
+> Và với ý nghĩa của Z là hình chiếu của (𝐗 - 𝛍) lên trục eigenvector 𝐮, thì như vậy ta có thể hiểu vì sao E\[Z²\], **CŨNG LÀ** **EIGENVALUE** **λ**, **CHÍNH LÀ PHƯƠNG SAI CỦA DISTRIBUTION THEO PHƯƠNG EIGENVECTOR** 𝐮, và dĩ nhiên, again, phương sai thì không âm cũng giúp khẳng định lại λ phải không âm.
 >
 >
 >
@@ -773,7 +919,7 @@
 >
 >
 >
-> Rồi, ở trên ta đã hiểu λi của Σ chính là phương sai của distribution theo phương eigenvector ui, và do đó  nó phải không âm. Nhưng thậm chí nó phải dương luôn. Lí do có thể tạm hiểu nhanh là vì trong công thức pdf của Normal, Σ xuất hiện ở dạng inverse Σ⁻¹. Mà để invertible, thì Σ phải non-singular / full-rank. Do đó mọi eigenvalue phải khác 0.
+> Rồi, ở trên ta đã hiểu λi của Σ chính là phương sai của distribution theo phương eigenvector ui, và do đó  nó phải không âm. Nhưng thậm chí nó phải dương luôn. Lí do có thể tạm hiểu nhanh là vì trong công thức pdf của Normal, Σ xuất hiện ở dạng inverse 𝚺⁻¹. Mà để invertible, thì Σ phải non-singular / full-rank. Do đó mọi eigenvalue phải khác 0.
 >
 >
 >
@@ -788,9 +934,24 @@
 > Ôn lại kiến thức trong MIT 18.06: singular là khi matrix tồn tại nonzero vector trong nullspace hoặc left nullspace. Khi đó vector khác 0 đó sẽ bị biến thành 0 bởi matrix. Thế thì, nếu tồn tại eigenvalue bằng 0, thì như đã biết, nếu λ và u là eigenvalue và eigenvector tương ứng, thì ta có Au = λu, vậy nếu λ = 0, thì u chính là vector bị biến thành 0 bởi A: Au = 0u = 0. Nên nó chính là non-zero vector trong nullspace, như vậy nullspace có dimension khác 0, cũng đồng nghĩa các cột của A không độc lập, cũng đồng nghĩa luôn là rank của A nhỏ hơn số hàng số cột, và matrix A không full-rank, không invertible, hay và gọi là matrix suy biến (singular).
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **95/100** · ✓ Move on
 >
-> Ghi chú này rất chính xác và thể hiện sự hiểu biết sâu sắc về các khái niệm. Bạn không chỉ tái hiện thông tin từ văn bản gốc mà còn bổ sung thêm các lập luận toán học chặt chẽ và giải thích trực quan về ý nghĩa hình học của các eigenvalues, giúp làm rõ lý do tại sao chúng phải dương. Đây là một cách học tập rất hiệu quả.
+> Ghi chú xuất sắc, hiểu sâu sắc bản chất hình học lẫn đại số tuyến tính của ma trận hiệp phương sai và trị riêng (eigenvalue/eigenvector). Lập luận chứng minh trị riêng chính là phương sai dọc theo trục trực giao rất chặt chẽ.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"độ dài bán trục là λ1/2 và λ2/2"*
+>
+> Cách viết 'λ1/2' dễ gây hiểu nhầm thành λ chia cho 2 thay vì căn bậc hai (λ^(1/2) hay √λ). Cần chú ý ký hiệu mũ để tránh nhầm lẫn bản chất độ lệch chuẩn.
+>
+>
+> **✓ Strengths**
+> - Dẫn xuất đại số uᵀΣu = E[Z²] = Var(Z) = λ rất chính xác và sáng sủa, làm rõ được việc đưa hằng số u vào trong kỳ vọng.
+> - Liên kết trực giác hình học xuất sắc: nhận diện Z là hình chiếu của (X - μ) lên eigenvector u, từ đó giải thích trực giác λ_i là phương sai theo phương u_i.
+> - Kết nối chính xác khái niệm ma trận suy biến (singular) với trị riêng bằng 0 và không gian hạch (nullspace) theo tinh thần Đại số tuyến tính.
+>
+> **💡 Deeper notes**
+> - Về lý do vì sao không thể chuẩn hóa (cannot be properly normalized) khi có λ = 0: ngoài việc không tồn tại Σ⁻¹, định thức |Σ| = ∏ λ_i sẽ bằng 0 khiến hệ số chuẩn hóa 1/((2π)^(D/2)|Σ|^(1/2)) bị chia cho 0. Về mặt xác suất, khi phương sai theo một phương bằng 0, phân phối bị suy biến thành dạng hàm delta (Dirac delta) trên không gian con đó thay vì có hàm mật độ (pdf) thông thường trên R^D.
 
 <br>
 
@@ -806,7 +967,7 @@
 >
 >
 >
-> Có nghĩa là, như đã hiểu khi ta ôn lại kiến thức change of basis matrix trong MIT 1806 ở note trước, việc ta đặt 𝐲 = U(𝐱-**μ**) chính là = (Uᵀ)⁻¹(𝐱-**μ**), có bản chất là ta đã chuyển hệ trục tọa độ về gốc tọa độ mới là **μ** và trục tọa độ bây giờ là các eigenvector, và một điểm có tọa độ 𝐱 trong hệ trục gốc (tức basis 𝐞's) bây giờ sẽ có tọa độ 𝐲 trong basis 𝐮's.
+> Có nghĩa là, như đã hiểu khi ta ôn lại kiến thức change of basis matrix trong MIT 1806 ở note trước, việc ta đặt 𝐲 = U(𝐱-𝛍) chính là = (Uᵀ)⁻¹(𝐱-𝛍), có bản chất là ta đã chuyển hệ trục tọa độ về gốc tọa độ mới là 𝛍 và trục tọa độ bây giờ là các eigenvector, và một điểm có tọa độ 𝐱 trong hệ trục gốc (tức basis 𝐞's) bây giờ sẽ có tọa độ 𝐲 trong basis 𝐮's.
 >
 >
 >
@@ -822,11 +983,11 @@
 >
 >
 >
-> Thế thì quay lại đây (sách Bishop), chính là ta đang đối mặt với bài toán đổi biến (change of variables), khi ta có 𝐗 (hay gs Bishop viết thường 𝐱, như nói nhiều lần, gs Bishop viết thường đối với tên biến có thể gây lú lẫn), có pdf là hàm Gaussian pdf f𝐗(𝐱|**μ**,Σ) = (công thức 2.43). Và nay ta có random variable vector **Y có được bằng cách áp hàm g(x) lên X, với g(x) =** U(𝐱-**μ**), tức là 𝐘 = U(𝐗 - **μ**). Vậy thì áp dụng điều trên ta sẽ có pdf của 𝐘:
+> Thế thì quay lại đây (sách Bishop), chính là ta đang đối mặt với bài toán đổi biến (change of variables), khi ta có 𝐗 (hay gs Bishop viết thường 𝐱, như nói nhiều lần, gs Bishop viết thường đối với tên biến có thể gây lú lẫn), có pdf là hàm Gaussian pdf f𝐗(𝐱|𝛍,Σ) = (công thức 2.43). Và nay ta có random variable vector **Y có được bằng cách áp hàm g(x) lên X, với g(x) =** U(𝐱-𝛍), tức là 𝐘 = U(𝐗 - 𝛍). Vậy thì áp dụng điều trên ta sẽ có pdf của 𝐘:
 >
 >
 >
-> f𝐘(𝐲) = f𝐗(𝐱|**μ**,Σ) |J|
+> f𝐘(𝐲) = f𝐗(𝐱|𝛍,Σ) |J|
 >
 >
 >
@@ -834,11 +995,11 @@
 >
 >
 >
-> Ta có hàm 𝐲 = U(𝐱 - **μ**) ⇨ 𝐱 = U⁻¹𝐲 + **μ**, = g(𝐲) nếu có thể chỉ ra dg(𝐲) = một linear operator của d𝐲, thì ta sẽ thấy ngay công thức đạo hàm. Làm như sau:
+> Ta có hàm 𝐲 = U(𝐱 - 𝛍) ⇨ 𝐱 = U⁻¹𝐲 + 𝛍, = g(𝐲) nếu có thể chỉ ra dg(𝐲) = một linear operator của d𝐲, thì ta sẽ thấy ngay công thức đạo hàm. Làm như sau:
 >
 >
 >
-> dg = g(𝐲+d𝐲) - g(𝐲) = U⁻¹(𝐲 + d𝐲 + **μ**) - U⁻¹(𝐲 + **μ**) = U⁻¹d𝐲. Và đây chính là linear operator act on d𝐲, nên đơn giản ta kết luận ngay d/dy g(𝐲), chính là Jacobian = U⁻¹.
+> dg = g(𝐲+d𝐲) - g(𝐲) = U⁻¹(𝐲 + d𝐲 + 𝛍) - U⁻¹(𝐲 + 𝛍) = U⁻¹d𝐲. Và đây chính là linear operator act on d𝐲, nên đơn giản ta kết luận ngay d/dy g(𝐲), chính là Jacobian = U⁻¹.
 >
 >
 >
@@ -885,9 +1046,28 @@
 > Như vậy ta hiểu rõ hai công thức 2.53, và 2.54 cũng như đoạn này nói gì.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
 >
-> Ghi chú của bạn thể hiện sự hiểu biết sâu sắc và toàn diện về ma trận Jacobian và định thức của nó trong ngữ cảnh thay đổi biến cho phân phối Gaussian. Bạn đã giải thích rất chi tiết và chính xác cả hai công thức (2.53) và (2.54) bằng cách liên hệ với các kiến thức nền tảng vững chắc.
+> Ghi chú thể hiện sự liên kết kiến thức rất tốt giữa giải tích đa biến, đại số tuyến tính và xác suất thống kê để giải thích trực quan và chặt chẽ công thức (2.53) và (2.54). Cần lưu ý một lỗi viết nhầm đại số nhỏ ở phép vi phân và tính chất của ma trận trực giao (có thể gồm cả phép phản xạ với định thức bằng -1).
+>
+> **🟡 Minor issues**
+>
+> **1.** *"dg = g(𝐲+d𝐲) - g(𝐲) = U⁻¹(𝐲 + d𝐲 + μ) - U⁻¹(𝐲 + μ) = U⁻¹d𝐲"*
+>
+> Lỗi viết nhầm dấu ngoặc đại số: vì x = g(y) = U⁻¹y + μ nên g(y + dy) - g(y) phải là (U⁻¹(y + dy) + μ) - (U⁻¹y + μ) = U⁻¹dy. Việc đưa μ vào trong ngoặc tác động bởi U⁻¹ là không chính xác theo công thức gốc, dù kết quả triệt tiêu cuối cùng vẫn ra U⁻¹dy.
+>
+> **2.** *"phép biến đổi tuyến tính bởi J chỉ là PHÉP XOAY, nó bảo tồn diện tích. Thành ra tỉ lệ này dĩ nhiên là 1. ⇨ det J = det Uᵀ = 1."*
+>
+> Ma trận trực giao (orthogonal matrix) bảo toàn khoảng cách và thể tích, nhưng không nhất thiết chỉ là phép xoay thuần túy (SO(n), det = +1); nó còn có thể bao gồm phép phản xạ (reflection), khi đó det = -1. Dù ở đoạn dưới bạn đã đính chính lại det = ±1 và trị tuyệt đối bằng 1, lập luận ở câu này chưa hoàn toàn chặt chẽ.
+>
+>
+> **✓ Strengths**
+> - Liên kết xuất sắc giữa định lý đổi biến nhiều chiều (Jacobian) trong xác suất với biểu diễn vi phân tuyến tính từ đại số tuyến tính.
+> - Giải thích rất rõ ràng bản chất ký hiệu nghịch đảo chỉ số Jij = Uji chính là việc ma trận Jacobian J bằng Uᵀ.
+> - Chứng minh mạch lạc tại sao |det J| = 1 thông qua cả góc nhìn trực quan hình học và biến đổi đại số định thức.
+>
+> **💡 Deeper notes**
+> - Trong Bishop (và một số sách Machine Learning), ký hiệu |J| thường được dùng để chỉ trực tiếp định thức (hoặc độ lớn định thức tùy ngữ cảnh). Việc phân biệt rõ |det(J)| là giá trị tuyệt đối của định thức giúp tránh nhầm lẫn khi det(J) = -1.
 
 <br>
 
@@ -915,11 +1095,11 @@
 >
 >
 >
-> Rồi, như vậy ta đã có đủ nguyên liệu để ráp vào công thức đổi biến để có pdf của 𝐘 = U(𝐗 - **μ**):
+> Rồi, như vậy ta đã có đủ nguyên liệu để ráp vào công thức đổi biến để có pdf của 𝐘 = U(𝐗 - 𝛍):
 >
 >
 >
->  f𝐘(𝐲) = f𝐗(𝐱|**μ**,Σ) |J| với:
+>  f𝐘(𝐲) = f𝐗(𝐱|𝛍,Σ) |J| với:
 >
 >
 >
@@ -927,41 +1107,41 @@
 >
 >
 >
-> f𝐗(𝐱|**μ**,Σ) = công thức 2.43 = \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] exp\[-1/2(𝐱-**μ**)ᵀ Σ⁻¹(𝐱-**μ**)\]
+> f𝐗(𝐱|𝛍,Σ) = công thức 2.43 = \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] exp\[-1/2(𝐱-𝛍)ᵀ 𝚺⁻¹(𝐱-𝛍)\]
 >
 >
 >
-> = \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] exp\[-1/2(U⁻¹𝐲+**μ**-**μ**)ᵀ Σ⁻¹(U⁻¹𝐲+**μ**-**μ**)\]
+> = \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] exp\[-1/2(U⁻¹𝐲+𝛍-𝛍)ᵀ 𝚺⁻¹(U⁻¹𝐲+𝛍-𝛍)\]
 >
 >
 >
-> = \[1/(2π)^(D/2)\] 1/\[Πi λi^1/2\] exp\[-1/2(Uᵀ𝐲)ᵀ Σ⁻¹(Uᵀ𝐲)\]
+> = \[1/(2π)^(D/2)\] 1/\[Πi λi^1/2\] exp\[-1/2(Uᵀ𝐲)ᵀ 𝚺⁻¹(Uᵀ𝐲)\]
 >
 >
 >
-> = \[1/(2π)^(D/2)\] 1/\[Πi λi^1/2\] exp\[-(1/2)𝐲ᵀU Σ⁻¹ Uᵀ𝐲\]
+> = \[1/(2π)^(D/2)\] 1/\[Πi λi^1/2\] exp\[-(1/2)𝐲ᵀU 𝚺⁻¹ Uᵀ𝐲\]
 >
 >
 >
->  Xét cụm này: (1/2)𝐲ᵀU Σ⁻¹ Uᵀ𝐲 (bữa trước ta đã phân tích, gọi nó là Δ², và thu gọn nó là thành Σj (yj²/λj)
+>  Xét cụm này: (1/2)𝐲ᵀU 𝚺⁻¹ Uᵀ𝐲 (bữa trước ta đã phân tích, gọi nó là Δ², và thu gọn nó là thành Σj (yj²/λj)
 >
 >
 >
-> Ghi lại đoạn đó: "Thay Σ⁻¹ = Σj=1:D ujujᵀ/λj vào (𝐱 - **μ**)ᵀ Σ⁻¹ (𝐱 - **μ**) ta có:
+> Ghi lại đoạn đó: "Thay 𝚺⁻¹ = Σj=1:D ujujᵀ/λj vào (𝐱 - 𝛍)ᵀ 𝚺⁻¹ (𝐱 - 𝛍) ta có:
 >
 >
 >
-> = (𝐱 - **μ**)ᵀ \[Σj ujujᵀ/λj\] (𝐱 - **μ**)
+> = (𝐱 - 𝛍)ᵀ \[Σj ujujᵀ/λj\] (𝐱 - 𝛍)
 >
 >
 >
-> = Σj \[(𝐱 - **μ**)ᵀujujᵀ(𝐱 - **μ**)/λj\] | đưa (𝐱 - **μ**)ᵀ và (𝐱 - **μ**) vào
+> = Σj \[(𝐱 - 𝛍)ᵀujujᵀ(𝐱 - 𝛍)/λj\] | đưa (𝐱 - 𝛍)ᵀ và (𝐱 - 𝛍) vào
 >
 > trong tổng.
 >
 >
 >
-> Đặt yj = (𝐱 - **μ**)ᵀuj (cũng là ujᵀ(𝐱 - **μ**) vì cái này là scalar), ta có:
+> Đặt yj = (𝐱 - 𝛍)ᵀuj (cũng là ujᵀ(𝐱 - 𝛍) vì cái này là scalar), ta có:
 >
 >
 >
@@ -969,11 +1149,11 @@
 >
 >
 >
-> Nhưng ở đây mình có thể làm theo cách khác cũng ra: Xét 𝐲ᵀU Σ⁻¹ Uᵀ𝐲, ta phân tách trị riêng (eigenvalue decomposition) đối với Σ⁻¹ = Q H Qᵀ với Q là orthogonal matrix có các cột là eigenvector của Σ⁻¹, và như đã biết, Σ và Σ⁻¹ có chung bộ eigenvector : tức là nếu λ, u là eigenvalue, eigenvector của Σ thì 1/λ, u cũng là eigenvalue, eigenvector của Σ⁻¹. Nên Q chính là Uᵀ. Còn H là diagonal matrix có đường chéo là các eigenvalue của Σ⁻¹. Vậy thì vì ta đang gọi λ1, λ2,... là các eigenvalue của Σ nên eigenvalue của Σ⁻¹ là 1/λ1, 1/λ2,.... ⇨ H chính là diag(1/λ1, 1/λ2,...,1/λD). Vậy ta có Σ⁻¹ = Q H Qᵀ = Uᵀ diag(1/λ1, 1/λ2,...,1/λD) U.
+> Nhưng ở đây mình có thể làm theo cách khác cũng ra: Xét 𝐲ᵀU 𝚺⁻¹ Uᵀ𝐲, ta phân tách trị riêng (eigenvalue decomposition) đối với 𝚺⁻¹ = Q H Qᵀ với Q là orthogonal matrix có các cột là eigenvector của 𝚺⁻¹, và như đã biết, Σ và 𝚺⁻¹ có chung bộ eigenvector : tức là nếu λ, u là eigenvalue, eigenvector của Σ thì 1/λ, u cũng là eigenvalue, eigenvector của 𝚺⁻¹. Nên Q chính là Uᵀ. Còn H là diagonal matrix có đường chéo là các eigenvalue của 𝚺⁻¹. Vậy thì vì ta đang gọi λ1, λ2,... là các eigenvalue của Σ nên eigenvalue của 𝚺⁻¹ là 1/λ1, 1/λ2,.... ⇨ H chính là diag(1/λ1, 1/λ2,...,1/λD). Vậy ta có 𝚺⁻¹ = Q H Qᵀ = Uᵀ diag(1/λ1, 1/λ2,...,1/λD) U.
 >
 >
 >
-> Thay vào 𝐲ᵀU Σ⁻¹ Uᵀ𝐲 = 𝐲ᵀU Uᵀ diag(1/λ1, 1/λ2,...,1/λD) U Uᵀ 𝐲
+> Thay vào 𝐲ᵀU 𝚺⁻¹ Uᵀ𝐲 = 𝐲ᵀU Uᵀ diag(1/λ1, 1/λ2,...,1/λD) U Uᵀ 𝐲
 >
 >
 >
@@ -1091,9 +1271,32 @@
 > kết quả là 1 x 1 = 1.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
 >
-> Bạn đã thể hiện sự hiểu biết sâu sắc và toàn diện về chủ đề này. Các bước chứng minh chi tiết và logic, đặc biệt là việc sử dụng hai phương pháp để đơn giản hóa số mũ và liên hệ kết quả với ý nghĩa về sự độc lập của các biến ngẫu nhiên là rất xuất sắc. Việc bạn kết nối trực tiếp các công thức toán học với các phát biểu lý thuyết của Bishop cho thấy một sự nắm vững kiến thức vững chắc.
+> Ghi chú rất xuất sắc, tự thực hiện lại phép biến đổi đại số tuyến tính chi tiết và nắm chuẩn bản chất hình học cũng như xác suất của phép đổi trục tọa độ.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"nhớ ko, với normal(μ, σ²) thì pdf là [1/√(2πσ²)] exp[-(x-μ)/2σ]"*
+>
+> Viết thiếu bình phương ở số mũ: công thức chuẩn của phân phối chuẩn 1D phải là exp[-(x - μ)² / (2σ²)].
+>
+> **2.** *"Và cái công thức 2.57, là joint pdf của chúng"*
+>
+> Nhầm số hiệu công thức: 2.56 mới là joint pdf dạng tích, còn 2.57 là tích phân kiểm tra tính chuẩn hóa.
+>
+> **3.** *"khi ta marginalizing pdf của 𝐘 over toàn bộ range 𝐘"*
+>
+> Dùng thuật ngữ chưa thật chuẩn xác: tích phân toàn bộ không gian biến ngẫu nhiên để bằng 1 là phép kiểm tra chuẩn hóa (normalization), còn 'marginalize' thường dùng để chỉ việc tích phân triệt tiêu một số biến để thu về phân phối biên của các biến còn lại.
+>
+>
+> **✓ Strengths**
+> - Tự triển khai độc lập phép biến đổi dạng toàn phương bằng phân tích trị riêng (Eigendecomposition) thay vì chỉ chép lại các bước của sách.
+> - Hiểu rõ bản chất Jacobian |J| = 1 và căn bậc hai của định thức ma trận hiệp phương sai là tích các căn bậc hai trị riêng.
+> - Nắm vững ý nghĩa cốt lõi: phép dời tâm và xoay theo vector riêng giúp phân rã phân phối chuẩn đa chiều thành tích các phân phối chuẩn độc lập.
+>
+> **💡 Deeper notes**
+> - Điều kiện để det(Σ) = Π λi > 0 và tồn tại Σ⁻¹ yêu cầu ma trận hiệp phương sai Σ phải xác định dương (positive definite), tức toàn bộ trị riêng λi > 0.
 
 **🔗 See also:** [Gaussian motivation — maximum entropy property](#node-arii2cl)
 
@@ -1179,11 +1382,11 @@
 >
 >
 >
-> f(𝐱) = \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] exp\[-1/2(𝐱-**μ**)ᵀ Σ⁻¹(𝐱-**μ**)\],
+> f(𝐱) = \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] exp\[-1/2(𝐱-𝛍)ᵀ 𝚺⁻¹(𝐱-𝛍)\],
 >
 >
 >
-> ta sẽ phải chứng minh E𝐗 = **μ**.
+> ta sẽ phải chứng minh E𝐗 = 𝛍.
 >
 >
 >
@@ -1191,15 +1394,15 @@
 >
 >
 >
-> E𝐗 = ∫𝐱f(𝐱)d𝐱 = ∫𝐱 \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] exp\[-1/2(𝐱-**μ**)ᵀ Σ⁻¹(𝐱-**μ**)\] d𝐱
+> E𝐗 = ∫𝐱f(𝐱)d𝐱 = ∫𝐱 \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] exp\[-1/2(𝐱-𝛍)ᵀ 𝚺⁻¹(𝐱-𝛍)\] d𝐱
 >
 >
 >
-> = \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] ∫𝐱 exp\[-1/2(𝐱-**μ**)ᵀ Σ⁻¹(𝐱-**μ**)\] d𝐱
+> = \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] ∫𝐱 exp\[-1/2(𝐱-𝛍)ᵀ 𝚺⁻¹(𝐱-𝛍)\] d𝐱
 >
 >
 >
-> Tới đây, ông Bishop đổi biến tích phân bằng cách đặt 𝐳 = 𝐱 - **μ** thì thực ra cái ổng làm cũng chính là lặp lại những gì ta làm ở trên, chẳng qua là nó hơi khó để thấy, như sau:
+> Tới đây, ông Bishop đổi biến tích phân bằng cách đặt 𝐳 = 𝐱 - 𝛍 thì thực ra cái ổng làm cũng chính là lặp lại những gì ta làm ở trên, chẳng qua là nó hơi khó để thấy, như sau:
 >
 >
 >
@@ -1207,21 +1410,21 @@
 >
 >
 >
->  Khi đó, E𝐗 = \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] ∫ (𝐳+**μ**) exp\[-(1/2) 𝐳ᵀ Σ⁻¹ 𝐳\] d𝐳
+>  Khi đó, E𝐗 = \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] ∫ (𝐳+𝛍) exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] d𝐳
 >
 >
 >
-> = \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] ∫ 𝐳 exp\[-(1/2) 𝐳ᵀ Σ⁻¹ 𝐳\] d𝐳 +
+> = \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] ∫ 𝐳 exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] d𝐳 +
 >
->   \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] ∫ **μ** exp\[-(1/2) 𝐳ᵀ Σ⁻¹ 𝐳\] d𝐳
->
->
->
-> Xét term thứ nhất, và xét cái cụm ∫ 𝐳 exp\[-(1/2) 𝐳ᵀ Σ⁻¹ 𝐳\] d𝐳, ta sẽ thấy mr Bishop dùng lập luận y chang: vì hàm exp\[-(1/2) 𝐳ᵀ Σ⁻¹ 𝐳\] là hàm chẵn, do exp\[-(1/2) 𝐳ᵀ Σ⁻¹ 𝐳\] = exp\[-(1/2) (-𝐳)ᵀ Σ⁻¹ (-𝐳)\], nên 𝐳 exp\[-(1/2) 𝐳ᵀ Σ⁻¹ 𝐳\] là hàm lẻ. Và vì vậy khi tích phân trên toàn miền sẽ ra 0.
+>   \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] ∫ 𝛍 exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] d𝐳
 >
 >
 >
-> (Chú ý nhé, ông nói "exponent is an even function of the components of z" là đang nói  cái cục exp\[-(1/2) 𝐳ᵀ Σ⁻¹ 𝐳\] làm hàm chẵn. nhưng ở ngoài còn thằng 𝐳 nữa, nên 𝐳 exp\[-(1/2) 𝐳ᵀ Σ⁻¹ 𝐳\] là hàm lẻ, và khi đó thì tích phân trên toàn miền nó mới bị triệt tiêu (vanish) do tính đối xứng (symmetry))
+> Xét term thứ nhất, và xét cái cụm ∫ 𝐳 exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] d𝐳, ta sẽ thấy mr Bishop dùng lập luận y chang: vì hàm exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] là hàm chẵn, do exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] = exp\[-(1/2) (-𝐳)ᵀ 𝚺⁻¹ (-𝐳)\], nên 𝐳 exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] là hàm lẻ. Và vì vậy khi tích phân trên toàn miền sẽ ra 0.
+>
+>
+>
+> (Chú ý nhé, ông nói "exponent is an even function of the components of z" là đang nói  cái cục exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] làm hàm chẵn. nhưng ở ngoài còn thằng 𝐳 nữa, nên 𝐳 exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] là hàm lẻ, và khi đó thì tích phân trên toàn miền nó mới bị triệt tiêu (vanish) do tính đối xứng (symmetry))
 >
 >
 >
@@ -1229,11 +1432,11 @@
 >
 >
 >
-> Và hãy nhìn kĩ cái term thứ nhất, \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] ∫ 𝐳 exp\[-(1/2) 𝐳ᵀ Σ⁻¹ 𝐳\] d𝐳, ta sẽ thấy nó chính là E𝐙.
+> Và hãy nhìn kĩ cái term thứ nhất, \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] ∫ 𝐳 exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] d𝐳, ta sẽ thấy nó chính là E𝐙.
 >
 >
 >
-> Vậy chỉ còn cái term thứ 2: \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] ∫ **μ** exp\[-(1/2) 𝐳ᵀ Σ⁻¹ 𝐳\] d𝐳
+> Vậy chỉ còn cái term thứ 2: \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] ∫ 𝛍 exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] d𝐳
 >
 >
 >
@@ -1241,7 +1444,7 @@
 >
 >
 >
-> **μ** { \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] ∫ exp\[-(1/2) 𝐳ᵀ Σ⁻¹ 𝐳\] d𝐳 }
+> 𝛍 { \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] ∫ exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] d𝐳 }
 >
 >
 >
@@ -1249,20 +1452,44 @@
 >
 >
 >
-> **μ** { ∫ \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] exp\[-(1/2) 𝐳ᵀ Σ⁻¹ 𝐳\] d𝐳 }
+> 𝛍 { ∫ \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] d𝐳 }
 >
 >
 >
-> thì lúc này, cái cụm { ∫ \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] exp\[-(1/2) 𝐳ᵀ Σ⁻¹ 𝐳\] d𝐳 } chính là marginalizing pdf của Z over R^D. nên theo tính valid của pdf, nó phải bằng 1.
+> thì lúc này, cái cụm { ∫ \[1/(2π)^(D/2)\] \[1/|Σ|^1/2\] exp\[-(1/2) 𝐳ᵀ 𝚺⁻¹ 𝐳\] d𝐳 } chính là marginalizing pdf của Z over R^D. nên theo tính valid của pdf, nó phải bằng 1.
 >
 >
 >
-> Kết quả term 2 bằng **μ**. giúp ta có E𝐗 = **μ**, giúp chứng minh μ chính là mean của Normal(**μ**, Σ).
+> Kết quả term 2 bằng 𝛍. giúp ta có E𝐗 = 𝛍, giúp chứng minh μ chính là mean của Normal(𝛍, Σ).
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+> 🤖 **AI Check** — 🟡 Minor issues — ⚠️ **88/100** · ✓ Move on
 >
-> Phân tích rất chi tiết và chính xác, giải thích cặn kẽ từng bước và cung cấp bối cảnh vững chắc từ Stat110, làm rõ hoàn toàn ý tưởng 'biến mất do đối xứng' mà tài liệu gốc chỉ trình bày ngắn gọn. Đây là một ghi chú xuất sắc giúp hiểu sâu sắc hơn về việc chứng minh kỳ vọng của phân phối Gaussian.
+> Ghi chú rất tốt, nắm vững bản chất phép đổi biến và tính đối xứng hàm chẵn/lẻ để triệt tiêu tích phân. Một số lỗi gõ công thức (thiếu bình phương) và dùng thuật ngữ chưa hoàn toàn chuẩn xác cần lưu ý.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"= [1/√(2πσ²)] ∫-inf:inf z exp(-z²/2σ²) dz (đưa constant ra ngoài tích phân)"*
+>
+> Đoạn trước bạn đang xét Z ~ Normal(0, 1) nhưng biểu thức sau lại xuất hiện σ² mà không giải thích, gây lẫn lộn giữa biến chuẩn tắc Z và biến có phương sai σ².
+>
+> **2.** *"= (1/√2π) exp[-(x-μ)/2σ²] (1/σ)"*
+>
+> Lỗi gõ công thức (typo): thiếu bình phương ở tử số, phải là -(x-μ)²/(2σ²). Lỗi tương tự lặp lại ở câu 'exp[-(x-μ)²/2σ]' (thiếu bình phương ở mẫu).
+>
+> **3.** *"chính là marginalizing pdf của Z over R^D. nên theo tính valid của pdf, nó phải bằng 1."*
+>
+> Tích phân toàn bộ pdf trên toàn miền xác định để bằng 1 gọi là điều kiện chuẩn hóa (normalization property/total probability), không gọi là 'marginalizing' (marginalize thường dùng khi tích hợp bỏ bớt một tập con biến ngẫu nhiên để tìm phân phối biên duyên).
+>
+>
+> **✓ Strengths**
+> - Hiểu rất rõ bản chất trực giác: hàm exp(-1/2 z^T Σ^-1 z) là hàm chẵn theo z, nên khi nhân với z sẽ tạo thành hàm lẻ và tích phân trên R^D triệt tiêu bằng 0.
+> - Kết nối mạch lạc giữa bản chất 1 chiều (Stat110) với trường hợp nhiều chiều trong giáo trình của Bishop.
+> - Tách rành mạch hai phần của tích phân (phần triệt tiêu và phần chuẩn hóa bằng 1) giúp chứng minh chặt chẽ.
+>
+> **💡 Deeper notes**
+> - Từ 'exponent' trong văn bản gốc của Bishop thực chất chỉ biểu thức số mũ (-1/2 z^T Σ^-1 z), vì số mũ là hàm bậc hai chẵn nên kéo theo cả hàm e^(...) là hàm chẵn đối với phép phản xạ z -> -z.
+> - Trong tích phân đa chiều ∫ z exp(...) dz = 0, kết quả là một vector 0 (chiều D) do từng thành phần tích phân đối xứng theo biến z_i tương ứng.
 
 <br>
 
@@ -1318,7 +1545,7 @@
 >
 >
 >
-> (f(x1,..xD) là joint pdf của X1,..XD), nói cách khác chính là f𝐗(𝐱), mà đang xét ở đây là pdf của N(**μ**, **Σ**) đó
+> (f(x1,..xD) là joint pdf của X1,..XD), nói cách khác chính là f𝐗(𝐱), mà đang xét ở đây là pdf của N(𝛍, **Σ**) đó
 >
 >
 >
@@ -1338,11 +1565,11 @@
 >
 >
 >
-> Như vậy khi đã hiểu E\[**XX**ᵀ\] = ∫ **xx**ᵀ f(𝐱)d𝐱, chỉ việc thay f(𝐱) pdf của Normal(**μ**, Σ) vào:
+> Như vậy khi đã hiểu E\[**XX**ᵀ\] = ∫ **xx**ᵀ f(𝐱)d𝐱, chỉ việc thay f(𝐱) pdf của Normal(𝛍, Σ) vào:
 >
 >
 >
-> E\[**XX**ᵀ\] = ∫ **xx**ᵀ \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] exp {-(1/2)(𝐱-**μ**)ᵀ Σ⁻¹ (𝐱-**μ**)} d𝐱
+> E\[**XX**ᵀ\] = ∫ **xx**ᵀ \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] exp {-(1/2)(𝐱-𝛍)ᵀ 𝚺⁻¹ (𝐱-𝛍)} d𝐱
 >
 >
 >
@@ -1350,15 +1577,15 @@
 >
 >
 >
-> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **xx**ᵀ exp {-(1/2)(𝐱-**μ**)ᵀ Σ⁻¹ (𝐱-**μ**)} d𝐱, đây chính là hàng trên của cái công thức trong đoạn này.
+> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **xx**ᵀ exp {-(1/2)(𝐱-𝛍)ᵀ 𝚺⁻¹ (𝐱-𝛍)} d𝐱, đây chính là hàng trên của cái công thức trong đoạn này.
 >
 >
 >
-> Và làm tương tự như khi tính E\[𝐗\], đặt 𝐳 = 𝐱 - **μ**, và đổi biến tích phân sang 𝐳, ta có:
+> Và làm tương tự như khi tính E\[𝐗\], đặt 𝐳 = 𝐱 - 𝛍, và đổi biến tích phân sang 𝐳, ta có:
 >
 >
 >
-> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ (𝐳+**μ**)(𝐳+**μ**)ᵀ exp {-(1/2)𝐳ᵀ Σ⁻¹ 𝐳} d𝐳
+> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ (𝐳+𝛍)(𝐳+𝛍)ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳
 >
 >
 >
@@ -1385,27 +1612,27 @@
 <p align="center"><kbd><img src="assets/emiod0tpr1g.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Thế thì, ta đang có E\[**XX**ᵀ\] = \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ (𝐳+**μ**)(𝐳+**μ**)ᵀ exp {-(1/2)𝐳ᵀ Σ⁻¹ 𝐳} d𝐳
+> Thế thì, ta đang có E\[**XX**ᵀ\] = \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ (𝐳+𝛍)(𝐳+𝛍)ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳
 >
 >
 >
->  Tiếp theo ta sẽ mở cái tích (𝐳+**μ**)(𝐳+**μ**)ᵀ ra: = (𝐳+**μ**)(𝐳ᵀ+**μ**ᵀ) = **zz**ᵀ+**μz**ᵀ+ **zμ**ᵀ+**μμ**ᵀ, vậy thì chú ý ở đây ko phải mr Bishop nói hai cục **μz**ᵀ và **zμ**ᵀ cancel nhau đâu nhé, mà phải hiểu là, ta tách cái tích phân này thành tổng của 4 cái tích phân:
+>  Tiếp theo ta sẽ mở cái tích (𝐳+𝛍)(𝐳+𝛍)ᵀ ra: = (𝐳+𝛍)(𝐳ᵀ+𝛍ᵀ) = **zz**ᵀ+**μz**ᵀ+ **zμ**ᵀ+**μμ**ᵀ, vậy thì chú ý ở đây ko phải mr Bishop nói hai cục **μz**ᵀ và **zμ**ᵀ cancel nhau đâu nhé, mà phải hiểu là, ta tách cái tích phân này thành tổng của 4 cái tích phân:
 >
 >
 >
-> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **zz**ᵀ exp {-(1/2)𝐳ᵀ Σ⁻¹ 𝐳} d𝐳 +
+> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **zz**ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳 +
 >
 >
 >
-> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **μz**ᵀ exp {-(1/2)𝐳ᵀ Σ⁻¹ 𝐳} d𝐳 +
+> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **μz**ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳 +
 >
 >
 >
-> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **zμ**ᵀ exp {-(1/2)𝐳ᵀ Σ⁻¹ 𝐳} d𝐳 +
+> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **zμ**ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳 +
 >
 >
 >
-> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **μμ**ᵀ, exp {-(1/2)𝐳ᵀ Σ⁻¹ 𝐳} d𝐳 +
+> \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **μμ**ᵀ, exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳 +
 >
 >
 >
@@ -1417,7 +1644,7 @@
 >
 >
 >
-> **μμ**ᵀ ∫ \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] exp {-(1/2)𝐳ᵀ Σ⁻¹ 𝐳} d𝐳
+> **μμ**ᵀ ∫ \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳
 >
 >
 >
@@ -1425,7 +1652,7 @@
 >
 >
 >
-> Giờ quay lại term 1 trong 4 cái ở trên: \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **zz**ᵀ exp {-(1/2)𝐳ᵀ Σ⁻¹ 𝐳} d𝐳
+> Giờ quay lại term 1 trong 4 cái ở trên: \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **zz**ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳
 >
 >
 >
@@ -1433,7 +1660,7 @@
 >
 >
 >
-> Là vầy, làm lại cho nhớ ko thừa, ta đã biết Σ là symmetric, và Σ⁻¹ cũng vậy. Theo MIT 1806 đã học, một khi ta có matrix đối xứng thì eigenvalue của nó chắc chắn có giá trị thực và luôn có thể chọn một bộ eigenvector orthognormal với đủ số lượng để span toàn bộ R^D (D là kích thước matrix). Và ở đây ta đã gọi 𝐮1,...𝐮D là bộ eigenvector như vậy của Σ (và cũng là của Σ⁻¹), đặt nó thành các hàng của U, cũng là các cột của Uᵀ, thì ta sẽ có phép eigendecomposition của Σ sẽ là: Σ⁻¹ = (Uᵀ)ᵀ Λ⁻¹ Uᵀ = U Λ⁻¹ Uᵀ với Λ là diag(1/λ1,..1/λD), diagonal matrix có các eigenvalues của Σ⁻¹ (cũng là nghịch đảo các eigenvalue của Σ) trên đường chéo.
+> Là vầy, làm lại cho nhớ ko thừa, ta đã biết Σ là symmetric, và 𝚺⁻¹ cũng vậy. Theo MIT 1806 đã học, một khi ta có matrix đối xứng thì eigenvalue của nó chắc chắn có giá trị thực và luôn có thể chọn một bộ eigenvector orthognormal với đủ số lượng để span toàn bộ R^D (D là kích thước matrix). Và ở đây ta đã gọi 𝐮1,...𝐮D là bộ eigenvector như vậy của Σ (và cũng là của 𝚺⁻¹), đặt nó thành các hàng của U, cũng là các cột của Uᵀ, thì ta sẽ có phép eigendecomposition của Σ sẽ là: 𝚺⁻¹ = (Uᵀ)ᵀ Λ⁻¹ Uᵀ = U Λ⁻¹ Uᵀ với Λ là diag(1/λ1,..1/λD), diagonal matrix có các eigenvalues của 𝚺⁻¹ (cũng là nghịch đảo các eigenvalue của Σ) trên đường chéo.
 >
 >
 >
@@ -1445,11 +1672,11 @@
 >
 >
 >
-> Σ⁻¹ = Uᵀ Λ⁻¹ U = Σi=1:D 𝐮i (λ𝐮i)ᵀ = Σi=1:D 𝐮i𝐮iᵀ/λi, viết gọn là Σi 𝐮i𝐮iᵀ/λi
+> 𝚺⁻¹ = Uᵀ Λ⁻¹ U = Σi=1:D 𝐮i (λ𝐮i)ᵀ = Σi=1:D 𝐮i𝐮iᵀ/λi, viết gọn là Σi 𝐮i𝐮iᵀ/λi
 >
 >
 >
-> Vậy thế vào \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **zz**ᵀ exp {-(1/2)𝐳ᵀ Σ⁻¹ 𝐳} d𝐳, ta có:
+> Vậy thế vào \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **zz**ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳, ta có:
 >
 >
 >
@@ -1637,11 +1864,11 @@
 >
 >
 >
-> Như vậy cái term 1, \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **zz**ᵀ exp {-(1/2)𝐳ᵀ Σ⁻¹ 𝐳} d𝐳 = Σ.
+> Như vậy cái term 1, \[1/(2π)^(D/2)\] \[1/|Σ|^(1/2)\] ∫ **zz**ᵀ exp {-(1/2)𝐳ᵀ 𝚺⁻¹ 𝐳} d𝐳 = Σ.
 >
 >
 >
-> Và như vậy ta đã hiểu hết toàn bộ bước chứng minh E\[**XX**ᵀ\] với 𝐗 \~ Normal(**μ**, Σ) chính là = Σ + **μμ**ᵀ
+> Và như vậy ta đã hiểu hết toàn bộ bước chứng minh E\[**XX**ᵀ\] với 𝐗 \~ Normal(𝛍, Σ) chính là = Σ + **μμ**ᵀ
 >
 >
 >
@@ -1684,9 +1911,32 @@
 > Và đây là điều chỉ có được nếu ta dùng một orthogonal basis.)
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **99/100** · ✓ Move on
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
 >
-> Bài giải thích này rất chi tiết, chính xác và có chiều sâu, giải thích cặn kẽ từng bước và liên kết tốt các khái niệm trong bài đọc. Cách bạn đi sâu vào cả những kiến thức nền tảng như eigendecomposition và tính đối xứng là rất ấn tượng.
+> Ghi chú rất xuất sắc, hiểu sâu sắc bản chất toán học từ đại số tuyến tính đến giải tích xác suất và tự triển khai chi tiết từng bước mà sách làm tắt. Chỉ có vài lỗi nhỏ về ký hiệu hệ số và một điểm chưa chuẩn xác về định nghĩa defective matrix.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"exp {-[Σk (yk²/λk)] }"*
+>
+> Bị thiếu hệ số 1/2 ở số mũ. Biểu thức đúng phải là exp{-(1/2) Σ_k (y_k^2 / λ_k)} hay exp{-y_i^2 / (2λ_i)}. Dù ở các bước sau bạn vẫn nhận diện chính xác đây là phân phối chuẩn N(0, λ_i) và tính đúng phương sai λ_i, việc thiếu số 2 ở mẫu là một lỗi ký hiệu cần chỉnh sửa.
+>
+> **2.** *"vì nếu như nó bị defective, là khi có eigenvalue trùng nhau, thì khi đó trong n eigenvector, thì sẽ có những cái phụ thuộc nhau (trùng phương nhau)"*
+>
+> Có eigenvalue trùng nhau (bội đại số > 1) chưa chắc đã khiến ma trận bị defective. Ví dụ ma trận đơn vị I có toàn bộ eigenvalue = 1 nhưng không hề defective vì vẫn có đủ n eigenvector độc lập tuyến tính. Ma trận chỉ defective khi bội hình học nhỏ hơn bội đại số. Đối với ma trận đối xứng thực, Định lý Phổ (Spectral Theorem) đảm bảo nó luôn có đủ n eigenvector trực chuẩn (không bao giờ defective).
+>
+> **3.** *"quay lại đây, ta có... d𝐳 = ... d𝐲"*
+>
+> Khi thực hiện phép đổi biến tích phân nhiều biến từ z sang y, vi phân dz chuyển thành |det(J)| dy. Cần nêu rõ vì ma trận chuyển cơ sở là ma trận trực giao (orthogonal matrix) nên |det(U)| = 1, dẫn đến dz = dy.
+>
+>
+> **✓ Strengths**
+> - Diễn giải cực kỳ chi tiết, tường minh từng bước chứng minh từ (2.60) đến (2.62) mà tác giả Bishop làm tắt.
+> - Hiểu rất rõ vì sao các số hạng chéo triệt tiêu (tính đối xứng của hàm lẻ trên toàn miền) và vì sao số hạng cuối bằng 1 (chuẩn hóa của PDF Gaussian).
+> - Áp dụng thành thạo và liên hệ trực quan các góc nhìn nhân ma trận (tổng các ma trận rank-1 từ outer product) từ khóa học Linear Algebra.
+>
+> **💡 Deeper notes**
+> - Phần ôn tập cuối note mô tả phép chiếu vector lên một cơ sở trực chuẩn có sẵn (orthonormal basis expansion / Fourier expansion), khác với thuật toán Gram-Schmidt vốn dùng để biến đổi một tập vector độc lập tuyến tính bất kỳ thành một hệ trực chuẩn.
 
 <br>
 
@@ -1702,7 +1952,7 @@
 >
 >
 >
-> Thế thì dừng lại chút, để nhớ rằng thứ ta đang cố gắng tính, E\[**XX**ᵀ\], là matrix các second moment của 𝐗, là random vector \~ Normal (**μ**, Σ).
+> Thế thì dừng lại chút, để nhớ rằng thứ ta đang cố gắng tính, E\[**XX**ᵀ\], là matrix các second moment của 𝐗, là random vector \~ Normal (𝛍, Σ).
 >
 >
 >
@@ -1718,19 +1968,15 @@
 >
 >
 >
-> Tiếp, gs nói tiếp, vì đang xét 𝐗 \~ Normal(**μ**, Σ), mà ở trên ta đã chứng minh E𝐗 = **μ.** Nên covariance của 𝐗:
+> Tiếp, gs nói tiếp, vì đang xét 𝐗 \~ Normal(𝛍, Σ), mà ở trên ta đã chứng minh E𝐗 = **μ.** Nên covariance của 𝐗:
 >
 >
 >
-> cov(𝐗) = E\[(𝐗 - **μ**)(𝐗 - **μ**)ᵀ\]
+> cov(𝐗) = E\[(𝐗 - 𝛍)(𝐗 - 𝛍)ᵀ\]
 >
 >
 >
-> Triển khai ra: E\[(𝐗 - **μ**)(𝐗 - **μ**)ᵀ\] = E\[(𝐗 - **μ**)(𝐗ᵀ - **μ**ᵀ)\] = E\[**XX**ᵀ - **μX**ᵀ - **Xμ**ᵀ + **μμ**ᵀ\]
->
->
->
-> = E\[**XX**ᵀ\] - E\[**μX**ᵀ\] - E\[**Xμ**ᵀ\] + E\[**μμ**ᵀ\]
+> Triển khai ra: E\[(𝐗 - 𝛍)(𝐗 - 𝛍)ᵀ\] = E\[(𝐗 - 𝛍)(𝐗ᵀ - 𝛍ᵀ)\] = E\[**XX**ᵀ - **μX**ᵀ - **Xμ**ᵀ + **μμ**ᵀ\]
 >
 >
 >
@@ -1738,15 +1984,19 @@
 >
 >
 >
-> = E\[**XX**ᵀ\] - **μ**E\[𝐗ᵀ\] - E\[𝐗\]**μ**ᵀ + E\[**μμ**ᵀ\]  (dùng tính linearity E\[**μX**ᵀ\] = **μ**E\[𝐗ᵀ\], E\[**Xμ**ᵀ\] = E\[𝐗\]**μ**ᵀ)
+> = E\[**XX**ᵀ\] - E\[**μX**ᵀ\] - E\[**Xμ**ᵀ\] + E\[**μμ**ᵀ\]
 >
 >
 >
-> = E\[**XX**ᵀ\] - **μ**(E\[𝐗\]ᵀ) - **μμ**ᵀ + **μμ**ᵀ  (**μμ**ᵀ là constant ⇨ E\[**μμ**ᵀ\] = **μμ**ᵀ)
+> = E\[**XX**ᵀ\] - 𝛍E\[𝐗ᵀ\] - E\[𝐗\]𝛍ᵀ + E\[**μμ**ᵀ\]  (dùng tính linearity E\[**μX**ᵀ\] = 𝛍E\[𝐗ᵀ\], E\[**Xμ**ᵀ\] = E\[𝐗\]𝛍ᵀ)
 >
 >
 >
-> = E\[**XX**ᵀ\] - **μ**(**μ**ᵀ) - **μμ**ᵀ + **μμ**ᵀ
+> = E\[**XX**ᵀ\] - 𝛍(E\[𝐗\]ᵀ) - **μμ**ᵀ + **μμ**ᵀ  (**μμ**ᵀ là constant ⇨ E\[**μμ**ᵀ\] = **μμ**ᵀ)
+>
+>
+>
+> = E\[**XX**ᵀ\] - 𝛍(𝛍ᵀ) - **μμ**ᵀ + **μμ**ᵀ
 >
 >
 >
@@ -1762,7 +2012,7 @@
 >
 >
 >
-> Như vậy là ta đã chứng minh rằng: **COVARIANCE** CỦA RANDOM VECTOR 𝐗, có định nghĩa là second moment của (𝐗 - E𝐗), và với việc X \~ Normal(**μ**, Σ), THÌ NÓ CHÍNH LÀ Σ. 
+> Như vậy là ta đã chứng minh rằng: **COVARIANCE** CỦA RANDOM VECTOR 𝐗, có định nghĩa là second moment của (𝐗 - E𝐗), và với việc X \~ Normal(𝛍, Σ), THÌ NÓ CHÍNH LÀ Σ. 
 >
 >
 >
@@ -1787,7 +2037,7 @@
 <p align="center"><kbd><img src="assets/bvl3can0ar.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Đại khái là, gs nói về nhược điểm của phân phối (multivariate) Normal: Nói ngắn gọn là tốn quá nhiều parameter, cụ thể là với D-dimension, thì ta có D parameters của **μ** và D(D+1)/2 là số parameter của Σ (ko phải DxD là vì Σ là matrix đối xứng). Như vậy tổng cộng là D(D+3)/2, tức là với D lớn, số params cũng như chi phí tính toán sẽ tăng theo O(D²).
+> Đại khái là, gs nói về nhược điểm của phân phối (multivariate) Normal: Nói ngắn gọn là tốn quá nhiều parameter, cụ thể là với D-dimension, thì ta có D parameters của 𝛍 và D(D+1)/2 là số parameter của Σ (ko phải DxD là vì Σ là matrix đối xứng). Như vậy tổng cộng là D(D+3)/2, tức là với D lớn, số params cũng như chi phí tính toán sẽ tăng theo O(D²).
 >
 >
 >
@@ -1803,7 +2053,7 @@
 >
 >
 >
-> Với hình a, là Σ bình thường. Thì note trước mình đã hiểu, với một level set của hàm pdf, sẽ tương ứng với level set của hàm exponent: exp\[-(1/2)(𝐱-**μ**)ᵀ Σ⁻¹(𝐱-**μ**)\] = c thì nó sẽ có dạng là một đường ellipse có tâm tại **μ**, và các trục trùng với eigenvector 𝐮i của Σ, và độ dài bán trục là cλ1/2, cλ2/2
+> Với hình a, là Σ bình thường. Thì note trước mình đã hiểu, với một level set của hàm pdf, sẽ tương ứng với level set của hàm exponent: exp\[-(1/2)(𝐱-𝛍)ᵀ 𝚺⁻¹(𝐱-𝛍)\] = c thì nó sẽ có dạng là một đường ellipse có tâm tại 𝛍, và các trục trùng với eigenvector 𝐮i của Σ, và độ dài bán trục là cλ1/2, cλ2/2
 >
 >
 >
@@ -1871,9 +2121,24 @@
 > Nói chung là đây là những cái mà trong những cái chương sau mình sẽ học và trong chương 8 mình sẽ học một cái rất là mạnh, một cái cách kết hợp của những cái dạng này, nó gọi là probabilistic graphical model.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+> 🤖 **AI Check** — 🟡 Minor issues — ⚠️ **85/100** · ✓ Move on
 >
-> Phần tóm tắt đã nắm bắt rất tốt các hạn chế của phân phối Gaussian và các giải pháp sử dụng biến ẩn cùng các ví dụ liên quan. Để đạt độ chính xác cao hơn, bạn có thể bổ sung chi tiết về mô hình hỗn hợp Gaussian khi nói về biến ẩn rời rạc.
+> Ghi chú nắm rất tốt các ý chính về nhược điểm của phân phối Gaussian (tính đơn đỉnh unimodal và nghịch lý vừa quá nhiều tham số vừa quá cứng nhắc). Tuy nhiên, bạn có sự nhầm lẫn nhỏ khi gán biến ẩn rời rạc cho Markov random field thay vì Mixture of Gaussians.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"Markov random field, là một cái mô hình mà trong đó người ta đưa vào thêm một cái biến ẩn thuộc dạng rời rạc discrete"*
+>
+> Trong đoạn văn gốc, việc đưa vào biến ẩn rời rạc (discrete latent variables) là để tạo ra mô hình hỗn hợp Gauss (mixtures of Gaussians). Đối với Markov random field dạng Gauss, tính khả thi tính toán (tractable) đạt được là nhờ cấu trúc không gian (spatial organization) áp đặt lên các pixel, chứ không phải do đưa vào biến ẩn rời rạc.
+>
+>
+> **✓ Strengths**
+> - Hiểu chính xác nhược điểm bản chất (unimodal / đơn đỉnh) của phân phối Gaussian khiến nó không thể mô hình hóa tốt các phân phối đa đỉnh trong thực tế.
+> - Nắm bắt rất tốt nghịch lý của phân phối Gaussian: vừa quá linh hoạt (bùng nổ số lượng tham số O(D^2)) nhưng lại vừa quá hạn chế về dạng phân phối.
+> - Nắm được vai trò bao quát của biến ẩn (latent/hidden variables) và các mô hình đồ thị xác suất (probabilistic graphical models) trong việc khắc phục các hạn chế này.
+>
+> **💡 Deeper notes**
+> - Đoạn văn phân biệt hai hướng dùng biến ẩn: biến ẩn rời rạc dẫn đến Gaussian Mixture Models (giải quyết tính đa đỉnh), còn biến ẩn liên tục (như PCA, Factor Analysis ở Chương 12) giúp kiểm soát số lượng tham số tự do độc lập với số chiều D của dữ liệu.
 
 <br>
 
