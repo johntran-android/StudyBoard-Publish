@@ -34,7 +34,7 @@
 <p align="center"><kbd><img src="assets/gzm9t7txiu5.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Rồi, đại khái là phần này gs nói về việc ta có thể dùng cách tiếp cận MLE để estimate tham số của một population Normal đa biến. Cho **X1** ,**X2**,....**XN** là các random variable **VECTOR**, được sample từ Normal(**μ**, **Σ**), và giả định rằng chúng độc lập ⇨ tức đây là một random sample size N iid (mutually independent, identically distributed).
+> Rồi, đại khái là phần này gs nói về việc ta có thể dùng cách tiếp cận MLE để estimate tham số của một population Normal đa biến. Cho **X1** ,**X2**,....**XN** là các random variable **VECTOR**, được sample từ Normal(𝛍, **Σ**), và giả định rằng chúng độc lập ⇨ tức đây là một random sample size N iid (mutually independent, identically distributed).
 >
 >
 >
@@ -50,19 +50,19 @@
 >
 >
 >
-> Ok, vậy quay lại đây, ta có **X là matrix có các hàng là các random vector X1,X2,...XN**, là một random sample iid, \~ Normal(**μ**, **Σ**).
+> Ok, vậy quay lại đây, ta có **X là matrix có các hàng là các random vector X1,X2,...XN**, là một random sample iid, \~ Normal(𝛍, **Σ**).
 >
 >
 >
-> Vậy thì tương ứng với lí thuyết, ta tìm θ^mle(X) là ml estimator của θ, thì ở đây, θ chú ý, là bao gồm cả **μ** và **Σ**, nên phải viết là: ta sẽ đi tìm (**μ**, **Σ**)^\_mle, là ml estimator của (**μ**, **Σ**).
+> Vậy thì tương ứng với lí thuyết, ta tìm θ^mle(X) là ml estimator của θ, thì ở đây, θ chú ý, là bao gồm cả 𝛍 và **Σ**, nên phải viết là: ta sẽ đi tìm (𝛍, **Σ**)^\_mle, là ml estimator của (𝛍, **Σ**).
 >
 >
 >
-> Và do đó, ta sẽ giải bài toán: maximize\_(**μ**, **Σ**) L((**μ**, **Σ**)|𝐱) với 𝐱, là observed value của matrix 𝐗 nói trên.
+> Và do đó, ta sẽ giải bài toán: maximize\_(𝛍, **Σ**) L((𝛍, **Σ**)|𝐱) với 𝐱, là observed value của matrix 𝐗 nói trên.
 >
 >
 >
-> Thế thì, đầu tiên phải xây dựng hàm likelihood L((**μ**, **Σ**)|𝐱): Theo định nghĩa đã ôn lại vừa nãy,
+> Thế thì, đầu tiên phải xây dựng hàm likelihood L((𝛍, **Σ**)|𝐱): Theo định nghĩa đã ôn lại vừa nãy,
 >
 > vì dễ sai nên cần nói lại:
 >
@@ -72,27 +72,27 @@
 >
 >
 >
-> Nhưng ở đây, mỗi một sample trong N sample, là một random vector (**X1**,...**XN** đều là random vector) có pdf là f(𝐱|**μ**, **Σ**). Thì gom chúng lại, ta có random sample là **matrix X**, và joint pdf của chúng, ta phải kí hiệu là f(**matrix x** | **μ**, **Σ**) để phân biệt với f(𝐱|**μ**, **Σ**), nhưng vì tính iid, ta cũng tách nó thành tích các marginal pdf: f(**matrix x** | **μ**, **Σ**) = Πi=1:N f(**xi**|**μ**, **Σ**)
+> Nhưng ở đây, mỗi một sample trong N sample, là một random vector (**X1**,...**XN** đều là random vector) có pdf là f(𝐱|𝛍, **Σ**). Thì gom chúng lại, ta có random sample là **matrix X**, và joint pdf của chúng, ta phải kí hiệu là f(**matrix x** | 𝛍, **Σ**) để phân biệt với f(𝐱|𝛍, **Σ**), nhưng vì tính iid, ta cũng tách nó thành tích các marginal pdf: f(**matrix x** | 𝛍, **Σ**) = Πi=1:N f(**xi**|𝛍, **Σ**)
 >
 >
 >
-> và L((**μ**, **Σ**)|𝐱), độ hợp lí của (**μ**, **Σ**) khi quan sát thấy **matrix** 𝐗 = **matrix** 𝐱, sẽ được define bởi giá trị của joint pdf của random sample trong trường hợp matrix 𝐗 tại 𝐱: f(**matrix** 𝐱|(**μ**, **Σ**)) = Πi=1:N f(**xi**|**μ**, **Σ**).
+> và L((𝛍, **Σ**)|𝐱), độ hợp lí của (𝛍, **Σ**) khi quan sát thấy **matrix** 𝐗 = **matrix** 𝐱, sẽ được define bởi giá trị của joint pdf của random sample trong trường hợp matrix 𝐗 tại 𝐱: f(**matrix** 𝐱|(𝛍, **Σ**)) = Πi=1:N f(**xi**|𝛍, **Σ**).
 >
 >
 >
-> Vậy bài toán tối ưu cần giải: maximize\_(over (**μ**, **Σ**)) {Πi=1:N f(**xi**|**μ**, **Σ**)} (1)
+> Vậy bài toán tối ưu cần giải: maximize\_(over (𝛍, **Σ**)) {Πi=1:N f(**xi**|𝛍, **Σ**)} (1)
 >
 >
 >
-> với Normal(**μ**, **Σ**), pdf, như đã biết (cái công thức dài thòng):
+> với Normal(𝛍, **Σ**), pdf, như đã biết (cái công thức dài thòng):
 >
 >
 >
-> f(𝐱|(**μ**, **Σ**)) = \[1/(2π)^(D/2)\] \[1/|**Σ**|^1/2\] exp\[-1/2(𝐱-**μ**)ᵀ **Σ**inv(𝐱-**μ**)\]
+> f(𝐱|(𝛍, **Σ**)) = \[1/(2π)^(D/2)\] \[1/|**Σ**|^1/2\] exp\[-1/2(𝐱-𝛍)ᵀ **Σ**inv(𝐱-𝛍)\]
 >
 >
 >
-> ⇨  f(**xi**|(**μ**, **Σ**)) = \[1/(2π)^(D/2)\] \[1/|**Σ**|^1/2\] exp\[-1/2(**xi**-**μ**)ᵀ **Σ**inv(**xi**-**μ**)\]
+> ⇨  f(**xi**|(𝛍, **Σ**)) = \[1/(2π)^(D/2)\] \[1/|**Σ**|^1/2\] exp\[-1/2(**xi**-𝛍)ᵀ **Σ**inv(**xi**-𝛍)\]
 >
 >
 >
@@ -100,7 +100,7 @@
 >
 >
 >
-> maximize\_(over (**μ**, **Σ**)) {Πi=1:N \[1/(2π)^(D/2)\] \[1/|**Σ**|^1/2\] exp\[-1/2(**xi**-**μ**)ᵀ **Σ**inv(**xi**-**μ**)\]}
+> maximize\_(over (𝛍, **Σ**)) {Πi=1:N \[1/(2π)^(D/2)\] \[1/|**Σ**|^1/2\] exp\[-1/2(**xi**-𝛍)ᵀ **Σ**inv(**xi**-𝛍)\]}
 >
 >
 >
@@ -108,7 +108,7 @@
 >
 >
 >
-> maximize\_(over (**μ**, **Σ**)) log {Πi=1:N \[1/(2π)^(D/2)\] \[1/|**Σ**|^1/2\] exp\[-1/2(**xi**-**μ**)ᵀ **Σ**inv(**xi**-**μ**)\]} 
+> maximize\_(over (𝛍, **Σ**)) log {Πi=1:N \[1/(2π)^(D/2)\] \[1/|**Σ**|^1/2\] exp\[-1/2(**xi**-𝛍)ᵀ **Σ**inv(**xi**-𝛍)\]} 
 >
 >
 >
@@ -116,15 +116,15 @@
 >
 >
 >
-> log {Πi=1:N \[1/(2π)^(D/2)\] \[1/|**Σ**|^1/2\] exp\[-1/2(**xi**-**μ**)ᵀ **Σ**inv(**xi**-**μ**)\]} 
+> log {Πi=1:N \[1/(2π)^(D/2)\] \[1/|**Σ**|^1/2\] exp\[-1/2(**xi**-𝛍)ᵀ **Σ**inv(**xi**-𝛍)\]} 
 >
 >
 >
-> = log {Πi=1:N \[1/(2π)^(D/2)\] × Πi=1:N \[1/|**Σ**|^1/2\] × Πi=1:N exp\[-1/2(**xi**-**μ**)ᵀ **Σ**inv(**xi**-**μ**)\]} 
+> = log {Πi=1:N \[1/(2π)^(D/2)\] × Πi=1:N \[1/|**Σ**|^1/2\] × Πi=1:N exp\[-1/2(**xi**-𝛍)ᵀ **Σ**inv(**xi**-𝛍)\]} 
 >
 >
 >
-> = log {Πi=1:N \[1/(2π)^(D/2)\]} + log {Πi=1:N \[1/|**Σ**|^1/2\]} + log {Πi=1:N exp\[-1/2(**xi**-**μ**)ᵀ **Σ**inv(**xi**-**μ**)\]} 
+> = log {Πi=1:N \[1/(2π)^(D/2)\]} + log {Πi=1:N \[1/|**Σ**|^1/2\]} + log {Πi=1:N exp\[-1/2(**xi**-𝛍)ᵀ **Σ**inv(**xi**-𝛍)\]} 
 >
 >
 >
@@ -172,23 +172,23 @@
 >
 >
 >
-> Term thứ ba: log {Πi=1:N exp\[-1/2(**xi**-**μ**)ᵀ **Σ**inv(**xi**-**μ**)\]} 
+> Term thứ ba: log {Πi=1:N exp\[-1/2(**xi**-𝛍)ᵀ **Σ**inv(**xi**-𝛍)\]} 
 >
 >
 >
-> = Σi=1:N {log exp\[-1/2(**xi**-**μ**)ᵀ **Σ**inv(**xi**-**μ**)\]} 
+> = Σi=1:N {log exp\[-1/2(**xi**-𝛍)ᵀ **Σ**inv(**xi**-𝛍)\]} 
 >
 >
 >
-> = Σi=1:N {-1/2(**xi**-**μ**)ᵀ **Σ**inv(**xi**-**μ**)} 
+> = Σi=1:N {-1/2(**xi**-𝛍)ᵀ **Σ**inv(**xi**-𝛍)} 
 >
 >
 >
-> = -(1/2) Σi=1:N {(**xi**-**μ**)ᵀ **Σ**inv(**xi**-**μ**)} 
+> = -(1/2) Σi=1:N {(**xi**-𝛍)ᵀ **Σ**inv(**xi**-𝛍)} 
 >
 >
 >
-> = -(1/2) Σi=1:N {(**xi**-**μ**)ᵀ **Σ**inv(**xi**-**μ**)} 
+> = -(1/2) Σi=1:N {(**xi**-𝛍)ᵀ **Σ**inv(**xi**-𝛍)} 
 >
 >
 >
@@ -196,7 +196,7 @@
 >
 >
 >
-> maximize\_(over (**μ**, **Σ**)) {(-ND/2) log (2π) -(N/2) log |**Σ**|-(1/2) Σi=1:N {(**xi**-**μ**)ᵀ **Σ**inv(**xi**-**μ**)}  → objective này chính là công thức 2.118
+> maximize\_(over (𝛍, **Σ**)) {(-ND/2) log (2π) -(N/2) log |**Σ**|-(1/2) Σi=1:N {(**xi**-𝛍)ᵀ **Σ**inv(**xi**-𝛍)}  → objective này chính là công thức 2.118
 >
 >
 >
@@ -204,35 +204,35 @@
 >
 >
 >
-> maximize\_(over (**μ**, **Σ**)) {-(N/2) log |**Σ**| -(1/2) Σi=1:N {(**xi**-**μ**)ᵀ **Σ**inv(**xi**-**μ**)}
+> maximize\_(over (𝛍, **Σ**)) {-(N/2) log |**Σ**| -(1/2) Σi=1:N {(**xi**-𝛍)ᵀ **Σ**inv(**xi**-𝛍)}
 >
 >
 >
-> Biến đổi sắp xếp tiếp cái cục Σi=1:N {(**xi**-**μ**)ᵀ **Σ**inv(**xi**-**μ**)}:
+> Biến đổi sắp xếp tiếp cái cục Σi=1:N {(**xi**-𝛍)ᵀ **Σ**inv(**xi**-𝛍)}:
 >
 >
 >
-> = Σi=1:N {**xi**ᵀ**Σ**inv**xi** - **μ**ᵀ**Σ**inv**xi** - **xi**ᵀ**Σ**inv**μ** + **μ**ᵀ**Σ**inv**μ**}
+> = Σi=1:N {**xi**ᵀ**Σ**inv**xi** - 𝛍ᵀ**Σ**inv**xi** - **xi**ᵀ**Σ**inv𝛍 + 𝛍ᵀ**Σ**inv𝛍}
 >
 >
 >
-> = Σi=1:N {**xi**ᵀ**Σ**inv**xi** - 2**μ**ᵀ**Σ**inv**xi** + **μ**ᵀ**Σ**inv**μ**}
+> = Σi=1:N {**xi**ᵀ**Σ**inv**xi** - 2𝛍ᵀ**Σ**inv**xi** + 𝛍ᵀ**Σ**inv𝛍}
 >
 >
 >
-> = Σi=1:N {**xi**ᵀ**Σ**inv**xi**} - Σi=1:N{2**μ**ᵀ**Σ**inv**xi**} + Σi=1:N{**μ**ᵀ**Σ**inv**μ**}
+> = Σi=1:N {**xi**ᵀ**Σ**inv**xi**} - Σi=1:N{2𝛍ᵀ**Σ**inv**xi**} + Σi=1:N{𝛍ᵀ**Σ**inv𝛍}
 >
 >
 >
-> = Σi=1:N {**xi**ᵀ**Σ**inv**xi**} - 2**μ**ᵀ**Σ**invΣi=1:N{**xi**} + Σi=1:N{**μ**ᵀ**Σ**inv**μ**}
+> = Σi=1:N {**xi**ᵀ**Σ**inv**xi**} - 2𝛍ᵀ**Σ**invΣi=1:N{**xi**} + Σi=1:N{𝛍ᵀ**Σ**inv𝛍}
 >
 >
 >
-> ⇨ -(1/2) Σi=1:N {(**xi**-**μ**)ᵀ **Σ**inv(**xi**-**μ**)}
+> ⇨ -(1/2) Σi=1:N {(**xi**-𝛍)ᵀ **Σ**inv(**xi**-𝛍)}
 >
 >
 >
-> = -(1/2) Σi=1:N {**xi**ᵀ**Σ**inv**xi**} + **μ**ᵀ**Σ**invΣi=1:N{**xi**} -(1/2) Σi=1:N{**μ**ᵀ**Σ**inv**μ**}
+> = -(1/2) Σi=1:N {**xi**ᵀ**Σ**inv**xi**} + 𝛍ᵀ**Σ**invΣi=1:N{**xi**} -(1/2) Σi=1:N{𝛍ᵀ**Σ**inv𝛍}
 >
 >
 >
@@ -240,7 +240,7 @@
 >
 >
 >
-> maximize\_(over (**μ**, **Σ**)) {-(N/2) log |**Σ**| -(1/2) Σi=1:N {**xi**ᵀ**Σ**inv**xi**} + **μ**ᵀ**Σ**inv Σi=1:N{**xi**} -(1/2) Σi=1:N{**μ**ᵀ**Σ**inv**μ**
+> maximize\_(over (𝛍, **Σ**)) {-(N/2) log |**Σ**| -(1/2) Σi=1:N {**xi**ᵀ**Σ**inv**xi**} + 𝛍ᵀ**Σ**inv Σi=1:N{**xi**} -(1/2) Σi=1:N{𝛍ᵀ**Σ**inv𝛍
 >
 >
 >
@@ -292,7 +292,7 @@
 >
 >
 >
-> maximize\_(over (**μ**, **Σ**)) {-(N/2) log |**Σ**| -(1/2) tr(**Σ**inv Σi=1:N{**xixi**ᵀ}) + **μ**ᵀ**Σ**inv Σi=1:N{**xi**} -(1/2) Σi=1:N{**μ**ᵀ**Σ**inv**μ**
+> maximize\_(over (𝛍, **Σ**)) {-(N/2) log |**Σ**| -(1/2) tr(**Σ**inv Σi=1:N{**xixi**ᵀ}) + 𝛍ᵀ**Σ**inv Σi=1:N{**xi**} -(1/2) Σi=1:N{𝛍ᵀ**Σ**inv𝛍
 >
 >
 >
@@ -324,19 +324,19 @@
 >
 >
 >
-> = -(N/2) log |**Σ**| -(1/2) tr(**Σ**inv Σi=1:N{**xixi**ᵀ}) + **μ**ᵀ**Σ**inv Σi=1:N{**xi**} -(1/2) Σi=1:N{**μ**ᵀ**Σ**inv**μ**
+> = -(N/2) log |**Σ**| -(1/2) tr(**Σ**inv Σi=1:N{**xixi**ᵀ}) + 𝛍ᵀ**Σ**inv Σi=1:N{**xi**} -(1/2) Σi=1:N{𝛍ᵀ**Σ**inv𝛍
 >
 >
 >
-> Đặt T1(**x1,..xN**) = Σi=1:N{**xixi**ᵀ, và T2(**x1,..xN**) = Σi=1:N{**xi**}, thì có thể thấy log likelihood hiện tại nó có dạng g1(**Σ**) + g2(T1(**x1,..xN**), **Σ**) + g3( **μ**, T2(**x1,..xN**))
+> Đặt T1(**x1,..xN**) = Σi=1:N{**xixi**ᵀ, và T2(**x1,..xN**) = Σi=1:N{**xi**}, thì có thể thấy log likelihood hiện tại nó có dạng g1(**Σ**) + g2(T1(**x1,..xN**), **Σ**) + g3( 𝛍, T2(**x1,..xN**))
 >
 >
 >
-> Và do đó bỏ log, để có lại hàm likelihood, ta có dạng g1(**Σ**) × g2(T1(**x1,..xN**), **Σ**) × g3( **μ**, T2(**x1,..xN**)), và có thể coi nó là hàm g(T1,T2,**μ**,**Σ**).
+> Và do đó bỏ log, để có lại hàm likelihood, ta có dạng g1(**Σ**) × g2(T1(**x1,..xN**), **Σ**) × g3( 𝛍, T2(**x1,..xN**)), và có thể coi nó là hàm g(T1,T2,𝛍,**Σ**).
 >
 >
 >
-> Để rồi, nếu coi h(**x1**,**x2**,...) = 1, thì joint pdf của 𝐗1,..𝐗N, cũng là likelihood, chính là tích của g(T1,T2,**μ**,**Σ**)h(**x1**,**x2**,...), và theo factorization theorem, vector T(**x1,..xN**) = (T1(**x1,..xN**), T2(**x1,..xN**)) **CHÍNH LÀ SUFFICIENT STATISTIC.**
+> Để rồi, nếu coi h(**x1**,**x2**,...) = 1, thì joint pdf của 𝐗1,..𝐗N, cũng là likelihood, chính là tích của g(T1,T2,𝛍,**Σ**)h(**x1**,**x2**,...), và theo factorization theorem, vector T(**x1,..xN**) = (T1(**x1,..xN**), T2(**x1,..xN**)) **CHÍNH LÀ SUFFICIENT STATISTIC.**
 >
 >
 >
@@ -377,7 +377,7 @@
 >
 >
 >
-> maximize\_(over (**μ**, **Σ**)) {-(N/2) log |**Σ**| -(1/2) tr(**Σ**inv Σi=1:N{**xixi**ᵀ}) + **μ**ᵀ**Σ**inv Σi=1:N{**xi**} -(1/2) Σi=1:N{**μ**ᵀ**Σ**inv**μ**}
+> maximize\_(over (𝛍, **Σ**)) {-(N/2) log |**Σ**| -(1/2) tr(**Σ**inv Σi=1:N{**xixi**ᵀ}) + 𝛍ᵀ**Σ**inv Σi=1:N{**xi**} -(1/2) Σi=1:N{𝛍ᵀ**Σ**inv𝛍}
 >
 >
 >
@@ -385,15 +385,15 @@
 >
 >
 >
-> maximize\_(over (**μ**, **Σ**)) {-(N/2) log |**Σ**| -(1/2) tr(**Σ**inv 𝐆) + **μ**ᵀ**Σ**inv Σi=1:N{**xi**}
+> maximize\_(over (𝛍, **Σ**)) {-(N/2) log |**Σ**| -(1/2) tr(**Σ**inv 𝐆) + 𝛍ᵀ**Σ**inv Σi=1:N{**xi**}
 >
 >
 >
-> maximize\_(over (**μ**, **Σ**)) {-(N/2) log |**Σ**| -(1/2) tr(**Σ**inv 𝐆) + **μ**ᵀ**Σ**inv Σi=1:N{**xi**} -(1/2) Σi=1:N{**μ**ᵀ**Σ**inv**μ**}
+> maximize\_(over (𝛍, **Σ**)) {-(N/2) log |**Σ**| -(1/2) tr(**Σ**inv 𝐆) + 𝛍ᵀ**Σ**inv Σi=1:N{**xi**} -(1/2) Σi=1:N{𝛍ᵀ**Σ**inv𝛍}
 >
 >
 >
-> Trước khi giải, đầu tiên mình sẽ hiểu thế này, bài toán này có hai biến tối ưu, là **μ** và **Σ**, thì trong ee364a đã học, rằng, inf_x,y f(x,y) = inf_x {inf_y f(x,y)} tức làvới bài toán tối ưu có hai biến x, y, ta có thể giải lần lượt từng biến: giữ y fixed, tìm x\*, sau đó tìm y\*.
+> Trước khi giải, đầu tiên mình sẽ hiểu thế này, bài toán này có hai biến tối ưu, là 𝛍 và **Σ**, thì trong ee364a đã học, rằng, inf_x,y f(x,y) = inf_x {inf_y f(x,y)} tức làvới bài toán tối ưu có hai biến x, y, ta có thể giải lần lượt từng biến: giữ y fixed, tìm x\*, sau đó tìm y\*.
 >
 >
 >
@@ -401,27 +401,27 @@
 >
 >
 >
-> Dùng điều kiện tối ưu cần bậc nhất: gradient ∇\_**μ** \[objective\] = 0 (tức đạo hàm bậc nhất của hàm mục tiêu đối với **μ**, = 0).
+> Dùng điều kiện tối ưu cần bậc nhất: gradient ∇\_𝛍 \[objective\] = 0 (tức đạo hàm bậc nhất của hàm mục tiêu đối với 𝛍, = 0).
 >
 >
 >
-> ∇\_**μ** \[objective\], = ∇\_**μ** \[{-(N/2) log |**Σ**| -(1/2) tr(**Σ**inv 𝐆) + **μ**ᵀ**Σ**inv Σi=1:N{**xi**} -(1/2) Σi=1:N{**μ**ᵀ**Σ**inv**μ**}}
+> ∇\_𝛍 \[objective\], = ∇\_𝛍 \[{-(N/2) log |**Σ**| -(1/2) tr(**Σ**inv 𝐆) + 𝛍ᵀ**Σ**inv Σi=1:N{**xi**} -(1/2) Σi=1:N{𝛍ᵀ**Σ**inv𝛍}}
 >
 >
 >
-> = ∇\_**μ** \[**μ**ᵀ**Σ**inv Σi=1:N{**xi**} - (1/2) Σi=1:N{**μ**ᵀ**Σ**inv**μ**}\] (hai term đầu ko dính tới **μ**, nên đạo hàm = 0)
+> = ∇\_𝛍 \[𝛍ᵀ**Σ**inv Σi=1:N{**xi**} - (1/2) Σi=1:N{𝛍ᵀ**Σ**inv𝛍}\] (hai term đầu ko dính tới 𝛍, nên đạo hàm = 0)
 >
 >
 >
-> = ∇\_**μ** \[**μ**ᵀ**Σ**inv Σi=1:N{**xi**} - (1/2) Σi=1:N{**μ**ᵀ**Σ**inv**μ**}\]
+> = ∇\_𝛍 \[𝛍ᵀ**Σ**inv Σi=1:N{**xi**} - (1/2) Σi=1:N{𝛍ᵀ**Σ**inv𝛍}\]
 >
 >
 >
-> Nguyên cục **Σ**inv Σi=1:N{**xi**} này, thật ra chỉ là một vector, đặt là 𝐮, thì **μ**ᵀ**Σ**inv Σi=1:N{**xi**} = **μ**ᵀ𝐮 ⇨ đạo hàm đối với **μ** của **μ**ᵀ𝐮, dễ thấy, chính là = 𝐮.
+> Nguyên cục **Σ**inv Σi=1:N{**xi**} này, thật ra chỉ là một vector, đặt là 𝐮, thì 𝛍ᵀ**Σ**inv Σi=1:N{**xi**} = 𝛍ᵀ𝐮 ⇨ đạo hàm đối với 𝛍 của 𝛍ᵀ𝐮, dễ thấy, chính là = 𝐮.
 >
 >
 >
-> Còn cục thứ hai: -(1/2) Σi=1:N {**μ**ᵀ**Σ**inv**μ**} = -(N/2) **μ**ᵀ**Σ**inv**μ**, đạo hàm theo **μ** chính là -N **Σ**inv **μ**
+> Còn cục thứ hai: -(1/2) Σi=1:N {𝛍ᵀ**Σ**inv𝛍} = -(N/2) 𝛍ᵀ**Σ**inv𝛍, đạo hàm theo 𝛍 chính là -N **Σ**inv 𝛍
 >
 >
 >
@@ -429,43 +429,43 @@
 >
 >
 >
-> Vậy, ∇\_**μ** \[objective\] = **Σ**inv Σi=1:N{**xi**} - N **Σ**inv **μ**
+> Vậy, ∇\_𝛍 \[objective\] = **Σ**inv Σi=1:N{**xi**} - N **Σ**inv 𝛍
 >
 >
 >
-> = **Σ**inv Σi=1:N{**xi**} - **Σ**inv Σi=1:N{**μ**}
+> = **Σ**inv Σi=1:N{**xi**} - **Σ**inv Σi=1:N{𝛍}
 >
 >
 >
-> = **Σ**inv Σi=1:N{**xi** - **μ**} → Chính là kết quả 2.120 trong sách:
+> = **Σ**inv Σi=1:N{**xi** - 𝛍} → Chính là kết quả 2.120 trong sách:
 >
 >
 >
-> (Trong sách gs Bishop kí hiệu là ∂/∂**μ** ln likelihood, cũng là đạo hàm hàm objective theo **μ** thôi.)
+> (Trong sách gs Bishop kí hiệu là ∂/∂𝛍 ln likelihood, cũng là đạo hàm hàm objective theo 𝛍 thôi.)
 >
 >
 >
-> Và như vậy, ∇\_**μ** \[objective\] = 0 ⇔ **Σ**inv Σi=1:N{**xi** - **μ**} = 0
+> Và như vậy, ∇\_𝛍 \[objective\] = 0 ⇔ **Σ**inv Σi=1:N{**xi** - 𝛍} = 0
 >
 >
 >
-> ⇔ Σi=1:N{**xi** - **μ**} = 0
+> ⇔ Σi=1:N{**xi** - 𝛍} = 0
 >
 >
 >
-> ⇔ Σi=1:N{**xi**} = Σi=1:N{**μ**}
+> ⇔ Σi=1:N{**xi**} = Σi=1:N{𝛍}
 >
 >
 >
-> ⇔ Σi=1:N{**xi**} = N**μ**
+> ⇔ Σi=1:N{**xi**} = N𝛍
 >
 >
 >
-> ⇔ Σi=1:N{**xi**}/N = **μ** → 2.121
+> ⇔ Σi=1:N{**xi**}/N = 𝛍 → 2.121
 >
 >
 >
-> Kết luận **μ**\*, cũng là **μ**^\_mle chính là Σi=1:N{**xi**}/N, là **SAMPLE MEAN.**
+> Kết luận 𝛍\*, cũng là 𝛍^\_mle chính là Σi=1:N{**xi**}/N, là **SAMPLE MEAN.**
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
@@ -498,7 +498,7 @@
 >
 >
 >
-> Còn nhớ, trong Casella, mình cũng đã thấy, sample mean Xbar = (Σi Xi)/n là unbiased estimator của population mean, còn sample variance S² = (1/n) Σi (Xi-EX)² lại là biased estimator của population variance σ².
+> Còn nhớ, trong Casella, mình cũng đã thấy, sample mean X̄ = (Σi Xi)/n là unbiased estimator của population mean, còn sample variance S² = (1/n) Σi (Xi-EX)² lại là biased estimator của population variance σ².
 >
 >
 >
@@ -506,83 +506,83 @@
 >
 >
 >
-> E\[**μ**^ml\] = E\[(Σi **Xi**) / N\], theo linearity, = Σi E\[**Xi**\] / N = Σi **μ** / N = N **μ** / N = **μ**
+> E\[𝛍^ml\] = E\[(Σi **Xi**) / N\], theo linearity, = Σi E\[**Xi**\] / N = Σi 𝛍 / N = N 𝛍 / N = 𝛍
 >
 >
 >
-> → Bias(**μ**^ml) = **μ** - **μ** = 0 → **μ**^ml là unbiased estimator của **μ**.
+> → Bias(𝛍^ml) = 𝛍 - 𝛍 = 0 → 𝛍^ml là unbiased estimator của 𝛍.
 >
 >
 >
-> Còn E\[**Σ**^ml\] = E\[(1/N) Σi=1:N (**Xi** - **μ**^ml)(**Xi** - **μ**^ml)ᵀ\]
+> Còn E\[**Σ**^ml\] = E\[(1/N) Σi=1:N (**Xi** - 𝛍^ml)(**Xi** - 𝛍^ml)ᵀ\]
 >
 >
 >
-> = (1/N) Σi=1:N E\[(**Xi** - **μ**^ml)(**Xi** - **μ**^ml)ᵀ\] (dùng tính linearity của kì vọng)
+> = (1/N) Σi=1:N E\[(**Xi** - 𝛍^ml)(**Xi** - 𝛍^ml)ᵀ\] (dùng tính linearity của kì vọng)
 >
 >
 >
-> = (1/N) Σi=1:N E\[(**Xi** - **μ** + **μ** - **μ**^ml)(**Xi** - **μ** + **μ** - **μ**^ml)ᵀ\]
+> = (1/N) Σi=1:N E\[(**Xi** - 𝛍 + 𝛍 - 𝛍^ml)(**Xi** - 𝛍 + 𝛍 - 𝛍^ml)ᵀ\]
 >
 >
 >
-> = (1/N) Σi=1:N E{\[(**Xi** - **μ**) + (**μ** - **μ**^ml)\]\[(**Xi** - **μ**) + (**μ** - **μ**^ml)\]ᵀ}
+> = (1/N) Σi=1:N E{\[(**Xi** - 𝛍) + (𝛍 - 𝛍^ml)\]\[(**Xi** - 𝛍) + (𝛍 - 𝛍^ml)\]ᵀ}
 >
 >
 >
-> = (1/N) Σi=1:N E{\[(**Xi** - **μ**) + (**μ** - **μ**^ml)\]\[(**Xi** - **μ**)ᵀ + (**μ** - **μ**^ml)ᵀ\]}
+> = (1/N) Σi=1:N E{\[(**Xi** - 𝛍) + (𝛍 - 𝛍^ml)\]\[(**Xi** - 𝛍)ᵀ + (𝛍 - 𝛍^ml)ᵀ\]}
 >
 >
 >
-> = (1/N) Σi=1:N E\[(**Xi** - **μ**)(**Xi** - **μ**)ᵀ + (**μ** - **μ**^ml)(**Xi** - **μ**)ᵀ + (**Xi** - **μ**)(**μ** - **μ**^ml)ᵀ + (**μ** - **μ**^ml)(**μ** - **μ**^ml)ᵀ\]
+> = (1/N) Σi=1:N E\[(**Xi** - 𝛍)(**Xi** - 𝛍)ᵀ + (𝛍 - 𝛍^ml)(**Xi** - 𝛍)ᵀ + (**Xi** - 𝛍)(𝛍 - 𝛍^ml)ᵀ + (𝛍 - 𝛍^ml)(𝛍 - 𝛍^ml)ᵀ\]
 >
 >
 >
-> = (1/N) Σi E\[(**Xi** - **μ**)(**Xi** - **μ**)ᵀ\] +
+> = (1/N) Σi E\[(**Xi** - 𝛍)(**Xi** - 𝛍)ᵀ\] +
 >
 >
 >
-> (1/N) Σi E\[(**μ** - **μ**^ml)(**Xi** - **μ**)ᵀ\] +
+> (1/N) Σi E\[(𝛍 - 𝛍^ml)(**Xi** - 𝛍)ᵀ\] +
 >
 >
 >
-> (1/N) Σi E\[(**Xi** - **μ**)(**μ** - **μ**^ml)ᵀ\] +
+> (1/N) Σi E\[(**Xi** - 𝛍)(𝛍 - 𝛍^ml)ᵀ\] +
 >
 >
 >
-> (1/N) Σi E\[(**μ** - **μ**^ml)(**μ** - **μ**^ml)ᵀ\]
+> (1/N) Σi E\[(𝛍 - 𝛍^ml)(𝛍 - 𝛍^ml)ᵀ\]
 >
 >
 >
->  Xét term thứ 2: (1/N) Σi E\[(**μ** - **μ**^ml)(**Xi** - **μ**)ᵀ\]
+>  Xét term thứ 2: (1/N) Σi E\[(𝛍 - 𝛍^ml)(**Xi** - 𝛍)ᵀ\]
 >
 >
 >
-> = (1/N) E\[Σi (**μ** - **μ**^ml)(**Xi** - **μ**)ᵀ\]
+> = (1/N) E\[Σi (𝛍 - 𝛍^ml)(**Xi** - 𝛍)ᵀ\]
 >
 >
 >
-> = (1/N) E\[(**μ** - **μ**^ml) Σi (**Xi** - **μ**)ᵀ\]
+> = (1/N) E\[(𝛍 - 𝛍^ml) Σi (**Xi** - 𝛍)ᵀ\]
 >
 >
 >
-> = E\[(**μ** - **μ**^ml) ((1/N)Σi **Xi** - **μ**)ᵀ\] 
+> = E\[(𝛍 - 𝛍^ml) ((1/N)Σi **Xi** - 𝛍)ᵀ\] 
 >
 >
 >
-> = E\[(**μ** - **μ**^ml) (**μ**^ml - **μ**)ᵀ\] 
+> = E\[(𝛍 - 𝛍^ml) (𝛍^ml - 𝛍)ᵀ\] 
 >
 >
 >
-> Xét term thứ 3 (1/N) Σi E\[(**Xi** - **μ**)(**μ** - **μ**^ml)ᵀ\]
+> Xét term thứ 3 (1/N) Σi E\[(**Xi** - 𝛍)(𝛍 - 𝛍^ml)ᵀ\]
 >
 >
 >
-> tương tự, sẽ ra - E\[(**μ** - **μ**^ml) (**μ**^ml - **μ**)ᵀ\]
+> tương tự, sẽ ra - E\[(𝛍 - 𝛍^ml) (𝛍^ml - 𝛍)ᵀ\]
 >
 >
 >
-> Do đó chỉ còn (1/N) Σi E\[(**Xi** - **μ**)(**Xi** - **μ**)ᵀ\] + (1/N) Σi E\[(**μ** - **μ**^ml)(**μ** - **μ**^ml)ᵀ\]
+> Do đó chỉ còn (1/N) Σi E\[(**Xi** - 𝛍)(**Xi** - 𝛍)ᵀ\] + (1/N) Σi E\[(𝛍 - 𝛍^ml)(𝛍 - 𝛍^ml)ᵀ\]
 >
 >
 >
