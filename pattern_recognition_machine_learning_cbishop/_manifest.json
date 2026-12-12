@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1797006800624,
+  "publishedAt": 1797034637442,
   "sections": [
     {
       "title": "📋 Overview",
@@ -108,7 +108,7 @@
       "title": "2.3.0 Gaussian Distribution",
       "path": "pattern_recognition_machine_learning_cbishop/230_gaussian_distribution.md",
       "noteCount": 16,
-      "imageCount": 27
+      "imageCount": 28
     },
     {
       "title": "2.3.1 Conditional Gaussian",
@@ -209,8 +209,8 @@
     {
       "title": "2.6 Excercises",
       "path": "pattern_recognition_machine_learning_cbishop/26_excercises.md",
-      "noteCount": 1,
-      "imageCount": 1
+      "noteCount": 2,
+      "imageCount": 3
     },
     {
       "title": "3.1.0 Linear Regression and Basis Functions",
@@ -621,10 +621,16 @@
       "imageCount": 23
     },
     {
-      "title": "5.7 Bayesian Neural Networks",
-      "path": "pattern_recognition_machine_learning_cbishop/57_bayesian_neural_networks.md",
+      "title": "5.7.1 Bayesian Neural Networks",
+      "path": "pattern_recognition_machine_learning_cbishop/571_bayesian_neural_networks.md",
       "noteCount": 5,
       "imageCount": 12
+    },
+    {
+      "title": "5.7.2 Hyperparameter optimization",
+      "path": "pattern_recognition_machine_learning_cbishop/572_hyperparameter_optimization.md",
+      "noteCount": 0,
+      "imageCount": 0
     },
     {
       "title": "5.8 Excersice",
@@ -645,9 +651,17 @@
       "imageCount": 7
     }
   ],
-  "totalNotes": 551,
-  "totalImages": 964,
+  "totalNotes": 552,
+  "totalImages": 967,
   "videos": [
+    {
+      "id": "B_vTvxb-xfg",
+      "title": "Vì sao ma trận hiệp phương sai Gaussian luôn đối xứng?",
+      "uploadedAt": 1797033470352,
+      "at": [
+        "2.3.0 Gaussian Distribution"
+      ]
+    },
     {
       "id": "0VPYiAh9Nic",
       "title": "Vì sao tuyến tính hoá mạng quanh w_MAP, và phân phối dự đoán 𝒩(y, β⁻¹ + gᵀA⁻¹g) từ đâu ra?",
@@ -655,7 +669,7 @@
       "at": [
         "5.7 Bayesian Neural Networks",
         "Section 5.7 Bayesian Neural Networks",
-        "5.7 Bayesian Neural Networks"
+        "5.7.1 Bayesian Neural Networks"
       ]
     },
     {
@@ -664,7 +678,7 @@
       "uploadedAt": 1796865505783,
       "at": [
         "Section 5.7 Bayesian Neural Networks",
-        "5.7 Bayesian Neural Networks"
+        "5.7.1 Bayesian Neural Networks"
       ]
     },
     {
@@ -673,7 +687,7 @@
       "uploadedAt": 1796777421769,
       "at": [
         "Section 5.7 Bayesian Neural Networks",
-        "5.7 Bayesian Neural Networks"
+        "5.7.1 Bayesian Neural Networks"
       ]
     },
     {
