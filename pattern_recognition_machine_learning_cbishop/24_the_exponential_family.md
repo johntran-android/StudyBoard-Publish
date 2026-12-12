@@ -226,15 +226,15 @@
 >
 >
 >
-> f(𝐱|**μ**) (hay Multinomial(𝐱|**μ**)) = ∏k=1:M μk^xk
+> f(𝐱|𝛍) (hay Multinomial(𝐱|𝛍)) = ∏k=1:M μk^xk
 >
 >
 >
-> (Chú ý chỗ này, **RẤT DỄ LÚ**, cần nhớ công thức pmf của multinomial(N, **μ**) với M category, tức μ = (μ1,...μM) là:
+> (Chú ý chỗ này, **RẤT DỄ LÚ**, cần nhớ công thức pmf của multinomial(N, 𝛍) với M category, tức μ = (μ1,...μM) là:
 >
 >
 >
->  f(𝐱|N, **μ**) = N! ∏k=1:M (μk^xk)/xk!
+>  f(𝐱|N, 𝛍) = N! ∏k=1:M (μk^xk)/xk!
 >
 >
 >
@@ -242,7 +242,7 @@
 >
 >
 >
-> Và tí nữa ta sẽ derive lại pmf của multinomial(N, **μ**) để hiểu rõ lại cái pmf này)
+> Và tí nữa ta sẽ derive lại pmf của multinomial(N, 𝛍) để hiểu rõ lại cái pmf này)
 >
 >
 >
@@ -397,7 +397,7 @@
 >
 >
 >
-> = N! ∏k=1:K (μk^xk)/xk! → Đây chính là pdf của 𝐗 = (X1,...XK) \~ multinomial(N, **μ**)
+> = N! ∏k=1:K (μk^xk)/xk! → Đây chính là pdf của 𝐗 = (X1,...XK) \~ multinomial(N, 𝛍)
 >
 >
 >
@@ -405,7 +405,7 @@
 >
 >
 >
-> Nói ngắn gọn, **ÔNG ĐANG NÓI ĐẾN MULTINOMIAL X** = (X1,X2,...XM) \~ (N=1, **μ**), nên pmf sẽ là:
+> Nói ngắn gọn, **ÔNG ĐANG NÓI ĐẾN MULTINOMIAL X** = (X1,X2,...XM) \~ (N=1, 𝛍), nên pmf sẽ là:
 >
 >
 >
@@ -517,7 +517,7 @@
 >
 >
 >
-> (cần chú ý, đây chỉ là việc ta bỏ bớt một tham số μM dùng constraint Σk=1:M μk = 1, và cũng như cùng constraint Σk=M xk = N = 1. Và lưu ý cái số 1 đầu tiên là do định nghĩa của multinomial, tổng các xác xuất μ1,...μM phải bằng 1, còn cái số 1 thứ hai là do ta đang xét một multinomial(N, **μ**) với N = 1, tương ứng với ý nghĩa của X = x1,x2...xM là: trong N=1 lần bốc, thì có bao nhiêu lần bốc được banh 1, bao nhiêu lần bốc được banh 2, ..bao nhiêu lần bốc được banh M, và như vậy ta thấy với multinomual(1, **μ**) thì các observed value của nó luôn chỉ có dạng one-hot vector. ví dụ (1,0,0,..0), hoặc (0,1,....0))
+> (cần chú ý, đây chỉ là việc ta bỏ bớt một tham số μM dùng constraint Σk=1:M μk = 1, và cũng như cùng constraint Σk=M xk = N = 1. Và lưu ý cái số 1 đầu tiên là do định nghĩa của multinomial, tổng các xác xuất μ1,...μM phải bằng 1, còn cái số 1 thứ hai là do ta đang xét một multinomial(N, 𝛍) với N = 1, tương ứng với ý nghĩa của X = x1,x2...xM là: trong N=1 lần bốc, thì có bao nhiêu lần bốc được banh 1, bao nhiêu lần bốc được banh 2, ..bao nhiêu lần bốc được banh M, và như vậy ta thấy với multinomual(1, 𝛍) thì các observed value của nó luôn chỉ có dạng one-hot vector. ví dụ (1,0,0,..0), hoặc (0,1,....0))
 >
 >
 >
