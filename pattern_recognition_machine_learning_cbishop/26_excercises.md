@@ -1,8 +1,22 @@
 # 2.6 Excercises
 
-📊 **Progress:** `1` Notes | `1` Screenshots | `1` AI Reviews
+📊 **Progress:** `2` Notes | `3` Screenshots | `2` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**2 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| 1 | [Ex 2.8 Adam's Law & Eve's Law](#node-ldzznae) |
+| 2 | [Ex 2.17 + 2.22 Symmetry of Gaussian Precision Matrix](#node-30i8g3x) |
+
+---
+
 <a id="node-q1bjnsl"></a>
 
 <br>
@@ -298,6 +312,36 @@
 🔗 **Video liên quan:** [Làm sao chứng minh luật Eve Var(X) = EVar(X|Y) + Var(EX|Y)?](https://www.youtube.com/watch?v=3NWxyJ2ZEG8) · [Đọc ghi chú: "Theorem 4.4.7 — statement and proof"](../statistical_inference_casella/44_hierarchical_model_mixture_distribution.md#node-ivmktz5)
 
 🔗 **Video liên quan:** [Làm sao chứng minh luật Adam EX = EEX|Y? (phần 1)](https://youtu.be/OV40HUr1rCE) · [Đọc ghi chú: "Theorem 4.4.7 — statement and proof"](../statistical_inference_casella/44_hierarchical_model_mixture_distribution.md#node-ivmktz5)
+
+<br>
+
+<a id="node-30i8g3x"></a>
+
+### Ex 2.17 + 2.22 Symmetry of Gaussian Precision Matrix
+
+<p align="center"><kbd><img src="assets/quxi2dj1bma.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/6dxnwobd4vc.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Đã giải note liên kết với note này (Xem link)
+
+> [!TIP]
+> 🤖 **AI Check** — 🔴 Critical issues — ❌ **0/100** · ✗ Fix first
+>
+> Ghi chú chưa có bất kỳ nội dung lời giải hay biến đổi toán học nào cho bài tập được giao. Bạn cần trình bày chi tiết chứng minh trực tiếp tại đây thay vì chỉ để lại liên kết.
+>
+> **🔴 Critical issues**
+>
+> **1.** *"Đã giải note liên kết với note này (Xem link)"*
+>
+> Ghi chú không thực hiện chứng minh bài toán (viết ma trận hiệp biến nghịch đảo thành tổng đối xứng và phản đối xứng, rồi chỉ ra số hạng phản đối xứng triệt tiêu trong dạng toàn phương ở số mũ).
+>
+>
+> **💡 Deeper notes**
+> - Để chứng minh số hạng phản đối xứng A triệt tiêu: với đại lượng vô hướng y = (x - μ)ᵀ A (x - μ), ta có y = yᵀ = (x - μ)ᵀ Aᵀ (x - μ) = -(x - μ)ᵀ A (x - μ) = -y, từ đó suy ra 2y = 0 hay y = 0.
+
+**🔗 See also:** [Gaussian geometry — symmetry of the covariance matrix](./230_gaussian_distribution.md#node-ubkik90)
 
 <br>
 
