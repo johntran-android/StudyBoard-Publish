@@ -214,7 +214,7 @@
 >
 >
 >
->  Một ý cốt lõi để WLLN work đó là Var(Xi) phải < ∞, thì Xbar_n mới hội tụ xác suất về E\[Xi\].
+>  Một ý cốt lõi để WLLN work đó là Var(Xi) phải < ∞, thì X̄_n mới hội tụ xác suất về E\[Xi\].
 >
 >
 >
