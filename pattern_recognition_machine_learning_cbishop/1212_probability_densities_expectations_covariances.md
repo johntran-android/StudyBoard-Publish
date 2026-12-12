@@ -433,29 +433,29 @@
 > Thì cái này chính là dựa trên thứ đã học trong Casella: LLN: Law of Large
 > Number theorem, đại khái nói là, nếu ta có random sample X1,...Xn có
 > population distribution với mean μ, (dĩ nhiên tức là E[Xi] = μ), thì với vài điều kiện
-> cần thiết, sample mean Xbar sẽ converge in probability về μ (Weak LLN) hay
+> cần thiết, sample mean X̄ sẽ converge in probability về μ (Weak LLN) hay
 > converges almost surely về μ (Strong LLN)
 >
 >
 >
-> lim n→inf P(|Xbar_n - μ| < ε) = 1 ∀ ε > 0 (Weak LLN)
+> lim n→inf P(|X̄_n - μ| < ε) = 1 ∀ ε > 0 (Weak LLN)
 >
 >
 >
-> P(lim n → inf |Xbar_n - μ| < ε) = 1 ∀ ε > 0 (Strong LLN)
+> P(lim n → inf |X̄_n - μ| < ε) = 1 ∀ ε > 0 (Strong LLN)
 >
 >
 >
-> Xbar → μ. tức là, ta đã học Theorem nói rằng:
+> X̄ → μ. tức là, ta đã học Theorem nói rằng:
 >
 >
 >
-> Và ý nghĩa là, khi **số lượng sample càng lớn** đến vô hạn thì **Xbar sẽ converge
+> Và ý nghĩa là, khi **số lượng sample càng lớn** đến vô hạn thì **X̄ sẽ converge
 > về true population mean** của distribution.
 >
 >
 >
-> Thì khi n → inf,  Xbar →  θ
+> Thì khi n → inf,  X̄ →  θ
 >
 >
 >
