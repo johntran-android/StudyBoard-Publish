@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**16 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**16 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
@@ -19,7 +19,7 @@
 | 3 | [Gaussian geometry — quadratic form of the density](#node-ee1i4nk)<br><sub>Hình học Gaussian — dạng toàn phương của hàm mật độ</sub> |  |
 | 4 | [Gaussian geometry — symmetry of the covariance matrix](#node-ubkik90)<br><sub>Hình học Gaussian — tính đối xứng của ma trận hiệp phương sai</sub> | [▶ Video 1](https://www.youtube.com/watch?v=B_vTvxb-xfg)<br><sub>Vì sao ma trận hiệp phương sai Gaussian luôn đối xứng?</sub> |
 | 5 | [Gaussian geometry — eigendecomposition of covariance matrix](#node-ulmctg7)<br><sub>Hình học Gaussian — phân rã riêng của ma trận hiệp phương sai</sub> | [▶ Video 2](https://www.youtube.com/watch?v=3E3zto9T59Y)<br><sub>Làm sao phân rã trị riêng ma trận hiệp phương sai Gaussian?</sub> |
-| 6 | [Gaussian geometry — coordinate transformation into eigenvector basis](#node-c9cpfzj)<br><sub>Hình học Gaussian — đổi tọa độ sang cơ sở vector riêng</sub> |  |
+| 6 | [Gaussian geometry — coordinate transformation into eigenvector basis](#node-c9cpfzj)<br><sub>Hình học Gaussian — đổi tọa độ sang cơ sở vector riêng</sub> | [▶ Video 3](https://www.youtube.com/watch?v=EJiJJy2Vz2k)<br><sub>Vì sao đường đồng mức Gaussian là hình elip theo eigenvector?</sub> |
 | 7 | [Gaussian geometry — elliptical contours of constant density](#node-ucnx12w)<br><sub>Hình học Gaussian — đường đồng mức elip của hàm mật độ</sub> |  |
 | 8 | [Gaussian geometry — positivity of eigenvalues and positive definiteness](#node-1mvawof)<br><sub>Hình học Gaussian — tính dương của giá trị riêng và tính xác định dương</sub> |  |
 | | **Section 2.3 — Normalization via coordinate transformation** · Mục 2.3 — Chuẩn hóa qua phép đổi biến tọa độ | |
@@ -170,7 +170,7 @@
 ##### Gaussian geometry — symmetry of the covariance matrix
 <sub>Hình học Gaussian — tính đối xứng của ma trận hiệp phương sai</sub>
 
-> ▶ **Video 1/2** bắt đầu ở note này (note 4/16) · [Video 2 ↓](#node-ulmctg7) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/3** bắt đầu ở note này (note 4/16) · [Video 2 ↓](#node-ulmctg7) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/cdbd2fg9wmk.png" width="80%"></kbd></p>
 
@@ -340,7 +340,7 @@
 ###### Gaussian geometry — eigendecomposition of covariance matrix
 <sub>Hình học Gaussian — phân rã riêng của ma trận hiệp phương sai</sub>
 
-> ▶ **Video 2/2** bắt đầu ở note này (note 5/16) · [↑ Video 1](#node-ubkik90) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/3** bắt đầu ở note này (note 5/16) · [↑ Video 1](#node-ubkik90) · [Video 3 ↓](#node-c9cpfzj) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/efqvqjj52w5.png" width="80%"></kbd></p>
 
@@ -442,6 +442,8 @@
 
 ###### Gaussian geometry — coordinate transformation into eigenvector basis
 <sub>Hình học Gaussian — đổi tọa độ sang cơ sở vector riêng</sub>
+
+> ▶ **Video 3/3** bắt đầu ở note này (note 6/16) · [↑ Video 2](#node-ulmctg7) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/tpqdysnql6.png" width="80%"></kbd></p>
 
@@ -642,7 +644,7 @@
 >
 >
 >
-> Hơn nữa, với 𝐔ᵀ là orthogonal matrix,  (để rồi 𝐔 = (𝐔ᵀ)⁻¹) thì 𝐔ᵀ𝐔 = 𝐔ᵀ (𝐔ᵀ)⁻¹ = 𝐈, điều này cho thấy 𝐔 cũng là orthogonal matrix. Và ta biết với orthogonal matrix, thì phép biến đổi bởi nó thực chất là phép xoay trục 
+> Hơn nữa, với 𝐔ᵀ là orthogonal matrix,  (để rồi 𝐔 = (𝐔ᵀ)⁻¹) thì 𝐔ᵀ𝐔 = 𝐔ᵀ (𝐔ᵀ)⁻¹ = 𝐈, điều này cho thấy 𝐔 cũng là orthogonal matrix. Và ta biết với orthogonal matrix, thì phép biến đổi bởi nó thực chất là phép xoay trục
 >
 >
 >
@@ -659,6 +661,8 @@
 >
 >
 > Gom lại hai ý này, ta sẽ hình dung bản chất chỉ là tính lại tọa độ của 𝐱-𝛍 bằng cách xoay trục tọa độ song song với các eigenvector của 𝚺.
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=EJiJJy2Vz2k)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
