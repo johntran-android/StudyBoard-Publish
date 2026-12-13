@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1797054081544,
+  "publishedAt": 1797204912863,
   "sections": [
     {
       "title": "📋 Overview",
@@ -654,6 +654,14 @@
   "totalNotes": 552,
   "totalImages": 969,
   "videos": [
+    {
+      "id": "EJiJJy2Vz2k",
+      "title": "Vì sao đường đồng mức Gaussian là hình elip theo eigenvector?",
+      "uploadedAt": 1797203210299,
+      "at": [
+        "2.3.0 Gaussian Distribution"
+      ]
+    },
     {
       "id": "3E3zto9T59Y",
       "title": "Làm sao phân rã trị riêng ma trận hiệp phương sai Gaussian?",
