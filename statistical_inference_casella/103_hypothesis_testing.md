@@ -1381,11 +1381,11 @@
 >
 >
 >
-> ⇔ Var(Wn) ≈ \[τ'(θ)\]² / In(θ))
+> ⇔ Var(Wn) ≈ \[τ'(θ)\]² / 𝐈n(θ))
 >
 >
 >
-> Và vế phải chính là CRLB của một estimator unbiased (unbiased: E\[Un\] = τ(θ) hoặc khi n lớn thì E\[Un\] → τ(θ). Vì CRLB của Un define bởi \[d/dθ E(Un)\]² / In(θ). Nên mới nói nếu Wn là estimator hiệu qủa tiệm cận của τ(θ) thì variance của nó sẽ dần đạt mức nhỏ nhất của Variance của một unbiased estimator của τ(θ)
+> Và vế phải chính là CRLB của một estimator unbiased (unbiased: E\[Un\] = τ(θ) hoặc khi n lớn thì E\[Un\] → τ(θ). Vì CRLB của Un define bởi \[d/dθ E(Un)\]² / 𝐈n(θ). Nên mới nói nếu Wn là estimator hiệu qủa tiệm cận của τ(θ) thì variance của nó sẽ dần đạt mức nhỏ nhất của Variance của một unbiased estimator của τ(θ)
 >
 >
 >
@@ -2164,7 +2164,7 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 >
 >
 >
-> nI1(θ0) = In(θ0) (dùng tính iid, cái này đã nói nhiều lần trước đây)
+> nI1(θ0) = 𝐈n(θ0) (dùng tính iid, cái này đã nói nhiều lần trước đây)
 >
 >
 >
@@ -2256,7 +2256,7 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 >
 >
 >
-> Lí do là vì I^n(Wn) sẽ lại là một good estimate cho In(Wn) (xem link tới theorem 10.1.6 giải thích rất kĩ rồi)
+> Lí do là vì I^n(Wn) sẽ lại là một good estimate cho 𝐈n(Wn) (xem link tới theorem 10.1.6 giải thích rất kĩ rồi)
 >
 >
 >
@@ -2393,15 +2393,15 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 >
 >
 >
-> Và gs nói ta cũng có thể dễ dàng check để thấy cái Sn = √{\[p ̂n(1-p ̂n)\]/n} chính là In(p̂n) (để từ đó thấy nó chính là 1/In(Wn) mà lí thuyết (1) nói). Check như sau:
+> Và gs nói ta cũng có thể dễ dàng check để thấy cái Sn = √{\[p ̂n(1-p ̂n)\]/n} chính là 𝐈n(p̂n) (để từ đó thấy nó chính là 1/In(Wn) mà lí thuyết (1) nói). Check như sau:
 >
 >
 >
-> Công thức của In(θ) là -E\_θ\[∂²/∂θ² log L(θ|𝐗)\]
+> Công thức của 𝐈n(θ) là -E\_θ\[∂²/∂θ² log L(θ|𝐗)\]
 >
 >
 >
-> Ở đây In(p) là -E_p\[∂²/∂p² log L(p|𝐗)\]
+> Ở đây 𝐈n(p) là -E_p\[∂²/∂p² log L(p|𝐗)\]
 >
 >
 >
@@ -2509,7 +2509,7 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 >
 >
 >
-> Vậy In(p) = -E_p\[∂²/∂p² log L(p|𝐗)\] = n/\[p(1-p)\]
+> Vậy 𝐈n(p) = -E_p\[∂²/∂p² log L(p|𝐗)\] = n/\[p(1-p)\]
 >
 >
 >
@@ -2952,7 +2952,7 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 >
 >
 >
-> = E\_θ\[(∂/∂θ log L(θ|𝐗))²\]. Và theo Lemma 7.3.11, cái này chính là -E\_θ\[∂²/∂θ² log f(𝐗|θ)\], cũng là In(θ) (information number of sample size n)
+> = E\_θ\[(∂/∂θ log L(θ|𝐗))²\]. Và theo Lemma 7.3.11, cái này chính là -E\_θ\[∂²/∂θ² log f(𝐗|θ)\], cũng là 𝐈n(θ) (information number of sample size n)
 >
 >
 >
@@ -2976,11 +2976,11 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 >
 >
 >
-> = Var\_θ0(S(θ0)) / In(θ0) (dùng tính Var(cX) = c²Var(X))
+> = Var\_θ0(S(θ0)) / 𝐈n(θ0) (dùng tính Var(cX) = c²Var(X))
 >
 >
 >
-> = In(θ0)/In(θ0) = 1
+> = 𝐈n(θ0)/In(θ0) = 1
 >
 >
 >
@@ -3402,7 +3402,7 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 >
 >
 >
-> Còn In(p) thì trong ví dụ 10.3.5 (xem link) mình đã derive ra công thức = n/\[p(1-p)\]
+> Còn 𝐈n(p) thì trong ví dụ 10.3.5 (xem link) mình đã derive ra công thức = n/\[p(1-p)\]
 >
 >
 >
