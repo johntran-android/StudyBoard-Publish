@@ -110,6 +110,13 @@ Nói cách khác, ngoài Feynman loop trong việc học còn có thêm một v�
 
 **học → dùng StudyBoard → gặp vấn đề → cải thiện StudyBoard → áp kiến thức mới vào sản phẩm → quay lại học tốt hơn.**
 
+## Sản phẩm mình làm
+
+| | |
+|---|---|
+| **[StudyBoard](https://studyboard.app/landing.html)** | Nơi mình học sách khó: ghi chú trên canvas, viết toán, AI kiểm tra cách hiểu, giảng lại thành video và đưa lên GitHub như repo này. |
+| **[FormulaBase](https://formulabase.web.app/about/)** | 797 công thức toán cho AI và học máy. Công thức nào cũng có giải thích và 8 kiểu câu hỏi luyện tập. Android và web. |
+
 ## Tiếp theo
 
 Các môn như MIT 18.06, Stat110, Casella, Nocedal và Bishop đối với mình chủ yếu vẫn là tầng nền.
