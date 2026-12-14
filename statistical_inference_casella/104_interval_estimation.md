@@ -516,7 +516,7 @@
 >
 >
 >
-> Xét In(p): là information number của sample size n, = E\_θ\[(∂/∂θ log L(θ|𝐗))²\]
+> Xét 𝐈n(p): là information number của sample size n, = E\_θ\[(∂/∂θ log L(θ|𝐗))²\]
 >
 >
 >
@@ -588,7 +588,7 @@
 >
 >
 >
-> Thay θ = p, In(p) = n² Var(X) / n\[p(1-p)\]²
+> Thay θ = p, 𝐈n(p) = n² Var(X) / n\[p(1-p)\]²
 >
 >
 >
@@ -596,7 +596,7 @@
 >
 >
 >
-> ⇒ .. = In(p) = \[n² p(1-p)\] / n\[p(1-p)\]² = n / \[p(1-p)\]
+> ⇒ .. = 𝐈n(p) = \[n² p(1-p)\] / n\[p(1-p)\]² = n / \[p(1-p)\]
 >
 >
 >
@@ -660,7 +660,7 @@
 >
 >
 >
-> ∂/∂θ log L(θ|𝐗) gọi là score statistic, được nhắc đến lần đầu tiên trong phần ta nói về score test. Thế thì đại ý là, cái statistic này nó có đặc điểm là kì vọng của nó bằng 0 (đã được chứng minh trong 7.3.2, tí mình sẽ chứng minh lại). Bên cạnh đó, variance của nó, chính là In(θ) (information number của sample size n). Và hơn nữa, bản thân nó có thể chỉ ra là một sample mean. Từ đó, ta có thể dùng CLT: (X̄ - E\[X\])/SD(X) → (d) n(0,1) để xây dựng score test hoặc score interval.
+> ∂/∂θ log L(θ|𝐗) gọi là score statistic, được nhắc đến lần đầu tiên trong phần ta nói về score test. Thế thì đại ý là, cái statistic này nó có đặc điểm là kì vọng của nó bằng 0 (đã được chứng minh trong 7.3.2, tí mình sẽ chứng minh lại). Bên cạnh đó, variance của nó, chính là 𝐈n(θ) (information number của sample size n). Và hơn nữa, bản thân nó có thể chỉ ra là một sample mean. Từ đó, ta có thể dùng CLT: (X̄ - E\[X\])/SD(X) → (d) n(0,1) để xây dựng score test hoặc score interval.
 >
 >
 >
@@ -760,7 +760,7 @@
 >
 >
 >
-> Bên cạnh đó, cũng có thể chứng minh nI1(θ) = In(θ) ), gọi là information number of sample size n, tức là:
+> Bên cạnh đó, cũng có thể chứng minh nI1(θ) = 𝐈n(θ) ), gọi là information number of sample size n, tức là:
 >
 >
 >
@@ -808,7 +808,7 @@
 >
 >
 >
-> Thay In(θ) = - E\_θ\[∂²/∂θ² log L(θ|𝐗)\]
+> Thay 𝐈n(θ) = - E\_θ\[∂²/∂θ² log L(θ|𝐗)\]
 >
 >
 >
