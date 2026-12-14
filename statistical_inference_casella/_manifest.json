@@ -1,6 +1,6 @@
 {
   "title": "Statistical Inference - Casella",
-  "publishedAt": 1796838809189,
+  "publishedAt": 1797278744137,
   "sections": [
     {
       "title": "📋 Overview",
@@ -336,6 +336,15 @@
   "totalNotes": 956,
   "totalImages": 1283,
   "videos": [
+    {
+      "id": "-SLkW13UqYQ",
+      "title": "Làm sao chứng minh bất đẳng thức Cramér-Rao bằng Cauchy-Schwarz?",
+      "uploadedAt": 1797276832115,
+      "at": [
+        "Section 7.3 — motivation: evaluating estimators and decision theory",
+        "7.3 METHODS OF EVALUATING ESTIMATORS"
+      ]
+    },
     {
       "id": "6VEx9tZ_djo",
       "title": "Phương sai giới hạn vs tiệm cận: vì sao Var(1/X̄) = ∞ mà phương pháp delta lại hữu hạn?",
