@@ -16,7 +16,7 @@ Mỗi chủ đề là một ghi chú mình tự giải thích lại; nhiều ch�
 <sub>Bản đồ 233 chủ đề: bấm vào ảnh để mở bản đồ tương tác, xem lộ trình học và video của từng chủ đề. · [🌙 Bản nền tối](docs/map-spin-dark.gif)</sub>
 
 **[Bản đồ & lộ trình](https://johntran-android.github.io/ml-map/)** · **[Video](#video-library)** · **[Ghi chú](#top-nav)**<br>
-**[StudyBoard](https://studyboard.app/landing.html)** · **[Về mình](https://johntran-android.github.io)**
+**[StudyBoard](https://studyboard.app/landing.html)** · **[FormulaBase](https://formulabase.web.app/about/)** · **[Về mình](https://johntran-android.github.io)**
 
 <sub>🇬🇧 Re-learning the math behind AI from the ground up, in public: after Andrew Ng's Coursera specializations and Stanford CS231N / CS224N, going back to the foundations: study notes and short “why” videos (in Vietnamese) across MIT 18.01 / 18.02 / 18.S096, MIT 18.06, EE263, Harvard Stat110, Casella & Berger, Boyd, Nocedal & Wright and Bishop's PRML.</sub>
 
