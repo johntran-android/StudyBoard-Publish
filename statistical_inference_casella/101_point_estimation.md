@@ -1147,11 +1147,11 @@
 >
 >
 >
-> = \[d/dθ E\_θ\[W(𝐗)\]\]² / In(θ)
+> = \[d/dθ E\_θ\[W(𝐗)\]\]² / 𝐈n(θ)
 >
 >
 >
-> với In(θ) = E\_θ\[(∂/∂θ log f(𝐗|θ))²\], do iid = n E\_θ\[(∂/∂θ log f(Xi|θ))²\] = n I1(θ)
+> với 𝐈n(θ) = E\_θ\[(∂/∂θ log f(𝐗|θ))²\], do iid = n E\_θ\[(∂/∂θ log f(Xi|θ))²\] = n I1(θ)
 >
 > \
 > Vậy Var\_θ(W(𝐗)) ≥ \[d/dθ E\_θ(W(𝐗))\]² / n I1(θ)
@@ -1170,15 +1170,21 @@
 >
 >
 >
-> Mà theo định nghĩa của khái niệm phương sai tiệm cận: nếu kn(Wn - τ(θ)) → (d) n(0, σ²) thì  Wn có phương sai tiệm cận (Avar) là σ². Và điều này cũng đồng nghĩa khi n lớn Var\[kn(Wn - τ(θ))\] ≈ σ²
+> Mà theo định nghĩa của khái niệm phương sai tiệm cận: nếu kn(Wn - τ(θ)) → (d) n(0, σ²) thì Wn có phương sai tiệm cận (Avar) là σ². Và điều này cũng đồng nghĩa khi n lớn Var\[kn(Wn - τ(θ))\] ≈ σ²
 >
 >
 >
-> Chỗ này rất dễ sai: Nói Avar(Wn) = σ² không có nghĩa là Wn → n(0, σ²) để rồi khi n lớn Var(Wn) ≈ σ². Đó là sai.
+> Avar(Wn) = σ² ⇔ kn(Wn - τ(θ)) →(d) n(0, σ²) và (có thể du di mà nói rằng) khi n lớn Var(kn(Wn - τ(θ)) ≈ σ² ⇔ kn² Var(Wn) ≈ σ² ⇔ Var(Wn) ≈ σ²/kn²
 >
 >
 >
-> Mà định nghĩa rất rõ, Avar(Wn) = σ² thì tương đương kn(Wn - τ(θ)) → n(0, σ²), để rồi khi n lớn Var(kn(Wn - τ(θ)) ≈ σ². Đây mới là đúng
+> (sở dĩ nói du di là vì, việc phân phối của kn(Wn - τ(θ)) hội tụ về n(0, σ²) không chắc dẫn đến Var(kn(Wn - τ(θ)) sẽ hội tụ về σ²)
+>
+>
+>
+> Chú ý sẽ sai nếu nói: Avar(Wn) = σ² không có nghĩa là Wn → n(0, σ²) để rồi khi n lớn Var(Wn) ≈ σ². Đó là sai.
+>
+>
 >
 >
 >
@@ -1196,11 +1202,15 @@
 >
 >
 >
-> và khi n lớn Var\[√n(Wn - τ(θ))\] ≈ \[τ'(θ)\]² / I1(θ)
+> ⇔ khi n lớn Var\[√n(Wn - τ(θ))\] ≈ \[τ'(θ)\]² / I1(θ)
 >
 >
 >
-> ⇔ Var(Wn) ≈ \[τ'(θ)\]² / n I1(θ) (dùng tính chất Var(αX + β) = α² Var(X))
+> ⇔ nVar\[(Wn\] ≈ \[τ'(θ)\]² / I1(θ) (dùng tính chất Var(αX + β) = α² Var(X))
+>
+>
+>
+> ⇔ Var(Wn) ≈ \[τ'(θ)\]² / n I1(θ)
 >
 >
 >
@@ -1216,7 +1226,11 @@
 >
 >
 >
-> Như vậy có thể hiểu rằng, đúng là nếu theo định nghĩa thế nào là một estimator tiệm cận hiệu quả thì estimator Wn sẽ có phương sai tiệm cận bằng đúng CRLB. 
+> ---
+>
+>
+>
+> Như vậy có thể hiểu rằng, đúng là nếu theo định nghĩa thế nào là một estimator tiệm cận hiệu quả thì estimator Wn sẽ có phương sai tiệm cận bằng đúng CRLB.
 >
 >
 >
@@ -1224,7 +1238,7 @@
 >
 >
 >
-> Nhìn lại thì τ'(θ)\]²/In(θ) chỉ là CRLB của estimator có E\[Wn\] = τ(θ) hoặc là một consistent estimator khi khi n lớn vô cùng thì E\[Wn\] = τ(θ), trong khi đó định nghĩa 10.1.11 không đề cập vụ này.
+> Nhìn lại thì \[τ'(θ)\]²/ 𝐈n((θ) chỉ là CRLB của estimator có E\[Wn\] = τ(θ) hoặc là một consistent estimator khi khi n lớn vô cùng thì E\[Wn\] = τ(θ), trong khi đó định nghĩa 10.1.11 không đề cập vụ này.
 >
 >
 >
@@ -1232,7 +1246,7 @@
 >
 >
 >
-> Khó hiểu ở chỗ: Đạt CRLB của ai? Nếu nói Avar(Wn) đạt CRLB của Wn, thì Avar(Wn) phải là \[d/dθ E\[Wn\]\]² / In(θ) mới đúng chuẩn. Trong khi đó \[d/dθ τ(θ)\]² / In(θ) chưa chắc đã là CRLB của Wn, vì có khi E\[Wn\] khác τ(θ) và khi n lớn E\[Wn\] cũng không hội tụ về τ\[θ\].
+> Khó hiểu ở chỗ: Đạt CRLB của ai? Nếu nói Avar(Wn) đạt CRLB của Wn, thì Avar(Wn) phải là \[d/dθ E\[Wn\]\]² / 𝐈n(θ) mới đúng chuẩn. Trong khi đó \[d/dθ τ(θ)\]² / 𝐈n(θ) chưa chắc đã là CRLB của Wn, vì có khi E\[Wn\] khác τ(θ) và khi n lớn E\[Wn\] cũng không hội tụ về τ\[θ\].
 >
 >
 >
@@ -1243,29 +1257,24 @@
 > Đó là, nếu estimator Wn của τ(θ) thỏa Avar(Wn) = \[τ'(θ)\]² / I1(θ) thì Wn sẽ được gọi là estimator hiệu quả tiệm cận. **KHI ĐÓ, AVAR CỦA NÓ ĐẠT ĐÚNG BẰNG CRLB CỦA MỘT ESTIMATOR Un NÀO ĐÓ CÓ TÍNH CHẤT ASYMPTOTICALLY UNBIASED**.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
 >
-> Ghi chú thể hiện tư duy phản biện xuất sắc và hiểu rất sâu bản chất của khái niệm Asymptotically Efficient cũng như mối liên hệ với CRLB.
+> Ghi chú thể hiện sự hiểu biết rất sâu sắc và tư duy phản biện xuất sắc khi phân tích định nghĩa Asymptotic Efficiency và mối liên hệ với CRLB. Các lập luận về phân phối tiệm cận và phương sai tiệm cận đều rất chuẩn xác.
 >
 > **🟡 Minor issues**
 >
-> **1.** *"Avar(Wn) = σ² thì tương đương kn(Wn - τ(θ)) → n(0, σ²), để rồi khi n lớn Var(kn(Wn - τ(θ)) ≈ σ²"*
+> **1.** *"vì có khi E[Wn] khác τ(θ) và khi n lớn E[Wn] cũng không hội tụ về τ[θ]"*
 >
-> Về mặt toán học khắt khe, phương sai tiệm cận (asymptotic variance) là phương sai của 'phân phối giới hạn' (limiting distribution), không nhất thiết bằng giới hạn của dãy phương sai hữu hạn mẫu (limit of finite-sample variance), vì có trường hợp phân phối hội tụ nhưng moment hữu hạn mẫu không hội tụ hoặc không tồn tại (thiếu tính khả tích đều - uniform integrability). Tuy nhiên, về mặt trực giác ứng dụng thì xấp xỉ này được chấp nhận rộng rãi.
->
-> **2.** *"vì có khi E[Wn] khác τ(θ) và khi n lớn E[Wn] cũng không hội tụ về τ[θ]"*
->
-> Điều kiện hội tụ phân phối căn bậc hai n nhân (Wn - tau(theta)) về phân phối chuẩn chuẩn tắc đã đảm bảo tính vững (consistency) Wn hội tụ theo xác suất về tau(theta). Dù về lý thuyết kỳ vọng mẫu có thể không hội tụ nếu đuôi phân phối quá nặng, về mặt phân phối thì Wn đã được định tâm tiệm cận tại tau(theta).
+> Từ điều kiện hội tụ phân phối căn bậc hai n của Wn về Normal, theo định lý Slutsky ta luôn có Wn hội tụ theo xác suất về τ(θ) (tức Wn luôn consistent). Việc E[Wn] không hội tụ về τ(θ) chỉ xảy ra ở các trường hợp bệnh lý (pathological cases) do đuôi phân phối kỳ dị làm mất tính khả tích đều (uniform integrability), chứ trong hầu hết bối cảnh thống kê chính quy, kỳ vọng này sẽ hội tụ.
 >
 >
 > **✓ Strengths**
-> - Liên kết chính xác và mạch lạc giữa CRLB ở Chương 7 (mẫu hữu hạn) với hiệu quả tiệm cận ở Chương 10.
-> - Phát hiện rất sắc bén và chính xác về việc sách giáo trình Casella & Berger mặc định ngầm CRLB được so sánh là CRLB dành cho ước lượng không chệch (unbiased) của hàm tham số tau(theta).
-> - Phân biệt rành mạch giữa việc một estimator hội tụ phân phối với việc chính bản thân phương sai hữu hạn của nó giảm theo tốc độ 1/n.
+> - Nhận thức rất chính xác rằng hội tụ theo phân phối không đồng nghĩa với hội tụ của các moment (phương sai hữu hạn không nhất thiết hội tụ về phương sai tiệm cận).
+> - Phân tích đúng bản chất toán học: cụm từ 'achieves CRLB' trong giáo trình là đang so sánh với CRLB của một ước lượng không chệch cho hàm tham số τ(θ), chứ không phải tính theo kỳ vọng thực tế của riêng Wn ở mẫu hữu hạn.
+> - Khâu hồi tưởng và nối khớp công thức CRLB từ mẫu hữu hạn sang mẫu tiệm cận (Fisher Information của n quan sát bằng n lần Fisher Information của 1 quan sát) rất mạch lạc.
 >
 > **💡 Deeper notes**
-> - Khi nói một ước lượng đạt CRLB tiệm cận, trong lý thuyết thống kê cổ điển, người ta thường ngầm quy ước so sánh với CRLB của các ước lượng không chệch (hoặc regular estimators) cho tham số tau(theta), tức là lấy cận dưới là [tau'(theta)]^2 / In(theta).
-> - Hiện tượng Superefficiency (như ước lượng Hodges) cho thấy tại một số điểm tham số đặc biệt, phương sai tiệm cận có thể còn nhỏ hơn cả CRLB này, dẫn đến các lý thuyết sâu hơn về Local Asymptotic Minimax của Hájek–Le Cam.
+> - Trong lý thuyết tiệm cận (Asymptotic Statistics), bound [τ'(θ)]² / I₁(θ) sau này được hình thức hóa chặt chẽ hơn thông qua Định lý Tích chập Hájek-Le Cam (Hájek-Le Cam Convolution Theorem), khẳng định đây là cận dưới tiệm cận tối ưu cho mọi ước lượng chính quy (regular estimators) mà không cần đòi hỏi tính không chệch ở cỡ mẫu hữu hạn.
 
 **🔗 See also:** [Theorem 7.3.9 — statement: cramér-Rao lower bound inequality](./73_methods_of_evaluating_estimators.md#node-1qs416c) · [Variance of MLEs — overview of estimation via Fisher information](#node-iwgmm5t) · [Limiting variance — definition and comparison with variance](#node-62aug4x) · [Section 10.3.2 — role of asymptotic normality of MLE](./103_hypothesis_testing.md#node-l86tt7u) · [Wald test — definition of the Wald test statistic](./103_hypothesis_testing.md#node-2zkyopq) · [Approximate MLE intervals — asymptotic distribution of MLE and variance](./104_interval_estimation.md#node-tsuffya)
 
@@ -1449,7 +1458,7 @@
 >
 >
 >
-> Rồi, thế thì, một điểm lưu ý, Information number chỉ là một khái niệm tổng quát, nó có thể là information number của sample size 1, kí hiệu I1(θ) = E\_θ\[(∂/∂θ log f(X1|θ))²\] hoặc information number của một sample size n, In(θ) = E\_θ\[(∂/∂θ log f(𝐗|θ))²\].
+> Rồi, thế thì, một điểm lưu ý, Information number chỉ là một khái niệm tổng quát, nó có thể là information number của sample size 1, kí hiệu I1(θ) = E\_θ\[(∂/∂θ log f(X1|θ))²\] hoặc information number của một sample size n, 𝐈n(θ) = E\_θ\[(∂/∂θ log f(𝐗|θ))²\].
 >
 >
 >
@@ -1838,11 +1847,11 @@
 >
 > Đầu tiên, cùng ôn lại CRLB, nói đơn giản, theorem này cho biết, nếu ta có một statistic Wn là estimator
 >
-> của θ thỏa vài điều kiện nhất định thì Var(Wn) ≥ \[d/dθ E\[Wn\]\]² / In(θ) với In(θ) là information number
+> của θ thỏa vài điều kiện nhất định thì Var(Wn) ≥ \[d/dθ E\[Wn\]\]² / 𝐈n(θ) với 𝐈n(θ) là information number
 >
-> của n observation. Công thức của nó có thể nhìn trong sách, nhưng viết In(θ) cho gọn, và không khó
+> của n observation. Công thức của nó có thể nhìn trong sách, nhưng viết 𝐈n(θ) cho gọn, và không khó
 >
-> để thấy nhờ tính iid, In(θ) = n I1(θ).
+> để thấy nhờ tính iid, 𝐈n(θ) = n I1(θ).
 >
 >
 >
@@ -2008,7 +2017,7 @@
 >
 >
 >
-> Phần tiếp theo chỉ là dùng công thức để thế vào In(θ), nhưng ý tưởng chính thì mình đã thông.
+> Phần tiếp theo chỉ là dùng công thức để thế vào 𝐈n(θ), nhưng ý tưởng chính thì mình đã thông.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟡 Minor issues — ⚠️ **88/100** · ✓ Move on
@@ -2106,11 +2115,11 @@
 >
 >
 >
-> Var(h(θ^)) ≈ \[h'(θ)\]² / In(θ), đây là công thức có được nhờ Delta method, và định nghĩa của efficient estimator.
+> Var(h(θ^)) ≈ \[h'(θ)\]² / 𝐈n(θ), đây là công thức có được nhờ Delta method, và định nghĩa của efficient estimator.
 >
 >
 >
-> Với In(θ), thì dùng bổ đề 7.3.11 ta có công thức tính.
+> Với 𝐈n(θ), thì dùng bổ đề 7.3.11 ta có công thức tính.
 >
 >
 >
@@ -2118,11 +2127,11 @@
 >
 >
 >
-> Var(h(θ^)) ≈ \[h'(θ^)\]² / In(θ^), hay Var(h(θ^)) ≈ \[h'(θ)\]² / In(θ) | θ = θ^
+> Var(h(θ^)) ≈ \[h'(θ^)\]² / 𝐈n(θ^), hay Var(h(θ^)) ≈ \[h'(θ)\]² / 𝐈n(θ) | θ = θ^
 >
 >
 >
-> nên kí hiệu là Var\_ θ^\[h(θ^)\] ý là hàm Var(h(θ^)) ≈ \[h'(θ)\]² / In(θ) evaluate tại θ^
+> nên kí hiệu là Var\_ θ^\[h(θ^)\] ý là hàm Var(h(θ^)) ≈ \[h'(θ)\]² / 𝐈n(θ) evaluate tại θ^
 >
 >
 >
@@ -2142,7 +2151,7 @@
 >
 >
 >
-> Như đã biết, trong phần CRLB, thhì E\_θ{\[∂/∂θ log f(𝐗|θ)\]²}, được kí hiệu là In(θ), information number của n observation (xem link).
+> Như đã biết, trong phần CRLB, thhì E\_θ{\[∂/∂θ log f(𝐗|θ)\]²}, được kí hiệu là 𝐈n(θ), information number của n observation (xem link).
 >
 >
 >
@@ -2154,7 +2163,7 @@
 >
 >
 >
->  Nên In(θ) ở đây = E\_θ{\[∂/∂θ log f(𝐗|θ)\]²}
+>  Nên 𝐈n(θ) ở đây = E\_θ{\[∂/∂θ log f(𝐗|θ)\]²}
 >
 >
 >
@@ -2186,7 +2195,7 @@
 >
 >
 >
-> Var(h(θ^)) ≈ CRLB của Wn, với E\[Wn\] = h(θ), = h'(θ) / In(θ), In(θ) là expected information number.
+> Var(h(θ^)) ≈ CRLB của Wn, với E\[Wn\] = h(θ), = h'(θ) / 𝐈n(θ), 𝐈n(θ) là expected information number.
 >
 >
 >
@@ -2265,11 +2274,11 @@
 >
 >
 >
-> mẫu số -∂²/∂θ² log L(θθ^|𝐗)  = -n Ybar là consistent estimator của n Ii(θ), tức là In(θ)
+> mẫu số -∂²/∂θ² log L(θθ^|𝐗)  = -n Ybar là consistent estimator của n Ii(θ), tức là 𝐈n(θ)
 >
 >
 >
-> Vậy Var(h(θ^)) = nominator / denominator. Mà denominator là consistent estimator của In(θ).
+> Vậy Var(h(θ^)) = nominator / denominator. Mà denominator là consistent estimator của 𝐈n(θ).
 >
 >
 >
@@ -2277,11 +2286,11 @@
 >
 >
 >
-> Vậy suy ra Var(h(θ^)) cũng → (p) \[h'(θ)\]² / In(θ), tức là công thức xấp xỉ ban đầu mà ta lập luận từ Delta method và định nghĩa hiệu quả tiệm cận.
+> Vậy suy ra Var(h(θ^)) cũng → (p) \[h'(θ)\]² / 𝐈n(θ), tức là công thức xấp xỉ ban đầu mà ta lập luận từ Delta method và định nghĩa hiệu quả tiệm cận.
 >
 >
 >
-> Tóm lại, ý nói, cái việc ta dùng θ^ thay cho θ, và dùng observed information number thay cho expected information number In(θ). thì ta vẫn đang có một consistent estimator: Var^(h(θ^)), hay Var\_θ^(h(θ^)) là consistent estimator của Var\_θ(h(θ^))
+> Tóm lại, ý nói, cái việc ta dùng θ^ thay cho θ, và dùng observed information number thay cho expected information number 𝐈n(θ). thì ta vẫn đang có một consistent estimator: Var^(h(θ^)), hay Var\_θ^(h(θ^)) là consistent estimator của Var\_θ(h(θ^))
 
 **🔗 See also:** [Theorem 10.1.6 — statement and properties of consistent MLEs](#node-d19dn75) · [Wald test — definition of the Wald test statistic](./103_hypothesis_testing.md#node-2zkyopq)
 
@@ -2311,11 +2320,11 @@
 >
 >
 >
-> Và vế phải, \[g'(θ)\] / nI1(θ), theo CRLB theorem, nói rằng, nếu ta có Wn là estimator của g(θ), thì Var(Wn) ≥ \[d/dθ E\_θ(Wn)\]² / In(θ). Nên nếu Wn có Eθ\[Wn\] = g(θ), thì Var(Wn) ≥ \[g'(θ)\]² / In(θ) = \[g'(θ)\]² / nI1(θ)
+> Và vế phải, \[g'(θ)\] / nI1(θ), theo CRLB theorem, nói rằng, nếu ta có Wn là estimator của g(θ), thì Var(Wn) ≥ \[d/dθ E\_θ(Wn)\]² / 𝐈n(θ). Nên nếu Wn có Eθ\[Wn\] = g(θ), thì Var(Wn) ≥ \[g'(θ)\]² / 𝐈n(θ) = \[g'(θ)\]² / nI1(θ)
 >
 >
 >
-> Như vậy có thể thấy, với việc Var(g(Yn)) ≈ \[g'(θ)\] / nI1(θ) và Var(Wn) ≥ \[g'(θ)\]² / In(θ) = \[g'(θ)\]² / nI1(θ) thì như vậy ta có thể dùng CRLB của Wn có kì vọng = g(θ) để xấp xỉ cho Var(g(Yn))
+> Như vậy có thể thấy, với việc Var(g(Yn)) ≈ \[g'(θ)\] / nI1(θ) và Var(Wn) ≥ \[g'(θ)\]² / 𝐈n(θ) = \[g'(θ)\]² / nI1(θ) thì như vậy ta có thể dùng CRLB của Wn có kì vọng = g(θ) để xấp xỉ cho Var(g(Yn))
 >
 >
 >
@@ -2331,7 +2340,7 @@
 >
 >
 >
-> Và sau đó, khi xét In(θ) có công thức là E\_θ{\[∂/∂θ log f(𝐗|θ)\]²}, thì dùng một Lemma, ta thấy nó bằng - E\_θ\[∂²/∂θ² log f(𝐗|θ)\] = - E\_θ\[∂²/∂θ² log L(θ|𝐗)\].
+> Và sau đó, khi xét 𝐈n(θ) có công thức là E\_θ{\[∂/∂θ log f(𝐗|θ)\]²}, thì dùng một Lemma, ta thấy nó bằng - E\_θ\[∂²/∂θ² log f(𝐗|θ)\] = - E\_θ\[∂²/∂θ² log L(θ|𝐗)\].
 >
 >
 >
@@ -2793,7 +2802,7 @@
 >
 >
 >
-> Và với việc biết về theorem Cramer Rao Lower Bound, nói rằng, nếu ta có Wn là chuỗi estimator của θ, thì phương sai của nó không thể nhỏ hơn CRLB: Var\_θ(Wn) ≥ \[d/dθ E\_θ\[Wn\]²/ In(θ). Và nếu ta có Wn là estiamtor có E\[Wn\] = h(θ) thì Var\_θ(Wn) ≥ \[h'(θ)\]²/ In(θ) = \[h'(θ)\]²/ nI1(θ) chính là cái trên. Do đó ta mới nói:
+> Và với việc biết về theorem Cramer Rao Lower Bound, nói rằng, nếu ta có Wn là chuỗi estimator của θ, thì phương sai của nó không thể nhỏ hơn CRLB: Var\_θ(Wn) ≥ \[d/dθ E\_θ\[Wn\]²/ 𝐈n(θ). Và nếu ta có Wn là estiamtor có E\[Wn\] = h(θ) thì Var\_θ(Wn) ≥ \[h'(θ)\]²/ 𝐈n(θ) = \[h'(θ)\]²/ nI1(θ) chính là cái trên. Do đó ta mới nói:
 >
 >
 >
@@ -2809,7 +2818,7 @@
 >
 >
 >
-> ii) Động tác thứ hai, là nói về cái In(θ), vốn có công thức cần phải tính kì vọng: E\_θ{\[∂/∂θ log f(𝐗|θ)\]²}, nên nó gọi là expected information number.
+> ii) Động tác thứ hai, là nói về cái 𝐈n(θ), vốn có công thức cần phải tính kì vọng: E\_θ{\[∂/∂θ log f(𝐗|θ)\]²}, nên nó gọi là expected information number.
 >
 >
 >
