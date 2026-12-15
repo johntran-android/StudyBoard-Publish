@@ -284,7 +284,7 @@
 > **💡 Deeper notes**
 > - Khi nói 'lấy trung bình mọi giá trị khả dĩ của parameter', về mặt toán học chính xác là lấy tích phân kỳ vọng có trọng số theo phân phối tiên nghiệm của tham số: p(D|M) = ∫ p(D|w, M) p(w|M) dw.
 
-**🔗 See also:** [Occam factor — evidence approximation (2/2): complexity penalty interpretation](#node-3bm8r68) · [KL divergence — expectation of log Bayes factor favoring true model](#node-7rkr8xy)
+**🔗 See also:** [Occam factor — evidence approximation (2/2): complexity penalty interpretation](#node-3bm8r68) · [KL divergence — expectation of log Bayes factor favoring true model](#node-7rkr8xy) · [Section 5.7.2 Hyperparameter Optimization](./572_hyperparameter_optimization.md#node-lp5frz3)
 
 <br>
 
