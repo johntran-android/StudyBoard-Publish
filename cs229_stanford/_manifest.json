@@ -1,6 +1,6 @@
 {
   "title": "CS229_Stanford",
-  "publishedAt": 1797357002952,
+  "publishedAt": 1797371453954,
   "sections": [
     {
       "title": "📋 Overview",
@@ -11,13 +11,33 @@
     {
       "title": "1 Linear Regression",
       "path": "cs229_stanford/1_linear_regression.md",
-      "noteCount": 5,
+      "noteCount": 7,
       "imageCount": 28
     }
   ],
-  "totalNotes": 6,
+  "totalNotes": 8,
   "totalImages": 29,
   "videos": [
+    {
+      "id": "gmMGJ9dlX0A",
+      "title": "Vì sao hồi quy tuyến tính dùng tổng bình phương sai số?",
+      "uploadedAt": 1797365422782,
+      "at": [
+        "Section 1.3 Probabilistic Interpretation",
+        "1.3 Probabilistic interpretation",
+        "1 Linear Regression"
+      ]
+    },
+    {
+      "id": "tn2S3jAE-U8",
+      "title": "Section 1.3 Probabilistic Interpretation",
+      "uploadedAt": 1797364051715,
+      "at": [
+        "Section 1.3 Probabilistic Interpretation",
+        "1.3 Probabilistic interpretation",
+        "1 Linear Regression"
+      ]
+    },
     {
       "id": "joRr5-iQwSc",
       "title": "Tại sao chiếu y lên không gian cột suy ra normal equation?",
