@@ -1,6 +1,6 @@
 {
   "title": "CS229_Stanford",
-  "publishedAt": 1797024854640,
+  "publishedAt": 1797357002952,
   "sections": [
     {
       "title": "📋 Overview",
@@ -11,13 +11,22 @@
     {
       "title": "1 Linear Regression",
       "path": "cs229_stanford/1_linear_regression.md",
-      "noteCount": 4,
-      "imageCount": 17
+      "noteCount": 5,
+      "imageCount": 28
     }
   ],
-  "totalNotes": 5,
-  "totalImages": 18,
+  "totalNotes": 6,
+  "totalImages": 29,
   "videos": [
+    {
+      "id": "joRr5-iQwSc",
+      "title": "Tại sao chiếu y lên không gian cột suy ra normal equation?",
+      "uploadedAt": 1797355356583,
+      "at": [
+        "1.2 The normal equations",
+        "1 Linear Regression"
+      ]
+    },
     {
       "id": "kcJ_nArR8b4",
       "title": "Làm sao dùng vi phân ma trận để tìm nghiệm normal equation?",
