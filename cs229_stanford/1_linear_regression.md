@@ -1,6 +1,6 @@
 # 1 Linear Regression
 
-📊 **Progress:** `4` Notes | `17` Screenshots | `4` AI Reviews
+📊 **Progress:** `5` Notes | `28` Screenshots | `4` AI Reviews
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**5 note · 4 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**9 note · 5 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
@@ -17,12 +17,16 @@
 | 3 | [Batch Gradient Descent Fitting](#node-y3hhliw) | [▶ Video 3](https://youtu.be/7CkjGmaO5UA)<br><sub>Vì sao Stochastic Gradient Descent nhanh hơn Batch Gradient Descent?</sub> |
 | 4 | [1.2 The normal equations](#node-lit3wmx) |  |
 | 5 | [Matrix Derivatives for Normal Equations](#node-pnl1rq5) | [▶ Video 4](https://www.youtube.com/watch?v=kcJ_nArR8b4)<br><sub>Làm sao dùng vi phân ma trận để tìm nghiệm normal equation?</sub> |
+| 6 | [Least-Squares Cost Function](#node-szwyc05) | [▶ Video 5](https://www.youtube.com/watch?v=joRr5-iQwSc)<br><sub>Tại sao chiếu y lên không gian cột suy ra normal equation?</sub> |
+| 7 | [1.3 Probabilistic interpretation](#node-zprj43m) |  |
+| 8 | [Section 1.3 Probabilistic Interpretation](#node-egifnud) |  |
+| 9 | [Maximum Likelihood Estimation](#node-7979yen) |  |
 
 ---
 
 <a id="node-lgqrv79"></a>
 
-> ▶ **Video 1/4** bắt đầu ở note này (note 1/5) · [Video 2 ↓](#node-hysxlho) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/5** bắt đầu ở note này (note 1/9) · [Video 2 ↓](#node-hysxlho) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/m28vml7cyeh.png" width="80%"></kbd></p>
 
@@ -167,7 +171,7 @@
 
 ## 1.1 LMS Algorithm
 
-> ▶ **Video 2/4** bắt đầu ở note này (note 2/5) · [↑ Video 1](#node-lgqrv79) · [Video 3 ↓](#node-y3hhliw) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/5** bắt đầu ở note này (note 2/9) · [↑ Video 1](#node-lgqrv79) · [Video 3 ↓](#node-y3hhliw) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/752vt6ztp19.png" width="80%"></kbd></p>
 
@@ -396,7 +400,7 @@
 
 ### Batch Gradient Descent Fitting
 
-> ▶ **Video 3/4** bắt đầu ở note này (note 3/5) · [↑ Video 2](#node-hysxlho) · [Video 4 ↓](#node-pnl1rq5) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 3/5** bắt đầu ở note này (note 3/9) · [↑ Video 2](#node-hysxlho) · [Video 4 ↓](#node-pnl1rq5) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/my0s7xs4sgp.png" width="80%"></kbd></p>
 
@@ -443,7 +447,7 @@
 
 ### Matrix Derivatives for Normal Equations
 
-> ▶ **Video 4/4** bắt đầu ở note này (note 5/5) · [↑ Video 3](#node-y3hhliw) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 4/5** bắt đầu ở note này (note 5/9) · [↑ Video 3](#node-y3hhliw) · [Video 5 ↓](#node-szwyc05) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/qb8iqpvfolc.png" width="80%"></kbd></p>
 
@@ -604,6 +608,79 @@
 > - Nếu X^T X không khả nghịch (do đa cộng tuyến hoặc n < d), ta vẫn có thể tìm nghiệm chuẩn tối thiểu thông qua giả nghịch đảo Moore-Penrose (pseudoinverse).
 
 **🔗 See also:** [1.1 LMS Algorithm](#node-hysxlho)
+
+<br>
+
+<a id="node-szwyc05"></a>
+
+#### Least-Squares Cost Function
+
+> ▶ **Video 5/5** bắt đầu ở note này (note 6/9) · [↑ Video 4](#node-pnl1rq5) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
+<p align="center"><kbd><img src="assets/qr9megh95tl.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/1d7uwmbgpxb.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/0fprtwidezj.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/lvjx3t3vss.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/vle234igq9h.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/jcy3qekoe3b.png" width="80%"></kbd></p>
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=joRr5-iQwSc)
+
+<br>
+
+<a id="node-zprj43m"></a>
+
+## 1.3 Probabilistic interpretation
+
+<br>
+
+<a id="node-egifnud"></a>
+
+### Section 1.3 Probabilistic Interpretation
+
+<p align="center"><kbd><img src="assets/3v58uq600bq.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/m3vchdo9jq.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Phần này sẽ cung cấp góc nhìn xác suất đối với bài toán least square, giúp giải thích vì sao lại chọn hàm cost là tổng bình phương sai số như phần trước đã biết.
+>
+>
+>
+> (𝐱1, y1), (𝐱2, y2),....(𝐱n, yn).
+>
+>
+>
+> Statistical inference:
+>
+>
+>
+> 1,2,3,4,5,6,7,3,4,5 population distribution Gaussian(μ=5, σ²=2)
+>
+>
+>
+> Gỉa định: Assume: Gaussian n(μ, σ²)
+>
+>
+>
+> Maximum Likelihood Estimator của μML=4, σ²ML = 3
+
+<br>
+
+<a id="node-7979yen"></a>
+
+#### Maximum Likelihood Estimation
+
+<p align="center"><kbd><img src="assets/1uk8lb4e8vj.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/xqqt2larymd.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/ti3gn9tpxn8.png" width="80%"></kbd></p>
 
 <br>
 
