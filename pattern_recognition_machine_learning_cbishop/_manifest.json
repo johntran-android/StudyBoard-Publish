@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1797204912863,
+  "publishedAt": 1797314974604,
   "sections": [
     {
       "title": "📋 Overview",
@@ -629,8 +629,8 @@
     {
       "title": "5.7.2 Hyperparameter optimization",
       "path": "pattern_recognition_machine_learning_cbishop/572_hyperparameter_optimization.md",
-      "noteCount": 0,
-      "imageCount": 0
+      "noteCount": 1,
+      "imageCount": 2
     },
     {
       "title": "5.8 Excersice",
@@ -651,9 +651,18 @@
       "imageCount": 7
     }
   ],
-  "totalNotes": 552,
-  "totalImages": 969,
+  "totalNotes": 553,
+  "totalImages": 971,
   "videos": [
+    {
+      "id": "FXZJdWvYTa4",
+      "title": "Tại sao tính model evidence phải tích phân qua trọng số w?",
+      "uploadedAt": 1797311981454,
+      "at": [
+        "Section 5.7.2 Hyperparameter Optimization",
+        "5.7.2 Hyperparameter optimization"
+      ]
+    },
     {
       "id": "EJiJJy2Vz2k",
       "title": "Vì sao đường đồng mức Gaussian là hình elip theo eigenvector?",
