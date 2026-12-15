@@ -1,6 +1,6 @@
 # 1 Linear Regression
 
-📊 **Progress:** `5` Notes | `28` Screenshots | `4` AI Reviews
+📊 **Progress:** `7` Notes | `28` Screenshots | `6` AI Reviews
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**9 note · 5 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**9 note · 7 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
@@ -19,14 +19,14 @@
 | 5 | [Matrix Derivatives for Normal Equations](#node-pnl1rq5) | [▶ Video 4](https://www.youtube.com/watch?v=kcJ_nArR8b4)<br><sub>Làm sao dùng vi phân ma trận để tìm nghiệm normal equation?</sub> |
 | 6 | [Least-Squares Cost Function](#node-szwyc05) | [▶ Video 5](https://www.youtube.com/watch?v=joRr5-iQwSc)<br><sub>Tại sao chiếu y lên không gian cột suy ra normal equation?</sub> |
 | 7 | [1.3 Probabilistic interpretation](#node-zprj43m) |  |
-| 8 | [Section 1.3 Probabilistic Interpretation](#node-egifnud) |  |
+| 8 | [Section 1.3 Probabilistic Interpretation](#node-egifnud) | [▶ Video 6](https://www.youtube.com/watch?v=tn2S3jAE-U8) · [▶ Video 7](https://www.youtube.com/watch?v=gmMGJ9dlX0A)<br><sub>Vì sao hồi quy tuyến tính dùng tổng bình phương sai số?</sub> |
 | 9 | [Maximum Likelihood Estimation](#node-7979yen) |  |
 
 ---
 
 <a id="node-lgqrv79"></a>
 
-> ▶ **Video 1/5** bắt đầu ở note này (note 1/9) · [Video 2 ↓](#node-hysxlho) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/7** bắt đầu ở note này (note 1/9) · [Video 2 ↓](#node-hysxlho) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/m28vml7cyeh.png" width="80%"></kbd></p>
 
@@ -171,7 +171,7 @@
 
 ## 1.1 LMS Algorithm
 
-> ▶ **Video 2/5** bắt đầu ở note này (note 2/9) · [↑ Video 1](#node-lgqrv79) · [Video 3 ↓](#node-y3hhliw) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/7** bắt đầu ở note này (note 2/9) · [↑ Video 1](#node-lgqrv79) · [Video 3 ↓](#node-y3hhliw) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/752vt6ztp19.png" width="80%"></kbd></p>
 
@@ -400,7 +400,7 @@
 
 ### Batch Gradient Descent Fitting
 
-> ▶ **Video 3/5** bắt đầu ở note này (note 3/9) · [↑ Video 2](#node-hysxlho) · [Video 4 ↓](#node-pnl1rq5) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 3/7** bắt đầu ở note này (note 3/9) · [↑ Video 2](#node-hysxlho) · [Video 4 ↓](#node-pnl1rq5) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/my0s7xs4sgp.png" width="80%"></kbd></p>
 
@@ -447,7 +447,7 @@
 
 ### Matrix Derivatives for Normal Equations
 
-> ▶ **Video 4/5** bắt đầu ở note này (note 5/9) · [↑ Video 3](#node-y3hhliw) · [Video 5 ↓](#node-szwyc05) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 4/7** bắt đầu ở note này (note 5/9) · [↑ Video 3](#node-y3hhliw) · [Video 5 ↓](#node-szwyc05) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/qb8iqpvfolc.png" width="80%"></kbd></p>
 
@@ -615,7 +615,7 @@
 
 #### Least-Squares Cost Function
 
-> ▶ **Video 5/5** bắt đầu ở note này (note 6/9) · [↑ Video 4](#node-pnl1rq5) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 5/7** bắt đầu ở note này (note 6/9) · [↑ Video 4](#node-pnl1rq5) · [Video 6 ↓](#node-egifnud) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/qr9megh95tl.png" width="80%"></kbd></p>
 
@@ -628,6 +628,63 @@
 <p align="center"><kbd><img src="assets/vle234igq9h.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/jcy3qekoe3b.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> **Ý chính:** normal equation XᵀXθ = Xᵀy có thể dẫn ra bằng đại số tuyến tính (chiếu vuông góc), không cần lấy đạo hàm J(θ) rồi cho bằng 0.
+>
+> ---
+>
+> **1. Bài toán ban đầu: muốn giải hệ Xθ = y**
+>
+> Mong muốn: h_θ(x⁽ⁱ⁾) = y⁽ⁱ⁾ với mọi nhà i, tức là θᵀx⁽ⁱ⁾ = y⁽ⁱ⁾ (i = 1..n).
+>
+> Vì θᵀx⁽ⁱ⁾ là số vô hướng nên θᵀx⁽ⁱ⁾ = (x⁽ⁱ⁾)ᵀθ. Xếp các hàng (x⁽ⁱ⁾)ᵀ thành ma trận X, ta được hệ Xθ = y.
+>
+> Hệ này có nghiệm ⇔ J(θ) = ½‖Xθ − y‖² = 0 ⇔ có một đường thẳng đi qua **mọi** điểm dữ liệu. Với dữ liệu giá nhà thì không thể → hệ vô nghiệm, nên mới chuyển sang bài toán minimize J(θ).
+>
+> ---
+>
+> **2. Góc nhìn cột: Xθ là tổ hợp tuyến tính các cột của X**
+>
+> Gọi các cột của X là c₁, c₂, … thì Xθ = θ₁c₁ + θ₂c₂ + …
+>
+> Giải Xθ = y ⇔ tìm bộ hệ số θ tổ hợp các cột của X ra đúng y ⇔ y ∈ C(X) (không gian cột = tập mọi tổ hợp tuyến tính các cột của X).
+>
+> Hệ vô nghiệm vì **y nằm ngoài C(X)**. Minh hoạ trong ℝ³: X có 2 cột, C(X) là một mặt phẳng qua gốc, còn y nằm ngoài mặt phẳng đó.
+>
+> Ví von: c₁ = bột, c₂ = đường. C(X) = mọi loại bánh chỉ làm từ bột và đường; θ là công thức (bao nhiêu bột, bao nhiêu đường). y là bánh socola, cần thêm socola nên không công thức bột–đường nào làm ra được.
+>
+> ---
+>
+> **3. Đổi bài toán: tìm p ∈ C(X) gần y nhất**
+>
+> Thay vì giải Xθ = y (vô nghiệm), giải Xθ = p với p là điểm trong C(X) gần y nhất (cái bánh bột–đường giống bánh socola nhất). p ∈ C(X) nên hệ này luôn có nghiệm.
+>
+> Trực giác hình học: p chính là **hình chiếu vuông góc** của y lên C(X).
+>
+> ---
+>
+> **4. Dẫn ra normal equation**
+>
+> Phần dư e = y − p vuông góc với C(X).
+>
+> Cặp không gian bù trực giao: C(X) ⊥ N(Xᵀ). Vì e ⊥ C(X) nên e ∈ N(Xᵀ), tức là Xᵀe = 0.
+>
+> ⇒ Xᵀ(y − p) = 0 ⇒ Xᵀy = Xᵀp. Thay p = Xθ:
+>
+> **XᵀXθ = Xᵀy** (normal equation)
+>
+> Nếu X có các cột độc lập tuyến tính (full column rank) thì XᵀX khả nghịch:
+>
+> **θ = (XᵀX)⁻¹Xᵀy** (nghiệm least squares)
+>
+> θ này là "công thức bột–đường" cho cái bánh giống y nhất. Trên hình dữ liệu, nó cho đường thẳng h_θ(x) = θ₀ + θ₁x khớp dữ liệu tốt nhất, tức là minimize J(θ) = ½Σ(h_θ(x⁽ⁱ⁾) − y⁽ⁱ⁾)².
+>
+> ---
+>
+> **Tóm tắt:** Xθ = y vô nghiệm vì y ∉ C(X) → chiếu y lên C(X) được p → e = y − p ∈ N(Xᵀ) → Xᵀ(y − Xθ) = 0 → XᵀXθ = Xᵀy.
+>
+> *(Trong video có chỗ lỡ nói "CA": ý là C(X).)*
 
 📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=joRr5-iQwSc)
 
@@ -643,6 +700,8 @@
 
 ### Section 1.3 Probabilistic Interpretation
 
+> ▶ **Video 6–7/7** bắt đầu ở note này (note 8/9) · [↑ Video 5](#node-szwyc05) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/3v58uq600bq.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/m3vchdo9jq.png" width="80%"></kbd></p>
@@ -652,23 +711,189 @@
 >
 >
 >
+> ---
+>
+>
+>
+> Statistical inference: Bài toán point estimation
+>
+>
+>
+> Giả sử có bộ giá trị quan sát được: x1,x2,... = 1,2,3,4,5,6,7,3,4,5
+>
+>
+>
+> Ta ko biết nó sinh ra từ population distribution gì (ví dụ Gaussian(μ=?, σ²=?)
+>
+>
+>
+> Bước 1: Gỉa định phân phối của nó là Gaussian n(μ, σ²):
+>
+>
+>
+> 1,2,3,4,5,6,....,7,3,4,5 là giá trị quan sát của X1,X2,...độc lập \~ n(μ, σ²), 
+>
+>
+>
+> Bước 2: Đi ước lượng của tham số μ, σ², mà cách điển hình là Maximum Likelihood Estimator. 
+>
+>
+>
+> Mức độ hợp lí. Ước lượng hợp kí cực đại.
+>
+>
+>
+> Định nghĩa hàm hợp lí (likelihood): joint probability tính tại observed value 
+>
+>
+>
+> Joint pmf của X1,X2,...Xn: f(𝐱|μ, σ²)|𝐱=(1,2,3,4,5,6,....,7,3,4,5)
+>
+>
+>
+> Likelihood của μ, σ²: L(μ, σ²|𝐱) = f(𝐱|μ, σ²)|𝐱=(1,2,3,4,5,6,....,7,3,4,5)
+>
+>
+>
+> L(μ, σ²|𝐱)|μ=3, σ²=2 = 5
+>
+>
+>
+> L(μ, σ²|𝐱)|μ=3.1, σ²=2.1 = 5.5
+>
+>
+>
+> L(μ, σ²|𝐱)|μ=μ̂ \_ML, σ²=σ̂ ²\_ML = 100
+>
+>
+>
+> maximize\_μ, σ² L(μ, σ²|𝐱)
+>
+>
+>
+> bài toán tương đương: 
+>
+>
+>
+> maximize\_μ, σ² log L(μ, σ²|𝐱)
+>
+>
+>
+> μ̂ \_ML, σ̂ ²\_ML
+>
+>
+>
+>
+>
+>
+>
+>
+>
+> ---
+>
+>
+>
+> Quay lại đây. ta có bộ dữ liệu: 
+>
+>
+>
 > (𝐱1, y1), (𝐱2, y2),....(𝐱n, yn).
 >
 >
 >
-> Statistical inference:
+> Bước 1, giả định mô hình: (cũng chính là đặt ra một mô hình (model), là tập các giả định)
 >
 >
 >
-> 1,2,3,4,5,6,7,3,4,5 population distribution Gaussian(μ=5, σ²=2)
+> 𝐱1,𝐱2,....là các vector có giá trị đã biết
 >
 >
 >
-> Gỉa định: Assume: Gaussian n(μ, σ²)
+> y1,y2,....yn là observed values của các random variables Y1, Y2,.....Yn
 >
 >
 >
-> Maximum Likelihood Estimator của μML=4, σ²ML = 3
+> Y1 = 𝛉ᵀ𝐱1 + ε1, ε1 \~ 𝒩(0, σ²)
+>
+>
+>
+> Y2 = 𝛉ᵀ𝐱2 + ε2, ε2 \~ 𝒩(0, σ²)
+>
+>
+>
+> Yi = 𝛉ᵀ𝐱i + εi, εi \~ 𝒩(0, σ²)
+>
+>
+>
+> ε1,ε2,....độc lập (independent) cùng phân phối (identically distributed): iid
+>
+>
+>
+> ---
+>
+>
+>
+> Thì giả định trên cũng tương đương:
+>
+>
+>
+> (Do Z \~ 𝒩(0, σ²) ⇒ Y = c + Z \~ 𝒩(c, σ²))
+>
+>
+>
+> Yi = 𝛉ᵀ𝐱i + εi, εi \~ 𝒩(0, σ²)
+>
+>
+>
+> ⇒ Yi \~ 𝒩(𝛉ᵀ𝐱i , σ²)
+>
+>
+>
+> Y1, Y2,...không cùng phân phối (không identically distributed)
+>
+>
+>
+> Y1|𝐱1, Y2|𝐱2,... độc lập
+>
+>
+>
+> ---
+>
+>
+>
+> Hàm pdf của X \~ 𝒩(μ, σ²):
+>
+>
+>
+> f(x) = 𝒩(x|μ, σ²) = 1/√(2πσ²) exp{-(x - μ)²/2σ²}
+>
+>
+>
+> ⇒ 𝒩(ε|0, σ²) = 1/√(2πσ²) exp{-ε²/2σ²}
+>
+>
+>
+> ⇒ 𝒩(yi|𝛉ᵀ𝐱i, σ²) = 1/√(2πσ²) exp{-(yi - 𝛉ᵀ𝐱i)²/2σ²}
+
+📹 Video 1: [Section 1.3 Probabilistic Interpretation](https://www.youtube.com/watch?v=tn2S3jAE-U8)
+
+📹 Video 2: [Vì sao hồi quy tuyến tính dùng tổng bình phương sai số?](https://www.youtube.com/watch?v=gmMGJ9dlX0A)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, không chỉ tóm tắt đúng nội dung mà còn liên hệ tốt với bài toán point estimation và làm rõ bản chất biến ngẫu nhiên Y|x so với phần dư ε.
+>
+> **✓ Strengths**
+> - Liên hệ chính xác mô hình hồi quy tuyến tính với bài toán ước lượng điểm (point estimation / MLE) trong thống kê.
+> - Phân biệt rõ ràng giữa giá trị quan sát (y_i) và biến ngẫu nhiên (Y_i), cùng giả định các x_i đã biết.
+> - Hiểu đúng việc các Y_i độc lập nhưng không cùng phân phối do kỳ vọng θᵀx_i thay đổi theo từng x_i.
+> - Suy diễn chính xác dạng hàm mật độ xác suất (PDF) của y_i từ tính chất dịch chuyển của phân phối chuẩn.
+>
+> **💡 Deeper notes**
+> - Trong tài liệu gốc có nhấn mạnh ký hiệu p(y|x; θ) dùng dấu chấm phẩy ';' thay vì gạch đứng '|' đối với θ để nhấn mạnh θ là tham số cố định cần ước lượng (parameter), không phải là biến ngẫu nhiên để lấy điều kiện (conditioning) theo quan điểm Frequentist.
+
+**🔗 See also:** [Normal models — formulation of conditional normal model *(Statistical Inference - Casella)*](../statistical_inference_casella/113_simple_linear_regression.md#node-lur3wot)
 
 <br>
 
@@ -681,6 +906,119 @@
 <p align="center"><kbd><img src="assets/xqqt2larymd.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/ti3gn9tpxn8.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Yi \~ 𝒩(𝛉ᵀ𝐱i, σ²), và Yi|𝐱i độc lập, i=1,2...
+>
+>
+>
+> joint pdf của Y1,...Yn:
+>
+>
+>
+> (Áp dụng X,Y joint pdf f(x,y) X, Y độc lập: f(x,y) = f(x)f(y))
+>
+>
+>
+> p(y1,y2,....|𝐗;𝛉) = p(y1|𝐱1; 𝛉)p(y2|𝐱2; 𝛉).....p(yn|𝐱n; 𝛉)
+>
+>
+>
+> = Πi p(yi|𝐱i; 𝛉)
+>
+>
+>
+> Lắp dữ liệu vào: p(𝐲|𝐗;𝛉)|𝐲,𝐗=𝒟
+>
+>
+>
+> = Πi p(yi|𝐱i; 𝛉)|𝐲,𝐗=𝒟
+>
+>
+>
+> = Πi p(yi|𝐱i; 𝛉)
+>
+>
+>
+> Thay pdf của normal:
+>
+>
+>
+> p(yi|𝐱i; 𝛉) = 𝒩(yi|𝛉ᵀ𝐱i, σ²) = 1/√(2πσ²) exp{-(yi-𝛉ᵀ𝐱i)²/2σ²}
+>
+>
+>
+> .. = Πi 1/√(2πσ²) exp{-(yi-𝛉ᵀ𝐱i)²/2σ²}
+>
+>
+>
+> ---
+>
+>
+>
+> Log likelihood:
+>
+>
+>
+> l(𝛉) = log {Πi 1/√(2πσ²) exp{-(yi-𝛉ᵀ𝐱i)²/2σ²}}
+>
+>
+>
+> = log { Πi 1/√(2πσ²) Πi exp{-(yi-𝛉ᵀ𝐱i)²/2σ²}}
+>
+>
+>
+> log(AB) = log A + log B
+>
+>
+>
+> = log {Πi 1/√(2πσ²)} + log Πi exp{-(yi-𝛉ᵀ𝐱i)²/2σ²}
+>
+>
+>
+> = const + Σi log exp{-(yi-𝛉ᵀ𝐱i)²/2σ²}
+>
+>
+>
+> = const - Σi (yi-𝛉ᵀ𝐱i)²/2σ²
+>
+>
+>
+> = const + (1/σ²)(-1/2) Σi (yi-𝛉ᵀ𝐱i)²
+>
+>
+>
+> maximize\_𝛉 log likelihood l(𝛉)
+>
+>
+>
+> tương đương:
+>
+>
+>
+> maximize\_𝛉 (-1/2) Σi(yi-𝛉ᵀ𝐱i)²
+>
+>
+>
+> tương đương:
+>
+>
+>
+> minimize\_𝛉 (1/2) Σi (yi-𝛉ᵀ𝐱i)² = J(𝛉) Sum of Square error
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú rất tốt, trình bày chi tiết và chính xác từng bước biến đổi từ hàm hợp xác suất (joint pdf) sang log-likelihood và rút ra hàm mất mát Least Squares.
+>
+> **✓ Strengths**
+> - Hiểu rõ và diễn giải rành mạch tính chất độc lập có điều kiện để tách tích các xác suất.
+> - Khai triển log-likelihood từng bước rất rõ ràng bằng các quy tắc logarit cơ bản.
+> - Kết luận chuẩn xác về mối liên hệ tương đương giữa cực đại hóa log-likelihood và cực tiểu hóa hàm sai số bình phương J(θ).
+>
+> **💡 Deeper notes**
+> - Khi triệt tiêu hằng số và hệ số 1/σ² để chuyển từ cực đại hóa sang cực tiểu hóa, cần lưu ý điều kiện ngầm định là σ > 0 và σ không phụ thuộc vào θ (xem như hằng số đối với bài toán tối ưu theo θ).
+> - Phép biến đổi từ tối ưu hóa Likelihood sang Log-Likelihood dựa trên tính chất hàm logarit là hàm đồng biến nghiêm ngặt (strictly increasing function).
 
 <br>
 
