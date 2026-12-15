@@ -186,7 +186,7 @@
 > **💡 Deeper notes**
 > - Để tích phân Gauss hội tụ và xấp xỉ có nghĩa, ma trận Hessian A tại điểm cực đại z0 phải là ma trận xác định dương (positive definite), đảm bảo z0 thực sự là điểm cực đại địa phương (local mode) chứ không phải điểm yên ngựa hay cực tiểu.
 
-**🔗 See also:** [Laplace derivation — derivation (2/2): multivariate extension](./44_laplace_approximation.md#node-x9ndslg) · [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj)
+**🔗 See also:** [Laplace derivation — derivation (2/2): multivariate extension](./44_laplace_approximation.md#node-x9ndslg) · [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj) · [Section 5.7.2 Hyperparameter Optimization](./572_hyperparameter_optimization.md#node-lp5frz3)
 
 <br>
 
@@ -246,10 +246,6 @@
 >
 >
 >
-> f(𝒟) = ∫f(𝒟,𝛉)d𝛉 = ∫f(𝒟|𝛉)f(𝛉)d𝛉
->
->
->
 > hay **bỏ đi việc dựa trên ℳi cho gọn**, ta có f(𝒟) = ∫f(𝒟|𝛉)f(𝛉)d𝛉
 >
 >
@@ -268,7 +264,7 @@
 >
 >
 >
-> ∫f(𝒟, 𝛉)d𝛉 = f(𝒟)
+> ∫f(𝒟, 𝛉)d𝛉 = ∫g(𝛉)d𝛉 = f(𝒟)
 >
 >
 >
@@ -276,7 +272,7 @@
 >
 >
 >
-> thì f(𝒟) = ∫g(𝛉)d𝛉, chính là một normalizing constant Z của g(𝛉)
+> thì f(𝒟) = ∫g(𝛉)d𝛉, chính là normalizing constant Z của g(𝛉)
 >
 >
 >
@@ -572,7 +568,7 @@
 >
 >
 >
-> ta có 𝐀 = Σi 𝐁 - ∇² ln f(𝛉) = \[N × 𝐁 - ∇² ln f(𝛉)\]|𝛉=𝛉\_MAP
+> ta có 𝐀 = 𝐁 - ∇² ln f(𝛉) = \[N × 𝐁 - ∇² ln f(𝛉)\]|𝛉=𝛉\_MAP
 >
 >
 >
@@ -645,22 +641,15 @@
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
 >
-> Ghi chú xuất sắc! Bạn không chỉ tái hiện đầy đủ các bước biến đổi của xấp xỉ Laplace cho model evidence mà còn tự suy luận rõ ràng nguồn gốc của số hạng phạt BIC $-\frac{1}{2}M\ln N$ từ định thức Hessian.
->
-> **🟡 Minor issues**
->
-> **1.** *"ta có 𝐀 = Σi 𝐁 - ∇² ln f(𝛉) = [N × 𝐁 - ∇² ln f(𝛉)]|𝛉=𝛉_MAP"*
->
-> Cách viết $\sum_i \mathbf{B}$ có chút nhầm lẫn nhỏ về ký hiệu (vì $\mathbf{B}$ đã là trung bình thì tổng của nó phải là $N\mathbf{B}$, không cần dấu $\sum$). Tuy nhiên bạn đã viết ngay thành $N \times \mathbf{B}$ ở vế sau nên không ảnh hưởng đến bản chất.
->
+> Ghi chú xuất sắc! Bạn không chỉ nắm vững ý nghĩa xác suất và bản chất xấp xỉ Laplace mà còn tự triển khai trọn vẹn bước biến đổi từ ma trận Hessian sang xấp xỉ BIC (tách $|NB| = N^M|B|$) mà sách chỉ nhắc vắn tắt.
 >
 > **✓ Strengths**
-> - Giải thích rất cặn kẽ và chính xác việc áp dụng xấp xỉ Laplace từ dạng tích phân chuẩn hóa $Z$ sang model evidence.
-> - Chứng minh chặt chẽ tại sao $\mathbf{A}$ tương đương với $-\nabla^2 \ln f(\boldsymbol{\theta}_{\text{MAP}}|\mathcal{D})$ bằng cách khai triển quy tắc Bayes.
-> - Tự diễn giải xuất sắc bước chuyển từ $\ln|\mathbf{A}|$ sang $M\ln N$ qua tính chất định thức $|N\mathbf{B}| = N^M |\mathbf{B}|$, giúp làm sáng tỏ nguồn gốc của tiêu chuẩn BIC.
+> - Giải thích rất rõ ràng vì sao cực đại của g(θ) chính là θ_MAP thông qua hằng số chuẩn hóa của phân phối hậu nghiệm.
+> - Chứng minh chi tiết việc triệt tiêu số hạng f(𝒟) khi lấy đạo hàm cấp hai đối với θ để dẫn tới biểu thức Hessian của log posterior.
+> - Tự diễn giải xuất sắc xuất xứ của số hạng -(1/2)M ln N bằng cách phân tích ma trận Hessian thành N × B và sử dụng tính chất định thức det(c A) = c^M det(A).
 >
 > **💡 Deeper notes**
-> - Để số hạng $\ln|\mathbf{B}|$ bị chặn và đóng vai trò như một hằng số $O(1)$ khi so với $M\ln N$, sách có đưa ra giả định rằng ma trận Hessian phải có hạng đầy đủ (full rank), tức $|\mathbf{B}| > 0$ và khả nghịch.
+> - Để tích phân Laplace hội tụ và xấp xỉ Gauss có nghĩa, ma trận Hessian âm A không chỉ cần full rank (det ≠ 0) mà còn phải là ma trận xác định dương (positive definite), tương ứng với việc θ_MAP là điểm cực đại thực sự.
 
 **🔗 See also:** [Occam's razor — evidence distribution over datasets](./34_bayesian_model_comparison.md#node-l55vqkg) · [Occam factor — evidence approximation (2/2): complexity penalty interpretation](./34_bayesian_model_comparison.md#node-3bm8r68) · [Property 3a — statement: factoring out a scalar from one row *(Mit 18.06)*](../mit1806_gstrang/lecture_18_properties_of_determinants.md#node-0f0k4hm) · [Definition 7.1.1 — definition *(Statistical Inference - Casella)*](../statistical_inference_casella/71_introduction.md#node-c0xbdri)
 
