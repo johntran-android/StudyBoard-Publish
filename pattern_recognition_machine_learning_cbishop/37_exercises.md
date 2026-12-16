@@ -61,7 +61,7 @@
 >
 >
 >
-> Vậy tới đây ta chỉ việc áp dụng kết quả này, để có matrix giúp chiếu v lên space spanned bởi columns của **Φ** (cái này chính là column space của **Φ** thôi, tức C(**Φ**)) sẽ là: **Φ**(**Φ**ᵀ**Φ**)⁻¹ **Φ**ᵀ.
+> Vậy tới đây ta chỉ việc áp dụng kết quả này, để có matrix giúp chiếu v lên space spanned bởi columns của 𝚽 (cái này chính là column space của 𝚽 thôi, tức C(𝚽)) sẽ là: 𝚽(𝚽ᵀ𝚽)⁻¹ 𝚽ᵀ.
 >
 >
 >
@@ -69,35 +69,35 @@
 >
 >
 >
-> \[**Φ**(**Φ**ᵀ**Φ**)⁻¹ **Φ**ᵀ\] \[**Φ**(**Φ**ᵀ**Φ**)⁻¹ **Φ**ᵀ\] 
+> \[𝚽(𝚽ᵀ𝚽)⁻¹ 𝚽ᵀ\] \[𝚽(𝚽ᵀ𝚽)⁻¹ 𝚽ᵀ\] 
 >
 >
 >
-> = **Φ**(**Φ**ᵀ**Φ**)⁻¹ **Φ**ᵀ**Φ**(**Φ**ᵀ**Φ**)⁻¹ **Φ**ᵀ
+> = 𝚽(𝚽ᵀ𝚽)⁻¹ 𝚽ᵀ𝚽(𝚽ᵀ𝚽)⁻¹ 𝚽ᵀ
 >
 >
 >
-> = **Φ I** (**Φ**ᵀ**Φ**)⁻¹ **Φ**ᵀ
+> = **Φ I** (𝚽ᵀ𝚽)⁻¹ 𝚽ᵀ
 >
 >
 >
-> = **Φ** (**Φ**ᵀ**Φ**)⁻¹ **Φ**ᵀ → đúng là PP = P
+> = 𝚽 (𝚽ᵀ𝚽)⁻¹ 𝚽ᵀ → đúng là PP = P
 >
 >
 >
-> Và Xét \[**Φ**(**Φ**ᵀ**Φ**)⁻¹ **Φ**ᵀ\]ᵀ, dùng rule (AB)ᵀ = Bᵀ Aᵀ:
+> Và Xét \[𝚽(𝚽ᵀ𝚽)⁻¹ 𝚽ᵀ\]ᵀ, dùng rule (AB)ᵀ = Bᵀ Aᵀ:
 >
 >
 >
-> = (**Φ**ᵀ)ᵀ \[**Φ**(**Φ**ᵀ**Φ**)⁻¹\]ᵀ\]
+> = (𝚽ᵀ)ᵀ \[𝚽(𝚽ᵀ𝚽)⁻¹\]ᵀ\]
 >
 >
 >
-> = **Φ** \[(**Φ**ᵀ**Φ**)⁻¹\]ᵀ **Φ**ᵀ\]
+> = 𝚽 \[(𝚽ᵀ𝚽)⁻¹\]ᵀ 𝚽ᵀ\]
 >
 >
 >
-> = **Φ** \[(**Φ**ᵀ**Φ**)⁻¹\] **Φ**ᵀ\] (do **Φ**ᵀ**Φ** đối xứng nên **(Φ**ᵀ**Φ**)⁻¹ cũng vậy.
+> = 𝚽 \[(𝚽ᵀ𝚽)⁻¹\] 𝚽ᵀ\] (do 𝚽ᵀ𝚽 đối xứng nên **(Φ**ᵀ𝚽)⁻¹ cũng vậy.
 >
 >
 >
@@ -107,15 +107,15 @@
 >
 >
 >
-> Và như vậy, công thức 3.15, tức MLE của 𝐰, 𝐰ML:\*\* = (**Φ**ᵀ**Φ**)⁻¹ **Φ**ᵀ𝐭 thì **Φw**ML sẽ là:
+> Và như vậy, công thức 3.15, tức MLE của 𝐰, 𝐰ML:\*\* = (𝚽ᵀ𝚽)⁻¹ 𝚽ᵀ𝐭 thì **Φw**ML sẽ là:
 >
 >
 >
-> **Φ**(**Φ**ᵀ**Φ**)⁻¹ **Φ**ᵀ𝐭, chính là tương ứng với p = A(AᵀA)⁻¹ Aᵀb hình chiếu của b lên C(A), thì cái này chính là hình chiếu của **t lên** C(**Φ**) chứ gì nữa.
+> 𝚽(𝚽ᵀ𝚽)⁻¹ 𝚽ᵀ𝐭, chính là tương ứng với p = A(AᵀA)⁻¹ Aᵀb hình chiếu của b lên C(A), thì cái này chính là hình chiếu của **t lên** C(𝚽) chứ gì nữa.
 >
 >
 >
-> Như vậy 𝐰ML sẽ là có vai trò như 𝐱 ở trên đó là BỘ HỆ SỐ TỔ HỢP GIÚP LINEARLY COMBINE CÁC COLUMN VECTOR CỦA **Φ** ĐỂ ĐƯỢC PROJECTION CỦA 𝐭 LÊN C(**Φ**).
+> Như vậy 𝐰ML sẽ là có vai trò như 𝐱 ở trên đó là BỘ HỆ SỐ TỔ HỢP GIÚP LINEARLY COMBINE CÁC COLUMN VECTOR CỦA 𝚽 ĐỂ ĐƯỢC PROJECTION CỦA 𝐭 LÊN C(𝚽).
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
@@ -1459,7 +1459,7 @@
 >
 >
 >
-> Đề bài muốn ta dùng kĩ thuật này để verify (xác nhận) kết quả 3.49 là f(𝐰|𝐭) = 𝒩(𝐰|𝐦N, 𝐒N) với (3.50) 𝐦N = 𝐒N{𝐒0inv 𝐦0 + β**Φ**ᵀ𝐭} và (3.51) 𝐒N⁻¹ = 𝐒0inv + β**Φ**ᵀ**Φ**
+> Đề bài muốn ta dùng kĩ thuật này để verify (xác nhận) kết quả 3.49 là f(𝐰|𝐭) = 𝒩(𝐰|𝐦N, 𝐒N) với (3.50) 𝐦N = 𝐒N{𝐒0inv 𝐦0 + β𝚽ᵀ𝐭} và (3.51) 𝐒N⁻¹ = 𝐒0inv + β𝚽ᵀ𝚽
 >
 >
 >
@@ -1583,7 +1583,7 @@
 >
 >
 >
-> Có thể thấy nó chính là ||𝐭 - **Φw**||², vì sao? vì design matrix **Φ** được define là matrix có các hàng là \[Φ(𝐱1)\]ᵀ, \[Φ(𝐱2)\]ᵀ,...\[Φ(𝐱N)\]ᵀ. Nên **Φw** chính là vector có các phần tử là \[Φ(𝐱1)\]ᵀ𝐰 (cũng là 𝐰ᵀΦ(𝐱1)), \[Φ(𝐱2)\]ᵀ𝐰,.. Và dẫn đến 𝐭 - **Φw** chính là vector có các phần tử là t1-𝐰ᵀΦ(𝐱1), t2-𝐰ᵀΦ(𝐱2),...tn-𝐰ᵀΦ(𝐱n)
+> Có thể thấy nó chính là ||𝐭 - **Φw**||², vì sao? vì design matrix 𝚽 được define là matrix có các hàng là \[Φ(𝐱1)\]ᵀ, \[Φ(𝐱2)\]ᵀ,...\[Φ(𝐱N)\]ᵀ. Nên **Φw** chính là vector có các phần tử là \[Φ(𝐱1)\]ᵀ𝐰 (cũng là 𝐰ᵀΦ(𝐱1)), \[Φ(𝐱2)\]ᵀ𝐰,.. Và dẫn đến 𝐭 - **Φw** chính là vector có các phần tử là t1-𝐰ᵀΦ(𝐱1), t2-𝐰ᵀΦ(𝐱2),...tn-𝐰ᵀΦ(𝐱n)
 >
 >
 >
@@ -1611,27 +1611,27 @@
 >
 >
 >
->  = c4 exp{-(1/2) \[(𝐭ᵀβ𝐈 - 𝐰ᵀ**Φ**ᵀβ𝐈)(𝐭 - **Φw**) + (𝐰ᵀ𝐒0inv - 𝐦0T𝐒0inv)(𝐰 - 𝐦0)\] }
+>  = c4 exp{-(1/2) \[(𝐭ᵀβ𝐈 - 𝐰ᵀ𝚽ᵀβ𝐈)(𝐭 - **Φw**) + (𝐰ᵀ𝐒0inv - 𝐦0T𝐒0inv)(𝐰 - 𝐦0)\] }
 >
 >
 >
->  = c4 exp{-(1/2) \[𝐭ᵀβ**It** - 𝐰ᵀ**Φ**ᵀβ**It** - 𝐭ᵀβ**IΦw** + 𝐰ᵀ**Φ**ᵀβ**IΦw** + 𝐰ᵀ𝐒0inv𝐰 - 𝐦0T𝐒0inv𝐰 - 𝐰ᵀ𝐒0inv𝐦0 + 𝐦0T𝐒0inv𝐦0\] }
+>  = c4 exp{-(1/2) \[𝐭ᵀβ**It** - 𝐰ᵀ𝚽ᵀβ**It** - 𝐭ᵀβ**IΦw** + 𝐰ᵀ𝚽ᵀβ**IΦw** + 𝐰ᵀ𝐒0inv𝐰 - 𝐦0T𝐒0inv𝐰 - 𝐰ᵀ𝐒0inv𝐦0 + 𝐦0T𝐒0inv𝐦0\] }
 >
 >
 >
->  = c4 exp{-(1/2) \[β𝐭ᵀ𝐭 - β𝐰ᵀ**Φ**ᵀ𝐭 - β𝐭ᵀ**Φw** + β𝐰ᵀ**Φ**ᵀ**Φw** + 𝐰ᵀ𝐒0inv𝐰 - 𝐦0T𝐒0inv𝐰 - 𝐰ᵀ𝐒0inv𝐦0 + 𝐦0T𝐒0inv𝐦0\] }
+>  = c4 exp{-(1/2) \[β𝐭ᵀ𝐭 - β𝐰ᵀ𝚽ᵀ𝐭 - β𝐭ᵀ**Φw** + β𝐰ᵀ𝚽ᵀ**Φw** + 𝐰ᵀ𝐒0inv𝐰 - 𝐦0T𝐒0inv𝐰 - 𝐰ᵀ𝐒0inv𝐦0 + 𝐦0T𝐒0inv𝐦0\] }
 >
 >
 >
->  = c4 exp{-(1/2) \[β𝐭ᵀ𝐭 - 2β𝐭ᵀ**Φw** + β𝐰ᵀ**Φ**ᵀ**Φw** + 𝐰ᵀ𝐒0inv𝐰 - 2𝐦0T𝐒0inv𝐰 + 𝐦0T𝐒0inv𝐦0\] }
+>  = c4 exp{-(1/2) \[β𝐭ᵀ𝐭 - 2β𝐭ᵀ**Φw** + β𝐰ᵀ𝚽ᵀ**Φw** + 𝐰ᵀ𝐒0inv𝐰 - 2𝐦0T𝐒0inv𝐰 + 𝐦0T𝐒0inv𝐦0\] }
 >
 >
 >
->  = c4 exp{-(1/2) \[β𝐰ᵀ**Φ**ᵀ**Φw** + 𝐰ᵀ𝐒0inv𝐰 - 2β𝐭ᵀ**Φw** - 2𝐦0T𝐒0inv𝐰 + 𝐦0T𝐒0inv𝐦0 + β𝐭ᵀ𝐭\] }
+>  = c4 exp{-(1/2) \[β𝐰ᵀ𝚽ᵀ**Φw** + 𝐰ᵀ𝐒0inv𝐰 - 2β𝐭ᵀ**Φw** - 2𝐦0T𝐒0inv𝐰 + 𝐦0T𝐒0inv𝐦0 + β𝐭ᵀ𝐭\] }
 >
 >
 >
->  = c4 exp{-(1/2) \[𝐰ᵀ\[β**Φ**ᵀ**Φ**+𝐒0inv\]𝐰 - 2(β𝐭ᵀ**Φ** + 𝐦0T𝐒0inv)𝐰 + (𝐦0T𝐒0inv𝐦0 + β𝐭ᵀ𝐭)\] } (2)
+>  = c4 exp{-(1/2) \[𝐰ᵀ\[β𝚽ᵀ𝚽+𝐒0inv\]𝐰 - 2(β𝐭ᵀ𝚽 + 𝐦0T𝐒0inv)𝐰 + (𝐦0T𝐒0inv𝐦0 + β𝐭ᵀ𝐭)\] } (2)
 >
 >
 >
@@ -1667,35 +1667,35 @@
 >
 >
 >
-> 𝐱ᵀ**Σ**inv𝐱 sẽ ứng với 𝐰ᵀ\[β**Φ**ᵀ**Φ**+𝐒0inv\]𝐰 → **Σ**inv ứng với β**Φ**ᵀ**Φ**+𝐒0inv. 
+> 𝐱ᵀ**Σ**inv𝐱 sẽ ứng với 𝐰ᵀ\[β𝚽ᵀ𝚽+𝐒0inv\]𝐰 → **Σ**inv ứng với β𝚽ᵀ𝚽+𝐒0inv. 
 >
 >
 >
-> Như vậy tới đây đã có thể kết luận inverse của covariance matrix của posterior distribution 𝐒N⁻¹ = β**Φ**ᵀ**Φ**+𝐒0inv, → đây chính là (3.51)
+> Như vậy tới đây đã có thể kết luận inverse của covariance matrix của posterior distribution 𝐒N⁻¹ = β𝚽ᵀ𝚽+𝐒0inv, → đây chính là (3.51)
 >
 >
 >
-> Tiếp - 2𝛍ᵀ**Σ**inv𝐱 sẽ khớp với - 2(β𝐭ᵀ**Φ** + 𝐦0T𝐒0inv)𝐰 → 𝛍ᵀ**Σ**inv khớp với (β𝐭ᵀ**Φ** + 𝐦0T𝐒0inv)
+> Tiếp - 2𝛍ᵀ**Σ**inv𝐱 sẽ khớp với - 2(β𝐭ᵀ𝚽 + 𝐦0T𝐒0inv)𝐰 → 𝛍ᵀ**Σ**inv khớp với (β𝐭ᵀ𝚽 + 𝐦0T𝐒0inv)
 >
 >
 >
-> ⇔ 𝛍ᵀ**Σ**inv khớp với (β𝐭ᵀ**Φ** + 𝐦0T𝐒0inv)
+> ⇔ 𝛍ᵀ**Σ**inv khớp với (β𝐭ᵀ𝚽 + 𝐦0T𝐒0inv)
 >
 >
 >
-> nên β𝐭ᵀ**Φ** + 𝐦0T𝐒0inv chính là 𝐦Nᵀ𝐒N⁻¹: β𝐭ᵀ**Φ** + 𝐦0T𝐒0inv = 𝐦Nᵀ𝐒N⁻¹
+> nên β𝐭ᵀ𝚽 + 𝐦0T𝐒0inv chính là 𝐦Nᵀ𝐒N⁻¹: β𝐭ᵀ𝚽 + 𝐦0T𝐒0inv = 𝐦Nᵀ𝐒N⁻¹
 >
 >
 >
-> ⇔ β𝐭ᵀ**Φ** + 𝐦0T𝐒0inv = 𝐦Nᵀ𝐒N⁻¹
+> ⇔ β𝐭ᵀ𝚽 + 𝐦0T𝐒0inv = 𝐦Nᵀ𝐒N⁻¹
 >
 >
 >
-> ⇔ β**Φ**ᵀ𝐭 + 𝐒0invᵀ𝐦0 = 𝐒N⁻¹ᵀ𝐦N
+> ⇔ β𝚽ᵀ𝐭 + 𝐒0invᵀ𝐦0 = 𝐒N⁻¹ᵀ𝐦N
 >
 >
 >
-> ⇔ β**Φ**ᵀ𝐭 + 𝐒0inv𝐦0 = 𝐒N⁻¹𝐦N (các covariance matrix đối xứng nên bỏ tranpose)
+> ⇔ β𝚽ᵀ𝐭 + 𝐒0inv𝐦0 = 𝐒N⁻¹𝐦N (các covariance matrix đối xứng nên bỏ tranpose)
 >
 >
 >
@@ -1703,11 +1703,11 @@
 >
 >
 >
-> ⇔ 𝐒N(β**Φ**ᵀ𝐭 + 𝐒0invᵀ𝐦0) = 𝐦N
+> ⇔ 𝐒N(β𝚽ᵀ𝐭 + 𝐒0invᵀ𝐦0) = 𝐦N
 >
 >
 >
-> **⇔ m**N = 𝐒N{𝐒0inv 𝐦0 + β**Φ**ᵀ𝐭} → Đây chính là 3.50
+> **⇔ m**N = 𝐒N{𝐒0inv 𝐦0 + β𝚽ᵀ𝐭} → Đây chính là 3.50
 >
 >
 >
