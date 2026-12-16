@@ -1,6 +1,6 @@
 # 16.3 Iterative method solve KKT system
 
-📊 **Progress:** `3` Notes | `11` Screenshots | `3` AI Reviews
+📊 **Progress:** `5` Notes | `16` Screenshots | `5` AI Reviews
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**3 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**6 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
@@ -17,6 +17,9 @@
 | | **CG applied to the reduced system** · Áp dụng CG cho hệ thu gọn | |
 | 2 | [Reduced CG — derivation: null-space formulation for x_z](#node-3dvcjcc)<br><sub>CG hệ thu gọn — thiết lập: biểu diễn bài toán theo không gian hạt nhân cho x_z</sub> | [▶ Video 1](https://www.youtube.com/watch?v=tsJJKkj2SoU)<br><sub>Làm sao dùng thuật toán CG giải hệ thu gọn của QP?</sub> |
 | 3 | [The Projected CG Method](#node-jo0nhtl) | [▶ Video 2](https://www.youtube.com/watch?v=5bPRwGjoTIs)<br><sub>Làm sao projected CG tìm x mà không cần ma trận Z?</sub> |
+| 4 | [Properties of Algorithm 16.2](#node-v2r666w) |  |
+| 5 | [Normal Equations Projection Approach](#node-9cs67rr) | [▶ Video 3](https://www.youtube.com/watch?v=KLadjw4g5PM)<br><sub>Làm sao cập nhật vector g mà không cần ma trận Z?</sub> |
+| 6 | [Augmented System Approach](#node-nix77j5) |  |
 
 ---
 
@@ -62,7 +65,7 @@
 ### Reduced CG — derivation: null-space formulation for x_z
 <sub>CG hệ thu gọn — thiết lập: biểu diễn bài toán theo không gian hạt nhân cho x_z</sub>
 
-> ▶ **Video 1/2** bắt đầu ở note này (note 2/3) · [Video 2 ↓](#node-jo0nhtl) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/3** bắt đầu ở note này (note 2/6) · [Video 2 ↓](#node-jo0nhtl) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/3eyrevo0caa.png" width="80%"></kbd></p>
 
@@ -291,7 +294,7 @@
 
 #### The Projected CG Method
 
-> ▶ **Video 2/2** bắt đầu ở note này (note 3/3) · [↑ Video 1](#node-3dvcjcc) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/3** bắt đầu ở note này (note 3/6) · [↑ Video 1](#node-3dvcjcc) · [Video 3 ↓](#node-9cs67rr) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/6oy1ysmis3q.png" width="80%"></kbd></p>
 
@@ -370,7 +373,7 @@
 >
 >
 >
-> bằng g = ZWzz⁻¹ Zᵀr = Pr 
+> bằng g = ZWzz⁻¹ Zᵀr = Pr
 >
 >
 >
@@ -492,7 +495,7 @@
 >
 >
 >
-> 16.25g:
+> Thay 16.25g:
 >
 >
 >
@@ -501,6 +504,10 @@
 >
 >
 > r_z := r_z⁺
+>
+>
+>
+> bằng g := g⁺, r := r⁺
 
 📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=5bPRwGjoTIs)
 
@@ -527,4 +534,132 @@
 <br>
 
 <a id="node-v2r666w"></a>
+
+##### Properties of Algorithm 16.2
+
+<p align="center"><kbd><img src="assets/dsmb2qp74v.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Quay lại sau
+
+> [!TIP]
+> 🤖 **AI Check** — 🔴 Critical issues — ❌ **0/100** · ✗ Fix first
+>
+> Ghi chú hiện chưa có bất kỳ nội dung nào về mặt kiến thức để đánh giá. Bạn hãy hoàn thiện phần tóm tắt hoặc ghi chép trước khi tiếp tục.
+>
+> **🔴 Critical issues**
+>
+> **1.** *"Quay lại sau"*
+>
+> Chưa có nội dung ghi chép hay xử lý kiến thức nào từ tài liệu tham khảo.
+>
+
+<br>
+
+<a id="node-9cs67rr"></a>
+
+###### Normal Equations Projection Approach
+
+> ▶ **Video 3/3** bắt đầu ở note này (note 5/6) · [↑ Video 2](#node-jo0nhtl) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
+<p align="center"><kbd><img src="assets/b7vck135dzv.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/7ohxw9qnyn5.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Đại khái là, trong 16.2, ta đã loại bỏ hết nhu cầu cần tính toán với Z, trừ một chỗ: Matrix P. Cụ thể là ta cần dùng P = Z(ZᵀHZ)⁻¹Zᵀ trong bước update g⁺: g⁺ := Pr⁺
+>
+>
+>
+> Thế thì, đại ý là, dù công thức P được xây dựng có dính Z, nhưng ta ko cần tính tường minh P, mà có thể tính ra P r⁺.
+>
+>
+>
+> Để thấy rõ, ta sẽ xét trường hợp dùng H = 𝐈 (vốn là theo note trước, có thể dùng matrix diag(|Gii|) hoặc I):
+>
+>
+>
+> khi đó,  P = Z(ZᵀHZ)⁻¹Zᵀ (trong sách kí hiệu P_I) sẽ bằng:
+>
+>
+>
+> P = Z(ZᵀHZ)⁻¹Zᵀ = Z(ZᵀZ)⁻¹Zᵀ
+>
+>
+>
+> Từ 1806 đã hiểu, matrix chiếu lên C(A) là A(AᵀA)⁻¹Aᵀ. Nên P = Z(ZᵀZ)⁻¹Zᵀ chính là matrix chiếu lên C(Z), mà Z là nullspace basis matrix của A, nên dĩ nhiên C(Z) chính là N(A) ⇒ P = Z(ZᵀZ)⁻¹Zᵀ là matrix chiếu lên N(A).
+>
+>
+>
+> Và cũng đã học trong bài 16 MIT 1806: Nếu P là matrix chiếu lên subspace thì I - P là matrix chiếu lên orthogonal complement subspace của subspace đó.
+>
+>
+>
+> Mà N(A) với rowspace C(Aᵀ) là cặp bù trực giao, nên ta nếu ta có P là matrix chiếu lên C(Aᵀ) thì I - P là matrix chiếu lên N(A), từ đó ko cần dùng công thức Z(ZᵀZ)⁻¹Zᵀ:
+>
+>
+>
+> Và matrix chiếu lên C(Aᵀ) là Aᵀ(AAᵀ)⁻¹A, nên P_I = Z(ZᵀZ)⁻¹Zᵀ = I - Aᵀ(AAᵀ)⁻¹A
+>
+>
+>
+> Vậy, bước tính g⁺ có thể tính bởi:
+>
+>
+>
+> g⁺ := Pr⁺ = (I - Aᵀ(AAᵀ)⁻¹A)r⁺ = r⁺ - Aᵀ(AAᵀ)⁻¹Ar⁺
+>
+>
+>
+> ---
+>
+>
+>
+> Và với cái này, ta sẽ tính như sau:
+>
+>
+>
+> Đặt v⁺ = (AAᵀ)⁻¹Ar⁺, ⇔ (AAᵀ)v⁺ = Ar⁺.
+>
+>
+>
+> (từ đó g⁺ := r⁺ - Aᵀv⁺)
+>
+>
+>
+> Vậy, để có v⁺, đầu tiên ta giải hệ (AAᵀ)v⁺ = Ar⁺, dùng Cholesky factor.
+>
+>
+>
+> Giải xong, có v⁺, ta mới thế vào công thức g⁺ := r⁺ - Aᵀv⁺, để update g⁺.
+>
+>
+>
+> Có thể thấy hoàn toàn chẳng đụng gì đến matrix Z. Cách này gọi là normal equation approach.
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=KLadjw4g5PM)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, kết nối kiến thức đại số tuyến tính về không gian bù trực giao để giải thích công thức phép chiếu một cách trực quan, mạch lạc và chính xác.
+>
+> **✓ Strengths**
+> - Giải thích rất sáng rõ bản chất hình học của P_I bằng quan hệ bù trực giao giữa N(A) và C(A^T) từ kiến thức nền tảng MIT 18.06.
+> - Trình bày chuẩn xác quy trình giải hệ chuẩn tắc (AA^T)v^+ = Ar^+ bằng phân tích Cholesky để tính g^+ mà không cần tìm cơ sở Z.
+>
+> **💡 Deeper notes**
+> - Biểu thức phép chiếu A^T(AA^T)^(-1)A và việc giải hệ bằng Cholesky ngầm giả định ma trận ràng buộc A có đủ hạng hàng (full row rank) để AA^T khả nghịch và đối xứng xác định dương.
+
+<br>
+
+<a id="node-nix77j5"></a>
+
+###### Augmented System Approach
+
+<p align="center"><kbd><img src="assets/wv2e68y0i3r.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/7ohxw9qnyn5.png" width="80%"></kbd></p>
+
+<br>
 
