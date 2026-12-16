@@ -426,7 +426,7 @@
 >
 >
 >
-> Rồi, ý sau cũng ko khó hiểu, y(𝐱, 𝐰) = w0 + Σj=1:M-1 wj × Φj(𝐱), thì sẽ thuận tiện hơn nếu ta đặt Φ0(𝐱) = 1, để w0 + Σj=1:M-1 wj × Φj(𝐱) = w0 × Φ0(𝐱) + Σj=1:M-1 wj × Φj(𝐱) = Σj=0:M-1 wj × Φj(𝐱), và dễ thấy, nếu đặt 𝐰 = \[w0, ....wM-1\]ᵀ và **Φ** = (Φ0(𝐱), ...ΦM-1(𝐱)), thì cái cụm trên chính là dot product của chúng 𝐰ᵀ**Φ**(𝐱)
+> Rồi, ý sau cũng ko khó hiểu, y(𝐱, 𝐰) = w0 + Σj=1:M-1 wj × Φj(𝐱), thì sẽ thuận tiện hơn nếu ta đặt Φ0(𝐱) = 1, để w0 + Σj=1:M-1 wj × Φj(𝐱) = w0 × Φ0(𝐱) + Σj=1:M-1 wj × Φj(𝐱) = Σj=0:M-1 wj × Φj(𝐱), và dễ thấy, nếu đặt 𝐰 = \[w0, ....wM-1\]ᵀ và 𝚽 = (Φ0(𝐱), ...ΦM-1(𝐱)), thì cái cụm trên chính là dot product của chúng 𝐰ᵀ𝚽(𝐱)
 >
 >
 >
