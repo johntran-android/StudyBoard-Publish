@@ -1792,6 +1792,8 @@ W(𝐱) = argmax_θ L(θ|𝐱)"*
 > **💡 Deeper notes**
 > - Khi viết dạng $Y_i = \alpha + \beta x_i + \epsilon_i$, các $\epsilon_i$ cần nhấn mạnh tính cùng phân phối (identically distributed) ngoài tính độc lập (i.i.d.), nhằm đảm bảo tính đồng nhất phương sai (homoscedasticity) $\sigma^2$ xuyên suốt mọi $x_i$.
 
+**🔗 See also:** [Section 1.3 Probabilistic Interpretation *(CS229_Stanford)*](../cs229_stanford/1_linear_regression.md#node-egifnud)
+
 <br>
 
 <a id="node-q4wudzl"></a>
