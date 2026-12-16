@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**9 note · 7 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**9 note · 6 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
@@ -19,14 +19,14 @@
 | 5 | [Matrix Derivatives for Normal Equations](#node-pnl1rq5) | [▶ Video 4](https://www.youtube.com/watch?v=kcJ_nArR8b4)<br><sub>Làm sao dùng vi phân ma trận để tìm nghiệm normal equation?</sub> |
 | 6 | [Least-Squares Cost Function](#node-szwyc05) | [▶ Video 5](https://www.youtube.com/watch?v=joRr5-iQwSc)<br><sub>Tại sao chiếu y lên không gian cột suy ra normal equation?</sub> |
 | 7 | [1.3 Probabilistic interpretation](#node-zprj43m) |  |
-| 8 | [Section 1.3 Probabilistic Interpretation](#node-egifnud) | [▶ Video 6](https://www.youtube.com/watch?v=tn2S3jAE-U8) · [▶ Video 7](https://www.youtube.com/watch?v=gmMGJ9dlX0A)<br><sub>Vì sao hồi quy tuyến tính dùng tổng bình phương sai số?</sub> |
+| 8 | [Section 1.3 Probabilistic Interpretation](#node-egifnud) | [▶ Video 6](https://www.youtube.com/watch?v=gmMGJ9dlX0A)<br><sub>Vì sao hồi quy tuyến tính dùng tổng bình phương sai số?</sub> |
 | 9 | [Maximum Likelihood Estimation](#node-7979yen) |  |
 
 ---
 
 <a id="node-lgqrv79"></a>
 
-> ▶ **Video 1/7** bắt đầu ở note này (note 1/9) · [Video 2 ↓](#node-hysxlho) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/6** bắt đầu ở note này (note 1/9) · [Video 2 ↓](#node-hysxlho) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/m28vml7cyeh.png" width="80%"></kbd></p>
 
@@ -171,7 +171,7 @@
 
 ## 1.1 LMS Algorithm
 
-> ▶ **Video 2/7** bắt đầu ở note này (note 2/9) · [↑ Video 1](#node-lgqrv79) · [Video 3 ↓](#node-y3hhliw) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/6** bắt đầu ở note này (note 2/9) · [↑ Video 1](#node-lgqrv79) · [Video 3 ↓](#node-y3hhliw) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/752vt6ztp19.png" width="80%"></kbd></p>
 
@@ -400,7 +400,7 @@
 
 ### Batch Gradient Descent Fitting
 
-> ▶ **Video 3/7** bắt đầu ở note này (note 3/9) · [↑ Video 2](#node-hysxlho) · [Video 4 ↓](#node-pnl1rq5) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 3/6** bắt đầu ở note này (note 3/9) · [↑ Video 2](#node-hysxlho) · [Video 4 ↓](#node-pnl1rq5) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/my0s7xs4sgp.png" width="80%"></kbd></p>
 
@@ -447,7 +447,7 @@
 
 ### Matrix Derivatives for Normal Equations
 
-> ▶ **Video 4/7** bắt đầu ở note này (note 5/9) · [↑ Video 3](#node-y3hhliw) · [Video 5 ↓](#node-szwyc05) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 4/6** bắt đầu ở note này (note 5/9) · [↑ Video 3](#node-y3hhliw) · [Video 5 ↓](#node-szwyc05) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/qb8iqpvfolc.png" width="80%"></kbd></p>
 
@@ -615,7 +615,7 @@
 
 #### Least-Squares Cost Function
 
-> ▶ **Video 5/7** bắt đầu ở note này (note 6/9) · [↑ Video 4](#node-pnl1rq5) · [Video 6 ↓](#node-egifnud) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 5/6** bắt đầu ở note này (note 6/9) · [↑ Video 4](#node-pnl1rq5) · [Video 6 ↓](#node-egifnud) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/qr9megh95tl.png" width="80%"></kbd></p>
 
@@ -700,7 +700,7 @@
 
 ### Section 1.3 Probabilistic Interpretation
 
-> ▶ **Video 6–7/7** bắt đầu ở note này (note 8/9) · [↑ Video 5](#node-szwyc05) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 6/6** bắt đầu ở note này (note 8/9) · [↑ Video 5](#node-szwyc05) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/3v58uq600bq.png" width="80%"></kbd></p>
 
@@ -875,9 +875,7 @@
 >
 > ⇒ 𝒩(yi|𝛉ᵀ𝐱i, σ²) = 1/√(2πσ²) exp{-(yi - 𝛉ᵀ𝐱i)²/2σ²}
 
-📹 Video 1: [Section 1.3 Probabilistic Interpretation](https://www.youtube.com/watch?v=tn2S3jAE-U8)
-
-📹 Video 2: [Vì sao hồi quy tuyến tính dùng tổng bình phương sai số?](https://www.youtube.com/watch?v=gmMGJ9dlX0A)
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=gmMGJ9dlX0A)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
