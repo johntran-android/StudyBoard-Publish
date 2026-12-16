@@ -238,11 +238,11 @@
 >
 >
 >
-> Và Φ(𝐱i) thành các **hàng** của matrix **Φ** (đây chính là design matrix bữa trước) thì **Φ**ᵀ là matrix có các cột là Φ(𝐱i) và matrix có các cột là 𝐖ᵀΦ(𝐱1), 𝐖ᵀΦ(𝐱2)... chính là 𝐖ᵀ **Φ**ᵀ vì theo MIᵀ 1806, 𝐖ᵀ **Φ**ᵀ sẽ có cột i là 𝐖ᵀ \[cột i của **Φ**ᵀ\].
+> Và Φ(𝐱i) thành các **hàng** của matrix 𝚽 (đây chính là design matrix bữa trước) thì 𝚽ᵀ là matrix có các cột là Φ(𝐱i) và matrix có các cột là 𝐖ᵀΦ(𝐱1), 𝐖ᵀΦ(𝐱2)... chính là 𝐖ᵀ 𝚽ᵀ vì theo MIᵀ 1806, 𝐖ᵀ 𝚽ᵀ sẽ có cột i là 𝐖ᵀ \[cột i của 𝚽ᵀ\].
 >
 >
 >
-> Vậy matrix có các cột là 𝐭i - 𝐖ᵀΦ(𝐱i) chính là matrix 𝐓ᵀ - 𝐖ᵀ **Φ**ᵀ, tức (𝐓 - **ΦW**)ᵀ. Và như vậy 𝐌 = (𝐓 - **ΦW**)ᵀ. Và objective = tr(𝐌ᵀ𝐌) = tr((𝐓 - **ΦW**)(𝐓 - **ΦW**)ᵀ)
+> Vậy matrix có các cột là 𝐭i - 𝐖ᵀΦ(𝐱i) chính là matrix 𝐓ᵀ - 𝐖ᵀ 𝚽ᵀ, tức (𝐓 - **ΦW**)ᵀ. Và như vậy 𝐌 = (𝐓 - **ΦW**)ᵀ. Và objective = tr(𝐌ᵀ𝐌) = tr((𝐓 - **ΦW**)(𝐓 - **ΦW**)ᵀ)
 >
 >
 >
@@ -254,19 +254,19 @@
 >
 >
 >
-> tr((𝐓 - **ΦW**)ᵀ(𝐓 - **ΦW**) = tr((𝐓ᵀ - 𝐖ᵀ**Φ**ᵀ)(𝐓 - **ΦW**) = tr((𝐓ᵀ𝐓 - 𝐖ᵀ**Φ**ᵀ𝐓 - 𝐓ᵀ**ΦW** + 𝐖ᵀ**Φ**ᵀ**ΦW**)
+> tr((𝐓 - **ΦW**)ᵀ(𝐓 - **ΦW**) = tr((𝐓ᵀ - 𝐖ᵀ𝚽ᵀ)(𝐓 - **ΦW**) = tr((𝐓ᵀ𝐓 - 𝐖ᵀ𝚽ᵀ𝐓 - 𝐓ᵀ**ΦW** + 𝐖ᵀ𝚽ᵀ**ΦW**)
 >
 >
 >
-> = tr(𝐓ᵀ𝐓 - 2𝐓ᵀ**ΦW** + 𝐖ᵀ**Φ**ᵀ**ΦW**)
+> = tr(𝐓ᵀ𝐓 - 2𝐓ᵀ**ΦW** + 𝐖ᵀ𝚽ᵀ**ΦW**)
 >
 >
 >
-> = tr(𝐓ᵀ**T)** - 2tr(𝐓ᵀ**ΦW**) + tr(𝐖ᵀ**Φ**ᵀ**ΦW**) (dùng tính liearity của trace)
+> = tr(𝐓ᵀ**T)** - 2tr(𝐓ᵀ**ΦW**) + tr(𝐖ᵀ𝚽ᵀ**ΦW**) (dùng tính liearity của trace)
 >
 >
 >
-> ⇨ d/d𝐖 objective = -2d/d𝐖 \[tr(𝐓ᵀ**ΦW**)\] + d/d𝐖 tr(𝐖ᵀ**Φ**ᵀ**ΦW**)
+> ⇨ d/d𝐖 objective = -2d/d𝐖 \[tr(𝐓ᵀ**ΦW**)\] + d/d𝐖 tr(𝐖ᵀ𝚽ᵀ**ΦW**)
 >
 >
 >
@@ -278,39 +278,39 @@
 >
 >
 >
-> Áp dụng vào đây ta sẽ có d/d𝐖 \[tr(𝐓ᵀ**ΦW**)\] = (𝐓ᵀ**Φ**)ᵀ = **Φ**ᵀ𝐓.
+> Áp dụng vào đây ta sẽ có d/d𝐖 \[tr(𝐓ᵀ**ΦW**)\] = (𝐓ᵀ𝚽)ᵀ = 𝚽ᵀ𝐓.
 >
 >
 >
-> Còn d/d𝐖 tr(𝐖ᵀ**Φ**ᵀ**ΦW**) thì dài dòng hơn, tí ta sẽ quay lại, = 2**Φ**ᵀ**ΦW**
+> Còn d/d𝐖 tr(𝐖ᵀ𝚽ᵀ**ΦW**) thì dài dòng hơn, tí ta sẽ quay lại, = 2𝚽ᵀ**ΦW**
 >
 >
 >
-> Vậy gradient = -2**Φ**ᵀ𝐓 + 2**Φ**ᵀ**ΦW**
+> Vậy gradient = -2𝚽ᵀ𝐓 + 2𝚽ᵀ**ΦW**
 >
 >
 >
-> gradient = 0 ⇔ -2**Φ**ᵀ𝐓 + 2**Φ**ᵀ**ΦW** = 0 ⇔ **Φ**ᵀ**ΦW** = **Φ**ᵀ𝐓
+> gradient = 0 ⇔ -2𝚽ᵀ𝐓 + 2𝚽ᵀ**ΦW** = 0 ⇔ 𝚽ᵀ**ΦW** = 𝚽ᵀ𝐓
 >
 >
 >
-> ⇔ 𝐖ML = \[**Φ**ᵀ**Φ**\]⁻¹**Φ**ᵀ𝐓 → 3.34
+> ⇔ 𝐖ML = \[𝚽ᵀ𝚽\]⁻¹𝚽ᵀ𝐓 → 3.34
 >
 >
 >
->  và như vậy các cột của 𝐖, tức 𝐰i sẽ chính là \[**Φ**ᵀ**Φ**\]⁻¹**Φ**ᵀ𝐭i
+>  và như vậy các cột của 𝐖, tức 𝐰i sẽ chính là \[𝚽ᵀ𝚽\]⁻¹𝚽ᵀ𝐭i
 >
 >
 >
-> với việc bữa trước mình đã nói về pseudo matrix, \[**Φ**ᵀ**Φ**\]⁻¹**Φ**ᵀ, tức left inverse của **Φ**, thì ta hiểu vì sao kết quả 3.35 ghi là 𝐰i = **Φ**^(+) 𝐭i
+> với việc bữa trước mình đã nói về pseudo matrix, \[𝚽ᵀ𝚽\]⁻¹𝚽ᵀ, tức left inverse của 𝚽, thì ta hiểu vì sao kết quả 3.35 ghi là 𝐰i = 𝚽^(+) 𝐭i
 >
 >
 >
-> Và như vậy nhận định quan trọng là: Đại khái là, hóa ra, việc ta chuyển thành bài toán predict vector 𝐭 gồm các t1,...tK độc lập thì hóa ra solution (ML estimator) chỉ là: Thay vì kết quả ta có vector 𝐰ML = **Φ**^(+) 𝐭, thì nay ta có K vector 𝐰ML_i = **Φ**^(+) 𝐭i. Tức là, chúng hoàn toàn tách biệt (decouple), chứ không dính với nhau, dẫn tới giống như là ta giải nhiều bài toán predict t1, t2,..riêng với input là chỉ dùng chung Φ(𝐱) và với các vector wi tương ứng.
+> Và như vậy nhận định quan trọng là: Đại khái là, hóa ra, việc ta chuyển thành bài toán predict vector 𝐭 gồm các t1,...tK độc lập thì hóa ra solution (ML estimator) chỉ là: Thay vì kết quả ta có vector 𝐰ML = 𝚽^(+) 𝐭, thì nay ta có K vector 𝐰ML_i = 𝚽^(+) 𝐭i. Tức là, chúng hoàn toàn tách biệt (decouple), chứ không dính với nhau, dẫn tới giống như là ta giải nhiều bài toán predict t1, t2,..riêng với input là chỉ dùng chung Φ(𝐱) và với các vector wi tương ứng.
 >
 >
 >
-> Và như vậ ta chỉ cần chuẩn bị matrix **Φ**^(+) để rồi lần lượt nhân với 𝐭i để có 𝐰ML_i.
+> Và như vậ ta chỉ cần chuẩn bị matrix 𝚽^(+) để rồi lần lượt nhân với 𝐭i để có 𝐰ML_i.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
