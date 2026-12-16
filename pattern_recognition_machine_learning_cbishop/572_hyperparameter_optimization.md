@@ -1,6 +1,6 @@
 # 5.7.2 Hyperparameter optimization
 
-📊 **Progress:** `1` Notes | `4` Screenshots | `1` AI Reviews
+📊 **Progress:** `2` Notes | `4` Screenshots | `2` AI Reviews
 
 ---
 
@@ -32,338 +32,6 @@
 <p align="center"><kbd><img src="assets/g6o97ou5wip.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Model là gì?
->
-> Model?
->
->
->
-> Giả định về phân phối của dữ liệu mà mình có.
->
->
->
-> (𝐱1, t1), (𝐱2, t2),....(𝐱n, tn)
->
->
->
-> 𝐱1, 𝐱2 ...là các vector đã biết
->
->
->
-> t1, t2,...là observed values của T1, T2,....Tn. (conditional independence) độc lập.
->
->
->
-> Ti \~ 𝒩(μ(𝐱i, 𝐰), 1/β1)
->
->
->
-> μ(𝐱i, 𝐰) = 𝐰ᵀφ(𝐱i): Linear regression model
->
->
->
-> μ(𝐱i, 𝐰) = y(𝐰, 𝐱i): Neural network regression model
->
->
->
-> 𝐰: chọn p(𝐰) \~ 𝒩(𝟎, (1/α) 𝐈)
->
->
->
-> ℳ1: α1, β1
->
->
->
-> ℳ2: α2, β2
->
->
->
-> Model evidence / marginal likelihood
->
->
->
-> Likelihood: L(𝐰|𝒟) = p(𝒟|𝐰) = p(t1,t2,....|𝐰,𝐱1,𝐱2,..)
->
->
->
-> Joint pdf p(t1,t2,...|𝐰,𝐱1,𝐱2,..) = Πi p(ti|𝐰,𝐱i)
->
->
->
-> L(𝐰|𝒟)|𝐰=𝐰1: độ hợp lí của 𝐰1
->
->
->
-> L(𝐰|𝒟)|𝐰=𝐰2: độ hợp lí của 𝐰2 
->
->
->
-> 𝐰ML: maximum likelihood estimate
->
->
->
-> ℳ1 vs ℳ2
->
->
->
-> Model evidence / Marginal Likelihood: L(ℳ|𝒟) = p(𝒟|ℳ)
->
->
->
-> L(ℳ|𝒟)|ℳ=ℳ1 = p(𝒟|ℳ1) = ∫p(t1,t2,..|𝐱1,𝐱1,𝐰,β1)p(𝐰|α1) d𝐰
->
->
->
-> L(ℳ|𝒟)|ℳ=ℳ2 = p(𝒟|ℳ1) = ∫p(t1,t2,..|𝐱1,𝐱1,𝐰,β2)p(𝐰|α2) d𝐰
->
->
->
-> p(𝒟|α,β) = ∫p(𝒟|𝐰,β) p(𝐰|α) d𝐰
->
->
->
-> L(ℳ(α2,β2)|𝒟) = p(𝒟|α2,β2) 
->
->
->
-> p(𝒟|α,β) = ∫p(𝒟|𝐰,β) p(𝐰|α) d𝐰
->
->
->
-> X, Y: f(x|y) = f(x, y)/f(y) = f(y|x)f(x)/f(y)
->
->
->
-> f(x|y) = f(y|x)f(x)/f(y)
->
->
->
-> ∫f(x|y)dx = 1 ⇔ ∫f(y|x)f(x)/f(y)dx = 1 ⇔ (1/f(y))∫f(y|x)f(x)dx = 1
->
->
->
-> ⇔ ∫f(y|x)f(x)dx = f(y) ⇒ f(y) = normalizing constant của f(y|x)f(x)
->
->
->
-> f(y|x)f(x), c = ∫f(y|x)f(x)dx = f(y)
->
->
->
-> g(x) = exp(-x²)
->
->
->
-> h(x) = g(x)/c ≥ 0
->
->
->
-> ∫\[g(x)/c\]dx = 1 ⇔ (1/c) ∫g(x)dx = 1 ⇔ c = ∫g(x)dx
->
->
->
-> g(x) ≥ 0, c =∫g(x)dx
->
->
->
-> f(y|x)f(x): c = f(y) =∫f(y|x)f(x)dx
->
->
->
-> p(𝒟) = ∫p(𝒟|𝐰) p(𝐰) d𝐰
->
->
->
-> p(𝒟) chính là normalizing constant p(𝒟|𝐰) p(𝐰)
->
->
->
-> f(𝐳), thì normarling constant Z ≈ f(𝐳0) (2π)^(M/2) / √|A|
->
->
->
-> f(𝐰) = p(𝒟|𝐰) p(𝐰), thì n.c ≈ p(𝒟|𝐰MAP) p(𝐰MAP) (2π)^(W/2) / √|A|
->
->
->
-> p(𝒟|α, β) ≈ p(𝒟|𝐰MAP,β) p(𝐰MAP|α) (2π)^(W/2) / √|A|
->
->
->
-> ln p(𝒟|α, β) ≈ ln \[p(𝒟|𝐰MAP,β) p(𝐰MAP|α) (2π)^(W/2) / √|A|\]
->
->
->
-> ln p(𝒟|α, β) ≈ ln \[p(𝒟|𝐰MAP,β) p(𝐰MAP|α) (2π)^(W/2) / √|A|\]
->
->
->
-> ln p(𝒟|α, β) ≈ ln \[p(𝒟|𝐰MAP,β)\] + ln p(𝐰MAP|α) + ln (2π)^(W/2) - ln √|A|\]
->
->
->
-> ---
->
->
->
-> Xét p(𝒟|𝐰MAP,β)
->
->
->
-> p(𝒟|𝐰,β) = p(t1,t2,..|𝐱1,𝐱2,..𝐰,β)
->
->
->
-> ⇒ p(𝒟|𝐰MAP,β) = p(t1,t2,..|𝐱1,𝐱2,..𝐰,β)|𝐰=𝐰MAP
->
->
->
-> = Πi p(ti|𝐰,𝐱i,β)|𝐰=𝐰MAP
->
->
->
-> (Ti \~ 𝒩(y(𝐰,𝐱i), β⁻¹)  = p(ti|𝐰,𝐱i,β) = 𝒩(ti|y(𝐰,𝐱i), β⁻¹)
->
->
->
-> = 1/√(2πβ⁻¹) exp{-(ti-y(𝐰,𝐱i))²/2β⁻¹}
->
->
->
-> = Πi 𝒩(ti|y(𝐰,𝐱i), β⁻¹)|𝐰=𝐰MAP
->
->
->
-> = Πi \[1/√(2πβ⁻¹) exp{-(ti-y(𝐰MAP,𝐱i))²/2β⁻¹}\]
->
->
->
-> ⇒ ln \[p(𝒟|𝐰MAP,β)\] = ln {Πi \[1/√(2πβ⁻¹) exp{-(ti-y(𝐰MAP,𝐱i))²/2β⁻¹}\]}
->
->
->
-> Áp dụng tính chất ln AB = ln A + ln B
->
->
->
-> = Σi ln \[1/√(2πβ⁻¹) exp{-(ti-y(𝐰MAP,𝐱i))²/2β⁻¹}\]
->
->
->
-> = Σi { ln \[1/√(2πβ⁻¹)\] + ln exp{-(ti-y(𝐰MAP,𝐱i))²/2β⁻¹} }
->
->
->
-> = Σi ln \[1/√(2πβ⁻¹)\] + Σi ln exp{-(ti-y(𝐰MAP,𝐱i))²/2β⁻¹} 
->
->
->
-> = Σi ln \[(2πβ⁻¹)^(-1/2)\] + Σi ln exp{-(ti-y(𝐰MAP,𝐱i))²/2β⁻¹} 
->
->
->
-> ln a^x = x ln a
->
->
->
-> = (-1/2) Σi ln (2πβ⁻¹) + Σi {-(ti-y(𝐰MAP,𝐱i))²/2β⁻¹} 
->
->
->
-> = (-1/2) Σi ln (2π) + (1/2) Σi ln(β) + (-β/2) Σi (ti-y(𝐰MAP,𝐱i))²
->
->
->
-> = (-N/2) ln (2π) + (N/2) ln(β) - (β/2) Σi (ti-y(𝐰MAP,𝐱i))²
->
->
->
-> ---
->
->
->
-> Xét ln p(𝐰MAP|α)
->
->
->
-> Ta có: p(𝐰|α) \~ 𝒩(𝟎, (1/α) 𝐈)
->
->
->
-> 𝒩(𝐱|𝛍, 𝚺) = (2π)^(-D/2) |det 𝚺|^(-1/2) exp\[-(1/2)(𝐱 - 𝛍)ᵀ 𝚺⁻¹(𝐱 - 𝛍)\]
->
->
->
-> ⇒ 𝒩(𝐰|𝟎, (1/α) 𝐈) = (2π)^(-W/2) |det 𝚺|^(-1/2) exp\[-(1/2)𝐰ᵀ 𝚺⁻¹𝐰\]
->
->
->
-> det |(1/α) 𝐈| = (1/α)^W = α^(-W)
->
->
->
->  = (2π)^(-W/2) (α^(W/2)) exp\[-(α/2)𝐰ᵀ𝐰\]
->
->
->
-> = ln {(2π)^(-W/2) (α^(W/2)) exp\[-(α/2)𝐰MAPᵀ𝐰MAP\]}
->
->
->
-> = ln (2π)^(-W/2) + ln (α^(W/2)) + ln exp\[-(α/2)𝐰MAPᵀ𝐰MAP\]
->
->
->
-> = (-W/2) ln (2π) + (W/2) ln (α) -(α/2)𝐰MAPᵀ𝐰MAP
->
->
->
->
->
-> ---
->
->
->
-> Thay vào:
->
->
->
-> ln p(𝒟|α, β) ≈ ln \[p(𝒟|𝐰MAP,β)\] + ln p(𝐰MAP|α) + ln (2π)^(W/2) - ln √|A|\]
->
->
->
-> = (-N/2) ln (2π) + (N/2) ln(β) - (β/2) Σi (ti-y(𝐰MAP,𝐱i))² 
->
->
->
-> \+  (-W/2) ln (2π) + (W/2) ln (α) -(α/2)𝐰MAPᵀ𝐰MAP + ln (2π)^(W/2) - ln √|A|\]
->
->
->
->
->
-> = - (β/2) Σi (ti-y(𝐰MAP,𝐱i))² - (α/2)𝐰MAPᵀ𝐰MAP - ln √|A|\] + (W/2) ln (α)  + (N/2) ln(β) + (-N/2) ln (2π)
->
->
->
-> E(𝐰MAP) = (β/2) Σi (ti-y(𝐰MAP,𝐱i))² + (α/2)𝐰MAPᵀ𝐰MAP 
->
->
->
-> = - E(𝐰MAP) - ln √|A|\] + (W/2) ln (α)  + (N/2) ln(β) + (-N/2) ln (2π)
->
->
->
->
->
->
->
->
->
->
->
->
->
 > Ôn lại khái niệm model evidence, hay còn gọi là marginal likelihood.
 >
 >
@@ -606,6 +274,53 @@
 <p align="center"><kbd><img src="assets/1zhbicjy0kr.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/b6n9h3ut4hs.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> **Nối từ video trước (5.175)**
+>
+>
+>
+> ln p(D|α,β) ≃ -E(𝐰MAP) - (1/2) ln |𝐀| + (W/2) ln α + (N/2) ln β - (N/2) ln (2π)
+>
+>
+>
+> Với E(𝐰) = β/2 Σi (ti-y(𝐱i,𝐰))² + (α/2)𝐰ᵀ𝐰
+>
+> ---
+>
+>
+>
+> **Ma trận 𝐀 không phải hằng số**
+>
+>
+>
+> 𝐀 = ∇∇E(𝐰)|𝐰=𝐰MAP = α𝐈 + β𝐇 (5.166)
+>
+>
+>
+> 𝐇: Hessian của tổng bình phương sai số Σi (ti-y(𝐱i,𝐰))²/2, lấy tại 𝐰MAP.
+>
+>
+>
+> ⇒ 𝐀 chứa cả α lẫn β, nên khi cực đại hóa ln p(D|α,β) theo α, ngoài (W/2) ln α và -(α/2)𝐰MAPᵀ𝐰MAP còn phải đạo hàm cả -(1/2) ln |𝐀|.
+>
+>
+>
+> **Tự làm:** d/dα ln |𝐀| = ? (gợi ý: trị riêng của 𝐀 liên hệ thế nào với trị riêng λi của β𝐇?)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **92/100** · ✓ Move on
+>
+> Ghi chú rất tốt, liên kết chính xác công thức log-evidence (5.175) với ma trận Hessian A và nhận diện đúng các số hạng phụ thuộc vào α cần lấy đạo hàm.
+>
+> **✓ Strengths**
+> - Xác định chính xác các thành phần chứa tham số α trong hàm mục tiêu log-evidence ln p(D|α,β).
+> - Hiểu rõ ma trận A không phải hằng số đối với α và β, từ đó dẫn dắt đúng nhu cầu tính đạo hàm của ln |A|.
+> - Đặt câu hỏi gợi ý liên kết trị riêng của A với trị riêng của βH rất chuẩn xác để giải tiếp công thức (5.178) và (5.179).
+>
+> **💡 Deeper notes**
+> - Khi đạo hàm -E(w_MAP) theo α, do w_MAP là điểm cực trị của E(w) (tức ∇E(w_MAP) = 0) nên đạo hàm gián tiếp qua w_MAP triệt tiêu, chỉ còn lại -1/2 w_MAPᵀ w_MAP.
+> - Trong mạng neural phi tuyến, H tại w_MAP thực chất cũng phụ thuộc vào α (do w_MAP thay đổi theo α), nhưng khung bằng chứng (evidence framework) của MacKay/Bishop xấp xỉ bỏ qua đạo hàm dλi/dα như sách có lưu ý.
 
 **🔗 See also:** [Maximizing for α — eigenvalue decomposition setup](./352_maximizing_the_evidence_function.md#node-nc5qxnz)
 
