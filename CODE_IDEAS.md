@@ -4,6 +4,18 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 > **Luật của danh sách này:** bài tập CS229 là việc chính. Mạch code tối đa **một video mỗi tuần**, chỉ quay bài dính với thứ vừa học hoặc bài tập sắp cần, không quay cho đủ số. Cứ vài bài dữ liệu giả lại có **một bài dữ liệu thật**: tự đặt câu hỏi, tự làm sạch, tự chọn cách đo.
 
+## 🎯 Đích đến: hai project đỉnh
+
+Mạch code và bài tập assignment là giàn giáo. Đích đến là hai project tự huấn luyện, tự đánh giá, quay thành chuỗi video giải thích mọi quyết định bằng lý thuyết, làm tuần tự, không song song, không mở project hai khi project một chưa khép vòng.
+
+**Project 1 — Mô hình ngôn ngữ.** Reproduce một mô hình nhỏ có đáp án kiểm chứng (loss, perplexity), rồi biến thể tự chọn: dữ liệu tiếng Việt, bộ đánh giá tự thiết kế trước khi huấn luyện. Kết thúc bằng báo cáo đánh giá trung thực: loss, perplexity, ví dụ sinh ra, điểm gãy. Quay từng bước, giải thích mọi quyết định: tokenizer, learning rate, kiến trúc, cách đo.
+
+**Project 2 — Mô hình diffusion.** Reproduce DDPM quy mô nhỏ, rồi biến thể tự chọn. Đánh giá bằng FID cộng kiểm tra định tính có kỷ luật. Quay từng bước, giải thích lịch nhiễu, quá trình Markov và suy luận Bayes đứng sau nó.
+
+Bayes không phải project thứ ba; nó là sợi chỉ chạy xuyên qua cả hai, trong cách đánh giá và giải thích.
+
+Thứ tự đi tới đích: assignment CS229, CS231n, CS224n là đường vào (khoảng hai tháng), mạch code một video mỗi tuần là cầu nối, bài dữ liệu thật đầu tiên ngay sau bài normal equation. Đẳng cấp của hai project này không nằm ở tên mô hình, mà ở cách làm: tự làm thật trên dữ liệu thật, hỏng thật, đo thật, và giải thích được mọi thứ bằng lý thuyết đã học. Xong cả hai là lưng vốn để đời, như cày xong Bishop và Casella.
+
 ## ▶ Bắt đầu ở đây: 5 bài
 
 | # | Bài | Vì sao trước |
