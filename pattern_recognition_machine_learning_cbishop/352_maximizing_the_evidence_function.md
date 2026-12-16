@@ -34,35 +34,35 @@
 <p align="center"><kbd><img src="assets/5jwvkqoof24.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Cùng tìm hiểu phần này. Đầu tiên gs nói ta sẽ đi maximizing model evidence f(𝐭|α, β) theo α. Ý nghĩa về model evidence này trong các note trước mình đã nói nhiều nên ko nói lại nữa cho bớt, dài nhưng có thể nói cực nhanh, rằng cái này chính là f(𝒟|**ℳ**i) là kết qủa khi đã average out f(𝒟|**ℳ**i, 𝐰) over 𝐰 \~ f(𝐰|α) và với ℳi là distribution model cụ thể sau đây: T|𝐱 \~ n(𝐰ᵀΦ(𝐱), 1/β). Nên f(𝒟|ℳi) này chính là f(𝐭|β, α,𝐗), bỏ đi (lờ đi để cho gọn bớt) thì ta có f(𝐭|α, β).
+> Cùng tìm hiểu phần này. Đầu tiên gs nói ta sẽ đi maximizing model evidence f(𝐭|α, β) theo α. Ý nghĩa về model evidence này trong các note trước mình đã nói nhiều nên ko nói lại nữa cho bớt, dài nhưng có thể nói cực nhanh, rằng cái này chính là f(𝒟|**ℳ**i) là kết qủa khi đã average out f(𝒟|**ℳ**i, 𝐰) over 𝐰 \~ f(𝐰|α) và với ℳi là distribution model cụ thể sau đây: T|𝐱 \~ n(𝐰ᵀΦ(𝐱), 1/β). Nên f(𝒟|ℳi) này chính là f(𝐭|β, α,𝐗), bỏ đi 𝐗 cho gọn bớt thì ta có f(𝐭|α, β).
 >
 >
 >
-> Thế thì trước khi đi giải bài toán tối ưu maximize over α {f(𝐭|α, β}, tức tìm α, để f(t|α, β) lớn nhất gs làm vài công tác chuẩn bị: định nghĩa ra equation (β**Φ**ᵀ**Φ**)ui = λi ui và nói với 3.81 thì 𝐀 có eigenvalues là α + λi. Thế là thế nào nhỉ?
+> Thế thì trước khi đi giải bài toán tối ưu maximize over α {f(𝐭|α, β}, tức tìm α, để f(t|α, β) lớn nhất gs làm vài công tác chuẩn bị: định nghĩa ra equation (β𝚽ᵀ𝚽)ui = λi ui và nói với 3.81 thì 𝐀 có eigenvalues là α + λi. Thế là thế nào nhỉ? 𝚽
 >
 >
 >
-> Là vầy: Theo link (Hessian of Regularized Error Function) ta thấy phần trước, ta đã đặt matrix 𝐀 = α𝐈 + β **Φ**ᵀ**Φ**. Mà (β**Φ**ᵀ**Φ**)𝐮i = λi 𝐮i ở đây chỉ đơn giản là có nghĩa là ta gọi λi và 𝐮i là eigenvalue và eigenvector tương ứng của matrix β**Φ**ᵀ**Φ** (vì như đã học trong MIᵀ 18.06, eigenvector và eigenvalue của matrix 𝐀 là scalar λ và vector thỏa **Au** = λ𝐮, mang ý nghĩa là thông qua linear transformation bởi matrix A, vector 𝐮 chỉ bị kéo giãn bởi scalar λ chứ không bị đổi hướng). Thế thì lập luận như sau:
+> Là vầy: Theo link (Hessian of Regularized Error Function) ta thấy phần trước, ta đã đặt matrix 𝐀 = α𝐈 + β 𝚽ᵀ𝚽. Mà (β𝚽ᵀ𝚽 )𝐮i = λi 𝐮i ở đây chỉ đơn giản là có nghĩa là ta gọi λi và 𝐮i là eigenvalue và eigenvector tương ứng của matrix β𝚽ᵀ𝚽 (vì như đã học trong MIᵀ 18.06, eigenvector và eigenvalue của matrix 𝐀 là scalar λ và vector thỏa **Au** = λ𝐮, mang ý nghĩa là thông qua linear transformation bởi matrix 𝐀, vector 𝐮 chỉ bị kéo giãn bởi scalar λ chứ không bị đổi hướng). Thế thì lập luận như sau:
 >
 >
 >
-> (β**Φ**ᵀ**Φ**)𝐮i = λi 𝐮i, cộng hai vế cho 𝐮i
+> (β𝚽ᵀ𝚽)𝐮i = λi 𝐮i, cộng hai vế cho α𝐮i
 >
 >
 >
-> ⇔ (β**Φ**ᵀ**Φ**)𝐮i + α𝐮i= λi 𝐮i + α 𝐮i
+> ⇔ (β𝚽ᵀ𝚽)𝐮i + α𝐮i= λi 𝐮i + α 𝐮i
 >
 >
 >
-> ⇔ (β**Φ**ᵀ**Φ** + α𝐈) 𝐮i= λi 𝐮i + α 𝐮i
+> ⇔ (β𝚽ᵀ𝚽 + α𝐈) 𝐮i= λi 𝐮i + α 𝐮i
 >
 >
 >
-> ⇔ (β**Φ**ᵀ**Φ** + α𝐈) 𝐮i= (λi + α) 𝐮i
+> ⇔ (β𝚽ᵀ𝚽 + α𝐈) 𝐮i= (λi + α) 𝐮i
 >
 >
 >
-> và với equation này, theo định nghĩa của eigenvector ta kết luận ui cũng là eigenvector của 𝐀 = β**Φ**ᵀ**Φ** + α𝐈 với eigenvalue là λi + α.
+> và với equation này, theo định nghĩa của eigenvector ta kết luận 𝐮i cũng là eigenvector của 𝐀 = β𝚽ᵀ𝚽 + α𝐈 với eigenvalue là λi + α.
 >
 >
 >
@@ -84,7 +84,7 @@
 >
 >
 >
-> d/dα ln |𝐀| = d/dα ln |β**Φ**ᵀ**Φ** + α𝐈|, có kết quả như công thức 3.88. Thử giải thích xem vì sao?
+> d/dα ln |𝐀| = d/dα ln |β𝚽ᵀ𝚽 + α𝐈|, có kết quả như công thức 3.88. Thử giải thích xem vì sao?
 >
 >
 >
@@ -114,11 +114,11 @@
 >
 >
 >
-> d/dα ln f(𝐭|α, β) = 0 
+> d/dα ln f(𝐭|α, β) = 0
 >
 >
 >
-> Thay công thức ln f(𝐭|α, β) bữa trước vào: 
+> Thay công thức ln f(𝐭|α, β) bữa trước vào:
 >
 >
 >
@@ -126,19 +126,35 @@
 >
 >
 >
-> nhớ lại E(𝐦N) = (β/2) ||𝐭 - **Φm**N||² + (α/2)(𝐦N)ᵀ𝐦N), chỉ có term sau dính tới α  
+>
+>
+> ---
 >
 >
 >
-> đang lấy đạo hàm theo α nên nhưng gì trong tổng ko dính tới α bỏ hết
+> Xét riêng đạo hàm theo α của E(𝐦N) = (β/2) ||𝐭 - 𝚽𝐦N||² + (α/2)(𝐦N)ᵀ𝐦N)
 >
 >
 >
-> ⇔ d/dα \[(M/2) ln(α) - α(𝐦N)ᵀ𝐦N - 1/2 ln |𝐀|\] = 0
+> với 𝐦N = β𝐀⁻¹ 𝚽ᵀ𝐭 
 >
 >
 >
-> ⇔ M/2α - (α/2) (𝐦N)ᵀ𝐦N - 1/2 \[Σi \[1 / (λi + α)\]\] = 0 → 3.89
+>
+>
+>
+>
+> ---
+>
+>
+>
+>
+>
+> ⇔ d/dα \[(M/2) ln(α) - (β/2) ||𝐭 - 𝚽𝐦N||² - (α/2)(𝐦N)ᵀ𝐦N - 1/2 ln |𝐀|\] = 0
+>
+>
+>
+> ⇔ M/2α - (1/2) (𝐦N)ᵀ𝐦N - 1/2 \[Σi \[1 / (λi + α)\]\] = 0 → 3.89
 >
 >
 >
@@ -160,6 +176,8 @@
 >
 > Nói thêm cái đoạn đặt γ = M - α Σi \[1 / (λi + α)\], biến đổi tí xíu:
 >
+>
+>
 > = Σi=1:M (1 - α \[1 / (λi + α)\])
 >
 >
@@ -173,29 +191,24 @@
 > [!TIP]
 > 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
 >
-> Ghi chú nắm rất chắc bản chất đại số tuyến tính và các bước biến đổi vi phân từ Bishop. Có một vài lỗi viết nhầm (typo) trong các bước trung gian và cần lưu ý thêm tính chất hàm ẩn của nghiệm.
+> Ghi chú rất chi tiết, mạch lạc và giải thích chính xác cách tìm trị riêng của ma trận A cũng như đạo hàm của log định thức. Cần lưu ý thêm rằng m_N cũng phụ thuộc vào alpha nên việc triệt tiêu đạo hàm cần giải thích qua tính chất cực trị của E(w) thay vì coi m_N là hằng số.
 >
 > **🟡 Minor issues**
 >
-> **1.** *"(βΦᵀΦ)𝐮i = λi 𝐮i, cộng hai vế cho 𝐮i ⇔ (βΦᵀΦ)𝐮i + α𝐮i= λi 𝐮i + α 𝐮i"*
+> **1.** *"đang lấy đạo hàm theo α nên nhưng gì trong tổng ko dính tới α bỏ hết"*
 >
-> Lỗi diễn đạt nhầm: người học cộng hai vế cho α𝐮i chứ không phải cộng cho 𝐮i.
->
-> **2.** *"⇔ d/dα [(M/2) ln(α) - α(𝐦N)ᵀ𝐦N - 1/2 ln |𝐀|] = 0 ⇔ M/2α - (α/2) (𝐦N)ᵀ𝐦N - 1/2 [Σi [1 / (λi + α)]] = 0 → 3.89"*
->
-> Viết nhầm hệ số khi lấy đạo hàm: Term đúng trong log-evidence là -(1/2)α 𝐦_N^T 𝐦_N, khi lấy đạo hàm theo α phải ra -(1/2) 𝐦_N^T 𝐦_N chứ không còn α ở tử số. Tuy nhiên ở bước sau nhân 2α người học lại ra đúng -α 𝐦_N^T 𝐦_N, chứng tỏ đây là lỗi gõ nhầm (typo) khi chép công thức.
+> Lập luận này chưa chặt chẽ vì thực tế vector nghiệm m_N phụ thuộc trực tiếp vào alpha thông qua m_N = beta * A^(-1) * Phi^T * t. Lý do chính xác mà số hạng đầu tiên và đạo hàm theo m_N biến mất là vì m_N là điểm cực tiểu của E(w), do đó grad_w E(w)|_{w=m_N} = 0 (theo Định lý Bao hình / Envelope Theorem), khiến đạo hàm theo hàm hợp triệt tiêu và chỉ còn lại đạo hàm riêng trực tiếp theo alpha.
 >
 >
 > **✓ Strengths**
-> - Giải thích rất sáng sủa vì sao eigenvalues của matrix A lại là (α + λi) thông qua định nghĩa biến đổi tuyến tính.
-> - Hiểu chính xác mối liên hệ giữa định thức ma trận và tích các giá trị riêng để khai triển đạo hàm ln|A|.
-> - Tự biến đổi chi tiết biểu thức của γ từ (3.90) sang (3.91) rất mạch lạc.
+> - Chứng minh rõ ràng và chính xác tại sao ma trận A có các giá trị riêng là lambda_i + alpha thông qua định nghĩa eigenvector/eigenvalue.
+> - Khai triển đạo hàm của ln|A| qua tích các giá trị riêng rất chi tiết, chặt chẽ và dễ hiểu.
+> - Biến đổi đại số để đưa M - alpha * sum(1/(lambda_i + alpha)) về dạng gọn của gamma ở công thức (3.91) rất chuẩn xác.
 >
 > **💡 Deeper notes**
-> - Về mặt kỹ thuật, 𝐦_N = β 𝐀⁻¹ Φᵀ 𝐭 cũng phụ thuộc vào α. Sở dĩ ta có thể coi như 𝐦_N là hằng số khi đạo hàm E(𝐦_N) theo α là nhờ điều kiện dừng ∇_w E(w)|_{w=𝐦_N} = 0 (theo định lý bao hình / chain rule: dE/dα = ∂E/∂α + (∇_w E)ᵀ (d𝐦_N/dα) = ∂E/∂α + 0).
-> - Công thức (3.92) α = γ / (𝐦_Nᵀ 𝐦_N) không phải là nghiệm dạng đóng (closed-form solution) vì cả γ lẫn 𝐦_N đều phụ thuộc vào α; đây là dạng phương trình điểm bất động dùng cho thuật toán lặp (fixed-point iteration).
+> - Công thức (3.92) alpha = gamma / (m_N^T m_N) không phải là nghiệm đóng (closed-form solution) mà là một phương trình ẩn (implicit equation), vì cả gamma lẫn m_N đều phụ thuộc ngược lại vào alpha. Trong thực tế Bishop dùng phương thức này để giải lặp điểm bất động (fixed-point iteration).
 
-**🔗 See also:** [Log marginal likelihood — step 1/2: completing square of error function](./351_evaluation_of_the_evidence_function.md#node-vpu7vqs) · [Lecture 21: Eigenvalues And Eigenvectors *(Mit 18.06)*](../mit1806_gstrang/lecture_21_eigenvalues_and_eigenvectors.md#node-aiwkaf3) · [Log marginal likelihood — step 2/2: gaussian integration](./351_evaluation_of_the_evidence_function.md#node-ddcs0pi) · [Maximizing for β — derivative of marginal log-likelihood](#node-l71837c) · [Iterative re-estimation — convergence and Figure 3.16](./353_effective_number_of_parameters.md#node-00gilsq) · [Exercise 3.21 — proof using eigenvalues and eigenvectors](./37_exercises.md#node-3ldsqi5)
+**🔗 See also:** [Log marginal likelihood — step 1/2: completing square of error function](./351_evaluation_of_the_evidence_function.md#node-vpu7vqs) · [Lecture 21: Eigenvalues And Eigenvectors *(Mit 18.06)*](../mit1806_gstrang/lecture_21_eigenvalues_and_eigenvectors.md#node-aiwkaf3) · [Log marginal likelihood — step 2/2: gaussian integration](./351_evaluation_of_the_evidence_function.md#node-ddcs0pi) · [Maximizing for β — derivative of marginal log-likelihood](#node-l71837c) · [Iterative re-estimation — convergence and Figure 3.16](./353_effective_number_of_parameters.md#node-00gilsq) · [Exercise 3.21 — proof using eigenvalues and eigenvectors](./37_exercises.md#node-3ldsqi5) · [Evidence Framework Alpha Estimation](./572_hyperparameter_optimization.md#node-y03z4dg)
 
 <br>
 
@@ -223,7 +236,7 @@
 >
 >
 >
-> Một điểm nữa, trong quá trình tính ta sẽ cần λi, là eigenvalue của β**Φ**ᵀ**Φ**, và ta sẽ tính eigenvalue của **Φ**ᵀ**Φ** rồi nhân β (cái này đơn giản, vì dĩ nhiên eigenvalue của β**Φ**ᵀ**Φ** = β × eigenvalue của **Φ**ᵀ**Φ**)
+> Một điểm nữa, trong quá trình tính ta sẽ cần λi, là eigenvalue của β𝚽ᵀ𝚽, và ta sẽ tính eigenvalue của 𝚽ᵀ𝚽 rồi nhân β (cái này đơn giản, vì dĩ nhiên eigenvalue của β𝚽ᵀ𝚽 = β × eigenvalue của 𝚽ᵀ𝚽)
 >
 >
 >
@@ -314,11 +327,11 @@
 >
 >
 >
-> Đến đây ta cần dλi/dβ, lập luận như sau. Xét (β**Φ**ᵀ**Φ**)𝐮i = λi 𝐮i, chia hai vế cho β, ta có **Φ**ᵀ**Φ u**i = (λi/β) 𝐮i ⇒ (λi/β) là eigenvalue của **Φ**ᵀ**Φ**, với eigenvector là 𝐮i, ta đặt scalar này là 𝐞i: ei = λi/β.
+> Đến đây ta cần dλi/dβ, lập luận như sau. Xét (β𝚽ᵀ𝚽)𝐮i = λi 𝐮i, chia hai vế cho β, ta có 𝚽ᵀ**Φ u**i = (λi/β) 𝐮i ⇒ (λi/β) là eigenvalue của 𝚽ᵀ𝚽, với eigenvector là 𝐮i, ta đặt scalar này là 𝐞i: ei = λi/β.
 >
 >
 >
-> Như vậy với ei là eigenvalue của **Φ**ᵀ**Φ**, ta có hàm λi = ei β, là hàm tuyến tính theo β vì ei chỉ là constant. Do đó dλi/dβ = ei.
+> Như vậy với ei là eigenvalue của 𝚽ᵀ𝚽, ta có hàm λi = ei β, là hàm tuyến tính theo β vì ei chỉ là constant. Do đó dλi/dβ = ei.
 >
 >
 >
@@ -382,7 +395,7 @@
 >
 >
 >
-> Tới đây nhớ lại **Φ** là design matrix có các hàng chính là Φi(𝐱)ᵀ,...ΦM(𝐱). Nên **Φm**N là vector có các phần tử là dot product của mN với các vector hàng này.
+> Tới đây nhớ lại 𝚽 là design matrix có các hàng chính là Φi(𝐱)ᵀ,...ΦM(𝐱). Nên **Φm**N là vector có các phần tử là dot product của mN với các vector hàng này.
 >
 >
 >
