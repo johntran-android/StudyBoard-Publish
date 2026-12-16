@@ -1,8 +1,22 @@
 # 5.7.2 Hyperparameter optimization
 
-📊 **Progress:** `1` Notes | `2` Screenshots | `1` AI Reviews
+📊 **Progress:** `1` Notes | `4` Screenshots | `1` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**2 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| 1 | [Section 5.7.2 Hyperparameter Optimization](#node-lp5frz3) | [▶ Video 1](https://www.youtube.com/watch?v=FXZJdWvYTa4) · [▶ Video 2](https://www.youtube.com/watch?v=zN8OKJaXohE)<br><sub>Tại sao tính model evidence phải tích phân qua trọng số w?</sub><br><sub>Dùng xấp xỉ Laplace để tính model evidence như thế nào?</sub> |
+| 2 | [Evidence Framework Alpha Estimation](#node-y03z4dg) |  |
+
+---
+
 <a id="node-wp2717r"></a>
 
 <br>
@@ -10,6 +24,8 @@
 <a id="node-lp5frz3"></a>
 
 ## Section 5.7.2 Hyperparameter Optimization
+
+> ▶ **Video 1–2/2** bắt đầu ở note này (note 1/2) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/d0vc1jhiwgf.png" width="80%"></kbd></p>
 
@@ -50,7 +66,7 @@
 >
 >
 >
-> 𝐰: chọn p(𝐰) \~ 𝒩(𝟎, (1/α1) 𝐈)
+> 𝐰: chọn p(𝐰) \~ 𝒩(𝟎, (1/α) 𝐈)
 >
 >
 >
@@ -70,7 +86,7 @@
 >
 >
 >
-> Joint pdf p(t1,t2,...|𝐰,𝐱1,𝐱2,..) = Πi p(ti|𝐰,𝐱i) 
+> Joint pdf p(t1,t2,...|𝐰,𝐱1,𝐱2,..) = Πi p(ti|𝐰,𝐱i)
 >
 >
 >
@@ -102,7 +118,7 @@
 >
 >
 >
->  p(𝒟|α,β) = ∫p(𝒟|𝐰,β)p(𝐰|α) d𝐰
+> p(𝒟|α,β) = ∫p(𝒟|𝐰,β) p(𝐰|α) d𝐰
 >
 >
 >
@@ -110,25 +126,231 @@
 >
 >
 >
+> p(𝒟|α,β) = ∫p(𝒟|𝐰,β) p(𝐰|α) d𝐰
+>
+>
+>
+> X, Y: f(x|y) = f(x, y)/f(y) = f(y|x)f(x)/f(y)
+>
+>
+>
+> f(x|y) = f(y|x)f(x)/f(y)
+>
+>
+>
+> ∫f(x|y)dx = 1 ⇔ ∫f(y|x)f(x)/f(y)dx = 1 ⇔ (1/f(y))∫f(y|x)f(x)dx = 1
+>
+>
+>
+> ⇔ ∫f(y|x)f(x)dx = f(y) ⇒ f(y) = normalizing constant của f(y|x)f(x)
+>
+>
+>
+> f(y|x)f(x), c = ∫f(y|x)f(x)dx = f(y)
+>
+>
+>
+> g(x) = exp(-x²)
+>
+>
+>
+> h(x) = g(x)/c ≥ 0
+>
+>
+>
+> ∫\[g(x)/c\]dx = 1 ⇔ (1/c) ∫g(x)dx = 1 ⇔ c = ∫g(x)dx
+>
+>
+>
+> g(x) ≥ 0, c =∫g(x)dx
+>
+>
+>
+> f(y|x)f(x): c = f(y) =∫f(y|x)f(x)dx
+>
+>
+>
+> p(𝒟) = ∫p(𝒟|𝐰) p(𝐰) d𝐰
+>
+>
+>
+> p(𝒟) chính là normalizing constant p(𝒟|𝐰) p(𝐰)
+>
+>
+>
+> f(𝐳), thì normarling constant Z ≈ f(𝐳0) (2π)^(M/2) / √|A|
+>
+>
+>
+> f(𝐰) = p(𝒟|𝐰) p(𝐰), thì n.c ≈ p(𝒟|𝐰MAP) p(𝐰MAP) (2π)^(W/2) / √|A|
+>
+>
+>
+> p(𝒟|α, β) ≈ p(𝒟|𝐰MAP,β) p(𝐰MAP|α) (2π)^(W/2) / √|A|
+>
+>
+>
+> ln p(𝒟|α, β) ≈ ln \[p(𝒟|𝐰MAP,β) p(𝐰MAP|α) (2π)^(W/2) / √|A|\]
+>
+>
+>
+> ln p(𝒟|α, β) ≈ ln \[p(𝒟|𝐰MAP,β) p(𝐰MAP|α) (2π)^(W/2) / √|A|\]
+>
+>
+>
+> ln p(𝒟|α, β) ≈ ln \[p(𝒟|𝐰MAP,β)\] + ln p(𝐰MAP|α) + ln (2π)^(W/2) - ln √|A|\]
+>
+>
+>
+> ---
+>
+>
+>
+> Xét p(𝒟|𝐰MAP,β)
+>
+>
+>
+> p(𝒟|𝐰,β) = p(t1,t2,..|𝐱1,𝐱2,..𝐰,β)
+>
+>
+>
+> ⇒ p(𝒟|𝐰MAP,β) = p(t1,t2,..|𝐱1,𝐱2,..𝐰,β)|𝐰=𝐰MAP
+>
+>
+>
+> = Πi p(ti|𝐰,𝐱i,β)|𝐰=𝐰MAP
+>
+>
+>
+> (Ti \~ 𝒩(y(𝐰,𝐱i), β⁻¹)  = p(ti|𝐰,𝐱i,β) = 𝒩(ti|y(𝐰,𝐱i), β⁻¹)
+>
+>
+>
+> = 1/√(2πβ⁻¹) exp{-(ti-y(𝐰,𝐱i))²/2β⁻¹}
+>
+>
+>
+> = Πi 𝒩(ti|y(𝐰,𝐱i), β⁻¹)|𝐰=𝐰MAP
+>
+>
+>
+> = Πi \[1/√(2πβ⁻¹) exp{-(ti-y(𝐰MAP,𝐱i))²/2β⁻¹}\]
+>
+>
+>
+> ⇒ ln \[p(𝒟|𝐰MAP,β)\] = ln {Πi \[1/√(2πβ⁻¹) exp{-(ti-y(𝐰MAP,𝐱i))²/2β⁻¹}\]}
+>
+>
+>
+> Áp dụng tính chất ln AB = ln A + ln B
+>
+>
+>
+> = Σi ln \[1/√(2πβ⁻¹) exp{-(ti-y(𝐰MAP,𝐱i))²/2β⁻¹}\]
+>
+>
+>
+> = Σi { ln \[1/√(2πβ⁻¹)\] + ln exp{-(ti-y(𝐰MAP,𝐱i))²/2β⁻¹} }
+>
+>
+>
+> = Σi ln \[1/√(2πβ⁻¹)\] + Σi ln exp{-(ti-y(𝐰MAP,𝐱i))²/2β⁻¹} 
+>
+>
+>
+> = Σi ln \[(2πβ⁻¹)^(-1/2)\] + Σi ln exp{-(ti-y(𝐰MAP,𝐱i))²/2β⁻¹} 
+>
+>
+>
+> ln a^x = x ln a
+>
+>
+>
+> = (-1/2) Σi ln (2πβ⁻¹) + Σi {-(ti-y(𝐰MAP,𝐱i))²/2β⁻¹} 
+>
+>
+>
+> = (-1/2) Σi ln (2π) + (1/2) Σi ln(β) + (-β/2) Σi (ti-y(𝐰MAP,𝐱i))²
+>
+>
+>
+> = (-N/2) ln (2π) + (N/2) ln(β) - (β/2) Σi (ti-y(𝐰MAP,𝐱i))²
+>
+>
+>
+> ---
+>
+>
+>
+> Xét ln p(𝐰MAP|α)
+>
+>
+>
+> Ta có: p(𝐰|α) \~ 𝒩(𝟎, (1/α) 𝐈)
+>
+>
+>
+> 𝒩(𝐱|𝛍, 𝚺) = (2π)^(-D/2) |det 𝚺|^(-1/2) exp\[-(1/2)(𝐱 - 𝛍)ᵀ 𝚺⁻¹(𝐱 - 𝛍)\]
+>
+>
+>
+> ⇒ 𝒩(𝐰|𝟎, (1/α) 𝐈) = (2π)^(-W/2) |det 𝚺|^(-1/2) exp\[-(1/2)𝐰ᵀ 𝚺⁻¹𝐰\]
+>
+>
+>
+> det |(1/α) 𝐈| = (1/α)^W = α^(-W)
+>
+>
+>
+>  = (2π)^(-W/2) (α^(W/2)) exp\[-(α/2)𝐰ᵀ𝐰\]
+>
+>
+>
+> = ln {(2π)^(-W/2) (α^(W/2)) exp\[-(α/2)𝐰MAPᵀ𝐰MAP\]}
+>
+>
+>
+> = ln (2π)^(-W/2) + ln (α^(W/2)) + ln exp\[-(α/2)𝐰MAPᵀ𝐰MAP\]
+>
+>
+>
+> = (-W/2) ln (2π) + (W/2) ln (α) -(α/2)𝐰MAPᵀ𝐰MAP
 >
 >
 >
 >
 >
+> ---
+>
+>
+>
+> Thay vào:
+>
+>
+>
+> ln p(𝒟|α, β) ≈ ln \[p(𝒟|𝐰MAP,β)\] + ln p(𝐰MAP|α) + ln (2π)^(W/2) - ln √|A|\]
+>
+>
+>
+> = (-N/2) ln (2π) + (N/2) ln(β) - (β/2) Σi (ti-y(𝐰MAP,𝐱i))² 
+>
+>
+>
+> \+  (-W/2) ln (2π) + (W/2) ln (α) -(α/2)𝐰MAPᵀ𝐰MAP + ln (2π)^(W/2) - ln √|A|\]
 >
 >
 >
 >
 >
+> = - (β/2) Σi (ti-y(𝐰MAP,𝐱i))² - (α/2)𝐰MAPᵀ𝐰MAP - ln √|A|\] + (W/2) ln (α)  + (N/2) ln(β) + (-N/2) ln (2π)
 >
 >
 >
+> E(𝐰MAP) = (β/2) Σi (ti-y(𝐰MAP,𝐱i))² + (α/2)𝐰MAPᵀ𝐰MAP 
 >
 >
 >
->
->
->
+> = - E(𝐰MAP) - ln √|A|\] + (W/2) ln (α)  + (N/2) ln(β) + (-N/2) ln (2π)
 >
 >
 >
@@ -356,7 +578,9 @@
 >
 > Với E(𝐰) = β/2 Σi (ti-y(𝐱i,𝐰))² + (α/2)𝐰ᵀ𝐰
 
-📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=FXZJdWvYTa4)
+📹 Video 1: [Tại sao tính model evidence phải tích phân qua trọng số w?](https://www.youtube.com/watch?v=FXZJdWvYTa4)
+
+📹 Video 2: [Dùng xấp xỉ Laplace để tính model evidence như thế nào?](https://www.youtube.com/watch?v=zN8OKJaXohE)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
@@ -372,6 +596,18 @@
 > - Để bài giải hoàn thiện trọn vẹn hơn nữa, bạn có thể nêu rõ định nghĩa của ma trận A: A là ma trận Hessian của hàm sai số chính quy hóa E(w) tính tại điểm cực trị w_MAP, tức A = ∇∇ E(w_MAP).
 
 **🔗 See also:** [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj) · [Normalizing constant — derivation via Laplace approximation](./441_model_comparison_and_bic.md#node-lln8f53) · [Framework — model evidence, priors, and Bayes factor](./34_bayesian_model_comparison.md#node-5ef8t75)
+
+<br>
+
+<a id="node-y03z4dg"></a>
+
+### Evidence Framework Alpha Estimation
+
+<p align="center"><kbd><img src="assets/1zhbicjy0kr.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/b6n9h3ut4hs.png" width="80%"></kbd></p>
+
+**🔗 See also:** [Maximizing for α — eigenvalue decomposition setup](./352_maximizing_the_evidence_function.md#node-nc5qxnz)
 
 <br>
 
