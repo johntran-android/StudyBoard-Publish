@@ -56,15 +56,15 @@
 >
 >
 >
-> = β\[(**Φ**ᵀ𝐭)ᵀ(𝐒N)ᵀ\]Φ(𝐱) (dùng identity (AB)ᵀ = Bᵀ Aᵀ)
+> = β\[(𝚽ᵀ𝐭)ᵀ(𝐒N)ᵀ\]Φ(𝐱) (dùng identity (AB)ᵀ = Bᵀ Aᵀ)
 >
 >
 >
-> = β𝐭ᵀ**Φ**(𝐒N)ᵀΦ(𝐱)
+> = β𝐭ᵀ𝚽(𝐒N)ᵀΦ(𝐱)
 >
 >
 >
-> = β\[𝐭ᵀ**Φ**(𝐒N)ᵀΦ(𝐱)\]ᵀ (do 𝐭ᵀ**Φ**(𝐒N)ᵀΦ(𝐱) là scalar, có thể transpose tự do)
+> = β\[𝐭ᵀ𝚽(𝐒N)ᵀΦ(𝐱)\]ᵀ (do 𝐭ᵀ𝚽(𝐒N)ᵀΦ(𝐱) là scalar, có thể transpose tự do)
 >
 >
 >
@@ -72,15 +72,15 @@
 >
 >
 >
-> = β\[**Φ**(𝐒N)ᵀΦ(𝐱)\]ᵀ𝐭
+> = β\[𝚽(𝐒N)ᵀΦ(𝐱)\]ᵀ𝐭
 >
 >
 >
-> = β\[Φ(𝐱)ᵀ\[**Φ**(𝐒N)ᵀ\]ᵀ\]𝐭
+> = β\[Φ(𝐱)ᵀ\[𝚽(𝐒N)ᵀ\]ᵀ\]𝐭
 >
 >
 >
-> = βΦ(𝐱)ᵀ(𝐒N)**Φ**ᵀ𝐭
+> = βΦ(𝐱)ᵀ(𝐒N)𝚽ᵀ𝐭
 >
 >
 >
@@ -88,19 +88,19 @@
 >
 >
 >
-> Tiếp, **Φ**ᵀ là gì: còn nhớ **Φ**, là matrix có các hàng là các vector Φ(𝐱1)ᵀ, ...Φ(𝐱N)ᵀ, nên **Φ**ᵀ là matrix có các cột là Φ(𝐱1), ...Φ(𝐱N)
+> Tiếp, 𝚽ᵀ là gì: còn nhớ 𝚽, là matrix có các hàng là các vector Φ(𝐱1)ᵀ, ...Φ(𝐱N)ᵀ, nên 𝚽ᵀ là matrix có các cột là Φ(𝐱1), ...Φ(𝐱N)
 >
 >
 >
-> Vậy **Φ**ᵀ**t,** theo góc nhìn thứ hai đã học trong MIᵀ 1806 khi nhân matrix với vector, kết quả sẽ là linear combination các cột của **Φ**ᵀ với hệ số là các phần tử của 𝐭.
+> Vậy 𝚽ᵀ**t,** theo góc nhìn thứ hai đã học trong MIᵀ 1806 khi nhân matrix với vector, kết quả sẽ là linear combination các cột của 𝚽ᵀ với hệ số là các phần tử của 𝐭.
 >
 >
 >
-> **Φ**ᵀ𝐭 = Σn=1:N Φ(𝐱n) tn 
+> 𝚽ᵀ𝐭 = Σn=1:N Φ(𝐱n) tn 
 >
 >
 >
-> Nên βΦ(𝐱)ᵀ(𝐒N)**Φ**ᵀ𝐭 = βΦ(𝐱)ᵀ(𝐒N)\[Σn=1:N Φ(𝐱n) tn\]
+> Nên βΦ(𝐱)ᵀ(𝐒N)𝚽ᵀ𝐭 = βΦ(𝐱)ᵀ(𝐒N)\[Σn=1:N Φ(𝐱n) tn\]
 >
 >
 >
