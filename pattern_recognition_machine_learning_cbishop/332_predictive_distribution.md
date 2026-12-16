@@ -229,7 +229,7 @@
 >
 >
 >
-> f(𝐰|𝐭, α, β) = N(𝐰|𝐦N, 𝐒N) với 𝐦N = 𝐒N\[𝐒0inv𝐦0 + β**Φ**ᵀ𝐭\], 𝐒N⁻¹ = 𝐒0inv + β**Φ**ᵀ**Φ**
+> f(𝐰|𝐭, α, β) = N(𝐰|𝐦N, 𝐒N) với 𝐦N = 𝐒N\[𝐒0inv𝐦0 + β𝚽ᵀ𝐭\], 𝐒N⁻¹ = 𝐒0inv + β𝚽ᵀ𝚽
 >
 >
 >
@@ -284,7 +284,7 @@
 >
 >
 >
-> (với 𝐒N⁻¹ = 𝐒0inv + β**Φ**ᵀ**Φ**)
+> (với 𝐒N⁻¹ = 𝐒0inv + β𝚽ᵀ𝚽)
 >
 >
 >
@@ -388,7 +388,7 @@
 >
 >
 >
-> 𝐒N⁻¹ = 𝐒0inv + β**Φ**ᵀ**Φ**
+> 𝐒N⁻¹ = 𝐒0inv + β𝚽ᵀ𝚽
 >
 >
 >
@@ -396,23 +396,23 @@
 >
 >
 >
-> 𝐒1inv = 𝐒0inv + β**Φ**ᵀ**Φ**
+> 𝐒1inv = 𝐒0inv + β𝚽ᵀ𝚽
 >
 >
 >
-> Và **Φ**, là design matrix, còn nhớ, nó là matrix có các hàng là Φ(x1), Φ(x2)....Φ(xn) (và Φ(xk) là 1 vector \[1, Φ1(xk), Φ2(xk),..., ΦM(xk))\].
+> Và 𝚽, là design matrix, còn nhớ, nó là matrix có các hàng là Φ(x1), Φ(x2)....Φ(xn) (và Φ(xk) là 1 vector \[1, Φ1(xk), Φ2(xk),..., ΦM(xk))\].
 >
 >
 >
-> Vậy ở đây chỉ có 1 data point. nên **Φ** sẽ chỉ là một row vector (matrix có 1 hàng): Φ(x1)ᵀ
+> Vậy ở đây chỉ có 1 data point. nên 𝚽 sẽ chỉ là một row vector (matrix có 1 hàng): Φ(x1)ᵀ
 >
 >
 >
-> Dẫn đến **Φ**ᵀ sẽ là matrix có 1 cột: Φ(x1)
+> Dẫn đến 𝚽ᵀ sẽ là matrix có 1 cột: Φ(x1)
 >
 >
 >
-> Nên **Φ**ᵀ**Φ** là sẽ là gì? → nó là Φ(x1) nhân Φ(x1)ᵀ, tức là matrix rank 1, tạo bởi outer product của Φ(x1) và chính nó: Φ(x1)Φ(x1)ᵀ
+> Nên 𝚽ᵀ𝚽 là sẽ là gì? → nó là Φ(x1) nhân Φ(x1)ᵀ, tức là matrix rank 1, tạo bởi outer product của Φ(x1) và chính nó: Φ(x1)Φ(x1)ᵀ
 >
 >
 >
@@ -643,19 +643,19 @@
 >
 >
 >
-> Và 𝐒n (covariance của 𝐰 sau khi có N data point) liên hệ với S0 (prior covariance của 𝐰, khi chưa có data) qua công thức sau: 𝐒N⁻¹ = 𝐒0inv + β**Φ**ᵀ**Φ**.
+> Và 𝐒n (covariance của 𝐰 sau khi có N data point) liên hệ với S0 (prior covariance của 𝐰, khi chưa có data) qua công thức sau: 𝐒N⁻¹ = 𝐒0inv + β𝚽ᵀ𝚽.
 >
 >
 >
-> Và trong note trước mình cũng đã hiểu **Φ**ᵀ**Φ**, với **Φ**, là design matrix có các hàng là các vector Φ(x1), Φ(x2),...Φ(xN). Thì **Φ**ᵀ**Φ** sẽ là tổng N các rank 1 matrix tạo bởi outer product của Φ(xj) và chính nó:
+> Và trong note trước mình cũng đã hiểu 𝚽ᵀ𝚽, với 𝚽, là design matrix có các hàng là các vector Φ(x1), Φ(x2),...Φ(xN). Thì 𝚽ᵀ𝚽 sẽ là tổng N các rank 1 matrix tạo bởi outer product của Φ(xj) và chính nó:
 >
 >
 >
-> **Φ**ᵀ**Φ** = Σj=1:N Φ(xj)Φ(xj)ᵀ.
+> 𝚽ᵀ𝚽 = Σj=1:N Φ(xj)Φ(xj)ᵀ.
 >
 >
 >
-> Như vậy ta sẽ thấy rằng: Khi càng có thêm data, thì cái tổng này càng bự ra, khiến giá trị của các phần tử matrix **Φ**ᵀ**Φ** sẽ càng lớn. Và có nghĩa 𝐒N⁻¹ = 𝐒0inv + β**Φ**ᵀ**Φ** cũng sẽ càng lớn. Điều này dẫn đến 𝐒N là nghịch đảo của 𝐒N⁻¹ sẽ càng nhỏ lại.
+> Như vậy ta sẽ thấy rằng: Khi càng có thêm data, thì cái tổng này càng bự ra, khiến giá trị của các phần tử matrix 𝚽ᵀ𝚽 sẽ càng lớn. Và có nghĩa 𝐒N⁻¹ = 𝐒0inv + β𝚽ᵀ𝚽 cũng sẽ càng lớn. Điều này dẫn đến 𝐒N là nghịch đảo của 𝐒N⁻¹ sẽ càng nhỏ lại.
 >
 >
 >
@@ -811,7 +811,7 @@
 >
 >
 >
-> Thế thì 𝐒N⁻¹ = 𝐒0inv + β**Φ**ᵀ**Φ**. Trong đó 𝐒0 đều là covariance matrix (của posterior và prior) nên sẽ bán xác định dương như vừa chứng minh, nhưng ta biết nó lại được chọn là (1/α)𝐈, nên nó xác định dương luôn chứ không bán, và đương nhiên nghịch đảo cũng vậy. Còn **Φ**ᵀ**Φ** thì là Gram matrix, đã biết nó cũng bán xác định dương rồi. Vậy tổng hai thằng nhất định xác định dương. Dẫn đến 𝐒N xác định dương
+> Thế thì 𝐒N⁻¹ = 𝐒0inv + β𝚽ᵀ𝚽. Trong đó 𝐒0 đều là covariance matrix (của posterior và prior) nên sẽ bán xác định dương như vừa chứng minh, nhưng ta biết nó lại được chọn là (1/α)𝐈, nên nó xác định dương luôn chứ không bán, và đương nhiên nghịch đảo cũng vậy. Còn 𝚽ᵀ𝚽 thì là Gram matrix, đã biết nó cũng bán xác định dương rồi. Vậy tổng hai thằng nhất định xác định dương. Dẫn đến 𝐒N xác định dương
 >
 >
 >
