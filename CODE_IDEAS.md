@@ -2,7 +2,23 @@
 
 Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết lại bằng numpy với **dữ liệu giả biết trước đáp án**, rồi kiểm xem code có ra đúng điều đã chứng minh không. Học xong một công thức, tự cài được nó mới là hiểu.
 
-**Tiến độ: 0/84 đã quay** · ⭐ = 21 bài nên làm trước · Bài tập CS229 vẫn là việc chính; danh sách này là mạch thứ hai.
+> **Luật của danh sách này:** bài tập CS229 là việc chính. Mạch code tối đa **một video mỗi tuần**, chỉ quay bài dính với thứ vừa học hoặc bài tập sắp cần, không quay cho đủ số. Cứ vài bài dữ liệu giả lại có **một bài dữ liệu thật**: tự đặt câu hỏi, tự làm sạch, tự chọn cách đo.
+
+## ▶ Bắt đầu ở đây: 5 bài
+
+| # | Bài | Vì sao trước |
+|---|---|---|
+| 1 | [Tự kiểm chứng normal equation bằng numpy](#normal-eq) | Nối thẳng sáu video chương 1 CS229, và là nền cho bài dữ liệu thật đầu tiên. |
+| 2 | [Tự viết batch gradient descent và SGD (quy tắc LMS)](#lms) | Cùng chương, thấy tận mắt batch và SGD hội tụ khác nhau. |
+| 3 | [Nhiễu Gauss cho bình phương, nhiễu Laplace cho trị tuyệt đối](#gauss-laplace-noise) | Khép chương 1: chọn hàm mất mát là chọn giả định về nhiễu. |
+| 4 | [CLT: n bao nhiêu thì đủ "chuông"? Và Cauchy thì không bao giờ](#clt-cauchy) | Thấy định lý giới hạn trung tâm đúng ở đâu và gãy ở đâu. |
+| 5 | [Backprop cho mạng 2 tầng tanh, tự viết và tự kiểm](#backprop) | Tự viết backprop và kiểm gradient: bằng chứng nặng nhất cho phía học máy. |
+
+**Bài dữ liệu thật đầu tiên:** làm xong bài 1 trên dữ liệu giả, chạy lại normal equation trên một bộ dữ liệu thật nhỏ, tự chọn câu hỏi, đo sai số trên phần dữ liệu để riêng.
+
+## Kho chọn (không phải danh sách phải làm hết)
+
+⭐ = 21 bài đáng chọn khi tới đúng chỗ trong sách.
 
 **Cách đọc mỗi bài:** *Vì sao đáng làm* (điều làm video này hay) · *Code kiểm chứng* (làm gì) · *Chỗ dễ sai* (điểm nhấn của video).
 
@@ -18,6 +34,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 ## CS229
 
+<a id="normal-eq"></a>
+
 ### ⬜ 1. Tự kiểm chứng normal equation bằng numpy ⭐
 
 <a href="https://www.youtube.com/watch?v=joRr5-iQwSc"><img src="https://i.ytimg.com/vi/joRr5-iQwSc/mqdefault.jpg" width="240" align="right"></a>
@@ -30,6 +48,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="lms"></a>
+
 ### ⬜ 2. Tự viết batch gradient descent và SGD (quy tắc LMS) ⭐
 
 <a href="https://www.youtube.com/watch?v=sqzGZXxg4dU"><img src="https://i.ytimg.com/vi/sqzGZXxg4dU/mqdefault.jpg" width="240" align="right"></a>
@@ -41,6 +61,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Learning rate hơi lớn là phân kỳ; SGD không đứng yên ở đáy mà dao động quanh đó.
 
 <br clear="right">
+
+<a id="gauss-laplace-noise"></a>
 
 ### ⬜ 3. Nhiễu Gauss cho bình phương, nhiễu Laplace cho trị tuyệt đối ⭐
 
@@ -56,6 +78,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 ## MIT 18.06
 
+<a id="proj-matrix"></a>
+
 ### ⬜ 4. Ma trận chiếu P: kiểm P² = P, Pᵀ = P bằng numpy
 
 <a href="https://www.youtube.com/watch?v=GaugfLdPv3I"><img src="https://i.ytimg.com/vi/GaugfLdPv3I/mqdefault.jpg" width="240" align="right"></a>
@@ -68,6 +92,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="four-subspaces"></a>
+
 ### ⬜ 5. Bốn không gian con của một ma trận, tính bằng máy
 
 <a href="https://www.youtube.com/watch?v=fdjo2Nbwk2E"><img src="https://i.ytimg.com/vi/fdjo2Nbwk2E/mqdefault.jpg" width="240" align="right"></a>
@@ -79,6 +105,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Rank tính bằng số thực phụ thuộc ngưỡng: một ma trận "gần" hạng thấp có thể ra rank đầy đủ.
 
 <br clear="right">
+
+<a id="ata-invertible"></a>
 
 ### ⬜ 6. Khi nào AᵀA khả nghịch: thử cột phụ thuộc
 
@@ -94,6 +122,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 ## Casella
 
+<a id="birthday"></a>
+
 ### ⬜ 7. Bài toán ngày sinh: mô phỏng và công thức đếm
 
 **Mục:** 1.2.3 Counting · **Độ khó:** dễ  
@@ -104,6 +134,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="monty-hall"></a>
+
 ### ⬜ 8. Monty Hall: đổi cửa thắng 2/3, mô phỏng cho người không tin
 
 **Mục:** 1.3 Conditional probability · **Độ khó:** dễ  
@@ -113,6 +145,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Code sai nếu người dẫn chương trình mở cửa ngẫu nhiên (có thể mở trúng xe): đó là một bài toán khác.
 
 <br clear="right">
+
+<a id="transform-pdf"></a>
 
 ### ⬜ 9. Tìm PDF của Y = X² rồi kiểm bằng histogram
 
@@ -126,6 +160,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="markov-chebyshev"></a>
+
 ### ⬜ 10. Markov và Chebyshev: cận đúng nhưng lỏng tới đâu?
 
 **Mục:** 3.6 Inequalities · **Độ khó:** dễ  
@@ -136,6 +172,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="box-muller"></a>
+
 ### ⬜ 11. Box–Muller: biến hai số Uniform thành hai số Normal
 
 **Mục:** 4.3 Bivariate transformation · **Độ khó:** vừa  
@@ -145,6 +183,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** log(0) khi U = 0: cần tránh U bằng đúng 0.
 
 <br clear="right">
+
+<a id="adam-eve"></a>
 
 ### ⬜ 12. Luật Adam và luật Eve bằng mô phỏng mô hình phân cấp
 
@@ -158,6 +198,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="zero-corr"></a>
+
 ### ⬜ 13. Tương quan bằng 0 mà vẫn phụ thuộc
 
 **Mục:** 4.5 Covariance & correlation · **Độ khó:** dễ  
@@ -167,6 +209,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Đừng chọn X lệch (ví dụ Uniform(0, 1)): khi đó tương quan khác 0 và mất ví dụ.
 
 <br clear="right">
+
+<a id="t-from-ratio"></a>
 
 ### ⬜ 14. Phân phối t sinh ra từ U/√(V/p): đuôi dày tới đâu
 
@@ -180,6 +224,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="sample-mean"></a>
+
 ### ⬜ 15. Trung bình mẫu có phân phối N(μ, σ²/n): mô phỏng
 
 <a href="https://www.youtube.com/watch?v=8oEGxDhqdME"><img src="https://i.ytimg.com/vi/8oEGxDhqdME/mqdefault.jpg" width="240" align="right"></a>
@@ -191,6 +237,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Phương sai giảm theo 1/n chứ không phải 1/√n: độ lệch chuẩn mới giảm theo 1/√n.
 
 <br clear="right">
+
+<a id="chi2-s2"></a>
 
 ### ⬜ 16. (n − 1)S²/σ² có phân phối χ² bậc n − 1
 
@@ -204,6 +252,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="order-stat"></a>
+
 ### ⬜ 17. Max của n số Uniform có phân phối Beta(n, 1)
 
 **Mục:** 5.4 Order statistics · **Độ khó:** dễ  
@@ -213,6 +263,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Nhầm giữa thống kê thứ tự thứ k và giá trị thứ k trong mẫu chưa sắp xếp.
 
 <br clear="right">
+
+<a id="clt-cauchy"></a>
 
 ### ⬜ 18. CLT: n bao nhiêu thì đủ "chuông"? Và Cauchy thì không bao giờ ⭐
 
@@ -224,6 +276,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="sampling-methods"></a>
+
 ### ⬜ 19. Tự sinh mẫu: nghịch đảo CDF và accept–reject
 
 **Mục:** 5.6 Generating a random sample · **Độ khó:** vừa  
@@ -233,6 +287,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Chọn M quá nhỏ (đường bao không phủ hết mật độ) thì mẫu sai mà không báo lỗi.
 
 <br clear="right">
+
+<a id="mle-numeric"></a>
 
 ### ⬜ 20. MLE không có công thức: tự giải bằng Newton (phân phối Gamma) ⭐
 
@@ -246,6 +302,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="mom-vs-mle"></a>
+
 ### ⬜ 21. Phương pháp moment hay MLE: cái nào sai số nhỏ hơn?
 
 **Mục:** 7.2 Methods of finding estimators · **Độ khó:** dễ  
@@ -256,6 +314,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="bayes-vs-mle-mse"></a>
+
 ### ⬜ 22. Ước lượng Bayes và MLE cho p: không ai thắng ở mọi nơi
 
 **Mục:** 7.3 Evaluating estimators · **Độ khó:** vừa  
@@ -265,6 +325,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Hai đường cắt nhau: đừng kết luận "Bayes tốt hơn" từ một giá trị p.
 
 <br clear="right">
+
+<a id="cramer-rao"></a>
 
 ### ⬜ 23. Cận Cramér–Rao: ước lượng nào chạm cận?
 
@@ -278,6 +340,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="rao-blackwell"></a>
+
 ### ⬜ 24. Rao–Blackwell: lấy kỳ vọng theo thống kê đủ để giảm phương sai
 
 **Mục:** 7.3 Evaluating estimators · **Độ khó:** khó  
@@ -288,6 +352,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="power-curve"></a>
+
 ### ⬜ 25. Kiểm định: vẽ đường lũy (power) và sai lầm loại I
 
 **Mục:** 8.3 Evaluating tests · **Độ khó:** vừa  
@@ -297,6 +363,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Đổi n mà quên đổi ngưỡng bác bỏ thì α không còn đúng mức đặt ra.
 
 <br clear="right">
+
+<a id="ci-coverage"></a>
 
 ### ⬜ 26. 95% nghĩa là gì: vẽ 100 khoảng tin cậy ⭐
 
@@ -310,6 +378,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="wald-score"></a>
+
 ### ⬜ 27. Khoảng tin cậy Wald và Score cho p: cái nào phủ đúng 95%?
 
 <a href="https://www.youtube.com/watch?v=UO_2KJVR6fY"><img src="https://i.ytimg.com/vi/UO_2KJVR6fY/mqdefault.jpg" width="240" align="right"></a>
@@ -321,6 +391,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Wald phủ kém hẳn khi p gần 0 hoặc n nhỏ: đây là lý do có khoảng Score.
 
 <br clear="right">
+
+<a id="consistency"></a>
 
 ### ⬜ 28. Ước lượng nhất quán: nhìn nó hội tụ
 
@@ -334,6 +406,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="delta-method"></a>
+
 ### ⬜ 29. Var(1/X̄) = ∞ mà phương pháp delta vẫn hữu hạn
 
 <a href="https://www.youtube.com/watch?v=6VEx9tZ_djo"><img src="https://i.ytimg.com/vi/6VEx9tZ_djo/mqdefault.jpg" width="240" align="right"></a>
@@ -346,6 +420,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="bootstrap"></a>
+
 ### ⬜ 30. Bootstrap: sai số chuẩn không cần công thức ⭐
 
 **Mục:** 10.1 Point estimation · **Độ khó:** vừa  
@@ -356,6 +432,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="robust-mean"></a>
+
 ### ⬜ 31. Trung bình, trung vị và Huber khi dữ liệu có ngoại lai
 
 **Mục:** 10.2 Robustness · **Độ khó:** vừa  
@@ -365,6 +443,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Ngưỡng của Huber phụ thuộc thang đo: chuẩn hóa dữ liệu trước.
 
 <br clear="right">
+
+<a id="anova-f"></a>
 
 ### ⬜ 32. ANOVA: thống kê F dưới giả thuyết không
 
@@ -378,6 +458,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="regression-bands"></a>
+
 ### ⬜ 33. Hồi quy tuyến tính đơn: dải tin cậy và dải dự đoán
 
 <a href="https://www.youtube.com/watch?v=Gyi8uj3s0e4"><img src="https://i.ytimg.com/vi/Gyi8uj3s0e4/mqdefault.jpg" width="240" align="right"></a>
@@ -389,6 +471,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Dải dự đoán rộng hơn dải tin cậy: nhầm hai cái là đánh giá quá tự tin.
 
 <br clear="right">
+
+<a id="challenger"></a>
 
 ### ⬜ 34. Hồi quy logistic cho dữ liệu tàu Challenger, tự viết Newton ⭐
 
@@ -404,6 +488,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 ## Bishop
 
+<a id="poly-fit"></a>
+
 ### ⬜ 35. Khớp đa thức bậc 0, 1, 3, 9: thấy quá khớp tận mắt ⭐
 
 **Mục:** 1.1 Polynomial curve fitting · **Độ khó:** dễ  
@@ -413,6 +499,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Bậc 9 với 10 điểm: XᵀX gần suy biến, dùng lstsq chứ không nghịch đảo trực tiếp.
 
 <br clear="right">
+
+<a id="ridge-lambda"></a>
 
 ### ⬜ 36. Regularization: quét ln λ và nhìn hệ số co lại
 
@@ -424,6 +512,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="curse-dim"></a>
+
 ### ⬜ 37. Lời nguyền số chiều: thể tích dồn ra vỏ cầu ⭐
 
 **Mục:** 1.4 Curse of dimensionality · **Độ khó:** vừa  
@@ -434,6 +524,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="kl-entropy"></a>
+
 ### ⬜ 38. Entropy và KL: KL ≥ 0 và không đối xứng
 
 **Mục:** 1.6 Information theory · **Độ khó:** vừa  
@@ -443,6 +535,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Monte Carlo phải lấy mẫu từ p khi tính KL(p‖q): lấy nhầm phân phối là ra số sai.
 
 <br clear="right">
+
+<a id="beta-bernoulli"></a>
 
 ### ⬜ 39. Hậu nghiệm Beta của Bernoulli cập nhật theo dữ liệu
 
@@ -456,6 +550,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="gauss-contours"></a>
+
 ### ⬜ 40. Đường đồng mức Gaussian là elip theo vectơ riêng
 
 <a href="https://www.youtube.com/watch?v=EJiJJy2Vz2k"><img src="https://i.ytimg.com/vi/EJiJJy2Vz2k/mqdefault.jpg" width="240" align="right"></a>
@@ -468,6 +564,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="conditional-gauss"></a>
+
 ### ⬜ 41. Gauss có điều kiện: kiểm công thức μ_(a|b) bằng mô phỏng
 
 **Mục:** 2.3.1–2.3.3 Conditional & marginal Gaussian · **Độ khó:** vừa  
@@ -477,6 +575,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Dải "gần" quá rộng làm lệch kết quả: thu hẹp dần để thấy hội tụ.
 
 <br clear="right">
+
+<a id="student-t-robust"></a>
 
 ### ⬜ 42. Khớp Gauss và Student t khi có ngoại lai
 
@@ -488,6 +588,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="gmm-em"></a>
+
 ### ⬜ 43. Hỗn hợp Gauss: sinh dữ liệu và tự viết EM
 
 **Mục:** 2.3.9 Mixtures of Gaussians · **Độ khó:** khó  
@@ -497,6 +599,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Một thành phần co lại quanh một điểm làm phương sai về 0 và likelihood ra vô cùng: thêm sàn cho phương sai.
 
 <br clear="right">
+
+<a id="kde-knn"></a>
 
 ### ⬜ 44. Ước lượng mật độ bằng kernel và k-NN: chọn h thế nào
 
@@ -508,6 +612,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="bias-variance"></a>
+
 ### ⬜ 45. Phân rã chệch–phương sai bằng 100 bộ dữ liệu ⭐
 
 **Mục:** 3.2 Bias–variance decomposition · **Độ khó:** vừa  
@@ -517,6 +623,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Bias và variance tính trên x cố định rồi lấy trung bình theo x: lấy trung bình sai chiều là ra số vô nghĩa.
 
 <br clear="right">
+
+<a id="bayes-linreg-seq"></a>
 
 ### ⬜ 46. Hồi quy tuyến tính Bayes: hậu nghiệm co lại sau từng điểm
 
@@ -528,6 +636,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="predictive-band"></a>
+
 ### ⬜ 47. Phân phối dự đoán: dải bất định hẹp ở nơi có dữ liệu
 
 **Mục:** 3.3.2 Predictive distribution · **Độ khó:** vừa  
@@ -537,6 +647,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Quên số hạng 1/β (nhiễu) thì dải về 0 ở nơi nhiều dữ liệu, sai.
 
 <br clear="right">
+
+<a id="evidence-alpha"></a>
 
 ### ⬜ 48. Chọn α, β bằng evidence thay cho cross-validation ⭐
 
@@ -550,6 +662,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="perceptron"></a>
+
 ### ⬜ 49. Perceptron: hội tụ khi tách được, lắc mãi khi không
 
 <a href="https://www.youtube.com/watch?v=PEL_sI4YGSg"><img src="https://i.ytimg.com/vi/PEL_sI4YGSg/mqdefault.jpg" width="240" align="right"></a>
@@ -561,6 +675,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Thứ tự duyệt điểm thay đổi đường cuối cùng: kết quả không duy nhất.
 
 <br clear="right">
+
+<a id="fisher"></a>
 
 ### ⬜ 50. Fisher discriminant: w ∝ S_W⁻¹(m₂ − m₁)
 
@@ -574,6 +690,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="gda-vs-logistic"></a>
+
 ### ⬜ 51. Mô hình sinh (GDA) hay logistic: cùng dữ liệu, ai thắng? ⭐
 
 <a href="https://www.youtube.com/watch?v=2Dy41xan6xg"><img src="https://i.ytimg.com/vi/2Dy41xan6xg/mqdefault.jpg" width="240" align="right"></a>
@@ -585,6 +703,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** GDA thắng khi giả định đúng và ít dữ liệu, thua khi giả định sai: đừng kết luận từ một bộ dữ liệu.
 
 <br clear="right">
+
+<a id="irls"></a>
 
 ### ⬜ 52. Logistic regression bằng IRLS
 
@@ -598,6 +718,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="newton-1step"></a>
+
 ### ⬜ 53. Newton giải hồi quy tuyến tính đúng một bước
 
 <a href="https://www.youtube.com/watch?v=KQozp2d2dy8"><img src="https://i.ytimg.com/vi/KQozp2d2dy8/mqdefault.jpg" width="240" align="right"></a>
@@ -609,6 +731,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Hessian XᵀX suy biến thì bước Newton không xác định, giống chỗ AᵀA ở MIT 18.06.
 
 <br clear="right">
+
+<a id="softmax-grad"></a>
 
 ### ⬜ 54. Kiểm đạo hàm softmax cross-entropy = y − t bằng sai phân
 
@@ -622,6 +746,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="probit-outlier"></a>
+
 ### ⬜ 55. Probit hay logistic khi nhãn có ngoại lai
 
 <a href="https://www.youtube.com/watch?v=YrNpRZMgk-4"><img src="https://i.ytimg.com/vi/YrNpRZMgk-4/mqdefault.jpg" width="240" align="right"></a>
@@ -633,6 +759,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Probit phạt điểm xa nặng hơn vì đuôi Gauss mỏng: đường bị kéo mạnh hơn logistic.
 
 <br clear="right">
+
+<a id="backprop"></a>
 
 ### ⬜ 56. Backprop cho mạng 2 tầng tanh, tự viết và tự kiểm ⭐
 
@@ -646,6 +774,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="gd-zigzag"></a>
+
 ### ⬜ 57. Gradient descent đi zíc zắc: vì trị riêng Hessian
 
 <a href="https://www.youtube.com/watch?v=s0CUmjNqJO8"><img src="https://i.ytimg.com/vi/s0CUmjNqJO8/mqdefault.jpg" width="240" align="right"></a>
@@ -657,6 +787,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Tăng learning rate để đi nhanh hơn thì phân kỳ theo trục dốc nhất.
 
 <br clear="right">
+
+<a id="hessian-approx"></a>
 
 ### ⬜ 58. Hessian của mạng nhỏ: chính xác, outer product và sai phân
 
@@ -670,6 +802,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="early-stopping"></a>
+
 ### ⬜ 59. Early stopping trông giống L2 regularization
 
 <a href="https://www.youtube.com/watch?v=3O0cMGRgNJk"><img src="https://i.ytimg.com/vi/3O0cMGRgNJk/mqdefault.jpg" width="240" align="right"></a>
@@ -681,6 +815,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Giống chỉ gần đúng, theo các hướng trị riêng của Hessian, không phải bằng nhau.
 
 <br clear="right">
+
+<a id="laplace-z"></a>
 
 ### ⬜ 60. Xấp xỉ Laplace: so với tích phân số
 
@@ -696,6 +832,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 ## Nocedal
 
+<a id="sd-newton-rosenbrock"></a>
+
 ### ⬜ 61. Steepest descent và Newton trên hàm Rosenbrock (bài tập 3.1 của sách) ⭐
 
 **Mục:** 3.1–3.3 Line search · **Độ khó:** vừa  
@@ -705,6 +843,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Không có line search thì Newton có thể nhảy ra xa; điều kiện Armijo với c₁ quá lớn từ chối mọi bước.
 
 <br clear="right">
+
+<a id="wolfe"></a>
 
 ### ⬜ 62. Điều kiện Wolfe vẽ ra: bước nào được chấp nhận
 
@@ -716,6 +856,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="conv-rates"></a>
+
 ### ⬜ 63. Đo bậc hội tụ từ dữ liệu: tuyến tính, siêu tuyến tính, bậc hai
 
 **Mục:** 3.3 Rate of convergence · **Độ khó:** vừa  
@@ -725,6 +867,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Khi sai số chạm cỡ 1e-16 thì đồ thị phẳng ra vì làm tròn số: cắt bỏ phần đó.
 
 <br clear="right">
+
+<a id="hessian-mod"></a>
 
 ### ⬜ 64. Newton khi Hessian không xác định dương
 
@@ -736,6 +880,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="dogleg"></a>
+
 ### ⬜ 65. Trust region với dogleg: vùng tin cậy co giãn ra sao
 
 **Mục:** 4.1 Cauchy point & dogleg · **Độ khó:** vừa  
@@ -746,6 +892,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="tr-subproblem"></a>
+
 ### ⬜ 66. Giải bài toán con trust region chính xác bằng Newton trên λ
 
 **Mục:** 4.3 Iterative solution of the subproblem · **Độ khó:** khó  
@@ -755,6 +903,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Newton trên ‖p(λ)‖ hội tụ chậm; chính vì vậy sách dùng 1/‖p(λ)‖.
 
 <br clear="right">
+
+<a id="cg"></a>
 
 ### ⬜ 67. Conjugate gradient trên ma trận Hilbert (bài tập 5.1 của sách) ⭐
 
@@ -768,6 +918,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="cg-cluster"></a>
+
 ### ⬜ 68. CG nhanh khi trị riêng co cụm
 
 <a href="https://www.youtube.com/watch?v=oXPpOjqmydk"><img src="https://i.ytimg.com/vi/oXPpOjqmydk/mqdefault.jpg" width="240" align="right"></a>
@@ -779,6 +931,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Số điều kiện không kể hết câu chuyện: cách trị riêng phân bố mới quyết định.
 
 <br clear="right">
+
+<a id="pcg"></a>
 
 ### ⬜ 69. Preconditioned CG và số điều kiện
 
@@ -792,6 +946,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="bfgs"></a>
+
 ### ⬜ 70. Tự viết BFGS và so với Newton, steepest descent ⭐
 
 **Mục:** 6.1 BFGS · **Độ khó:** vừa  
@@ -801,6 +957,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Chỉ dùng backtracking (không có điều kiện độ cong) có thể làm sᵀy ≤ 0 và ma trận BFGS hết xác định dương.
 
 <br clear="right">
+
+<a id="sr1"></a>
 
 ### ⬜ 71. SR1 so với BFGS: xấp xỉ Hessian sát hơn nhưng có thể không xác định dương
 
@@ -812,6 +970,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="newton-cg"></a>
+
 ### ⬜ 72. Newton–CG: dùng CG giải hệ Newton, không cần lập Hessian
 
 **Mục:** 7.1 Inexact Newton · **Độ khó:** khó  
@@ -821,6 +981,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Dừng CG quá chặt thì tốn công vô ích; quá lỏng thì mất tốc độ hội tụ: thử quy tắc dừng của sách.
 
 <br clear="right">
+
+<a id="lbfgs"></a>
 
 ### ⬜ 73. L-BFGS với vòng lặp hai bước (two-loop recursion)
 
@@ -832,6 +994,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="finite-diff-h"></a>
+
 ### ⬜ 74. Sai phân hữu hạn: chọn h bao nhiêu? Đồ thị chữ V ⭐
 
 **Mục:** 8.1 Finite differences · **Độ khó:** dễ  
@@ -841,6 +1005,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** h càng nhỏ không càng tốt: dưới khoảng 1e-8 sai số làm tròn chiếm ưu thế và sai số tăng lại.
 
 <br clear="right">
+
+<a id="autodiff"></a>
 
 ### ⬜ 75. Tự viết vi phân tự động bằng số đối ngẫu (dual numbers) ⭐
 
@@ -852,6 +1018,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="lsq-qr-svd"></a>
+
 ### ⬜ 76. Least squares: normal equation, QR hay SVD? ⭐
 
 **Mục:** 10.2 Linear least squares · **Độ khó:** vừa  
@@ -862,6 +1030,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="gauss-newton-lm"></a>
+
 ### ⬜ 77. Gauss–Newton và Levenberg–Marquardt khớp đường cong mũ
 
 **Mục:** 10.3 Nonlinear least squares · **Độ khó:** vừa  
@@ -871,6 +1041,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Gauss–Newton phân kỳ khi xuất phát xa; Levenberg–Marquardt thì cứu được nhờ λ.
 
 <br clear="right">
+
+<a id="kkt-check"></a>
 
 ### ⬜ 78. Kiểm điều kiện KKT tại nghiệm máy tìm được
 
@@ -884,6 +1056,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="sensitivity"></a>
+
 ### ⬜ 79. Nhân tử Lagrange là "giá" của ràng buộc
 
 <a href="https://www.youtube.com/watch?v=6g2qIzX9yO0"><img src="https://i.ytimg.com/vi/6g2qIzX9yO0/mqdefault.jpg" width="240" align="right"></a>
@@ -895,6 +1069,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** ε quá lớn thì xấp xỉ bậc nhất hỏng: vẽ theo nhiều ε.
 
 <br clear="right">
+
+<a id="lp-duality"></a>
 
 ### ⬜ 80. Đối ngẫu LP: giải primal và dual, kiểm hai giá trị bằng nhau
 
@@ -908,6 +1084,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="least-norm"></a>
+
 ### ⬜ 81. Nghiệm chuẩn nhỏ nhất của Ax = b qua QR
 
 <a href="https://www.youtube.com/watch?v=zjAzLlTsl44"><img src="https://i.ytimg.com/vi/zjAzLlTsl44/mqdefault.jpg" width="240" align="right"></a>
@@ -919,6 +1097,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Lấy QR của A thay vì Aᵀ là ra sai chiều.
 
 <br clear="right">
+
+<a id="markowitz"></a>
 
 ### ⬜ 82. Danh mục đầu tư Markowitz: một bài QP có thật ⭐
 
@@ -932,6 +1112,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 
 <br clear="right">
 
+<a id="kkt-qp"></a>
+
 ### ⬜ 83. Giải QP ràng buộc đẳng thức qua hệ KKT
 
 <a href="https://www.youtube.com/watch?v=TYA0HbfhlHQ"><img src="https://i.ytimg.com/vi/TYA0HbfhlHQ/mqdefault.jpg" width="240" align="right"></a>
@@ -943,6 +1125,8 @@ Mỗi bài dưới đây lấy một kết quả đã học trong sách, viết 
 **Chỗ dễ sai:** Ma trận KKT không xác định dương: không dùng Cholesky cho nó.
 
 <br clear="right">
+
+<a id="projected-cg"></a>
 
 ### ⬜ 84. Projected CG giải QP mà không cần ma trận Z
 
