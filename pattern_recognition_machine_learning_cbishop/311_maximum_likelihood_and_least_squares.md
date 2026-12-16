@@ -592,19 +592,19 @@
 >
 >
 >
-> bên phải, cái tổng Σi{Φ(𝐱i)Φ(𝐱i)ᵀ}, chính là tổng các N marix rank 1 trong đó mỗi matrix được tạo bởi outer product của vector Φ(𝐱i) và chính nó. Theo góc nhìn thứ tư của việc nhân hai matrix mình đã học trong MIᵀ18.06, nói rằng AB là tích các rank 1 matrix tạo bởi \[cột i của A\] outer product với hàng i của B, thì ta sẽ thấy nếu đặt các cột của A là Φ(𝐱i) và các hàng của B là Φ(𝐱i)ᵀ, thì Σi{Φ(𝐱i)Φ(𝐱i)ᵀ} chính là AB. Và dĩ nhiên B = Aᵀ, và A = Bᵀ, nên cũng có thể thấy đây chính là BᵀB (B tranpose B). Và trong sách, ta sẽ dùng **Φ** thay cho chữ B, là matrix có các hàng là các vector Φ(𝐱i) transpose, gọi là **DESIGN MAᵀRIX**
+> bên phải, cái tổng Σi{Φ(𝐱i)Φ(𝐱i)ᵀ}, chính là tổng các N marix rank 1 trong đó mỗi matrix được tạo bởi outer product của vector Φ(𝐱i) và chính nó. Theo góc nhìn thứ tư của việc nhân hai matrix mình đã học trong MIᵀ18.06, nói rằng AB là tích các rank 1 matrix tạo bởi \[cột i của A\] outer product với hàng i của B, thì ta sẽ thấy nếu đặt các cột của A là Φ(𝐱i) và các hàng của B là Φ(𝐱i)ᵀ, thì Σi{Φ(𝐱i)Φ(𝐱i)ᵀ} chính là AB. Và dĩ nhiên B = Aᵀ, và A = Bᵀ, nên cũng có thể thấy đây chính là BᵀB (B tranpose B). Và trong sách, ta sẽ dùng 𝚽 thay cho chữ B, là matrix có các hàng là các vector Φ(𝐱i) transpose, gọi là **DESIGN MAᵀRIX**
 >
 >
 >
-> Nên từ đó giúp hiểu rằng Σi{Φ(𝐱i)Φ(𝐱i)ᵀ} chính là **Φ**ᵀ**Φ**.
+> Nên từ đó giúp hiểu rằng Σi{Φ(𝐱i)Φ(𝐱i)ᵀ} chính là 𝚽ᵀ𝚽.
 >
 >
 >
-> Và vế phải sẽ là 𝐰ᵀ(**Φ**ᵀ**Φ**)
+> Và vế phải sẽ là 𝐰ᵀ(𝚽ᵀ𝚽)
 >
 >
 >
-> Đồng thời, với việc đặt ra matrix **Φ** cũng giúp ta thấy vế trái chính là transposed của một linear combination của các cột của **Φ**ᵀ, bởi bộ hệ số t1,...tN. Vậy, theo góc nhìn nhân matrix với vector trong MIᵀ 1806, thì Σi {tiΦ(𝐱i)ᵀ} chính là (**Φ**ᵀ𝐭)ᵀ = 𝐭ᵀ**Φ**
+> Đồng thời, với việc đặt ra matrix 𝚽 cũng giúp ta thấy vế trái chính là transposed của một linear combination của các cột của 𝚽ᵀ, bởi bộ hệ số t1,...tN. Vậy, theo góc nhìn nhân matrix với vector trong MIᵀ 1806, thì Σi {tiΦ(𝐱i)ᵀ} chính là (𝚽ᵀ𝐭)ᵀ = 𝐭ᵀ𝚽
 >
 >
 >
@@ -612,15 +612,15 @@
 >
 >
 >
-> 𝐭ᵀ**Φ = w**ᵀ(**Φ**ᵀ**Φ**)
+> 𝐭ᵀ**Φ = w**ᵀ(𝚽ᵀ𝚽)
 >
 >
 >
-> ⇔ **Φ**ᵀ**t =** (**Φ**ᵀ**Φ**)ᵀ𝐰 (Transposed hai vế)
+> ⇔ 𝚽ᵀ**t =** (𝚽ᵀ𝚽)ᵀ𝐰 (Transposed hai vế)
 >
 >
 >
-> ⇔ **Φ**ᵀ**t =** (**Φ**ᵀ**Φ**)𝐰 (do **Φ**ᵀ**Φ** đối xứng nên (**Φ**ᵀ**Φ**)ᵀ = **Φ**ᵀ**Φ**)
+> ⇔ 𝚽ᵀ**t =** (𝚽ᵀ𝚽)𝐰 (do 𝚽ᵀ𝚽 đối xứng nên (𝚽ᵀ𝚽)ᵀ = 𝚽ᵀ𝚽)
 >
 >
 >
@@ -644,7 +644,7 @@
 >
 >
 >
-> Nên trong bài toán của ta, **Φ**ᵀ**t =** (**Φ**ᵀ**Φ**)𝐰 chính là normal equation.
+> Nên trong bài toán của ta, 𝚽ᵀ**t =** (𝚽ᵀ𝚽)𝐰 chính là normal equation.
 >
 >
 >
@@ -662,11 +662,11 @@
 >
 >
 >
-> Như vậy, y chang như vậy, nhân hai vế cho (**Φ**ᵀ**Φ**)⁻¹, ta có:
+> Như vậy, y chang như vậy, nhân hai vế cho (𝚽ᵀ𝚽)⁻¹, ta có:
 >
 >
 >
-> **Φ**ᵀ**t =** (**Φ**ᵀ**Φ**)𝐰 ⇨ 𝐰 = (**Φ**ᵀ**Φ**)⁻¹ **Φ**ᵀ𝐭
+> 𝚽ᵀ**t =** (𝚽ᵀ𝚽)𝐰 ⇨ 𝐰 = (𝚽ᵀ𝚽)⁻¹ 𝚽ᵀ𝐭
 >
 >
 >
@@ -674,7 +674,7 @@
 >
 >
 >
-> Và qua việc ôn lại 1806 ở trên thì cũng giúp ta thấy **Φw** chính là **hình chiếu của vector** **t lên column space của Φ**, tức C(**Φ**)
+> Và qua việc ôn lại 1806 ở trên thì cũng giúp ta thấy **Φw** chính là **hình chiếu của vector** **t lên column space của Φ**, tức C(𝚽)
 >
 >
 >
@@ -730,15 +730,15 @@
 >
 >
 >
-> 𝐰ML = (**Φ**ᵀ**Φ**)⁻¹ **Φ**ᵀ**t chính là tương ứng với x' trong lập luận trên, để rồi:**
+> 𝐰ML = (𝚽ᵀ𝚽)⁻¹ 𝚽ᵀ**t chính là tương ứng với x' trong lập luận trên, để rồi:**
 >
 >
 >
-> Nó chính là nghiệm của **Φw** = 𝐭 nếu 𝐭 ∈ C(**Φ**), là hệ số giúp combine linearly các cột của **Φ** để tạo ra 𝐭
+> Nó chính là nghiệm của **Φw** = 𝐭 nếu 𝐭 ∈ C(𝚽), là hệ số giúp combine linearly các cột của 𝚽 để tạo ra 𝐭
 >
 >
 >
-> Còn nếu 𝐭 không thuộc C(**Φ**), thì 𝐰ML chính là hệ số giúp combine linearly các cột của **Φ** để tạo ra điểm trong C(**Φ**) gần với 𝐭 nhất (hình chiếu của t lên C(**Φ**))
+> Còn nếu 𝐭 không thuộc C(𝚽), thì 𝐰ML chính là hệ số giúp combine linearly các cột của 𝚽 để tạo ra điểm trong C(𝚽) gần với 𝐭 nhất (hình chiếu của t lên C(𝚽))
 >
 >
 >
@@ -746,7 +746,7 @@
 >
 >
 >
-> Nên giúp ta hiểu ở đây khi gs nói **Φ**^(+) = **Φ**ᵀ**Φ**)⁻¹ **Φ**ᵀ là **Moore-Penrose pseudo-inverse của Φ là vậy**
+> Nên giúp ta hiểu ở đây khi gs nói 𝚽^(+) = 𝚽ᵀ𝚽)⁻¹ 𝚽ᵀ là **Moore-Penrose pseudo-inverse của Φ là vậy**
 >
 >
 >
@@ -810,7 +810,7 @@
 >
 >
 >
-> Điều này giải thích câu cuối, khi gs nói nếu **Φ** vuông và invertible, thì thì **Φ**^(+) = **Φ**inv
+> Điều này giải thích câu cuối, khi gs nói nếu 𝚽 vuông và invertible, thì thì 𝚽^(+) = 𝚽inv
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
@@ -846,7 +846,7 @@
 >
 >
 >
-> Tự làm để hiểu: E_D(𝐰), còn nhớ, là hàm đặt cho (1/2) Σi (ti - 𝐰ᵀ**Φ**(𝐱))² = (1/2) Σi (ti - Σj=0:M-1 wj × Φ(𝐱i))²
+> Tự làm để hiểu: E_D(𝐰), còn nhớ, là hàm đặt cho (1/2) Σi (ti - 𝐰ᵀ𝚽(𝐱))² = (1/2) Σi (ti - Σj=0:M-1 wj × Φ(𝐱i))²
 >
 >
 >
