@@ -18,15 +18,15 @@
 >
 >
 >
-> Thế thì hàm basis Φj() j = 0,1,...M. Ta còn nhớ là gì không? → là hàm dùng để tạo "tính chất phi tuyến", khiến cho mô hình y(𝐰, 𝐱) = w0 Φ0(𝐱) + w1 Φ1(𝐱) + .. wM-1 ΦM-1(𝐱) trở thành hàm phi tuyến theo 𝐱, (và vẫn tuyến tính theo 𝐰). Và nếu gom Φ1(𝐱1), Φ1(𝐱2),...Φ1(𝐱N), thành vector **Φ**1 thì dĩ nhiên vẫn là một N-dimensional vector, nên nó cũng nằm trong vector space với vector 𝐭 ở trên.
+> Thế thì hàm basis Φj() j = 0,1,...M. Ta còn nhớ là gì không? → là hàm dùng để tạo "tính chất phi tuyến", khiến cho mô hình y(𝐰, 𝐱) = w0 Φ0(𝐱) + w1 Φ1(𝐱) + .. wM-1 ΦM-1(𝐱) trở thành hàm phi tuyến theo 𝐱, (và vẫn tuyến tính theo 𝐰). Và nếu gom Φ1(𝐱1), Φ1(𝐱2),...Φ1(𝐱N), thành vector 𝚽1 thì dĩ nhiên vẫn là một N-dimensional vector, nên nó cũng nằm trong vector space với vector 𝐭 ở trên.
 >
 >
 >
-> (nói thêm chút, còn nhớ, ta define matrix **Φ**, chính là matrix có các hàng, là vector **Φ**(𝐱i) = \[Φ0(𝐱i), Φ1(𝐱i), Φ2(𝐱i),...ΦM-1(𝐱i)\]. Nên vector **Φ**1 nói trên là cột 1 của matrix này. Tóm lại, các cột của design matrix **Φ** là các cột **Φ**0, **Φ**1,...**Φ**M-1. Với **Φ**j = \[Φj(𝐱1), Φj(𝐱2),...Φj(𝐱N)\]ᵀ. Còn các hàng là vector Φ(𝐱i) = \[Φ0(𝐱i), Φ2(𝐱i),...ΦM-1(𝐱i))
+> (nói thêm chút, còn nhớ, ta define matrix 𝚽, chính là matrix có các hàng, là vector 𝚽(𝐱i) = \[Φ0(𝐱i), Φ1(𝐱i), Φ2(𝐱i),...ΦM-1(𝐱i)\]. Nên vector 𝚽1 nói trên là cột 1 của matrix này. Tóm lại, các cột của design matrix 𝚽 là các cột 𝚽0, 𝚽1,...𝚽M-1. Với 𝚽j = \[Φj(𝐱1), Φj(𝐱2),...Φj(𝐱N)\]ᵀ. Còn các hàng là vector Φ(𝐱i) = \[Φ0(𝐱i), Φ2(𝐱i),...ΦM-1(𝐱i))
 >
 >
 >
-> Thế thì, như vậy ta có M cột của design matrix, là các R^N vector **Φ**0, **Φ**1,...**Φ**M-1. Theo MIT 1806 đã học, với M vector thì trong trường hợp chúng đậc lập thì cùng lắm chỉ tạo một basis của một M-dimensional subspace của R^N thôi, cũng là nói chúng cùng lắm là chỉ span được một M-D subspace của R^N thôi. Nhưng nếu không độc lập, thì thậm chí dimension của span {**Φ**0, **Φ**1,...**Φ**M-1} còn nhỏ hơn M. Trong sách gs gọi subspace này là S. (dù ông nói nó có dimensionality là M, nhưng nhờ MIT 1806, mình hiểu điều này chỉ xảy ra khi **Φ**0, **Φ**1, **Φ**2,...**Φ**M-1 linearly independent như nói trên)
+> Thế thì, như vậy ta có M cột của design matrix, là các R^N vector 𝚽0, 𝚽1,...𝚽M-1. Theo MIT 1806 đã học, với M vector thì trong trường hợp chúng đậc lập thì cùng lắm chỉ tạo một basis của một M-dimensional subspace của R^N thôi, cũng là nói chúng cùng lắm là chỉ span được một M-D subspace của R^N thôi. Nhưng nếu không độc lập, thì thậm chí dimension của span {𝚽0, 𝚽1,...𝚽M-1} còn nhỏ hơn M. Trong sách gs gọi subspace này là S. (dù ông nói nó có dimensionality là M, nhưng nhờ MIT 1806, mình hiểu điều này chỉ xảy ra khi 𝚽0, 𝚽1, 𝚽2,...𝚽M-1 linearly independent như nói trên)
 >
 >
 >
@@ -34,11 +34,11 @@
 >
 >
 >
-> y(𝐱1, 𝐰) = 𝐰ᵀ**Φ**(𝐱1), y(𝐱2, 𝐰) = 𝐰ᵀ**Φ**(𝐱2),..
+> y(𝐱1, 𝐰) = 𝐰ᵀ𝚽(𝐱1), y(𝐱2, 𝐰) = 𝐰ᵀ𝚽(𝐱2),..
 >
 >
 >
-> nên với việc đặt design matrix **Φ** là matrix có các hàng là **Φ**(𝐱1), **Φ**(𝐱2),..như trên đã nói thì ta sẽ có thể thấy theo góc nhìn thứ nhất nhân matrix với vector được học trong MIT 1806 nói rằng Ax = b thì phần tử bi là dot product của hàng i của A và vector x, từ đó ta thấy 𝐲 = **Φw**. Và từ đó, tiếp tục dùng góc nhìn thứ hai của việc nhân matrix với vector: Ax là linear combination các cột của A bởi hệ số là phần tử của x, thì ta lại thấy y chính là linear combination các cột **Φ**0, **Φ**1,...**Φ**M-1, bởi bộ hệ số là w0, w1, ...wM-1. Và điều này, theo định nghĩa của linear combination, sẽ có nghĩa là 𝐲 phải nằm trong column space của **Φ**, là cái subspace span bởi **Φ**0, **Φ**1,...**Φ**M-1, chính là S ở trên (nên gs Bishop nới nói y có thể nằm anywhere trên M-dimensional subspace S này)
+> nên với việc đặt design matrix 𝚽 là matrix có các hàng là 𝚽(𝐱1), 𝚽(𝐱2),..như trên đã nói thì ta sẽ có thể thấy theo góc nhìn thứ nhất nhân matrix với vector được học trong MIT 1806 nói rằng Ax = b thì phần tử bi là dot product của hàng i của A và vector x, từ đó ta thấy 𝐲 = **Φw**. Và từ đó, tiếp tục dùng góc nhìn thứ hai của việc nhân matrix với vector: Ax là linear combination các cột của A bởi hệ số là phần tử của x, thì ta lại thấy y chính là linear combination các cột 𝚽0, 𝚽1,...𝚽M-1, bởi bộ hệ số là w0, w1, ...wM-1. Và điều này, theo định nghĩa của linear combination, sẽ có nghĩa là 𝐲 phải nằm trong column space của 𝚽, là cái subspace span bởi 𝚽0, 𝚽1,...𝚽M-1, chính là S ở trên (nên gs Bishop nới nói y có thể nằm anywhere trên M-dimensional subspace S này)
 >
 >
 >
@@ -50,7 +50,7 @@
 >
 >
 >
-> Thế thì, vấn đề là 𝐲 = **Φw**, là vector nằm đâu đó trong C(**Φ**) = S = span{**Φ**0,..**Φ**M-1}, và với các giá trị w khác nhau thì ta có có vector 𝐲 chạy vòng vòng trong cái subspace này. Trong khi đó 𝐭 thì sao? nó là R^N vector, là cái vector space mẹ, chứa cái subspace S, vì đang nói M < N, nên S không thể lấp đầy R^N này. Thành ra sẽ có hai trường hợp: **t nằm trong S** **hoặc không**. Do đó cái bài toán này chính là: tìm điểm nằm trong S sao cho gần với t nhất. Nói tìm điểm thực chất là tìm bộ hệ số w0,...wM-1 để dùng nó làm linear combination các cột của **Φ**, giúp ta có 𝐲 = **Φw** gần với 𝐭 nhất. Và đây chính là đi tìm hình chiếu của 𝐭 lên C(**Φ**), hay S.
+> Thế thì, vấn đề là 𝐲 = **Φw**, là vector nằm đâu đó trong C(𝚽) = S = span{𝚽0,..𝚽M-1}, và với các giá trị w khác nhau thì ta có có vector 𝐲 chạy vòng vòng trong cái subspace này. Trong khi đó 𝐭 thì sao? nó là R^N vector, là cái vector space mẹ, chứa cái subspace S, vì đang nói M < N, nên S không thể lấp đầy R^N này. Thành ra sẽ có hai trường hợp: **t nằm trong S** **hoặc không**. Do đó cái bài toán này chính là: tìm điểm nằm trong S sao cho gần với t nhất. Nói tìm điểm thực chất là tìm bộ hệ số w0,...wM-1 để dùng nó làm linear combination các cột của 𝚽, giúp ta có 𝐲 = **Φw** gần với 𝐭 nhất. Và đây chính là đi tìm hình chiếu của 𝐭 lên C(𝚽), hay S.
 >
 >
 >
@@ -62,11 +62,11 @@
 >
 >
 >
-> Như mấy bữa đã từng nói rồi, dùng đặc điểm là phần dư 𝐫 = 𝐭 - 𝐩 vuông góc với S, hay C(**Φ**), thì điều này có nghĩa r thuộc cái subspace mà complement orthogonal với C(**Φ**), chính là left nullspace: N(**Φ**ᵀ) (trong MIᵀ 1806 đã học có 2 cặp subspace orthogonal complement là column space C(A) với left nullspace N(Aᵀ), và row space C(Aᵀ) với nullspace N(A)), từ đó ta có **Φ**ᵀ𝐫 = 0 ⇔ **Φ**ᵀ(𝐭 - 𝐩) = 0 ⇔ **Φ**ᵀ𝐭 = **Φ**ᵀ𝐩. Tới đây ta thay **Φw** = 𝐩 vào thì có **Φ**ᵀ𝐭 = **Φ**ᵀ**Φw**, chính là normal equation. Để rồi nếu **Φ** full column rank (cũng là các cột Φ0,...ΦM-1 của chúng độc lập, cũng là dimension của S là M) thì khi đó **Φ**ᵀ**Φ** full rank, ta có thể có 𝐰 = (**Φ**ᵀ**Φ**)^-1 **Φ**ᵀ𝐭. Và còn nhớ cái này **chính là** 𝐰ML, nơi ta giải phương trình gradient của hàm ln likelihood = 0 bữa trước.
+> Như mấy bữa đã từng nói rồi, dùng đặc điểm là phần dư 𝐫 = 𝐭 - 𝐩 vuông góc với S, hay C(𝚽), thì điều này có nghĩa r thuộc cái subspace mà complement orthogonal với C(𝚽), chính là left nullspace: N(𝚽ᵀ) (trong MIᵀ 1806 đã học có 2 cặp subspace orthogonal complement là column space C(A) với left nullspace N(Aᵀ), và row space C(Aᵀ) với nullspace N(A)), từ đó ta có 𝚽ᵀ𝐫 = 0 ⇔ 𝚽ᵀ(𝐭 - 𝐩) = 0 ⇔ 𝚽ᵀ𝐭 = 𝚽ᵀ𝐩. Tới đây ta thay **Φw** = 𝐩 vào thì có 𝚽ᵀ𝐭 = 𝚽ᵀ**Φw**, chính là normal equation. Để rồi nếu 𝚽 full column rank (cũng là các cột Φ0,...ΦM-1 của chúng độc lập, cũng là dimension của S là M) thì khi đó 𝚽ᵀ𝚽 full rank, ta có thể có 𝐰 = (𝚽ᵀ𝚽)^-1 𝚽ᵀ𝐭. Và còn nhớ cái này **chính là** 𝐰ML, nơi ta giải phương trình gradient của hàm ln likelihood = 0 bữa trước.
 >
 >
 >
-> Chú ý là dù trong case t ∈ S để w là solution của **Φw** = **t, thì ta vẫn có thể nhân hai vế cho Φ**^(+), để có w = **Φ**^(+)𝐭 (chỉ là trong case này residual r = 0)
+> Chú ý là dù trong case t ∈ S để w là solution của **Φw** = **t, thì ta vẫn có thể nhân hai vế cho Φ**^(+), để có w = 𝚽^(+)𝐭 (chỉ là trong case này residual r = 0)
 >
 >
 >
@@ -74,27 +74,27 @@
 >
 >
 >
-> Và cái này thì mình đã xác nhận bên trên rồi, khi solution của bài toán projection là 𝐰 = (**Φ**ᵀ**Φ**)^-1 **Φ**ᵀ𝐭 có được **bằng cách lập luận đại số tuyến tính**, thì **cũng chính là wML có được bằng cách giải điều kiện tối ưu bậc nhất** - cho gradient của hàm log likelihood bằng 0 bữa trước đó.
+> Và cái này thì mình đã xác nhận bên trên rồi, khi solution của bài toán projection là 𝐰 = (𝚽ᵀ𝚽)^-1 𝚽ᵀ𝐭 có được **bằng cách lập luận đại số tuyến tính**, thì **cũng chính là wML có được bằng cách giải điều kiện tối ưu bậc nhất** - cho gradient của hàm log likelihood bằng 0 bữa trước đó.
 >
 >
 >
-> Đoạn cuối, ông nói đại khái là việc giải nghiệm trực tiếp có thể gặp khó khăn khi **Φ**ᵀ**Φ** gần singular. Là sao?
+> Đoạn cuối, ông nói đại khái là việc giải nghiệm trực tiếp có thể gặp khó khăn khi 𝚽ᵀ𝚽 gần singular. Là sao?
 >
 >
 >
-> → Cũng dễ hiểu, vì cái công thức 𝐰 = (**Φ**ᵀ**Φ**)^-1 **Φ**ᵀ**t, như đã nói trên, yêu cầu Φ**ᵀ**Φ** phải full rank / non-singular / invertible. Nên nếu **Φ**ᵀ**Φ** không invertible thì dĩ nhiên ko thể dùng công thức này.
+> → Cũng dễ hiểu, vì cái công thức 𝐰 = (𝚽ᵀ𝚽)^-1 𝚽ᵀ**t, như đã nói trên, yêu cầu Φ**ᵀ𝚽 phải full rank / non-singular / invertible. Nên nếu 𝚽ᵀ𝚽 không invertible thì dĩ nhiên ko thể dùng công thức này.
 >
 >
 >
-> Hơn nữa, nhờ đọc Nocedal mình cũng được biết, giả sử ngay cả khi **Φ**ᵀ**Φ** invertible thì việc tính ra w cũng không phải là ta đi tính **Φ**ᵀ**Φ**, rồi tính inverse của nó (**Φ**ᵀ**Φ**)⁻¹, sau đó nhân với **Φ**ᵀ𝐭. Vì làm vậy rất tốn kém.
+> Hơn nữa, nhờ đọc Nocedal mình cũng được biết, giả sử ngay cả khi 𝚽ᵀ𝚽 invertible thì việc tính ra w cũng không phải là ta đi tính 𝚽ᵀ𝚽, rồi tính inverse của nó (𝚽ᵀ𝚽)⁻¹, sau đó nhân với 𝚽ᵀ𝐭. Vì làm vậy rất tốn kém.
 >
 >
 >
-> Thay vào đó, thật ra là ta sẽ giải normal equation **Φ**ᵀ**Φw** = **Φ**ᵀ𝐭 theo các cách khác: Cái này chính là trong chap 10 của Numerical Optimization của J. Nocedal, nói rằng, nếu bài toán không quá lớn (large scale), ta có thể dùng các direct algorithm, dựa trên đại số tuyến tính, như các phương pháp dựa trên Cholesky factored, QR factoed, SVD, mỗi cái có ưu nhược điểm khác nhau. Còn nếu bài toán quy mô lớn, thì phải dùng trùm cuối - thuật toán Conjugate Gradient.
+> Thay vào đó, thật ra là ta sẽ giải normal equation 𝚽ᵀ**Φw** = 𝚽ᵀ𝐭 theo các cách khác: Cái này chính là trong chap 10 của Numerical Optimization của J. Nocedal, nói rằng, nếu bài toán không quá lớn (large scale), ta có thể dùng các direct algorithm, dựa trên đại số tuyến tính, như các phương pháp dựa trên Cholesky factored, QR factoed, SVD, mỗi cái có ưu nhược điểm khác nhau. Còn nếu bài toán quy mô lớn, thì phải dùng trùm cuối - thuật toán Conjugate Gradient.
 >
 >
 >
-> Vậy thì ở đoạn này mình nhận ra chính là gs Bishop nói đến trường hợp đó, khi **Φ**ᵀ**Φ** gần singular, tức tồn tại các eigenvector rất nhỏ ≈ 0, sẽ khiến không thể giải bằng Cholesky factor based method được. Khi đó ta có thể giải bằng thuật toán dựa trên SVD
+> Vậy thì ở đoạn này mình nhận ra chính là gs Bishop nói đến trường hợp đó, khi 𝚽ᵀ𝚽 gần singular, tức tồn tại các eigenvector rất nhỏ ≈ 0, sẽ khiến không thể giải bằng Cholesky factor based method được. Khi đó ta có thể giải bằng thuật toán dựa trên SVD
 >
 >
 >
@@ -102,7 +102,7 @@
 >
 >
 >
-> Và cũng nhờ MIT 1806 nên mình cũng hiểu đoạn ông Bishop nói vì sao có khi **Φ**ᵀ**Φ** gần singular. Đại khái là, như đã nói trên rằng khi các cột của **Φ**, độc lập, thì **Φ**ᵀ**Φ** sẽ full rank / invertivle / non-singular. Vậy thì ngược lại, nếu chúng phụ thuộc thì **Φ**ᵀ**Φ** sẽ singular. mà cột phụ thuộc là sao → tức là có thể xảy ra tình trạng có cột **Φ**i nào đó **CÓ THỂ ĐƯỢC TẠO RA BỞI MẤY CỘT KHÁC**, ví dụ **Φ**1 = 5**Φ**2, hoặc Φ1 = **Φ**2 + 3**Φ**5. Ví dụ như **Φ**1 = 5**Φ**2, thì trên không gian R^N, hai vector trùng nhau. Lúc này matrix Φ tồn tại nullspace vector khác 0, và cũng chính là tồn tại eigenvalue = 0.
+> Và cũng nhờ MIT 1806 nên mình cũng hiểu đoạn ông Bishop nói vì sao có khi 𝚽ᵀ𝚽 gần singular. Đại khái là, như đã nói trên rằng khi các cột của 𝚽, độc lập, thì 𝚽ᵀ𝚽 sẽ full rank / invertivle / non-singular. Vậy thì ngược lại, nếu chúng phụ thuộc thì 𝚽ᵀ𝚽 sẽ singular. mà cột phụ thuộc là sao → tức là có thể xảy ra tình trạng có cột 𝚽i nào đó **CÓ THỂ ĐƯỢC TẠO RA BỞI MẤY CỘT KHÁC**, ví dụ 𝚽1 = 5𝚽2, hoặc Φ1 = 𝚽2 + 3𝚽5. Ví dụ như 𝚽1 = 5𝚽2, thì trên không gian R^N, hai vector trùng nhau. Lúc này matrix Φ tồn tại nullspace vector khác 0, và cũng chính là tồn tại eigenvalue = 0.
 >
 >
 >
