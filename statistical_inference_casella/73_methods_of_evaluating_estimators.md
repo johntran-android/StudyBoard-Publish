@@ -1,6 +1,6 @@
 # 7.3 Methods Of Evaluating Estimators
 
-📊 **Progress:** `63` Notes | `74` Screenshots | `12` AI Reviews
+📊 **Progress:** `63` Notes | `76` Screenshots | `15` AI Reviews
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**63 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**63 note · 2 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 <details><summary>Bảng 63 note (bấm để mở)</summary>
 
@@ -43,7 +43,7 @@
 | 20 | [Theorem 7.3.9 — proof (1/2): cauchy-Schwarz inequality for random variables](#node-puo4qgq)<br><sub>Định lý 7.3.9 — chứng minh (1/2): bất đẳng thức Cauchy-Schwarz cho biến ngẫu nhiên</sub> |  |
 | 21 | [Theorem 7.3.9 — proof (2/2): deriving Cramér-Rao bound using Cauchy-Schwarz](#node-bevjtm7)<br><sub>Định lý 7.3.9 — chứng minh (2/2): dẫn xuất chặn Cramér-Rao qua Cauchy-Schwarz</sub> |  |
 | | **Lemmas 7.3.10 & 7.3.11 — Fisher information and Poisson CRLB** · Bổ đề 7.3.10 & 7.3.11 — Thông tin Fisher và CRLB cho Poisson | |
-| 22 | [CRLB calculation — lemma 7.3.10: cramér-Rao bound under iid sampling](#node-6hjlvs1)<br><sub>Tính toán CRLB — bổ đề 7.3.10: chặn Cramér-Rao với mẫu iid</sub> |  |
+| 22 | [CRLB calculation — lemma 7.3.10: cramér-Rao bound under iid sampling](#node-6hjlvs1)<br><sub>Tính toán CRLB — bổ đề 7.3.10: chặn Cramér-Rao với mẫu iid</sub> | [▶ Video 2](https://www.youtube.com/watch?v=mmxIShXvbTU)<br><sub>Vì sao chặn dưới Cramér-Rao có hệ số n khi mẫu i.i.d.?</sub> |
 | 23 | [CRLB calculation — meaning: fisher information and information inequality](#node-ihoar4m)<br><sub>Tính toán CRLB — Ý nghĩa: thông tin Fisher và bất đẳng thức thông tin</sub> |  |
 | 24 | [CRLB calculation — lemma 7.3.11: second derivative form of Fisher information](#node-sttybm4)<br><sub>Tính toán CRLB — bổ đề 7.3.11: dạng đạo hàm bậc hai của thông tin Fisher</sub> |  |
 | 25 | [CRLB calculation — example 7.3.12: applying CRLB to Poisson sample](#node-ter8ib4)<br><sub>Tính toán CRLB — ví dụ 7.3.12: áp dụng CRLB cho mẫu Poisson</sub> |  |
@@ -1981,7 +1981,15 @@
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
 >
-> Bạn đã giải thích rất chính xác và chi tiết các khái niệm, đồng thời kết nối lý thuyết với ví dụ trong hình ảnh một cách rõ ràng. Để bài viết cô đọng hơn, bạn có thể lược bỏ các câu hỏi hoặc ghi chú cá nhân như "Chỗ này là sao nhỉ" khi trình bày.
+> Ghi chú rất tốt, giải thích rõ ràng và chính xác lý do tại sao cả trung bình mẫu và phương sai mẫu đều là ước lượng không chệch của tham số Poisson thông qua định lý tổng quát.
+>
+> **✓ Strengths**
+> - Giải thích chính xác vì sao định lý 5.2.6 áp dụng được nhờ việc trung bình và phương sai của phân phối Poisson đều bằng λ.
+> - Trình bày chuẩn xác định nghĩa độ chệch (bias) và điều kiện để một ước lượng là không chệch.
+>
+> **💡 Deeper notes**
+> - Về mặt thuật ngữ chuẩn, độ chệch thường được viết là Bias_θ(W) thay vì dạng tính từ 'biased_θ'.
+> - Ví dụ này mở đầu cho thấy một tham số có thể có nhiều hơn một ước lượng không chệch (cả X̄ và S²), do đó bài toán tiếp theo là phải tìm ước lượng không chệch có phương sai nhỏ nhất (UMVUE).
 
 **🔗 See also:** [Theorem 5.2.6 — statement: mean and variance of X̄ and S²](./52_of_random_variables_from_a_random_sample.md#node-411jdqg)
 
@@ -2044,6 +2052,20 @@
 > hiệu là B(θ). Rồi sau đó, chỉ ra Var_θ (W*) = B(θ) thì khi đó đương nhiên
 > dễ hiểu W* sẽ là best unbiased estimator
 
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú tóm tắt rất chính xác, mạch lạc và nắm bắt trọn vẹn tư tưởng dẫn dắt của giáo trình từ việc so sánh phương sai cục bộ sang sự cần thiết của một cận dưới toàn diện (Cramér–Rao Lower Bound).
+>
+> **✓ Strengths**
+> - Nắm vững lý do tại sao việc chỉ so sánh từng cặp ước lượng không hiệu quả (sự tồn tại của vô số tổ hợp tuyến tính W_a không chệch).
+> - Tự diễn giải và kiểm tra lại tính không chệch của tổ hợp tuyến tính W_a một cách chính xác.
+> - Hiểu đúng bản chất của phương pháp chặn dưới phương sai: nếu một ước lượng không chệch đạt được cận dưới phương sai của mọi ước lượng không chệch thì nó chính là ước lượng tốt nhất.
+>
+> **💡 Deeper notes**
+> - Phương pháp cận dưới này chính là Cramér–Rao Lower Bound (CRLB); ước lượng không chệch đạt được cận dưới này được gọi là UMVUE (Uniformly Minimum Variance Unbiased Estimator).
+> - Cần lưu ý rằng việc áp dụng cận dưới Cramér–Rao đòi hỏi một số điều kiện chính quy (regularity conditions) của hàm mật độ/hàm xác suất f(x|θ), ví dụ như tập giá trị hỗ trợ (support) không phụ thuộc vào tham số θ.
+
 <br>
 
 <a id="node-1qs416c"></a>
@@ -2051,7 +2073,7 @@
 ###### Theorem 7.3.9 — statement: cramér-Rao lower bound inequality
 <sub>Định lý 7.3.9 — phát biểu: bất đẳng thức chặn dưới Cramér-Rao</sub>
 
-> ▶ **Video 1/1** bắt đầu ở note này (note 19/63) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/2** bắt đầu ở note này (note 19/63) · [Video 2 ↓](#node-6hjlvs1) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/8o8pvitfgzi.png" width="80%"></kbd></p>
 
@@ -2540,9 +2562,15 @@
 ###### CRLB calculation — lemma 7.3.10: cramér-Rao bound under iid sampling
 <sub>Tính toán CRLB — bổ đề 7.3.10: chặn Cramér-Rao với mẫu iid</sub>
 
+> ▶ **Video 2/2** bắt đầu ở note này (note 22/63) · [↑ Video 1](#node-1qs416c) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/5wrp50izsy8.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/46ix6b9edzd.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/35nmglnw5fl.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/ri9v61m217d.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > Tiếp, nếu các samples độc lập (mình hiểu là random variable X1,...Xn trong random sample độc lập, thì cái kì vọng trong mẫu số sẽ trở thành chỉ dính tới các univariate:
@@ -2562,6 +2590,8 @@
 >
 >
 > Và xét cái mẫu số ở vế phải E\_θ\[(∂/∂θ log f(𝐗|θ))²\]:
+>
+>
 >
 >
 >
@@ -2647,17 +2677,21 @@
 >
 > n E\_θ\[(∂/∂θ log f(X|θ)²\]. Chứng minh xong.
 
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=mmxIShXvbTU)
+
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
 >
-> Ghi chú rất xuất sắc, trình bày chi tiết từng bước biến đổi từ khai triển bình phương, tính tuyến tính của kỳ vọng đến việc áp dụng tính chất độc lập và cùng phân phối (iid) để hoàn thành chứng minh.
+> Ghi chú rất xuất sắc, bạn đã tự suy luận và giải thích từng bước biến đổi toán học của hệ quả Cramér-Rao cho mẫu i.i.d một cách mạch lạc, chính xác và đầy đủ trực giác.
 >
 > **✓ Strengths**
-> - Diễn giải cực kỳ chi tiết và tường minh các bước biến đổi trung gian mà sách giáo trình thường lược giản (như bước dùng linearity tách tổng và giải thích tại sao hai biến ngẫu nhiên hàm của Xi, Xj độc lập).
-> - Hiểu rõ bản chất vì sao các số hạng trong tổng bình phương bằng nhau nhờ tính phân phối đồng nhất (identically distributed) thông qua định lý LOTUS.
+> - Hiểu rất rõ và diễn giải chi tiết từng bước: từ tính chất logarit, khai triển bình phương tổng, đến việc sử dụng tính độc lập để triệt tiêu các số hạng chéo covariance.
+> - Chứng minh bổ trợ bằng viết tay cho kết quả E[score] = 0 (7.3.8) thông qua quy tắc chuỗi và hoán đổi đạo hàm - tích phân rất chuẩn xác.
+> - Lập luận chặt chẽ về lý do tại sao các số hạng trong tổng bình phương bằng nhau thông qua định lý LOTUS và tính identically distributed (phân phối đồng nhất).
 >
 > **💡 Deeper notes**
-> - Về mặt ký hiệu toán học, cần cẩn thận hơn một chút với dấu đóng mở ngoặc cho bình phương, ví dụ `(∂/∂θ log f(X|θ))²` thay vì viết `(∂/∂θ log f(X|θ)²]` để tránh nhầm lẫn giữa bình phương của đạo hàm log-likelihood với đạo hàm bậc hai hay bình phương bên trong hàm log.
+> - Việc hoán đổi dấu đạo hàm ∂/∂θ và dấu tích phân để suy ra E[∂/∂θ log f(X|θ)] = 0 đòi hỏi điều kiện chính quy (regularity condition), cụ thể là tập giá trị (support) của f(x|θ) không được phụ thuộc vào θ (điều này đã được giả định trong Theorem 7.3.9).
+> - Trong biểu thức tích phân của LOTUS, biến x_i là biến giả (dummy variable of integration), do đó kết quả tích phân không đổi theo chỉ số i khi hàm mật độ f(x|θ) đồng nhất.
 
 <br>
 
@@ -2677,7 +2711,23 @@
 >
 >
 >
-> Một ý nữa, đó là, một phiên bản mở rộng hơn của Cramer-Rao inequality gọi là Information Inequality, trong đó, ta sẽ dở bỏ mọi assumption đới với candidata estimator, và thay bằng giả định đối với density bên dưới. Và cái này tỏ ra rất hữu ích trong việc so sánh các estimator.
+> Thử nghĩ về điều này: CRLB là chặn dưới cho phương sai của một estimator. Mà với estimator, ta muốn phương sai của nó nhỏ, vì sẽ phản ánh độ biến động của ước lượng nhỏ. Vậy ta sẽ muốn cái chặn dưới này càng nhỏ càng tốt, vì như vậy có nghĩa là phương sai của estimator có thể đạt mức nhỏ, chứ ngược lại, nếu ta có cái chặn dưới mang giá trị lớn thì đồng nghĩa là phương sai của estimator ko thể nhỏ hơn mức đó được, tức là phương sai lớn. Và nếu phương sai của ước lượng nhỏ, thì thông tin ta có về θ sẽ lớn (ko chắc = phương sai lớn = thông tin ít). Do đó chặn dưới nhỏ thì thông tin lớn. Nên E\_θ\[(∂/∂θ log f(𝐗|θ))²\] được gọi là thông tin Fisher vì nó càng lớn thì CRLB sẽ càng nhỏ.
+>
+>
+>
+> ---
+>
+>
+>
+> Một ý nữa, khi học sang chương 10 (xem link - Score test...) thì tác giả Casella định nghĩa cái ∂/∂θ log f(𝐗|θ) là score statistic. Và có thể hiểu hàm số ∂/∂θ log f(𝐱|θ) được gọi là score function.
+>
+>
+>
+> ---
+>
+>
+>
+> Một ý nữa, đó là, một phiên bản mở rộng hơn của Cramer-Rao inequality gọi là **Information Inequality**, trong đó, ta sẽ dỡ bỏ mọi assumption đới với candidate estimator, và thay bằng giả định đối với density bên dưới. Và cái này tỏ ra rất hữu ích trong việc so sánh các estimator.
 >
 >
 >
@@ -2685,9 +2735,22 @@
 >
 >
 >
-> Với mọi hàm khả vi τ(θ), thì ta đã có chặn dưới về variance của bất kì estimator W thỏa 7.3.4 và E\_θ(W) = τ(θ). Và cái bound chỉ phụ thuộc τ(θ) và f(x|θ). Mọi candidate estimator thỏa E\_θ(W) = τ(θ) (tức là unbiased estimator của τ(θ)) và có variance đạt mức này đều sẽ là BEST UNBIASED ESTIMATOR
+> Với mọi hàm khả vi τ(θ), thì ta đã có chặn dưới cho variance của bất kì estimator W thỏa 7.3.4 và E\_θ(W) = τ(θ). Và cái bound chỉ phụ thuộc τ(θ) và f(x|θ). Mọi candidate estimator thỏa E\_θ(W) = τ(θ) (tức là unbiased estimator của τ(θ)) và có variance đạt mức này đều sẽ là BEST UNBIASED ESTIMATOR CỦA τ(θ)
 
-**🔗 See also:** [Theorem 7.3.9 — statement: cramér-Rao lower bound inequality](#node-1qs416c) · [Theorem 10.1.12 — statement and asymptotic normality](./101_point_estimation.md#node-n1mqtrr) · [Theorem 10.1.12 — proof via Taylor expansion of score](./101_point_estimation.md#node-ucl78tu) · [Variance of MLEs — delta method variance approximation](./101_point_estimation.md#node-2mwxabg) · [Variance of MLEs — application to binomial sample proportion](./101_point_estimation.md#node-ct81g3i) · [Example 10.2.1 — criterion 1: efficiency under normality](./102_robustness.md#node-3pctii6) · [Score intervals — definition and asymptotic normality](./104_interval_estimation.md#node-k8b5j5h)
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú tóm tắt rất chính xác nội dung tài liệu và thể hiện trực giác sâu sắc về mối quan hệ giữa thông tin Fisher và chặn dưới Cramér-Rao.
+>
+> **✓ Strengths**
+> - Nắm rõ điều kiện mở rộng từ biến liên tục sang biến rời rạc là đổi chỗ tích phân/vi phân thành chuỗi tổng/vi phân.
+> - Lập luận trực giác rất chuẩn xác về lý do thông tin Fisher càng lớn thì chặn dưới phương sai (CRLB) càng nhỏ.
+> - Tóm tắt đầy đủ khái niệm Bất đẳng thức Thông tin tổng quát và điều kiện để một ước lượng không chệch trở thành Best Unbiased Estimator (UMVUE).
+>
+> **💡 Deeper notes**
+> - Đối với trường hợp biến rời rạc, tài liệu có lưu ý thêm điều kiện ngầm định là hàm pmf f(x|θ) tuy không khả vi theo x nhưng bắt buộc phải khả vi theo tham số θ.
+
+**🔗 See also:** [Theorem 7.3.9 — statement: cramér-Rao lower bound inequality](#node-1qs416c) · [Theorem 10.1.12 — statement and asymptotic normality](./101_point_estimation.md#node-n1mqtrr) · [Theorem 10.1.12 — proof via Taylor expansion of score](./101_point_estimation.md#node-ucl78tu) · [Variance of MLEs — delta method variance approximation](./101_point_estimation.md#node-2mwxabg) · [Variance of MLEs — application to binomial sample proportion](./101_point_estimation.md#node-ct81g3i) · [Example 10.2.1 — criterion 1: efficiency under normality](./102_robustness.md#node-3pctii6) · [Score intervals — definition and asymptotic normality](./104_interval_estimation.md#node-k8b5j5h) · [Score test — definition and zero mean of score statistic](./103_hypothesis_testing.md#node-wzyceag)
 
 <br>
 
@@ -2703,31 +2766,111 @@
 >
 >
 >
-> Đại khái nói là nếu pdf/pmf f(x|θ) thỏa (...) và với exponential family thì
-> ta có thể có kết quả:
+> Đại khái nói là nếu pdf/pmf f(x|θ) thỏa:
 >
 >
 >
-> E_θ[(∂/∂θ log f(X|θ))²] = - E_θ[∂²/∂θ² log f(X|θ)]
+> d/dθ Eθ(∂/∂θ log f(X|θ) = ∫∂/∂θ\[(∂/∂θ log f(x|θ)) f(x|θ)\] dx
+>
+>
+>
+> (và với exponential family thì điều kiện này luôn đúng) ta có thể có kết quả:
+>
+>
+>
+> E\_θ\[(∂/∂θ log f(X|θ))²\] = - E\_θ\[∂²/∂θ² log f(X|θ)\]
+>
+>
+>
+> ---
+>
+>
+>
+> Chứng minh (cũng là bài tập 7.39):
+>
+>
+>
+> Bắt đầu với score statistic: 
+>
+>
+>
+> ∂/∂θ log f(X|θ) = (∂/∂f log f) ∂/∂θ f(X|θ) = (1/f(X|θ)) ∂/∂θ f(X|θ)
+>
+>
+>
+> ⇒ E\[∂/∂θ log f(X|θ)\] = E\[(1/f(X|θ)) ∂/∂θ f(X|θ)\],
+>
+>
+>
+> = ∫(1/f(x|θ)) ∂/∂θ f(x|θ) f(x|θ)dx (theo LOTUS)
+>
+>
+>
+> = ∫∂/∂θ f(x|θ)dx
+>
+>
+>
+> = ∂/∂θ ∫f(x|θ)dx (đổi chỗ đạo hàm tích phân)
+>
+>
+>
+> = ∂/∂θ {1} = 0
+>
+>
+>
+> Vậy E\[∂/∂θ log f(X|θ)\] = 0
+>
+>
+>
+> ⇒ ∂/∂θ E\[∂/∂θ log f(X|θ)\] = 0
+>
+>
+>
+> ⇔ ∫∂/∂θ\[(∂/∂θ log f(x|θ)) f(x|θ)\] dx = 0 (dùng điều kiện của 7.3.11)
+>
+>
+>
+> ⇔ ∫{∂/∂θ\[∂/∂θ log f(x|θ)\] f(x|θ) + (∂/∂θ log f(x|θ)) ∂/∂θ f(x|θ)\] dx = 0 
+>
+>
+>
+> ⇔ ∫∂/∂θ\[∂/∂θ log f(x|θ)\] f(x|θ) dx + ∫(∂/∂θ log f(x|θ)) ∂/∂θ f(x|θ) dx = 0 
+>
+>
+>
+> ⇔ ∫∂/∂θ\[∂/∂θ log f(x|θ)\] f(x|θ) dx = - ∫(∂/∂θ log f(x|θ)) ∂/∂θ f(x|θ) dx  
+>
+>
+>
+> ⇔ ∫\[∂²/∂θ² log f(x|θ)\] f(x|θ) dx = - ∫(∂/∂θ log f(x|θ)) (1/f) ∂/∂θ f(x|θ) f dx  
+>
+>
+>
+> ⇔ ∫\[∂²/∂θ² log f(x|θ)\] f(x|θ) dx = - ∫(∂/∂θ log f(x|θ)) (∂/∂θ log f(x|θ)) f dx  
+>
+>
+>
+> ⇔ E\[∂²/∂θ² log f(X|θ)\] = - ∫(∂/∂θ log f(x|θ))² f(x|θ) dx  
+>
+>
+>
+> ⇔ E\[∂²/∂θ² log f(X|θ)\] = - E\[(∂/∂θ log f(X|θ))²\]
+>
+>
+>
+> ⇔ E\[(∂/∂θ log f(X|θ))²\] = - E\[∂²/∂θ² log f(X|θ)\]
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
 >
-> Ghi chú đã nắm chính xác công thức then chốt của Bổ đề 7.3.11 về tính toán Fisher Information qua đạo hàm bậc hai. Bạn chỉ cần làm rõ hơn bản chất của điều kiện hoán đổi đạo hàm dưới dấu tích phân thay vì viết tắt dạng (...).
->
-> **🟡 Minor issues**
->
-> **1.** *"thỏa (...) và với exponential family thì"*
->
-> Cách diễn đạt dễ gây hiểu nhầm 'họ phân phối mũ' (exponential family) là một điều kiện đi kèm, trong khi thực tế họ phân phối mũ là một ví dụ điển hình đảm bảo thỏa mãn điều kiện hoán đổi thứ tự giữa lấy vi phân và tích phân được nêu trong bổ đề.
->
+> Ghi chú rất xuất sắc, bạn không chỉ tóm tắt đúng bổ đề mà còn tự thực hiện chứng minh chi tiết và chính xác cho Bài tập 7.39.
 >
 > **✓ Strengths**
-> - Ghi lại chính xác đẳng thức quan trọng giữa kỳ vọng bình phương đạo hàm bậc nhất và kỳ vọng đạo hàm bậc hai của log-likelihood.
-> - Hiểu được vai trò bổ trợ tính toán của bổ đề này cho các phần ví dụ tiếp theo.
+> - Trình bày và chứng minh trọn vẹn kết quả của Bổ đề 7.3.11 (đẳng thức thông tin Fisher).
+> - Áp dụng chính xác quy tắc đạo hàm tích và biến đổi hàm log để suy ra kỳ vọng bằng 0 trước khi vi phân.
 >
 > **💡 Deeper notes**
-> - Điều kiện hoán đổi d/dθ E_θ[...] = ∫ ∂/∂θ [...] dx thực chất là điều kiện trơn (regularity condition) cho phép đạo hàm dưới dấu tích phân (hoặc dấu tổng trong trường hợp rời rạc), thường thất bại khi miền giá trị của X phụ thuộc vào tham số θ (ví dụ: phân phối đều Uniform(0, θ)).
+> - Bước hoán đổi dấu tích phân và đạo hàm ∫ ∂/∂θ f(x|θ) dx = ∂/∂θ ∫ f(x|θ) dx đòi hỏi điều kiện chính quy (regularity condition), chẳng hạn như miền xác định (support) của f(x|θ) không phụ thuộc vào θ.
 
 **🔗 See also:** [Variance of MLEs — delta method variance approximation](./101_point_estimation.md#node-2mwxabg) · [Theorem 10.1.12 — proof via Taylor expansion of score](./101_point_estimation.md#node-ucl78tu) · [Asymptotics of M-estimators — efficiency tradeoff: ARE vs MLE](./102_robustness.md#node-wzfdc2h) · [Theorem 10.3.1 — statement and Taylor expansion proof](./103_hypothesis_testing.md#node-d1so0li) · [Score test — definition and zero mean of score statistic](./103_hypothesis_testing.md#node-wzyceag) · [Score test — variance and asymptotic normality of score statistic](./103_hypothesis_testing.md#node-xudioev) · [Approximate MLE intervals — asymptotic distribution of MLE and variance](./104_interval_estimation.md#node-tsuffya) · [Score intervals — definition and asymptotic normality](./104_interval_estimation.md#node-k8b5j5h)
 
@@ -2741,7 +2884,7 @@
 <p align="center"><kbd><img src="assets/7x0n396z6ed.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Rồi, áp dụng cái Cramer-Rao inequality, ta quay lại ví dụ 7.3.8:
+> Rồi, áp dụng Cramer-Rao inequality, ta quay lại ví dụ 7.3.8:
 >
 >
 >
@@ -2753,7 +2896,11 @@
 >
 >
 >
-> Vậy thì việc tính variance của S² rất cồng kềnh, dù tính vẫn được, và so sánh variance của X̄ thì sẽ cho phép ta chốt được cái nào là best unbiased estimator của λ.
+> ---
+>
+>
+>
+> Vậy thì **việc tính variance của S² rất cồng kềnh**, dù tính vẫn được, và so sánh variance của X̄ thì sẽ cho phép ta chốt được cái nào là best unbiased estimator của λ.
 >
 >
 >
@@ -2761,15 +2908,23 @@
 >
 >
 >
-> Để rồi, nếu W\* là cái có variance nhỏ nhất thì W\* chính là the best unbiased estimator của τ(θ).
+> Để rồi, **nếu variance của W\* bằng chặn dưới này thì W\* chính là the best unbiased estimator của τ(θ)**.
 >
 >
 >
-> Vậy ta dẫn lại Cramer - Rao inequality:
+> ---
 >
 >
 >
-> Var\_θ (W(𝐗)) ≥ \[d/dθ E\_θ\[W(𝐗)\] \]² / E\_θ \[(∂/∂θ log f(𝐗|θ))²\]
+> Dẫn lại Cramer - Rao inequality với iid case :
+>
+>
+>
+> Var\_θ (W(𝐗)) ≥ \[d/dθ E\_θ\[W(𝐗)\] \]² / nE\_θ \[(∂/∂θ log f(X|θ))²\]
+>
+>
+>
+> viết bằng lời cho dễ: bình phương đạo hàm theo θ của E\_θ\[W(𝐗)\] chia Fisher information (kì vọng của bình phương score ∂/∂θ log f(𝐗|θ)).
 >
 >
 >
@@ -2789,31 +2944,15 @@
 >
 >
 >
-> Mẫu số: Ta cần tính E\_θ \[(∂/∂θ log f(𝐗|θ))²\]
+> ---
 >
 >
 >
+> Mẫu số: Ta cần tính nE\_θ \[(∂/∂θ log f(X|θ))²\]
 >
 >
 >
->
-> = E\_λ \[(∂/∂λ log Πi=1:n f(Xi|λ))²\]
->
->
->
-> = E\_λ \[(∂/∂λ Σi=1:n log f(Xi|λ))²\]
->
->
->
-> = nE\_λ \[(∂/∂λ log f(X|λ))²\] (1) | do iid nên f(Xi|λ) đều như nhau với mọi i
->
->
->
-> nên tính kì vọng ra cùng kết quả
->
->
->
-> Thì để bớt cồng kềnh, ta dùng bổ đề trên, có thể áp dụng ở đây vì Pois là thuộc expo familiy
+> Thì để bớt cồng kềnh, ta dùng bổ đề trên, có thể áp dụng ở đây vì Pois là thuộc exponential familiy
 >
 >
 >
@@ -2829,7 +2968,7 @@
 >
 >
 >
-> ⇨ (1) = - nE\_λ \[∂²/∂λ² log e^-λ λ^X / X!\]
+> ⇨ (1) = - nE\_λ \[∂²/∂λ² log (e^-λ λ^X / X!)\]
 >
 >
 >
@@ -2837,11 +2976,11 @@
 >
 >
 >
-> = - nE\_λ \[∂²/∂λ² \[log e^-λ\] + ∂²/∂λ² \[log λ^X\] - ∂²/∂λ² \[log X!\]
+> = - nE\_λ \[∂²/∂λ² (log e^-λ) + ∂²/∂λ² (log λ^X) - ∂²/∂λ² (log X!)\]
 >
 >
 >
-> = - nE\_λ \[∂²/∂λ² \[-λ\] + ∂²/∂λ² \[X log λ\] - 0
+> = - nE\_λ \[∂²/∂λ² (-λ) + ∂²/∂λ² (X log λ) - 0\]
 >
 >
 >
@@ -2849,19 +2988,19 @@
 >
 >
 >
-> = - nE\_λ \[X ∂/∂λ \[1/λ\]\]
+> = - nE\_λ \[X ∂/∂λ (1/λ)\]
 >
 >
 >
-> = - nE\_λ \[X\[-1/λ²\]\]
+> = - nE\_λ \[X(-1/λ²)\]
 >
 >
 >
-> = nE\_λ \[X/λ²\]
+> = nE\_λ (X/λ²)
 >
 >
 >
-> = nE\_λ \[X\] / λ²
+> = nE\_λ \[X/λ²\] 
 >
 >
 >
@@ -2873,11 +3012,25 @@
 >
 >
 >
-> Vậy Var\_λ W ≥ λ / n
+> Vậy Var\_λ W ≥ λ / n: với bất kì estimator nào của λ thì phương sai của nó đều không dưới n/λ 
 >
 >
 >
-> Và vì Var\_λ X̄ = λ / n nên ta kết luận ngay X̄ là best unbiased estimator mà khỏi phải tính Var\_λ của S² làm gì.
+> Và do đó Var\_λ X̄ = λ / n nên ta kết luận ngay X̄ là best unbiased estimator mà khỏi phải tính Var\_λ của S² làm gì.
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, trình bày mạch lạc và giải thích chi tiết từng bước tính toán của bất đẳng thức Cramér-Rao. Hiểu rất rõ ý nghĩa thực tiễn của công cụ này khi so sánh với việc tính trực tiếp phương sai của S².
+>
+> **✓ Strengths**
+> - Hiểu rõ động lực của việc dùng Cramér-Rao: chặn dưới tổng quát giúp chứng minh ngay một ước lượng là UMVUE nếu đạt dấu bằng mà không cần tính phương sai phức tạp của các ước lượng khác như S².
+> - Khai triển đạo hàm cấp hai của log-likelihood phân phối Poisson rất chi tiết, chuẩn xác từng bước đại số.
+> - Tách biệt rõ ràng việc xử lý tử số và mẫu số của bất đẳng thức CRLB.
+>
+> **💡 Deeper notes**
+> - Cần lưu ý thêm chiều ngược lại: Nếu một ước lượng không chệch đạt dấu bằng của CRLB thì chắc chắn là best unbiased estimator (UMVUE), nhưng không phải mọi UMVUE đều đạt được CRLB (chặn dưới có thể không chặt).
+> - Điều kiện hoán đổi đạo hàm và tích phân/tổng (regularity conditions) luôn được đảm bảo tự động vì Poisson thuộc họ hàm mũ (exponential family).
 
 <br>
 
