@@ -38,7 +38,7 @@
 >
 >
 >
-> Thế thì trước khi đi giải bài toán tối ưu maximize over α {f(𝐭|α, β}, tức tìm α, để f(t|α, β) lớn nhất gs làm vài công tác chuẩn bị: định nghĩa ra equation (β𝚽ᵀ𝚽)ui = λi ui và nói với 3.81 thì 𝐀 có eigenvalues là α + λi. Thế là thế nào nhỉ? 𝚽
+> Thế thì trước khi đi giải bài toán tối ưu maximize over α {f(𝐭|α, β}, tức tìm α, để f(t|α, β) lớn nhất gs làm vài công tác chuẩn bị: định nghĩa ra equation (β𝚽ᵀ𝚽)ui = λi ui và nói với 3.81 thì 𝐀 có eigenvalues là α + λi. Thế là thế nào nhỉ? 
 >
 >
 >
@@ -136,7 +136,7 @@
 >
 >
 >
-> với 𝐦N = β𝐀⁻¹ 𝚽ᵀ𝐭 
+> với 𝐦N = β𝐀⁻¹ 𝚽ᵀ𝐭
 >
 >
 >
