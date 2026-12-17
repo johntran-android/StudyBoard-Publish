@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1797469889355,
+  "publishedAt": 1797481520394,
   "sections": [
     {
       "title": "📋 Overview",
@@ -654,6 +654,14 @@
   "totalNotes": 554,
   "totalImages": 978,
   "videos": [
+    {
+      "id": "hyT-_Ix70go",
+      "title": "Vì sao đổi biến theo vectơ riêng làm các biến độc lập?",
+      "uploadedAt": 1797479575303,
+      "at": [
+        "2.3.0 Gaussian Distribution"
+      ]
+    },
     {
       "id": "JFnEmNLS8qo",
       "title": "Vì sao trị riêng chính là phương sai theo phương vectơ riêng?",
