@@ -1,6 +1,6 @@
 # 10.1 Point Estimation
 
-📊 **Progress:** `42` Notes | `50` Screenshots | `36` AI Reviews
+📊 **Progress:** `42` Notes | `51` Screenshots | `37` AI Reviews
 
 ---
 
@@ -1122,12 +1122,22 @@
 
 <p align="center"><kbd><img src="assets/5d0rs02tpvy.png" width="80%"></kbd></p>
 
+<p align="center"><kbd><img src="assets/8o8pvitfgzi.png" width="80%"></kbd></p>
+
 > [!NOTE]
 > Nói ngắn gọn, ở đây người ta **định nghĩa** ra cái gọi là khi nào thì **chuỗi estimator Wn** được gọi là **ASYMPTOTICALLY EFFICIENT** của một parameter τ(θ), đó là nếu như **asymptotic variance của nó có thể đạt được giá trị variance nhỏ nhất được thể hiện bởi giá trị chặn dưới Cramer-Rao (lower bound)**.
 >
 >
 >
+> ---
+>
+>
+>
 > Để hiểu cái này, ta sẽ cần liên hệ lại (nhớ lại) kiến thức về Cramer-Rao Lower Bound là cái gì), đã học ở chap 7, trong phần đánh giá chất lượng của các point estimator. Nói ngắn gọn, khi cần phải đánh giá các estimator (evaluating estimator quality), thì một tiêu chí quan trọng là MSE, được định nghĩa là một hàm của estimator: MSE(W(𝐗)) = E\_θ\[(W(𝐗) - θ)²\], và ta muốn cái này càng nhỏ càng tốt. Sau đó, bằng cách biến đổi chút, ta sẽ cho thấy nó = Var\_θ \[W(𝐗)\] + \[Bias(W(𝐗)\]² với Bias(W(𝐗)) = E\_θ\[W(𝐗)\] - θ. Để rồi, câu chuyện tiếp theo là, giả sử ta **xét một đám các estimator có cùng bias** (đồng nghĩa có cùng kì vọng E\_θ\[W(𝐗)\]), thì thằng nào có Var\_θ\[W(𝐗)\] nhỏ nhất sẽ là tốt nhất.
+>
+>
+>
+> ---
 >
 >
 >
@@ -1254,7 +1264,7 @@
 >
 >
 >
-> Đó là, nếu estimator Wn của τ(θ) thỏa Avar(Wn) = \[τ'(θ)\]² / I1(θ) thì Wn sẽ được gọi là estimator hiệu quả tiệm cận. **KHI ĐÓ, AVAR CỦA NÓ ĐẠT ĐÚNG BẰNG CRLB CỦA MỘT ESTIMATOR Un NÀO ĐÓ CÓ TÍNH CHẤT ASYMPTOTICALLY UNBIASED**.
+> Đó là, nếu estimator Wn của τ(θ) thỏa Avar(Wn) = \[τ'(θ)\]² / I1(θ) thì Wn sẽ được gọi là estimator hiệu quả tiệm cận. **khi đó, avar của nó đạt đúng bằng CRLB của một estimator Un nào đó có tính chất asymptotically unbiased**.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
@@ -1288,15 +1298,15 @@
 <p align="center"><kbd><img src="assets/yel24x532d9.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Thế thì, tiếp theo là một theorem nói rằng, dưới một số điều kiện nhất định (xem thêm trong phần Miscellanea) của hàm f(x|θ) và gọi θ^ là ML estimator của θ, τ là hàm liên tục nào đó. Theorem này nói rằng:
+> Thế thì, tiếp theo là một theorem nói rằng, dưới một số điều kiện nhất định (xem thêm trong phần Miscellanea) của hàm f(x|θ) và gọi θ̂ là ML estimator của θ, τ là hàm liên tục nào đó. Theorem này nói rằng:
 >
 >
 >
-> √n (τ(θ^) - τ(θ)) sẽ hội tụ phân phối về n(0, ν(θ)) với ν(θ) là Cramer Rao Lower Bound (1)
+> √n (τ(θ̂) - τ(θ)) sẽ hội tụ phân phối về n(0, ν(θ)) với ν(θ) là Cramer Rao Lower Bound (1)
 >
 >
 >
-> Điều này có nghĩa là dưới những điều kiện nhất định nói trên, thì **τ(θ^)** **sẽ là một consistent và asymptotically efficient estimator** **của** **τ(θ)**.
+> Điều này có nghĩa là dưới những điều kiện nhất định nói trên, thì τ(θ̂) sẽ là một consistent và asymptotically efficient estimator của τ(θ).
 >
 >
 >
@@ -1304,15 +1314,15 @@
 >
 >
 >
-> i) τ(θ^) → (p) τ(θ), và theo định nghĩa, đây cho thấy τ(θ^) là consistent sequence of estimator của τ(θ). Chứng minh nhanh:
+> i) τ(θ̂) → (p) τ(θ), và theo định nghĩa, đây cho thấy τ(θ̂) là consistent sequence of estimator của τ(θ). Chứng minh nhanh:
 >
 >
 >
-> Ta có √n (τ(θ^) - τ(θ)) → (d) n(0, ν(θ)) thì phải hiểu là √n (τ(θ^) - τ(θ)) → (d) Z \~ n(0, ν(θ)) 
+> Ta có √n (τ(θ̂) - τ(θ)) → (d) n(0, ν(θ)) thì phải hiểu là √n (τ(θ̂) - τ(θ)) → (d) Z \~ n(0, ν(θ))
 >
 >
 >
-> (√n (τ(θ^) - τ(θ)) sẽ trở thành một random variable có phân phối n(0, ν(θ)).
+> (√n (τ(θ̂) - τ(θ)) sẽ trở thành một random variable có phân phối n(0, ν(θ)).
 >
 >
 >
@@ -1320,23 +1330,23 @@
 >
 >
 >
-> Theo Slusky theorem: nếu Xn → (d) X, Yn → constant a thì XnYn → (d) aX, vậy áp dụng vào đây √n (τ(θ^) - τ(θ)) × 1/√n → (d) 0 × Z = 0.
+> Theo Slusky theorem: nếu Xn → (d) X, Yn → constant a thì XnYn → (d) aX, vậy áp dụng vào đây √n (τ(θ̂) - τ(θ)) × 1/√n → (d) 0 × Z = 0.
 >
 >
 >
-> Mà theo một theorem 5.5.13, nói rằng, nếu Xn → (d) constant μ ⇔ Xn → (p) constant μ. Nên áp dụng theorem này, ta có √n (τ(θ^) - τ(θ)) × 1/√n = τ(θ^) - τ(θ) cũng → (p) contant 0. Và theo định nghĩa của consistent sequence of estimator, nếu P\_θ(|Wn - θ| &lt; ε) = 1 ∀ε, cũng chính là nói Wn → (p) θ, thì Wn là consistent sequence of estimator. Vậy, theo đó, τ(θ^) là consistent sequence of estimator của τ(θ)
+> Mà theo một theorem 5.5.13, nói rằng, nếu Xn → (d) constant μ ⇔ Xn → (p) constant μ. Nên áp dụng theorem này, ta có √n (τ(θ̂) - τ(θ)) × 1/√n = τ(θ̂) - τ(θ) cũng → (p) contant 0. Và theo định nghĩa của consistent sequence of estimator, nếu lim (n → ∞) P\_θ(|Wn - θ| &lt; ε) = 1 ∀ε, cũng chính là nói Wn → (p) θ, thì Wn là consistent sequence of estimator. Vậy, theo đó, τ(θ̂) là consistent sequence of estimator của τ(θ)
 >
 >
 >
-> (nói là chuỗi là bởi vì phải tự hiểu θ^ là MLE, có bản chất cũng là một statistic, một hàm của sample size n).
+> (nói là chuỗi là bởi vì phải tự hiểu θ̂ là MLE, có bản chất cũng là một statistic, một hàm của sample size n).
 >
 >
 >
-> ii) phân phối đích có variance là ν(θ), tức là cái này chính là asymptotically variance của τ(θ^), mà cái này là CRLB, thì theo định nghĩa của asymtoptically efficient, thì τ(θ^) chính là một asymtoptically efficient sequence of estimator của τ(θ)
+> ii) phân phối đích có variance là ν(θ), tức là cái này chính là asymptotically variance của τ(θ̂), mà cái này là CRLB, thì theo định nghĩa của asymtoptically efficient, thì τ(θ̂) chính là một asymtoptically efficient sequence of estimator của τ(θ)
 >
 >
 >
-> Và nhờ phân tích trên mình cũng sẽ thấy rằng, thật ra efficient chính là sẽ consistent. Là sao? Là vì theo định nghĩa của efficient: √n (τ(θ^) - τ(θ)) sẽ hội tụ phân phối về n(0, ν(θ)) với ν(θ) là Cramer Rao Lower Bound, thì dựa vào cái định nghĩa này, ta chứng minh như ở trên để cho thấy tính consistent. Vậy thì một sequence estimator thỏa định nghĩa này, sẽ là efficient và cũng tự nhiên là consistent, nên nói cách khác, efficient bao hàm consistent, thành ra nói vừa efficient vừa consistent là thừa (redundant), mà trong phần sau gs nói chính là này.
+> Và nhờ phân tích trên mình cũng sẽ thấy rằng, thật ra efficient chính là sẽ consistent. Là sao? Là vì theo định nghĩa của efficient: √n (τ(θ̂) - τ(θ)) sẽ hội tụ phân phối về n(0, ν(θ)) với ν(θ) là Cramer Rao Lower Bound, thì dựa vào cái định nghĩa này, ta chứng minh như ở trên để cho thấy tính consistent. Vậy thì một sequence estimator thỏa định nghĩa này, sẽ là efficient và cũng tự nhiên là consistent, nên nói cách khác, efficient bao hàm consistent, thành ra nói vừa efficient vừa consistent là thừa (redundant), mà trong phần sau gs nói chính là này.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
@@ -1816,6 +1826,17 @@
 
 > [!NOTE]
 > Phần này như trong note trước đã hiểu rồi
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ⚠️ **75/100** · ✓ Move on
+>
+> Ghi chú thể hiện bạn đã nắm được kiến thức từ các phần trước. Điểm mấu chốt ở đây là mối liên hệ giữa tính chuẩn tắc tiệm cận và tính vững được chứng minh thông qua định lý Slutsky.
+>
+> **✓ Strengths**
+> - Người học chủ động liên hệ với kiến thức đã học ở phần trước.
+>
+> **💡 Deeper notes**
+> - Hai mắt xích quan trọng trong chứng minh: áp dụng định lý Slutsky để chỉ ra hiệu số hội tụ theo phân phối về 0, và tính chất hội tụ theo phân phối về một hằng số tương đương với hội tụ theo xác suất.
 
 **🔗 See also:** [Theorem 10.1.12 — statement and asymptotic normality](#node-n1mqtrr)
 
