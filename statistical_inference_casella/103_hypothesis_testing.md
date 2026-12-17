@@ -2916,7 +2916,7 @@ Từ đó under H1, P(reject H0) = P(|Zn| ≥ z_α/2) = P(Zn ≤ -z_α/2 or Zn �
 > - Khẳng định 'mean của S(10) = 0 khi và chỉ khi $\theta = 10$' về mặt toán học đòi hỏi thêm điều kiện mô hình định danh được (identifiable) và hàm score đơn ánh theo kỳ vọng; tuy nhiên trong ngữ cảnh trực giác thống kê thông thường, cách hiểu này là hoàn toàn hợp lý.
 > - Hoán đổi đạo hàm và tích phân $\int \frac{\partial}{\partial \theta} f(\mathbf{x}|\theta) d\mathbf{x} = \frac{\partial}{\partial \theta} \int f(\mathbf{x}|\theta) d\mathbf{x}$ là một trong những điều kiện chính quy Cramér-Rao cốt lõi, không áp dụng được cho các phân phối có support phụ thuộc tham số như Uniform$(0, \theta)$.
 
-**🔗 See also:** [Definition 2.2.1 — definition and LOTUS formula](./22_expected_value.md#node-p3585vu) · [CRLB calculation — lemma 7.3.11: second derivative form of Fisher information](./73_methods_of_evaluating_estimators.md#node-sttybm4) · [Score intervals — definition and asymptotic normality](./104_interval_estimation.md#node-k8b5j5h)
+**🔗 See also:** [Definition 2.2.1 — definition and LOTUS formula](./22_expected_value.md#node-p3585vu) · [CRLB calculation — lemma 7.3.11: second derivative form of Fisher information](./73_methods_of_evaluating_estimators.md#node-sttybm4) · [Score intervals — definition and asymptotic normality](./104_interval_estimation.md#node-k8b5j5h) · [CRLB calculation — meaning: fisher information and information inequality](./73_methods_of_evaluating_estimators.md#node-ihoar4m)
 
 <br>
 
