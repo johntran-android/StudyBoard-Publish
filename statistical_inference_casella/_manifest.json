@@ -1,6 +1,6 @@
 {
   "title": "Statistical Inference - Casella",
-  "publishedAt": 1797379895931,
+  "publishedAt": 1797546610448,
   "sections": [
     {
       "title": "📋 Overview",
@@ -246,7 +246,7 @@
       "title": "7.3 Methods Of Evaluating Estimators",
       "path": "statistical_inference_casella/73_methods_of_evaluating_estimators.md",
       "noteCount": 63,
-      "imageCount": 74
+      "imageCount": 76
     },
     {
       "title": "8.1 Introduction",
@@ -288,7 +288,7 @@
       "title": "10.1 Point Estimation",
       "path": "statistical_inference_casella/101_point_estimation.md",
       "noteCount": 42,
-      "imageCount": 50
+      "imageCount": 51
     },
     {
       "title": "10.2 Robustness",
@@ -334,8 +334,17 @@
     }
   ],
   "totalNotes": 956,
-  "totalImages": 1283,
+  "totalImages": 1286,
   "videos": [
+    {
+      "id": "mmxIShXvbTU",
+      "title": "Vì sao chặn dưới Cramér-Rao có hệ số n khi mẫu i.i.d.?",
+      "uploadedAt": 1797544779589,
+      "at": [
+        "Section 7.3 — motivation: evaluating estimators and decision theory",
+        "7.3 METHODS OF EVALUATING ESTIMATORS"
+      ]
+    },
     {
       "id": "-SLkW13UqYQ",
       "title": "Làm sao chứng minh bất đẳng thức Cramér-Rao bằng Cauchy-Schwarz?",
