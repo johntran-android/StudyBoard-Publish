@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1797396718082,
+  "publishedAt": 1797469889355,
   "sections": [
     {
       "title": "📋 Overview",
@@ -108,7 +108,7 @@
       "title": "2.3.0 Gaussian Distribution",
       "path": "pattern_recognition_machine_learning_cbishop/230_gaussian_distribution.md",
       "noteCount": 16,
-      "imageCount": 30
+      "imageCount": 35
     },
     {
       "title": "2.3.1 Conditional Gaussian",
@@ -652,8 +652,16 @@
     }
   ],
   "totalNotes": 554,
-  "totalImages": 973,
+  "totalImages": 978,
   "videos": [
+    {
+      "id": "JFnEmNLS8qo",
+      "title": "Vì sao trị riêng chính là phương sai theo phương vectơ riêng?",
+      "uploadedAt": 1797467610326,
+      "at": [
+        "2.3.0 Gaussian Distribution"
+      ]
+    },
     {
       "id": "zN8OKJaXohE",
       "title": "Dùng xấp xỉ Laplace để tính model evidence như thế nào?",
