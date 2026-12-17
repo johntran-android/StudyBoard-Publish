@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**16 note · 4 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**16 note · 5 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
@@ -23,7 +23,7 @@
 | 7 | [Gaussian geometry — elliptical contours of constant density](#node-ucnx12w)<br><sub>Hình học Gaussian — đường đồng mức elip của hàm mật độ</sub> |  |
 | 8 | [Gaussian geometry — positivity of eigenvalues and positive definiteness](#node-1mvawof)<br><sub>Hình học Gaussian — tính dương của giá trị riêng và tính xác định dương</sub> | [▶ Video 4](https://www.youtube.com/watch?v=JFnEmNLS8qo)<br><sub>Vì sao trị riêng chính là phương sai theo phương vectơ riêng?</sub> |
 | | **Section 2.3 — Normalization via coordinate transformation** · Mục 2.3 — Chuẩn hóa qua phép đổi biến tọa độ | |
-| 9 | [Gaussian normalization — jacobian of the orthogonal transformation](#node-1j3i0ue)<br><sub>Chuẩn hóa Gaussian — định thức Jacobian của phép đổi biến trực giao</sub> |  |
+| 9 | [Gaussian normalization — jacobian of the orthogonal transformation](#node-1j3i0ue)<br><sub>Chuẩn hóa Gaussian — định thức Jacobian của phép đổi biến trực giao</sub> | [▶ Video 5](https://youtu.be/hyT-_Ix70go)<br><sub>Vì sao đổi biến theo vectơ riêng làm các biến độc lập?</sub> |
 | 10 | [Gaussian normalization — factorization into independent 1D Gaussians](#node-1vavixz)<br><sub>Chuẩn hóa Gaussian — phân tích thành tích các Gaussian 1 chiều độc lập</sub> |  |
 | | **Section 2.3 — Moments of the Gaussian distribution** · Mục 2.3 — Các moment của phân phối Gaussian | |
 | 11 | [Gaussian moments — first moment: expectation Ex = μ](#node-tx5105q)<br><sub>Moment Gaussian — moment bậc một: kỳ vọng Ex = μ</sub> |  |
@@ -170,7 +170,7 @@
 ##### Gaussian geometry — symmetry of the covariance matrix
 <sub>Hình học Gaussian — tính đối xứng của ma trận hiệp phương sai</sub>
 
-> ▶ **Video 1/4** bắt đầu ở note này (note 4/16) · [Video 2 ↓](#node-ulmctg7) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/5** bắt đầu ở note này (note 4/16) · [Video 2 ↓](#node-ulmctg7) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/cdbd2fg9wmk.png" width="80%"></kbd></p>
 
@@ -340,7 +340,7 @@
 ###### Gaussian geometry — eigendecomposition of covariance matrix
 <sub>Hình học Gaussian — phân rã riêng của ma trận hiệp phương sai</sub>
 
-> ▶ **Video 2/4** bắt đầu ở note này (note 5/16) · [↑ Video 1](#node-ubkik90) · [Video 3 ↓](#node-c9cpfzj) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/5** bắt đầu ở note này (note 5/16) · [↑ Video 1](#node-ubkik90) · [Video 3 ↓](#node-c9cpfzj) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/efqvqjj52w5.png" width="80%"></kbd></p>
 
@@ -443,7 +443,7 @@
 ###### Gaussian geometry — coordinate transformation into eigenvector basis
 <sub>Hình học Gaussian — đổi tọa độ sang cơ sở vector riêng</sub>
 
-> ▶ **Video 3/4** bắt đầu ở note này (note 6/16) · [↑ Video 2](#node-ulmctg7) · [Video 4 ↓](#node-1mvawof) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 3/5** bắt đầu ở note này (note 6/16) · [↑ Video 2](#node-ulmctg7) · [Video 4 ↓](#node-1mvawof) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/tpqdysnql6.png" width="80%"></kbd></p>
 
@@ -783,7 +783,7 @@
 ###### Gaussian geometry — positivity of eigenvalues and positive definiteness
 <sub>Hình học Gaussian — tính dương của giá trị riêng và tính xác định dương</sub>
 
-> ▶ **Video 4/4** bắt đầu ở note này (note 8/16) · [↑ Video 3](#node-c9cpfzj) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 4/5** bắt đầu ở note này (note 8/16) · [↑ Video 3](#node-c9cpfzj) · [Video 5 ↓](#node-1j3i0ue) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/ubfq8ck4isc.png" width="80%"></kbd></p>
 
@@ -958,88 +958,268 @@
 ###### Gaussian normalization — jacobian of the orthogonal transformation
 <sub>Chuẩn hóa Gaussian — định thức Jacobian của phép đổi biến trực giao</sub>
 
+> ▶ **Video 5/5** bắt đầu ở note này (note 9/16) · [↑ Video 4](#node-1mvawof) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/mjoueeexi2o.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/brcb013iryt.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Vì sao khi đổi biến từ 𝐗 sang 𝐘 = 𝐔(𝐗-𝛍) thì Yi là các normal độc lập?
+> Vì sao 𝐘 = 𝐔(𝐗 - 𝛍) thì các Yi là Normal độc lập?
 >
 >
 >
->  𝐗 \~ 𝒩(𝛍, 𝚺)
+> Bài toán: 𝐗 \~ 𝒩(𝛍, 𝚺), D chiều. Đặt 𝐘 = 𝐔(𝐗 - 𝛍) = g(𝐗), với g(𝐱) = 𝐔(𝐱 - 𝛍), trong đó 𝐔 là matrix có các hàng là eigenvector 𝐮1, 𝐮2, ..., 𝐮D (đã chuẩn hoá, trực giao với nhau) của 𝚺. Câu hỏi: pdf của 𝐘 là gì, và vì sao Y1, ..., YD độc lập?
 >
 >
 >
-> 𝐘 = 𝐔(𝐗-𝛍) = g(𝐗), g(𝐱) = 𝐔(𝐱-𝛍).
+> ---
 >
+> Ôn lại định lý đổi biến (change of variables)
 >
 >
-> Change variable:
 >
+> Một chiều: X có pdf fX(x), Y = g(X).
 >
+> Điều kiện: g là 1-1 (tồn tại g⁻¹ sao cho y = g(x) ⇔ x = g⁻¹(y)), và g⁻¹ khả vi.
 >
-> X, fX(x). Y = g(X):
+> Khi đó: fY(y) = fX(g⁻¹(y)) |d/dy g⁻¹(y)|
 >
+> Nhiều chiều: 𝐗 = (X1, X2, ..., XD) có joint pdf f𝐗(𝐱) = f(x1, x2, ..., xD), và 𝐘 = g(𝐗).
 >
+> Điều kiện: g là mapping 1-1 từ 𝒜 lên ℬ, với
 >
-> Điều kiện đổi biến: tồn tại hàm g⁻¹ sao cho y = g(x) ⇔ x = g⁻¹(y)
+> \- 𝒜 = {𝐱: f𝐗(𝐱) &gt; 0} là support của 𝐗
 >
+> \- ℬ = {𝐲: 𝐲 = g(𝐱) với 𝐱 nào đó trong 𝒜}, tức ảnh của 𝒜 qua g
 >
+> Nói đơn giản: với mỗi 𝐲 trong ℬ, có đúng một 𝐱 = h(𝐲) = g⁻¹(𝐲) trong 𝒜. Thêm nữa h phải khả vi.
 >
-> fY(y) = fX(g⁻¹(y)) |d/dy g⁻¹(y)|
+> Khi đó: f𝐘(𝐲) = f𝐗(h(𝐲)) |det 𝐉|, với 𝐉 = dh/d𝐲 là Jacobian matrix, 𝐉ij = ∂xi/∂yj. (Ngoài ℬ thì f𝐘(𝐲) = 0.)
 >
+> So với bản một chiều: trị tuyệt đối của đạo hàm |dx/dy| trở thành trị tuyệt đối của định thức Jacobian |det 𝐉|.
 >
+> Ở bài này: Gaussian dương ở mọi điểm nên 𝒜 = ℝᴰ. 𝐔 khả nghịch nên g là 1-1 và ℬ = ℝᴰ. Điều kiện thoả hết.
 >
-> 𝐗 = (X1,X2,...), f𝐗(𝐱) = f(x1,x2....)
 >
 >
+> ---
 >
-> 𝐘 = g(𝐗): maping 1-1 giữa 𝐱 ∈ 𝒜 support của 𝐗 {𝐱: f𝐗(𝐱) &gt; 0} với ℬ = {𝐲: 𝐲 = g(𝐱) với 𝐱 là điểm nào đó trong 𝒜}
+> Tìm h(𝐲) = g⁻¹(𝐲)
 >
 >
 >
-> 𝐲 = g(𝐱), g⁻¹(𝐲) = 𝐱
+> 𝐲 = 𝐔(𝐱 - 𝛍) = 𝐔𝐱 - 𝐔𝛍 ⇔ 𝐔𝐱 = 𝐲 + 𝐔𝛍 ⇔ 𝐱 = 𝐔⁻¹(𝐲 + 𝐔𝛍)
 >
+> Các hàng của 𝐔 là eigenvector đã chuẩn hoá và trực giao nhau: 𝐮iᵀ𝐮j = 1 nếu i = j, = 0 nếu i ≠ j. Nên 𝐔𝐔ᵀ = 𝐈, tức 𝐔 là orthogonal matrix và 𝐔⁻¹ = 𝐔ᵀ.
 >
+> ⇒ h(𝐲) = 𝐔ᵀ(𝐲 + 𝐔𝛍) = 𝐔ᵀ𝐲 + 𝐔ᵀ𝐔𝛍 = 𝐔ᵀ𝐲 + 𝛍
 >
+> Hiểu theo hình học: 𝐲 = 𝐔(𝐱 - 𝛍) = (𝐔ᵀ)⁻¹(𝐱 - 𝛍) là toạ độ của điểm 𝐱 trong hệ trục mới, gốc đặt tại 𝛍, các trục là các eigenvector 𝐮i (change of basis, MIT 18.06).
 >
 >
 >
+> ---
 >
+> Tìm Jacobian 𝐉 = dh/d𝐲
 >
 >
 >
+> Nhắc lại (MIT 18.S096): đạo hàm là cái linear operator biến thay đổi nhỏ của đầu vào thành thay đổi nhỏ của đầu ra.
 >
+> \- f(𝐱) ra scalar: df = \[vector\]ᵀ d𝐱, vector đó là gradient ∇f(𝐱)
 >
+> \- f(𝐱) ra vector: df = \[matrix\] d𝐱, matrix đó là Jacobian 𝐉
 >
+> Áp dụng cho h:
 >
+> dh = h(𝐲 + d𝐲) - h(𝐲) = 𝐔ᵀ(𝐲 + d𝐲) + 𝛍 - 𝐔ᵀ𝐲 - 𝛍 = 𝐔ᵀ d𝐲
 >
+> dh = \[𝐔ᵀ\] d𝐲, nên 𝐉 = 𝐔ᵀ. Đây là công thức 2.53: 𝐉ij = 𝐔ji = (𝐔ᵀ)ij.
 >
 >
 >
+> ---
 >
+> Tính |det 𝐉|
 >
 >
 >
+> Dùng ba tính chất:
 >
+> \- det 𝐔ᵀ = det 𝐔
 >
+> \- det(AB) = (det A)(det B)
 >
+> \- det 𝐈 = 1
 >
+> 𝐔ᵀ𝐔 = 𝐈 ⇒ det(𝐔ᵀ𝐔) = det 𝐈 = 1
 >
+> ⇔ det(𝐔ᵀ) det(𝐔) = 1
 >
+> ⇔ (det 𝐔ᵀ)² = 1
 >
+> ⇔ det 𝐉 = det 𝐔ᵀ = ±1 (công thức 2.54)
 >
+> ⇒ |det 𝐉| = 1
 >
+> Ý nghĩa hình học: orthogonal matrix giữ nguyên độ dài, nên giữ nguyên thể tích. Nó chỉ xoay (det = 1) hoặc xoay kèm lật (det = -1). Thể tích không đổi nên |det| = 1.
 >
 >
 >
+> ---
 >
+> Thế vào công thức đổi biến
 >
 >
 >
+> f𝐘(𝐲) = f𝐗(h(𝐲)) |det 𝐉| = f𝐗(h(𝐲))
 >
+> = \[1/(2π)^(D/2)\] \[1/√|𝚺|\] exp\[-(1/2)(𝐱 - 𝛍)ᵀ𝚺⁻¹(𝐱 - 𝛍)\], với 𝐱 = h(𝐲)
 >
+> Còn hai cụm cần viết theo 𝐲: cụm trong exp và cụm √|𝚺|.
+>
+> ---
+>
+>
+>
+> Cụm trong exp: (𝐱 - 𝛍)ᵀ𝚺⁻¹(𝐱 - 𝛍)
+>
+>
+>
+> 𝐱 - 𝛍 = h(𝐲) - 𝛍 = 𝐔ᵀ𝐲
+>
+> ⇒ (𝐱 - 𝛍)ᵀ𝚺⁻¹(𝐱 - 𝛍) = (𝐔ᵀ𝐲)ᵀ𝚺⁻¹(𝐔ᵀ𝐲) = 𝐲ᵀ𝐔𝚺⁻¹𝐔ᵀ𝐲
+>
+> Cần viết 𝚺⁻¹ theo eigenvector và eigenvalue:
+>
+> 𝚺 và 𝚺⁻¹ có chung eigenvector, eigenvalue thì nghịch đảo:
+>
+> 𝚺𝐮 = λ𝐮 ⇔ 𝚺⁻¹𝚺𝐮 = 𝚺⁻¹λ𝐮 ⇔ 𝐮 = λ𝚺⁻¹𝐮 ⇔ 𝚺⁻¹𝐮 = (1/λ)𝐮
+>
+> Vậy:
+>
+> \- 𝐔ᵀ: matrix có các cột 𝐮1, 𝐮2, ..., 𝐮D, là eigenvector của cả 𝚺 và 𝚺⁻¹
+>
+> \- Eigenvalue của 𝚺: λ1, λ2, ..., λD
+>
+> \- Eigenvalue của 𝚺⁻¹: 1/λ1, 1/λ2, ..., 1/λD
+>
+> 𝚺⁻¹ đối xứng, nên phân rã trị riêng (eigendecomposition):
+>
+> 𝚺⁻¹ = 𝐔ᵀ diag(1/λ1, ..., 1/λD) (𝐔ᵀ)⁻¹ = 𝐔ᵀ diag(1/λ1, ..., 1/λD) 𝐔
+>
+> Thế vào:
+>
+> 𝐲ᵀ𝐔𝚺⁻¹𝐔ᵀ𝐲 = 𝐲ᵀ (𝐔𝐔ᵀ) diag(1/λ1, ..., 1/λD) (𝐔𝐔ᵀ) 𝐲 = 𝐲ᵀ diag(1/λ1, ..., 1/λD) 𝐲 (vì 𝐔𝐔ᵀ = 𝐈)
+>
+> = y1²/λ1 + y2²/λ2 + ... + yD²/λD = Σi yi²/λi
+>
+> Vậy (𝐱 - 𝛍)ᵀ𝚺⁻¹(𝐱 - 𝛍) = Σi yi²/λi. Matrix 𝚺⁻¹ đầy đủ đã thành một matrix chéo: các toạ độ yi không còn bị trộn với nhau.
+>
+>
+>
+> ---
+>
+> Cụm √|𝚺|
+>
+>
+>
+> |𝚺| là det 𝚺 (không phải trị tuyệt đối), và det của một matrix bằng tích các eigenvalue của nó:
+>
+> |𝚺| = λ1 λ2 ... λD = Πi λi (công thức 2.55)
+>
+> ⇒ √|𝚺| = √(Πi λi) = Πi √λi ⇒ 1/√|𝚺| = 1/(Πi √λi)
+>
+> Ở đây cần λi &gt; 0 (note trước) thì √λi mới có nghĩa.
+>
+>
+>
+> ---
+>
+> Ráp lại
+>
+>
+>
+> f𝐘(𝐲) = \[1/(2π)^(D/2)\] \[1/(Πi √λi)\] exp\[-(1/2) Σi yi²/λi\]
+>
+> Mỗi cụm đều tách thành tích của D thừa số:
+>
+> \- 1/(2π)^(D/2) = Πi 1/√(2π)
+>
+> \- 1/(Πi √λi) = Πi 1/√λi
+>
+> \- exp của một tổng = tích các exp (e^(a+b) = e^a e^b): exp\[Σi (-(1/2) yi²/λi)\] = Πi exp\[-(1/2) yi²/λi\]
+>
+> ⇒ f𝐘(𝐲) = Πi {(1/√(2π)) (1/√λi) exp\[-(1/2) yi²/λi\]}
+>
+> = Πi {1/√(2πλi) exp\[-yi²/(2λi)\]} (công thức 2.56)
+>
+>
+>
+> ---
+>
+>
+>
+> Kết luận: Yi độc lập, Yi \~ 𝒩(0, λi)
+>
+> Xét từng thừa số: 1/√(2πλi) exp\[-yi²/(2λi)\]
+>
+> So với pdf Normal: \[1/√(2πσ²)\] exp\[-(x - μ)²/(2σ²)\], với μ = 0 và σ² = λi.
+>
+> ⇒ thừa số thứ i chính là pdf của 𝒩(0, λi).
+>
+> 𝐘 = (Y1, Y2, ..., YD), nên f𝐘(𝐲) = f(y1, y2, ..., yD) là joint pdf của Y1, ..., YD:
+>
+> f(y1, ..., yD) = {1/√(2πλ1) exp\[-y1²/(2λ1)\]} {1/√(2πλ2) exp\[-y2²/(2λ2)\]} ... = fY1(y1) fY2(y2) ... fYD(yD)
+>
+> Nhớ lại (Stat110): nếu joint pdf tách được thành tích các marginal pdf, f(x, y) = f(x) f(y), thì X, Y độc lập.
+>
+> ⇒ Y1, Y2, ..., YD độc lập, và Yi \~ 𝒩(0, λi). Nói gọn: 𝐘 \~ 𝒩(𝟎, diag(λ1, ..., λD)).
+>
+>
+>
+> Ý nghĩa: dời gốc về 𝛍 rồi xoay trục cho trùng các eigenvector của 𝚺 thì các toạ độ mới hoàn toàn độc lập với nhau. Đúng như gs Bishop viết: "eigenvectors therefore define a new set of shifted and rotated coordinates with respect to which the joint probability distribution factorizes into a product of independent distributions".
+>
+>
+>
+> Kiểm tra chéo bằng một đường khác: 𝐘 = 𝐔(𝐗 - 𝛍) là biến đổi tuyến tính của Gaussian nên vẫn là Gaussian, với Cov(𝐘) = 𝐔𝚺𝐔ᵀ = diag(λ1, ..., λD). Gaussian có covariance chéo thì các thành phần độc lập. Ra cùng kết quả.
+>
+>
+>
+> ---
+>
+>
+>
+> f𝐘 là pdf hợp lệ (công thức 2.57)
+>
+> ∫...∫ f𝐘(y1, ..., yD) dy1 ... dyD = ∫...∫ fY1(y1) ... fYD(yD) dy1 ... dyD
+>
+> Mỗi thừa số chỉ phụ thuộc một biến, nên đưa ra ngoài các tích phân kia được:
+>
+> = \[∫ fY1(y1) dy1\] \[∫ fY2(y2) dy2\] ... \[∫ fYD(yD) dyD\]
+>
+> Mỗi tích phân là tích phân của một pdf Normal trên cả trục số, nên bằng 1.
+>
+> ⇒ = 1 × 1 × ... × 1 = 1
+>
+>
+>
+> ---
+>
+> Giải thích chi tiết bằng lời: xem phần dưới, và note kế tiếp "Gaussian normalization — factorization into independent 1D Gaussians".
+>
+>
+>
+> Kết thúc phần ghi chú trong video bài giảng
+>
+>
+>
+> ---
+>
+>
+>
+> Ghi chú cũ (do mình ghi khi trước khi giảng lại trên video)
 >
 >
 >
@@ -1063,7 +1243,7 @@
 >
 >
 >
-> Lúc này với việc 𝐲 = g(𝐱) và g⁻¹(𝐲) là vector → vector function, nên đạo hàm của g⁻¹(y) đối với y sẽ là gì: Theo kiến thức đã học trong MIT 18s096, đó sẽ là một matrix, có mỗi hàng là một gradient vector: hàng i sẽ là vector các partial derivative của xi = g⁻¹(y)\_i (phần tử thứ i của vector 𝐱) đối với vector 𝐲:\*\* (∂xi/∂y1, ∂xi/∂y2,....).
+> Lúc này với việc 𝐲 = g(𝐱) và g⁻¹(𝐲) là vector → vector function, nên đạo hàm của g⁻¹(y) đối với y sẽ là gì: Theo kiến thức đã học trong MIT 18s096, đó sẽ là một matrix, có mỗi hàng là một gradient vector: hàng i sẽ là vector các partial derivative của xi = g⁻¹(y)\_i (phần tử thứ i của vector 𝐱) đối với vector 𝐲: (∂xi/∂y1, ∂xi/∂y2,....).
 >
 >
 >
@@ -1091,11 +1271,11 @@
 >
 >
 >
-> Ta có hàm 𝐲 = 𝐔(𝐱 - 𝛍) ⇨ 𝐱 = 𝐔⁻¹𝐲 + 𝛍, = g(𝐲) nếu có thể chỉ ra dg(𝐲) = một linear operator của d𝐲, thì ta sẽ thấy ngay công thức đạo hàm. Làm như sau:
+> Ta có hàm 𝐲 = 𝐔(𝐱 - 𝛍) ⇨ 𝐱 = 𝐔⁻¹𝐲 + 𝛍, = h(𝐲) nếu có thể chỉ ra dh(𝐲) = một linear operator của d𝐲, thì ta sẽ thấy ngay công thức đạo hàm. Làm như sau:
 >
 >
 >
-> dg = g(𝐲+d𝐲) - g(𝐲) = 𝐔⁻¹(𝐲 + d𝐲) + 𝛍 - 𝐔⁻¹𝐲 - 𝛍 = 𝐔⁻¹d𝐲. Và đây chính là linear operator act on d𝐲, nên đơn giản ta kết luận ngay d/dy g(𝐲), chính là Jacobian = 𝐔⁻¹.
+> dh = h(𝐲+d𝐲) - h(𝐲) = 𝐔⁻¹(𝐲 + d𝐲) + 𝛍 - 𝐔⁻¹𝐲 - 𝛍 = 𝐔⁻¹d𝐲. Và đây chính là linear operator act on d𝐲, nên đơn giản ta kết luận ngay d/dy h(𝐲), chính là Jacobian = 𝐔⁻¹.
 >
 >
 >
@@ -1107,7 +1287,7 @@
 >
 >
 >
-> Nên det 𝐉 = det 𝐔⁻¹, mà 𝐔 là matrix gì, còn nhớ, gs Bishop, đã define 𝐔 là matrix mà các hàng là các eigenvector ui của 𝚺, nên 𝐔ᵀ là matrix tạo bởi các cột là các eigenvector 𝐮i, và đám này lại orthogonal, và unit norm. Đồng thời mình trong note trước cũng cũng đã nói, với orthogonal matrix thì transpose của nó cũng vậy. Như vậy 𝐔ᵀ là orthogonal matrix, thì 𝐔 cũng vậy. Và như vậy 𝐔⁻¹ = 𝐔ᵀ 
+> Nên det 𝐉 = det 𝐔⁻¹, mà 𝐔 là matrix gì, còn nhớ, gs Bishop, đã define 𝐔 là matrix mà các hàng là các eigenvector ui của 𝚺, nên 𝐔ᵀ là matrix tạo bởi các cột là các eigenvector 𝐮i, và đám này lại orthogonal, và unit norm. Đồng thời mình trong note trước cũng cũng đã nói, với orthogonal matrix thì transpose của nó cũng vậy. Như vậy 𝐔ᵀ là orthogonal matrix, thì 𝐔 cũng vậy. Và như vậy 𝐔⁻¹ = 𝐔ᵀ
 >
 >
 >
@@ -1153,30 +1333,20 @@
 >
 > Như vậy ta hiểu rõ hai công thức 2.53, và 2.54 cũng như đoạn này nói gì.
 
+📹 [Xem video trên YouTube](https://youtu.be/hyT-_Ix70go)
+
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
 >
-> Ghi chú thể hiện sự hiểu bài rất tốt, liên hệ sâu sắc giữa giải tích đa biến (đổi biến qua ma trận Jacobian) và đại số tuyến tính (tính chất của ma trận trực chuẩn). Phần trả lời trực tiếp cho câu hỏi ở tiêu đề ('vì sao Yi độc lập?') chưa được hoàn thiện trọn vẹn trong ghi chú này, nhưng phần giải thích công thức (2.53) và (2.54) hoàn toàn chuẩn xác.
->
-> **🟡 Minor issues**
->
-> **1.** *"Vì sao khi đổi biến từ 𝐗 sang 𝐘 = 𝐔(𝐗-𝛍) thì Yi là các normal độc lập?"*
->
-> Câu hỏi đặt ra ở đầu bài về việc tại sao các thành phần Yi lại độc lập chưa được giải quyết rốt ráo ở phần thân bài. Người học mới chỉ chứng minh |J| = 1 và giải thích công thức (2.53), (2.54), chưa hoàn tất bước thế vào hàm mật độ x để cho thấy hàm phân rã thành tích các mật độ độc lập (hoặc chỉ ra ma trận hiệp phương sai của Y là đường chéo).
->
-> **2.** *"𝐔⁻¹ = 𝐔ᵀ (tính chất của orthogonal matrix)"*
->
-> Cách dùng từ hơi ngược một chút về mặt chuẩn mực định nghĩa: định nghĩa ma trận trực chuẩn chuẩn tắc (orthogonal matrix) là ma trận thỏa UᵀU = UUᵀ = I, từ đó suy ra U⁻¹ = Uᵀ, chứ không phải do transpose của nó trực giao trước rồi mới suy ngược lại.
->
+> Ghi chú xuất sắc, hiểu bản chất sâu sắc từ góc nhìn giải tích ma trận và hình học (đổi hệ cơ sở, bảo toàn thể tích), giải trình chi tiết từng bước biến đổi từ công thức (2.53) đến (2.56) của Bishop.
 >
 > **✓ Strengths**
-> - Liên kết xuất sắc giữa đại số tuyến tính (MIT 18.06) và giải tích thống kê (Stat 110) để giải thích cặn kẽ bản chất của định thức Jacobian.
-> - Cách tìm ma trận Jacobian theo đạo hàm toàn phần (dg = U⁻¹ dy) rất nhanh gọn, hiện đại và chuẩn xác theo góc nhìn của MIT 18.S096.
-> - Hiểu rõ ý nghĩa hình học của định thức ma trận trực chuẩn là bảo toàn thể tích/diện tích (scaling factor = 1).
+> - Trình bày trọn vẹn và chuẩn xác định lý đổi biến nhiều chiều với ma trận Jacobian.
+> - Chứng minh chặt chẽ việc ma trận hiệp phương sai được chéo hóa thông qua phân rã trị riêng (eigendecomposition) dẫn đến dạng toàn phương phân rã thành tổng độc lập.
+> - Kết nối trực giác hình học xuất sắc giữa ma trận trực giao và tính chất bảo toàn thể tích (|det J| = 1).
 >
 > **💡 Deeper notes**
-> - Ma trận trực chuẩn thực tế có thể có định thức bằng -1 (phép phản xạ qua mặt phẳng) hoặc +1 (phép quay thuần túy). Ghi chú đã nhận xét đúng khi giải thích rằng trong công thức đổi biến tích phân ta luôn lấy trị tuyệt đối |det(J)| nên kết quả cuối cùng luôn là 1.
-> - Để hoàn thiện câu hỏi 'tại sao Yi độc lập', chỉ cần thêm bước biến đổi dạng toàn phương (x - μ)ᵀ Σ⁻¹ (x - μ) = yᵀ U Σ⁻¹ Uᵀ y = yᵀ Λ⁻¹ y = ∑ (y_i² / λ_i), cho thấy hàm mũ phân rã thành tích của các hàm Gauss độc lập.
+> - Ma trận trực giao U (với det = ±1) thuộc nhóm O(D); nếu det = 1 nó là phép quay thuần túy (nhóm SO(D)), còn nếu det = -1 nó là phép quay kèm phản xạ qua một siêu phẳng. Dù trong trường hợp nào, độ co giãn thể tích tuyệt đối |det J| vẫn bằng đúng 1.
 
 <br>
 
@@ -1700,9 +1870,24 @@
 >  → Là ta đã hiểu hết được đoạn này.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **96/100** · ✓ Move on
 >
-> Bài phân tích rất sâu sắc và chính xác về các khái niệm moment bậc hai cho biến ngẫu nhiên đa chiều và ma trận hiệp phương sai. Việc giải thích chi tiết về định nghĩa E[XX^T] và cách thức áp dụng LOTUS cho biến ngẫu nhiên ma trận là điểm mạnh nổi bật, thể hiện sự nắm vững kiến thức. Bạn chỉ cần chú ý một lỗi nhỏ chính tả ở từ "orther" thay vì "order".
+> Ghi chú rất xuất sắc, giải thích cặn kẽ và chính xác bản chất tích phân ma trận thông qua định lý LOTUS và phép biến đổi biến.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"vậy nên chắc chắn nó chỉ có duy nhất một cột độc lập ⇨ rank = 1"*
+>
+> Chính xác hơn thì rank bằng 1 nếu vector 𝐗 khác vector không (𝐗 ≠ 𝟎); trường hợp 𝐗 = 𝟎 thì rank bằng 0.
+>
+>
+> **✓ Strengths**
+> - Hiểu rất rõ và diễn giải trực quan khái niệm tích phân của hàm ma trận theo từng thành phần (component-wise integration) kết hợp định lý LOTUS đa biến.
+> - Kết nối kiến thức đại số tuyến tính tốt khi giải thích vì sao outer product xxᵀ là ma trận rank 1 thông qua biểu diễn tổ hợp tuyến tính các cột.
+> - Từng bước tái hiện chính xác việc đổi biến tích phân z = x - μ để đưa về biểu thức thứ hai trong sách.
+>
+> **💡 Deeper notes**
+> - Dù rank(xxᵀ) ≤ 1 đối với từng giá trị thực tế của x, ma trận kỳ vọng E[XXᵀ] = Σ + μμᵀ thường có rank đầy đủ (full rank = D) khi ma trận hiệp phương sai Σ khả nghịch.
 
 <br>
 
@@ -2127,9 +2312,27 @@
 > Và từ đây ta mới hiểu sâu hơn là vì sao khi nói về pdf của Normal(μ, Σ) thì Σ lại được gọi là **COVARIANCE MATRIX.**
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
 >
-> Bài phân tích rất xuất sắc, vừa chính xác từng chi tiết vừa thể hiện sự đào sâu và kết nối kiến thức một cách sâu sắc. Cách bạn suy ngẫm và liên hệ với các nguồn khác cho thấy sự hiểu biết toàn diện về khái niệm ma trận hiệp phương sai.
+> Ghi chú rất xuất sắc, hiểu sâu sắc bản chất 'central second moment' của ma trận hiệp phương sai và tự diễn giải đầy đủ các bước khai triển mà sách lược bớt.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"= E[XXᵀ] - E[μXᵀ] - E[Xμᵀ] + E[μμᵀ]
+
+= E[XXᵀ] - E[μXᵀ] - E[Xμᵀ] + E[μμᵀ]"*
+>
+> Có một dòng bị lặp lại hai lần do lỗi gõ phím/sao chép, không ảnh hưởng đến tính đúng đắn của phép toán.
+>
+>
+> **✓ Strengths**
+> - Tự lực khai triển chi tiết biểu thức E[(x - μ)(x - μ)ᵀ] bằng tính chất tuyến tính của kỳ vọng thay vì chỉ chép lại kết luận từ sách.
+> - Kết nối chính xác khái niệm phương sai ở biến ngẫu nhiên vô hướng (moment bậc 2 của biến sau khi trừ kỳ vọng) với covariance matrix của random vector.
+> - Hiểu rõ vai trò của kết quả (2.62) khi kết hợp với định nghĩa để rút ra cov[x] = Σ cho phân phối Gaussian.
+>
+> **💡 Deeper notes**
+> - Về mặt thuật ngữ chính xác, E[uuᵀ] được gọi là 'raw second moment' (moment bậc hai chưa quy tâm / tương quan), còn E[(u - Eu)(u - Eu)ᵀ] là 'central second moment' (moment trung tâm bậc hai, tức covariance matrix).
+> - Để Σ là ma trận hiệp phương sai hợp lệ của phân phối chuẩn nhiều chiều đa biến không suy biến (non-degenerate Gaussian), Σ luôn phải là ma trận đối xứng và xác định dương (strictly positive definite).
 
 <br>
 
