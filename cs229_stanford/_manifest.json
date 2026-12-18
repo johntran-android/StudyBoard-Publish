@@ -1,6 +1,6 @@
 {
   "title": "CS229_Stanford",
-  "publishedAt": 1797380476942,
+  "publishedAt": 1797559860902,
   "sections": [
     {
       "title": "📋 Overview",
@@ -11,13 +11,28 @@
     {
       "title": "1 Linear Regression",
       "path": "cs229_stanford/1_linear_regression.md",
-      "noteCount": 7,
-      "imageCount": 28
+      "noteCount": 9,
+      "imageCount": 33
+    },
+    {
+      "title": "2 Classification and logistic regression",
+      "path": "cs229_stanford/2_classification_and_logistic_regression.md",
+      "noteCount": 1,
+      "imageCount": 8
     }
   ],
-  "totalNotes": 8,
-  "totalImages": 29,
+  "totalNotes": 11,
+  "totalImages": 42,
   "videos": [
+    {
+      "id": "sePt1jQv8pE",
+      "title": "Tại sao hàm sigmoid xuất hiện tự nhiên trong logistic regression?",
+      "uploadedAt": 1797557850842,
+      "at": [
+        "2.1 Logistic regression",
+        "2 Classification and logistic regression"
+      ]
+    },
     {
       "id": "gmMGJ9dlX0A",
       "title": "Vì sao hồi quy tuyến tính dùng tổng bình phương sai số?",
