@@ -1,6 +1,6 @@
 # 1 Linear Regression
 
-📊 **Progress:** `7` Notes | `28` Screenshots | `6` AI Reviews
+📊 **Progress:** `9` Notes | `33` Screenshots | `8` AI Reviews
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**9 note · 6 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**12 note · 6 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
@@ -21,12 +21,15 @@
 | 7 | [1.3 Probabilistic interpretation](#node-zprj43m) |  |
 | 8 | [Section 1.3 Probabilistic Interpretation](#node-egifnud) | [▶ Video 6](https://www.youtube.com/watch?v=gmMGJ9dlX0A)<br><sub>Vì sao hồi quy tuyến tính dùng tổng bình phương sai số?</sub> |
 | 9 | [Maximum Likelihood Estimation](#node-7979yen) |  |
+| 10 | [1.4 Locally weighted linear regression (optional](#node-t9nzqos) |  |
+| 11 | [Locally Weighted Linear Regression](#node-v409r5n) |  |
+| 12 | [Locally Weighted Linear Regression](#node-lbmre3k) |  |
 
 ---
 
 <a id="node-lgqrv79"></a>
 
-> ▶ **Video 1/6** bắt đầu ở note này (note 1/9) · [Video 2 ↓](#node-hysxlho) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/6** bắt đầu ở note này (note 1/12) · [Video 2 ↓](#node-hysxlho) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/m28vml7cyeh.png" width="80%"></kbd></p>
 
@@ -171,7 +174,7 @@
 
 ## 1.1 LMS Algorithm
 
-> ▶ **Video 2/6** bắt đầu ở note này (note 2/9) · [↑ Video 1](#node-lgqrv79) · [Video 3 ↓](#node-y3hhliw) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/6** bắt đầu ở note này (note 2/12) · [↑ Video 1](#node-lgqrv79) · [Video 3 ↓](#node-y3hhliw) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/752vt6ztp19.png" width="80%"></kbd></p>
 
@@ -400,7 +403,7 @@
 
 ### Batch Gradient Descent Fitting
 
-> ▶ **Video 3/6** bắt đầu ở note này (note 3/9) · [↑ Video 2](#node-hysxlho) · [Video 4 ↓](#node-pnl1rq5) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 3/6** bắt đầu ở note này (note 3/12) · [↑ Video 2](#node-hysxlho) · [Video 4 ↓](#node-pnl1rq5) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/my0s7xs4sgp.png" width="80%"></kbd></p>
 
@@ -447,7 +450,7 @@
 
 ### Matrix Derivatives for Normal Equations
 
-> ▶ **Video 4/6** bắt đầu ở note này (note 5/9) · [↑ Video 3](#node-y3hhliw) · [Video 5 ↓](#node-szwyc05) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 4/6** bắt đầu ở note này (note 5/12) · [↑ Video 3](#node-y3hhliw) · [Video 5 ↓](#node-szwyc05) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/qb8iqpvfolc.png" width="80%"></kbd></p>
 
@@ -615,7 +618,7 @@
 
 #### Least-Squares Cost Function
 
-> ▶ **Video 5/6** bắt đầu ở note này (note 6/9) · [↑ Video 4](#node-pnl1rq5) · [Video 6 ↓](#node-egifnud) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 5/6** bắt đầu ở note này (note 6/12) · [↑ Video 4](#node-pnl1rq5) · [Video 6 ↓](#node-egifnud) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/qr9megh95tl.png" width="80%"></kbd></p>
 
@@ -630,13 +633,17 @@
 <p align="center"><kbd><img src="assets/jcy3qekoe3b.png" width="80%"></kbd></p>
 
 > [!NOTE]
+> (Ghi chú này là do AI chuyển từ lời mình nói trong bài giảng, khác với các ghi chú thông thường do mình viết)
+>
+>
+>
 > **Ý chính:** normal equation XᵀXθ = Xᵀy có thể dẫn ra bằng đại số tuyến tính (chiếu vuông góc), không cần lấy đạo hàm J(θ) rồi cho bằng 0.
 >
 > ---
 >
 > **1. Bài toán ban đầu: muốn giải hệ Xθ = y**
 >
-> Mong muốn: h_θ(x⁽ⁱ⁾) = y⁽ⁱ⁾ với mọi nhà i, tức là θᵀx⁽ⁱ⁾ = y⁽ⁱ⁾ (i = 1..n).
+> Mong muốn: h\_θ(x⁽ⁱ⁾) = y⁽ⁱ⁾ với mọi nhà i, tức là θᵀx⁽ⁱ⁾ = y⁽ⁱ⁾ (i = 1..n).
 >
 > Vì θᵀx⁽ⁱ⁾ là số vô hướng nên θᵀx⁽ⁱ⁾ = (x⁽ⁱ⁾)ᵀθ. Xếp các hàng (x⁽ⁱ⁾)ᵀ thành ma trận X, ta được hệ Xθ = y.
 >
@@ -678,7 +685,7 @@
 >
 > **θ = (XᵀX)⁻¹Xᵀy** (nghiệm least squares)
 >
-> θ này là "công thức bột–đường" cho cái bánh giống y nhất. Trên hình dữ liệu, nó cho đường thẳng h_θ(x) = θ₀ + θ₁x khớp dữ liệu tốt nhất, tức là minimize J(θ) = ½Σ(h_θ(x⁽ⁱ⁾) − y⁽ⁱ⁾)².
+> θ này là "công thức bột–đường" cho cái bánh giống y nhất. Trên hình dữ liệu, nó cho đường thẳng h\_θ(x) = θ₀ + θ₁x khớp dữ liệu tốt nhất, tức là minimize J(θ) = ½Σ(h\_θ(x⁽ⁱ⁾) − y⁽ⁱ⁾)².
 >
 > ---
 >
@@ -687,6 +694,19 @@
 > *(Trong video có chỗ lỡ nói "CA": ý là C(X).)*
 
 📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=joRr5-iQwSc)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú xuất sắc, giải thích trực quan và chặt chẽ bản chất hình học của phương trình chuẩn (Normal Equation) thông qua phép chiếu trực giao lên không gian cột C(X).
+>
+> **✓ Strengths**
+> - Trình bày mạch lạc, logic từ việc giải thích tại sao hệ Xθ = y vô nghiệm đến việc chuyển bài toán sang tìm hình chiếu vuông góc p trên không gian cột C(X).
+> - Kết nối chính xác quan hệ đối ngẫu trực giao C(X) ⊥ N(Xᵀ) để dẫn ra phương trình sai số Xᵀe = 0 và thu được Normal Equation mà không cần giải tích vi phân.
+> - Nêu rõ điều kiện cần để tồn tại nghiệm duy nhất dạng nghịch đảo (X có các cột độc lập tuyến tính / full column rank).
+>
+> **💡 Deeper notes**
+> - Trong trường hợp ma trận X không đạt full column rank (ví dụ số lượng đặc trưng lớn hơn số mẫu dữ liệu hoặc các đặc trưng phụ thuộc tuyến tính), XᵀX không khả nghịch; khi đó ta thường sử dụng giả nghịch đảo Moore-Penrose (pseudoinverse) hoặc thêm thành phần chính quy hóa (regularization / Ridge regression) để giải.
 
 <br>
 
@@ -700,7 +720,7 @@
 
 ### Section 1.3 Probabilistic Interpretation
 
-> ▶ **Video 6/6** bắt đầu ở note này (note 8/9) · [↑ Video 5](#node-szwyc05) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 6/6** bắt đầu ở note này (note 8/12) · [↑ Video 5](#node-szwyc05) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/3v58uq600bq.png" width="80%"></kbd></p>
 
@@ -1017,6 +1037,69 @@
 > **💡 Deeper notes**
 > - Khi triệt tiêu hằng số và hệ số 1/σ² để chuyển từ cực đại hóa sang cực tiểu hóa, cần lưu ý điều kiện ngầm định là σ > 0 và σ không phụ thuộc vào θ (xem như hằng số đối với bài toán tối ưu theo θ).
 > - Phép biến đổi từ tối ưu hóa Likelihood sang Log-Likelihood dựa trên tính chất hàm logarit là hàm đồng biến nghiêm ngặt (strictly increasing function).
+
+<br>
+
+<a id="node-t9nzqos"></a>
+
+## 1.4 Locally weighted linear regression (optional
+
+<br>
+
+<a id="node-v409r5n"></a>
+
+### Locally Weighted Linear Regression
+
+<p align="center"><kbd><img src="assets/7xyvebi2aq7.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/9ugds3zqq1k.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Đại ý là giới thiệu khái niệm underfit / overfit.
+>
+>
+>
+> Bằng cách thêm vào feature, có thể sẽ giúp fit tốt hơn nhưng nhiều quá thì cũng có thể gây overfit.
+
+<br>
+
+<a id="node-lbmre3k"></a>
+
+#### Locally Weighted Linear Regression
+
+<p align="center"><kbd><img src="assets/fcrojgowxh.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/v8820lb2dzs.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/zlntg0i4rp.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Ý tưởng của mô hình này là đại khái là thêm vào trọng số cho sai số error_i: w_i, biến hàm loss thành Σi wi ei² (ei = yi - 𝛉ᵀ𝐱i).
+>
+>
+>
+> Và trọng số wi có thể lấy ví dụ như: wi = exp(-(xi-x)²/2τ²), hay với 𝐱i là vector: wi = exp\[-(𝐱i-𝐱)ᵀ𝚺(𝐱i-𝐱)/2τ²\] với 𝚺 và τ chọn theo cách nào đó.
+>
+>
+>
+> Nói chung cái này giống như khái niệm Gaussian basis function trong Bishop, nhịệm vụ của nó chỉ là: tùy theo 𝐱i gần hay xa 𝐱 (query point) mà ta có trọng số lớn hay nhỏ, từ đó kiểu như ưu tiên giảm sai số dự đoán khi 𝐱i gần 𝐱 và bớt ưu tiên (hoặc có thể phớt lờ) sai số của khi dự đoán các 𝐱i ở xa 𝐱. Tham số τ chỉ là chi phối phạm vi gần hay xa của khoảng lân cận 𝐱 mà ta muốn ưu tiên (nên gọi là bandwidth parameter)
+>
+>
+>
+> Và ông nói đây là ví dụ đầu tiên của non-parametric model, mà hiểu nôm na gần đúng là dạng mô hình phải lưu giữ training set (khác với parametric, khi training xong có thể vứt training set đi)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+>
+> Ghi chú nắm rất chắc và chính xác các ý chính: từ hàm mục tiêu có trọng số, trực giác về vai trò của khoảng cách và bandwidth $\tau$, cho đến bản chất của thuật toán phi tham số (non-parametric).
+>
+> **✓ Strengths**
+> - Diễn giải trực quan và chính xác cơ chế hoạt động của hàm trọng số cục bộ theo khoảng cách tới query point x.
+> - Mở rộng tốt sang trường hợp vector nhiều chiều với dạng toàn phương.
+> - Nắm đúng định nghĩa và trực giác cốt lõi về sự khác biệt giữa thuật toán parametric và non-parametric trong việc lưu trữ dữ liệu huấn luyện.
+>
+> **💡 Deeper notes**
+> - Một hệ quả kỹ thuật quan trọng của LWR là tại mỗi điểm truy vấn x mới cần dự đoán, ta đều phải giải lại bài toán tối ưu (fit lại một bộ tham số theta riêng cho x đó), dẫn đến chi phí tính toán khi inference (dự đoán) là rất lớn.
 
 <br>
 
