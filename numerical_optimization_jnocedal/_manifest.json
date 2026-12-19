@@ -1,6 +1,6 @@
 {
   "title": "Numerical Optimization_J.Nocedal",
-  "publishedAt": 1797396703263,
+  "publishedAt": 1797706302221,
   "sections": [
     {
       "title": "📋 Overview",
@@ -233,8 +233,8 @@
     {
       "title": "16.3 Iterative method solve KKT system",
       "path": "numerical_optimization_jnocedal/163_iterative_method_solve_kkt_system.md",
-      "noteCount": 5,
-      "imageCount": 16
+      "noteCount": 6,
+      "imageCount": 19
     },
     {
       "title": "Appendix A",
@@ -255,9 +255,18 @@
       "imageCount": 11
     }
   ],
-  "totalNotes": 458,
-  "totalImages": 724,
+  "totalNotes": 459,
+  "totalImages": 727,
   "videos": [
+    {
+      "id": "tXpG4aCe6wE",
+      "title": "Làm sao cập nhật vectơ g mà không cần ma trận Z?",
+      "uploadedAt": 1797703735688,
+      "at": [
+        "Section 16.3 — motivation: indefinite KKT matrix and iterative approaches",
+        "16.3 Iterative method solve KKT system"
+      ]
+    },
     {
       "id": "KLadjw4g5PM",
       "title": "Làm sao cập nhật vector g mà không cần ma trận Z?",
