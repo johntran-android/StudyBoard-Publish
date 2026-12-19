@@ -137,7 +137,7 @@
 >
 >
 >
-> Ví dụ như ở đây để dễ hình dung, giả sử ta có matrix A = \[1,1; 2,2\]  (chỉ là minh họa để dễ hình dung nullspace, còn theorem thì A phải full row rank) basis C(Aᵀ) = {(1,1)ᵀ}, basis N(A) = {(1,-1)ᵀ}
+> Ví dụ như ở đây để dễ hình dung, giả sử ta có matrix A = \[1,1; 2,2\] (chỉ là minh họa để dễ hình dung nullspace, còn theorem thì A phải full row rank) basis C(Aᵀ) = {(1,1)ᵀ}, basis N(A) = {(1,-1)ᵀ}
 >
 >
 >
@@ -181,39 +181,28 @@
 >
 >
 >
-> Mà một cách điển hình chính là khử Gauss: Đưa matrix K về dạng U: khi đó hệ KKT sẽ trở thành giải hệ LUx=y: Giải Lu=y rồi giải Ux = u là hai hệ phương trình mà matrix hệ số là tam giác, việc giải chỉ là thế: forward-substitution và backward-substitution.
+> Vì KKT là là matrix không xác định, nên không dùng Cholesky factorization (vì đòi hỏi xác định dương)
 >
 >
 >
-> Và đây cũng chính là thuật toán có thể dùng, vì thuật toán factor nổi tiếng khác là Cholesky chỉ work với matrix xác định dương, trong khi K không xác định như theorem vừa rồi đã nói.
+> Hoặc khử Gauss (với pivoting): Đưa matrix K về dạng U: Khi đó hệ KKT sẽ trở thành giải hệ LUx=Py: Giải Lu=Py rồi giải Ux = u là hai hệ phương trình mà matrix hệ số là tam giác, việc giải chỉ là thế: forward-substitution và backward-substitution.
 >
 >
 >
 > Có điều nếu dùng khử Gauss, ta sẽ bỏ lãng phí việc K là matrix đối xứng, ý nói, có thể dùng cách khử Gauss, nhưng có thể có cách khác tốt hơn
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
 >
-> Ghi chú nắm rất chuẩn xác các ý cốt lõi từ tài liệu: lý do không dùng được Cholesky (do tính không xác định dấu), cách áp dụng phân rã LU cùng forward/backward substitution, và nhược điểm bỏ phí tính đối xứng của khử Gauss. Cần bổ sung thêm kỹ thuật xoay trục (partial pivoting) để đảm bảo độ ổn định số học.
->
-> **🟡 Minor issues**
->
-> **1.** *"Mà một cách điển hình chính là khử Gauss: Đưa matrix K về dạng U: khi đó hệ KKT sẽ trở thành giải hệ LUx=y"*
->
-> Tài liệu nhấn mạnh cụm 'Gaussian elimination with partial pivoting'. Đối với ma trận không xác định dấu (indefinite), khử Gauss thuần túy không có xoay trục (pivoting) có thể gặp phần tử trụ bằng 0 hoặc mất ổn định số học nghiêm trọng.
->
-> **2.** *"việc giải chỉ là thế ngược: forwar-substitution và backward-substitution."*
->
-> Trong tiếng Việt, 'forward substitution' là thế tiến (hoặc thế xuôi) và 'backward substitution' là thế ngược. Dùng gộp chung từ 'thế ngược' cho cả hai dễ gây nhầm lẫn về mặt thuật ngữ.
->
+> Ghi chú rất chính xác, hiểu rõ bản chất của việc phân tích ma trận tam giác, lý do không dùng được Cholesky và nhược điểm bỏ qua tính đối xứng của phép khử Gauss.
 >
 > **✓ Strengths**
-> - Hiểu rất rõ lý do loại trừ phân rã Cholesky vì ma trận KKT không xác định dấu (indefinite).
-> - Nắm chuẩn quy trình giải hệ qua hai bước thế tiến và thế ngược từ các thừa số tam giác L và U.
-> - Nhận diện chính xác nhược điểm cốt lõi của khử Gauss trong trường hợp này là không tận dụng được tính đối xứng của ma trận KKT.
+> - Hiểu chính xác điều kiện áp dụng Cholesky (đòi hỏi xác định dương) và lý do ma trận KKT không thỏa mãn (không xác định / indefinite).
+> - Trình bày chuẩn xác quy trình giải hệ phương trình thông qua phân tích LU có pivoting kết hợp forward/backward substitution.
+> - Nắm rõ nhược điểm chính của việc khử Gauss thông thường đối với hệ KKT là không tận dụng được tính đối xứng của ma trận.
 >
 > **💡 Deeper notes**
-> - Để tận dụng tính đối xứng mà vẫn xử lý được ma trận không xác định dấu (indefinite), trong thực tế người ta thường dùng phân rã đối xứng bất định như $LDL^T$ với xoay trục theo khối (Bunch-Parlett hoặc Bunch-Kaufman) thay vì LU thông thường.
+> - Để vừa giải quyết tính không xác định (indefiniteness) vừa tận dụng tính đối xứng, phương pháp phổ biến trong thực tế là phân tích đối xứng không xác định (symmetric indefinite factorization, dạng LDL^T với pivoting kiểu Bunch-Parlett hoặc Bunch-Kaufman).
 
 <br>
 
@@ -231,17 +220,79 @@
 >
 >
 >
-> Factor K: Pᵀ K P = L B Lᵀ
+> ---
 >
 >
 >
->
->
->  K[-p; λ*] = [g; h] hay Kz = [g; h] (1)
+> Ôn nhanh KKT system:
 >
 >
 >
-> Pᵀ K P = L B Lᵀ
+> minimize_x: (1/2)xᵀGx + cᵀx s.t Ax = b
+>
+>
+>
+> Lagrangian: L(x, λ) = (1/2)xᵀGx + cᵀx - λᵀ(Ax - b)
+>
+>
+>
+> Stationary conditions: ∇\_x L(x, λ) = 0
+>
+>
+>
+> ⇔ Gx + c - Aᵀλ = 0
+>
+>
+>
+> Thay x = x0 + p: G(x0 + p) + c - Aᵀλ = 0 ⇔ Gp - Aᵀλ = -Gx0 - c
+>
+>
+>
+> ⇔ Gp - Aᵀλ = -g0 (g(x) = Gx + c), g0 = g(x0), chính là ∇φ(x0))
+>
+>
+>
+> ⇔ G(-p) + Aᵀλ = g0
+>
+>
+>
+> Và Ax = b ⇔ Ax0 + Ap = b ⇔ Ap + 0λ = -Ax0+b ⇔ Ap + 0λ = -r0
+>
+>
+>
+> với r0 = r(x0) = Ax0 - b
+>
+>
+>
+> ⇔ A(-p) + 0λ = r0
+>
+>
+>
+> nên hệ KKT là: G(-p) + Aᵀλ = g0; A(-p) + 0λ = r0
+>
+>
+>
+> thể hiện bởi \[G, Aᵀ; A, 0\] \[-p, λ\]ᵀ = \[g0, r0\] (trong sách là \[g, h\]
+>
+>
+>
+> matrix KKT là \[G, Aᵀ; A, 0\]
+>
+>
+>
+> ---
+>
+>
+>
+> Hệ cần giải: K\[-p; λ\*\] = \[g; h\]
+>
+>
+>
+> đặt z = \[-p; λ\*\], ta có Kz = \[g; h\] (1)
+>
+>
+>
+> Bước 1 Factor K: Pᵀ K P = L B Lᵀ
 >
 >
 >
@@ -249,68 +300,71 @@
 >
 >
 >
-> (1) ⇔ (P L B Lᵀ Pᵀ) z = [g; h]
+> (1) ⇔ (P L B Lᵀ Pᵀ) z = \[g; h\]
 >
 >
 >
-> ⇔ L B Lᵀ Pᵀ z = Pᵀ[g; h]
+> ⇔ L B Lᵀ Pᵀ z = Pᵀ\[g; h\]
 >
 >
 >
-> Giải: Ly = Pᵀ[g; h]
+> Bước 2 solve:
 >
 >
 >
-> Giải: B ẑ = y
+> Giải: Ly = Pᵀ\[g; h\] → giải hệ matrix tam giác dưới bằng backsolve ra y
 >
 >
 >
-> Giải Lᵀ z̄ = ẑ
+> Giải: B ẑ = y → giải hệ với matrix khối B, ra ẑ
 >
 >
 >
-> Giải Pᵀ z = z̄  ⇔ z = P z̄
+> Giải Lᵀz̄ = ẑ → giải hệ matrix tam giác trên ra z̄  
 >
 >
 >
-> Trong quá trình trên nhân với P (trong bước Pᵀ[g; h], hay P z̄) chỉ là đổi chỗ phần tử vector, nên không tốn gì.
+> Giải Pᵀz = z̄ ⇔ z = P z̄
 >
 >
 >
-> B ẑ = z với B là block diagonal matrix các block 1 × 1, 2 × 2 nên cũng ko tốn kém lắm.
+> Trong quá trình trên nhân với P (trong bước Pᵀ\[g; h\], hay P z̄) chỉ là đổi chỗ phần tử vector, nên không tốn gì.
 >
 >
 >
-> Chỉ có bước Lz = Pᵀ[g; h], Lᵀ z̄ = ẑ, giải hệ với matrix tam giác trên, chính là quá trình forward-substitution là tốn kém hơn.
+> B ẑ = y với B là block diagonal matrix các block 1 × 1, 2 × 2 nên cũng ko tốn kém lắm.
+>
+>
+>
+> Chỉ có bước Ly = Pᵀ\[g; h\], là giải hệ với matrix tam giác dưới,
+>
+>
+>
+> và Lᵀ z̄ = ẑ là hệ tam giác trên
+>
+>
+>
+> cả hai lần lượt là quá trình forward / backward substitution, tốn kém hơn.
 >
 >
 >
 > Nói chung , cách làm này tương đối là hiệu quả với nhiều bài toán.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
 >
-> Ghi chú rất tốt, tự diễn giải mạch lạc lý do có các bước giải hệ thông qua phân tích $K = P L B L^T P^T$. Cần chỉnh lại một chút về thuật ngữ phép thế tam giác dưới (forward substitution) và tam giác trên (back substitution).
->
-> **🟡 Minor issues**
->
-> **1.** *"Chỉ có bước Lz = Pᵀ[g; h], Lᵀ z̄ = ẑ, giải hệ với matrix tam giác trên, chính là quá trình back-substitution là tốn kém hơn."*
->
-> Ma trận $L$ là ma trận tam giác dưới đơn vị (unit lower triangular), do đó giải hệ với $L$ là phép thế tiến (forward substitution), còn giải với $L^T$ (ma trận tam giác trên) mới là phép thế lùi (back substitution).
->
-> **2.** *"B ẑ = z với B là block diagonal matrix các block 1 × 1, 2 × 2 nên cũng ko tốn kém lắm."*
->
-> Có sự không nhất quán nhỏ về ký hiệu: ở các bước phía trên bạn đặt biến trung gian là $y$ ($B \hat{z} = y$), nhưng ở đây lại viết nhầm theo ký hiệu của tài liệu ($B \hat{z} = z$).
->
+> Ghi chú rất xuất sắc, hiểu rõ bản chất đại số tuyến tính đằng sau thuật toán. Bạn thậm chí còn chuẩn hóa lại hệ ký hiệu biến trung gian một cách mạch lạc và chính xác hơn cả ký hiệu hơi luộm thuộm trong sách gốc.
 >
 > **✓ Strengths**
-> - Diễn giải xuất sắc nguồn gốc của các bước giải bằng cách biến đổi tương đương từ phân tích ma trận K.
-> - Nắm rõ chi phí tính toán tương đối của từng thao tác (hoán vị miễn phí, giải hệ khối $1 \times 1$ và $2 \times 2$ có chi phí tuyến tính).
+> - Tự suy dẫn lại hệ KKT từ bài toán QP có ràng buộc đẳng thức để làm rõ nguồn gốc vector vế phải [g; h] và vector ẩn [-p; λ*].
+> - Thiết lập lại các bước thế xuôi/ngược (forward/backward substitution) bằng biến trung gian rất logic, khắc phục sự nhập nhằng ký hiệu trong tài liệu gốc.
+> - Nắm chuẩn chi phí tính toán tương đối của từng bước: hoán vị P và giải hệ khối B là rất rẻ, các bước thế tam giác L và Lᵀ tốn kém hơn nhưng vẫn rẻ hơn bước phân tích ban đầu.
 >
 > **💡 Deeper notes**
-> - Ma trận hoán vị $P$ ngoài việc đảm bảo tính ổn định số học còn đóng vai trò then chốt trong việc duy trì độ thưa (sparsity) của $L$; nếu thuật toán heuristic chọn $P$ kém, hiện tượng fill-in sẽ làm $L$ bị dày đặc và tăng mạnh chi phí giải.
+> - Tính đối xứng của K giúp phân tích LBLᵀ chỉ tốn khoảng một nửa chi phí tính toán so với phép khử Gauss (LU factorization) thông thường.
+> - Vai trò kép của ma trận hoán vị P là vừa đảm bảo ổn định số học (numerical stability), vừa duy trì độ thưa (sparsity). Khi các heuristic chọn P không giữ được độ thưa, hiện tượng fill-in sẽ làm L bị đặc (dense), dẫn đến chi phí tăng cao.
 
-**🔗 See also:** [KKT system — matrix formulation](./161_equality_constrained_quadratic_programs.md#node-feah6f9)
+**🔗 See also:** [KKT system — matrix formulation](./161_equality_constrained_quadratic_programs.md#node-feah6f9) · [Augmented System Approach](./163_iterative_method_solve_kkt_system.md#node-nix77j5)
 
 <br>
 
