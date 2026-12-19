@@ -1,6 +1,6 @@
 # 16.3 Iterative method solve KKT system
 
-📊 **Progress:** `5` Notes | `16` Screenshots | `5` AI Reviews
+📊 **Progress:** `6` Notes | `19` Screenshots | `6` AI Reviews
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**6 note · 3 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**6 note · 4 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 | # | Ghi chú | Video |
 |:-:|:--|:--|
@@ -19,7 +19,7 @@
 | 3 | [The Projected CG Method](#node-jo0nhtl) | [▶ Video 2](https://www.youtube.com/watch?v=5bPRwGjoTIs)<br><sub>Làm sao projected CG tìm x mà không cần ma trận Z?</sub> |
 | 4 | [Properties of Algorithm 16.2](#node-v2r666w) |  |
 | 5 | [Normal Equations Projection Approach](#node-9cs67rr) | [▶ Video 3](https://www.youtube.com/watch?v=KLadjw4g5PM)<br><sub>Làm sao cập nhật vector g mà không cần ma trận Z?</sub> |
-| 6 | [Augmented System Approach](#node-nix77j5) |  |
+| 6 | [Augmented System Approach](#node-nix77j5) | [▶ Video 4](https://www.youtube.com/watch?v=tXpG4aCe6wE)<br><sub>Làm sao cập nhật vectơ g mà không cần ma trận Z?</sub> |
 
 ---
 
@@ -65,7 +65,7 @@
 ### Reduced CG — derivation: null-space formulation for x_z
 <sub>CG hệ thu gọn — thiết lập: biểu diễn bài toán theo không gian hạt nhân cho x_z</sub>
 
-> ▶ **Video 1/3** bắt đầu ở note này (note 2/6) · [Video 2 ↓](#node-jo0nhtl) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/4** bắt đầu ở note này (note 2/6) · [Video 2 ↓](#node-jo0nhtl) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/3eyrevo0caa.png" width="80%"></kbd></p>
 
@@ -294,7 +294,7 @@
 
 #### The Projected CG Method
 
-> ▶ **Video 2/3** bắt đầu ở note này (note 3/6) · [↑ Video 1](#node-3dvcjcc) · [Video 3 ↓](#node-9cs67rr) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/4** bắt đầu ở note này (note 3/6) · [↑ Video 1](#node-3dvcjcc) · [Video 3 ↓](#node-9cs67rr) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/6oy1ysmis3q.png" width="80%"></kbd></p>
 
@@ -560,7 +560,7 @@
 
 ###### Normal Equations Projection Approach
 
-> ▶ **Video 3/3** bắt đầu ở note này (note 5/6) · [↑ Video 2](#node-jo0nhtl) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 3/4** bắt đầu ở note này (note 5/6) · [↑ Video 2](#node-jo0nhtl) · [Video 4 ↓](#node-nix77j5) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/b7vck135dzv.png" width="80%"></kbd></p>
 
@@ -657,9 +657,294 @@
 
 ###### Augmented System Approach
 
-<p align="center"><kbd><img src="assets/wv2e68y0i3r.png" width="80%"></kbd></p>
+> ▶ **Video 4/4** bắt đầu ở note này (note 6/6) · [↑ Video 3](#node-9cs67rr) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/7ohxw9qnyn5.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/wv2e68y0i3r.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/e9zff8yo7x.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/mj6bbhhmzx.png" width="80%"></kbd></p>
+
+<p align="center"><kbd><img src="assets/w4i6btbasg.png" width="80%"></kbd></p>
+
+> [!NOTE]
+> Nhắc lại mục tiêu: tìm cách tính g⁺ trong bước 16.28
+>
+>
+>
+> g⁺ := P r⁺
+>
+>
+>
+> = Z(ZᵀHZ)⁻¹Zᵀ r⁺
+>
+>
+>
+> Có vài điểm cần làm rõ: 16.34, 16.32, 16.33 ở đâu ra.
+>
+>
+>
+> ---
+>
+>
+>
+> Vì sao khi zᵀHz ≠ 0 với moị z khác 0 sao cho Az = 0 thì g⁺ là nghiệm của 16.34:
+>
+>
+>
+> g⁺ := Pr⁺ = Z(ZᵀHZ)⁻¹Zᵀ r⁺
+>
+>
+>
+> Đặt w = (ZᵀHZ)⁻¹Zᵀ r⁺
+>
+>
+>
+> g⁺ = Zw ⇒ g⁺ ∈ N(A) ⇒ Ag⁺ = 0 ⇒ phương trình 2 của 16.34
+>
+>
+>
+> Tiếp, từ g⁺ = Zw, nhân hai vế cho ZᵀH: ZᵀHg⁺ = ZᵀHZw
+>
+>
+>
+> ⇔ ZᵀHg⁺ = ZᵀHZ(ZᵀHZ)⁻¹Zᵀr⁺
+>
+>
+>
+> ⇔ ZᵀHg⁺ = Zᵀr⁺
+>
+>
+>
+> ⇔ ZᵀHg⁺ - Zᵀr⁺ = 0
+>
+>
+>
+> ⇔ Zᵀ(Hg⁺ - r⁺) = 0
+>
+>
+>
+> ⇔ Zᵀ(r⁺-Hg⁺) = 0
+>
+>
+>
+> ⇒ r⁺-Hg⁺ ∈ N(B) (đặt B = Zᵀ)
+>
+>
+>
+> B: orthogonal complement: N(B) & C(Bᵀ)
+>
+>
+>
+> ⇒ r⁺-Hg⁺ ⊥ C(Bᵀ) = C(Z)
+>
+>
+>
+> Z là có các cột là basis N(A)
+>
+>
+>
+> C(Z) = N(A) ⇒ r⁺-Hg⁺ ⊥ N(A) ⇒ r⁺-Hg⁺ ∈ C(Aᵀ)
+>
+>
+>
+> ⇒ r⁺-Hg⁺ ∈ subspace vuông góc với nullspace N(A), chính là rowspace C(Aᵀ) do dó tồn tại v⁺ sao cho r⁺-Hg⁺ = Aᵀv⁺
+>
+>
+>
+> ⇔ Hg⁺ + Aᵀv⁺ = r⁺ ⇒ đây là phương trình (1) của 16.34.
+>
+>
+>
+> Do đó ta có hệ: \[H Aᵀ; A 0\] \[g⁺, v⁺\]ᵀ = \[r⁺, 0\]ᵀ
+>
+>
+>
+> ---
+>
+>
+>
+> Dĩ nhiên cũng từ đó cho H = I ta có 16.32
+>
+>
+>
+> \[I Aᵀ; A 0\] \[g⁺, v⁺\]ᵀ = \[r⁺, 0\]ᵀ
+>
+>
+>
+> ---
+>
+>
+>
+> Từ 16.34:
+>
+>
+>
+> (1) Hg⁺ + Aᵀv⁺ = r⁺
+>
+>
+>
+> (2) Ag⁺ = 0
+>
+>
+>
+> (1) ⇒ Hg⁺ = - Aᵀv⁺ + r⁺
+>
+>
+>
+> ⇒ g⁺ = H⁻¹(-Aᵀv⁺ + r⁺) (4)
+>
+>
+>
+> ⇔ g⁺= H⁻¹r⁺ - H⁻¹Aᵀv⁺ (\*)
+>
+>
+>
+> Thế vào (2): Ag⁺ = 0 ⇔ A(H⁻¹r⁺ - H⁻¹Aᵀv⁺) = 0
+>
+>
+>
+> ⇔ AH⁻¹r⁺ = AH⁻¹Aᵀv⁺ (3)
+>
+>
+>
+> ⇔ (AH⁻¹Aᵀ)⁻¹AH⁻¹r⁺ = v⁺
+>
+>
+>
+> Thay v⁺ vào (\*) ta có:
+>
+>
+>
+> g⁺= H⁻¹r⁺ - H⁻¹Aᵀv⁺
+>
+>
+>
+> = H⁻¹r⁺ - H⁻¹Aᵀ(AH⁻¹Aᵀ)⁻¹AH⁻¹r⁺
+>
+>
+>
+> = H⁻¹(r⁺ - Aᵀ(AH⁻¹Aᵀ)⁻¹AH⁻¹)r⁺
+>
+>
+>
+> = H⁻¹\[I - Aᵀ(AH⁻¹Aᵀ)⁻¹AH⁻¹\]r⁺
+>
+>
+>
+> Vậy P = H⁻¹\[I - Aᵀ(AH⁻¹Aᵀ)⁻¹AH⁻¹\], chính là 16.33
+>
+>
+>
+> ---
+>
+>
+>
+> Chia các case sau:
+>
+>
+>
+> 1. H tổng quát: H⁻¹ đắt hoặc H không khả nghịch:
+>
+>
+>
+> ta giải 16.34 \[H Aᵀ; A 0\] \[g⁺, v⁺\]ᵀ = \[r⁺, 0\]ᵀ dùng sym indefinite factor
+>
+>
+>
+> sẵn factor \[H Aᵀ; A 0\] xong, ta dùng nó để giải \[H Aᵀ; A 0\] \[x0; y0\] = \[0, b\] (5) luôn thì ta có dc x0
+>
+>
+>
+> 2. H⁻¹ rẻ, ví dụ H xác định dương đơn giản:
+>
+>
+>
+> Giải (3) AH⁻¹Aᵀv⁺ = AH⁻¹r⁺ ra v⁺ và thế vào (4) g⁺ = H⁻¹(-Aᵀv⁺ + r⁺) ra g⁺
+>
+>
+>
+> bằng cách Cholesky factor AH⁻¹Aᵀ nếu nó thưa và đối xứng xác định dương
+>
+>
+>
+> và với (5) cũng tương tự:
+>
+>
+>
+> (5a) Hx0 + Aᵀy0 = 0 ⇒ x0 = -H⁻¹ Aᵀy0.
+>
+>
+>
+> Thế vào (5b): Ax0 = b ta có A(-H⁻¹ Aᵀy0) = b ⇔ AH⁻¹Aᵀy0 = -b. Và ta tận dụng bộ factor Cholesky của AH⁻¹Aᵀ ở trên để giải hệ này để có y0, thay vào x0 = -H⁻¹ Aᵀ y0 để có x0.
+>
+>
+>
+> 3. Nếu chọn H = I thì H⁻¹ miễn phí.
+>
+>
+>
+> 3a) Nếu làm theo case 2: (3) trở thành Ar⁺ = AAᵀv⁺, ta sẽ Cholesky factor AAᵀ (chính là case 2 ở trên thôi) để có v⁺ và thế vào (4) (lúc này là g⁺ = -Aᵀv⁺ + r⁺) để ra g⁺
+>
+>
+>
+> 3b) Nếu làm theo case 1: giải 16.32 \[I Aᵀ; A 0\] \[g⁺, v⁺\]ᵀ = \[r⁺, 0\]ᵀ
+>
+>
+>
+> ta sẽ sym indefinite factor \[I Aᵀ; A 0\] để giải \[I Aᵀ; A 0\] \[g⁺, v⁺\]ᵀ = \[r⁺, 0\]ᵀ
+>
+>
+>
+> ---
+>
+>
+>
+> Tận dụng tìm x0 nếu là 3a:
+>
+>
+>
+> \[H Aᵀ; A 0\] \[x0; y0\] = \[0, b\] lúc này là \[I Aᵀ; A 0\] \[x0; y0\] = \[0, b\], trong đó:
+>
+>
+>
+> phương trình 1: x0 + Aᵀy0 = 0 ⇔ x0 = -Aᵀy0.
+>
+>
+>
+> phương trình 2: Ax0 = b ⇔ -AAᵀy0 = b ⇔ AAᵀy0 = -b. Và ta sẽ tận dụng bộ Cholesky factor của AAᵀ ở trên để giải tìm y0 và lắp vào để có x0.
+>
+>
+>
+> ---
+>
+>
+>
+> Tìm x0 nếu là 3b:
+>
+>
+>
+> Chỉ việc tận dụng kết quả factor factor, \[I Aᵀ; A 0\] để giải \[I Aᵀ; A 0\] \[x0, y0\]ᵀ = \[0, b\]ᵀ để ra được \[x0, y0\] và lấy x0 (vứt y0)
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=tXpG4aCe6wE)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+>
+> Ghi chú xuất sắc! Bạn đã chứng minh rất chặt chẽ nguồn gốc của hệ tăng cường (16.34) thông qua không gian bù vuông góc N(A)⊥ = C(Aᵀ), đồng thời rút ra (16.33) và phân loại các chiến lược tính toán rất rõ ràng.
+>
+> **✓ Strengths**
+> - Chứng minh chặt chẽ việc tồn tại nhân tử Lagrange v⁺ trong (16.34) bằng định lý cơ bản của đại số tuyến tính: ker(Zᵀ) = col(Z)⊥ = ker(A)⊥ = col(Aᵀ).
+> - Biến đổi đại số chính xác từ hệ (16.34) để suy ra dạng tường minh của toán tử chiếu P trong (16.33) qua phép khử khối (Schur complement).
+> - Phân loại các trường hợp tính toán (Case 1, 2, 3) rất thực tế và chính xác, chỉ ra rõ cách tái sử dụng phép phân tích ma trận (factorization) để giải nghiệm khởi đầu x₀ với chi phí một lần giải hệ tam giác (backsolve).
+>
+> **💡 Deeper notes**
+> - Để ma trận AAᵀ hoặc AH⁻¹Aᵀ khả nghịch (và có thể phân tích Cholesky trong Case 2 & 3a), ma trận ràng buộc A cần có đủ hạng hàng (full row rank).
+> - Lưu ý tránh nhầm lẫn ký hiệu: chữ 'P' trong toán tử chiếu g⁺ = Pr⁺ và chữ 'P' trong phân tích hoán vị của hệ không xác định PᵀKP = LBLᵀ ở hình viết tay mang hai ý nghĩa khác nhau.
+
+**🔗 See also:** [Full KKT factorization — symmetric indefinite factorization](./162_direct_solution_of_kkt_system.md#node-yspkro0)
 
 <br>
 
