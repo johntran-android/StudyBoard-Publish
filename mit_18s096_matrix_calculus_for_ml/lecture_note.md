@@ -3,13 +3,31 @@
 📊 **Progress:** `2` Notes | `4` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**3 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Hessian matrix** · Ma trận Hessian |
+| 1 | [Hessian matrix — first derivative as a linear operator](#node-lmj2qpv)<br><sub>Ma trận Hessian — đạo hàm cấp một dạng toán tử tuyến tính</sub> |
+| 2 | [Hessian matrix — meaning as first-order change of gradient](#node-4zr2ljd)<br><sub>Ma trận Hessian — Ý nghĩa biến thiên cấp một của gradient</sub> |
+| | **General second derivative** · Đạo hàm cấp hai tổng quát |
+| 3 | [General second derivative — definition and generalization](#node-9e45wpa)<br><sub>Đạo hàm cấp hai tổng quát — định nghĩa và dạng tổng quát</sub> |
+
+---
+
 <a id="node-nni0h5c"></a>
 
 <br>
 
 <a id="node-lmj2qpv"></a>
 
-## Ma trận Hessian
+## Hessian matrix — first derivative as a linear operator
+<sub>Ma trận Hessian — đạo hàm cấp một dạng toán tử tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/vmbnkpuhki8.png" width="80%"></kbd></p>
 
@@ -113,7 +131,8 @@
 
 <a id="node-4zr2ljd"></a>
 
-### Ý nghĩa ma trận Hessian
+### Hessian matrix — meaning as first-order change of gradient
+<sub>Ma trận Hessian — Ý nghĩa biến thiên cấp một của gradient</sub>
 
 <p align="center"><kbd><img src="assets/mjv4xzlgmm.png" width="80%"></kbd></p>
 
@@ -131,7 +150,8 @@
 
 <a id="node-9e45wpa"></a>
 
-#### Đạo hàm cấp hai tổng quát
+#### General second derivative — definition and generalization
+<sub>Đạo hàm cấp hai tổng quát — định nghĩa và dạng tổng quát</sub>
 
 <p align="center"><kbd><img src="assets/628386wh9f.png" width="80%"></kbd></p>
 
