@@ -1,15 +1,34 @@
 # Lec 2 Part 2: Vectorization Of Matrix Function
 
-📊 **Progress:** `3` Notes | `3` Screenshots | `2` AI Reviews
+📊 **Progress:** `3` Notes | `3` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**3 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Introduction to matrix functions and their derivatives** · Giới thiệu về hàm ma trận và đạo hàm của chúng |
+| 1 | [Matrix functions — introduction and motivation](#node-7r0x4t1)<br><sub>Hàm ma trận — giới thiệu và động lực</sub> |
+| | **Differential of matrix cube f(A) = A³** · Vi phân của lũy thừa ma trận f(A) = A³ |
+| 2 | [Differential of A³ — derivation via first-order perturbation](#node-7wwf5cv)<br><sub>Vi phân của A³ — dẫn xuất qua nhiễu loạn bậc nhất</sub> |
+| | **Differential of matrix inverse f(A) = A⁻¹** · Vi phân của ma trận nghịch đảo f(A) = A⁻¹ |
+| 3 | [Differential of A⁻¹ — derivation via product rule on identity](#node-ms9bk9i)<br><sub>Vi phân của A⁻¹ — dẫn xuất dùng quy tắc nhân trên ma trận đơn vị</sub> |
+
+---
+
 <a id="node-ighv0k4"></a>
 
 <br>
 
 <a id="node-7r0x4t1"></a>
 
-## Đạo hàm ma trận
+## Matrix functions — introduction and motivation
+<sub>Hàm ma trận — giới thiệu và động lực</sub>
 
 <p align="center"><kbd><img src="assets/p115vlyh7w.png" width="80%"></kbd></p>
 
@@ -18,7 +37,7 @@
 >
 >
 >
-> Thì ở đây gs sẽ nói về **function nhận input là matrix và output matrix**. ví dụ như function **nhận vào matrix A**, trả ra **A⁻¹**, **A^3** hoặc trả ra kết quả sau khi **elimination A đưa nó về dạng U** - upper triangular hoặc reduce echelon form.
+> Thì ở đây gs sẽ nói về **function nhận input là matrix và output matrix**. ví dụ như function **nhận vào matrix A**, trả ra **A⁻¹**, **A³** hoặc trả ra kết quả sau khi **elimination A đưa nó về dạng U** - upper triangular hoặc reduce echelon form.
 >
 >
 >
@@ -46,17 +65,21 @@
 
 <a id="node-7wwf5cv"></a>
 
-### Vi phân ma trận A^3
+### Differential of A³ — derivation via first-order perturbation
+<sub>Vi phân của A³ — dẫn xuất qua nhiễu loạn bậc nhất</sub>
 
 <p align="center"><kbd><img src="assets/j9br9ye4kjm.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Ta tính df với f(A) = A^3. Kết qủa là **df = dA.A^2 + A.dA.A + A^2.dA**
+> Ta tính df với f(A) = A³
 >
 >
 >
-> Ở đây chú ý **PHẢI HIỂU f'(A) [dA] LÀ OPERATOR f'(A) ACT ON dA** và cụ
-> thể là **dA.A^2 + A.dA.A + A^2.dA**
+> Kết qủa là df = dAA² + AdAA + A²dA
+>
+>
+>
+> Ở đây chú ý phải hiểu f'(A) \[dA\] là operator f'(A) act on dA và cụ thể là dAA² + AdAA + A²dA
 >
 >
 >
@@ -64,71 +87,84 @@
 >
 >
 >
-> **df** = f(A+dA) - f(A) = **(A+dA)^3 - A^3**
+> df= f(A+dA) - f(A) = (A+dA)³ - A³
 >
 >
 >
-> Thế thì **(A+dA)^3** phải triển khai là **(A+dA)(A+dA)(A+dA)**
+> Thế thì (A+dA)³ phải triển khai là (A+dA)(A+dA)(A+dA)
 >
 >
 >
-> = (A.A + dA.A + A.dA + dA.dA)(A + dA)
+> = (AA + dAA + AdA + dAdA)(A + dA)
 >
 >
 >
-> = A.A.A + dA.A.A + A.dA.A + dA.dA.A + A.A.dA + dA.A.dA + A.dA.dA + dA.
-> dA.dA
+> = AAA + dAAA + AdAA + dAdAA + AAdA + dAAdA + AdAdA + dA dAdA
 >
 >
 >
-> = A^3 + dA.A^2 + A.dA.A + dA^2.A + A^2.dA + dA.A.dA + A.dA^2 + dA^3
+> = A³ + dAA² + AdAA + dA²A + A²dA + dAAdA + AdA² + dA³
 >
 >
 >
-> Từ đó df = A^3 + dA.A^2 + A.dA.A + dA^2.A + A^2.dA + dA.A.dA + A.dA^2 +
-> dA^3 - A^3
+> Từ đó df = A³ + dAA² + AdAA + dA²A + A²dA + dAAdA + AdA² + dA³ - A³
 >
 >
 >
-> = **dA.A^2** + **A.dA.A** + /dA^2.A/ + **A^2.dA** + /dA.A.dA/ +/ A.dA^2/
-> + /dA^3/
+> = dAA² + AdAA + dA²A + A²dA + dAAdA + AdA² + dA³
 >
 >
 >
-> Và ta sẽ **bỏ đi các higher order term**
+> Và ta sẽ bỏ đi các higher order term
 >
 >
 >
-> = **dA.A^2 + A.dA.A + A^2.dA**
+> = dAA² + AdAA + A²dA
 >
 >
 >
-> Và gs chú ý phép nhân matrix không **commutative** - tức không thể thay
-> đổi thứ tự phép nhân được do đó không thể chuyển AdAA thành AAdA =
-> A^2dA và da.A^2 = A^2.dA để rồi cộng ba cái thành 3A^2dA
+> Và gs chú ý phép nhân matrix không commutative - tức không thể thay đổi thứ tự phép nhân được do đó không thể chuyển AdAA thành AAdA = A²dA và daA² = A²dA để rồi cộng ba cái thành 3A²dA
 >
 >
 >
-> Trừ khi việc nhân A,dA có tính chất **commutative** hoặc **khi ta chuyển chúng
-> thành vector**.
+> Trừ khi việc nhân A,dA có tính chất commutative hoặc khi ta chuyển chúng thành vector
 >
-> df với f(A) = A^3
+> df với f(A) = A³
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, tự khai triển chi tiết từng bước lũy thừa bậc ba của ma trận, nắm vững việc loại bỏ các số hạng bậc cao và hiểu đúng bản chất không giao hoán của đạo hàm ma trận.
+>
+> **✓ Strengths**
+> - Tự tay khai triển tường minh biểu thức (A + dA)³ mà vẫn giữ đúng thứ tự phép nhân ma trận.
+> - Hiểu rõ bản chất vi phân df là phần tuyến tính (bỏ qua các số hạng bậc cao từ bậc 2 trở lên).
+> - Nắm vững lý do không được gom thành 3A²dA do tính chất không giao hoán của phép nhân ma trận.
+> - Hiểu đúng f'(A)[dA] là một toán tử tuyến tính tác động lên vi phân biến số dA.
+>
+> **💡 Deeper notes**
+> - Về mặt ký hiệu chặt chẽ, Δf = f(A+dA) - f(A) mới là số gia đầy đủ, còn df là phần xấp xỉ tuyến tính cấp một (vi phân toàn phần). Bạn đã bù đắp điều này khi nêu rõ bước 'bỏ đi các higher order term'.
+> - Ý 'chuyển chúng thành vector': cụ thể là dùng phép vector hóa ma trận vec(dA) kết hợp với tích Kronecker để đưa về dạng ma trận Jacobian nhân với vector d vec(A), chứ bản thân các ma trận gốc vẫn không giao hoán.
 
 <br>
 
 <a id="node-ms9bk9i"></a>
 
-#### Vi phân ma trận nghịch đảo
+#### Differential of A⁻¹ — derivation via product rule on identity
+<sub>Vi phân của A⁻¹ — dẫn xuất dùng quy tắc nhân trên ma trận đơn vị</sub>
 
 <p align="center"><kbd><img src="assets/f1unq3dbck.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> gs nói một ví dụ khác. tính df của **f(A) = A⁻¹**
+> gs nói một ví dụ khác:
 >
 >
 >
-> Thế thì để làm vậy ta sẽ để ý là **d(A⁻¹A) = d(I) = 0**. Lí do là bởi dù 
-> có perturb A như thế nào thì **f(A) = A⁻¹A luôn bằng I**. 
+> tìm df của f(A) = A⁻¹
+>
+>
+>
+> Thế thì để làm vậy ta sẽ để ý là d(A⁻¹A) = d(I) = 0. Lí do là bởi dù có perturb A như thế nào thì f(A) = A⁻¹A luôn bằng I.
 >
 >
 >
@@ -136,16 +172,15 @@
 >
 >
 >
-> Thứ hai là dựa vào product rule: **d(AB) = (dA)B + AdB**
-> ta có **d(A⁻¹A) = dA⁻¹A + A⁻¹dA**
+> Thứ hai là dựa vào product rule: d(AB) = (dA)B + AdB ta có d(A⁻¹A) = d(A⁻¹)A + A⁻¹dA
 >
 >
 >
-> Và kết hợp hai cái ta có **dA⁻¹A + A⁻¹dA = 0**
+> Và kết hợp hai cái ta có d(A⁻¹)A + A⁻¹dA = 0
 >
 >
 >
-> <=> **dA⁻¹.A = - A⁻¹.dA** 
+> ⇔ d(A⁻¹)A = - A⁻¹dA
 >
 >
 >
@@ -153,13 +188,15 @@
 >
 >
 >
-> <=> dA⁻¹.A.A⁻¹ = -A⁻¹.dA.A⁻¹
+> ⇔ d(A⁻¹)AA⁻¹ = -A⁻¹dAA⁻¹
 >
 >
 >
-> <=> **dA⁻¹ = -A⁻¹.dA.A⁻¹**
+> ⇔ dA⁻¹ = -A⁻¹dAA⁻¹
 >
-> f(g,h) = g*h 
+>
+>
+> f(g,h) = gh
 >
 >
 >
@@ -171,42 +208,35 @@
 >
 >
 >
-> = gh + g(dh) + (dg)h + dg dh - gh
+> ≈ gh + g(dh) + (dg)h + dg dh - gh
 >
 >
 >
 > = g(dh) + (dg)h
 >
+>
+>
 > df, với f(A) = A⁻¹:
 >
 >
 >
-> dA⁻¹ = -A⁻¹.dA.A⁻¹
+> dA⁻¹ = -A⁻¹dAA⁻¹ đây chính là f'(A)\[dA\] (linear operator act on dA)
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **95/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
 >
-> Ghi chú nắm rất chắc và chính xác toàn bộ quá trình biến đổi để tìm vi phân của ma trận nghịch đảo, đặc biệt chú ý đúng thứ tự nhân ma trận.
->
-> **🟡 Minor issues**
->
-> **1.** *"= gh + g(dh) + (dg)h + dg dh - gh 
-
- = g(dh) + (dg)h"*
->
-> Khi khai triển vi phân tích, số hạng bậc hai `dg dh` bị triệt tiêu vì là vô cùng bé bậc cao (o(||dg|| + ||dh||)), bạn nên chú thích rõ điều này thay vì viết dấu '=' trực tiếp.
->
+> Ghi chú rất xuất sắc, hiểu rõ và trình bày lại trọn vẹn từng bước biến đổi vi phân ma trận nghịch đảo cùng bản chất ánh xạ tuyến tính tác động lên dA.
 >
 > **✓ Strengths**
-> - Hiểu chính xác việc lấy vi phân hai vế từ đẳng thức A^(-1)A = I để tìm df.
-> - Bảo toàn đúng thứ tự phép nhân ma trận (nhân A^(-1) vào bên phải cả hai vế), tránh được lỗi nhầm lẫn giao hoán.
-> - Tự suy luận lại quy tắc vi phân của tích (product rule) cho tích ma trận.
+> - Nắm rất vững cách lấy vi phân hai vế từ đẳng thức A⁻¹A = I và giải thích chuẩn xác lý do vi phân của hằng số bằng 0.
+> - Giữ đúng thứ tự nhân ma trận khi áp dụng quy tắc tích d(AB) = (dA)B + A(dB) và khi nhân A⁻¹ vào bên phải hai vế.
+> - Hiểu chính xác bản chất f'(A)[dA] là một toán tử tuyến tính nhận biến đầu vào là vi phân dA.
 >
 > **💡 Deeper notes**
-> - Phép vi phân này ngầm định A nằm trong tập mở các ma trận khả nghịch GL(n, R), đảm bảo lân cận của A cũng khả nghịch.
-> - Kết quả df = -A^(-1)(dA)A^(-1) biểu diễn đạo hàm Fréchet f'(A) dưới dạng một ánh xạ tuyến tính tác động lên bước nhiễu dA.
+> - Phép đạo hàm này yêu cầu ma trận A phải khả nghịch (thuộc tập GL(n, R)), là một tập mở nên vi phân được xác định hoàn toàn hợp lệ.
+> - Lưu ý tránh nhầm lẫn ký hiệu khi tái sử dụng chữ cái f cho hàm f(A) = A⁻¹A sau khi đã đặt f(A) = A⁻¹ ở đề bài.
 
-**🔗 See also:** [Phương pháp vi phân Adjoint](./lec_4_part_2_nonlinear_rooting_finding_optimization_and_adjoint_gradient_methods.md#node-ne1rah0)
+**🔗 See also:** [Adjoint methods — derivation of the differential via matrix chain rule](./lec_4_part_2_nonlinear_rooting_finding_optimization_and_adjoint_gradient_methods.md#node-ne1rah0)
 
 <br>
 
