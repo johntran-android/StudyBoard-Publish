@@ -3,6 +3,45 @@
 📊 **Progress:** `22` Notes | `23` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**22 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Introduction: Differentiation methods** · Mở đầu: Các phương pháp tính đạo hàm |
+| 1 | [Differentiation methods — motivation: concept of automatic differentiation](#node-za51kve)<br><sub>Phương pháp đạo hàm — động lực: khái niệm vi phân tự động</sub> |
+| 2 | [Differentiation methods — comparison: symbolic differentiation](#node-8iycbio)<br><sub>Phương pháp đạo hàm — so sánh: đạo hàm ký hiệu</sub> |
+| 3 | [Differentiation methods — comparison: finite difference method](#node-6a5hhyh)<br><sub>Phương pháp đạo hàm — so sánh: phương pháp sai phân hữu hạn</sub> |
+| | **Babylonian square root algorithm** · Thuật toán tính căn bậc hai Babylon |
+| 4 | [Babylonian algorithm — definition: iterative square root algorithm](#node-95is36z)<br><sub>Thuật toán Babylon — định nghĩa: thuật toán lặp tính căn bậc hai</sub> |
+| 5 | [Babylonian algorithm — example: differentiation with ForwardDiff](#node-fzybqnv)<br><sub>Thuật toán Babylon — ví dụ: tính đạo hàm với ForwardDiff</sub> |
+| 6 | [Babylonian algorithm — verification: accuracy of square root evaluation](#node-5xsqb5n)<br><sub>Thuật toán Babylon — kiểm tra: độ chính xác khi tính căn bậc hai</sub> |
+| 7 | [Babylonian algorithm — convergence: behavior across iterations](#node-x9bv6wo)<br><sub>Thuật toán Babylon — sự hội tụ: hành vi qua các bước lặp</sub> |
+| | **Minimal forward AD via Julia operator overloading** · Cài đặt vi phân tự động tiến qua nạp chồng toán tử trong Julia |
+| 8 | [Julia forward AD — definition: type for value-derivative pairs](#node-nodabc4)<br><sub>Autodiff tiến trong Julia — định nghĩa: kiểu dữ liệu lưu cặp giá trị và đạo hàm</sub> |
+| 9 | [Julia forward AD — implementation (1/4): addition operator overloading](#node-2905d0b)<br><sub>Autodiff tiến trong Julia — cài đặt (1/4): nạp chồng toán tử cộng</sub> |
+| 10 | [Julia forward AD — example: evaluation of addition operator](#node-8ntia8s)<br><sub>Autodiff tiến trong Julia — ví dụ: đánh giá phép cộng trên kiểu mới</sub> |
+| 11 | [Julia forward AD — implementation (2/4): division operator with quotient rule](#node-vynds7i)<br><sub>Autodiff tiến trong Julia — cài đặt (2/4): nạp chồng toán tử chia theo quy tắc đạo hàm</sub> |
+| 12 | [Julia forward AD — implementation (3/4): conversion and promotion rules](#node-2y8m9tt)<br><sub>Autodiff tiến trong Julia — cài đặt (3/4): quy tắc chuyển đổi và nâng kiểu</sub> |
+| 13 | [Julia forward AD — implementation (4/4): differentiating Babylonian function](#node-f7sb90a)<br><sub>Autodiff tiến trong Julia — cài đặt (4/4): tính đạo hàm hàm Babylon</sub> |
+| | **Line-by-line algorithmic differentiation** · Vi phân từng dòng lệnh của thuật toán |
+| 14 | [Algorithmic differentiation — convergence: convergence of derivative approximation](#node-h05vccf)<br><sub>Vi phân thuật toán — sự hội tụ: sự hội tụ của xấp xỉ đạo hàm</sub> |
+| 15 | [Algorithmic differentiation — meaning: iterations as rational function compositions](#node-d7f05m2)<br><sub>Vi phân thuật toán — Ý nghĩa: các bước lặp dưới dạng hàm hữu tỉ</sub> |
+| 16 | [Algorithmic differentiation — meaning: rational function derivative approximation](#node-j0vywj4)<br><sub>Vi phân thuật toán — Ý nghĩa: xấp xỉ đạo hàm bằng hàm hữu tỉ</sub> |
+| 17 | [Algorithmic differentiation — method: explicit line-by-line code differentiation](#node-1heia2k)<br><sub>Vi phân thuật toán — cách làm: đạo hàm hiện thức từng dòng mã nguồn</sub> |
+| 18 | [Algorithmic differentiation — verification: evaluating line-by-line derivative at π](#node-kw6cnc1)<br><sub>Vi phân thuật toán — kiểm tra: đánh giá đạo hàm từng dòng tại π</sub> |
+| | **Dual numbers and forward differentiation theory** · Số dual và lý thuyết vi phân tự động chiều tiến |
+| 19 | [Dual numbers — concept: operator overloading and local gradients](#node-p3jb9d5)<br><sub>Số dual — khái niệm: nạp chồng toán tử và gradient cục bộ</sub> |
+| 20 | [Dual numbers — definition: dual numbers a + bε and arithmetic](#node-s7kvchg)<br><sub>Số dual — định nghĩa: số dual a + bε và các phép toán</sub> |
+| 21 | [Dual numbers — example: symbolic dual number quotient](#node-evhcnoa)<br><sub>Số dual — ví dụ: phép chia số dual dạng biểu thức ký hiệu</sub> |
+| 22 | [Dual numbers — meaning: dual numbers as first-order Taylor expansions](#node-dx1ck3l)<br><sub>Số dual — Ý nghĩa: số dual như khai triển Taylor bậc nhất</sub> |
+
+---
+
 <a id="node-h44i1rr"></a>
 
 > [!NOTE]
@@ -13,7 +52,8 @@
 
 <a id="node-za51kve"></a>
 
-## Vi phân tự động (Autodiff)
+## Differentiation methods — motivation: concept of automatic differentiation
+<sub>Phương pháp đạo hàm — động lực: khái niệm vi phân tự động</sub>
 
 <p align="center"><kbd><img src="assets/0x7fb1l2joh9.png" width="80%"></kbd></p>
 
@@ -21,7 +61,8 @@
 
 <a id="node-8iycbio"></a>
 
-### Đạo hàm ký hiệu
+### Differentiation methods — comparison: symbolic differentiation
+<sub>Phương pháp đạo hàm — so sánh: đạo hàm ký hiệu</sub>
 
 <p align="center"><kbd><img src="assets/vinz563miln.png" width="80%"></kbd></p>
 
@@ -33,7 +74,8 @@
 
 <a id="node-6a5hhyh"></a>
 
-#### Phương pháp sai phân hữu hạn
+#### Differentiation methods — comparison: finite difference method
+<sub>Phương pháp đạo hàm — so sánh: phương pháp sai phân hữu hạn</sub>
 
 <p align="center"><kbd><img src="assets/p0k13z1eq6.png" width="80%"></kbd></p>
 
@@ -52,13 +94,14 @@
 > (Cái biểu đồ error giảm dần khi Δx nhỏ dần nhưng nhỏ quá thì nó
 > lại tăng vọt lên)
 
-**🔗 See also:** [Sai số sai phân tiến](./lec_3_part_2_finite_difference_approximations.md#node-hcfn8zf)
+**🔗 See also:** [Error analysis — observation: non-monotonic V-shaped error curve](./lec_3_part_2_finite_difference_approximations.md#node-hcfn8zf)
 
 <br>
 
 <a id="node-95is36z"></a>
 
-##### Thuật toán tính căn Babylonian
+##### Babylonian algorithm — definition: iterative square root algorithm
+<sub>Thuật toán Babylon — định nghĩa: thuật toán lặp tính căn bậc hai</sub>
 
 <p align="center"><kbd><img src="assets/oi36nspwpx.png" width="80%"></kbd></p>
 
@@ -76,7 +119,8 @@
 
 <a id="node-fzybqnv"></a>
 
-###### Đạo hàm phương pháp Babylonian
+###### Babylonian algorithm — example: differentiation with ForwardDiff
+<sub>Thuật toán Babylon — ví dụ: tính đạo hàm với ForwardDiff</sub>
 
 <p align="center"><kbd><img src="assets/wvgmdd364g.png" width="80%"></kbd></p>
 
@@ -92,7 +136,8 @@
 
 <a id="node-5xsqb5n"></a>
 
-###### Kiểm tra hàm Babylonian
+###### Babylonian algorithm — verification: accuracy of square root evaluation
+<sub>Thuật toán Babylon — kiểm tra: độ chính xác khi tính căn bậc hai</sub>
 
 <p align="center"><kbd><img src="assets/hpqytgcslmf.png" width="80%"></kbd></p>
 
@@ -104,7 +149,8 @@
 
 <a id="node-x9bv6wo"></a>
 
-###### Sự hội tụ thuật toán Babylon
+###### Babylonian algorithm — convergence: behavior across iterations
+<sub>Thuật toán Babylon — sự hội tụ: hành vi qua các bước lặp</sub>
 
 <p align="center"><kbd><img src="assets/fkvnhvxwpqj.png" width="80%"></kbd></p>
 
@@ -119,7 +165,8 @@
 
 <a id="node-nodabc4"></a>
 
-###### Cấu trúc AutoDiff trong Julia
+###### Julia forward AD — definition: type for value-derivative pairs
+<sub>Autodiff tiến trong Julia — định nghĩa: kiểu dữ liệu lưu cặp giá trị và đạo hàm</sub>
 
 <p align="center"><kbd><img src="assets/ifg9ybs7xpm.png" width="80%"></kbd></p>
 
@@ -163,7 +210,8 @@
 
 <a id="node-2905d0b"></a>
 
-###### Nạp chồng toán tử đạo hàm
+###### Julia forward AD — implementation (1/4): addition operator overloading
+<sub>Autodiff tiến trong Julia — cài đặt (1/4): nạp chồng toán tử cộng</sub>
 
 <p align="center"><kbd><img src="assets/0vaua71nabm9.png" width="80%"></kbd></p>
 
@@ -204,7 +252,8 @@
 
 <a id="node-8ntia8s"></a>
 
-###### Phép cộng trong AutoDiff
+###### Julia forward AD — example: evaluation of addition operator
+<sub>Autodiff tiến trong Julia — ví dụ: đánh giá phép cộng trên kiểu mới</sub>
 
 <p align="center"><kbd><img src="assets/ibpksdiek18.png" width="80%"></kbd></p>
 
@@ -215,7 +264,8 @@
 
 <a id="node-vynds7i"></a>
 
-###### Quy tắc chia trong AutoDiff
+###### Julia forward AD — implementation (2/4): division operator with quotient rule
+<sub>Autodiff tiến trong Julia — cài đặt (2/4): nạp chồng toán tử chia theo quy tắc đạo hàm</sub>
 
 <p align="center"><kbd><img src="assets/dmplt7nok29.png" width="80%"></kbd></p>
 
@@ -230,14 +280,15 @@
 >
 >
 >
-> Nhưng đạo hàm thì theo quotiont rule ta biết (u/v)' = (u'v - v'u)/v^2
-> nên nó sẽ lấy (x.f[2]*y.f[1] - x.f[1]*y.f[2]) / y.f[1])^2
+> Nhưng đạo hàm thì theo quotiont rule ta biết (u/v)' = (u'v - v'u)/v²
+> nên nó sẽ lấy (x.f[2]*y.f[1] - x.f[1]*y.f[2]) / y.f[1])²
 
 <br>
 
 <a id="node-2y8m9tt"></a>
 
-###### Convert và promote trong Julia
+###### Julia forward AD — implementation (3/4): conversion and promotion rules
+<sub>Autodiff tiến trong Julia — cài đặt (3/4): quy tắc chuyển đổi và nâng kiểu</sub>
 
 <p align="center"><kbd><img src="assets/5mo9gotnxwb.png" width="80%"></kbd></p>
 
@@ -256,7 +307,8 @@
 
 <a id="node-f7sb90a"></a>
 
-###### Tự động vi phân hàm Babylonian
+###### Julia forward AD — implementation (4/4): differentiating Babylonian function
+<sub>Autodiff tiến trong Julia — cài đặt (4/4): tính đạo hàm hàm Babylon</sub>
 
 <p align="center"><kbd><img src="assets/04dmjiyy5p78.png" width="80%"></kbd></p>
 
@@ -282,7 +334,8 @@
 
 <a id="node-h05vccf"></a>
 
-###### Đạo hàm thuật toán Babylonian
+###### Algorithmic differentiation — convergence: convergence of derivative approximation
+<sub>Vi phân thuật toán — sự hội tụ: sự hội tụ của xấp xỉ đạo hàm</sub>
 
 <p align="center"><kbd><img src="assets/zxzyjegtb8.png" width="80%"></kbd></p>
 
@@ -296,7 +349,8 @@
 
 <a id="node-d7f05m2"></a>
 
-###### Thuật toán tính căn Babylonian
+###### Algorithmic differentiation — meaning: iterations as rational function compositions
+<sub>Vi phân thuật toán — Ý nghĩa: các bước lặp dưới dạng hàm hữu tỉ</sub>
 
 <p align="center"><kbd><img src="assets/vlm2up7ylgd.png" width="80%"></kbd></p>
 
@@ -324,19 +378,19 @@
 >
 >
 >
-> = (1+x)^2/4(1+x) + 4x/4(1+x)
+> = (1+x)²/4(1+x) + 4x/4(1+x)
 >
 >
 >
-> = [(1+x)^2 + 4x] / 4(1+x)
+> = [(1+x)² + 4x] / 4(1+x)
 >
 >
 >
-> = [(1+x)^2/4 + x] / (1+x)
+> = [(1+x)²/4 + x] / (1+x)
 >
 >
 >
-> = **[x + (1+x)^2/4] / (1+x)
+> = **[x + (1+x)²/4] / (1+x)
 >
 >
 >
@@ -357,6 +411,9 @@
 
 <a id="node-j0vywj4"></a>
 
+###### Algorithmic differentiation — meaning: rational function derivative approximation
+<sub>Vi phân thuật toán — Ý nghĩa: xấp xỉ đạo hàm bằng hàm hữu tỉ</sub>
+
 <p align="center"><kbd><img src="assets/rwckrz2m8e.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -368,7 +425,8 @@
 
 <a id="node-1heia2k"></a>
 
-###### Cơ chế hoạt động AutoDiff
+###### Algorithmic differentiation — method: explicit line-by-line code differentiation
+<sub>Vi phân thuật toán — cách làm: đạo hàm hiện thức từng dòng mã nguồn</sub>
 
 <p align="center"><kbd><img src="assets/oaw742tgxgm.png" width="80%"></kbd></p>
 
@@ -405,7 +463,8 @@
 
 <a id="node-kw6cnc1"></a>
 
-###### Đạo hàm phương pháp Babylonian
+###### Algorithmic differentiation — verification: evaluating line-by-line derivative at π
+<sub>Vi phân thuật toán — kiểm tra: đánh giá đạo hàm từng dòng tại π</sub>
 
 <p align="center"><kbd><img src="assets/mj9ym5c4z8.png" width="80%"></kbd></p>
 
@@ -418,7 +477,8 @@
 
 <a id="node-p3jb9d5"></a>
 
-###### Overload toán tử trong AutoDiff
+###### Dual numbers — concept: operator overloading and local gradients
+<sub>Số dual — khái niệm: nạp chồng toán tử và gradient cục bộ</sub>
 
 <p align="center"><kbd><img src="assets/rq55gng741o.png" width="80%"></kbd></p>
 
@@ -446,7 +506,7 @@
 >
 >
 >
-> Còn số thứ hai, sẽ theo rule, = [u[2]v[1] - u[1]v[2])/v[1]^2 thì chính
+> Còn số thứ hai, sẽ theo rule, = [u[2]v[1] - u[1]v[2])/v[1]² thì chính
 > là mang giá trị của (u/v)'
 >
 >
@@ -472,18 +532,19 @@
 
 <a id="node-s7kvchg"></a>
 
-###### Số Dual trong AutoDiff
+###### Dual numbers — definition: dual numbers a + bε and arithmetic
+<sub>Số dual — định nghĩa: số dual a + bε và các phép toán</sub>
 
 <p align="center"><kbd><img src="assets/wcjqhzphsk.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > đại khái là gs nó rằng thay vì dùng D(a,b) (tức dưới dạng một cặp số
 > dual numbers)  ta có thể thể hiện nó ở dạng a + bε (đây là điều đã
-> học trong Alg4Opt) với quy ước ε^2  = 0.
+> học trong Alg4Opt) với quy ước ε²  = 0.
 >
 >
 >
-> Để rồi cái này trông hao hao như số phức a + bi với i^2 theo quy
+> Để rồi cái này trông hao hao như số phức a + bi với i² theo quy
 > ước = -1
 >
 >
@@ -515,13 +576,14 @@
 >
 >
 >
-> và (bc - ad)/c^2 chính là quotient rule.
+> và (bc - ad)/c² chính là quotient rule.
 
 <br>
 
 <a id="node-evhcnoa"></a>
 
-###### Phép toán số kép
+###### Dual numbers — example: symbolic dual number quotient
+<sub>Số dual — ví dụ: phép chia số dual dạng biểu thức ký hiệu</sub>
 
 <p align="center"><kbd><img src="assets/97qkrctkb5.png" width="80%"></kbd></p>
 
@@ -529,13 +591,14 @@
 > có thể thấy gs minh họa (à ông nói trong Julia ta có thể dùng
 > symbolic  tức là thay vì dùng các giá trị hữu hình thì có thể dùng
 > symbol, đại khái là vậy để thấy khi chia (a + bε) cho (c + d =ε) thì kết
-> quả là a/c + (bc-ad)/c^2 ε)
+> quả là a/c + (bc-ad)/c² ε)
 
 <br>
 
 <a id="node-dx1ck3l"></a>
 
-###### Biểu diễn số Dual
+###### Dual numbers — meaning: dual numbers as first-order Taylor expansions
+<sub>Số dual — Ý nghĩa: số dual như khai triển Taylor bậc nhất</sub>
 
 <p align="center"><kbd><img src="assets/538gmkw6uzo.png" width="80%"></kbd></p>
 
@@ -545,7 +608,7 @@
 >
 >
 >
-> 1 + 2 ε có thể được nhìn nhận là first order expansion của x^2
+> 1 + 2 ε có thể được nhìn nhận là first order expansion của x²
 > gần x = 1. Là sao?
 
 <br>
