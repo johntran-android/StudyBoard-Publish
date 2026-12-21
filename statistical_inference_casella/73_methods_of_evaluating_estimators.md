@@ -1,6 +1,6 @@
 # 7.3 Methods Of Evaluating Estimators
 
-📊 **Progress:** `63` Notes | `76` Screenshots | `15` AI Reviews
+📊 **Progress:** `63` Notes | `76` Screenshots | `17` AI Reviews
 
 ---
 
@@ -3208,6 +3208,30 @@
 > NHƯ VẬY LÀ. TRONG CASE NÀY, CRAMER RAO INEQUALTY
 > KHÔNG ÁP DỤNG ĐƯỢC
 
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
+>
+> Ghi chú rất tốt, thể hiện sự hiểu bài sâu sắc về bản chất điều kiện của định lý Cramér–Rao và cách nghịch lý nảy sinh khi miền xác định phụ thuộc vào tham số.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"Rồi, tiếp tác giả tính VarY, thì ra θ² / [n(n+2)]"*
+>
+> Về mặt ký hiệu, đây là phương sai của ước lượng không chệch Var(((n+1)/n)Y) chứ không phải Var(Y). Bản thân Var(Y) bằng [n / ((n+1)²(n+2))] θ².
+>
+> **2.** *"nE_θ[[-/θ]²]"*
+>
+> Lỗi đánh máy nhỏ, thiếu số 1 trong biểu thức (viết nhầm thành [-/θ] thay vì [-1/θ]).
+>
+>
+> **✓ Strengths**
+> - Nắm rất vững lý do định lý Cramér–Rao không áp dụng được trong trường hợp này: không thỏa mãn điều kiện đạo hàm dưới dấu tích phân do miền giá trị phụ thuộc vào tham số θ.
+> - Tự tính toán chi tiết từng bước vi phân hàm log-likelihood và kỳ vọng của thống kê thứ tự cực đại Y rất rõ ràng và chuẩn xác.
+> - Hiểu chính xác mấu chốt của ví dụ phản chứng: phương sai của ước lượng thực tế nhỏ hơn cả chặn dưới Cramér–Rao.
+>
+> **💡 Deeper notes**
+> - Nguyên nhân sâu xa khiến việc đạo hàm dưới dấu tích phân bị vi phạm đối với phân phối đều Uniform(0, θ) là do miền giá trị (support) (0, θ) phụ thuộc vào θ; định lý Leibniz cho tích phân với cận phụ thuộc vào θ sẽ xuất hiện thêm số hạng ở cận thay vì chỉ đạo hàm bên trong.
+
 **🔗 See also:** [Theorem 7.3.23 — idea: connecting sufficiency, completeness, and UMVUE](#node-7mgmpeq)
 
 <br>
@@ -3237,6 +3261,19 @@
 > Và nói chung, nếu range của pdf phụ thuộc vào parameter thì theorem
 > này không áp dụng được (trong ví dỵ này chính là như vậy vì f(x|θ) = 1/θ
 > và 0 < x < θ → Đây chính là "range phụ thuộc parameter"
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+>
+> Ghi chú rất tốt, nắm bắt chính xác bản chất điều kiện chính quy (regularity condition) của định lý Cramér–Rao là việc hoán đổi đạo hàm và tích phân.
+>
+> **✓ Strengths**
+> - Hiểu chính xác điều kiện mấu chốt của định lý Cramér–Rao là khả năng đưa đạo hàm vào trong dấu tích phân.
+> - Nhận diện đúng lý do vi phạm: quy tắc Leibniz tạo ra số hạng biên h(θ)/θ khi miền giá trị (support) phụ thuộc vào tham số θ.
+>
+> **💡 Deeper notes**
+> - Trong thống kê hiện đại, thuật ngữ chuẩn xác hơn cho tập các điểm mà f(x|θ) > 0 là 'support' (miền giá trị hỗ trợ) thay vì 'range', dù giáo trình Casella & Berger dùng từ 'range'.
+> - Trường hợp ngoại lệ duy nhất theo công thức Leibniz là khi h(θ) = 0 với mọi θ, nhưng điều này không thỏa mãn với mọi ước lượng không chệch tổng quát.
 
 <br>
 
