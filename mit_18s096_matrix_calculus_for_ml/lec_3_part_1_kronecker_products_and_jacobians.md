@@ -3,13 +3,59 @@
 📊 **Progress:** `24` Notes | `26` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**25 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Derivative of the L2 vector norm** · Đạo hàm của chuẩn vector L2 |
+| 1 | [L2 norm derivative — problem formulation](#node-3wn0rju)<br><sub>Đạo hàm chuẩn L2 — đặt bài toán</sub> |
+| 2 | [L2 norm derivative — method 1: index-based approach](#node-f32ve9x)<br><sub>Đạo hàm chuẩn L2 — cách 1: tiếp cận theo chỉ số</sub> |
+| 3 | [L2 norm derivative — method 2: coordinate-free differential](#node-ht9znhy)<br><sub>Đạo hàm chuẩn L2 — cách 2: vi phân không toạ độ</sub> |
+| | **Matrix functions and Jacobians via vectorization** · Hàm ma trận và ma trận Jacobian qua vector hoá |
+| 4 | [Matrix Jacobians via vec() — motivation: matrix-vector function Matrix(x)x](#node-9pbsyga)<br><sub>Jacobian ma trận qua vec() — động lực: hàm ma trận-vector Matrix(x)x</sub> |
+| 5 | [Matrix Jacobians via vec() — examples of matrix-to-matrix functions](#node-to0b5u3)<br><sub>Jacobian ma trận qua vec() — các ví dụ về hàm ma trận-ma trận</sub> |
+| 6 | [Matrix Jacobians via vec() — definition of vec() operator](#node-84zsi9n)<br><sub>Jacobian ma trận qua vec() — định nghĩa toán tử vec()</sub> |
+| 7 | [Matrix Jacobians via vec() — symbolic Jacobian in Julia](#node-9p2tt1n)<br><sub>Jacobian ma trận qua vec() — ma trận Jacobian tượng trưng trong Julia</sub> |
+| 8 | [Matrix Jacobians via vec() — numerical verification with perturbations](#node-7iif6bt)<br><sub>Jacobian ma trận qua vec() — kiểm chứng số trị với nhiễu</sub> |
+| | **Kronecker product and linear transformations** · Tích Kronecker và phép biến đổi tuyến tính |
+| 9 | [Kronecker product — matrix multiplication as a linear transformation](#node-p6ydt66)<br><sub>Tích Kronecker — phép nhân ma trận như biến đổi tuyến tính</sub> |
+| 10 | [Kronecker product — definition](#node-atjioyb)<br><sub>Tích Kronecker — định nghĩa</sub> |
+| 11 | [Kronecker product — matrix block example](#node-60rtte8)<br><sub>Tích Kronecker — ví dụ khối ma trận</sub> |
+| | **Jacobian of the matrix square X²** · Jacobian của hàm ma trận bình phương X² |
+| 12 | [Jacobian of X² — step 1: differential and vectorization](#node-6eqfxh9)<br><sub>Jacobian của X² — bước 1: vi phân và vector hoá</sub> |
+| 13 | [Jacobian of X² — kronecker vectorization identity](#node-vbfx079)<br><sub>Jacobian của X² — đồng nhất thức vector hoá Kronecker</sub> |
+| 14 | [Jacobian of X² — useful properties of Kronecker product](#node-e43mehu)<br><sub>Jacobian của X² — các tính chất hữu ích của tích Kronecker</sub> |
+| 15 | [Jacobian of X² — linear operator representation](#node-alm4ry4)<br><sub>Jacobian của X² — biểu diễn toán tử tuyến tính</sub> |
+| 16 | [Jacobian of X² — kronecker differential notation](#node-dskn6wq)<br><sub>Jacobian của X² — ký hiệu vi phân dạng Kronecker</sub> |
+| | **Jacobian of the matrix cube X³** · Jacobian của hàm ma trận bậc ba X³ |
+| 17 | [Jacobian of X³ — problem formulation](#node-b3lzaff)<br><sub>Jacobian của X³ — đặt bài toán</sub> |
+| 18 | [Jacobian of X³ — symbolic computation in Julia](#node-ma7eisk)<br><sub>Jacobian của X³ — tính toán tượng trưng trong Julia</sub> |
+| 19 | [Jacobian of X³ — product rule and linearity in dX](#node-85mmtur)<br><sub>Jacobian của X³ — quy tắc tích và tính tuyến tính theo dX</sub> |
+| 20 | [Jacobian of X³ — numerical verification in Julia](#node-677vz2d)<br><sub>Jacobian của X³ — kiểm chứng số trị trong Julia</sub> |
+| 21 | [Jacobian of X³ — kronecker linear operator form](#node-x46leb4)<br><sub>Jacobian của X³ — dạng toán tử tuyến tính Kronecker</sub> |
+| | **Differential of LU factorization** · Vi phân của phép phân rã LU |
+| 22 | [LU differential — motivation and degrees of freedom](#node-1zz1rcs)<br><sub>Vi phân phân rã LU — động lực và bậc tự do</sub> |
+| 23 | [LU differential — derivation via Kronecker product](#node-vrbj7ky)<br><sub>Vi phân phân rã LU — khai triển qua tích Kronecker</sub> |
+| | **Matrix backpropagation for dL/dW** · Đạo hàm lan truyền ngược dL/dW |
+| 24 | [Backpropagation dL/dW — derivation for linear layer Z = WX](#node-3pgpxjs)<br><sub>Lan truyền ngược dL/dW — khai triển cho tầng tuyến tính Z = WX</sub> |
+| | **Symmetric eigenvalue problem** · Bài toán trị riêng đối xứng |
+| 25 | [Symmetric eigenvalues — preview of symmetric eigenvalue problem](#node-1ajum9x)<br><sub>Trị riêng đối xứng — giới thiệu bài toán trị riêng đối xứng</sub> |
+
+---
+
 <a id="node-x5hoi90"></a>
 
 <br>
 
 <a id="node-3wn0rju"></a>
 
-## Đạo hàm chuẩn L2
+## L2 norm derivative — problem formulation
+<sub>Đạo hàm chuẩn L2 — đặt bài toán</sub>
 
 <p align="center"><kbd><img src="assets/z2iqibgl2ui.png" width="80%"></kbd></p>
 
@@ -21,7 +67,8 @@
 
 <a id="node-f32ve9x"></a>
 
-### Đạo hàm chuẩn L2
+### L2 norm derivative — method 1: index-based approach
+<sub>Đạo hàm chuẩn L2 — cách 1: tiếp cận theo chỉ số</sub>
 
 <p align="center"><kbd><img src="assets/be843kq4e3w.png" width="80%"></kbd></p>
 
@@ -64,7 +111,8 @@
 
 <a id="node-ht9znhy"></a>
 
-#### Gradient của chuẩn vector
+#### L2 norm derivative — method 2: coordinate-free differential
+<sub>Đạo hàm chuẩn L2 — cách 2: vi phân không toạ độ</sub>
 
 <p align="center"><kbd><img src="assets/r9d1wp8dyr.png" width="80%"></kbd></p>
 
@@ -73,7 +121,7 @@
 >
 >
 >
-> Và từ đó **r^2 = xᵀx**.
+> Và từ đó **r² = xᵀx**.
 >
 >
 >
@@ -125,13 +173,14 @@
 >
 > Đây có thể thấy chính là cách làm của implicit differentiation
 > thay vì để nguyên r = ||x|| lấy đạo hàm thì khó, nhưng chuyển
-> thành r^2 = xᵀx thì dễ
+> thành r² = xᵀx thì dễ
 
 <br>
 
 <a id="node-9pbsyga"></a>
 
-##### Đạo hàm của Matrix(x)x
+##### Matrix Jacobians via vec() — motivation: matrix-vector function Matrix(x)x
+<sub>Jacobian ma trận qua vec() — động lực: hàm ma trận-vector Matrix(x)x</sub>
 
 <p align="center"><kbd><img src="assets/p1a8gmpv87k.png" width="80%"></kbd></p>
 
@@ -141,13 +190,14 @@
 > matrix từ input x. Gs cho rằng ta sẽ cần làm thêm một số việc khi
 > tính dMatrix(x)
 
-**🔗 See also:** [Ma trận Jacobian phép biến đổi](./problem_sets_1.md#node-tmaslt6)
+**🔗 See also:** [Jacobian matrix — calculation for transformations](./problem_sets_1.md#node-tmaslt6)
 
 <br>
 
 <a id="node-to0b5u3"></a>
 
-###### Hàm Matrix-Matrix
+###### Matrix Jacobians via vec() — examples of matrix-to-matrix functions
+<sub>Jacobian ma trận qua vec() — các ví dụ về hàm ma trận-ma trận</sub>
 
 <p align="center"><kbd><img src="assets/5oi06np15o5.png" width="80%"></kbd></p>
 
@@ -165,7 +215,8 @@
 
 <a id="node-84zsi9n"></a>
 
-###### Vector hóa bằng hàm vec()
+###### Matrix Jacobians via vec() — definition of vec() operator
+<sub>Jacobian ma trận qua vec() — định nghĩa toán tử vec()</sub>
 
 <p align="center"><kbd><img src="assets/8dxezw9r9a7.png" width="80%"></kbd></p>
 
@@ -182,14 +233,15 @@
 
 <a id="node-9p2tt1n"></a>
 
-###### Jacobian tượng trưng trong Julia
+###### Matrix Jacobians via vec() — symbolic Jacobian in Julia
+<sub>Jacobian ma trận qua vec() — ma trận Jacobian tượng trưng trong Julia</sub>
 
 <p align="center"><kbd><img src="assets/ys6qb844v4m.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > Có thể hiểu trong đây gs define generic function **fac(Y,X)** là
 > **Symbolic**.**jacobian(vec(Y), vec(X))** để rồi ở dưới gọi **J =
-> jac(X^2, X)**
+> jac(X², X)**
 >
 >
 >
@@ -221,7 +273,8 @@
 
 <a id="node-7iif6bt"></a>
 
-###### Ma trận Jacobian số trị
+###### Matrix Jacobians via vec() — numerical verification with perturbations
+<sub>Jacobian ma trận qua vec() — kiểm chứng số trị với nhiễu</sub>
 
 <p align="center"><kbd><img src="assets/q600bftdw2.png" width="80%"></kbd></p>
 
@@ -239,7 +292,7 @@
 >
 >
 >
-> Thì đây tạm gọi nó là tính df (f = X^2) = J dX (vec(E) chính là dX)
+> Thì đây tạm gọi nó là tính df (f = X²) = J dX (vec(E) chính là dX)
 >
 >
 >
@@ -247,14 +300,15 @@
 >
 >
 >
-> Và gs tính df = (M+E)^2 - M^2 (đương nhiên đây chính là f(X+dX) - f(X) để ra kết quả
+> Và gs tính df = (M+E)² - M² (đương nhiên đây chính là f(X+dX) - f(X) để ra kết quả
 > cho thấy nó giống với cách tính với J *vec(E). Chỉ vậy thôi
 
 <br>
 
 <a id="node-p6ydt66"></a>
 
-###### Phép biến đổi tuyến tính
+###### Kronecker product — matrix multiplication as a linear transformation
+<sub>Tích Kronecker — phép nhân ma trận như biến đổi tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/fkkrba59ex.png" width="80%"></kbd></p>
 
@@ -270,7 +324,8 @@
 
 <a id="node-atjioyb"></a>
 
-###### Tích Kronecker
+###### Kronecker product — definition
+<sub>Tích Kronecker — định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/jagesmyaw2.png" width="80%"></kbd></p>
 
@@ -281,7 +336,8 @@
 
 <a id="node-60rtte8"></a>
 
-###### Tích Kronecker ma trận
+###### Kronecker product — matrix block example
+<sub>Tích Kronecker — ví dụ khối ma trận</sub>
 
 <p align="center"><kbd><img src="assets/1if8emddos7.png" width="80%"></kbd></p>
 
@@ -293,7 +349,8 @@
 
 <a id="node-6eqfxh9"></a>
 
-###### Jacobian của hàm X^2
+###### Jacobian of X² — step 1: differential and vectorization
+<sub>Jacobian của X² — bước 1: vi phân và vector hoá</sub>
 
 <p align="center"><kbd><img src="assets/1mlfu2odt0a.png" width="80%"></kbd></p>
 
@@ -302,7 +359,7 @@
 >
 >
 >
-> Đầu tiên, phải nhớ rằng ta đang **muốn tính derivative của X^2** with 
+> Đầu tiên, phải nhớ rằng ta đang **muốn tính derivative của X²** with 
 > respect to X, và đây là **matrix -> matrix function**.
 >
 >
@@ -323,7 +380,7 @@
 >
 >
 >
-> **vec[d(X^2)] = vec(X.dX + dX.X)**
+> **vec[d(X²)] = vec(X.dX + dX.X)**
 >
 >
 >
@@ -340,7 +397,7 @@
 >
 >
 >
-> Vậy thì làm sao để chuyển vec[d(X^2)] = vec(X.dX + dX.X) về
+> Vậy thì làm sao để chuyển vec[d(X²)] = vec(X.dX + dX.X) về
 > dạng df = J vec(dX)
 >
 >
@@ -378,20 +435,21 @@
 >
 >
 >
-> => **d vec(dX^2) = (I** ⊗ **X + Xᵀ** ⊗ **I) vec(dX)**
+> => **d vec(dX²) = (I** ⊗ **X + Xᵀ** ⊗ **I) vec(dX)**
 >
 >
 >
-> Từ đó Jacobian của f(X) = X^2 là **(I** ⊗ **X + Xᵀ** ⊗ **I)**
+> Từ đó Jacobian của f(X) = X² là **(I** ⊗ **X + Xᵀ** ⊗ **I)**
 >
-> Jacobian của f(X) = X^2
+> Jacobian của f(X) = X²
 > là (I ⊗ X + Xᵀ ⊗ I)
 
 <br>
 
 <a id="node-vbfx079"></a>
 
-###### Đồng nhất thức Kronecker
+###### Jacobian of X² — kronecker vectorization identity
+<sub>Jacobian của X² — đồng nhất thức vector hoá Kronecker</sub>
 
 <p align="center"><kbd><img src="assets/8s5tpjkl40o.png" width="80%"></kbd></p>
 
@@ -403,7 +461,8 @@
 
 <a id="node-e43mehu"></a>
 
-###### Tính chất tích Kronecker
+###### Jacobian of X² — useful properties of Kronecker product
+<sub>Jacobian của X² — các tính chất hữu ích của tích Kronecker</sub>
 
 <p align="center"><kbd><img src="assets/n6p3eoz0bq.png" width="80%"></kbd></p>
 
@@ -431,7 +490,8 @@
 
 <a id="node-alm4ry4"></a>
 
-###### Toán tử tuyến tính dX^2
+###### Jacobian of X² — linear operator representation
+<sub>Jacobian của X² — biểu diễn toán tử tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/h0eyoaimnyi.png" width="80%"></kbd></p>
 
@@ -441,13 +501,14 @@
 >
 >
 > và ông cho rằng **tôi thích thể hiện ở dạng linear operator** như gs Steve
-> bữa trước là **dX^2** là **linear operator [I** ⊗ **X + Xᵀ** ⊗ **I]** **act on dX**
+> bữa trước là **dX²** là **linear operator [I** ⊗ **X + Xᵀ** ⊗ **I]** **act on dX**
 
 <br>
 
 <a id="node-dskn6wq"></a>
 
-###### Jacobian trong ký hiệu Kronecker
+###### Jacobian of X² — kronecker differential notation
+<sub>Jacobian của X² — ký hiệu vi phân dạng Kronecker</sub>
 
 <p align="center"><kbd><img src="assets/71jg8iu2aog.png" width="80%"></kbd></p>
 
@@ -457,7 +518,7 @@
 >
 >
 >
-> **d(X^2) = (I** ⊗ **X + Xᵀ** ⊗ **I) dX** 
+> **d(X²) = (I** ⊗ **X + Xᵀ** ⊗ **I) dX** 
 >
 >
 >
@@ -468,30 +529,33 @@
 
 <a id="node-b3lzaff"></a>
 
-###### Đạo hàm ma trận $X^3$
+###### Jacobian of X³ — problem formulation
+<sub>Jacobian của X³ — đặt bài toán</sub>
 
 <p align="center"><kbd><img src="assets/t23qm6rbmh.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Tiếp ta sẽ thảo luận về **df của f = X^3**. Trong hình là **X^3** (X là [a b; c d])
+> Tiếp ta sẽ thảo luận về **df của f = X³**. Trong hình là **X³** (X là [a b; c d])
 
 <br>
 
 <a id="node-ma7eisk"></a>
 
-###### Jacobian của ma trận X³
+###### Jacobian of X³ — symbolic computation in Julia
+<sub>Jacobian của X³ — tính toán tượng trưng trong Julia</sub>
 
 <p align="center"><kbd><img src="assets/gtsnrnyg79r.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > Và đây là máy tính tính ra
-> Jacobian của f(X^3)
+> Jacobian của f(X³)
 
 <br>
 
 <a id="node-85mmtur"></a>
 
-###### Jacobian của hàm ma trận X³
+###### Jacobian of X³ — product rule and linearity in dX
+<sub>Jacobian của X³ — quy tắc tích và tính tuyến tính theo dX</sub>
 
 <p align="center"><kbd><img src="assets/hjnex5egoi7.png" width="80%"></kbd></p>
 
@@ -500,11 +564,11 @@
 >
 >
 >
-> **dX^3 = dXX^2 + XdXX + dXX^2.**
+> **dX³ = dXX² + XdXX + dXX².**
 >
 >
 >
-> Và gs nhắc lại rằng ta **không thể gom thành 3X^2dX** được vì đây là
+> Và gs nhắc lại rằng ta **không thể gom thành 3X²dX** được vì đây là
 > **matrix**, **không có tính commutative (giao hoán)**
 >
 >
@@ -514,11 +578,11 @@
 >
 >
 >
-> Ông hỏi là **tại sao đây vẫn là linear operation** dù rõ ràng ta thấy có **X^2**
+> Ông hỏi là **tại sao đây vẫn là linear operation** dù rõ ràng ta thấy có **X²**
 >
 >
 >
-> Đó là bởi **dù có X^2**, thì đây vẫn **chỉ là linear function của dX**.
+> Đó là bởi **dù có X²**, thì đây vẫn **chỉ là linear function của dX**.
 >
 >
 >
@@ -539,17 +603,17 @@
 >
 >
 >
-> dX^3 = dXX^2 + XdXX + X^2dX
+> dX³ = dXX² + XdXX + X²dX
 >
 >
 >
-> <=> vec(dX^3) = vec(dXX^2 + XdXX + X^2dX)
+> ⇔ vec(dX³) = vec(dXX² + XdXX + X²dX)
 >
-> = vec(dXX^2) + vec(XdXX) + vec(X^2dX)
+> = vec(dXX²) + vec(XdXX) + vec(X²dX)
 >
 >
 >
-> = vec(I.dX.X^2) + vec(X.dX.X) + vec(X^2.dX.I)
+> = vec(I.dX.X²) + vec(X.dX.X) + vec(X².dX.I)
 >
 >
 >
@@ -557,11 +621,11 @@
 >
 >
 >
-> = [(X^2)ᵀ ⊗ I] vec(dx) + (Xᵀ ⊗ X) vec(dx) + (I ⊗ X^2) vec(dx)
+> = [(X²)ᵀ ⊗ I] vec(dx) + (Xᵀ ⊗ X) vec(dx) + (I ⊗ X²) vec(dx)
 >
 >
 >
-> = [(X^2)ᵀ ⊗ I + Xᵀ ⊗ X + I ⊗ X^2] vec(dx)
+> = [(X²)ᵀ ⊗ I + Xᵀ ⊗ X + I ⊗ X²] vec(dx)
 >
 >
 >
@@ -569,17 +633,18 @@
 >
 >
 >
-> vec(df) = [(X^2)ᵀ** ⊗ **I + Xᵀ** ⊗ **X + I** ⊗ **X^2] vec(dx)
+> vec(df) = [(X²)ᵀ** ⊗ **I + Xᵀ** ⊗ **X + I** ⊗ **X²] vec(dx)
 >
 >
 >
-> => J là [(X^2)ᵀ** ⊗ **I + Xᵀ** ⊗ **X + I** ⊗ **X^2]**
+> => J là [(X²)ᵀ** ⊗ **I + Xᵀ** ⊗ **X + I** ⊗ **X²]**
 
 <br>
 
 <a id="node-677vz2d"></a>
 
-###### Kiểm tra Jacobian trong Julia
+###### Jacobian of X³ — numerical verification in Julia
+<sub>Jacobian của X³ — kiểm chứng số trị trong Julia</sub>
 
 <p align="center"><kbd><img src="assets/zs4neicqwy.png" width="80%"></kbd></p>
 
@@ -590,13 +655,14 @@
 
 <a id="node-x46leb4"></a>
 
-###### Vi phân ma trận X^3
+###### Jacobian of X³ — kronecker linear operator form
+<sub>Jacobian của X³ — dạng toán tử tuyến tính Kronecker</sub>
 
 <p align="center"><kbd><img src="assets/yia5vfbqcx.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > và hoàn toàn tương tự hồi nãy, **dùng Kronecker product**, ta có thể **triển
-> khai công thức của dX^3**
+> khai công thức của dX³**
 >
 >
 >
@@ -605,16 +671,17 @@
 >
 >
 >
-> Còn cách thể hiện tiêu chuẩn là **vec(dX^3) = (linear operator)[vec(dX)]
-> trong đò linear operator là (X^2)ᵀ** ⊗ **I + Xᵀ** ⊗ **X + I** ⊗ **X^2**
+> Còn cách thể hiện tiêu chuẩn là **vec(dX³) = (linear operator)[vec(dX)]
+> trong đò linear operator là (X²)ᵀ** ⊗ **I + Xᵀ** ⊗ **X + I** ⊗ **X²**
 >
-> df của f = X^3
+> df của f = X³
 
 <br>
 
 <a id="node-1zz1rcs"></a>
 
-###### df của LU Factorization
+###### LU differential — motivation and degrees of freedom
+<sub>Vi phân phân rã LU — động lực và bậc tự do</sub>
 
 <p align="center"><kbd><img src="assets/mihu2sowk8r.png" width="80%"></kbd></p>
 
@@ -630,7 +697,7 @@
 >
 >
 >
-> matrix A (giả sử shape [n,n]) cần **n^2** con số, thì U chỉ cần **n(n+1)/2**
+> matrix A (giả sử shape [n,n]) cần **n²** con số, thì U chỉ cần **n(n+1)/2**
 > và L chỉ cần **n(n-1)/2**
 >
 >
@@ -648,7 +715,8 @@
 
 <a id="node-vrbj7ky"></a>
 
-###### Tích Kronecker trong vi phân
+###### LU differential — derivation via Kronecker product
+<sub>Vi phân phân rã LU — khai triển qua tích Kronecker</sub>
 
 <p align="center"><kbd><img src="assets/mg5nnvtq2y.png" width="80%"></kbd></p>
 
@@ -675,7 +743,8 @@
 
 <a id="node-3pgpxjs"></a>
 
-###### Đạo hàm dL/dW trong Backpropagation
+###### Backpropagation dL/dW — derivation for linear layer Z = WX
+<sub>Lan truyền ngược dL/dW — khai triển cho tầng tuyến tính Z = WX</sub>
 
 <p align="center"><kbd><img src="assets/k4b19nk02w.png" width="80%"></kbd></p>
 
@@ -764,15 +833,15 @@
 >
 >
 >
-> <=> vec(dL/dW) = [vec(dL/dZ)ᵀ (Xᵀ ⊗ I)]T
+> ⇔ vec(dL/dW) = [vec(dL/dZ)ᵀ (Xᵀ ⊗ I)]T
 >
 >
 >
-> <=> **vec(dL/dW) = (Xᵀ** ⊗ **I)ᵀ vec(dL/dZ)**
+> ⇔ **vec(dL/dW) = (Xᵀ** ⊗ **I)ᵀ vec(dL/dZ)**
 >
 >
 >
-> Dùng identity: (A ⊗ B)ᵀ = Aᵀ ⊗ Bᵀ <=> **vec(dL/dW) = (X** ⊗ **I) vec(dL/dZ)**
+> Dùng identity: (A ⊗ B)ᵀ = Aᵀ ⊗ Bᵀ ⇔ **vec(dL/dW) = (X** ⊗ **I) vec(dL/dZ)**
 >
 >
 >
@@ -822,7 +891,8 @@
 
 <a id="node-1ajum9x"></a>
 
-###### Trị riêng đối xứng
+###### Symmetric eigenvalues — preview of symmetric eigenvalue problem
+<sub>Trị riêng đối xứng — giới thiệu bài toán trị riêng đối xứng</sub>
 
 <p align="center"><kbd><img src="assets/yszycqk462.png" width="80%"></kbd></p>
 
