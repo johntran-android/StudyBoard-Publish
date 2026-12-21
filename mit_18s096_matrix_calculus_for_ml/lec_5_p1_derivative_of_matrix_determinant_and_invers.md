@@ -3,6 +3,28 @@
 📊 **Progress:** `7` Notes | `6` Screenshots | `6` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**6 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Review of matrix gradient** · Ôn tập về gradient ma trận |
+| 1 | [Matrix gradient — inner product and differential representation](#node-18hca7g)<br><sub>Gradient ma trận — tích vô hướng và biểu diễn vi phân</sub> |
+| | **Derivative of matrix determinant** · Đạo hàm của định thức ma trận |
+| 2 | [Derivative of det — formulas and adjugate definitions](#node-s7yw4k5)<br><sub>Đạo hàm của det — các công thức và định nghĩa ma trận phụ hợp</sub> |
+| 3 | [Derivative of det — proof via cofactor expansion](#node-xi67snz)<br><sub>Đạo hàm của det — chứng minh bằng khai triển phần bù đại số</sub> |
+| | **Derivative of characteristic polynomial** · Đạo hàm của đa thức đặc trưng |
+| 4 | [Characteristic polynomial — eigenvalue product expansion](#node-zkgdo8d)<br><sub>Đa thức đặc trưng — khai triển tích theo trị riêng</sub> |
+| 5 | [Characteristic polynomial — derivative with respect to λ](#node-k3i9hxw)<br><sub>Đa thức đặc trưng — đạo hàm theo biến λ</sub> |
+| | **Gradient of log determinant** · Gradient của log định thức |
+| 6 | [Gradient of log det — derivation using chain rule](#node-l0pnip6)<br><sub>Gradient của log det — đạo hàm qua quy tắc chuỗi vi phân</sub> |
+
+---
+
 <a id="node-6mechld"></a>
 
 > [!NOTE]
@@ -13,7 +35,8 @@
 
 <a id="node-18hca7g"></a>
 
-## Chuẩn và đạo hàm
+## Matrix gradient — inner product and differential representation
+<sub>Gradient ma trận — tích vô hướng và biểu diễn vi phân</sub>
 
 <p align="center"><kbd><img src="assets/a2vinf2fyvl.png" width="80%"></kbd></p>
 
@@ -109,7 +132,8 @@
 
 <a id="node-s7yw4k5"></a>
 
-### Gradient của định thức
+### Derivative of det — formulas and adjugate definitions
+<sub>Đạo hàm của det — các công thức và định nghĩa ma trận phụ hợp</sub>
 
 <p align="center"><kbd><img src="assets/vetc4944ne.png" width="80%"></kbd></p>
 
@@ -159,7 +183,8 @@
 
 <a id="node-xi67snz"></a>
 
-#### Đạo hàm của định thức
+#### Derivative of det — proof via cofactor expansion
+<sub>Đạo hàm của det — chứng minh bằng khai triển phần bù đại số</sub>
 
 <p align="center"><kbd><img src="assets/h6ndxqhgftu.png" width="80%"></kbd></p>
 
@@ -234,7 +259,8 @@
 
 <a id="node-zkgdo8d"></a>
 
-##### Đạo hàm của định thức
+##### Characteristic polynomial — eigenvalue product expansion
+<sub>Đa thức đặc trưng — khai triển tích theo trị riêng</sub>
 
 <p align="center"><kbd><img src="assets/wvc8c1ku1k.png" width="80%"></kbd></p>
 
@@ -425,7 +451,8 @@
 
 <a id="node-k3i9hxw"></a>
 
-###### Đạo hàm det(x𝐈-A)
+###### Characteristic polynomial — derivative with respect to λ
+<sub>Đa thức đặc trưng — đạo hàm theo biến λ</sub>
 
 <p align="center"><kbd><img src="assets/l3wo0vjp56h.png" width="80%"></kbd></p>
 
@@ -648,11 +675,14 @@
 > **💡 Deeper notes**
 > - Công thức $\text{tr}((xI - A)^{-1})$ yêu cầu điều kiện $x$ không phải là eigenvalue của $A$ ($x \notin \sigma(A)$) để nghịch đảo tồn tại; khi $x = \lambda_i$, biểu thức này gặp điểm kỳ dị, nhưng đẳng thức đa thức ban đầu vẫn đúng với mọi $x$ nhờ tính liên tục hoặc thông qua ma trận phụ hợp (Jacobi's formula: $d(\det(M)) = \text{tr}(\text{adj}(M) dM)$).
 
+**🔗 See also:** [Covariance Σ — derivation (1/2): log likelihood terms for Σ *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/422_maximum_likelihood_solution.md#node-ruxkjon)
+
 <br>
 
 <a id="node-l0pnip6"></a>
 
-###### Vi phân hàm log(det(A))
+###### Gradient of log det — derivation using chain rule
+<sub>Gradient của log det — đạo hàm qua quy tắc chuỗi vi phân</sub>
 
 <p align="center"><kbd><img src="assets/ymptljf17s.png" width="80%"></kbd></p>
 
@@ -720,6 +750,8 @@
 >
 > **💡 Deeper notes**
 > - Công thức yêu cầu điều kiện ma trận A khả nghịch (det(A) != 0) và đối với hàm log thực thông thường thì cần det(A) > 0 (hoặc xét log(|det(A)|)).
+
+**🔗 See also:** [Covariance Σ — derivation (1/2): log likelihood terms for Σ *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/422_maximum_likelihood_solution.md#node-ruxkjon)
 
 <br>
 
