@@ -3,13 +3,55 @@
 📊 **Progress:** `23` Notes | `24` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**24 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Finite-difference approximations of derivatives** · Xấp xỉ đạo hàm bằng sai phân hữu hạn |
+| 1 | [Finite differences — motivation: checking hand-calculated derivatives](#node-hbljjpd)<br><sub>Sai phân hữu hạn — động lực: kiểm tra đạo hàm tính tay</sub> |
+| 2 | [Finite differences — definition: perturbation and linear operator](#node-f0zorkd)<br><sub>Sai phân hữu hạn — định nghĩa: nhiễu và toán tử tuyến tính</sub> |
+| 3 | [Finite differences — scalar case: difference quotient approximation](#node-0l434rs)<br><sub>Sai phân hữu hạn — trường hợp vô hướng: xấp xỉ bằng thương sai phân</sub> |
+| 4 | [Finite differences — forward and backward finite differences](#node-ojv6n3n)<br><sub>Sai phân hữu hạn — sai phân tiến và sai phân lùi</sub> |
+| 5 | [Finite differences — central finite difference approximation](#node-ydfjodj)<br><sub>Sai phân hữu hạn — xấp xỉ bằng sai phân trung tâm</sub> |
+| | **Example — Gradient check for f(A) = A²** · Ví dụ — Kiểm tra gradient cho f(A) = A² |
+| 6 | [Example f(A) = A² — derivation of analytic differential df](#node-zl9ut5w)<br><sub>Ví dụ f(A) = A² — dẫn xuất vi phân giải tích df</sub> |
+| 7 | [Example f(A) = A² — numerical check with random perturbation](#node-l4ka15x)<br><sub>Ví dụ f(A) = A² — kiểm tra số với nhiễu ngẫu nhiên</sub> |
+| 8 | [Example f(A) = A² — relative error metric for gradient checking](#node-qyxve0h)<br><sub>Ví dụ f(A) = A² — độ đo sai số tương đối để kiểm tra gradient</sub> |
+| 9 | [Example f(A) = A² — detecting errors: flawed non-commutative formula](#node-ony6l82)<br><sub>Ví dụ f(A) = A² — phát hiện lỗi: công thức sai do không giao hoán</sub> |
+| | **Frobenius norm of a matrix** · Chuẩn Frobenius của ma trận |
+| 10 | [Frobenius norm — definition: matrix Euclidean length](#node-dhxaiv2)<br><sub>Chuẩn Frobenius — định nghĩa: chiều dài Euclid của ma trận</sub> |
+| 11 | [Frobenius norm — implementation: computing matrix norm in Julia](#node-g3ii975)<br><sub>Chuẩn Frobenius — cài đặt: tính chuẩn ma trận trong Julia</sub> |
+| 12 | [Frobenius norm — trace formula: sqrt(Tr(AᵀA))](#node-ruqz8hr)<br><sub>Chuẩn Frobenius — công thức vết: sqrt(Tr(AᵀA))</sub> |
+| 13 | [Frobenius norm — julia verification of trace formula](#node-0wgqs1u)<br><sub>Chuẩn Frobenius — kiểm chứng công thức vết trong Julia</sub> |
+| | **Error analysis: Truncation vs roundoff error** · Phân tích sai số: Sai số cắt cụt và sai số làm tròn |
+| 14 | [Error analysis — motivation: plotting relative error versus step size](#node-tn7gvjy)<br><sub>Phân tích sai số — động lực: vẽ sai số tương đối theo bước sai phân</sub> |
+| 15 | [Error analysis — plot: relative error across step scales](#node-p7fwp0c)<br><sub>Phân tích sai số — biểu đồ: sai số tương đối trên các tỉ lệ bước</sub> |
+| 16 | [Error analysis — observation: non-monotonic V-shaped error curve](#node-hcfn8zf)<br><sub>Phân tích sai số — quan sát: đường cong sai số chữ V không đơn điệu</sub> |
+| 17 | [Error analysis — overview: two competing error regimes](#node-20o5jax)<br><sub>Phân tích sai số — tổng quan: hai cơ chế sai số cạnh tranh</sub> |
+| 18 | [Error analysis — truncation error: first-order Taylor approximation](#node-4kyp00o)<br><sub>Phân tích sai số — sai số cắt cụt: xấp xỉ Taylor bậc nhất</sub> |
+| 19 | [Error analysis — roundoff error: catastrophic cancellation in floating-point](#node-rfoieza)<br><sub>Phân tích sai số — sai số làm tròn: triệt tiêu thảm họa trong dấu phẩy động</sub> |
+| | **Machine epsilon and optimal step size** · Epsilon máy và chọn bước sai phân tối ưu |
+| 20 | [Optimal step size — 1D example: finite difference for sin(x)](#node-sjpegnw)<br><sub>Bước sai phân tối ưu — ví dụ 1D: sai phân hữu hạn cho sin(x)</sub> |
+| 21 | [Optimal step size — numerical failure with excessively small steps](#node-icavym6)<br><sub>Bước sai phân tối ưu — thất bại số khi bước quá nhỏ</sub> |
+| 22 | [Optimal step size — definition: machine epsilon and precision limits](#node-j8ghchk)<br><sub>Bước sai phân tối ưu — định nghĩa: epsilon máy và giới hạn độ chính xác</sub> |
+| 23 | [Optimal step size — balancing truncation and roundoff errors](#node-2dypzpy)<br><sub>Bước sai phân tối ưu — cân bằng giữa sai số cắt cụt và làm tròn</sub> |
+| 24 | [Optimal step size — rule of thumb: step size ~ sqrt(eps)](#node-la6uw98)<br><sub>Bước sai phân tối ưu — quy tắc ngón tay cái: kích thước bước ~ sqrt(eps)</sub> |
+
+---
+
 <a id="node-ncuxspc"></a>
 
 <br>
 
 <a id="node-hbljjpd"></a>
 
-## Kiểm tra đạo hàm thủ công
+## Finite differences — motivation: checking hand-calculated derivatives
+<sub>Sai phân hữu hạn — động lực: kiểm tra đạo hàm tính tay</sub>
 
 <p align="center"><kbd><img src="assets/3dsz1o9zhf.png" width="80%"></kbd></p>
 
@@ -28,7 +70,8 @@
 
 <a id="node-f0zorkd"></a>
 
-### Xấp xỉ sai phân
+### Finite differences — definition: perturbation and linear operator
+<sub>Sai phân hữu hạn — định nghĩa: nhiễu và toán tử tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/yvx5okypgar.png" width="80%"></kbd></p>
 
@@ -81,7 +124,8 @@
 
 <a id="node-0l434rs"></a>
 
-#### Xấp xỉ đạo hàm sai phân
+#### Finite differences — scalar case: difference quotient approximation
+<sub>Sai phân hữu hạn — trường hợp vô hướng: xấp xỉ bằng thương sai phân</sub>
 
 <p align="center"><kbd><img src="assets/2ct2uzqg5bf.png" width="80%"></kbd></p>
 
@@ -112,7 +156,8 @@
 
 <a id="node-ojv6n3n"></a>
 
-##### Sai phân hữu hạn
+##### Finite differences — forward and backward finite differences
+<sub>Sai phân hữu hạn — sai phân tiến và sai phân lùi</sub>
 
 <p align="center"><kbd><img src="assets/5gxsoofdqi5.png" width="80%"></kbd></p>
 
@@ -151,7 +196,8 @@
 
 <a id="node-ydfjodj"></a>
 
-###### Xấp xỉ sai phân hữu hạn
+###### Finite differences — central finite difference approximation
+<sub>Sai phân hữu hạn — xấp xỉ bằng sai phân trung tâm</sub>
 
 <p align="center"><kbd><img src="assets/yabjlvhhlu9.png" width="80%"></kbd></p>
 
@@ -163,12 +209,13 @@
 
 <a id="node-zl9ut5w"></a>
 
-###### Đạo hàm ma trận f(A)=A²
+###### Example f(A) = A² — derivation of analytic differential df
+<sub>Ví dụ f(A) = A² — dẫn xuất vi phân giải tích df</sub>
 
 <p align="center"><kbd><img src="assets/saq1fg3ndo.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Ví dụ ta tính tay derivative của f(A) = A^2. Và cần **check lại với finite
+> Ví dụ ta tính tay derivative của f(A) = A². Và cần **check lại với finite
 > differentiation**
 >
 >
@@ -207,7 +254,7 @@
 >
 >
 >
-> => derivative of f = A^2 là Jacobian matrix: (I x A + Aᵀ x I)
+> => derivative of f = A² là Jacobian matrix: (I x A + Aᵀ x I)
 >
 >
 >
@@ -228,7 +275,8 @@
 
 <a id="node-l4ka15x"></a>
 
-###### Vi phân hàm ma trận
+###### Example f(A) = A² — numerical check with random perturbation
+<sub>Ví dụ f(A) = A² — kiểm tra số với nhiễu ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/ypq9zp7ryu.png" width="80%"></kbd></p>
 
@@ -250,7 +298,8 @@
 
 <a id="node-qyxve0h"></a>
 
-###### Sai số tương đối gradient
+###### Example f(A) = A² — relative error metric for gradient checking
+<sub>Ví dụ f(A) = A² — độ đo sai số tương đối để kiểm tra gradient</sub>
 
 <p align="center"><kbd><img src="assets/g4tzcy38d6f.png" width="80%"></kbd></p>
 
@@ -279,7 +328,8 @@
 
 <a id="node-ony6l82"></a>
 
-###### Kiểm tra sai số đạo hàm
+###### Example f(A) = A² — detecting errors: flawed non-commutative formula
+<sub>Ví dụ f(A) = A² — phát hiện lỗi: công thức sai do không giao hoán</sub>
 
 <p align="center"><kbd><img src="assets/dxulagbw946.png" width="80%"></kbd></p>
 
@@ -296,7 +346,8 @@
 
 <a id="node-dhxaiv2"></a>
 
-###### Chuẩn Frobenius của ma trận
+###### Frobenius norm — definition: matrix Euclidean length
+<sub>Chuẩn Frobenius — định nghĩa: chiều dài Euclid của ma trận</sub>
 
 <p align="center"><kbd><img src="assets/za4k0ajt9q.png" width="80%"></kbd></p>
 
@@ -316,7 +367,8 @@
 
 <a id="node-g3ii975"></a>
 
-###### Chuẩn Frobenius trong Julia
+###### Frobenius norm — implementation: computing matrix norm in Julia
+<sub>Chuẩn Frobenius — cài đặt: tính chuẩn ma trận trong Julia</sub>
 
 <p align="center"><kbd><img src="assets/dh74jqx54m.png" width="80%"></kbd></p>
 
@@ -328,7 +380,8 @@
 
 <a id="node-ruqz8hr"></a>
 
-###### Chuẩn Frobenius của ma trận
+###### Frobenius norm — trace formula: sqrt(Tr(AᵀA))
+<sub>Chuẩn Frobenius — công thức vết: sqrt(Tr(AᵀA))</sub>
 
 <p align="center"><kbd><img src="assets/w369l5h2vqr.png" width="80%"></kbd></p>
 
@@ -340,7 +393,8 @@
 
 <a id="node-0wgqs1u"></a>
 
-###### Chuẩn Frobenius trong Julia
+###### Frobenius norm — julia verification of trace formula
+<sub>Chuẩn Frobenius — kiểm chứng công thức vết trong Julia</sub>
 
 <p align="center"><kbd><img src="assets/378g59wxu17.png" width="80%"></kbd></p>
 
@@ -351,7 +405,8 @@
 
 <a id="node-tn7gvjy"></a>
 
-###### Xấp xỉ sai phân
+###### Error analysis — motivation: plotting relative error versus step size
+<sub>Phân tích sai số — động lực: vẽ sai số tương đối theo bước sai phân</sub>
 
 <p align="center"><kbd><img src="assets/3hxs12sipjt.png" width="80%"></kbd></p>
 
@@ -394,7 +449,8 @@
 
 <a id="node-p7fwp0c"></a>
 
-###### Độ chính xác sai phân
+###### Error analysis — plot: relative error across step scales
+<sub>Phân tích sai số — biểu đồ: sai số tương đối trên các tỉ lệ bước</sub>
 
 <p align="center"><kbd><img src="assets/k0xeodrn1u.png" width="80%"></kbd></p>
 
@@ -402,7 +458,8 @@
 
 <a id="node-hcfn8zf"></a>
 
-###### Sai số sai phân tiến
+###### Error analysis — observation: non-monotonic V-shaped error curve
+<sub>Phân tích sai số — quan sát: đường cong sai số chữ V không đơn điệu</sub>
 
 <p align="center"><kbd><img src="assets/k9qyqx8zmts.png" width="80%"></kbd></p>
 
@@ -410,13 +467,14 @@
 > kết quả cho thấy khi Δx (từ 1) nhỏ dần thì **relative error cũng
 > nhỏ theo**. Nhưng **sau đó nó lại tăng lên lại**. Chuyện gì đã xảy ra
 
-**🔗 See also:** [Phương pháp sai phân hữu hạn](./lec_5_p2_forward_automatic_differentiation_via_dua_numbers.md#node-6a5hhyh)
+**🔗 See also:** [Differentiation methods — comparison: finite difference method](./lec_5_p2_forward_automatic_differentiation_via_dua_numbers.md#node-6a5hhyh)
 
 <br>
 
 <a id="node-20o5jax"></a>
 
-###### Phân tích sai số tương đối
+###### Error analysis — overview: two competing error regimes
+<sub>Phân tích sai số — tổng quan: hai cơ chế sai số cạnh tranh</sub>
 
 <p align="center"><kbd><img src="assets/4we40k56y6b.png" width="80%"></kbd></p>
 
@@ -428,7 +486,8 @@
 
 <a id="node-4kyp00o"></a>
 
-###### Sai số cắt cụt finite difference
+###### Error analysis — truncation error: first-order Taylor approximation
+<sub>Phân tích sai số — sai số cắt cụt: xấp xỉ Taylor bậc nhất</sub>
 
 <p align="center"><kbd><img src="assets/6b02o41vwas.png" width="80%"></kbd></p>
 
@@ -457,7 +516,7 @@
 >
 >
 >
-> **f(x + Δx) = f(x) + f'(x)Δx + (1/2) f''(x)(Δx)^2** + [higher order term of Δx] (1)
+> **f(x + Δx) = f(x) + f'(x)Δx + (1/2) f''(x)(Δx)²** + [higher order term of Δx] (1)
 >
 >
 >
@@ -465,7 +524,7 @@
 >
 >
 >
-> f(x) = f(a) + f'(a)(x-a) + f''(a)(x-a)^2/2! + ..
+> f(x) = f(a) + f'(a)(x-a) + f''(a)(x-a)²/2! + ..
 >
 >
 >
@@ -473,7 +532,7 @@
 >
 >
 >
-> => f(x0+Δx) = f(x0) + f'(x0)Δx + f''(x0)(Δx)^2/2! + ...
+> => f(x0+Δx) = f(x0) + f'(x0)Δx + f''(x0)(Δx)²/2! + ...
 >
 >
 >
@@ -485,7 +544,7 @@
 >
 >
 >
-> f(x+Δx) - f(x) - f'(x)Δx = f''(x)(Δx)^2 + [higher order term of Δx]
+> f(x+Δx) - f(x) - f'(x)Δx = f''(x)(Δx)² + [higher order term of Δx]
 >
 >
 >
@@ -497,7 +556,7 @@
 >
 >
 >
-> = [f''(x)(Δx)^2 + [higher order term of Δx]] / f'(x)Δx
+> = [f''(x)(Δx)² + [higher order term of Δx]] / f'(x)Δx
 >
 >
 >
@@ -532,7 +591,8 @@
 
 <a id="node-rfoieza"></a>
 
-###### Sai số làm tròn
+###### Error analysis — roundoff error: catastrophic cancellation in floating-point
+<sub>Phân tích sai số — sai số làm tròn: triệt tiêu thảm họa trong dấu phẩy động</sub>
 
 <p align="center"><kbd><img src="assets/0mk8e9lm554d.png" width="80%"></kbd></p>
 
@@ -583,7 +643,8 @@
 
 <a id="node-sjpegnw"></a>
 
-###### Tính Gradient bằng Finite Difference
+###### Optimal step size — 1D example: finite difference for sin(x)
+<sub>Bước sai phân tối ưu — ví dụ 1D: sai phân hữu hạn cho sin(x)</sub>
 
 <p align="center"><kbd><img src="assets/hnr5fiplhup.png" width="80%"></kbd></p>
 
@@ -618,7 +679,8 @@
 
 <a id="node-icavym6"></a>
 
-###### Sai số dấu phẩy động
+###### Optimal step size — numerical failure with excessively small steps
+<sub>Bước sai phân tối ưu — thất bại số khi bước quá nhỏ</sub>
 
 <p align="center"><kbd><img src="assets/kq9bh4zb7kj.png" width="80%"></kbd></p>
 
@@ -646,7 +708,8 @@
 
 <a id="node-j8ghchk"></a>
 
-###### Machine Epsilon và Significant Digit
+###### Optimal step size — definition: machine epsilon and precision limits
+<sub>Bước sai phân tối ưu — định nghĩa: epsilon máy và giới hạn độ chính xác</sub>
 
 <p align="center"><kbd><img src="assets/7q2jo2tmm0y.png" width="80%"></kbd></p>
 
@@ -759,7 +822,8 @@
 
 <a id="node-2dypzpy"></a>
 
-###### Chọn bước sai phân Δx
+###### Optimal step size — balancing truncation and roundoff errors
+<sub>Bước sai phân tối ưu — cân bằng giữa sai số cắt cụt và làm tròn</sub>
 
 <p align="center"><kbd><img src="assets/yjnaugk1l7.png" width="80%"></kbd></p>
 
@@ -810,7 +874,8 @@
 
 <a id="node-la6uw98"></a>
 
-###### Chọn bước sai phân hữu hạn
+###### Optimal step size — rule of thumb: step size ~ sqrt(eps)
+<sub>Bước sai phân tối ưu — quy tắc ngón tay cái: kích thước bước ~ sqrt(eps)</sub>
 
 <p align="center"><kbd><img src="assets/viwtqoou7yi.png" width="80%"></kbd></p>
 
