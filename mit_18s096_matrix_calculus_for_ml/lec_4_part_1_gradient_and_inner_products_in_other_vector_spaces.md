@@ -1,8 +1,42 @@
 # Lec 4 Part 1: Gradient And Inner Products In Other Vector Spaces
 
-📊 **Progress:** `18` Notes | `16` Screenshots
+📊 **Progress:** `18` Notes | `16` Screenshots | `3` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**17 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Introduction** · Mở đầu |
+| 1 | [Introduction — lecture overview](#node-38zoslh)<br><sub>Mở đầu — tổng quan bài giảng</sub> |
+| | **Gradient in Hilbert spaces** · Gradient trong không gian Hilbert |
+| 2 | [Gradient in Hilbert spaces — review of gradient as an inner product](#node-hdtvsoh)<br><sub>Gradient trong không gian Hilbert — ôn tập gradient dưới dạng tích vô hướng</sub> |
+| 3 | [Gradient in Hilbert spaces — motivation for general vector spaces](#node-udh0dwf)<br><sub>Gradient trong không gian Hilbert — động lực mở rộng sang không gian véc-tơ tổng quát</sub> |
+| 4 | [Gradient in Hilbert spaces — axioms of an inner product](#node-eotq5hf)<br><sub>Gradient trong không gian Hilbert — ba tiên đề của tích vô hướng</sub> |
+| 5 | [Gradient in Hilbert spaces — riesz representation theorem and gradient definition](#node-og6wnw9)<br><sub>Gradient trong không gian Hilbert — định lý biểu diễn Riesz và định nghĩa gradient</sub> |
+| | **Matrix inner products and Frobenius norm** · Tích vô hướng ma trận và chuẩn Frobenius |
+| 6 | [Matrix inner product — weighted inner product on ℝⁿ](#node-09jk020)<br><sub>Tích vô hướng ma trận — tích vô hướng có trọng số trên ℝⁿ</sub> |
+| 7 | [Matrix inner product — isomorphism between matrices and vectors](#node-n3czrxm)<br><sub>Tích vô hướng ma trận — đẳng cấu giữa ma trận và véc-tơ</sub> |
+| 8 | [Matrix inner product — definition of Frobenius inner product](#node-ngreyrc)<br><sub>Tích vô hướng ma trận — định nghĩa tích vô hướng Frobenius</sub> |
+| 9 | [Matrix inner product — definition of Frobenius norm](#node-iqo2hcr)<br><sub>Tích vô hướng ma trận — định nghĩa chuẩn Frobenius</sub> |
+| | **Gradient of the Frobenius norm** · Gradient của chuẩn Frobenius |
+| 10 | [Gradient of \|\|A\|\|_F — derivation (1/4): chain rule on norm](#node-n8mepgu)<br><sub>Gradient của \|\|A\|\|_F — đạo hàm (1/4): quy tắc chuỗi cho chuẩn</sub> |
+| 11 | [Gradient of \|\|A\|\|_F — derivation (2/4): differential of trace](#node-miwha1p)<br><sub>Gradient của \|\|A\|\|_F — đạo hàm (2/4): vi phân của vết</sub> |
+| 12 | [Gradient of \|\|A\|\|_F — derivation (3/4): expanding d(AᵀA) via trace cyclicity](#node-rk5gthv)<br><sub>Gradient của \|\|A\|\|_F — đạo hàm (3/4): khai triển d(AᵀA) qua tính hoán vị của vết</sub> |
+| 13 | [Gradient of \|\|A\|\|_F — derivation (4/4): identifying the gradient](#node-u6y2jub)<br><sub>Gradient của \|\|A\|\|_F — đạo hàm (4/4): xác định gradient</sub> |
+| 14 | [Gradient of \|\|A\|\|_F — remark: equivalence with partial derivatives](#node-e3y87ef)<br><sub>Gradient của \|\|A\|\|_F — nhận xét: sự tương đương với đạo hàm riêng</sub> |
+| | **Gradient of bilinear form xᵀAy** · Gradient của dạng song tuyến tính xᵀAy |
+| 15 | [Gradient of xᵀAy — dimension analysis of vectors and matrix](#node-n789s4s)<br><sub>Gradient của xᵀAy — phân tích chiều của các véc-tơ và ma trận</sub> |
+| 16 | [Gradient of xᵀAy — derivation (1/2): differential using trace cyclicity](#node-um3ygrp)<br><sub>Gradient của xᵀAy — đạo hàm (1/2): vi phân dùng tính hoán vị của vết</sub> |
+| 17 | [Gradient of xᵀAy — derivation (2/2): identifying the gradient xyᵀ](#node-pkow4ed)<br><sub>Gradient của xᵀAy — đạo hàm (2/2): xác định gradient là xyᵀ</sub> |
+
+---
+
 <a id="node-unaaupy"></a>
 
 > [!NOTE]
@@ -13,7 +47,8 @@
 
 <a id="node-38zoslh"></a>
 
-## Đạo hàm Inner Product, Norm
+## Introduction — lecture overview
+<sub>Mở đầu — tổng quan bài giảng</sub>
 
 > [!NOTE]
 > TỪ ĐẦU ĐẾN PHÚT 11:32 LÀ TIẾP NỐI BÀI
@@ -27,7 +62,8 @@
 
 <a id="node-hdtvsoh"></a>
 
-### Khái quát hóa Gradient
+### Gradient in Hilbert spaces — review of gradient as an inner product
+<sub>Gradient trong không gian Hilbert — ôn tập gradient dưới dạng tích vô hướng</sub>
 
 <p align="center"><kbd><img src="assets/texzertw6of.png" width="80%"></kbd></p>
 
@@ -67,7 +103,8 @@
 
 <a id="node-udh0dwf"></a>
 
-#### Tích vô hướng tổng quát
+#### Gradient in Hilbert spaces — motivation for general vector spaces
+<sub>Gradient trong không gian Hilbert — động lực mở rộng sang không gian véc-tơ tổng quát</sub>
 
 <p align="center"><kbd><img src="assets/ncejd2efu3h.png" width="80%"></kbd></p>
 
@@ -107,7 +144,8 @@
 
 <a id="node-eotq5hf"></a>
 
-##### 3 quy tắc inner product
+##### Gradient in Hilbert spaces — axioms of an inner product
+<sub>Gradient trong không gian Hilbert — ba tiên đề của tích vô hướng</sub>
 
 <p align="center"><kbd><img src="assets/hq8gsgyv5nn.png" width="80%"></kbd></p>
 
@@ -126,7 +164,7 @@
 >
 >
 >
-> 3) **non-negative**: **x . x = ||x||^2 phải ≥ 0**, chỉ bằng 0 ⇔ x = 0
+> 3) **non-negative**: **x . x = ||x||² phải ≥ 0**, chỉ bằng 0 ⇔ x = 0
 >
 >
 >
@@ -137,7 +175,8 @@
 
 <a id="node-og6wnw9"></a>
 
-###### Gradient trong Không gian Hilbert
+###### Gradient in Hilbert spaces — riesz representation theorem and gradient definition
+<sub>Gradient trong không gian Hilbert — định lý biểu diễn Riesz và định nghĩa gradient</sub>
 
 <p align="center"><kbd><img src="assets/32v5zxchc4k.png" width="80%"></kbd></p>
 
@@ -183,7 +222,8 @@
 
 <a id="node-09jk020"></a>
 
-###### Tích vô hướng có trọng số
+###### Matrix inner product — weighted inner product on ℝⁿ
+<sub>Tích vô hướng ma trận — tích vô hướng có trọng số trên ℝⁿ</sub>
 
 <p align="center"><kbd><img src="assets/esz34o70f5n.png" width="80%"></kbd></p>
 
@@ -242,7 +282,8 @@
 
 <a id="node-n3czrxm"></a>
 
-###### Đẳng cấu ma trận và vector
+###### Matrix inner product — isomorphism between matrices and vectors
+<sub>Tích vô hướng ma trận — đẳng cấu giữa ma trận và véc-tơ</sub>
 
 <p align="center"><kbd><img src="assets/1xe4c2pcoe2.png" width="80%"></kbd></p>
 
@@ -265,7 +306,8 @@
 
 <a id="node-ngreyrc"></a>
 
-###### Tích vô hướng Frobenius
+###### Matrix inner product — definition of Frobenius inner product
+<sub>Tích vô hướng ma trận — định nghĩa tích vô hướng Frobenius</sub>
 
 <p align="center"><kbd><img src="assets/8lc9egphsso.png" width="80%"></kbd></p>
 
@@ -312,7 +354,8 @@
 
 <a id="node-iqo2hcr"></a>
 
-###### Chuẩn Frobenius
+###### Matrix inner product — definition of Frobenius norm
+<sub>Tích vô hướng ma trận — định nghĩa chuẩn Frobenius</sub>
 
 <p align="center"><kbd><img src="assets/dt8adex1xn9.png" width="80%"></kbd></p>
 
@@ -336,7 +379,8 @@
 
 <a id="node-n8mepgu"></a>
 
-###### Đạo hàm chuẩn Frobenius
+###### Gradient of ||A||_F — derivation (1/4): chain rule on norm
+<sub>Gradient của ||A||_F — đạo hàm (1/4): quy tắc chuỗi cho chuẩn</sub>
 
 <p align="center"><kbd><img src="assets/cpajm1hay35.png" width="80%"></kbd></p>
 
@@ -370,49 +414,64 @@
 
 <a id="node-miwha1p"></a>
 
-###### Vi phân chuẩn Frobenius
+###### Gradient of ||A||_F — derivation (2/4): differential of trace
+<sub>Gradient của ||A||_F — đạo hàm (2/4): vi phân của vết</sub>
 
 <p align="center"><kbd><img src="assets/8v7au5tq3pc.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Rồi, xét **d(tr(AᵀA))**. 
+> Rồi, xét d(tr(AᵀA)).
 >
 >
 >
-> Ta xét **d(tr(B))** trước
+> Ta xét d(tr(B)) trước
 >
 >
 >
-> Thì theo cách làm quen thuộc: **d(tr(B)) = tr(B + dB) - tr(B)**
+> Thì theo cách làm quen thuộc: d(tr(B)) = tr(B + dB) - tr(B)
 >
 >
 >
-> Thế thì, **trace operator** có tính **linearity**: **tổng entries trên
-> đường chéo của U+V** đơn giản là **tổng entries đường
-> chéo của U** + **tổng entries đường chéo của V**.
+> Thế thì, **trace operator** có tính **linearity**: **tổng entries trên đường chéo của U+V** đơn giản là **tổng entries đường chéo của U** + **tổng entries đường chéo của V**.
 >
 >
 >
-> Do nó tr(B + dB) - tr(B) = tr(B) + tr(dB) - tr(B) = tr(dB)
+> Do đó tr(B + dB) - tr(B) = tr(B) + tr(dB) - tr(B) = tr(dB)
 >
 >
 >
-> Do đó d(tr(AᵀA)) = **tr(d(AᵀA))
+> Do đó d(tr(AᵀA)) = tr(d(AᵀA))
 >
 >
 >
-> ⇨** df = 1/2√tr(AᵀA) tr(d(AᵀA)) 
+> ⇨ df = 1/2√tr(AᵀA) tr(d(AᵀA)) 
+>
+>
+>
 > Thay √tr(AᵀA) = ||A|| cho gọn
 >
 >
 >
-> = **1/2||A|| tr(d(AᵀA))**
+> = 1/2||A|| tr(d(AᵀA))
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú rất chính xác, giải thích rõ ràng tính tuyến tính của toán tử trace giúp hoán đổi vi phân và trace d(tr(B)) = tr(dB).
+>
+> **✓ Strengths**
+> - Giải thích bản chất tính tuyến tính (linearity) của toán tử trace một cách trực quan qua tổng các phần tử trên đường chéo.
+> - Từng bước suy luận từ vi phân hàm hợp (chain rule) đến việc hoán đổi d và tr rất mạch lạc và khớp chính xác với bài giảng.
+>
+> **💡 Deeper notes**
+> - Hàm chuẩn Frobenius f(A) = ||A||_F không khả vi tại A = 0 (do mẫu số chứa ||A||), nên công thức vi phân này chỉ áp dụng khi A ≠ 0.
 
 <br>
 
 <a id="node-rk5gthv"></a>
 
-###### Vi phân chuẩn Frobenius
+###### Gradient of ||A||_F — derivation (3/4): expanding d(AᵀA) via trace cyclicity
+<sub>Gradient của ||A||_F — đạo hàm (3/4): khai triển d(AᵀA) qua tính hoán vị của vết</sub>
 
 <p align="center"><kbd><img src="assets/lvaepr8tua.png" width="80%"></kbd></p>
 
@@ -448,11 +507,41 @@
 >
 > = 1/**||A|| [tr(AᵀdA)]**
 
+> [!TIP]
+> 🤖 **AI Check** — 🔴 Critical issues — ❌ **65/100** · ✗ Fix first
+>
+> Ghi chú đã nắm được khung biến đổi vi phân của chuẩn Frobenius, nhưng bị sai bản chất ở bước giải thích tr((dA)ᵀA) = tr(AᵀdA) do nhầm lẫn giữa tính chất vết của ma trận chuyển vị với tính chất giao hoán tuần hoàn.
+>
+> **🔴 Critical issues**
+>
+> **1.** *"và một kiến thức nữa không khó hiểu là dùng dù AB khác BA nhưng tr(AB) = tr(BA)
+
+Do đó 1/2||A|| [tr((dA)ᵀA) + tr(AᵀdA)] = 1/2||A|| 2[tr(AᵀdA)]"*
+>
+> Dùng tính chất cyclic tr(AB) = tr(BA) chỉ biến đổi tr((dA)ᵀA) thành tr(A(dA)ᵀ), hoàn toàn không suy ra được tr(AᵀdA). Để có tr((dA)ᵀA) = tr(AᵀdA), ta phải dùng tính chất tr(B) = tr(Bᵀ) (với B = (dA)ᵀA, thì Bᵀ = AᵀdA như trong phần 'note 2' của bài giảng). Nhầm lẫn này dẫn đến sai lệch bản chất toán học khi thao tác với ma trận.
+>
+>
+> **🟡 Minor issues**
+>
+> **1.** *"dAᵀA = (dA)ᵀA + AᵀdA"*
+>
+> Cách viết thiếu dấu vi phân bên vế trái: cần viết chuẩn là d(AᵀA) = (dA)ᵀA + AᵀdA (hoặc d(Aᵀ)A + AᵀdA) để tránh nhầm dAᵀA là một tích thay vì vi phân của tích.
+>
+>
+> **✓ Strengths**
+> - Áp dụng chính xác quy tắc dây chuyền (chain rule) từ giải tích cơ bản để vi phân căn bậc hai.
+> - Nắm được tính chất tuyến tính của toán tử vết (trace) để tách thành tổng hai trace.
+>
+> **💡 Deeper notes**
+> - A là ma trận kích thước m x n nên AᵀdA có kích thước n x n, trong khi nếu áp dụng tr(AB)=tr(BA) thì A(dA)ᵀ lại có kích thước m x m; dù vết của chúng bằng nhau nhưng biểu thức ma trận bên trong hoàn toàn khác nhau.
+> - Chuẩn Frobenius ||A||_F cần điều kiện A khác ma trận không (A ≠ 0) để mẫu số ||A|| xác định khi lấy đạo hàm/vi phân.
+
 <br>
 
 <a id="node-u6y2jub"></a>
 
-###### Gradient của chuẩn Frobenius
+###### Gradient of ||A||_F — derivation (4/4): identifying the gradient
+<sub>Gradient của ||A||_F — đạo hàm (4/4): xác định gradient</sub>
 
 <p align="center"><kbd><img src="assets/5m2h7n00l6v.png" width="80%"></kbd></p>
 
@@ -481,11 +570,24 @@
 >
 > Và với column vector cũng vậy ∇f(x) với f(x) = ||x|| cũng = **x / ||x||**
 
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+>
+> Ghi chú rất chính xác, giải thích rõ ràng cách đồng nhất vi phân dạng $df = \langle \nabla f(A), dA \rangle$ qua tích vô hướng Frobenius để suy ra gradient ma trận và liên hệ chuẩn xác với đạo hàm vector.
+>
+> **✓ Strengths**
+> - Hiểu chính xác định nghĩa tích vô hướng Frobenius $\text{tr}(A^T dA) = A : dA$ để đồng nhất thành công gradient từ dạng vi phân $df$.
+> - Mở rộng và liên hệ chuẩn xác dạng gradient của chuẩn Frobenius ma trận với đạo hàm chuẩn Euclid quen thuộc của vector $\nabla \|x\| = x / \|x\|$.
+>
+> **💡 Deeper notes**
+> - Công thức gradient $\nabla f(A) = A / \|A\|$ chỉ xác định khi $A \neq 0$ (chuẩn Frobenius không khả vi tại gốc ma trận không).
+
 <br>
 
 <a id="node-e3y87ef"></a>
 
-###### Gradient của ma trận
+###### Gradient of ||A||_F — remark: equivalence with partial derivatives
+<sub>Gradient của ||A||_F — nhận xét: sự tương đương với đạo hàm riêng</sub>
 
 <p align="center"><kbd><img src="assets/znzaqiaq7bk.png" width="80%"></kbd></p>
 
@@ -497,7 +599,8 @@
 
 <a id="node-n789s4s"></a>
 
-###### Kích thước vector trong x^TAy
+###### Gradient of xᵀAy — dimension analysis of vectors and matrix
+<sub>Gradient của xᵀAy — phân tích chiều của các véc-tơ và ma trận</sub>
 
 <p align="center"><kbd><img src="assets/7xiq6sy9rz.png" width="80%"></kbd></p>
 
@@ -530,7 +633,8 @@
 
 <a id="node-um3ygrp"></a>
 
-###### Gradient của hàm ma trận
+###### Gradient of xᵀAy — derivation (1/2): differential using trace cyclicity
+<sub>Gradient của xᵀAy — đạo hàm (1/2): vi phân dùng tính hoán vị của vết</sub>
 
 <p align="center"><kbd><img src="assets/0713rwp60s35.png" width="80%"></kbd></p>
 
@@ -584,7 +688,8 @@
 
 <a id="node-pkow4ed"></a>
 
-###### Gradient hàm ma trận
+###### Gradient of xᵀAy — derivation (2/2): identifying the gradient xyᵀ
+<sub>Gradient của xᵀAy — đạo hàm (2/2): xác định gradient là xyᵀ</sub>
 
 <p align="center"><kbd><img src="assets/pn8wx7tsejd.png" width="80%"></kbd></p>
 
@@ -613,7 +718,7 @@
 > CHO NÓ RA DẠNG INNER  PRODUCT ĐỂ CÓ THỂ THẤY
 > ∇f LÀ GÌ**
 
-**🔗 See also:** [Ex 3.6  MLE Hồi quy Đa biến *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/37_exercises.md#node-cq8t94f)
+**🔗 See also:** [Exercise 3.6 — MLE derivation for matrix parameter W *(Pattern Recognition Machine Learning_C.Bishop)*](../pattern_recognition_machine_learning_cbishop/37_exercises.md#node-cq8t94f)
 
 <br>
 
