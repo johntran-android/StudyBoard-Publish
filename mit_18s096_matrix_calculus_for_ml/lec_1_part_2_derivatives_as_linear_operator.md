@@ -3,13 +3,43 @@
 📊 **Progress:** `12` Notes | `13` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**12 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Linearization and the differential** · Tuyến tính hóa và vi phân |
+| 1 | [Linearization — motivation: derivative as local linear approximation](#node-wv0taqx)<br><sub>Tuyến tính hóa — động lực: đạo hàm như xấp xỉ tuyến tính cục bộ</sub> |
+| 2 | [Linearization — remark: distinction from Taylor series](#node-ffk8r02)<br><sub>Tuyến tính hóa — lưu ý: phân biệt với chuỗi Taylor</sub> |
+| 3 | [Linearization — definition: differential df = f'(x)dx](#node-6sk27h4)<br><sub>Tuyến tính hóa — định nghĩa: vi phân df = f'(x)dx</sub> |
+| | **Derivative as a linear operator** · Đạo hàm dưới dạng toán tử tuyến tính |
+| 4 | [Linear operator — definition: additivity and homogeneity](#node-1i6sn29)<br><sub>Toán tử tuyến tính — định nghĩa: tính cộng và tính thuần nhất</sub> |
+| 5 | [Linear operator — examples: matrix multiplication vs affine maps](#node-9bbnees)<br><sub>Toán tử tuyến tính — ví dụ: nhân ma trận so với ánh xạ afin</sub> |
+| 6 | [Linear operator — example: differentiation operator on function spaces](#node-269qz71)<br><sub>Toán tử tuyến tính — ví dụ: toán tử đạo hàm trên không gian hàm</sub> |
+| 7 | [Linear operator — meaning: differential as action of a linear operator](#node-zd6g4f1)<br><sub>Toán tử tuyến tính — ý nghĩa: vi phân là tác động của toán tử tuyến tính</sub> |
+| | **Gradient of scalar-valued functions** · Gradient của hàm vô hướng |
+| 8 | [Gradient — derivation: f'(x) as transpose of gradient](#node-3ozpthh)<br><sub>Gradient — dẫn xuất: f'(x) là chuyển vị của gradient</sub> |
+| 9 | [Gradient — remark: generalization to matrix inputs](#node-ehtjr0k)<br><sub>Gradient — lưu ý: khái quát hóa cho đầu vào ma trận</sub> |
+| | **Example: Derivative of a quadratic form** · Ví dụ: Đạo hàm của dạng toàn phương |
+| 10 | [Quadratic form — calculation (1/2): expanding df for xᵀAx](#node-7chmfet)<br><sub>Dạng toàn phương — tính toán (1/2): khai triển df cho xᵀAx</sub> |
+| 11 | [Quadratic form — calculation (2/2): obtaining gradient (A + Aᵀ)x](#node-ouvsmow)<br><sub>Dạng toàn phương — tính toán (2/2): thu được gradient (A + Aᵀ)x</sub> |
+| | **Outlook: Jacobian matrix** · Hướng tiếp theo: Ma trận Jacobian |
+| 12 | [Jacobian matrix — preview: vector-to-vector functions](#node-9qxhlby)<br><sub>Ma trận Jacobian — giới thiệu: hàm từ vector sang vector</sub> |
+
+---
+
 <a id="node-pxwfnrw"></a>
 
 <br>
 
 <a id="node-wv0taqx"></a>
 
-## Tuyến tính hóa đạo hàm
+## Linearization — motivation: derivative as local linear approximation
+<sub>Tuyến tính hóa — động lực: đạo hàm như xấp xỉ tuyến tính cục bộ</sub>
 
 <p align="center"><kbd><img src="assets/kofh6pafby.png" width="80%"></kbd></p>
 
@@ -31,19 +61,19 @@
 >
 >
 >
-> **f(x + δx) = f(x) + f'(x)δx + O((δx)^2)**
+> **f(x + δx) = f(x) + f'(x)δx + O((δx)²)**
 >
 >
 >
 > Trong đó **f'(x) là độ dốc (rate of change) của tiếp tuyến** với hàm số **tại
-> x**. **O((δx)^2)** chỉ **mọi higher order term của δx** cần thiết để khiến vế
+> x**. **O((δx)²)** chỉ **mọi higher order term của δx** cần thiết để khiến vế
 > phải  bằng vế trái
 >
 >
 >
 > Thế thì ta cần hiểu rằng **DÙ δx LỚN THÌ PHƯƠNG TRÌNH TRÊN VẪN
 > ĐÚNG** phương trình trên vẫn đúng. Bởi vì vế phải, dù phần đầu mô tả một
-> hàm tuyến tính (f(x) + f'(x)δx) nhưng ta có phần O((δx)^2) để bù đắp cho
+> hàm tuyến tính (f(x) + f'(x)δx) nhưng ta có phần O((δx)²) để bù đắp cho
 > mọi sai khác còn lại.
 >
 >
@@ -79,13 +109,14 @@
 
 <a id="node-ffk8r02"></a>
 
-### Ngộ nhận về chuỗi Taylor
+### Linearization — remark: distinction from Taylor series
+<sub>Tuyến tính hóa — lưu ý: phân biệt với chuỗi Taylor</sub>
 
 <p align="center"><kbd><img src="assets/qoyrei9nxuh.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > Một điểm nữa đại khái gs nói là ta nhìn vào đây và nghĩ về **Taylor**
-> series, khi sau **f'(x)δx** ta có (**1/2)f''(x)(δx)^2** + ....
+> series, khi sau **f'(x)δx** ta có (**1/2)f''(x)(δx)²** + ....
 >
 >
 >
@@ -102,7 +133,8 @@
 
 <a id="node-6sk27h4"></a>
 
-#### Định nghĩa vi phân và đạo hàm
+#### Linearization — definition: differential df = f'(x)dx
+<sub>Tuyến tính hóa — định nghĩa: vi phân df = f'(x)dx</sub>
 
 <p align="center"><kbd><img src="assets/ln7norjp2tc.png" width="80%"></kbd></p>
 
@@ -162,7 +194,7 @@
 >
 > Thế rồi sau đó, bằng cách cho rằng **miễn là δx đủ nhỏ**, thì ta **có thể xấp xỉ f'(x) bằng δf/δx** để
 > có công thức linear approximation: **f'(x) ~= δf/δx** (không còn cần kí hiệu limit nữa, những phải dùng
-> dấu xấp xỉ)Vậy thì f'(x) ~= δf/δx có nghĩa là, ví dụ tại x0, thì f'(x0) ~= (f(x) - f(x0)) / (x - x0) <=> f(x) ~= f(x0)
+> dấu xấp xỉ)Vậy thì f'(x) ~= δf/δx có nghĩa là, ví dụ tại x0, thì f'(x0) ~= (f(x) - f(x0)) / (x - x0) ⇔ f(x) ~= f(x0)
 > + f'(x0)(x-x0)Tại đây, nếu muốn chuyển thành dấu bằng, thì ta sẽ phải tính vào các higher orderterm của ∆x.=====Vậy ngẫm lại một chút, một khái niệm mà ta tưởng chừng là đơn giản và thực sự cũng đơn giản
 > nhưng ta đôi khi chưa thật sự triệt để hiểu nó:
 >
@@ -225,7 +257,8 @@
 
 <a id="node-1i6sn29"></a>
 
-##### Toán tử tuyến tính
+##### Linear operator — definition: additivity and homogeneity
+<sub>Toán tử tuyến tính — định nghĩa: tính cộng và tính thuần nhất</sub>
 
 <p align="center"><kbd><img src="assets/pkmajdqepqa.png" width="80%"></kbd></p>
 
@@ -258,7 +291,8 @@
 
 <a id="node-9bbnees"></a>
 
-###### Toán tử tuyến tính
+###### Linear operator — examples: matrix multiplication vs affine maps
+<sub>Toán tử tuyến tính — ví dụ: nhân ma trận so với ánh xạ afin</sub>
 
 <p align="center"><kbd><img src="assets/5i7hhj4nh7p.png" width="80%"></kbd></p>
 
@@ -303,7 +337,8 @@
 
 <a id="node-269qz71"></a>
 
-###### Toán tử tuyến tính
+###### Linear operator — example: differentiation operator on function spaces
+<sub>Toán tử tuyến tính — ví dụ: toán tử đạo hàm trên không gian hàm</sub>
 
 <p align="center"><kbd><img src="assets/ktxe0mqh7x.png" width="80%"></kbd></p>
 
@@ -350,7 +385,8 @@
 
 <a id="node-zd6g4f1"></a>
 
-###### Bản chất của vi phân
+###### Linear operator — meaning: differential as action of a linear operator
+<sub>Toán tử tuyến tính — ý nghĩa: vi phân là tác động của toán tử tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/tvextzm9wyb.png" width="80%"></kbd></p>
 
@@ -370,7 +406,8 @@
 
 <a id="node-3ozpthh"></a>
 
-###### Gradient của hàm vô hướng
+###### Gradient — derivation: f'(x) as transpose of gradient
+<sub>Gradient — dẫn xuất: f'(x) là chuyển vị của gradient</sub>
 
 <p align="center"><kbd><img src="assets/51zth12k6xa.png" width="80%"></kbd></p>
 
@@ -417,7 +454,8 @@
 
 <a id="node-ehtjr0k"></a>
 
-###### Khái quát hóa ký hiệu ma trận
+###### Gradient — remark: generalization to matrix inputs
+<sub>Gradient — lưu ý: khái quát hóa cho đầu vào ma trận</sub>
 
 <p align="center"><kbd><img src="assets/m372hbulqve.png" width="80%"></kbd></p>
 
@@ -429,7 +467,8 @@
 
 <a id="node-7chmfet"></a>
 
-###### Đạo hàm dạng toàn phương
+###### Quadratic form — calculation (1/2): expanding df for xᵀAx
+<sub>Dạng toàn phương — tính toán (1/2): khai triển df cho xᵀAx</sub>
 
 <p align="center"><kbd><img src="assets/tx1sl8uqj8b.png" width="80%"></kbd></p>
 
@@ -482,7 +521,7 @@
 >
 >
 >
-> Cuối cùng ta có df = xᵀAᵀdx + xᵀAdx <=> **df =** **xᵀ(Aᵀ + A)dx**
+> Cuối cùng ta có df = xᵀAᵀdx + xᵀAdx ⇔ **df =** **xᵀ(Aᵀ + A)dx**
 >
 >
 >
@@ -498,13 +537,14 @@
 >
 > ∇f = (A+Aᵀ)x**
 
-**🔗 See also:** [Vi phân x^TAx bằng Product Rule](./lec_2_part_1_derivatives_in_higher_dimensions_jacobians_and_matrix_functions.md#node-i0jug98)
+**🔗 See also:** [Differential rules — quadratic form xᵀAx via product rule](./lec_2_part_1_derivatives_in_higher_dimensions_jacobians_and_matrix_functions.md#node-i0jug98)
 
 <br>
 
 <a id="node-ouvsmow"></a>
 
-###### Gradient của dạng toàn phương
+###### Quadratic form — calculation (2/2): obtaining gradient (A + Aᵀ)x
+<sub>Dạng toàn phương — tính toán (2/2): thu được gradient (A + Aᵀ)x</sub>
 
 <p align="center"><kbd><img src="assets/nc8jaou3kj.png" width="80%"></kbd></p>
 
@@ -517,7 +557,8 @@
 
 <a id="node-9qxhlby"></a>
 
-###### Ma trận Jacobian
+###### Jacobian matrix — preview: vector-to-vector functions
+<sub>Ma trận Jacobian — giới thiệu: hàm từ vector sang vector</sub>
 
 <p align="center"><kbd><img src="assets/5ya992hqisv.png" width="80%"></kbd></p>
 
