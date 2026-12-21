@@ -1,6 +1,6 @@
 {
   "title": "Statistical Inference - Casella",
-  "publishedAt": 1797546610448,
+  "publishedAt": 1797882101229,
   "sections": [
     {
       "title": "📋 Overview",
@@ -336,6 +336,14 @@
   "totalNotes": 956,
   "totalImages": 1286,
   "videos": [
+    {
+      "id": "rHKq8KZxzcw",
+      "title": "Vì sao phương sai tiệm cận đạt chặn dưới Cramér-Rao?",
+      "uploadedAt": 1797879304150,
+      "at": [
+        "10.1 POINT ESTIMATION"
+      ]
+    },
     {
       "id": "mmxIShXvbTU",
       "title": "Vì sao chặn dưới Cramér-Rao có hệ số n khi mẫu i.i.d.?",
