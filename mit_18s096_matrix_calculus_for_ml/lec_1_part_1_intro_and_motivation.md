@@ -3,13 +3,52 @@
 📊 **Progress:** `19` Notes | `17` Screenshots | `1` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**21 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Introduction and motivation for matrix calculus** · Mở đầu và động lực học giải tích ma trận |
+| 1 | [Introduction — motivation: necessity of matrix calculus in modern ML](#node-1e3wn4o)<br><sub>Mở đầu — động lực: sự cần thiết của giải tích ma trận trong ML</sub> |
+| 2 | [Introduction — role: applications across machine learning and deep learning](#node-g8xfhvy)<br><sub>Mở đầu — vai trò: ứng dụng trong học máy và học sâu</sub> |
+| 3 | [Introduction — example: design optimization loops enabled by ML](#node-gks9hve)<br><sub>Mở đầu — ví dụ: vòng lặp tối ưu hóa thiết kế nhờ ML</sub> |
+| 4 | [Introduction — concept: role and principles of automatic differentiation](#node-grarvwl)<br><sub>Mở đầu — khái niệm: vai trò và nguyên lý của đạo hàm tự động</sub> |
+| | **Linearization and local approximation** · Tuyến tính hóa và xấp xỉ địa phương |
+| 5 | [Linearization — definition: local linear approximation and differential notation](#node-qho2d35)<br><sub>Tuyến tính hóa — định nghĩa: xấp xỉ tuyến tính địa phương và ký hiệu vi phân</sub> |
+| 6 | [Linearization — example: verifying local slope for f(x) = x²](#node-o2smvk7)<br><sub>Tuyến tính hóa — ví dụ: kiểm chứng độ dốc địa phương với f(x) = x²</sub> |
+| | **Shapes and layouts of first-order derivatives** · Hình dạng và cấu trúc của đạo hàm cấp một |
+| 7 | [Derivative shapes — perspective: holistic matrix calculus versus elementwise tables](#node-q87vimu)<br><sub>Hình dạng đạo hàm — góc nhìn: giải tích ma trận toàn diện thay vì theo phần tử</sub> |
+| 8 | [Derivative shapes — layout: derivatives with respect to a scalar input](#node-7gddubz)<br><sub>Hình dạng đạo hàm — cấu trúc: đạo hàm theo biến đầu vào vô hướng</sub> |
+| 9 | [Derivative shapes — overview: summary table of derivative dimensions](#node-d1zu4jq)<br><sub>Hình dạng đạo hàm — tổng quan: bảng tổng hợp kích thước các dạng đạo hàm</sub> |
+| 10 | [Derivative shapes — distinction: column gradient versus row derivative for vectors](#node-vfjqhrc)<br><sub>Hình dạng đạo hàm — phân biệt: gradient dạng cột và đạo hàm dạng hàng của vector</sub> |
+| 11 | [Derivative shapes — pattern: duality in loss function derivatives for ML](#node-44395bi)<br><sub>Hình dạng đạo hàm — quy luật: tính đối ngẫu trong đạo hàm hàm mất mát cho ML</sub> |
+| 12 | [Derivative shapes — layout: vector-to-vector mappings and higher-order tensors](#node-tvof3ig)<br><sub>Hình dạng đạo hàm — cấu trúc: ánh xạ từ vector sang vector và tensor bậc cao</sub> |
+| 13 | [Derivative shapes — summary: visual classification of first-order layouts](#node-4n3i2t7)<br><sub>Hình dạng đạo hàm — tổng kết: phân loại trực quan các dạng đạo hàm cấp một</sub> |
+| | **Differential notation and the product rule** · Ký hiệu vi phân và quy tắc tích |
+| 14 | [Matrix differentials — notation: differential format df = f'(x)dx for x³](#node-1jphj9k)<br><sub>Vi phân ma trận — ký hiệu: dạng vi phân df = f'(x)dx đối với x³</sub> |
+| 15 | [Matrix differentials — example: differential and gradient of scalar product xᵀx](#node-1uhvmgc)<br><sub>Vi phân ma trận — ví dụ: vi phân và gradient của tích vô hướng xᵀx</sub> |
+| 16 | [Matrix differentials — rule: product rule for matrix square d(X²)](#node-hyi6sh4)<br><sub>Vi phân ma trận — quy tắc: quy tắc tích cho bình phương ma trận d(X²)</sub> |
+| 17 | [Matrix differentials — remark: failure of commutativity in matrix products](#node-bwp8egz)<br><sub>Vi phân ma trận — lưu ý: tính không giao hoán trong tích ma trận</sub> |
+| 18 | [Matrix differentials — rule: general matrix product rule d(AB) and vector products](#node-g1wmi5b)<br><sub>Vi phân ma trận — quy tắc: quy tắc tích ma trận tổng quát d(AB) và tích vector</sub> |
+| 19 | [Matrix differentials — comparison: holistic product rule versus elementwise derivation for xᵀx](#node-cb4j0rk)<br><sub>Vi phân ma trận — so sánh: quy tắc tích toàn diện so với đạo hàm từng phần tử cho xᵀx</sub> |
+| | **Jacobian and Hessian matrices** · Ma trận Jacobian và ma trận Hessian |
+| 20 | [Jacobian & Hessian — dimension: entry count of the Jacobian matrix for n inputs and m outputs](#node-u0fdcwi)<br><sub>Jacobian & Hessian — số chiều: số phần tử của ma trận Jacobian với n đầu vào và m đầu ra</sub> |
+| 21 | [Jacobian & Hessian — concept: hessian matrix of second derivatives and quadratic forms](#node-y7qapqv)<br><sub>Jacobian & Hessian — khái niệm: ma trận Hessian của đạo hàm cấp hai và dạng toàn phương</sub> |
+
+---
+
 <a id="node-rhit6ar"></a>
 
 <br>
 
 <a id="node-1e3wn4o"></a>
 
-## Vai trò của Matrix Calculus Matrix Calculus Matrix Calculus
+## Introduction — motivation: necessity of matrix calculus in modern ML
+<sub>Mở đầu — động lực: sự cần thiết của giải tích ma trận trong ML</sub>
 
 <p align="center"><kbd><img src="assets/6c99kyc59b.png" width="80%"></kbd></p>
 
@@ -29,7 +68,8 @@
 
 <a id="node-g8xfhvy"></a>
 
-### Giải tích ma trận
+### Introduction — role: applications across machine learning and deep learning
+<sub>Mở đầu — vai trò: ứng dụng trong học máy và học sâu</sub>
 
 <p align="center"><kbd><img src="assets/clpd2n4j51.png" width="80%"></kbd></p>
 
@@ -41,7 +81,8 @@
 
 <a id="node-gks9hve"></a>
 
-#### Tối ưu thiết kế bằng AI
+#### Introduction — example: design optimization loops enabled by ML
+<sub>Mở đầu — ví dụ: vòng lặp tối ưu hóa thiết kế nhờ ML</sub>
 
 <p align="center"><kbd><img src="assets/6f6xjb2ka0g.png" width="80%"></kbd></p>
 
@@ -58,7 +99,8 @@
 
 <a id="node-grarvwl"></a>
 
-##### Đạo hàm tự động
+##### Introduction — concept: role and principles of automatic differentiation
+<sub>Mở đầu — khái niệm: vai trò và nguyên lý của đạo hàm tự động</sub>
 
 <p align="center"><kbd><img src="assets/aze9p7bw8z.png" width="80%"></kbd></p>
 
@@ -76,7 +118,8 @@
 
 <a id="node-qho2d35"></a>
 
-###### Phương pháp tuyến tính hóa
+###### Linearization — definition: local linear approximation and differential notation
+<sub>Tuyến tính hóa — định nghĩa: xấp xỉ tuyến tính địa phương và ký hiệu vi phân</sub>
 
 <p align="center"><kbd><img src="assets/muj9zz3ici.png" width="80%"></kbd></p>
 
@@ -134,7 +177,7 @@
 >
 > Dù function f(x) có là đường cong, phức tạp thì tại **phạm vi local quanh x0
 > (∆x)**, ta **coi nó / xấp xỉ nó (~=) như hàm tuyến tính**, đường thẳng tiếp tuyến
-> tại x0 có phương trình y-y0 = f'(x0)*∆x  <=> **y-y0 = f'(x0)(x-x0)** 
+> tại x0 có phương trình y-y0 = f'(x0)*∆x  ⇔ **y-y0 = f'(x0)(x-x0)** 
 >
 >
 >
@@ -180,18 +223,19 @@
 > **💡 Deeper notes**
 > - Khi tổng quát hóa lên hàm vector nhiều chiều f: R^n -> R^m, vi phân df sẽ trở thành tích ma trận d f = J dx, trong đó J là ma trận Jacobian, khắc phục hoàn toàn sự vô nghĩa của phép chia cho vector 'df/dx'.
 
-**🔗 See also:** [Gradient và đạo hàm vector](#node-vfjqhrc)
+**🔗 See also:** [Derivative shapes — distinction: column gradient versus row derivative for vectors](#node-vfjqhrc)
 
 <br>
 
 <a id="node-o2smvk7"></a>
 
-###### Minh họa xấp xỉ tuyến tính
+###### Linearization — example: verifying local slope for f(x) = x²
+<sub>Tuyến tính hóa — ví dụ: kiểm chứng độ dốc địa phương với f(x) = x²</sub>
 
 <p align="center"><kbd><img src="assets/bvwgkwoyxga.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Cụ thể ta thử lấy ví dụ hàm f(x) = x^2. Với (x0,y0) = (3,9)
+> Cụ thể ta thử lấy ví dụ hàm f(x) = x². Với (x0,y0) = (3,9)
 >
 >
 >
@@ -202,13 +246,13 @@
 >
 >
 > Thế thì, đường tuyến tính tiếp tuyến với f tại x0 là f(x) = f(x0) + f'
-> (x0)(x-x0) <=> f(x) = y0 + (2x0)(x-x0) <=> f(x) = 9 + 6(x - 3) <=>
+> (x0)(x-x0) ⇔ f(x) = y0 + (2x0)(x-x0) ⇔ f(x) = 9 + 6(x - 3) ⇔
 > **f(x) = 6x - 9
 >
 >
 >
 > Mà thật ra ta chỉ quan tâm độ dốc của nó, chính là f'(x0), là bằng
-> 6. Để rồi nếu chỉ ra rằng trong đoạn quanh x0, f(x) = x^2 cũng có
+> 6. Để rồi nếu chỉ ra rằng trong đoạn quanh x0, f(x) = x² cũng có
 > độ dốc bằng 6.**
 >
 >
@@ -234,7 +278,7 @@
 >
 >
 > Hay nói cách khác khi đi từ x0,y0 đến x,y thì đi theo con đường
-> thẳng của f(x) = 6x-9 và f(x) = x^2 là gần như trùng nhau
+> thẳng của f(x) = 6x-9 và f(x) = x² là gần như trùng nhau
 > với mức tăng của f / quãng đường x đều là ~= 6
 >
 >
@@ -245,7 +289,8 @@
 
 <a id="node-q87vimu"></a>
 
-###### Đạo hàm ma trận
+###### Derivative shapes — perspective: holistic matrix calculus versus elementwise tables
+<sub>Hình dạng đạo hàm — góc nhìn: giải tích ma trận toàn diện thay vì theo phần tử</sub>
 
 <p align="center"><kbd><img src="assets/jrfo26zm1d.png" width="80%"></kbd></p>
 
@@ -269,7 +314,8 @@
 
 <a id="node-7gddubz"></a>
 
-###### Đạo hàm theo biến scalar
+###### Derivative shapes — layout: derivatives with respect to a scalar input
+<sub>Hình dạng đạo hàm — cấu trúc: đạo hàm theo biến đầu vào vô hướng</sub>
 
 <p align="center"><kbd><img src="assets/38wox1khq68.png" width="80%"></kbd></p>
 
@@ -295,7 +341,8 @@
 
 <a id="node-d1zu4jq"></a>
 
-###### Đạo hàm ma trận
+###### Derivative shapes — overview: summary table of derivative dimensions
+<sub>Hình dạng đạo hàm — tổng quan: bảng tổng hợp kích thước các dạng đạo hàm</sub>
 
 <p align="center"><kbd><img src="assets/g1fk4xyiil.png" width="80%"></kbd></p>
 
@@ -303,7 +350,8 @@
 
 <a id="node-vfjqhrc"></a>
 
-###### Gradient và đạo hàm vector
+###### Derivative shapes — distinction: column gradient versus row derivative for vectors
+<sub>Hình dạng đạo hàm — phân biệt: gradient dạng cột và đạo hàm dạng hàng của vector</sub>
 
 > [!NOTE]
 > rồi với hàng thứ 2: case đầu tiên khi input là vector và output là scalar: Khi đó
@@ -341,13 +389,14 @@
 > dạng vi phân: \\*df = (...) dx\\* chứ không thể hiện ở dạng phép chia: df/dx = ... như
 > hồi xưa học,  vì lí do đã nói ở trên)
 
-**🔗 See also:** [Phương pháp tuyến tính hóa](#node-qho2d35)
+**🔗 See also:** [Linearization — definition: local linear approximation and differential notation](#node-qho2d35)
 
 <br>
 
 <a id="node-44395bi"></a>
 
-###### Hình dạng của đạo hàm
+###### Derivative shapes — pattern: duality in loss function derivatives for ML
+<sub>Hình dạng đạo hàm — quy luật: tính đối ngẫu trong đạo hàm hàm mất mát cho ML</sub>
 
 > [!NOTE]
 > tiếp gs lưu ý, trong bảng trên, màu thể hiện dạng của derivative. Xanh
@@ -367,7 +416,8 @@
 
 <a id="node-tvof3ig"></a>
 
-###### Đạo hàm vector ma trận
+###### Derivative shapes — layout: vector-to-vector mappings and higher-order tensors
+<sub>Hình dạng đạo hàm — cấu trúc: ánh xạ từ vector sang vector và tensor bậc cao</sub>
 
 > [!NOTE]
 > Tiếp, khi input là vector (ví dụ n-D vector) và output cũng vậy (ví dụ m-D
@@ -380,7 +430,8 @@
 
 <a id="node-4n3i2t7"></a>
 
-## Các dạng đạo hàm cấp một
+## Derivative shapes — summary: visual classification of first-order layouts
+<sub>Hình dạng đạo hàm — tổng kết: phân loại trực quan các dạng đạo hàm cấp một</sub>
 
 <p align="center"><kbd><img src="assets/bicgrxmq2e.png" width="80%"></kbd></p>
 
@@ -388,26 +439,27 @@
 
 <a id="node-1jphj9k"></a>
 
-### Đạo hàm dạng vi phân
+### Matrix differentials — notation: differential format df = f'(x)dx for x³
+<sub>Vi phân ma trận — ký hiệu: dạng vi phân df = f'(x)dx đối với x³</sub>
 
 > [!NOTE]
 > đại khái là đoạn này giáo sư nói về một số kết quả đạo hàm (mà ta sẽ học để biết cách
 > tính ra các công thức này sau).
 >
-> đầu tiên là dx^3 = 3x^2 dx: Một lần nữa, cần nhấn mạnh rằng, trong class này, ta sẽ
+> đầu tiên là dx³ = 3x² dx: Một lần nữa, cần nhấn mạnh rằng, trong class này, ta sẽ
 > biểu diễn \\*đạo hàm của f(x) đối với x\\* theo dạng vi phân: \\*df(x) =f'(x)dx\\*, thay vì
 > \\*df(x)/dx = f'(x)\\*
 >
-> Thế thì ở đây ta có, hay đọc là derivative của x^3 w.r.t x là 3x^2. Vậy, gs kêu gọi ta nên
+> Thế thì ở đây ta có, hay đọc là derivative của x³ w.r.t x là 3x². Vậy, gs kêu gọi ta nên
 > hiểu điều này theo bản chất đó là:\\* ta thay đổi x một khoảng VÔ CÙNG NHỎ dx\\*
-> (infinitesimal small) thì sẽ\\* khiến f(x) = x^3 thay đổi một khoảng bằng 3x^2 nhân với
-> khoảng nhỏ đó: 3x^2 * dx
+> (infinitesimal small) thì sẽ\\* khiến f(x) = x³ thay đổi một khoảng bằng 3x² nhân với
+> khoảng nhỏ đó: 3x² * dx
 >
 > \\*Để rồi ví dụ như mình đang ở x = 3, và ta\\* thay đổi x một khoảng NHỎ 0.0001\\*, thì
 > công thức trên sẽ trở thành \\*linear\\* \\*approximation\\*: ∆f ~= f'(3)*∆x, cho mình biết\\*
-> hàm f sẽ thay đổi xấp xỉ \\*một khoảng là \\*3*3^2 * 0.0001 (=0.0027)
+> hàm f sẽ thay đổi xấp xỉ \\*một khoảng là \\*3*3² * 0.0001 (=0.0027)
 >
-> \\*Thử tính xem đúng không: f(3+0.0001) - f(3) = 3.0001^3 - 3^3 = \\*0.0027\\*0009
+> \\*Thử tính xem đúng không: f(3+0.0001) - f(3) = 3.0001³ - 3³ = \\*0.0027\\*0009
 >
 > =====
 >
@@ -422,7 +474,7 @@
 >
 > =====
 >
-> Trường hợp thứ ba là khi ta có \\*f(X) = X^2 (X là matrix)\\*, (chú ý ở đây ghi X để chỉ
+> Trường hợp thứ ba là khi ta có \\*f(X) = X² (X là matrix)\\*, (chú ý ở đây ghi X để chỉ
 > input là matrix, không liên quan gì tới việc trong xác suất ta notate X là random
 > variable) thì công thức đúng của derivative của f w.r.t X là (\\*XdX + dXX\\*). Gs nói rằng
 > matrix \\*không có tính chất commutative\\* (ý là tính chất AB không bằng BA), nên
@@ -433,7 +485,8 @@
 
 <a id="node-1uhvmgc"></a>
 
-#### Gradient của hàm xᵀx
+#### Matrix differentials — example: differential and gradient of scalar product xᵀx
+<sub>Vi phân ma trận — ví dụ: vi phân và gradient của tích vô hướng xᵀx</sub>
 
 <p align="center"><kbd><img src="assets/piulxzj9j6.png" width="80%"></kbd></p>
 
@@ -449,19 +502,21 @@
 
 <a id="node-hyi6sh4"></a>
 
-##### Vi phân hàm ma trận
+##### Matrix differentials — rule: product rule for matrix square d(X²)
+<sub>Vi phân ma trận — quy tắc: quy tắc tích cho bình phương ma trận d(X²)</sub>
 
 <p align="center"><kbd><img src="assets/zpu2j5nq2nm.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> gs sẽ minh họa, chứng minh d(X^2) = dX X + X dX, cho matrix
+> gs sẽ minh họa, chứng minh d(X²) = dX X + X dX, cho matrix
 > X là matrix 3x3 như này, thì Y = f(X) sẽ là vầy
 
 <br>
 
 <a id="node-bwp8egz"></a>
 
-###### Vi phân hàm ma trận
+###### Matrix differentials — remark: failure of commutativity in matrix products
+<sub>Vi phân ma trận — lưu ý: tính không giao hoán trong tích ma trận</sub>
 
 <p align="center"><kbd><img src="assets/a9z8t2g9z98.png" width="80%"></kbd></p>
 
@@ -469,13 +524,14 @@
 > thế thì kết quả dY (hay df(X)) sẽ là vầy, và khi tính X dX + dX X nó
 > đúng cho thấy  kết quả xấp xỉ của dY. Còn khi tính 2XdX hay
 > 2dXX đều ra sai. Vậy thôi, gs chỉ là minh họa cho thấy công thức
-> đúng sẽ là dX^2  = (X dX + dX X) dX
+> đúng sẽ là dX²  = (X dX + dX X) dX
 
 <br>
 
 <a id="node-g1wmi5b"></a>
 
-###### Quy tắc tích ma trận
+###### Matrix differentials — rule: general matrix product rule d(AB) and vector products
+<sub>Vi phân ma trận — quy tắc: quy tắc tích ma trận tổng quát d(AB) và tích vector</sub>
 
 <p align="center"><kbd><img src="assets/mjt09b1afwp.png" width="80%"></kbd></p>
 
@@ -516,7 +572,8 @@
 
 <a id="node-cb4j0rk"></a>
 
-###### Vi phân của xᵀx
+###### Matrix differentials — comparison: holistic product rule versus elementwise derivation for xᵀx
+<sub>Vi phân ma trận — so sánh: quy tắc tích toàn diện so với đạo hàm từng phần tử cho xᵀx</sub>
 
 <p align="center"><kbd><img src="assets/la2i0yomaud.png" width="80%"></kbd></p>
 
@@ -536,7 +593,7 @@
 >
 >
 >
-> Và từ f = xᵀx có kết qủa là **tổng i các x_i^2** nên partial derivative
+> Và từ f = xᵀx có kết qủa là **tổng i các x_i²** nên partial derivative
 > sẽ bằng **∂f/∂x_i = 2x_i**
 >
 >
@@ -610,7 +667,8 @@
 
 <a id="node-u0fdcwi"></a>
 
-###### Kích thước ma trận Jacobian
+###### Jacobian & Hessian — dimension: entry count of the Jacobian matrix for n inputs and m outputs
+<sub>Jacobian & Hessian — số chiều: số phần tử của ma trận Jacobian với n đầu vào và m đầu ra</sub>
 
 <p align="center"><kbd><img src="assets/51tinqecpkl.png" width="80%"></kbd></p>
 
@@ -623,7 +681,8 @@
 
 <a id="node-y7qapqv"></a>
 
-###### Hessian và dạng toàn phương
+###### Jacobian & Hessian — concept: hessian matrix of second derivatives and quadratic forms
+<sub>Jacobian & Hessian — khái niệm: ma trận Hessian của đạo hàm cấp hai và dạng toàn phương</sub>
 
 <p align="center"><kbd><img src="assets/o6bep7sbdpd.png" width="80%"></kbd></p>
 
