@@ -3,13 +3,50 @@
 📊 **Progress:** `18` Notes | `19` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**19 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Linearization perspective on derivatives** · Góc nhìn tuyến tính hóa về đạo hàm |
+| 1 | [Linearization — motivation: perturbation of matrix functions](#node-afb95wr)<br><sub>Tuyến tính hóa — động lực: nhiễu loạn trong hàm ma trận</sub> |
+| 2 | [Linearization — definition: dropping higher-order terms for linear map](#node-hura3w9)<br><sub>Tuyến tính hóa — định nghĩa: bỏ số hạng bậc cao để lấy ánh xạ tuyến tính</sub> |
+| | **Random functions as parametric distributions** · Hàm ngẫu nhiên như phân phối có tham số |
+| 3 | [Random functions — definition: mapping parameter to random variable](#node-eol1jz7)<br><sub>Hàm ngẫu nhiên — định nghĩa: ánh xạ tham số thành biến ngẫu nhiên</sub> |
+| 4 | [Random functions — example: bernoulli distribution sampling](#node-qvwhrag)<br><sub>Hàm ngẫu nhiên — ví dụ: lấy mẫu phân phối Bernoulli</sub> |
+| 5 | [Random functions — example: exponential distribution and Poisson story](#node-suig61d)<br><sub>Hàm ngẫu nhiên — ví dụ: phân phối mũ và câu chuyện Poisson</sub> |
+| | **Motivations for differentiating random functions** · Động lực tính đạo hàm hàm ngẫu nhiên |
+| 6 | [Motivations — motivation: gradient-based optimization](#node-p0axq9j)<br><sub>Động lực — động lực: tối ưu hóa dựa trên gradient</sub> |
+| 7 | [Motivations — example: backpropagation in deep learning](#node-8e63jem)<br><sub>Động lực — ví dụ: lan truyền ngược trong học sâu</sub> |
+| 8 | [Motivations — example: robust estimation under stochastic matrix](#node-uqumg1n)<br><sub>Động lực — ví dụ: ước lượng bền vững với ma trận ngẫu nhiên</sub> |
+| 9 | [Motivations — concept: expectation as a deterministic function](#node-dcgiqfu)<br><sub>Động lực — khái niệm: kỳ vọng là hàm tiền định</sub> |
+| 10 | [Motivations — method: monte Carlo sampling vs analytical expectation](#node-lv6y283)<br><sub>Động lực — phương pháp: lấy mẫu Monte Carlo thay vì tính giải tích</sub> |
+| 11 | [Motivations — example: differentiating variational autoencoder loss](#node-emmr40v)<br><sub>Động lực — ví dụ: tính đạo hàm hàm mất mát của VAE</sub> |
+| 12 | [Motivations — example: molecular interactions and Poisson processes](#node-sobismg)<br><sub>Động lực — ví dụ: tương tác phân tử và quá trình Poisson</sub> |
+| 13 | [Motivations — goal: differentiating expected output of random programs](#node-smzn1k1)<br><sub>Động lực — mục tiêu: tính đạo hàm kỳ vọng của chương trình ngẫu nhiên</sub> |
+| | **Differential of a random function** · Vi phân của hàm ngẫu nhiên |
+| 14 | [Differential dX — definition: perturbing the distribution parameter](#node-vrmp55o)<br><sub>Vi phân dX — định nghĩa: gây nhiễu tham số phân phối</sub> |
+| 15 | [Differential dX — meaning: dX(ε) as a difference of random variables](#node-997qlo0)<br><sub>Vi phân dX — ý nghĩa: dX(ε) là hiệu của hai biến ngẫu nhiên</sub> |
+| 16 | [Differential dX — detail: dependence between two random variables](#node-jm1orpz)<br><sub>Vi phân dX — chi tiết: sự phụ thuộc giữa hai biến ngẫu nhiên</sub> |
+| | **Reparameterization and universality of the uniform** · Tái tham số hóa và tính phổ quát của phân phối đều |
+| 17 | [Reparameterization — statement: universality of the uniform distribution](#node-muhul84)<br><sub>Tái tham số hóa — phát biểu: tính phổ quát của phân phối đều</sub> |
+| 18 | [Reparameterization — example: inverse transform sampling for Exponential](#node-opmydj8)<br><sub>Tái tham số hóa — ví dụ: lấy mẫu biến đổi nghịch đảo cho phân phối mũ</sub> |
+| 19 | [Reparameterization — method: reparameterization trick for random derivatives](#node-k33v1ua)<br><sub>Tái tham số hóa — phương pháp: reparameterization trick cho đạo hàm ngẫu nhiên</sub> |
+
+---
+
 <a id="node-hhveu7j"></a>
 
 <br>
 
 <a id="node-afb95wr"></a>
 
-## Bản chất đạo hàm ma trận
+## Linearization — motivation: perturbation of matrix functions
+<sub>Tuyến tính hóa — động lực: nhiễu loạn trong hàm ma trận</sub>
 
 <p align="center"><kbd><img src="assets/n7hmpmthsag.png" width="80%"></kbd></p>
 
@@ -20,7 +57,7 @@
 >
 > Đầu tiên, gs lấy ví dụ về hàm matrix -> matrix này, để muốn nói rằng
 > khi gặp bài toán này, nếu làm theo kiểu single variate calculus (hiểu
-> nôm na là làm theo kiểu lắt nhắt, riêng lẻ kiểu như dA^2 / Aij) thì sẽ
+> nôm na là làm theo kiểu lắt nhắt, riêng lẻ kiểu như dA² / Aij) thì sẽ
 > rất khó. Từ đó thúc đẩy ta nghĩ về câu hỏi bản chất của đạo hàm.
 >
 >
@@ -34,27 +71,28 @@
 >
 >
 > Như ở đây ta thể hiệu điều đó bằng cách tính df (vi phân của f, =
-> f(A+dA) - f(A)) = (A+dA)^2 - A^2.
+> f(A+dA) - f(A)) = (A+dA)² - A².
 >
 >
 >
-> Khai triển ra ta sẽ có dAA + AdA + (dA)^2.
+> Khai triển ra ta sẽ có dAA + AdA + (dA)².
 >
 >
 >
-> Sau đó ta sẽ bỏ đi (dA)^2 để có 1st approximation (linearization) chính
+> Sau đó ta sẽ bỏ đi (dA)² để có 1st approximation (linearization) chính
 > là (giúp ta rút ra) derivative của f(A) là gì.
 >
 >
 >
-> Nhưng gs nhấn mạnh bản thân dAA + AdA + (dA)^2 chính là trả lời
+> Nhưng gs nhấn mạnh bản thân dAA + AdA + (dA)² chính là trả lời
 > câu hỏi 1) ở trên, đây là khoảng thay đổi của f khi input perturb
 
 <br>
 
 <a id="node-hura3w9"></a>
 
-### Đạo hàm hàm ma trận
+### Linearization — definition: dropping higher-order terms for linear map
+<sub>Tuyến tính hóa — định nghĩa: bỏ số hạng bậc cao để lấy ánh xạ tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/nclzy09zn4l.png" width="80%"></kbd></p>
 
@@ -70,7 +108,7 @@
 >
 >
 >
-> Từ đó ở đây ta sẽ bỏ đi (drop) (dA)^2 là term bậc 2 của dA
+> Từ đó ở đây ta sẽ bỏ đi (drop) (dA)² là term bậc 2 của dA
 >
 >
 >
@@ -80,7 +118,8 @@
 
 <a id="node-eol1jz7"></a>
 
-#### Khái niệm hàm ngẫu nhiên
+#### Random functions — definition: mapping parameter to random variable
+<sub>Hàm ngẫu nhiên — định nghĩa: ánh xạ tham số thành biến ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/4jzqwn79pwk.png" width="80%"></kbd></p>
 
@@ -125,7 +164,8 @@
 
 <a id="node-qvwhrag"></a>
 
-##### Lấy mẫu phân phối Bernoulli
+##### Random functions — example: bernoulli distribution sampling
+<sub>Hàm ngẫu nhiên — ví dụ: lấy mẫu phân phối Bernoulli</sub>
 
 <p align="center"><kbd><img src="assets/lsti7foegvc.png" width="80%"></kbd></p>
 
@@ -146,7 +186,8 @@
 
 <a id="node-suig61d"></a>
 
-###### Phân phối Exponential
+###### Random functions — example: exponential distribution and Poisson story
+<sub>Hàm ngẫu nhiên — ví dụ: phân phối mũ và câu chuyện Poisson</sub>
 
 <p align="center"><kbd><img src="assets/ru5jkzec6t.png" width="80%"></kbd></p>
 
@@ -171,7 +212,8 @@
 
 <a id="node-p0axq9j"></a>
 
-###### Đạo hàm hàm ngẫu nhiên
+###### Motivations — motivation: gradient-based optimization
+<sub>Động lực — động lực: tối ưu hóa dựa trên gradient</sub>
 
 <p align="center"><kbd><img src="assets/cnu1in6ymsj.png" width="80%"></kbd></p>
 
@@ -189,7 +231,8 @@
 
 <a id="node-8e63jem"></a>
 
-###### Đạo hàm hàm ngẫu nhiên
+###### Motivations — example: backpropagation in deep learning
+<sub>Động lực — ví dụ: lan truyền ngược trong học sâu</sub>
 
 <p align="center"><kbd><img src="assets/pju2a0pzig.png" width="80%"></kbd></p>
 
@@ -207,7 +250,8 @@
 
 <a id="node-uqumg1n"></a>
 
-###### Ước lượng bền vững ngẫu nhiên
+###### Motivations — example: robust estimation under stochastic matrix
+<sub>Động lực — ví dụ: ước lượng bền vững với ma trận ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/7ywl8wf93fs.png" width="80%"></kbd></p>
 
@@ -229,7 +273,8 @@
 
 <a id="node-dcgiqfu"></a>
 
-###### Kỳ vọng hàm ngẫu nhiên
+###### Motivations — concept: expectation as a deterministic function
+<sub>Động lực — khái niệm: kỳ vọng là hàm tiền định</sub>
 
 <p align="center"><kbd><img src="assets/9npcemdnwmo.png" width="80%"></kbd></p>
 
@@ -254,7 +299,8 @@
 
 <a id="node-lv6y283"></a>
 
-###### Ước lượng qua lấy mẫu
+###### Motivations — method: monte Carlo sampling vs analytical expectation
+<sub>Động lực — phương pháp: lấy mẫu Monte Carlo thay vì tính giải tích</sub>
 
 <p align="center"><kbd><img src="assets/qjob27lrw2.png" width="80%"></kbd></p>
 
@@ -272,7 +318,8 @@
 
 <a id="node-emmr40v"></a>
 
-###### Đạo hàm Loss trong VAE
+###### Motivations — example: differentiating variational autoencoder loss
+<sub>Động lực — ví dụ: tính đạo hàm hàm mất mát của VAE</sub>
 
 <p align="center"><kbd><img src="assets/c5jcm2xu52.png" width="80%"></kbd></p>
 
@@ -301,7 +348,8 @@
 
 <a id="node-sobismg"></a>
 
-###### Mô hình quá trình Poisson
+###### Motivations — example: molecular interactions and Poisson processes
+<sub>Động lực — ví dụ: tương tác phân tử và quá trình Poisson</sub>
 
 <p align="center"><kbd><img src="assets/l88sdl9ub7.png" width="80%"></kbd></p>
 
@@ -324,7 +372,8 @@
 
 <a id="node-smzn1k1"></a>
 
-###### Đạo hàm hàm ngẫu nhiên
+###### Motivations — goal: differentiating expected output of random programs
+<sub>Động lực — mục tiêu: tính đạo hàm kỳ vọng của chương trình ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/3wzsu3ogjg7.png" width="80%"></kbd></p>
 
@@ -346,7 +395,8 @@
 
 <a id="node-vrmp55o"></a>
 
-###### Vi phân của biến ngẫu nhiên
+###### Differential dX — definition: perturbing the distribution parameter
+<sub>Vi phân dX — định nghĩa: gây nhiễu tham số phân phối</sub>
 
 <p align="center"><kbd><img src="assets/bc1n44rer2.png" width="80%"></kbd></p>
 
@@ -386,7 +436,8 @@
 
 <a id="node-997qlo0"></a>
 
-###### Bản chất của dX(ε)
+###### Differential dX — meaning: dX(ε) as a difference of random variables
+<sub>Vi phân dX — ý nghĩa: dX(ε) là hiệu của hai biến ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/s0hjyif3eo.png" width="80%"></kbd></p>
 
@@ -435,7 +486,8 @@
 
 <a id="node-jm1orpz"></a>
 
-###### Hiệu hai biến ngẫu nhiên
+###### Differential dX — detail: dependence between two random variables
+<sub>Vi phân dX — chi tiết: sự phụ thuộc giữa hai biến ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/xxswqzl23a.png" width="80%"></kbd></p>
 
@@ -455,7 +507,8 @@
 
 <a id="node-muhul84"></a>
 
-###### Tính phổ quát của Uniform
+###### Reparameterization — statement: universality of the uniform distribution
+<sub>Tái tham số hóa — phát biểu: tính phổ quát của phân phối đều</sub>
 
 <p align="center"><kbd><img src="assets/17zrx4yiiaf.png" width="80%"></kbd></p>
 
@@ -716,7 +769,8 @@
 
 <a id="node-opmydj8"></a>
 
-###### Lấy mẫu phân phối mũ
+###### Reparameterization — example: inverse transform sampling for Exponential
+<sub>Tái tham số hóa — ví dụ: lấy mẫu biến đổi nghịch đảo cho phân phối mũ</sub>
 
 <p align="center"><kbd><img src="assets/fgrdrs4knjv.png" width="80%"></kbd></p>
 
@@ -738,7 +792,8 @@
 
 <a id="node-k33v1ua"></a>
 
-###### Tái tham số hóa
+###### Reparameterization — method: reparameterization trick for random derivatives
+<sub>Tái tham số hóa — phương pháp: reparameterization trick cho đạo hàm ngẫu nhiên</sub>
 
 <p align="center"><kbd><img src="assets/08xg94fyuubq.png" width="80%"></kbd></p>
 
