@@ -3,6 +3,44 @@
 📊 **Progress:** `20` Notes | `20` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**20 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Linear transformations review** · Ôn tập phép biến đổi tuyến tính |
+| 1 | [Linear maps — domain and codomain dimensions](#node-72hp6bf)<br><sub>Biến đổi tuyến tính — số chiều không gian nguồn và đích</sub> |
+| 2 | [Linear maps — matrix as a geometric transformation](#node-j65dpax)<br><sub>Biến đổi tuyến tính — ma trận như phép biến đổi hình học</sub> |
+| 3 | [Linear maps — recap of linear algebra concepts](#node-iijeshe)<br><sub>Biến đổi tuyến tính — ôn tập các khái niệm đại số tuyến tính</sub> |
+| | **Derivative as a linear operator** · Đạo hàm dưới dạng toán tử tuyến tính |
+| 4 | [Derivative operator — definition via linear approximation](#node-i3uhir9)<br><sub>Toán tử đạo hàm — định nghĩa qua xấp xỉ tuyến tính</sub> |
+| 5 | [Derivative operator — gradient of scalar-valued functions](#node-iywqiej)<br><sub>Toán tử đạo hàm — gradient của hàm nhận giá trị vô hướng</sub> |
+| | **Jacobian matrix** · Ma trận Jacobian |
+| 6 | [Jacobian — definition for vector-to-vector mappings](#node-j7xuqjs)<br><sub>Jacobian — định nghĩa cho hàm từ vector sang vector</sub> |
+| 7 | [Jacobian — component-by-component vs holistic formulation](#node-odn5h4c)<br><sub>Jacobian — biểu diễn theo thành phần so với cách tiếp cận tổng thể</sub> |
+| 8 | [Jacobian — derivation for linear function f(x) = Ax](#node-ptyzr1j)<br><sub>Jacobian — đạo hàm của hàm tuyến tính f(x) = Ax</sub> |
+| | **Differential calculus rules** · Các quy tắc vi phân |
+| 9 | [Differential rules — derivation of sum rule](#node-1cux7j5)<br><sub>Quy tắc vi phân — thiết lập quy tắc cộng</sub> |
+| 10 | [Differential rules — derivation of product rule](#node-glz76he)<br><sub>Quy tắc vi phân — thiết lập quy tắc nhân</sub> |
+| 11 | [Differential rules — application to linear map f(x) = Ax](#node-mjxd3vr)<br><sub>Quy tắc vi phân — áp dụng cho hàm f(x) = Ax</sub> |
+| 12 | [Differential rules — transpose differential d(xᵀ) = (dx)ᵀ](#node-nu3jmdm)<br><sub>Quy tắc vi phân — vi phân chuyển vị d(xᵀ) = (dx)ᵀ</sub> |
+| 13 | [Differential rules — quadratic form xᵀAx via product rule](#node-i0jug98)<br><sub>Quy tắc vi phân — dạng toàn phương xᵀAx bằng quy tắc nhân</sub> |
+| | **Chain rule and automatic differentiation** · Quy tắc chuỗi và vi phân tự động |
+| 14 | [Chain rule & AD — composition of linear operators](#node-9is3hl0)<br><sub>Quy tắc chuỗi & AD — hợp thành của các toán tử tuyến tính</sub> |
+| 15 | [Chain rule & AD — forward vs reverse evaluation order](#node-z1cop2o)<br><sub>Quy tắc chuỗi & AD — thứ tự tính toán forward và reverse</sub> |
+| 16 | [Chain rule & AD — vector chain rule and dimension compatibility](#node-iv9iwes)<br><sub>Quy tắc chuỗi & AD — hàm vector và tính tương thích số chiều</sub> |
+| 17 | [Chain rule & AD — parenthesization in three-function composition](#node-9d9p6w8)<br><sub>Quy tắc chuỗi & AD — đặt ngoặc trong hợp thành ba hàm</sub> |
+| | **Computational cost and backpropagation** · Chi phí tính toán và lan truyền ngược |
+| 18 | [Cost of backprop — perspectives on matrix multiplication](#node-qi4pxv3)<br><sub>Chi phí lan truyền ngược — các góc nhìn nhân ma trận</sub> |
+| 19 | [Cost of backprop — arithmetic complexity O(mpq)](#node-fm0t5j4)<br><sub>Chi phí lan truyền ngược — độ phức tạp tính toán O(mpq)</sub> |
+| 20 | [Cost of backprop — efficiency of reverse mode in deep learning](#node-12k1t92)<br><sub>Chi phí lan truyền ngược — hiệu quả của reverse mode trong deep learning</sub> |
+
+---
+
 <a id="node-w0yrdgk"></a>
 
 > [!NOTE]
@@ -13,7 +51,8 @@
 
 <a id="node-72hp6bf"></a>
 
-## Phép biến đổi Rn sang Rm
+## Linear maps — domain and codomain dimensions
+<sub>Biến đổi tuyến tính — số chiều không gian nguồn và đích</sub>
 
 <p align="center"><kbd><img src="assets/o9y7oxytib.png" width="80%"></kbd></p>
 
@@ -25,7 +64,8 @@
 
 <a id="node-j65dpax"></a>
 
-### Phép biến đổi tuyến tính
+### Linear maps — matrix as a geometric transformation
+<sub>Biến đổi tuyến tính — ma trận như phép biến đổi hình học</sub>
 
 <p align="center"><kbd><img src="assets/9qf0w1a7qai.png" width="80%"></kbd></p>
 
@@ -47,7 +87,8 @@
 
 <a id="node-iijeshe"></a>
 
-#### Nhập môn Đại số tuyến tính
+#### Linear maps — recap of linear algebra concepts
+<sub>Biến đổi tuyến tính — ôn tập các khái niệm đại số tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/s8xgw4d6hrg.png" width="80%"></kbd></p>
 
@@ -55,7 +96,8 @@
 
 <a id="node-i3uhir9"></a>
 
-##### Bản chất của đạo hàm
+##### Derivative operator — definition via linear approximation
+<sub>Toán tử đạo hàm — định nghĩa qua xấp xỉ tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/r8h2b85893f.png" width="80%"></kbd></p>
 
@@ -91,7 +133,8 @@
 
 <a id="node-iywqiej"></a>
 
-###### Gradient của hàm vô hướng
+###### Derivative operator — gradient of scalar-valued functions
+<sub>Toán tử đạo hàm — gradient của hàm nhận giá trị vô hướng</sub>
 
 <p align="center"><kbd><img src="assets/gg36nt5o07g.png" width="80%"></kbd></p>
 
@@ -110,7 +153,8 @@
 
 <a id="node-j7xuqjs"></a>
 
-###### Ma trận Jacobian
+###### Jacobian — definition for vector-to-vector mappings
+<sub>Jacobian — định nghĩa cho hàm từ vector sang vector</sub>
 
 <p align="center"><kbd><img src="assets/w6huiah3evo.png" width="80%"></kbd></p>
 
@@ -152,7 +196,8 @@
 
 <a id="node-odn5h4c"></a>
 
-###### Đạo hàm vector theo thành phần
+###### Jacobian — component-by-component vs holistic formulation
+<sub>Jacobian — biểu diễn theo thành phần so với cách tiếp cận tổng thể</sub>
 
 <p align="center"><kbd><img src="assets/6716nhnxyhg.png" width="80%"></kbd></p>
 
@@ -207,7 +252,7 @@
 >
 >
 >
-> <=> **df1 = ∂f1/∂x1 dx1 + ∂f1/∂x2 dx2 ....** Đây chính là VI PHÂN TOÀN
+> ⇔ **df1 = ∂f1/∂x1 dx1 + ∂f1/∂x2 dx2 ....** Đây chính là VI PHÂN TOÀN
 > PHÂN (TOTAL DIFFERENTIAL) CỦA f1, thể hiện mọi đóng góp của
 > dx1, dx2...dxn vào sự thay đổi của f1, tức df1
 >
@@ -217,7 +262,7 @@
 >
 >
 >
-> <=> **df2 = ∂f2/∂x1 dx1 + ∂f2/∂x2 dx2 ....**
+> ⇔ **df2 = ∂f2/∂x1 dx1 + ∂f2/∂x2 dx2 ....**
 >
 >
 >
@@ -235,7 +280,8 @@
 
 <a id="node-ptyzr1j"></a>
 
-###### Jacobian của hàm tuyến tính
+###### Jacobian — derivation for linear function f(x) = Ax
+<sub>Jacobian — đạo hàm của hàm tuyến tính f(x) = Ax</sub>
 
 <p align="center"><kbd><img src="assets/ej8il4kgaf5.png" width="80%"></kbd></p>
 
@@ -291,7 +337,8 @@
 
 <a id="node-1cux7j5"></a>
 
-###### Quy tắc cộng đạo hàm
+###### Differential rules — derivation of sum rule
+<sub>Quy tắc vi phân — thiết lập quy tắc cộng</sub>
 
 <p align="center"><kbd><img src="assets/qtqp383wlbd.png" width="80%"></kbd></p>
 
@@ -338,7 +385,8 @@
 
 <a id="node-glz76he"></a>
 
-###### Quy tắc nhân vi phân
+###### Differential rules — derivation of product rule
+<sub>Quy tắc vi phân — thiết lập quy tắc nhân</sub>
 
 <p align="center"><kbd><img src="assets/vn9c3gzh2u.png" width="80%"></kbd></p>
 
@@ -389,19 +437,19 @@
 >
 >
 >
-> df = dg*h - g*dh <=> f'(x) dx = g'(x) dx h(x) + g(x) h'(x) dx
+> df = dg*h - g*dh ⇔ f'(x) dx = g'(x) dx h(x) + g(x) h'(x) dx
 >
 >
 >
-> <=> f'(x) dx = g'(x) h(x) dx + g(x) h'(x) dx
+> ⇔ f'(x) dx = g'(x) h(x) dx + g(x) h'(x) dx
 >
 >
 >
-> <=> f'(x) dx = [g'(x) h(x) + g(x) h'(x)] dx
+> ⇔ f'(x) dx = [g'(x) h(x) + g(x) h'(x)] dx
 >
 >
 >
-> <=> **f'(x) = g'(x)h(x) + g(x)h'(x)
+> ⇔ **f'(x) = g'(x)h(x) + g(x)h'(x)
 >
 >
 >
@@ -411,7 +459,8 @@
 
 <a id="node-mjxd3vr"></a>
 
-###### Vi phân của f(x) = Ax
+###### Differential rules — application to linear map f(x) = Ax
+<sub>Quy tắc vi phân — áp dụng cho hàm f(x) = Ax</sub>
 
 <p align="center"><kbd><img src="assets/pl5t9eb43r.png" width="80%"></kbd></p>
 
@@ -443,7 +492,8 @@
 
 <a id="node-nu3jmdm"></a>
 
-## Vi phân vector chuyển vị
+## Differential rules — transpose differential d(xᵀ) = (dx)ᵀ
+<sub>Quy tắc vi phân — vi phân chuyển vị d(xᵀ) = (dx)ᵀ</sub>
 
 <p align="center"><kbd><img src="assets/0c7imy18kil7.png" width="80%"></kbd></p>
 
@@ -483,7 +533,8 @@
 
 <a id="node-i0jug98"></a>
 
-### Vi phân x^TAx bằng Product Rule
+### Differential rules — quadratic form xᵀAx via product rule
+<sub>Quy tắc vi phân — dạng toàn phương xᵀAx bằng quy tắc nhân</sub>
 
 <p align="center"><kbd><img src="assets/ax4xn1z2isg.png" width="80%"></kbd></p>
 
@@ -536,13 +587,14 @@
 > tính df của f = xᵀAx nhưng lần
 > này ta dùng product rule
 
-**🔗 See also:** [Đạo hàm dạng toàn phương](./lec_1_part_2_derivatives_as_linear_operator.md#node-7chmfet)
+**🔗 See also:** [Quadratic form — calculation (1/2): expanding df for xᵀAx](./lec_1_part_2_derivatives_as_linear_operator.md#node-7chmfet)
 
 <br>
 
 <a id="node-9is3hl0"></a>
 
-#### Quy tắc chuỗi (Chain Rule)
+#### Chain rule & AD — composition of linear operators
+<sub>Quy tắc chuỗi & AD — hợp thành của các toán tử tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/2ts9blfghqk.png" width="80%"></kbd></p>
 
@@ -643,12 +695,13 @@
 
 <a id="node-z1cop2o"></a>
 
-##### Forward và Reverse Mode AD
+##### Chain rule & AD — forward vs reverse evaluation order
+<sub>Quy tắc chuỗi & AD — thứ tự tính toán forward và reverse</sub>
 
 <p align="center"><kbd><img src="assets/7d1u5er240p.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> tới đây gs dừng lại tí để hỏi rằng khi tính **derivative của f(x) = sin(x^2)** ta
+> tới đây gs dừng lại tí để hỏi rằng khi tính **derivative của f(x) = sin(x²)** ta
 > có thể tính theo 2 cách
 >
 >
@@ -670,7 +723,8 @@
 
 <a id="node-iv9iwes"></a>
 
-###### Quy tắc chuỗi hàm vector
+###### Chain rule & AD — vector chain rule and dimension compatibility
+<sub>Quy tắc chuỗi & AD — hàm vector và tính tương thích số chiều</sub>
 
 <p align="center"><kbd><img src="assets/5j0k8drhbyh.png" width="80%"></kbd></p>
 
@@ -689,7 +743,8 @@
 
 <a id="node-9d9p6w8"></a>
 
-###### Forward và Reverse Mode AD
+###### Chain rule & AD — parenthesization in three-function composition
+<sub>Quy tắc chuỗi & AD — đặt ngoặc trong hợp thành ba hàm</sub>
 
 <p align="center"><kbd><img src="assets/bpjfawjeqoa.png" width="80%"></kbd></p>
 
@@ -724,7 +779,8 @@
 
 <a id="node-qi4pxv3"></a>
 
-###### Chi phí nhân ma trận
+###### Cost of backprop — perspectives on matrix multiplication
+<sub>Chi phí lan truyền ngược — các góc nhìn nhân ma trận</sub>
 
 <p align="center"><kbd><img src="assets/kdwa9il3yh.png" width="80%"></kbd></p>
 
@@ -773,7 +829,8 @@
 
 <a id="node-fm0t5j4"></a>
 
-###### Độ phức tạp nhân ma trận
+###### Cost of backprop — arithmetic complexity O(mpq)
+<sub>Chi phí lan truyền ngược — độ phức tạp tính toán O(mpq)</sub>
 
 <p align="center"><kbd><img src="assets/qgj0utbfp8.png" width="80%"></kbd></p>
 
@@ -798,14 +855,15 @@
 >
 >
 >
-> Nếu là (**m,m)(m,m) thì sẽ tốn m^3 operation**, nhưng **nếu một
-> matrix là vector thì chỉ tốn m^2**
+> Nếu là (**m,m)(m,m) thì sẽ tốn m³ operation**, nhưng **nếu một
+> matrix là vector thì chỉ tốn m²**
 
 <br>
 
 <a id="node-12k1t92"></a>
 
-###### Bản chất tính toán Backpropagation
+###### Cost of backprop — efficiency of reverse mode in deep learning
+<sub>Chi phí lan truyền ngược — hiệu quả của reverse mode trong deep learning</sub>
 
 <p align="center"><kbd><img src="assets/pjqhg338mh.png" width="80%"></kbd></p>
 
@@ -825,8 +883,8 @@
 >
 > Thì như vừa mới hiểu về **cost** của matrix multiplication giúp ta thấy rõ
 > rằng **trong trường hợp này việc tính theo "reverse mode" sẽ chỉ tốn
-> compute cost tỉ lệ theo bình phương của số tham số n^2**, trong khi nếu tính
-> theo **forward mode thì cần chi phí tỉ lệ theo n^3**.
+> compute cost tỉ lệ theo bình phương của số tham số n²**, trong khi nếu tính
+> theo **forward mode thì cần chi phí tỉ lệ theo n³**.
 >
 >
 >
