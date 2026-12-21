@@ -3,6 +3,38 @@
 📊 **Progress:** `15` Notes | `17` Screenshots | `1` AI Reviews
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**15 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Newton's method in 1D** · Phương pháp Newton một chiều |
+| 1 | [1D Newton's method — geometric idea and tangent approximation](#node-nb6vjt7)<br><sub>Phương pháp Newton 1D — ý tưởng hình học và xấp xỉ tiếp tuyến</sub> |
+| 2 | [1D Newton's method — derivation of the first update step](#node-rr949h4)<br><sub>Phương pháp Newton 1D — thiết lập bước lặp cập nhật đầu tiên</sub> |
+| 3 | [1D Newton's method — iterative update formula](#node-9qbc2tl)<br><sub>Phương pháp Newton 1D — công thức lặp tổng quát</sub> |
+| 4 | [1D Newton's method — convergence and validity conditions](#node-djhjwx5)<br><sub>Phương pháp Newton 1D — điều kiện hội tụ và độ chính xác</sub> |
+| | **Multidimensional Newton's method** · Phương pháp Newton đa chiều |
+| 5 | [Multivariate Newton — extension to systems of nonlinear equations](#node-aibwzqt)<br><sub>Newton đa chiều — mở rộng cho hệ phương trình phi tuyến</sub> |
+| 6 | [Multivariate Newton — jacobian role and initial guess importance](#node-pjfdav4)<br><sub>Newton đa chiều — vai trò Jacobian và tầm quan trọng điểm khởi tạo</sub> |
+| | **Nonlinear optimization** · Tối ưu hóa phi tuyến |
+| 7 | [Nonlinear optimization — gradient descent and steepest descent formulation](#node-aynatw1)<br><sub>Tối ưu phi tuyến — gradient descent và phương pháp dốc nhất</sub> |
+| 8 | [Nonlinear optimization — line search strategies and step size](#node-cjtc703)<br><sub>Tối ưu phi tuyến — chiến lược line search và kích thước bước</sub> |
+| 9 | [Nonlinear optimization — trust regions, constraints, and ill-conditioning](#node-gv0ok8v)<br><sub>Tối ưu phi tuyến — trust region, ràng buộc và điều kiện xấu</sub> |
+| 10 | [Nonlinear optimization — problem formulation and analytic gradients](#node-av0zq2n)<br><sub>Tối ưu phi tuyến — mô hình hóa và gradient giải tích</sub> |
+| | **Adjoint gradient methods** · Phương pháp đạo hàm adjoint |
+| 11 | [Adjoint methods — inverse design and physical system formulation](#node-wrarv4f)<br><sub>Phương pháp adjoint — thiết kế ngược và mô hình hệ vật lý</sub> |
+| 12 | [Adjoint methods — application example in topology optimization](#node-t9wa86i)<br><sub>Phương pháp adjoint — ví dụ ứng dụng trong tối ưu hóa tô-pô</sub> |
+| 13 | [Adjoint methods — derivation of the differential via matrix chain rule](#node-ne1rah0)<br><sub>Phương pháp adjoint — tính vi phân bằng quy tắc chuỗi ma trận</sub> |
+| 14 | [Adjoint methods — solving the adjoint equation efficiently](#node-6myhtwy)<br><sub>Phương pháp adjoint — giải phương trình adjoint hiệu quả</sub> |
+| | **Forward vs reverse mode differentiation** · Vi phân chế độ xuôi và ngược |
+| 15 | [Forward vs reverse — efficiency comparison based on dimensions](#node-ot93zlg)<br><sub>Xuôi và ngược — so sánh hiệu quả tính toán theo chiều dữ liệu</sub> |
+
+---
+
 <a id="node-05u05cl"></a>
 
 > [!NOTE]
@@ -14,7 +46,8 @@
 
 <a id="node-nb6vjt7"></a>
 
-## Phương pháp Newton
+## 1D Newton's method — geometric idea and tangent approximation
+<sub>Phương pháp Newton 1D — ý tưởng hình học và xấp xỉ tiếp tuyến</sub>
 
 <p align="center"><kbd><img src="assets/8u22f161u7g.png" width="80%"></kbd></p>
 
@@ -40,7 +73,8 @@
 
 <a id="node-rr949h4"></a>
 
-### Phương pháp Newton-Raphson
+### 1D Newton's method — derivation of the first update step
+<sub>Phương pháp Newton 1D — thiết lập bước lặp cập nhật đầu tiên</sub>
 
 <p align="center"><kbd><img src="assets/ox2rszvqgwe.png" width="80%"></kbd></p>
 
@@ -84,7 +118,8 @@
 
 <a id="node-9qbc2tl"></a>
 
-#### Phương pháp Newton-Raphson
+#### 1D Newton's method — iterative update formula
+<sub>Phương pháp Newton 1D — công thức lặp tổng quát</sub>
 
 <p align="center"><kbd><img src="assets/yfpy4kgtuxa.png" width="80%"></kbd></p>
 
@@ -110,7 +145,8 @@
 
 <a id="node-djhjwx5"></a>
 
-##### Phương pháp Newton
+##### 1D Newton's method — convergence and validity conditions
+<sub>Phương pháp Newton 1D — điều kiện hội tụ và độ chính xác</sub>
 
 <p align="center"><kbd><img src="assets/v8odkxf5wkh.png" width="80%"></kbd></p>
 
@@ -128,7 +164,8 @@
 
 <a id="node-aibwzqt"></a>
 
-###### Phương pháp Newton đa chiều
+###### Multivariate Newton — extension to systems of nonlinear equations
+<sub>Newton đa chiều — mở rộng cho hệ phương trình phi tuyến</sub>
 
 <p align="center"><kbd><img src="assets/rejb9304dmq.png" width="80%"></kbd></p>
 
@@ -259,11 +296,11 @@
 >
 >
 >
-> f0(x1 + δx) ≈ f0(x1) + ∇f0(x1)ᵀδx + (1/2) δxᵀ ∇^2f0(x) δx
+> f0(x1 + δx) ≈ f0(x1) + ∇f0(x1)ᵀδx + (1/2) δxᵀ ∇²f0(x) δx
 >
 >
 >
-> Để rồi ta xét hàm f0^(δx) = f0(x1) + ∇f0(x1)ᵀδx + (1/2) δxᵀ ∇^2f0(x) δx, là một hàm quadratic theo δx.
+> Để rồi ta xét hàm f0^(δx) = f0(x1) + ∇f0(x1)ᵀδx + (1/2) δxᵀ ∇²f0(x) δx, là một hàm quadratic theo δx.
 >
 >
 >
@@ -275,7 +312,7 @@
 >
 >
 >
-> Với f0^(δx) = f0(x1) + ∇f0(x1)ᵀδx + (1/2) δxᵀ ∇^2f0(x1) δx
+> Với f0^(δx) = f0(x1) + ∇f0(x1)ᵀδx + (1/2) δxᵀ ∇²f0(x1) δx
 >
 >
 >
@@ -283,7 +320,7 @@
 >
 >
 >
-> đặt P = ∇^2f0(x1), q = ∇f0(x1) và r = f0(x1)
+> đặt P = ∇²f0(x1), q = ∇f0(x1) và r = f0(x1)
 >
 >
 >
@@ -291,11 +328,11 @@
 >
 >
 >
-> ∇f0^(δx) = Pᵀδx + q = ∇^2f0(x)ᵀ δx + ∇f0(x) = **∇^2f0(x) δx + ∇f0(x)** (do Hessian symmetric)
+> ∇f0^(δx) = Pᵀδx + q = ∇²f0(x)ᵀ δx + ∇f0(x) = **∇²f0(x) δx + ∇f0(x)** (do Hessian symmetric)
 >
 >
 >
-> Vậy optimality condition là: ∇^2f0(x1) δx\* + ∇f0(x1) = 0 ⇨ \**δx* = - ∇^2f0(x1)⁻¹ ∇f0(x1)
+> Vậy optimality condition là: ∇²f0(x1) δx\* + ∇f0(x1) = 0 ⇨ \**δx* = - ∇²f0(x1)⁻¹ ∇f0(x1)
 >
 >
 >
@@ -303,7 +340,7 @@
 >
 >
 >
-> Δx_nt = - ∇^2f0(x1)⁻¹ ∇f0(x1)
+> Δx_nt = - ∇²f0(x1)⁻¹ ∇f0(x1)
 >
 >
 >
@@ -315,7 +352,7 @@
 >
 >
 >
-> Δx_nt = - ∇^2f0(x)⁻¹ ∇f0(x) hiểu là Newton's step tại điểm đang "đứng" x(k)
+> Δx_nt = - ∇²f0(x)⁻¹ ∇f0(x) hiểu là Newton's step tại điểm đang "đứng" x(k)
 >
 >
 >
@@ -335,15 +372,15 @@
 >
 >
 >
-> Linear approx. của ∇f0(x) (nhớ rằng nó cũng là một function, nó "có quyền" có linear approx tại điểm gần với x1: ∇f0(x1 + δx) ≈ ∇f0(x1) + ∇^2f0(x1)ᵀδx
+> Linear approx. của ∇f0(x) (nhớ rằng nó cũng là một function, nó "có quyền" có linear approx tại điểm gần với x1: ∇f0(x1 + δx) ≈ ∇f0(x1) + ∇²f0(x1)ᵀδx
 >
 >
 >
-> Và như đã nói, ta sẽ xét function ∇\~f0(δx) = ∇f0(x1) + ∇^2f0(x1)ᵀδx , là một linear function theo δx. Và ta sẽ giải ∇\~f0(δx\*) = 0 thay vì ∇f0(x\*) = 0
+> Và như đã nói, ta sẽ xét function ∇\~f0(δx) = ∇f0(x1) + ∇²f0(x1)ᵀδx , là một linear function theo δx. Và ta sẽ giải ∇\~f0(δx\*) = 0 thay vì ∇f0(x\*) = 0
 >
 >
 >
-> Thế thì giải ∇\~f0(δx\*) = 0 ⇔ ∇f0(x1) + ∇^2f0(x1)ᵀδx\* ⇔ δx\* = **∇^2f0(x1)⁻¹ ∇f0(x1) có thể thấy nó chính là Newton's step ở trên.**
+> Thế thì giải ∇\~f0(δx\*) = 0 ⇔ ∇f0(x1) + ∇²f0(x1)ᵀδx\* ⇔ δx\* = **∇²f0(x1)⁻¹ ∇f0(x1) có thể thấy nó chính là Newton's step ở trên.**
 >
 >
 >
@@ -351,7 +388,7 @@
 >
 >
 >
-> NHƯNG Ý CHÍNH ĐÓ LÀ, ĐÂY LÀ CÁI MÀ LIÊN HỆ VỚI CÁI NÓI TRÊN, bởi vì việc ta giải ∇\~f0(δx) = 0 ⇔ ∇f0(x1) + ∇^2f0(x)ᵀ δx = 0 chính là giải tìm intersection của tiếp tuyến (tangent plane) của ∇f(x) tại x1.
+> NHƯNG Ý CHÍNH ĐÓ LÀ, ĐÂY LÀ CÁI MÀ LIÊN HỆ VỚI CÁI NÓI TRÊN, bởi vì việc ta giải ∇\~f0(δx) = 0 ⇔ ∇f0(x1) + ∇²f0(x)ᵀ δx = 0 chính là giải tìm intersection của tiếp tuyến (tangent plane) của ∇f(x) tại x1.
 >
 >
 >
@@ -367,15 +404,15 @@
 >
 >
 >
-> với ∇f0(x) đóng vai f(x), thì ∇^2f0(x) chính là J
+> với ∇f0(x) đóng vai f(x), thì ∇²f0(x) chính là J
 >
 >
 >
-> **δx = - J⁻¹ f(x)** cũng tương ứng với **Δx_nt = - ∇^2f(x)⁻¹ ∇f(x)**
+> **δx = - J⁻¹ f(x)** cũng tương ứng với **Δx_nt = - ∇²f(x)⁻¹ ∇f(x)**
 >
 >
 >
-> (vì Hessian của f0, tức ∇^2f0(x) CHÍNH LÀ JACOBIAN CỦA ∇f0(x))
+> (vì Hessian của f0, tức ∇²f0(x) CHÍNH LÀ JACOBIAN CỦA ∇f0(x))
 
 > [!TIP]
 > 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
@@ -406,7 +443,8 @@
 
 <a id="node-pjfdav4"></a>
 
-###### Phương pháp Newton với Jacobian
+###### Multivariate Newton — jacobian role and initial guess importance
+<sub>Newton đa chiều — vai trò Jacobian và tầm quan trọng điểm khởi tạo</sub>
 
 <p align="center"><kbd><img src="assets/mp7vwlko5sq.png" width="80%"></kbd></p>
 
@@ -426,7 +464,8 @@
 
 <a id="node-aynatw1"></a>
 
-###### Tối ưu hoá phi tuyến
+###### Nonlinear optimization — gradient descent and steepest descent formulation
+<sub>Tối ưu phi tuyến — gradient descent và phương pháp dốc nhất</sub>
 
 <p align="center"><kbd><img src="assets/obwch5lmem.png" width="80%"></kbd></p>
 
@@ -463,7 +502,8 @@
 
 <a id="node-cjtc703"></a>
 
-###### Phương pháp Line Search
+###### Nonlinear optimization — line search strategies and step size
+<sub>Tối ưu phi tuyến — chiến lược line search và kích thước bước</sub>
 
 <p align="center"><kbd><img src="assets/teiz3xow6i.png" width="80%"></kbd></p>
 
@@ -508,7 +548,8 @@
 
 <a id="node-gv0ok8v"></a>
 
-###### Vấn đề tối ưu phi tuyến
+###### Nonlinear optimization — trust regions, constraints, and ill-conditioning
+<sub>Tối ưu phi tuyến — trust region, ràng buộc và điều kiện xấu</sub>
 
 <p align="center"><kbd><img src="assets/b40xbnri5di.png" width="80%"></kbd></p>
 
@@ -555,7 +596,8 @@
 
 <a id="node-av0zq2n"></a>
 
-###### Lời khuyên tối ưu hóa
+###### Nonlinear optimization — problem formulation and analytic gradients
+<sub>Tối ưu phi tuyến — mô hình hóa và gradient giải tích</sub>
 
 <p align="center"><kbd><img src="assets/hehkwk13qyu.png" width="80%"></kbd></p>
 
@@ -579,7 +621,8 @@
 
 <a id="node-wrarv4f"></a>
 
-###### Tối ưu hóa kỹ thuật
+###### Adjoint methods — inverse design and physical system formulation
+<sub>Phương pháp adjoint — thiết kế ngược và mô hình hệ vật lý</sub>
 
 <p align="center"><kbd><img src="assets/df0egyiya04.png" width="80%"></kbd></p>
 
@@ -627,7 +670,8 @@
 
 <a id="node-t9wa86i"></a>
 
-###### Tối ưu hóa tô-pô
+###### Adjoint methods — application example in topology optimization
+<sub>Phương pháp adjoint — ví dụ ứng dụng trong tối ưu hóa tô-pô</sub>
 
 <p align="center"><kbd><img src="assets/5jbl4ka18i7.png" width="80%"></kbd></p>
 
@@ -635,7 +679,8 @@
 
 <a id="node-ne1rah0"></a>
 
-###### Phương pháp vi phân Adjoint
+###### Adjoint methods — derivation of the differential via matrix chain rule
+<sub>Phương pháp adjoint — tính vi phân bằng quy tắc chuỗi ma trận</sub>
 
 <p align="center"><kbd><img src="assets/aan78f84r7q.png" width="80%"></kbd></p>
 
@@ -701,13 +746,14 @@
 >
 > ⇨ df = f'(x)dx = f'(x) [-A⁻¹.dA.A⁻¹b] = -f'(x).A⁻¹.dA.A⁻¹b
 
-**🔗 See also:** [Vi phân ma trận nghịch đảo](./lec_2_part_2_vectorization_of_matrix_function.md#node-ms9bk9i)
+**🔗 See also:** [Differential of A⁻¹ — derivation via product rule on identity](./lec_2_part_2_vectorization_of_matrix_function.md#node-ms9bk9i)
 
 <br>
 
 <a id="node-6myhtwy"></a>
 
-###### Phương pháp đạo hàm Adjoint
+###### Adjoint methods — solving the adjoint equation efficiently
+<sub>Phương pháp adjoint — giải phương trình adjoint hiệu quả</sub>
 
 <p align="center"><kbd><img src="assets/q6oa3xswbqe.png" width="80%"></kbd></p>
 
@@ -825,7 +871,8 @@
 
 <a id="node-ot93zlg"></a>
 
-###### Forward và Reverse Mode
+###### Forward vs reverse — efficiency comparison based on dimensions
+<sub>Xuôi và ngược — so sánh hiệu quả tính toán theo chiều dữ liệu</sub>
 
 <p align="center"><kbd><img src="assets/dsvicfqpzxv.png" width="80%"></kbd></p>
 
