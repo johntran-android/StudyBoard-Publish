@@ -1,6 +1,6 @@
 # 10.1 Point Estimation
 
-📊 **Progress:** `42` Notes | `51` Screenshots | `37` AI Reviews
+📊 **Progress:** `42` Notes | `51` Screenshots | `38` AI Reviews
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### 🗺️ Bản đồ mục này
 
-**42 note · 4 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
+**42 note · 5 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
 <details><summary>Bảng 42 note (bấm để mở)</summary>
 
@@ -35,7 +35,7 @@
 | 12 | [Limiting variance — definition and comparison with variance](#node-62aug4x)<br><sub>Giới hạn phương sai — định nghĩa và so sánh với phương sai</sub> | [▶ Video 3](https://www.youtube.com/watch?v=6VEx9tZ_djo)<br><sub>Phương sai giới hạn vs tiệm cận: vì sao Var(1/X̄) = ∞ mà phương pháp delta lại hữu hạn?</sub> |
 | 13 | [Example 10.1.10 — large-sample mixture variances](#node-slkl4m8)<br><sub>Ví dụ 10.1.10 — phương sai trong mô hình hỗn hợp mẫu lớn</sub> | [▶ Video 4](https://www.youtube.com/watch?v=lrqdnM_G9_Q)<br><sub>Ví dụ 10.1.10: vì sao phương sai của Yn ra vô cùng mà phương sai tiệm cận vẫn bằng 1?</sub> |
 | | **Definition 10.1.11 — Asymptotic efficiency** · Định nghĩa 10.1.11 — Tính hiệu quả tiệm cận | |
-| 14 | [Definition 10.1.11 — attaining the Cramér-Rao lower bound](#node-bgijdqy)<br><sub>Định nghĩa 10.1.11 — đạt được chặn dưới Cramér-Rao</sub> |  |
+| 14 | [Definition 10.1.11 — attaining the Cramér-Rao lower bound](#node-bgijdqy)<br><sub>Định nghĩa 10.1.11 — đạt được chặn dưới Cramér-Rao</sub> | [▶ Video 5](https://www.youtube.com/watch?v=rHKq8KZxzcw)<br><sub>Vì sao phương sai tiệm cận đạt chặn dưới Cramér-Rao?</sub> |
 | | **Theorem 10.1.12 — Asymptotic efficiency of MLEs** · Định lý 10.1.12 — Tính hiệu quả tiệm cận của MLE | |
 | 15 | [Theorem 10.1.12 — statement and asymptotic normality](#node-n1mqtrr)<br><sub>Định lý 10.1.12 — phát biểu và tính chuẩn tiệm cận</sub> |  |
 | 16 | [Theorem 10.1.12 — proof via Taylor expansion of score](#node-ucl78tu)<br><sub>Định lý 10.1.12 — chứng minh bằng khai triển Taylor hàm điểm</sub> |  |
@@ -151,7 +151,7 @@
 #### Definition 10.1.1 — concept of a sequence of estimators
 <sub>Định nghĩa 10.1.1 — khái niệm dãy các ước lượng</sub>
 
-> ▶ **Video 1/4** bắt đầu ở note này (note 3/42) · [Video 2 ↓](#node-u07qsmw) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 1/5** bắt đầu ở note này (note 3/42) · [Video 2 ↓](#node-u07qsmw) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/1djij1bol1i.png" width="80%"></kbd></p>
 
@@ -394,7 +394,7 @@
 ###### Theorem 10.1.3 — statement and Chebyshev inequality proof
 <sub>Định lý 10.1.3 — phát biểu và chứng minh bằng bất đẳng thức Chebyshev</sub>
 
-> ▶ **Video 2/4** bắt đầu ở note này (note 7/42) · [↑ Video 1](#node-eqqhqsv) · [Video 3 ↓](#node-62aug4x) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 2/5** bắt đầu ở note này (note 7/42) · [↑ Video 1](#node-eqqhqsv) · [Video 3 ↓](#node-62aug4x) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/rpgc3s7hqf.png" width="80%"></kbd></p>
 
@@ -682,7 +682,7 @@
 ###### Limiting variance — definition and comparison with variance
 <sub>Giới hạn phương sai — định nghĩa và so sánh với phương sai</sub>
 
-> ▶ **Video 3/4** bắt đầu ở note này (note 12/42) · [↑ Video 2](#node-u07qsmw) · [Video 4 ↓](#node-slkl4m8) · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 3/5** bắt đầu ở note này (note 12/42) · [↑ Video 2](#node-u07qsmw) · [Video 4 ↓](#node-slkl4m8) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/u9uk00unw4.png" width="80%"></kbd></p>
 
@@ -881,7 +881,7 @@
 ###### Example 10.1.10 — large-sample mixture variances
 <sub>Ví dụ 10.1.10 — phương sai trong mô hình hỗn hợp mẫu lớn</sub>
 
-> ▶ **Video 4/4** bắt đầu ở note này (note 13/42) · [↑ Video 3](#node-62aug4x) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+> ▶ **Video 4/5** bắt đầu ở note này (note 13/42) · [↑ Video 3](#node-62aug4x) · [Video 5 ↓](#node-bgijdqy) · [🗺️ Bản đồ](#ban-do)
 
 <p align="center"><kbd><img src="assets/h6lw6s2q3q.png" width="80%"></kbd></p>
 
@@ -1120,6 +1120,8 @@
 ###### Definition 10.1.11 — attaining the Cramér-Rao lower bound
 <sub>Định nghĩa 10.1.11 — đạt được chặn dưới Cramér-Rao</sub>
 
+> ▶ **Video 5/5** bắt đầu ở note này (note 14/42) · [↑ Video 4](#node-slkl4m8) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/5d0rs02tpvy.png" width="80%"></kbd></p>
 
 <p align="center"><kbd><img src="assets/8o8pvitfgzi.png" width="80%"></kbd></p>
@@ -1161,14 +1163,14 @@
 >
 >
 >
-> với 𝐈n(θ) = E\_θ\[(∂/∂θ log f(𝐗|θ))²\], do iid = n E\_θ\[(∂/∂θ log f(Xi|θ))²\] = n I1(θ)
+> với 𝐈n(θ) = E\_θ\[(∂/∂θ log f(𝐗|θ))²\], do iid = n E\_θ\[(∂/∂θ log f(Xi|θ))²\] = n 𝐈1(θ)
 >
 > \
-> Vậy Var\_θ(W(𝐗)) ≥ \[d/dθ E\_θ(W(𝐗))\]² / n I1(θ)
+> Vậy Var\_θ(W(𝐗)) ≥ \[d/dθ E\_θ(W(𝐗))\]² / n 𝐈1(θ)
 >
 >
 >
-> Và CRLB của Var\_θ(W(𝐗)) là \[d/dθ E\_θ(W(𝐗))\]² / n I1(θ)
+> Và CRLB của Var\_θ(W(𝐗)) là \[d/dθ E\_θ(W(𝐗))\]² / n 𝐈1(θ)
 >
 >
 >
@@ -1176,7 +1178,7 @@
 >
 >
 >
-> Quay lại đây, định nghĩa Wn của chuỗi estimator cho τ(θ) có tính tiệm cận hiệu quả đó là khi √n(Wn - τ(θ)) → (d) n(0, \[τ'(θ)\]² / I1(θ))
+> Quay lại đây, định nghĩa Wn của chuỗi estimator cho τ(θ) có tính tiệm cận hiệu quả đó là khi √n(Wn - τ(θ)) → (d) n(0, \[τ'(θ)\]² / 𝐈1(θ))
 >
 >
 >
@@ -1184,7 +1186,7 @@
 >
 >
 >
-> Avar(Wn) = σ² ⇔ kn(Wn - τ(θ)) →(d) n(0, σ²) và (có thể du di mà nói rằng) khi n lớn Var(kn(Wn - τ(θ)) ≈ σ² ⇔ kn² Var(Wn) ≈ σ² ⇔ Var(Wn) ≈ σ²/kn²
+> Avar(Wn) = σ² ⇔ kn(Wn - τ(θ)) →(d) n(0, σ²) và (có thể du di mà nói rằng) khi n lớn Var(kn(Wn - τ(θ)) ≈ σ² ⇒ kn² Var(Wn) ≈ σ² ⇔ Var(Wn) ≈ σ²/kn²
 >
 >
 >
@@ -1204,23 +1206,23 @@
 >
 >
 >
-> Nên ở đây việc ta có √n(Wn - τ(θ)) → (d) n(0, \[τ'(θ)\]² / I1(θ)) chính là nói:
+> Nên ở đây việc ta có √n(Wn - τ(θ)) → (d) n(0, \[τ'(θ)\]² / 𝐈1(θ)) chính là nói:
 >
 >
 >
-> Avar(Wn) = \[τ'(θ)\]² / I1(θ),
+> Avar(Wn) = \[τ'(θ)\]² / 𝐈1(θ),
 >
 >
 >
-> ⇔ khi n lớn Var\[√n(Wn - τ(θ))\] ≈ \[τ'(θ)\]² / I1(θ)
+> ⇔ khi n lớn Var\[√n(Wn - τ(θ))\] ≈ \[τ'(θ)\]² / 𝐈1(θ)
 >
 >
 >
-> ⇔ nVar\[(Wn\] ≈ \[τ'(θ)\]² / I1(θ) (dùng tính chất Var(αX + β) = α² Var(X))
+> ⇔ nVar\[(Wn\] ≈ \[τ'(θ)\]² / 𝐈1(θ) (dùng tính chất Var(αX + β) = α² Var(X))
 >
 >
 >
-> ⇔ Var(Wn) ≈ \[τ'(θ)\]² / n I1(θ)
+> ⇔ Var(Wn) ≈ \[τ'(θ)\]² / n 𝐈1(θ)
 >
 >
 >
@@ -1228,7 +1230,7 @@
 >
 >
 >
-> ⇔ Var(Wn) ≈ \[d/dθ E\[Wn\]\]² / n I1(θ) 
+> ⇔ Var(Wn) ≈ \[d/dθ E\[Wn\]\]² / n 𝐈1(θ) 
 >
 >
 >
@@ -1248,43 +1250,33 @@
 >
 >
 >
-> Nhìn lại thì \[τ'(θ)\]²/ 𝐈n((θ) chỉ là CRLB của estimator có E\[Wn\] = τ(θ) hoặc là một consistent estimator khi khi n lớn vô cùng thì E\[Wn\] = τ(θ), trong khi đó định nghĩa 10.1.11 không đề cập vụ này.
+> Nhìn lại thì \[τ'(θ)\]²/ 𝐈n((θ) chỉ là CRLB của estimator có E\[Wn\] = τ(θ) hoặc là một unbiases estimator khi khi n lớn vô cùng thì E\[Wn\] = τ(θ), trong khi đó định nghĩa 10.1.11 không đề cập vụ này.
 >
 >
 >
-> Nên thật sự thì cái định nghĩa 10.1.11 có điểm khó hiểu chỗ này: Đó là câu nói (khi Wn là estimator hiệu quả tiệm cận của τ(θ)) thì Avar(Wn) đạt CRLB.
->
->
->
-> Khó hiểu ở chỗ: Đạt CRLB của ai? Nếu nói Avar(Wn) đạt CRLB của Wn, thì Avar(Wn) phải là \[d/dθ E\[Wn\]\]² / 𝐈n(θ) mới đúng chuẩn. Trong khi đó \[d/dθ τ(θ)\]² / 𝐈n(θ) chưa chắc đã là CRLB của Wn, vì có khi E\[Wn\] khác τ(θ) và khi n lớn E\[Wn\] cũng không hội tụ về τ\[θ\].
->
->
->
-> Cho nên để chặt chẽ, hoặc để dễ hiểu hơn ta nên có định nghĩa hiệu quả tiệm cận như sau:
->
->
->
-> Đó là, nếu estimator Wn của τ(θ) thỏa Avar(Wn) = \[τ'(θ)\]² / I1(θ) thì Wn sẽ được gọi là estimator hiệu quả tiệm cận. **khi đó, avar của nó đạt đúng bằng CRLB của một estimator Un nào đó có tính chất asymptotically unbiased**.
+> Nên ta hiểu định nghĩa 10.1.11 không trực tiếp áp dụng Theorem 7.3.9, mà chỉ lấy tinh thần của CRLB: Dùng tử số là \[τ'(θ)\]² thay vì (∂/∂θ E\_θ\[W\])²), và CRLB = \[\[τ'(θ)\]²/n𝐈1(θ)\] được dùng như mốc chuẩn của các unbiased estimator
+
+📹 [Xem video trên YouTube](https://www.youtube.com/watch?v=rHKq8KZxzcw)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
 >
-> Ghi chú thể hiện sự hiểu biết rất sâu sắc và tư duy phản biện xuất sắc khi phân tích định nghĩa Asymptotic Efficiency và mối liên hệ với CRLB. Các lập luận về phân phối tiệm cận và phương sai tiệm cận đều rất chuẩn xác.
+> Ghi chú rất xuất sắc, hiểu sâu bản chất khái niệm và phân biệt rõ ràng giữa phương sai mẫu hữu hạn, phân phối tiệm cận và tinh thần của chặn dưới Cramér–Rao.
 >
 > **🟡 Minor issues**
 >
-> **1.** *"vì có khi E[Wn] khác τ(θ) và khi n lớn E[Wn] cũng không hội tụ về τ[θ]"*
+> **1.** *"Avar(Wn) = σ² ⇔ kn(Wn - τ(θ)) →(d) n(0, σ²)"*
 >
-> Từ điều kiện hội tụ phân phối căn bậc hai n của Wn về Normal, theo định lý Slutsky ta luôn có Wn hội tụ theo xác suất về τ(θ) (tức Wn luôn consistent). Việc E[Wn] không hội tụ về τ(θ) chỉ xảy ra ở các trường hợp bệnh lý (pathological cases) do đuôi phân phối kỳ dị làm mất tính khả tích đều (uniform integrability), chứ trong hầu hết bối cảnh thống kê chính quy, kỳ vọng này sẽ hội tụ.
+> Về mặt thuật ngữ chuẩn trong một số giáo trình (như Casella & Berger), σ² là phương sai tiệm cận của dãy chuẩn hóa kn(Wn - τ(θ)), còn phương sai tiệm cận của bản thân Wn thường được quy ước là σ²/kn². Bạn đã hiểu bản chất này ở các dòng sau nhưng dòng định nghĩa ban đầu viết hơi gộp.
 >
 >
 > **✓ Strengths**
-> - Nhận thức rất chính xác rằng hội tụ theo phân phối không đồng nghĩa với hội tụ của các moment (phương sai hữu hạn không nhất thiết hội tụ về phương sai tiệm cận).
-> - Phân tích đúng bản chất toán học: cụm từ 'achieves CRLB' trong giáo trình là đang so sánh với CRLB của một ước lượng không chệch cho hàm tham số τ(θ), chứ không phải tính theo kỳ vọng thực tế của riêng Wn ở mẫu hữu hạn.
-> - Khâu hồi tưởng và nối khớp công thức CRLB từ mẫu hữu hạn sang mẫu tiệm cận (Fisher Information của n quan sát bằng n lần Fisher Information của 1 quan sát) rất mạch lạc.
+> - Nhận diện chính xác sự khác biệt giữa hội tụ theo phân phối và hội tụ của phương sai (phương sai tiệm cận vs phương sai mẫu hữu hạn).
+> - Hiểu rõ tại sao sách dùng cụm từ 'in the spirit of CRLB': định nghĩa tiệm cận dùng [τ'(θ)]² thay vì đạo hàm kỳ vọng mẫu hữu hạn d/dθ E[Wn], đóng vai trò như chuẩn đối sánh của ước lượng không chệch.
+> - Kết nối mạch lạc giữa lý thuyết đánh giá ước lượng (MSE, bias-variance tradeoff) ở chương 7 với tính hiệu quả tiệm cận ở chương 10.
 >
 > **💡 Deeper notes**
-> - Trong lý thuyết tiệm cận (Asymptotic Statistics), bound [τ'(θ)]² / I₁(θ) sau này được hình thức hóa chặt chẽ hơn thông qua Định lý Tích chập Hájek-Le Cam (Hájek-Le Cam Convolution Theorem), khẳng định đây là cận dưới tiệm cận tối ưu cho mọi ước lượng chính quy (regular estimators) mà không cần đòi hỏi tính không chệch ở cỡ mẫu hữu hạn.
+> - Lý do sách nói 'in the spirit of CRLB' thay vì khẳng định đây là chặn dưới tuyệt đối cho mọi estimator trong trường hợp tiệm cận là vì tồn tại các ước lượng 'siêu hiệu quả' (superefficient estimators, ví dụ Hodges' estimator) có phương sai tiệm cận nhỏ hơn CRLB tại một số điểm tham số có độ đo 0; do đó tính tối ưu tiệm cận thực sự cần thêm điều kiện chính quy (regular estimators / LAN framework).
 
 **🔗 See also:** [Theorem 7.3.9 — statement: cramér-Rao lower bound inequality](./73_methods_of_evaluating_estimators.md#node-1qs416c) · [Variance of MLEs — overview of estimation via Fisher information](#node-iwgmm5t) · [Limiting variance — definition and comparison with variance](#node-62aug4x) · [Section 10.3.2 — role of asymptotic normality of MLE](./103_hypothesis_testing.md#node-l86tt7u) · [Wald test — definition of the Wald test statistic](./103_hypothesis_testing.md#node-2zkyopq) · [Approximate MLE intervals — asymptotic distribution of MLE and variance](./104_interval_estimation.md#node-tsuffya)
 
@@ -2402,6 +2394,30 @@
 >
 >
 >  Var^(p^) = p^(1-p^)/n
+
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
+>
+> Ghi chú rất tốt, kết nối mạch lạc giữa lý thuyết tổng quát (CRLB, Delta method, MLE asymptotic efficiency, Fisher information) với ví dụ cụ thể 10.1.14. Chỉ có một vài lỗi gõ phím nhỏ trong phần viết công thức hội tụ và bình phương đạo hàm.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"√n(Yn - θ) → (d) (1, 1/I1(θ))"*
+>
+> Lỗi ký hiệu tiệm cận: Phải hội tụ về phân phối chuẩn có kỳ vọng bằng 0, tức N(0, 1/I₁(θ)), chứ không phải phân phối có kỳ vọng là 1 hoặc thiếu ký hiệu N.
+>
+> **2.** *"Avar(g(Yn)) = [g'(θ)] (1/I1(θ))"*
+>
+> Gõ thiếu số mũ bình phương của đạo hàm [g'(θ)]² ở một số dòng biểu diễn tiệm cận (dù ở các phần sau bạn đã viết lại đúng thành [g'(θ)]²).
+>
+>
+> **✓ Strengths**
+> - Hiểu rõ và giải thích cặn kẽ từ lý thuyết tổng quát (CRLB, thông tin Fisher quan sát và kỳ vọng) đến ước lượng cắm (plug-in estimation).
+> - Tự tính toán và chứng minh trực tiếp phương sai của mẫu Bernoulli và trung bình mẫu rất chính xác.
+>
+> **💡 Deeper notes**
+> - Ước lượng Var̂(p̂) = p̂(1 - p̂)/n là một ước lượng chệch (biased) đối với Var(p̂) vì E[p̂(1 - p̂)] = (n - 1)p(1 - p)/n, tuy nhiên nó vững (consistent) và tiệm cận không chệch khi n tiến ra vô cùng.
+> - Phương pháp Delta thông thường yêu cầu đạo hàm g'(θ) ≠ 0; nếu đạo hàm triệt tiêu tại θ thì phải sử dụng khai triển bậc hai (second-order Delta method).
 
 <br>
 
