@@ -3,6 +3,46 @@
 📊 **Progress:** `23` Notes | `22` Screenshots
 
 ---
+
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**22 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Second derivative as derivative of a linear operator** · Đạo hàm cấp hai dưới dạng đạo hàm của toán tử tuyến tính |
+| 1 | [Second derivative — review: first derivative as a linear operator](#node-f31r3rf)<br><sub>Đạo hàm cấp hai — ôn tập: đạo hàm cấp một là toán tử tuyến tính</sub> |
+| 2 | [Second derivative — property: linearity of linear operators](#node-2ztcfm6)<br><sub>Đạo hàm cấp hai — tính chất: tính tuyến tính của toán tử tuyến tính</sub> |
+| 3 | [Second derivative — definition: defining f''(x) via operator increments](#node-cqn3182)<br><sub>Đạo hàm cấp hai — định nghĩa: xác định f''(x) qua số gia toán tử</sub> |
+| 4 | [Second derivative — meaning: interpreting df' as derivative of f'](#node-kyios8s)<br><sub>Đạo hàm cấp hai — Ý nghĩa: xem df' là đạo hàm của toán tử f'</sub> |
+| | **Bilinear form and symmetry of second derivative** · Dạng song tuyến tính và tính đối xứng của đạo hàm cấp hai |
+| 5 | [Bilinear form — definition: second derivative as a bilinear form](#node-3qr38gc)<br><sub>Dạng song tuyến tính — định nghĩa: đạo hàm cấp hai là dạng song tuyến tính</sub> |
+| 6 | [Bilinear form — property: symmetry of the second derivative form](#node-62l8jwi)<br><sub>Dạng song tuyến tính — tính chất: tính đối xứng của dạng đạo hàm cấp hai</sub> |
+| 7 | [Bilinear form — derivation: action on two vector increments dx' and dx](#node-hxrakyn)<br><sub>Dạng song tuyến tính — dẫn xuất: tác dụng lên hai số gia vector dx' và dx</sub> |
+| 8 | [Bilinear form — symmetry: invariance under swapping increments](#node-5sdk9b6)<br><sub>Dạng song tuyến tính — tính đối xứng: bất biến khi hoán đổi hai số gia</sub> |
+| | **Hessian matrix for scalar-valued functions** · Ma trận Hessian cho hàm nhận giá trị vô hướng |
+| 9 | [Hessian matrix — motivation: first derivative of scalar function as gradient](#node-zngmdy5)<br><sub>Ma trận Hessian — động lực: đạo hàm cấp một của hàm vô hướng là gradient</sub> |
+| 10 | [Hessian matrix — property: scalar output of the bilinear form](#node-faz6cpx)<br><sub>Ma trận Hessian — tính chất: đầu ra vô hướng của dạng song tuyến tính</sub> |
+| 11 | [Hessian matrix — definition: matrix representation and symmetry Hᵀ = H](#node-0mz30tn)<br><sub>Ma trận Hessian — định nghĩa: biểu diễn ma trận và tính đối xứng Hᵀ = H</sub> |
+| | **Coordinate form of Hessian and Jacobian of gradient** · Biểu thức tọa độ của Hessian và Jacobian của gradient |
+| 12 | [Hessian coordinates — step 1: differential of gradient components](#node-q2s9ici)<br><sub>Tọa độ Hessian — bước 1: vi phân từng thành phần của gradient</sub> |
+| 13 | [Hessian coordinates — step 2: matrix formulation of d(∇f)](#node-fxid5sx)<br><sub>Tọa độ Hessian — bước 2: biểu diễn dạng ma trận của d(∇f)</sub> |
+| 14 | [Hessian coordinates — step 3: second partial derivatives Hij = ∂²f/∂xi∂xj](#node-1x5ia28)<br><sub>Tọa độ Hessian — bước 3: đạo hàm riêng cấp hai Hij = ∂²f/∂xi∂xj</sub> |
+| 15 | [Hessian coordinates — corollary: hessian as the Jacobian of the gradient](#node-ktrbbcq)<br><sub>Tọa độ Hessian — hệ quả: hessian là Jacobian của gradient</sub> |
+| | **Example — Second derivative of determinant det(A)** · Ví dụ — Đạo hàm cấp hai của định thức det(A) |
+| 16 | [det(A) second derivative — setup: first derivative as a linear operator](#node-p6dsnnd)<br><sub>Đạo hàm cấp hai det(A) — thiết lập: đạo hàm cấp một là toán tử tuyến tính</sub> |
+| 17 | [det(A) second derivative — step 1: differential of the determinant factor](#node-f1iydb0)<br><sub>Đạo hàm cấp hai det(A) — bước 1: vi phân của thừa số định thức</sub> |
+| 18 | [det(A) second derivative — step 2: differential of the trace factor](#node-kpsd53s)<br><sub>Đạo hàm cấp hai det(A) — bước 2: vi phân của thừa số vết</sub> |
+| 19 | [det(A) second derivative — step 3: resulting bilinear form and symmetry](#node-4secx04)<br><sub>Đạo hàm cấp hai det(A) — bước 3: dạng song tuyến tính thu được và tính đối xứng</sub> |
+| | **Quadratic approximation and optimization applications** · Xấp xỉ bậc hai và ứng dụng trong tối ưu hóa |
+| 20 | [Quadratic approximation — concept: second-order Taylor expansion](#node-j3elu08)<br><sub>Xấp xỉ bậc hai — khái niệm: khai triển Taylor bậc hai</sub> |
+| 21 | [Quadratic approximation — application: newton and SQP optimization methods](#node-01fmfg0)<br><sub>Xấp xỉ bậc hai — ứng dụng: các phương pháp tối ưu Newton và SQP</sub> |
+| 22 | [Quadratic approximation — application: hessian computational cost and quasi-Newton](#node-bn2e7xr)<br><sub>Xấp xỉ bậc hai — ứng dụng: chi phí tính Hessian và phương pháp quasi-Newton</sub> |
+
+---
+
 <a id="node-5qneug3"></a>
 
 > [!NOTE]
@@ -13,7 +53,8 @@
 
 <a id="node-f31r3rf"></a>
 
-## Toán tử đạo hàm
+## Second derivative — review: first derivative as a linear operator
+<sub>Đạo hàm cấp hai — ôn tập: đạo hàm cấp một là toán tử tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/ilcvrqvoiq.png" width="80%"></kbd></p>
 
@@ -121,7 +162,8 @@
 
 <a id="node-2ztcfm6"></a>
 
-### Toán tử tuyến tính
+### Second derivative — property: linearity of linear operators
+<sub>Đạo hàm cấp hai — tính chất: tính tuyến tính của toán tử tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/4w6hs4a3s2x.png" width="80%"></kbd></p>
 
@@ -150,7 +192,8 @@
 
 <a id="node-cqn3182"></a>
 
-#### Second Derivatives and Hessians
+#### Second derivative — definition: defining f''(x) via operator increments
+<sub>Đạo hàm cấp hai — định nghĩa: xác định f''(x) qua số gia toán tử</sub>
 
 <p align="center"><kbd><img src="assets/cnmw9m185fg.png" width="80%"></kbd></p>
 
@@ -194,7 +237,8 @@
 
 <a id="node-kyios8s"></a>
 
-##### Toán tử đạo hàm
+##### Second derivative — meaning: interpreting df' as derivative of f'
+<sub>Đạo hàm cấp hai — Ý nghĩa: xem df' là đạo hàm của toán tử f'</sub>
 
 <p align="center"><kbd><img src="assets/qzs8a6qp9dr.png" width="80%"></kbd></p>
 
@@ -225,7 +269,8 @@
 
 <a id="node-3qr38gc"></a>
 
-###### Dạng song tuyến tính
+###### Bilinear form — definition: second derivative as a bilinear form
+<sub>Dạng song tuyến tính — định nghĩa: đạo hàm cấp hai là dạng song tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/ttsum2xh5ml.png" width="80%"></kbd></p>
 
@@ -274,7 +319,8 @@
 
 <a id="node-62l8jwi"></a>
 
-###### Song tuyến tính đối xứng
+###### Bilinear form — property: symmetry of the second derivative form
+<sub>Dạng song tuyến tính — tính chất: tính đối xứng của dạng đạo hàm cấp hai</sub>
 
 <p align="center"><kbd><img src="assets/m7kr68mqgb.png" width="80%"></kbd></p>
 
@@ -289,7 +335,8 @@
 
 <a id="node-hxrakyn"></a>
 
-###### Bản chất đạo hàm cấp 2
+###### Bilinear form — derivation: action on two vector increments dx' and dx
+<sub>Dạng song tuyến tính — dẫn xuất: tác dụng lên hai số gia vector dx' và dx</sub>
 
 <p align="center"><kbd><img src="assets/8qeig9e9t3.png" width="80%"></kbd></p>
 
@@ -364,17 +411,18 @@
 >
 >
 >
-> <=> f''(x)[dx'][dx] = f(x+dx'+dx) - f(x+dx') - f(x+dx) + f(x)
+> ⇔ f''(x)[dx'][dx] = f(x+dx'+dx) - f(x+dx') - f(x+dx) + f(x)
 >
 >
 >
-> **<=> f''(x)[dx'][dx] = f(x+dx'+dx) + f(x) - f(x+dx') - f(x+dx)**
+> **⇔ f''(x)[dx'][dx] = f(x+dx'+dx) + f(x) - f(x+dx') - f(x+dx)**
 
 <br>
 
 <a id="node-5sdk9b6"></a>
 
-###### Tính đối xứng của f''(x)
+###### Bilinear form — symmetry: invariance under swapping increments
+<sub>Dạng song tuyến tính — tính đối xứng: bất biến khi hoán đổi hai số gia</sub>
 
 <p align="center"><kbd><img src="assets/2y0loej5gmf.png" width="80%"></kbd></p>
 
@@ -386,7 +434,8 @@
 
 <a id="node-zngmdy5"></a>
 
-###### Đạo hàm hàm vô hướng
+###### Hessian matrix — motivation: first derivative of scalar function as gradient
+<sub>Ma trận Hessian — động lực: đạo hàm cấp một của hàm vô hướng là gradient</sub>
 
 <p align="center"><kbd><img src="assets/09bfl7zv0sja.png" width="80%"></kbd></p>
 
@@ -417,7 +466,8 @@
 
 <a id="node-faz6cpx"></a>
 
-###### Tính vô hướng của f''(x)
+###### Hessian matrix — property: scalar output of the bilinear form
+<sub>Ma trận Hessian — tính chất: đầu ra vô hướng của dạng song tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/miefa827nq.png" width="80%"></kbd></p>
 
@@ -452,7 +502,8 @@
 
 <a id="node-0mz30tn"></a>
 
-###### Định nghĩa ma trận Hessian
+###### Hessian matrix — definition: matrix representation and symmetry Hᵀ = H
+<sub>Ma trận Hessian — định nghĩa: biểu diễn ma trận và tính đối xứng Hᵀ = H</sub>
 
 <p align="center"><kbd><img src="assets/1eirgw7dl4w.png" width="80%"></kbd></p>
 
@@ -500,12 +551,12 @@
 >
 >
 >
-> <=> (dxᵀHᵀdx')ᵀ = dxᵀHdx' (vì dx'THdx là scalar nên có thể transpose 
+> ⇔ (dxᵀHᵀdx')ᵀ = dxᵀHdx' (vì dx'THdx là scalar nên có thể transpose 
 > tùy ý)
 >
 >
 >
-> <=> **Hᵀ = H** => H là **symmetric matrix**
+> ⇔ **Hᵀ = H** => H là **symmetric matrix**
 >
 >
 >
@@ -515,7 +566,8 @@
 
 <a id="node-q2s9ici"></a>
 
-###### Vi phân của vector gradient
+###### Hessian coordinates — step 1: differential of gradient components
+<sub>Tọa độ Hessian — bước 1: vi phân từng thành phần của gradient</sub>
 
 <p align="center"><kbd><img src="assets/992didf4onf.png" width="80%"></kbd></p>
 
@@ -564,7 +616,8 @@
 
 <a id="node-fxid5sx"></a>
 
-###### Vi phân của Gradient
+###### Hessian coordinates — step 2: matrix formulation of d(∇f)
+<sub>Tọa độ Hessian — bước 2: biểu diễn dạng ma trận của d(∇f)</sub>
 
 <p align="center"><kbd><img src="assets/d1e2jpy1dtf.png" width="80%"></kbd></p>
 
@@ -636,7 +689,7 @@
 >
 >
 >
-> Và từ đó có thể hiểu đây chính là ∂^2f/∂x1xi 
+> Và từ đó có thể hiểu đây chính là ∂²f/∂x1xi 
 >
 >
 >
@@ -644,11 +697,11 @@
 >
 >
 >
-> (**∂^2f/∂x1∂x1**, ∂^2f/∂x1x2, ∂^2f/∂x1x3...∂^2f/∂x1xn)
+> (**∂²f/∂x1∂x1**, ∂²f/∂x1x2, ∂²f/∂x1x3...∂²f/∂x1xn)
 >
 >
 >
-> trong đó **∂^2f/∂x1∂x1** chính là **second partial derivative của f wrt x1**
+> trong đó **∂²f/∂x1∂x1** chính là **second partial derivative của f wrt x1**
 >
 >
 >
@@ -656,13 +709,14 @@
 >
 >
 >
-> (∂^2f/∂x2x1, **∂^2f/∂x2^2**, ∂^2f/∂x2x3...∂^2f/∂x2xn)
+> (∂²f/∂x2x1, **∂²f/∂x2²**, ∂²f/∂x2x3...∂²f/∂x2xn)
 
 <br>
 
 <a id="node-1x5ia28"></a>
 
-###### Ma trận Hessian
+###### Hessian coordinates — step 3: second partial derivatives Hij = ∂²f/∂xi∂xj
+<sub>Tọa độ Hessian — bước 3: đạo hàm riêng cấp hai Hij = ∂²f/∂xi∂xj</sub>
 
 <p align="center"><kbd><img src="assets/ouj8dxf4yr.png" width="80%"></kbd></p>
 
@@ -676,14 +730,15 @@
 >
 >
 >
-> Tóm lại **Hij** (phần tử **hàng i cột j**) chính là **∂^2f/xixj** và với tính
-> symmetric, nó cũng = Hji = ∂^2f/xjxi
+> Tóm lại **Hij** (phần tử **hàng i cột j**) chính là **∂²f/xixj** và với tính
+> symmetric, nó cũng = Hji = ∂²f/xjxi
 
 <br>
 
 <a id="node-ktrbbcq"></a>
 
-###### Hessian là Jacobian của Gradient
+###### Hessian coordinates — corollary: hessian as the Jacobian of the gradient
+<sub>Tọa độ Hessian — hệ quả: hessian là Jacobian của gradient</sub>
 
 <p align="center"><kbd><img src="assets/oizwbltxomb.png" width="80%"></kbd></p>
 
@@ -717,7 +772,8 @@
 
 <a id="node-p6dsnnd"></a>
 
-###### Đạo hàm cấp hai det(A)
+###### det(A) second derivative — setup: first derivative as a linear operator
+<sub>Đạo hàm cấp hai det(A) — thiết lập: đạo hàm cấp một là toán tử tuyến tính</sub>
 
 <p align="center"><kbd><img src="assets/w1rhjf3rzan.png" width="80%"></kbd></p>
 
@@ -773,13 +829,14 @@
 >
 >
 >
-> <=> d' ( det A tr(A⁻¹ dA) ) = f'(A+dA')[dA] - f'(A)[dA]
+> ⇔ d' ( det A tr(A⁻¹ dA) ) = f'(A+dA')[dA] - f'(A)[dA]
 
 <br>
 
 <a id="node-f1iydb0"></a>
 
-###### Vi phân cấp hai định thức
+###### det(A) second derivative — step 1: differential of the determinant factor
+<sub>Đạo hàm cấp hai det(A) — bước 1: vi phân của thừa số định thức</sub>
 
 <p align="center"><kbd><img src="assets/q656hvml87.png" width="80%"></kbd></p>
 
@@ -835,7 +892,8 @@
 
 <a id="node-kpsd53s"></a>
 
-###### Vi phân cấp hai det(A)
+###### det(A) second derivative — step 2: differential of the trace factor
+<sub>Đạo hàm cấp hai det(A) — bước 2: vi phân của thừa số vết</sub>
 
 <p align="center"><kbd><img src="assets/kz23dwmt8po.png" width="80%"></kbd></p>
 
@@ -893,7 +951,8 @@
 
 <a id="node-4secx04"></a>
 
-###### Đạo hàm cấp hai det(A)
+###### det(A) second derivative — step 3: resulting bilinear form and symmetry
+<sub>Đạo hàm cấp hai det(A) — bước 3: dạng song tuyến tính thu được và tính đối xứng</sub>
 
 <p align="center"><kbd><img src="assets/npkao4yx9c.png" width="80%"></kbd></p>
 
@@ -914,7 +973,8 @@
 
 <a id="node-j3elu08"></a>
 
-###### Xấp xỉ bậc hai
+###### Quadratic approximation — concept: second-order Taylor expansion
+<sub>Xấp xỉ bậc hai — khái niệm: khai triển Taylor bậc hai</sub>
 
 <p align="center"><kbd><img src="assets/dcj3pgs333w.png" width="80%"></kbd></p>
 
@@ -942,7 +1002,7 @@
 >
 >
 >
-> (**nếu có các o(||δx||^2** tức là các term bậc cao hơn 2 của δx thì ta có
+> (**nếu có các o(||δx||²** tức là các term bậc cao hơn 2 của δx thì ta có
 > dấu  bằng, nhưng bỏ đi thì ta có approximation, dĩ nhiên với điều kiện
 > δx nhỏ)
 
@@ -950,7 +1010,8 @@
 
 <a id="node-01fmfg0"></a>
 
-###### Phương pháp SQP và Newton
+###### Quadratic approximation — application: newton and SQP optimization methods
+<sub>Xấp xỉ bậc hai — ứng dụng: các phương pháp tối ưu Newton và SQP</sub>
 
 <p align="center"><kbd><img src="assets/pjik15a72sp.png" width="80%"></kbd></p>
 
@@ -962,14 +1023,15 @@
 
 <a id="node-bn2e7xr"></a>
 
-###### Ước lượng ma trận Hessian
+###### Quadratic approximation — application: hessian computational cost and quasi-Newton
+<sub>Xấp xỉ bậc hai — ứng dụng: chi phí tính Hessian và phương pháp quasi-Newton</sub>
 
 <p align="center"><kbd><img src="assets/ishohfi89go.png" width="80%"></kbd></p>
 
 > [!NOTE]
 > cuối cùng gs cho biết việc tính f'' / Hessian thường là rất **tốn kém**
 > ví dụ như hàm f R^n -> scalar thì H là **nxn matrix** như đã biết. Thì
-> nếu n lớn thì n^2 là rất lớn
+> nếu n lớn thì n² là rất lớn
 >
 >
 >
