@@ -41,11 +41,11 @@
 >
 >
 >
-> Trước tiên ông mượn kết quả **μml**, như đã biết, chính là **X̄**, = (Σi Xi) / N. Và gọi nó là **μml^(N)**, tức sample mean từ sample size N.
+> Trước tiên ông mượn kết quả **μml**, như đã biết, chính là **𝐗̄**, = (Σi 𝐗i) / N. Và gọi nó là **μml^(N)**, tức sample mean từ sample size N.
 >
 >
 >
-> **μml**^(N) = **X̄** = (Σi=1:N-1 𝐱i) + 𝐱N\] / N
+> **μml**^(N) = **𝐗̄** = (Σi=1:N-1 𝐱i) + 𝐱N\] / N
 >
 >
 >
@@ -118,15 +118,15 @@
 >
 >
 >
-> Từ stat110 đã học về kì vọng, có bản chất chỉ là weight average các possible value của random variable với weight là xác suất tương ứng. Với biến rời rạc (ví dụ X có các possible value x1,x2,... thì EX = Σi xiP(X=xi)) còn với biến liên tục có pdf f(x) thì EX = ∫xf(x)dx.
+> Từ stat110 đã học về kì vọng, có bản chất chỉ là weight average các possible value của random variable với weight là xác suất tương ứng. Với biến rời rạc (ví dụ 𝐗 có các possible value x1,x2,... thì E𝐗 = Σi xiP(𝐗=xi)) còn với biến liên tục có pdf f(x) thì E𝐗 = ∫xf(x)dx.
 >
 >
 >
-> Thế thì với conditional expectation E\[X|y\], đơn giản cũng chỉ là y chang vậy, chỉ khác là ta sẽ dùng phân phối của X khi đã biết Y=y tức f(x|y) thay vì marginal pdf f(x): E\[X|y\] = ∫xf(x|y)dx. Và với việc Y là random variable, thì cái này cũng là sẽ phụ thuộc giá trị cụ thể của Y, nói cách khác, nó là hàm theo Y, và cũng chính là E\[X|Y\] là một random variable có dạng g(Y) với g(y) = ∫xf(x|y)dx.
+> Thế thì với conditional expectation E\[𝐗|y\], đơn giản cũng chỉ là y chang vậy, chỉ khác là ta sẽ dùng phân phối của 𝐗 khi đã biết Y=y tức f(x|y) thay vì marginal pdf f(x): E\[𝐗|y\] = ∫xf(x|y)dx. Và với việc Y là random variable, thì cái này cũng là sẽ phụ thuộc giá trị cụ thể của Y, nói cách khác, nó là hàm theo Y, và cũng chính là E\[𝐗|Y\] là một random variable có dạng g(Y) với g(y) = ∫xf(x|y)dx.
 >
 >
 >
-> Vậy thì ở đây, E\[Z|θ\] = ∫zfZ(z|θ)dz, và cũng y như vừa nói ở trên, rằng E\[X|y\] là hàm theo y, thì E\[Z|θ\] là hàm theo θ, đặt là f(θ), và người ta gọi cái hàm này là regression function.
+> Vậy thì ở đây, E\[Z|θ\] = ∫zfZ(z|θ)dz, và cũng y như vừa nói ở trên, rằng E\[𝐗|y\] là hàm theo y, thì E\[Z|θ\] là hàm theo θ, đặt là f(θ), và người ta gọi cái hàm này là regression function.
 >
 >
 >
@@ -165,15 +165,15 @@
 >
 >
 >
-> Nếu thấy khó hiểu về conditional variance thì cũng dễ thôi: chỉ cần xuất xứ từ định nghĩa của variance: Ví dụ với random variable X, Var(X) = E\[(X-EX)²\], và ta nên nhớ, (X-EX)², biểu hiện một hàm số áp lên X, là cái hàm sau đây: g(x) = \[x - EX\]² (EX là một contant nào đó). Như vậy (X-EX)² có bản chất chỉ là g(X), là áp hàm g lên X, theo gs Joe luôn nhấn mạnh trong Stat110, khi áp hàm số lên random variable thì ta có một random variable, do đó và Var(X) thật ra chính là kì vọng của cái random variable g(X) này: E\[g(X)\] = E\[(X-EX)²\].
+> Nếu thấy khó hiểu về conditional variance thì cũng dễ thôi: chỉ cần xuất xứ từ định nghĩa của variance: Ví dụ với random variable 𝐗, Var(𝐗) = E\[(𝐗-E𝐗)²\], và ta nên nhớ, (𝐗-E𝐗)², biểu hiện một hàm số áp lên 𝐗, là cái hàm sau đây: g(x) = \[x - E𝐗\]² (E𝐗 là một contant nào đó). Như vậy (𝐗-E𝐗)² có bản chất chỉ là g(𝐗), là áp hàm g lên 𝐗, theo gs Joe luôn nhấn mạnh trong Stat110, khi áp hàm số lên random variable thì ta có một random variable, do đó và Var(𝐗) thật ra chính là kì vọng của cái random variable g(𝐗) này: E\[g(𝐗)\] = E\[(𝐗-E𝐗)²\].
 >
 >
 >
-> Để rồi, LOTUS, nói rằng, thay vì mày phải đi tìm pdf (hàm h(g) nào đó) của g(X), để tính Eg(X) theo định nghĩa: Eg(X) = ∫gh(g)dg, thì nó cho phép ta cứ dùng pdf f(x) của xX: E\[g(X)\] = ∫g(x)f(x)dx
+> Để rồi, LOTUS, nói rằng, thay vì mày phải đi tìm pdf (hàm h(g) nào đó) của g(𝐗), để tính Eg(𝐗) theo định nghĩa: Eg(𝐗) = ∫gh(g)dg, thì nó cho phép ta cứ dùng pdf f(x) của x𝐗: E\[g(𝐗)\] = ∫g(x)f(x)dx
 >
 >
 >
-> = ∫(x-EX)f(x)dx
+> = ∫(x-E𝐗)f(x)dx
 >
 >
 >
@@ -181,19 +181,19 @@
 >
 >
 >
-> Tóm lại tuy biết công thức là Var(X) = E\[(X-EX)²\], nhưng ta hiểu bản chất của nó là kì vọng của biến ngẫu nhiên g(X), và khi tính, ta sẽ dùng pdf của X, f(x) để tính. 
+> Tóm lại tuy biết công thức là Var(𝐗) = E\[(𝐗-E𝐗)²\], nhưng ta hiểu bản chất của nó là kì vọng của biến ngẫu nhiên g(𝐗), và khi tính, ta sẽ dùng pdf của 𝐗, f(x) để tính. 
 >
 >
 >
-> Và nói dài dòng vậy để giúp hiểu cái condition variance là gì. Đơn giản, Var(X|y), chính là kì vọng của random variable g(X), nhưng lần này, distribution của nó, phải là distribution conditioned on Y=y. Tức là, nếu tính theo định nghĩa, ta sẽ đi tìm pdf của g(X) condition Y=y, ví dụ h(g|Y=y) nào đó, rồi tính E\[g(X)|Y=y\] = ∫gh(g|y)dg. Nhưng một lần nữa lotus cho phép ta dùng conditional pdf on Y=y của X, để tính.
+> Và nói dài dòng vậy để giúp hiểu cái condition variance là gì. Đơn giản, Var(𝐗|y), chính là kì vọng của random variable g(𝐗), nhưng lần này, distribution của nó, phải là distribution conditioned on Y=y. Tức là, nếu tính theo định nghĩa, ta sẽ đi tìm pdf của g(𝐗) condition Y=y, ví dụ h(g|Y=y) nào đó, rồi tính E\[g(𝐗)|Y=y\] = ∫gh(g|y)dg. Nhưng một lần nữa lotus cho phép ta dùng conditional pdf on Y=y của 𝐗, để tính.
 >
 >
 >
-> tính E\[g(X)|Y=y\] = ∫g(x)f(x|y)dx
+> tính E\[g(𝐗)|Y=y\] = ∫g(x)f(x|y)dx
 >
 >
 >
-> = ∫(x - E\[X|y\])² f(x|y)dx
+> = ∫(x - E\[𝐗|y\])² f(x|y)dx
 >
 >
 >
@@ -201,11 +201,11 @@
 >
 >
 >
-> Nói tóm lại, Var(X) là kì vọng của biến g(X) = (X-EX)², được tính dựa theo marginal pdf của X: f(x)
+> Nói tóm lại, Var(𝐗) là kì vọng của biến g(𝐗) = (𝐗-E𝐗)², được tính dựa theo marginal pdf của 𝐗: f(x)
 >
 >
 >
-> Còn Var(X|Y) là kì vọng của biến g(X) = (X - E(X|Y))², được tính dựa thep conditional pdf của X: f(x|y)
+> Còn Var(𝐗|Y) là kì vọng của biến g(𝐗) = (𝐗 - E(𝐗|Y))², được tính dựa thep conditional pdf của 𝐗: f(x|y)
 >
 >
 >
@@ -254,7 +254,7 @@
 >
 >
 >
-> Thế thì ta đã nói trong phần trước rằng, nói về phương pháp maximum likelihood là ta đang tìm cách ước lượng (estimate) tham số của một population mà các data được lấy từ đó. Cụ thể là với random sample X1,...Xn iid \~ f(x|θ), ta muốn tìm một statistic W(𝐗) để estimate cho θ, và một cách tiếp cận, đó là dùng W(𝐗) = argmax\_θ L(θ|𝐱), với định nghĩa của hàm L(θ|𝐱) là = f(𝐱|θ), thì W(𝐗) = argmax\_θ f(𝐱|θ). Và với việc nó là ML estimator của θ, ta kí hiệu θ^ml, hay viết θ^ml(𝐗) cũng được để nhớ rằng nó là một statistic - tức một random variable có được bởi việc áp một hàm số lên random sample 𝐗. Ta có θ^ml(𝐗) = argmax\_θ f(𝐱|θ).
+> Thế thì ta đã nói trong phần trước rằng, nói về phương pháp maximum likelihood là ta đang tìm cách ước lượng (estimate) tham số của một population mà các data được lấy từ đó. Cụ thể là với random sample 𝐗1,...𝐗n iid \~ f(x|θ), ta muốn tìm một statistic W(𝐗) để estimate cho θ, và một cách tiếp cận, đó là dùng W(𝐗) = argmax\_θ L(θ|𝐱), với định nghĩa của hàm L(θ|𝐱) là = f(𝐱|θ), thì W(𝐗) = argmax\_θ f(𝐱|θ). Và với việc nó là ML estimator của θ, ta kí hiệu θ^ml, hay viết θ^ml(𝐗) cũng được để nhớ rằng nó là một statistic - tức một random variable có được bởi việc áp một hàm số lên random sample 𝐗. Ta có θ^ml(𝐗) = argmax\_θ f(𝐱|θ).
 >
 >
 >
@@ -310,7 +310,7 @@
 >
 >
 >
-> Thế thì mình hãy tạm bỏ qua cái lim, mà nhìn vào cụm Σi=1:N ∂/∂θ \[ln f(𝐱i|θ)\]. Nếu mình xét cái hàm T(𝐮) sau đây: T(𝐮) = ∂/∂θ \[ln f(𝐮|θ)\], thì khi đem áp nó lên một random variable vector **Xi**, ta sẽ có một random variable mới: T(**Xi**) = ∂/∂θ \[ln f(**Xi**|θ)\]. Khi đó ứng với mỗi random variable trong **X1**, **X2**, ....**XN**, ta sẽ có T1 = T(**X1**), T2 = T(**X2**),...cũng tạo thành một random sample Ti.
+> Thế thì mình hãy tạm bỏ qua cái lim, mà nhìn vào cụm Σi=1:N ∂/∂θ \[ln f(𝐱i|θ)\]. Nếu mình xét cái hàm T(𝐮) sau đây: T(𝐮) = ∂/∂θ \[ln f(𝐮|θ)\], thì khi đem áp nó lên một random variable vector **𝐗i**, ta sẽ có một random variable mới: T(**𝐗i**) = ∂/∂θ \[ln f(**𝐗i**|θ)\]. Khi đó ứng với mỗi random variable trong **𝐗1**, **𝐗2**, ....**𝐗N**, ta sẽ có T1 = T(**𝐗1**), T2 = T(**𝐗2**),...cũng tạo thành một random sample Ti.
 >
 >
 >
@@ -318,7 +318,7 @@
 >
 >
 >
-> Nhớ lại trong Stat110 đã học **Week Law Of Large Number**, với random sample X1,...Xn \~ f(x|θ) với θ là population mean và X̄ là sample mean, WLLN nói rằng ta đã biết, khi N → ∞, Tbar sẽ hội tụ in probability về true population mean của Ti, cũng chính là nói rằng sample mean khi xét ở limit N → ∞ chính là true mean E\[Xi\] = θ.
+> Nhớ lại trong Stat110 đã học **Week Law Of Large Number**, với random sample 𝐗1,...𝐗n \~ f(x|θ) với θ là population mean và 𝐗̄ là sample mean, WLLN nói rằng ta đã biết, khi N → ∞, Tbar sẽ hội tụ in probability về true population mean của Ti, cũng chính là nói rằng sample mean khi xét ở limit N → ∞ chính là true mean E\[𝐗i\] = θ.
 >
 >
 >
@@ -330,11 +330,11 @@
 >
 >
 >
-> ⇔ lim N→∞ {(1/N) Σi=1:N ∂/∂θ \[ln f(𝐗i|θ)\]} = E\[∂/∂θ \[ln f(**Xi**|θ)\], giúp ta hiểu công thức 2.134 ở đâu ra.
+> ⇔ lim N→∞ {(1/N) Σi=1:N ∂/∂θ \[ln f(𝐗i|θ)\]} = E\[∂/∂θ \[ln f(**𝐗i**|θ)\], giúp ta hiểu công thức 2.134 ở đâu ra.
 >
 >
 >
-> Thêm nữa, ta đã biết cái việc giải bài toán MLE, thì điều kiện cần tối ưu bậc nhất giúp giải ra stationary point chính là Σi=1:N ∂/∂θ \[ln f(𝐗i|θ)\], cũng ⇔ (1/N) Σi=1:N ∂/∂θ \[ln f(𝐗i|θ)\] = 0. Thì nếu vậy giá trị của nó khi xét tại limit N → ∞ cũng phải bằng 0. Do đó, điều kiện giải tìm stationary point trở thành tương đương với E\[∂/∂θ \[ln f(**Xi**|θ)\] = 0. Mà như ta đã đặt ∂/∂θ \[ln f(**Xi**|θ) = Ti, = T(**Xi**). Nên ta có điều kiện cần giải là E\[T\] = 0. Và dĩ nhiên E\[T\] là hàm phụ thuộc θ, nên ghi là E\_θ\[T\], hoặc ông Bishop ghi là E\[T|θ\] để áp cái Robbins-Monroes vào, dù rằng cách ghi này hơi khiên cưỡng vì nó có thể khiến ta lầm tưởng θ được xem như random variable, thật sự thì không phải vậy, θ trong bối cảnh bài toán MLE, chắc chắn là fixed unknown, nên đáng lí phải ghi E\_θ\[T\] thôi.
+> Thêm nữa, ta đã biết cái việc giải bài toán MLE, thì điều kiện cần tối ưu bậc nhất giúp giải ra stationary point chính là Σi=1:N ∂/∂θ \[ln f(𝐗i|θ)\], cũng ⇔ (1/N) Σi=1:N ∂/∂θ \[ln f(𝐗i|θ)\] = 0. Thì nếu vậy giá trị của nó khi xét tại limit N → ∞ cũng phải bằng 0. Do đó, điều kiện giải tìm stationary point trở thành tương đương với E\[∂/∂θ \[ln f(**𝐗i**|θ)\] = 0. Mà như ta đã đặt ∂/∂θ \[ln f(**𝐗i**|θ) = Ti, = T(**𝐗i**). Nên ta có điều kiện cần giải là E\[T\] = 0. Và dĩ nhiên E\[T\] là hàm phụ thuộc θ, nên ghi là E\_θ\[T\], hoặc ông Bishop ghi là E\[T|θ\] để áp cái Robbins-Monroes vào, dù rằng cách ghi này hơi khiên cưỡng vì nó có thể khiến ta lầm tưởng θ được xem như random variable, thật sự thì không phải vậy, θ trong bối cảnh bài toán MLE, chắc chắn là fixed unknown, nên đáng lí phải ghi E\_θ\[T\] thôi.
 >
 >
 >
@@ -350,27 +350,27 @@
 >
 >
 >
-> Này nhé, nếu ta có X \~ f(x|θ), và ta coi θ như fixed & unknown. Cái hàm pdf của x, thực ra có thể ghi là f\_θ(x) cũng được. Khi đó dùng định nghĩa EX, ta có EX = ∫x f\_θ(x)dx, thì cái này là hàm theo θ. Trong sách toán thống kê xác suất, khi ko muốn nhắc đến việc đây là hàm của θ, người ta có thể chỉ ghi E\[X\], còn khi muốn nhấn mạnh nó là hàm của θ, người ta ghi là E\_θ\[X\]. (chữ θ ở dưới chân E), dĩ nhiên nó là hàm theo θ, có thể đặt là g(θ)
+> Này nhé, nếu ta có 𝐗 \~ f(x|θ), và ta coi θ như fixed & unknown. Cái hàm pdf của x, thực ra có thể ghi là f\_θ(x) cũng được. Khi đó dùng định nghĩa E𝐗, ta có E𝐗 = ∫x f\_θ(x)dx, thì cái này là hàm theo θ. Trong sách toán thống kê xác suất, khi ko muốn nhắc đến việc đây là hàm của θ, người ta có thể chỉ ghi E\[𝐗\], còn khi muốn nhấn mạnh nó là hàm của θ, người ta ghi là E\_θ\[𝐗\]. (chữ θ ở dưới chân E), dĩ nhiên nó là hàm theo θ, có thể đặt là g(θ)
 >
 >
 >
-> Vậy tương tự, giả sử ta thay cái kí hiệu θ bởi y, để có X \~ f(x|y), hay f_y(x), thì kì vọng của X sẽ kí hiệu là E_y\[X\], dĩ nhiên tương tự, nó là hàm theo y, có thể đặt là g(y)
+> Vậy tương tự, giả sử ta thay cái kí hiệu θ bởi y, để có 𝐗 \~ f(x|y), hay f_y(x), thì kì vọng của 𝐗 sẽ kí hiệu là E_y\[𝐗\], dĩ nhiên tương tự, nó là hàm theo y, có thể đặt là g(y)
 >
 >
 >
-> Tiếp, nếu ta lại coi y chỉ là một possible value của một random variable Y nào đó, lúc này, cái pdf f_y(x), hay f(x|y) trở thành conditional pdf. Và sự khác biệt là: Với y, hay θ trong hai case trên, thì nó được coi là fixed, và unknown, chỉ vì ta chưa biết giá trị của nó thôi (chứ nó chỉ có một giá trị cố định nào đó, dẫn đến pdf của X chỉ là một hàm cố định nào đó thôi), nên khi tính kì vọng của X, ta sẽ phụ thuộc vào nó, để kết quả là function của y, hay θ (g(y) hay g(θ)).
+> Tiếp, nếu ta lại coi y chỉ là một possible value của một random variable Y nào đó, lúc này, cái pdf f_y(x), hay f(x|y) trở thành conditional pdf. Và sự khác biệt là: Với y, hay θ trong hai case trên, thì nó được coi là fixed, và unknown, chỉ vì ta chưa biết giá trị của nó thôi (chứ nó chỉ có một giá trị cố định nào đó, dẫn đến pdf của 𝐗 chỉ là một hàm cố định nào đó thôi), nên khi tính kì vọng của 𝐗, ta sẽ phụ thuộc vào nó, để kết quả là function của y, hay θ (g(y) hay g(θ)).
 >
 >
 >
-> Còn một khi ta đã coi y là một possible value của random variable, thì giá trị của nó ko còn fixed unknown nữa, mà nó là random variable. Lúc này, tùy vào giá trị của Y, mà pdf của X sẽ khác, tức là f(x|y) sẽ là hàm số phụ thuộc Y. Nên đây gọi là conditional pdf của X given Y. Để từ đó, kì vọng của X, vẫn là hàm phụ thuộc y, nhưng bản chất nó khác case trên ở chỗ, ở case trên, ta hiểu E_y\[X\], hay E\_θ\[X\] là con số cố định nào đó, chẳng qua chưa biết θ, hay y là gì để mà ráp vào thôi, còn ở đây kì vọng của X sẽ là con số có thể mang nhiều giá trị khác nhau, tùy vào ông Y có giá trị là gì. Thành ra người ta ko kí hiệu f_y(x) (cũng ám chỉ hàm này phụ thuộc y, nhưng mang ý nghĩa y là param có giá trị fixed, unknown) mà kí hiệu f(x|y) (cũng ám chỉ hàm này phụ thuộc y, nhưng nó hàm ý rằng y có giá trị thay đổi). Và tương ứng, ta cũng không chỉ ghi kì vọng của X là E_y\[X\], mà kí hiệu là E\[X|y\].
+> Còn một khi ta đã coi y là một possible value của random variable, thì giá trị của nó ko còn fixed unknown nữa, mà nó là random variable. Lúc này, tùy vào giá trị của Y, mà pdf của 𝐗 sẽ khác, tức là f(x|y) sẽ là hàm số phụ thuộc Y. Nên đây gọi là conditional pdf của 𝐗 given Y. Để từ đó, kì vọng của 𝐗, vẫn là hàm phụ thuộc y, nhưng bản chất nó khác case trên ở chỗ, ở case trên, ta hiểu E_y\[𝐗\], hay E\_θ\[𝐗\] là con số cố định nào đó, chẳng qua chưa biết θ, hay y là gì để mà ráp vào thôi, còn ở đây kì vọng của 𝐗 sẽ là con số có thể mang nhiều giá trị khác nhau, tùy vào ông Y có giá trị là gì. Thành ra người ta ko kí hiệu f_y(x) (cũng ám chỉ hàm này phụ thuộc y, nhưng mang ý nghĩa y là param có giá trị fixed, unknown) mà kí hiệu f(x|y) (cũng ám chỉ hàm này phụ thuộc y, nhưng nó hàm ý rằng y có giá trị thay đổi). Và tương ứng, ta cũng không chỉ ghi kì vọng của 𝐗 là E_y\[𝐗\], mà kí hiệu là E\[𝐗|y\].
 >
 >
 >
-> Và lúc này E\[X|Y\], là hàm theo Y, nên nó là random variable, thành ra ta nhớ trong Adam's Law, có cái vụ E\[E\[X|Y\]\] là vì vậy: vì E\[X|Y\] chính là một random variable, có được nhờ áp hàm E\[X|y\] vào random variable Y, nên ta mới có thể nói về kì vọng của nó: E\[E\[X|Y\]\]. Chứ còn nếu chỉ là E_y\[X\], thì nó chỉ là con số fixed nào đó, chứ ko phải random variable.
+> Và lúc này E\[𝐗|Y\], là hàm theo Y, nên nó là random variable, thành ra ta nhớ trong Adam's Law, có cái vụ E\[E\[𝐗|Y\]\] là vì vậy: vì E\[𝐗|Y\] chính là một random variable, có được nhờ áp hàm E\[𝐗|y\] vào random variable Y, nên ta mới có thể nói về kì vọng của nó: E\[E\[𝐗|Y\]\]. Chứ còn nếu chỉ là E_y\[𝐗\], thì nó chỉ là con số fixed nào đó, chứ ko phải random variable.
 >
 >
 >
-> Cuối cùng, nhức đầu ở chỗ khi người ta viết X \~ f(x|θ), thì có khi họ đang nói θ là fixed nhưng có khi họ đang theo Bayesian mà nói θ là random variable. Thành ra dễ gây confused nếu không để ý. Do đó có khi ghi E\[X|θ\], có khi ghi E\_θ\[X\] thì phải hiểu khi ghi E\[X|θ\] thì có thể đang nói về random variable hoặc chỉ là fixed number phụ thuộc θ.
+> Cuối cùng, nhức đầu ở chỗ khi người ta viết 𝐗 \~ f(x|θ), thì có khi họ đang nói θ là fixed nhưng có khi họ đang theo Bayesian mà nói θ là random variable. Thành ra dễ gây confused nếu không để ý. Do đó có khi ghi E\[𝐗|θ\], có khi ghi E\_θ\[𝐗\] thì phải hiểu khi ghi E\[𝐗|θ\] thì có thể đang nói về random variable hoặc chỉ là fixed number phụ thuộc θ.
 >
 >
 >
@@ -378,7 +378,7 @@
 >
 >
 >
-> Vậy thì khi ta có T(X) = ∂/∂θ ln f(X|θ), thì kì vọng của T cũng có thể kí hiệu là E\[T|θ\]
+> Vậy thì khi ta có T(𝐗) = ∂/∂θ ln f(𝐗|θ), thì kì vọng của T cũng có thể kí hiệu là E\[T|θ\]
 >
 >
 >
@@ -421,7 +421,7 @@
 >
 >
 >
-> (T = T(X) = ∂/∂μ \[ln f(X|μ)\]).
+> (T = T(𝐗) = ∂/∂μ \[ln f(𝐗|μ)\]).
 >
 >
 >
@@ -441,11 +441,11 @@
 >
 >
 >
-> Thế thì T = T(X) = ∂/∂μ \[ln f(X|μ)\]) thì
+> Thế thì T = T(𝐗) = ∂/∂μ \[ln f(𝐗|μ)\]) thì
 >
 >
 >
-> t(μML^(N-1)) sẽ là ∂/∂μ \[ln f(X|μ)\]) | μ = μML
+> t(μML^(N-1)) sẽ là ∂/∂μ \[ln f(𝐗|μ)\]) | μ = μML
 >
 >
 >
@@ -497,7 +497,7 @@
 >
 >
 >
-> μML^(N) = μML^(N-1) + a_N-1 (1/σ²)(x - μML) với ý nghĩa là, gỉa sử ta đang có μML = μML^(N-1). Và data mới xuất hiện X = xN. Ta sẽ dùng nó để ráp vào công thức để tính μML mới (μML^(N)).
+> μML^(N) = μML^(N-1) + a_N-1 (1/σ²)(x - μML) với ý nghĩa là, gỉa sử ta đang có μML = μML^(N-1). Và data mới xuất hiện 𝐗 = xN. Ta sẽ dùng nó để ráp vào công thức để tính μML mới (μML^(N)).
 >
 >
 >
