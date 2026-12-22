@@ -85,7 +85,7 @@
 >
 >
 >
-> Và Xét \[𝚽(𝚽ᵀ𝚽)⁻¹ 𝚽ᵀ\]ᵀ, dùng rule (AB)ᵀ = Bᵀ Aᵀ:
+> Và 𝐗ét \[𝚽(𝚽ᵀ𝚽)⁻¹ 𝚽ᵀ\]ᵀ, dùng rule (AB)ᵀ = Bᵀ Aᵀ:
 >
 >
 >
@@ -264,11 +264,11 @@
 >
 >
 >
-> Xét c1(x\*) &gt; 0, thì từ complemetary condition ta suy ra λ\*1 = 0, khiến stationary condition trở thành ∇f(x\*) = 0 → chính là điều kiện của case 1 hồi nãy.
+> 𝐗ét c1(x\*) &gt; 0, thì từ complemetary condition ta suy ra λ\*1 = 0, khiến stationary condition trở thành ∇f(x\*) = 0 → chính là điều kiện của case 1 hồi nãy.
 >
 >
 >
-> Xét c1(x\*) = 0, thì stationary condition chính là điều kiện của case 2 hồi nãy.
+> 𝐗ét c1(x\*) = 0, thì stationary condition chính là điều kiện của case 2 hồi nãy.
 >
 >
 >
@@ -284,7 +284,7 @@
 >
 >
 >
-> Xét bài toán 1: minimize (over 𝐰) (1/2 E_D(𝐰) + (λ/2) Σj |wj|^q, đây là bài toán unconstraint nên điều kiện cần tối ưu bậc nhất đơn giản là: gradient của objective = 0:
+> 𝐗ét bài toán 1: minimize (over 𝐰) (1/2 E_D(𝐰) + (λ/2) Σj |wj|^q, đây là bài toán unconstraint nên điều kiện cần tối ưu bậc nhất đơn giản là: gradient của objective = 0:
 >
 >
 >
@@ -675,7 +675,7 @@
 >
 >
 >
-> Xét tiếp cái kì vọng trong tổng của cụm thứ hai:
+> 𝐗ét tiếp cái kì vọng trong tổng của cụm thứ hai:
 >
 >
 >
@@ -683,7 +683,7 @@
 >
 >
 >
-> Xét cái tổng trước và tự hiểu là i chạy từ 1 tới D:
+> 𝐗ét cái tổng trước và tự hiểu là i chạy từ 1 tới D:
 >
 >
 >
@@ -803,7 +803,7 @@
 >
 >
 >
-> Xong ta thay **xi** = 𝐱i + **ε**i vì đề nói ta add noise εi vào
+> 𝐗ong ta thay **xi** = 𝐱i + **ε**i vì đề nói ta add noise εi vào
 >
 >
 >
@@ -815,7 +815,7 @@
 >
 >
 >
-> Dùng tính tuyến tính của kì vọng nhiều lần, tuy dài nhưng cơ bản chỉ là xoay quanh tính tuyến tính, nói rằng nếu X là random variable, α, β là constant thì E\[αX + β\] = αEX + β
+> Dùng tính tuyến tính của kì vọng nhiều lần, tuy dài nhưng cơ bản chỉ là xoay quanh tính tuyến tính, nói rằng nếu 𝐗 là random variable, α, β là constant thì E\[α𝐗 + β\] = αE𝐗 + β
 >
 >
 >
@@ -1024,7 +1024,7 @@
 >
 >
 >
-> Quy ước: Xuyên suốt repo này để khỏi gõ Latext rườm ra, mình gõ thường và quy ước nhau T nếu đứng sau matrix 𝐖 tự hiểu là **"W** **tranpose"**. Còn 𝐓, hay T1, T2,...là chỉ random variable
+> Quy ước: 𝐗uyên suốt repo này để khỏi gõ Latext rườm ra, mình gõ thường và quy ước nhau T nếu đứng sau matrix 𝐖 tự hiểu là **"W** **tranpose"**. Còn 𝐓, hay T1, T2,...là chỉ random variable
 >
 >
 >
@@ -1036,7 +1036,7 @@
 >
 >
 >
-> Đầu tiên nên nói vài lời liên hệ với bài toán point estimation của Statistical Inference Casella để: Trong chapter 9, ta học về point estimation, với vấn đề đặt ra là, giả sử ta có một observed value 𝐱 của random sample 𝐗 = (X1,..Xn) với Xi \~ f(x|θ), làm sao để estimate θ. Đây gọi là bài toán point estimation, vì nhiệm vụ là đi xây dựng một hàm số của sample W(𝐗) (gọi là estimator) để lắp giá trị quan sát được của 𝐗 vào thì ta có W(𝐱) là estimate cho θ.
+> Đầu tiên nên nói vài lời liên hệ với bài toán point estimation của Statistical Inference Casella để: Trong chapter 9, ta học về point estimation, với vấn đề đặt ra là, giả sử ta có một observed value 𝐱 của random sample 𝐗 = (𝐗1,..𝐗n) với 𝐗i \~ f(x|θ), làm sao để estimate θ. Đây gọi là bài toán point estimation, vì nhiệm vụ là đi xây dựng một hàm số của sample W(𝐗) (gọi là estimator) để lắp giá trị quan sát được của 𝐗 vào thì ta có W(𝐱) là estimate cho θ.
 >
 >
 >
@@ -1056,7 +1056,7 @@
 >
 >
 >
-> Thành ra bài toán tìm θ^ML sẽ là maximize\_θ f(𝐱|θ). Và với tính iid, các random sample X1,..Xn đều mutually independent, và identically distributed, tức là có cùng distributoin. Thành ra f(𝐱|θ) có thể tách thành tích các marginal pdf (y như X, Y độc lập thì fX,Y(x,y) = fX(x) fY(y) và fX, fY lại là cùng một hàm pdf): f(𝐱|θ) = Πi=1:n f(xi|θ)
+> Thành ra bài toán tìm θ^ML sẽ là maximize\_θ f(𝐱|θ). Và với tính iid, các random sample 𝐗1,..𝐗n đều mutually independent, và identically distributed, tức là có cùng distributoin. Thành ra f(𝐱|θ) có thể tách thành tích các marginal pdf (y như 𝐗, Y độc lập thì f𝐗,Y(x,y) = f𝐗(x) fY(y) và f𝐗, fY lại là cùng một hàm pdf): f(𝐱|θ) = Πi=1:n f(xi|θ)
 >
 >
 >
@@ -1064,7 +1064,7 @@
 >
 >
 >
-> Tuy nhiên, với bối cảnh ta cần đưa ra hàm dự đoán t từ một input x đã biết chứ không phải là đi xây một generative model giúp sampling ra các giá trị t,X mới, nó sẽ là bài toán khác. Nên ta sẽ COI 𝐗 NHƯ FIX, VÀ chỉ coi T là random variable thôi. Nên bài toán trở thành ta có random sample sẽ là 𝐓|𝐱1,..𝐱N = 𝐓1|𝐱1, 𝐓2|𝐱2,....𝐓n|𝐱n có observed data là 𝐭|𝐱1,..𝐱N = 𝐭1|𝐱1,...𝐭N|𝐱N. Đeo theo 𝐱 chỉ là thể hiện sự phụ thuộc của 𝐭 vào từng 𝐱, chứ không có gì phức tạp cứ coi như ta có random sample 𝐓 = (𝐓1,...𝐓n) với observed data 𝐭 = (𝐭1,....𝐭n) (cho giống setup của bài toán thống kê suy luận ở trên, để ta thấy cách làm thật ra là y như nhau, nhờ đó thấy bài toán machine learning này chỉ là bài toán point estimation của statistial inference)
+> Tuy nhiên, với bối cảnh ta cần đưa ra hàm dự đoán t từ một input x đã biết chứ không phải là đi xây một generative model giúp sampling ra các giá trị t,𝐗 mới, nó sẽ là bài toán khác. Nên ta sẽ COI 𝐗 NHƯ FI𝐗, VÀ chỉ coi T là random variable thôi. Nên bài toán trở thành ta có random sample sẽ là 𝐓|𝐱1,..𝐱N = 𝐓1|𝐱1, 𝐓2|𝐱2,....𝐓n|𝐱n có observed data là 𝐭|𝐱1,..𝐱N = 𝐭1|𝐱1,...𝐭N|𝐱N. Đeo theo 𝐱 chỉ là thể hiện sự phụ thuộc của 𝐭 vào từng 𝐱, chứ không có gì phức tạp cứ coi như ta có random sample 𝐓 = (𝐓1,...𝐓n) với observed data 𝐭 = (𝐭1,....𝐭n) (cho giống setup của bài toán thống kê suy luận ở trên, để ta thấy cách làm thật ra là y như nhau, nhờ đó thấy bài toán machine learning này chỉ là bài toán point estimation của statistial inference)
 >
 >
 >
@@ -1132,7 +1132,7 @@
 >
 >
 >
-> Xét hàm objective, dùng tính chát hàm ln: ln của tích = tổng của ln:
+> 𝐗ét hàm objective, dùng tính chát hàm ln: ln của tích = tổng của ln:
 >
 >
 >
@@ -1152,7 +1152,7 @@
 >
 >
 >
-> (Xem link tới note của phần nói về pdf hàm D-dimensional normal)
+> (𝐗em link tới note của phần nói về pdf hàm D-dimensional normal)
 >
 >
 >
@@ -1352,7 +1352,7 @@
 >
 >
 >
-> Tới đây dùng kiến thức tr(𝐗T 𝐘) chính là 𝐗 . 𝐘 (inner product của hai matrix X và Y) (xem link tới bài giảng của MIT 18s096) do đó ở trên chính là
+> Tới đây dùng kiến thức tr(𝐗T 𝐘) chính là 𝐗 . 𝐘 (inner product của hai matrix 𝐗 và Y) (xem link tới bài giảng của MIT 18s096) do đó ở trên chính là
 >
 >
 >
@@ -1441,7 +1441,7 @@
 >
 > Bài viết rất xuất sắc và chi tiết trong việc giải thích bản chất thống kê cũng như biến đổi vi phân ma trận cực kỳ chuẩn xác để tìm ra W_ML. Tuy nhiên, bạn mới chỉ hoàn thành phần 1 mà chưa giải quyết yêu cầu thứ hai của đề bài là chứng minh công thức ước lượng MLE cho ma trận hiệp biến Γ.
 
-**🔗 See also:** [MLE for w — (2/2): gradient and stationary point](./311_maximum_likelihood_and_least_squares.md#node-ogc31vz) · [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj) · [Gradient hàm ma trận *(MIT 18S096 Matrix Calculus for ML)*](../mit_18s096_matrix_calculus_for_ml/lec_4_part_1_gradient_and_inner_products_in_other_vector_spaces.md#node-pkow4ed)
+**🔗 See also:** [MLE for w — (2/2): gradient and stationary point](./311_maximum_likelihood_and_least_squares.md#node-ogc31vz) · [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj) · [Gradient of xᵀAy — derivation (2/2): identifying the gradient xyᵀ *(MIT 18S096 Matrix Calculus for ML)*](../mit_18s096_matrix_calculus_for_ml/lec_4_part_1_gradient_and_inner_products_in_other_vector_spaces.md#node-pkow4ed)
 
 <br>
 
@@ -1579,7 +1579,7 @@
 >
 >
 >
-> Xét riêng cụm Σn (tn-𝐰ᵀΦ(𝐱n))² chút xíu:
+> 𝐗ét riêng cụm Σn (tn-𝐰ᵀΦ(𝐱n))² chút xíu:
 >
 >
 >
@@ -1848,7 +1848,7 @@
 >
 >
 >
-> Xét cục đầu tiên bên vế phải: 𝐮iᵀ \[d/dα λi\] 𝐮i, để ý vì như đã nói ở trên λi là hàm scalar-scalar của α, nên d/dα λi cũng là scalar, do đó ta di chuyển nó tự do, đưa lên trước, để thành \[d/dα λi\] 𝐮iᵀ𝐮i. Tương tự với cục thứ hai vế phải, cũng đưa scalar λi lên trước
+> 𝐗ét cục đầu tiên bên vế phải: 𝐮iᵀ \[d/dα λi\] 𝐮i, để ý vì như đã nói ở trên λi là hàm scalar-scalar của α, nên d/dα λi cũng là scalar, do đó ta di chuyển nó tự do, đưa lên trước, để thành \[d/dα λi\] 𝐮iᵀ𝐮i. Tương tự với cục thứ hai vế phải, cũng đưa scalar λi lên trước
 >
 >
 >
@@ -1856,7 +1856,7 @@
 >
 >
 >
-> Xét 𝐮iᵀ𝐀 (d/dα 𝐮i). Để ý tiếp đây là scalar, vì sao: Vì 𝐮i là scalar → vector function, nên đạo hàm đối với α sẽ là vector. Nên 𝐮iᵀ𝐀 (d/dα 𝐮i) chính là có dạng vector 𝐱ᵀ𝐀𝐲, chính là một scalar. Do đó ta có thể transpose nó tùy ý (với scalar thì chuyển vị cũng là chính nó: aᵀ = a)
+> 𝐗ét 𝐮iᵀ𝐀 (d/dα 𝐮i). Để ý tiếp đây là scalar, vì sao: Vì 𝐮i là scalar → vector function, nên đạo hàm đối với α sẽ là vector. Nên 𝐮iᵀ𝐀 (d/dα 𝐮i) chính là có dạng vector 𝐱ᵀ𝐀𝐲, chính là một scalar. Do đó ta có thể transpose nó tùy ý (với scalar thì chuyển vị cũng là chính nó: aᵀ = a)
 >
 >
 >
