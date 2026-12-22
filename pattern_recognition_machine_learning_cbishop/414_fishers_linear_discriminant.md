@@ -587,7 +587,7 @@
 >
 >
 >
-> Cơ sở biện minh cho giả định này là: Xét 𝐰ᵀ𝐱, = Σi=1:D wixi có thể xem như là tổng của ui: Σi ui với ui = wixi.
+> Cơ sở biện minh cho giả định này là: 𝐗ét 𝐰ᵀ𝐱, = Σi=1:D wixi có thể xem như là tổng của ui: Σi ui với ui = wixi.
 >
 >
 >
@@ -603,11 +603,11 @@
 >
 >
 >
-> Nếu ta có random sample X1,...Xn có mean EX = μ, variance Var(X) = σ² thì sample mean X̄ sẽ có tính chất: √n(X̄ - μ)/σ → (d) n(0,1).
+> Nếu ta có random sample 𝐗1,...𝐗n có mean E𝐗 = μ, variance Var(𝐗) = σ² thì sample mean 𝐗̄ sẽ có tính chất: √n(𝐗̄ - μ)/σ → (d) n(0,1).
 >
 >
 >
-> Như vậy có nghĩa là, khi n lớn ta có thể coi như √n(X̄ - μ)/σ là một Z \~ n(0,1), tương đương X̄ \~ 𝒩(μ, σ²/n).
+> Như vậy có nghĩa là, khi n lớn ta có thể coi như √n(𝐗̄ - μ)/σ là một Z \~ n(0,1), tương đương 𝐗̄ \~ 𝒩(μ, σ²/n).
 >
 >
 >
@@ -619,7 +619,7 @@
 >
 >
 >
-> random sample size n 𝐗 = \[X1,....Xn\]ᵀ, iid independent identically distribiuted Xi \~ f(x|θ)
+> random sample size n 𝐗 = \[𝐗1,....𝐗n\]ᵀ, iid independent identically distribiuted 𝐗i \~ f(x|θ)
 >
 >
 >
