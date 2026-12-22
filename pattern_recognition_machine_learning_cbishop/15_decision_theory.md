@@ -112,7 +112,7 @@
 >
 >
 >
-> Có thể hiểu ý này, vì xuyên suốt cuốn Statistical Inference của Casella, mình chính là deal với bài toán này: cho random sample 𝐗 = (X1,...Xn) \~ f(𝐱|θ) thì mục tiêu của ta là suy đoán giá trị của θ, tham số chi phối phân phối xác suất của 𝐗, và 3 bài toán lớn là
+> Có thể hiểu ý này, vì xuyên suốt cuốn Statistical Inference của Casella, mình chính là deal với bài toán này: cho random sample 𝐗 = (𝐗1,...𝐗n) \~ f(𝐱|θ) thì mục tiêu của ta là suy đoán giá trị của θ, tham số chi phối phân phối xác suất của 𝐗, và 3 bài toán lớn là
 >
 >
 >
@@ -340,7 +340,7 @@
 >
 >
 >
-> Để thực hiện bước phân loại, ta cũng sẽ muốn một cái decision rule, cũng giống như hypothesis test, ta cũng sẽ cần một cái function, để nhận vào x, và trả ra kết quả là predict là class nào. Khi đó nó cũng sẽ chia range X thành các vùng, gọi là **DECISION REGIONS**
+> Để thực hiện bước phân loại, ta cũng sẽ muốn một cái decision rule, cũng giống như hypothesis test, ta cũng sẽ cần một cái function, để nhận vào x, và trả ra kết quả là predict là class nào. Khi đó nó cũng sẽ chia range 𝐗 thành các vùng, gọi là **DECISION REGIONS**
 >
 >
 >
@@ -428,27 +428,27 @@
 >
 >
 >
-> Để thấy bước tiếp theo quen thuộc ta nhớ trong Casella hay Stat110, khi xét joint distribution của X,Y f(x,y), và xét xác suát của event X ∈ A, Y ∈ B, ta sẽ lấy tích phân ∫A∫B f(x,y)dxdy.
+> Để thấy bước tiếp theo quen thuộc ta nhớ trong Casella hay Stat110, khi xét joint distribution của 𝐗,Y f(x,y), và xét xác suát của event 𝐗 ∈ A, Y ∈ B, ta sẽ lấy tích phân ∫A∫B f(x,y)dxdy.
 >
 >
 >
-> P(X ∈ A, Y ∈ B) = ∫\_A ∫\_B f(x,y)dxdy
+> P(𝐗 ∈ A, Y ∈ B) = ∫\_A ∫\_B f(x,y)dxdy
 >
 >
 >
-> Với X, Y là discrete, công thức tương đương sẽ là:
+> Với 𝐗, Y là discrete, công thức tương đương sẽ là:
 >
 >
 >
-> P(X ∈ A, Y ∈ B) = Σ\_{x ∈ A} Σ\_{y ∈ B} P(X=x, Y=y)
+> P(𝐗 ∈ A, Y ∈ B) = Σ\_{x ∈ A} Σ\_{y ∈ B} P(𝐗=x, Y=y)
 >
 >
 >
-> Nếu X discrete và Y continuous thì công thức sẽ là
+> Nếu 𝐗 discrete và Y continuous thì công thức sẽ là
 >
 >
 >
-> P(X ∈ A, Y ∈ B) = Σ\_{x ∈ A} ∫\_B f(x,y)dx
+> P(𝐗 ∈ A, Y ∈ B) = Σ\_{x ∈ A} ∫\_B f(x,y)dx
 >
 >
 >
@@ -595,7 +595,7 @@
 >
 >
 >
-> X,Y f(x,y): ∫f(x,y)dx = f(y)
+> 𝐗,Y f(x,y): ∫f(x,y)dx = f(y)
 >
 >
 >
@@ -756,7 +756,7 @@
 >
 >
 >
-> Xác suất của event "phân loại" sai, như vừa phân tích được tính bởi
+> 𝐗ác suất của event "phân loại" sai, như vừa phân tích được tính bởi
 >
 >
 >
@@ -1025,7 +1025,7 @@
 >
 >
 >
-> Dùng VarX = EX² - (EX)² ⇨ Var\[W(𝐗) - θ\] = E\[(W(𝐗) - θ)²\] - (E\[W(𝐗) - θ\])²
+> Dùng Var𝐗 = E𝐗² - (E𝐗)² ⇨ Var\[W(𝐗) - θ\] = E\[(W(𝐗) - θ)²\] - (E\[W(𝐗) - θ\])²
 >
 >
 >
@@ -1125,11 +1125,11 @@
 >
 >
 >
-> Chỗ này cần nói rõ cho dễ hiểu: Định nghĩa của loss, luôn gắn với một action. Với point estimator, loss kí hiệu là L(δ(𝐗), θ), để rồi nó là một random variable, mà khi nhận giá trị 𝐗 = 𝐱, kéo theo δ(𝐗) mang giá trị estimate cho θ: δ(𝐱) (là một action), kéo theo phát sinh loss L(δ(𝐱), 𝛉) từ action này. Và vì L(δ(𝐗), θ) là random variable, nên risk = lấy kì vọng, chính là dựa trên distribution của cái thằng L này, và truy nguyên nguòn gốc thì c**ũng chỉ là xuất phát từ distribution của X**: f(𝐱|θ), do đó risk mới là hàm phụ thuộc θ.
+> Chỗ này cần nói rõ cho dễ hiểu: Định nghĩa của loss, luôn gắn với một action. Với point estimator, loss kí hiệu là L(δ(𝐗), θ), để rồi nó là một random variable, mà khi nhận giá trị 𝐗 = 𝐱, kéo theo δ(𝐗) mang giá trị estimate cho θ: δ(𝐱) (là một action), kéo theo phát sinh loss L(δ(𝐱), 𝛉) từ action này. Và vì L(δ(𝐗), θ) là random variable, nên risk = lấy kì vọng, chính là dựa trên distribution của cái thằng L này, và truy nguyên nguòn gốc thì c**ũng chỉ là xuất phát từ distribution của 𝐗**: f(𝐱|θ), do đó risk mới là hàm phụ thuộc θ.
 >
 >
 >
-> Tương tự, với interval estimator, thì action là một interval C(𝐱), loss L(C(𝐗), θ) cũng là random variable, mà yếu tố random của nó đến từ C(𝐗). Khi quan sát 𝐗 = 𝐱, C(𝐗) mang giá trị C(𝐱), thì nó mang ý nghĩa là một action được đưa ra: một interval được dự đoán sẽ chứa θ, và với action đó, phát sinh loss: L(C(𝐱), θ). Nên lấy kì vọng cái này để có risk, thì ta sẽ dựa trên **distribution của C(X)**, tất nhiên, C(𝐗), nếu là random interval, thì cũng sẽ được cấu thành bởi hai random variable L(𝐗), U(𝐗), nên tương tự, cũng chỉ là xuất phát từ distribution của 𝐗
+> Tương tự, với interval estimator, thì action là một interval C(𝐱), loss L(C(𝐗), θ) cũng là random variable, mà yếu tố random của nó đến từ C(𝐗). Khi quan sát 𝐗 = 𝐱, C(𝐗) mang giá trị C(𝐱), thì nó mang ý nghĩa là một action được đưa ra: một interval được dự đoán sẽ chứa θ, và với action đó, phát sinh loss: L(C(𝐱), θ). Nên lấy kì vọng cái này để có risk, thì ta sẽ dựa trên **distribution của C(𝐗)**, tất nhiên, C(𝐗), nếu là random interval, thì cũng sẽ được cấu thành bởi hai random variable L(𝐗), U(𝐗), nên tương tự, cũng chỉ là xuất phát từ distribution của 𝐗
 >
 >
 >
@@ -1189,11 +1189,11 @@
 >
 >
 >
-> Khi θ ∈ Θ0: R = cI × P\_θ(𝐗 ∈ R) + 0 × P\_θ(X ∈ Rc) = cI × β(θ)
+> Khi θ ∈ Θ0: R = cI × P\_θ(𝐗 ∈ R) + 0 × P\_θ(𝐗 ∈ Rc) = cI × β(θ)
 >
 >
 >
-> Khi θ ∈ Θ0c: R = 0 × P\_θ(𝐗 ∈ R) + cII × P\_θ(X ∈ Rc) = cII × (1 - β(θ))
+> Khi θ ∈ Θ0c: R = 0 × P\_θ(𝐗 ∈ R) + cII × P\_θ(𝐗 ∈ Rc) = cII × (1 - β(θ))
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
@@ -1328,7 +1328,7 @@
 >
 >
 >
-> Để rồi ta sẽ thấy **CHÍNH XÁC LÀ** **NGÀI BISHOP ĐANG TÍNH BAYES RISK** (tính **kì vọng của loss (tổng loss) trên joint distribution của** T **và** 𝐗)
+> Để rồi ta sẽ thấy **CHÍNH 𝐗ÁC LÀ** **NGÀI BISHOP ĐANG TÍNH BAYES RISK** (tính **kì vọng của loss (tổng loss) trên joint distribution của** T **và** 𝐗)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
@@ -1449,15 +1449,15 @@
 >
 >
 >
-> E\[X\] = weighted average. x1, x2, x3. E\[X\] = ∫xfX(x)dx
+> E\[𝐗\] = weighted average. x1, x2, x3. E\[𝐗\] = ∫xf𝐗(x)dx
 >
 >
 >
-> Y = g(X), EY = ∫g(x)fX(x)dx (theo LOTUS)
+> Y = g(𝐗), EY = ∫g(x)f𝐗(x)dx (theo LOTUS)
 >
 >
 >
-> Từ đó giúp ta thấy rõ, việc tính cái kì vọng của cái biến ngẫu nhiên Loss này, đơn giản là dùng LOTUS (2D LOTUS: Z=g(X,Y), EZ = ∫∫g(x,y)f(x,y)dxdy)
+> Từ đó giúp ta thấy rõ, việc tính cái kì vọng của cái biến ngẫu nhiên Loss này, đơn giản là dùng LOTUS (2D LOTUS: Z=g(𝐗,Y), EZ = ∫∫g(x,y)f(x,y)dxdy)
 >
 >
 >
@@ -1489,7 +1489,7 @@
 >
 >
 >
-> Xét Σk Σj Lkj 𝐈\_(Ci = Ck) 𝐈\_(𝐱 ∈ Rj), viết tường minh vài cái cho dễ hiểu:
+> 𝐗ét Σk Σj Lkj 𝐈\_(Ci = Ck) 𝐈\_(𝐱 ∈ Rj), viết tường minh vài cái cho dễ hiểu:
 >
 >
 >
@@ -1650,14 +1650,14 @@
 >
 >
 >
-> Thì ở đây ta lại đi tìm trong số các phân hoạch [R1,...RK] (định nghĩa phân hoạch: R1 U R2 U ...Rk = range X và intersection của chúng là tập rỗng) sao cho
+> Thì ở đây ta lại đi tìm trong số các phân hoạch [R1,...RK] (định nghĩa phân hoạch: R1 U R2 U ...Rk = range 𝐗 và intersection của chúng là tập rỗng) sao cho
 > E[L] có giá trị nhỏ nhất
 >
 >
 >
 > Mà điều này cũng là vì bản chất là cũng vì, ta đang làm việc với bài toán classification, nơi mà mục tiêu của nó, là tìm được một quy tắc phân loại sao cho
 > chính xác nhất, gỉam thiểu được sai lầm phân loại sai. Để rồi cũng y như trong bài toán Hypothesis testing, nơi mà thứ chúng ta tìm kiếm, cũng là một cái
-> rule - giúp đưa ra quyết định rằng nên reject hay accept H0 tốt nhất, và cái rule này, cũng được thể hiện bởi việc nó sẽ phân chia range X thành rejection
+> rule - giúp đưa ra quyết định rằng nên reject hay accept H0 tốt nhất, và cái rule này, cũng được thể hiện bởi việc nó sẽ phân chia range 𝐗 thành rejection
 > region R và acceptance region Rc.
 >
 >
@@ -1720,9 +1720,9 @@
 >
 >
 >
-> Để thấy cái này là gì, hãy nhớ về định nghĩa của kì vọng, trong Stat110, gs Joe Blizstein dạy ta rằng, bản chất của kì vọng của random variable X, chỉ là GIÁ
-> TRỊ TRUNG BÌNH của nó. Ví dụ như nó là một biến rời rạc, có các giá trị khả dĩ x1,x2,...xn với xác suất mà nó (X) mang các giá trị đó quy định bởi P(X=x1),
-> P(X=x),...Thì EX chỉ là weighted average - trung bình của X có gắn trọng số bởi xác suất tương ứng: Σi xi P(X=xi)
+> Để thấy cái này là gì, hãy nhớ về định nghĩa của kì vọng, trong Stat110, gs Joe Blizstein dạy ta rằng, bản chất của kì vọng của random variable 𝐗, chỉ là GIÁ
+> TRỊ TRUNG BÌNH của nó. Ví dụ như nó là một biến rời rạc, có các giá trị khả dĩ x1,x2,...xn với xác suất mà nó (𝐗) mang các giá trị đó quy định bởi P(𝐗=x1),
+> P(𝐗=x),...Thì E𝐗 chỉ là weighted average - trung bình của 𝐗 có gắn trọng số bởi xác suất tương ứng: Σi xi P(𝐗=xi)
 >
 >
 >
@@ -1734,7 +1734,7 @@
 >
 >
 >
-> Nên Σk=1:K Lkj f(𝐱, Ck) = Σk=1:K [mức phạt khi gán một data point thuộc class Ck vào class j] * [Xác xuất data point thuộc class Ck]
+> Nên Σk=1:K Lkj f(𝐱, Ck) = Σk=1:K [mức phạt khi gán một data point thuộc class Ck vào class j] * [𝐗ác xuất data point thuộc class Ck]
 >
 >
 >
@@ -1775,7 +1775,7 @@
 >
 >
 >
-> Nó CHÍNH LÀ **TỔNG MỨC PHẠT THỰC TẾ**, ghi nhận được khi mô hình **THỰC HIỆN PHÂN LOẠI TOÀN BỘ x TRONG RANGE X**
+> Nó CHÍNH LÀ **TỔNG MỨC PHẠT THỰC TẾ**, ghi nhận được khi mô hình **THỰC HIỆN PHÂN LOẠI TOÀN BỘ x TRONG RANGE 𝐗**
 >
 >
 >
@@ -1784,13 +1784,13 @@
 >
 >
 >
-> Ví dụ tổng mức phạt trên tập range X = {x1, x2, x3} sẽ dĩ nhiên là nhỏ nhất khi mức phạt trên từng ông là nhỏ nhất. Vì mấy ông này đâu có liên quan mẹ gì
+> Ví dụ tổng mức phạt trên tập range 𝐗 = {x1, x2, x3} sẽ dĩ nhiên là nhỏ nhất khi mức phạt trên từng ông là nhỏ nhất. Vì mấy ông này đâu có liên quan mẹ gì
 > nhau. Nó sẽ chỉ không đúng nếu như: giảm mức phạt của ông x1 lại khiến tăng mức phạt của ông x2 chẳng hạn, thì khi đó, việc giảm mức phạt của từng
 > ông mới khiến chưa chắc tổng mức phạt cả đám giảm. Nhưng ở đây thì chúng không liên quan gì nhau.
 >
 >
 >
-> Đó là lí do mà ta có thể chuyển bài toán tối ưu minimize ∫rangeX Σj=1:K Ij(𝐱)gj(𝐱) thành minimize Σj=1:K Ij(𝐱)gj(𝐱)
+> Đó là lí do mà ta có thể chuyển bài toán tối ưu minimize ∫range𝐗 Σj=1:K Ij(𝐱)gj(𝐱) thành minimize Σj=1:K Ij(𝐱)gj(𝐱)
 >
 >
 >
@@ -1886,7 +1886,7 @@
 >
 >
 > **CHỌN RA CÁI NÀO NHỎ NHẤT TRONG ĐÁM**: {Σk=1:K Lk1 f(x, Ck), Σk=1:K
-> Lk2 f(x, Ck), ..Σk=1:K LkK f(x, Ck)} sau đó **LẤY INDEX** ĐỂ GÁN CLASS cho
+> Lk2 f(x, Ck), ..Σk=1:K LkK f(x, Ck)} sau đó **LẤY INDE𝐗** ĐỂ GÁN CLASS cho
 > data point 𝐱.
 >
 >
@@ -2286,7 +2286,7 @@
 > [!NOTE]
 > Và cuốn cùng là discriminant function như nãy nói. Cái này nó ko cần học
 > phân phối xác suất gì hết, nó chỉ là tìm ra cái mapping function giữa t và x.
-> t = f(x). Xác suất ko có vai trò gì hết
+> t = f(x). 𝐗ác suất ko có vai trò gì hết
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
@@ -2473,7 +2473,7 @@
 >
 >
 >
-> Ví dụ như trong bài toán phân loại cancer hay ko cancer từ ảnh chụp X
+> Ví dụ như trong bài toán phân loại cancer hay ko cancer từ ảnh chụp 𝐗
 > quang mà ta đang làm bữa giờ. thì có có vấn đề này (là cái mà mr Andrew
 > Ng đã nói trong MLSpec: **Skewed dataset**). Trong thực tế, số ca cancer là ít
 > hơn nhiều so với không cancer (này nói ở đâu chứ ko phải Việt Nam). Nên
@@ -2562,9 +2562,9 @@
 >
 >
 >
-> Ví dụ: Dự đoán bệnh cancer hay không dựa trên ảnh X-quang và kết  quả xét
+> Ví dụ: Dự đoán bệnh cancer hay không dựa trên ảnh 𝐗-quang và kết  quả xét
 > nghiệm máu. Khi đó ta muốn xây dựng posterior: f(t|𝐱I, 𝐱B)  distribution
-> của T dựa trên vector X-ray image 𝐱I, và kết quả xét nghiệm máu 𝐱B
+> của T dựa trên vector 𝐗-ray image 𝐱I, và kết quả xét nghiệm máu 𝐱B
 >
 >
 >
@@ -2610,7 +2610,7 @@
 > Nói nó Naive
 > (ngây thơ) là vì, ta đang giả định là dựa trên T = Ck thì 𝐗_image và 𝐗_blood
 > độc lập. Nhưng sự thật đâu phải vậy, ví dụ, nếu đã biết là Ck rồi, thì việc biết
-> ảnh **X_image** có thể đoán được chỉ số máu **X_blood**
+> ảnh **𝐗_image** có thể đoán được chỉ số máu **𝐗_blood**
 
 <br>
 
@@ -2626,11 +2626,11 @@
 >
 >
 >
-> Đơn giản, L(𝐭, y(𝐱)) là hàm, nên Loss = L(𝐓, y(𝐗)) là random variable tạo ra bởi việc áp một hàm số lên hai random variable T, 𝐗. Và như đã học ở Stat110, Casella, 2D LOTUS cho phép ta tính EZ = g(X, Y) dựa theo joint pdf/pmf f(x,y) của X, Y:
+> Đơn giản, L(𝐭, y(𝐱)) là hàm, nên Loss = L(𝐓, y(𝐗)) là random variable tạo ra bởi việc áp một hàm số lên hai random variable T, 𝐗. Và như đã học ở Stat110, Casella, 2D LOTUS cho phép ta tính EZ = g(𝐗, Y) dựa theo joint pdf/pmf f(x,y) của 𝐗, Y:
 >
 >
 >
-> EZ = Eg(X,Y) = ∫∫g(x,y)f(x,y)dxdy
+> EZ = Eg(𝐗,Y) = ∫∫g(x,y)f(x,y)dxdy
 >
 >
 >
@@ -2674,19 +2674,19 @@
 >
 >
 >
-> Cụ thể, trong bài toán Regression, giả sử chúng ta đã infer được conditional distribution của target T given X. Vậy thì chúng ta nên lấy giá trị nào từ phân phối này để đưa ra prediction là tối ưu?
+> Cụ thể, trong bài toán Regression, giả sử chúng ta đã infer được conditional distribution của target T given 𝐗. Vậy thì chúng ta nên lấy giá trị nào từ phân phối này để đưa ra prediction là tối ưu?
 >
 >
 >
 > Ở Chapter 3 về Linear Regression, chúng ta đã giả định:
 >
-> T₁|X₁=x₁ \~ Normal(wᵀx₁, β⁻¹)
+> T₁|𝐗₁=x₁ \~ Normal(wᵀx₁, β⁻¹)
 >
-> T₂|X₂=x₂ \~ Normal(wᵀx₂, β⁻¹)
+> T₂|𝐗₂=x₂ \~ Normal(wᵀx₂, β⁻¹)
 >
 > ...
 >
-> Tₙ|Xₙ=xₙ \~ Normal(wᵀxₙ, β⁻¹)
+> Tₙ|𝐗ₙ=xₙ \~ Normal(wᵀxₙ, β⁻¹)
 >
 >
 >
@@ -2720,7 +2720,7 @@
 >
 >
 >
-> 𝐗 = (X1, X2,.....,Xn), Xi, i=1,2,.... \~ f(x|θ) (ví dụ normal(μ, σ²))
+> 𝐗 = (𝐗1, 𝐗2,.....,𝐗n), 𝐗i, i=1,2,.... \~ f(x|θ) (ví dụ normal(μ, σ²))
 >
 >
 >
@@ -3106,7 +3106,7 @@
 >
 >
 >
-> LOTUS: X \~ fX(x): EX = ∫xfX(x)dx. Y = g(X), EY = ∫g(x)fX(x)dx
+> LOTUS: 𝐗 \~ f𝐗(x): E𝐗 = ∫xf𝐗(x)dx. Y = g(𝐗), EY = ∫g(x)f𝐗(x)dx
 >
 >
 >
@@ -3130,11 +3130,11 @@
 >
 >
 >
-> X \~ n(t, 1) EX = h(t)
+> 𝐗 \~ n(t, 1) E𝐗 = h(t)
 >
 >
 >
-> Trong trường hợp này, E\[X\] = t. Sau khi lấy expectation, kết quả không còn ngẫu nhiên nữa, nhưng nó vẫn là một biểu thức phụ thuộc vào parameter t.
+> Trong trường hợp này, E\[𝐗\] = t. Sau khi lấy expectation, kết quả không còn ngẫu nhiên nữa, nhưng nó vẫn là một biểu thức phụ thuộc vào parameter t.
 >
 >
 >
@@ -3444,7 +3444,7 @@
 >
 >
 >
-> Theo probabilistic approach của Bishop, chúng ta giả định một conditional distribution của target T given X.
+> Theo probabilistic approach của Bishop, chúng ta giả định một conditional distribution của target T given 𝐗.
 >
 >
 >
@@ -3452,7 +3452,7 @@
 >
 >
 >
-> T|X=x \~ Normal(wᵀx, β⁻¹)
+> T|𝐗=x \~ Normal(wᵀx, β⁻¹)
 >
 >
 >
@@ -3476,7 +3476,7 @@
 >
 >
 >
-> Còn trong bài toán Regression, chúng ta có conditional distribution của T given X=x.
+> Còn trong bài toán Regression, chúng ta có conditional distribution của T given 𝐗=x.
 >
 >
 >
@@ -3484,7 +3484,7 @@
 >
 >
 >
-> y\*(x) = E\[T|X=x\]
+> y\*(x) = E\[T|𝐗=x\]
 >
 >
 >
@@ -3492,7 +3492,7 @@
 >
 >
 >
-> T|X=x \~ Normal(wᵀx, β⁻¹)
+> T|𝐗=x \~ Normal(wᵀx, β⁻¹)
 >
 >
 >
@@ -3504,7 +3504,7 @@
 >
 >
 >
-> y(x) = E\[T|X=x\] = wᵀx\*
+> y(x) = E\[T|𝐗=x\] = wᵀx\*
 >
 >
 >
@@ -3581,7 +3581,7 @@
 >
 >
 >
-> LOTUS: X \~ fX(x), EX = ∫xfX(x)dx. Y = g(X), LOTUS cho EY = ∫g(x)fX(x)dx
+> LOTUS: 𝐗 \~ f𝐗(x), E𝐗 = ∫xf𝐗(x)dx. Y = g(𝐗), LOTUS cho EY = ∫g(x)f𝐗(x)dx
 >
 >
 >
@@ -3716,7 +3716,7 @@
 >
 >
 >
-> Xét ∂/∂y(x) \[y(x) - t\]²
+> 𝐗ét ∂/∂y(x) \[y(x) - t\]²
 >
 >
 >
@@ -3744,7 +3744,7 @@
 >
 >
 >
-> Xét vế trái:
+> 𝐗ét vế trái:
 >
 >
 >
@@ -3764,7 +3764,7 @@
 >
 >
 >
-> Xét vế phải:
+> 𝐗ét vế phải:
 >
 >
 >
@@ -3892,7 +3892,7 @@
 >
 >
 >
-> Theo định nghĩa θ^\_ml(𝐗) = argmax\_θ L(θ|𝐗), là θ giúp giải thích hợp lí nhất cho gía trị quan sát được của 𝐗. Với hàm likelihood được định nghĩa là L(θ|𝐱) = f(𝐱|θ) Do đó θ^\_ml(X) = argmax\_θ f(𝐱|θ).
+> Theo định nghĩa θ^\_ml(𝐗) = argmax\_θ L(θ|𝐗), là θ giúp giải thích hợp lí nhất cho gía trị quan sát được của 𝐗. Với hàm likelihood được định nghĩa là L(θ|𝐱) = f(𝐱|θ) Do đó θ^\_ml(𝐗) = argmax\_θ f(𝐱|θ).
 >
 >
 >
@@ -4051,15 +4051,15 @@
 >
 >
 >
-> Nhưng nếu tiếp cận theo Bayesian, θ cũng là biến, khi đó R(δ(X), θ) cũng là biến ngẫu nhiên tạo bởi θ, nên ta có thể tính kì vọng của nó, dưới phân phối prior của θ, E\[R(δ(𝐗), θ)\] = ∫\_Θ R(δ(𝐗), θ)) π(θ) dθ, đây là Bayes risk biến đổi chút nó sẽ bằng
+> Nhưng nếu tiếp cận theo Bayesian, θ cũng là biến, khi đó R(δ(𝐗), θ) cũng là biến ngẫu nhiên tạo bởi θ, nên ta có thể tính kì vọng của nó, dưới phân phối prior của θ, E\[R(δ(𝐗), θ)\] = ∫\_Θ R(δ(𝐗), θ)) π(θ) dθ, đây là Bayes risk biến đổi chút nó sẽ bằng
 >
 >
 >
-> i) ∫\_X \[ ∫\_Θ L(θ, δ(𝐱)) π(θ|𝐱) dθ \] f(𝐱) d𝐱, thì ∫\_Θ L(θ, δ(𝐱)) π(θ|𝐱) dθ là E\[L(θ, δ(𝐱)|𝐗=𝐱\] là posterior expected loss (kì vọng của loss, là hàm theo θ, với θ \~ posterior)
+> i) ∫\_𝐗 \[ ∫\_Θ L(θ, δ(𝐱)) π(θ|𝐱) dθ \] f(𝐱) d𝐱, thì ∫\_Θ L(θ, δ(𝐱)) π(θ|𝐱) dθ là E\[L(θ, δ(𝐱)|𝐗=𝐱\] là posterior expected loss (kì vọng của loss, là hàm theo θ, với θ \~ posterior)
 >
 >
 >
-> ii) ∫\_X ∫\_Θ L(θ, δ(𝐱) f(𝐱, θ) d𝐱 dθ, đây là kì vọng của loss, dưới joint distribution của X và θ.
+> ii) ∫\_𝐗 ∫\_Θ L(θ, δ(𝐱) f(𝐱, θ) d𝐱 dθ, đây là kì vọng của loss, dưới joint distribution của 𝐗 và θ.
 >
 >
 >
@@ -4083,7 +4083,7 @@
 >
 >
 >
-> minimize E\[(δ(𝐱) - θ)²\] |𝐗=𝐱\], và ví dụ 2.2.6 Chap 2 của Casella nói rằng b khiến minimize E\[(X - b)²\] chính là b = EX nên sẽ cho phép kết luận δ(x) khiến minimize E\[(δ(𝐱) - θ)²\] |𝐗=𝐱\] chính là E\[θ|𝐱\].
+> minimize E\[(δ(𝐱) - θ)²\] |𝐗=𝐱\], và ví dụ 2.2.6 Chap 2 của Casella nói rằng b khiến minimize E\[(𝐗 - b)²\] chính là b = E𝐗 nên sẽ cho phép kết luận δ(x) khiến minimize E\[(δ(𝐱) - θ)²\] |𝐗=𝐱\] chính là E\[θ|𝐱\].
 >
 >
 >
@@ -4095,43 +4095,43 @@
 >
 >
 >
-> Chứng minh minimize_b E\[(X - b)²\]
+> Chứng minh minimize_b E\[(𝐗 - b)²\]
 >
 >
 >
-> Xét hàm mục tiêu E\[(X - b)²\] = E\[(X - EX + EX - b)²\]
+> 𝐗ét hàm mục tiêu E\[(𝐗 - b)²\] = E\[(𝐗 - E𝐗 + E𝐗 - b)²\]
 >
 >
 >
-> = E\[(X - EX)² + (EX - b)² +2(X - EX)(EX - b)\]
+> = E\[(𝐗 - E𝐗)² + (E𝐗 - b)² +2(𝐗 - E𝐗)(E𝐗 - b)\]
 >
 >
 >
-> = E\[(X - EX)²\] + E\[(EX - b)²\] +2E\[(X - EX)(EX - b)\]
+> = E\[(𝐗 - E𝐗)²\] + E\[(E𝐗 - b)²\] +2E\[(𝐗 - E𝐗)(E𝐗 - b)\]
 >
 >
 >
-> Xét: E\[(X - EX)(EX - b)\]
+> 𝐗ét: E\[(𝐗 - E𝐗)(E𝐗 - b)\]
 >
 >
 >
-> Với phép tính này, thì EX-b coi như constant, nên dùng tính linearity của expectation: E\[cX\] = cEX ⇨ E\[(X - EX)(EX - b)\] = (EX - b) E\[(X - EX)\] = (EX - b)(EX- E\[EX\]) = (EX - b)(EX - EX) = (EX - b)\*(0) = 0
+> Với phép tính này, thì E𝐗-b coi như constant, nên dùng tính linearity của expectation: E\[c𝐗\] = cE𝐗 ⇨ E\[(𝐗 - E𝐗)(E𝐗 - b)\] = (E𝐗 - b) E\[(𝐗 - E𝐗)\] = (E𝐗 - b)(E𝐗- E\[E𝐗\]) = (E𝐗 - b)(E𝐗 - E𝐗) = (E𝐗 - b)\*(0) = 0
 >
 >
 >
-> ⇨ .. = E\[(X - EX)²\] + E\[(EX - b)²\]
+> ⇨ .. = E\[(𝐗 - E𝐗)²\] + E\[(E𝐗 - b)²\]
 >
 >
 >
-> Bài toán trở thành minimize_b E\[(X - EX)²\] + E\[(EX - b)²\]
+> Bài toán trở thành minimize_b E\[(𝐗 - E𝐗)²\] + E\[(E𝐗 - b)²\]
 >
 >
 >
-> tương đương minimize_b E\[(EX - b)²\] (bỏ term ko liên quan biến tối ưu b đi)
+> tương đương minimize_b E\[(E𝐗 - b)²\] (bỏ term ko liên quan biến tối ưu b đi)
 >
 >
 >
-> và cái này là kì vọng của một hàm không âm, nên cũng không âm, do đó, giá trị nhỏ nhất của nó là = 0, xảy ra khi b = EX. Chứng minh xong.
+> và cái này là kì vọng của một hàm không âm, nên cũng không âm, do đó, giá trị nhỏ nhất của nó là = 0, xảy ra khi b = E𝐗. Chứng minh xong.
 >
 >
 >
@@ -4143,7 +4143,7 @@
 >
 >
 >
-> dĩ nhiên tương đương minimize\_δ(𝐱) ∫\_Θ L(θ, δ(𝐱)) π(θ|𝐱) dθ, vì chỉ có cái nhân này mới phụ thuộc biến tối ưu δ(𝐱), nếu nó nhỏ nhất, thì tích phân trên toàn miền range X cũng sẽ nhỏ nhất.
+> dĩ nhiên tương đương minimize\_δ(𝐱) ∫\_Θ L(θ, δ(𝐱)) π(θ|𝐱) dθ, vì chỉ có cái nhân này mới phụ thuộc biến tối ưu δ(𝐱), nếu nó nhỏ nhất, thì tích phân trên toàn miền range 𝐗 cũng sẽ nhỏ nhất.
 >
 >
 >
@@ -4171,7 +4171,7 @@
 >
 >
 >
-> Xét 2E{(δ(𝐱) - E(θ|𝐗=𝐱))(E(θ|𝐗=𝐱) - θ) |𝐗=𝐱}
+> 𝐗ét 2E{(δ(𝐱) - E(θ|𝐗=𝐱))(E(θ|𝐗=𝐱) - θ) |𝐗=𝐱}
 >
 >
 >
@@ -4187,7 +4187,7 @@
 >
 >
 >
-> = 2(δ(x) - E(θ|X=x) {0}
+> = 2(δ(x) - E(θ|𝐗=x) {0}
 >
 >
 >
@@ -4223,11 +4223,11 @@
 >
 >
 >
-> PHẦN DƯỚI ĐÂY XIN QUY ƯỚC TẤT CẢ CHỮ x ĐỀU TỰ HIỂU LÀ VIẾT ĐẬM (𝐱) ĐỂ ĐỠ MẤT THỜI GIAN GÕ,
+> PHẦN DƯỚI ĐÂY 𝐗IN QUY ƯỚC TẤT CẢ CHỮ x ĐỀU TỰ HIỂU LÀ VIẾT ĐẬM (𝐱) ĐỂ ĐỠ MẤT THỜI GIAN GÕ,
 >
 >
 >
-> Hàm mục tiêu E\[L(y(x), t)\] = ∫∫ L(y(x),t) f(x,t)dxdt (tự hiểu hai cái tích phân là theo range T và 𝐗, y như tích phân ∫\_X ∫\_Θ ở trên vậy)
+> Hàm mục tiêu E\[L(y(x), t)\] = ∫∫ L(y(x),t) f(x,t)dxdt (tự hiểu hai cái tích phân là theo range T và 𝐗, y như tích phân ∫\_𝐗 ∫\_Θ ở trên vậy)
 >
 >
 >
@@ -4259,7 +4259,7 @@
 >
 >
 >
-> Và cái cụm này, chính là kì vọng của (y(x) - T)² dưới posterior distribution f(t|x): E\[(y(x) - T)²|X=x\]
+> Và cái cụm này, chính là kì vọng của (y(x) - T)² dưới posterior distribution f(t|x): E\[(y(x) - T)²|𝐗=x\]
 >
 >
 >
@@ -4267,11 +4267,11 @@
 >
 >
 >
-> Và như để nhắc ta nhớ đây là tính kì vọng dưới posterior distribution của t, chứ ko phải là joint distribution T, X nữa, nên ông Bishop mới nói trong sách "we use E\[t|x\] to denote E_t\[t|x\]" nhằm nhấn mạnh chỗ này, vì kí hiệu nó đã trở nên quá phức tạp nhưng nhờ đối chiếu với Casella nên mình hiểu bản chất.
+> Và như để nhắc ta nhớ đây là tính kì vọng dưới posterior distribution của t, chứ ko phải là joint distribution T, 𝐗 nữa, nên ông Bishop mới nói trong sách "we use E\[t|x\] to denote E_t\[t|x\]" nhằm nhấn mạnh chỗ này, vì kí hiệu nó đã trở nên quá phức tạp nhưng nhờ đối chiếu với Casella nên mình hiểu bản chất.
 >
 >
 >
-> Rồi, thế thì bài toán là minimize_y(x) {E\[(y(x) - T)²|X=x\]}, để bớt phải đeo cái đuôi X=x nhằm nhắc nhớ T \~ f(t|x), khiến công thức trở nên phức tạp như trên đã thấy ta cứ tạm bỏ cái đuôi này, với chú thích T \~ f(t|x) ở cuối là được.
+> Rồi, thế thì bài toán là minimize_y(x) {E\[(y(x) - T)²|𝐗=x\]}, để bớt phải đeo cái đuôi 𝐗=x nhằm nhắc nhớ T \~ f(t|x), khiến công thức trở nên phức tạp như trên đã thấy ta cứ tạm bỏ cái đuôi này, với chú thích T \~ f(t|x) ở cuối là được.
 >
 >
 >
@@ -4287,7 +4287,7 @@
 >
 >
 >
-> Xét cái hạng tử cross term: 2E\[(y(x) - ET)(ET - T)\]
+> 𝐗ét cái hạng tử cross term: 2E\[(y(x) - ET)(ET - T)\]
 >
 >
 >
@@ -4323,7 +4323,7 @@
 >
 >
 >
-> Nếu tại đây ta lắp E\[(y(x) - ET)² + E\[(ET - T)²\] (T \~ f(t|x)) = ∫ \[y(x) - E(T|X=x\]² f(t|x) dt + ∫ \[E(T|X=x) - t\]² f(t|x) dt
+> Nếu tại đây ta lắp E\[(y(x) - ET)² + E\[(ET - T)²\] (T \~ f(t|x)) = ∫ \[y(x) - E(T|𝐗=x\]² f(t|x) dt + ∫ \[E(T|𝐗=x) - t\]² f(t|x) dt
 >
 >
 >
@@ -4331,35 +4331,35 @@
 >
 >
 >
-> ∫ \[ ∫ \[y(x) - E(T|X=x\]² f(t|x) dt + ∫ \[E(T|X=x) - t\]² f(t|x) dt \] f(x)dx
+> ∫ \[ ∫ \[y(x) - E(T|𝐗=x\]² f(t|x) dt + ∫ \[E(T|𝐗=x) - t\]² f(t|x) dt \] f(x)dx
 >
 >
 >
-> ∫∫ \[y(x) - E(T|X=x\]² f(t|x) f(x) dt dx + ∫∫ \[E(T|X=x) - t\]² f(t|x) f(x) dt dx
+> ∫∫ \[y(x) - E(T|𝐗=x\]² f(t|x) f(x) dt dx + ∫∫ \[E(T|𝐗=x) - t\]² f(t|x) f(x) dt dx
 >
 >
 >
-> ∫∫ \[y(x) - E(T|X=x\]² f(t, x) dt dx + ∫∫ \[E(T|X=x) - t\]² f(t|x) f(x) dt dx
+> ∫∫ \[y(x) - E(T|𝐗=x\]² f(t, x) dt dx + ∫∫ \[E(T|𝐗=x) - t\]² f(t|x) f(x) dt dx
 >
 >
 >
-> Xét cụm thứ nhất, cái cụm \[y(x) - E(T|X=x\]² ko phụ thuộc t, nên khi tính tích phân theo t, ta đưa ra
+> 𝐗ét cụm thứ nhất, cái cụm \[y(x) - E(T|𝐗=x\]² ko phụ thuộc t, nên khi tính tích phân theo t, ta đưa ra
 >
 >
 >
-> Cụm thứ nhất = ∫\_X \[y(x) - E(T|X=x\]² ∫\_T f(t, x) dt dx
+> Cụm thứ nhất = ∫\_𝐗 \[y(x) - E(T|𝐗=x\]² ∫\_T f(t, x) dt dx
 >
 >
 >
-> Và ∫\_T f(t, x) dt, là marginalizing joint pdf của T, X over range T, sẽ được marginal pdf f(x)
+> Và ∫\_T f(t, x) dt, là marginalizing joint pdf của T, 𝐗 over range T, sẽ được marginal pdf f(x)
 >
 >
 >
-> ⇨ Cụm thứ nhất = ∫\_X \[y(x) - E(T|X=x\]² f(x) dx
+> ⇨ Cụm thứ nhất = ∫\_𝐗 \[y(x) - E(T|𝐗=x\]² f(x) dx
 >
 >
 >
-> .. = ∫\_X \[y(x) - E(T|X=x\]² f(x) dx + ∫∫ \[E(T|X=x) - t\]² f(t|x) f(x) dt dx ⇨ Đây chính là 1.90
+> .. = ∫\_𝐗 \[y(x) - E(T|𝐗=x\]² f(x) dx + ∫∫ \[E(T|𝐗=x) - t\]² f(t|x) f(x) dt dx ⇨ Đây chính là 1.90
 >
 >
 >
@@ -4367,11 +4367,11 @@
 >
 >
 >
-> Trong sách, term thứ hai của 1.90 là ∫ {E\[T|X=x\] - t}² f(x) dx. Mình cho rằng: **term thứ hai có vẻ bị viết tắt** hoặc **thiếu phần tích phân theo t**.
+> Trong sách, term thứ hai của 1.90 là ∫ {E\[T|𝐗=x\] - t}² f(x) dx. Mình cho rằng: **term thứ hai có vẻ bị viết tắt** hoặc **thiếu phần tích phân theo t**.
 >
 >
 >
-> Dạng đầy đủ về mặt toán học nên là ∫∫ \[E(T|X=x) - t\]² f(t|x) f(x) dt dx,
+> Dạng đầy đủ về mặt toán học nên là ∫∫ \[E(T|𝐗=x) - t\]² f(t|x) f(x) dt dx,
 >
 >
 >
@@ -4383,7 +4383,7 @@
 >
 >
 >
-> Còn nếu giải tiếp bài tóan tối ưu đang làm thì kết quả như đã biết, sẽ ra y(x) giúp minimize cái này, là E(T|X=x)
+> Còn nếu giải tiếp bài tóan tối ưu đang làm thì kết quả như đã biết, sẽ ra y(x) giúp minimize cái này, là E(T|𝐗=x)
 >
 >
 >
@@ -4391,11 +4391,11 @@
 >
 >
 >
-> Để rồi trong 1.90, ∫\_X \[y(x) - E(T|X=x\]² f(x) dx sẽ = 0,
+> Để rồi trong 1.90, ∫\_𝐗 \[y(x) - E(T|𝐗=x\]² f(x) dx sẽ = 0,
 >
 >
 >
-> chỉ còn lại ∫∫ \[E(T|X=x) - t\]² f(t|x) f(x) dt dx
+> chỉ còn lại ∫∫ \[E(T|𝐗=x) - t\]² f(t|x) f(x) dt dx
 >
 >
 >
@@ -4403,27 +4403,27 @@
 >
 >
 >
-> E(T|X=x) chính là mean của posterior f(t|x)
+> E(T|𝐗=x) chính là mean của posterior f(t|x)
 >
 >
 >
-> Vậy đây là \[E(T|X=x) - t\]² hàm tính ra bình phương của difference giữa T, \~ f(t|x) và mean E\[T|X=x)
+> Vậy đây là \[E(T|𝐗=x) - t\]² hàm tính ra bình phương của difference giữa T, \~ f(t|x) và mean E\[T|𝐗=x)
 >
 >
 >
-> Nên ∫∫ \[E(T|X=x) - t\]² f(t|x) f(x) dt dx
+> Nên ∫∫ \[E(T|𝐗=x) - t\]² f(t|x) f(x) dt dx
 >
 >
 >
-> = ∫*{range x} \[ ∫*{range t} \[E(T|X=x) - t\]² f(t|x) dt \] f(x) dx
+> = ∫*{range x} \[ ∫*{range t} \[E(T|𝐗=x) - t\]² f(t|x) dt \] f(x) dx
 >
 >
 >
-> Cụm ∫\_{range t} \[E(T|X=x) - t\]² f(t|x) dt chính là Variance của T dưới phân phối posterior f(t|x): Var(T|X=x)
+> Cụm ∫\_{range t} \[E(T|𝐗=x) - t\]² f(t|x) dt chính là Variance của T dưới phân phối posterior f(t|x): Var(T|𝐗=x)
 >
 >
 >
-> Và ta mới lấy trung bình trên mọi x, ∫\_{range x} \[Var(T|X=x) \] f(x) dx
+> Và ta mới lấy trung bình trên mọi x, ∫\_{range x} \[Var(T|𝐗=x) \] f(x) dx
 >
 >
 >
