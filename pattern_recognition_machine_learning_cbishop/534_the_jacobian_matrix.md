@@ -40,7 +40,7 @@
 >
 >
 >
-> Xét tác động của trọng số w khi tham gia tính ra 𝐲:
+> 𝐗ét tác động của trọng số w khi tham gia tính ra 𝐲:
 >
 >
 >
