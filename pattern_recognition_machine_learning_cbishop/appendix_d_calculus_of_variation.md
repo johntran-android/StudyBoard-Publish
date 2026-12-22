@@ -43,11 +43,11 @@
 >
 >
 >
-> Entropy của random variable liên tục X:
+> Entropy của random variable liên tục 𝐗:
 >
 >
 >
-> H(X) = ∫f(x)ln(f(x))dx, là hàm nhận vào pdf của X, f(x) và trả ra một con số
+> H(𝐗) = ∫f(x)ln(f(x))dx, là hàm nhận vào pdf của 𝐗, f(x) và trả ra một con số
 > đại diện cho mức entropy của distribution f(x).
 >
 >
@@ -156,7 +156,7 @@
 >
 >
 >
-> Xét ||∇y(x + tε) - ∇y(x)||:
+> 𝐗ét ||∇y(x + tε) - ∇y(x)||:
 >
 >
 >
@@ -248,7 +248,7 @@
 >
 >
 >
-> Xem y(x) là vector: y(x1), y(x2),...ứng với x1, x2,...là các vector x R^D.
+> 𝐗em y(x) là vector: y(x1), y(x2),...ứng với x1, x2,...là các vector x R^D.
 >
 >
 >
@@ -302,7 +302,7 @@
 >
 > nếu ta xét điều kiện này tại điểm stationary / critical point, có nghĩa là  tại điểm
 > mà khi di chuyển ra khỏi đó chút xíu, thì hàm y không đổi, thì ta sẽ có y(x + ε) -
-> y(x) = 0 ⇔ ∇y(x)ᵀε + O(||ε||²) = 0 Xét tại limit ε → 0 thì cái này trở thành ∇y(x)ᵀε
+> y(x) = 0 ⇔ ∇y(x)ᵀε + O(||ε||²) = 0 𝐗ét tại limit ε → 0 thì cái này trở thành ∇y(x)ᵀε
 > = 0 (1a)
 >
 >
@@ -499,7 +499,7 @@
 >
 >
 >
-> i) **Xét ∂/∂y1 G(y1,y'1,x1)**
+> i) **𝐗ét ∂/∂y1 G(y1,y'1,x1)**
 >
 >
 >
@@ -519,7 +519,7 @@
 >
 >
 >
-> ii) **Xét ∂∂y1 G(y2,y'2,x2)**
+> ii) **𝐗ét ∂∂y1 G(y2,y'2,x2)**
 >
 >
 >
@@ -547,7 +547,7 @@
 >
 >
 >
-> Xét phương trình tại lim Δx → 0:
+> 𝐗ét phương trình tại lim Δx → 0:
 >
 >
 >
