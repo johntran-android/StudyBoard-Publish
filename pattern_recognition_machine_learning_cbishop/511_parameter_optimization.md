@@ -49,11 +49,11 @@
 >
 >
 >
-> Xét hướng 𝐝 bất kì, directional derivative của f(𝐱): ∇f(𝐱)ᵀ𝐝, vì sao?
+> 𝐗ét hướng 𝐝 bất kì, directional derivative của f(𝐱): ∇f(𝐱)ᵀ𝐝, vì sao?
 >
 >
 >
-> Xét hàm g(α) định nghĩa bởi g(α)|α=2 = f(𝐱 + 2𝐝). Đạo hàm của f theo hướng 𝐝 tại 𝐰 chính là được định nghĩa bởi: Df(𝐱)|d = g'(α)|α=0
+> 𝐗ét hàm g(α) định nghĩa bởi g(α)|α=2 = f(𝐱 + 2𝐝). Đạo hàm của f theo hướng 𝐝 tại 𝐰 chính là được định nghĩa bởi: Df(𝐱)|d = g'(α)|α=0
 >
 >
 >
