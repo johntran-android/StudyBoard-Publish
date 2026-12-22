@@ -102,7 +102,7 @@
 >
 >
 > Gs có nói đến một vấn đề có thể ảnh hưởng đến tính generalization: training
-> set không đủ lớn để cover được hết mọi possible values của input vector X
+> set không đủ lớn để cover được hết mọi possible values của input vector 𝐗
 
 <br>
 
