@@ -70,7 +70,7 @@
 >
 >
 >
-> Tuy vậy, trong thực tế, gs nói vẫn có thể dùng improper prior nếu posterior là proper distribution (tức là dù priori improper, nhưng nếu posterior pdf/pmf vẫn có thể thỏa yêu cầu valid). Lấy ví dụ khi ta dùng uniform (cái này mình hiểu là hàm uniform (-inf, inf), tức f(λ) = constant với mọi λ từ -inf tới inf, như đã nói, đây không phải một phân phối xác suất hợp lệ. trong Stat110, mình chỉ được học uniform(a,b) chứ không cho phép có uniform(-inf, inf)) để làm priori cho mean của Normal (sample X \~ Normal(μ, σ²)), thì posterior sẽ vẫn là một valid pdf (proper)
+> Tuy vậy, trong thực tế, gs nói vẫn có thể dùng improper prior nếu posterior là proper distribution (tức là dù priori improper, nhưng nếu posterior pdf/pmf vẫn có thể thỏa yêu cầu valid). Lấy ví dụ khi ta dùng uniform (cái này mình hiểu là hàm uniform (-inf, inf), tức f(λ) = constant với mọi λ từ -inf tới inf, như đã nói, đây không phải một phân phối xác suất hợp lệ. trong Stat110, mình chỉ được học uniform(a,b) chứ không cho phép có uniform(-inf, inf)) để làm priori cho mean của Normal (sample 𝐗 \~ Normal(μ, σ²)), thì posterior sẽ vẫn là một valid pdf (proper)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
@@ -95,11 +95,11 @@
 >
 >
 >
-> Ôn nhanh kiến thức change of variable: Stat110 đã học, khi ta có X với pdf fX(x) và Y = g(X), với g là invertible function, tức y = g(x) thì x = g⁻¹(y). Khi đó, pdf của Y sẽ được tính như sau: fY(y) = fX(x) |dx/dy| ⇔ fY(y) = fX(g⁻¹(y)) |d/dy g⁻¹(y)|.
+> Ôn nhanh kiến thức change of variable: Stat110 đã học, khi ta có 𝐗 với pdf f𝐗(x) và Y = g(𝐗), với g là invertible function, tức y = g(x) thì x = g⁻¹(y). Khi đó, pdf của Y sẽ được tính như sau: fY(y) = f𝐗(x) |dx/dy| ⇔ fY(y) = f𝐗(g⁻¹(y)) |d/dy g⁻¹(y)|.
 >
 >
 >
-> Vậy thì ở đây ta có λ (như vai trò X), η như vai trò Y, hàm g⁻¹(y) = η².
+> Vậy thì ở đây ta có λ (như vai trò 𝐗), η như vai trò Y, hàm g⁻¹(y) = η².
 >
 >
 >
@@ -162,7 +162,7 @@
 > [!NOTE]
 > Gs giới thiệu hai ví dụ về non-informative prior. Đầu tiên là distribution có dạng f(x|μ) = g(x - μ)
 >
-> (mình dùng f từ đầu tương đương với p của gs, nên chỗ này gs xài f cho hàm f(x-μ), thì mình phải dùng chữ g, vì f(x|μ) ám chỉ làm pdf của X, còn g(x - μ) ám chỉ một hàm g cụ thể nào đó là hàm phụ thuộc term (x - μ), ví dụ pdf của X \~ normal(μ, σ²) là f(x|μ, σ²) = 1/√(2πσ²) exp{-(x-μ)²/2σ²}, và nó là hàm g(x - μ) với g(u) = 1/√(2πσ²) exp{-u²/2σ²}.
+> (mình dùng f từ đầu tương đương với p của gs, nên chỗ này gs xài f cho hàm f(x-μ), thì mình phải dùng chữ g, vì f(x|μ) ám chỉ làm pdf của 𝐗, còn g(x - μ) ám chỉ một hàm g cụ thể nào đó là hàm phụ thuộc term (x - μ), ví dụ pdf của 𝐗 \~ normal(μ, σ²) là f(x|μ, σ²) = 1/√(2πσ²) exp{-(x-μ)²/2σ²}, và nó là hàm g(x - μ) với g(u) = 1/√(2πσ²) exp{-u²/2σ²}.
 >
 >
 >
@@ -174,15 +174,15 @@
 >
 >
 >
-> Để cho thấy tính chất location invariant, giả sử ta có X \~ f(x|μ) = g(x - μ). đổi biến y = x + c, cũng là dời tọa độ một cách tịnh tiến. Thì để xem distribution của Y = X + c là gì. Theo transformation theorem:
+> Để cho thấy tính chất location invariant, giả sử ta có 𝐗 \~ f(x|μ) = g(x - μ). đổi biến y = x + c, cũng là dời tọa độ một cách tịnh tiến. Thì để xem distribution của Y = 𝐗 + c là gì. Theo transformation theorem:
 >
 >
 >
-> fY(y) = fX(x) |dx/dy| = g(x - μ) |d/dy (y-c)| = g(x - μ) × 1 = g(x - μ) = g(y - c - μ) = f(y|μ+c).
+> fY(y) = f𝐗(x) |dx/dy| = g(x - μ) |d/dy (y-c)| = g(x - μ) × 1 = g(x - μ) = g(y - c - μ) = f(y|μ+c).
 >
 >
 >
-> Như vậy, pdf của Y có cùng dạng với X (đều là f), chỉ khác location là μ + c thay vì μ.
+> Như vậy, pdf của Y có cùng dạng với 𝐗 (đều là f), chỉ khác location là μ + c thay vì μ.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
@@ -246,7 +246,7 @@
 >
 >
 >
-> Vậy thì với trường hợp location invariance, ta dễ suy ra ngay π(μ) là constant. Nhưng lập luận bài bản thì sẽ là: Xác suất μ ∈ (A, B) phải bằng xác suất μ ∈ (A - c, B - c):
+> Vậy thì với trường hợp location invariance, ta dễ suy ra ngay π(μ) là constant. Nhưng lập luận bài bản thì sẽ là: 𝐗ác suất μ ∈ (A, B) phải bằng xác suất μ ∈ (A - c, B - c):
 >
 >
 >
@@ -294,7 +294,7 @@
 >
 >
 >
-> Xét vế phải ∫A/c:B/c π(σ) dσ: Đổi biến ε = c × σ ⇨ cận tích phân từ A → B, dε = c dσ ⇔ dσ = dε / c
+> 𝐗ét vế phải ∫A/c:B/c π(σ) dσ: Đổi biến ε = c × σ ⇨ cận tích phân từ A → B, dε = c dσ ⇔ dσ = dε / c
 >
 >
 >
