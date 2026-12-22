@@ -35,7 +35,7 @@
 <p align="center"><kbd><img src="assets/9s120hmz6yu.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Xem nào, đại ý ở đây là ta khái quát hóa Fisher's discriminant lên cho bài toán nhiều class hơn
+> 𝐗em nào, đại ý ở đây là ta khái quát hóa Fisher's discriminant lên cho bài toán nhiều class hơn
 >
 >
 >
@@ -91,15 +91,15 @@
 >
 >
 >
-> (𝐗-E(𝐗))(𝐘-E(𝐘))ᵀ là random matrix có phần từ ij (Xi - E(Xi)) × (Yj - E(Yj))
+> (𝐗-E(𝐗))(𝐘-E(𝐘))ᵀ là random matrix có phần từ ij (𝐗i - E(𝐗i)) × (Yj - E(Yj))
 >
 >
 >
-> nên phần tử ij của Cov(𝐗, 𝐘) = E\[(Xi - E(Xi)) × (Yj - E(Yj))\]
+> nên phần tử ij của Cov(𝐗, 𝐘) = E\[(𝐗i - E(𝐗i)) × (Yj - E(Yj))\]
 >
 >
 >
-> Cov(𝐗, 𝐗), ta viết gọn là Cov(𝐗) = E\[(𝐗-E(𝐗))(𝐗-E(𝐗))ᵀ\], thì phần tử ij là E\[(Xi - E(Xi))(Xj - E(Xj))\]
+> Cov(𝐗, 𝐗), ta viết gọn là Cov(𝐗) = E\[(𝐗-E(𝐗))(𝐗-E(𝐗))ᵀ\], thì phần tử ij là E\[(𝐗i - E(𝐗i))(𝐗j - E(𝐗j))\]
 >
 >
 >
@@ -199,7 +199,7 @@
 >
 >
 >
-> Có thể hỏi vì sao ko làm như trước, lấy hai cái chia nhau: À thì là vì ở case 2 class, hai cái between / with variance chỉ là một con số (variance), nên chia nhau được. Còn ở đây, mức phân tán between-class / within-class được thể hiện bởi các covariance MATRIX, thì làm sao chia nhau được.
+> Có thể hỏi vì sao ko làm như trước, lấy hai cái chia nhau: À thì là vì ở case 2 class, hai cái between / with variance chỉ là một con số (variance), nên chia nhau được. Còn ở đây, mức phân tán between-class / within-class được thể hiện bởi các covariance MATRI𝐗, thì làm sao chia nhau được.
 >
 >
 >
@@ -711,7 +711,7 @@ Deeper notes:
 >
 >
 >
-> Xét J(𝐖) = tr(\[𝐖ᵀ (𝐒W) 𝐖\]⁻¹ 𝐖ᵀ (𝐒B) 𝐖)
+> 𝐗ét J(𝐖) = tr(\[𝐖ᵀ (𝐒W) 𝐖\]⁻¹ 𝐖ᵀ (𝐒B) 𝐖)
 >
 >
 >
@@ -759,7 +759,7 @@ Deeper notes:
 >
 >
 >
-> Thật vậy, cứ cho ta lấy cái eigenvector ứng với eigenvalue λ10 (giá trị = 0) để làm cột thứ 10 của 𝐖, từ đó ta có linear feature thứ 10: y10 = 𝐰10ᵀ𝐱. Xem thử vì sao nó vô dụng:
+> Thật vậy, cứ cho ta lấy cái eigenvector ứng với eigenvalue λ10 (giá trị = 0) để làm cột thứ 10 của 𝐖, từ đó ta có linear feature thứ 10: y10 = 𝐰10ᵀ𝐱. 𝐗em thử vì sao nó vô dụng:
 >
 >
 >
