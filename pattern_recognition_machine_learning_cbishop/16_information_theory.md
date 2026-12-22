@@ -78,7 +78,7 @@
 <p align="center"><kbd><img src="assets/adnnkqfi08h.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Rồi, đầu tiên là xét một biến rời rạc (discrete) X (như đã nói, trong notebook
+> Rồi, đầu tiên là xét một biến rời rạc (discrete) 𝐗 (như đã nói, trong notebook
 > này mình sẽ theo quy chuẩn kí hiệu chuẩn thống kê, viết hoa cho tên biến, còn
 > gs Bishop viết thường khiến mình dễ lú lẫn).
 >
@@ -97,7 +97,7 @@
 >
 >
 >
-> Do đó, đại lượng thông tin, của event gắn với X, sẽ dựa trên xác suất của X
+> Do đó, đại lượng thông tin, của event gắn với 𝐗, sẽ dựa trên xác suất của 𝐗
 > (pmf)
 >
 >
@@ -108,7 +108,7 @@
 >
 >
 >
-> Trong khi đó, lí thuyết xác suất cho ta biết, nếu hai biến X, Y độc lập thì joint
+> Trong khi đó, lí thuyết xác suất cho ta biết, nếu hai biến 𝐗, Y độc lập thì joint
 > probability của hai event gắn với chúng, sẽ là tích của từng xác suất đơn lẻ:
 > f(x,y) = f(x) f(y). Như vậy, ta sẽ suy ra hàm thông tin của x phải là logarit của
 > f(x).
@@ -134,8 +134,8 @@
 >
 >
 >
-> Như vậy, xác suất của một event (một possible value x của X, tức f(x), hay ở
-> đây là P(X=x)) càng nhỏ, thì h(x) càng lớn
+> Như vậy, xác suất của một event (một possible value x của 𝐗, tức f(x), hay ở
+> đây là P(𝐗=x)) càng nhỏ, thì h(x) càng lớn
 
 <br>
 
@@ -148,7 +148,7 @@
 
 > [!NOTE]
 > Rồi, giả sử một sender (người gửi) muốn truyền giá trị của random variable
-> X này cho người nhận (receiver) thì lượng thông tin trung bình mà họ truyền
+> 𝐗 này cho người nhận (receiver) thì lượng thông tin trung bình mà họ truyền
 > đi sẽ được tính bằng cách lấy kì vọng của h(x), với phân phối f(x). Và cái
 > này được gọi là ENTROPY.
 >
@@ -158,44 +158,44 @@
 >
 >
 >
-> Như vừa biết h(x), là hàm số define bởi h(x) = -log(f(x)) với f(x) là pmf của X.
+> Như vừa biết h(x), là hàm số define bởi h(x) = -log(f(x)) với f(x) là pmf của 𝐗.
 >
 >
 >
 > Như vậy, theo lí thuyết xác suất, lớp stat110, gs Joe hay nhấn mạnh, bất cứ
-> khi nào ta áp một hàm số lên random variable X,  thì ta có một random
-> variable mới. Và từ đó có quyền nói về kì vọng của nó. Ví dụ Y = g(X), thì Y
-> là random variable. Và kì vọng, EX, có bản chất chỉ là weighted average các
-> possible value của X, với weight là xác suất tương ứng: EX  = Σ{mọi
-> possible value x của X} x*P(X=x) Thế thì khi muốn tính EY, đáng lí ta cũng
+> khi nào ta áp một hàm số lên random variable 𝐗,  thì ta có một random
+> variable mới. Và từ đó có quyền nói về kì vọng của nó. Ví dụ Y = g(𝐗), thì Y
+> là random variable. Và kì vọng, E𝐗, có bản chất chỉ là weighted average các
+> possible value của 𝐗, với weight là xác suất tương ứng: E𝐗  = Σ{mọi
+> possible value x của 𝐗} x*P(𝐗=x) Thế thì khi muốn tính EY, đáng lí ta cũng
 > phải đi kiếm pmf của Y, rồi tính tương tự. Nhưng LOTUS cho phép ta cứ
-> dùng pmf của X mà tính EY:
+> dùng pmf của 𝐗 mà tính EY:
 >
 >
 >
-> EY = Eg(X) = Σ{mọi possible value x của X} g(x)P(X=x),
+> EY = Eg(𝐗) = Σ{mọi possible value x của 𝐗} g(x)P(𝐗=x),
 >
 >
 >
-> hay viết pmf của X là f(x), thì ta có Σ{mọi possible value x của X} g(x)f(x)
+> hay viết pmf của 𝐗 là f(x), thì ta có Σ{mọi possible value x của 𝐗} g(x)f(x)
 >
 >
 >
-> QUay lại đây, chính là ta đang có h(X), là random variable có được bằng
-> cách áp hàm h(x) = - log(f(x)) lên X. Nên theo LOTUS, ta tính kì vọng của
+> QUay lại đây, chính là ta đang có h(𝐗), là random variable có được bằng
+> cách áp hàm h(x) = - log(f(x)) lên 𝐗. Nên theo LOTUS, ta tính kì vọng của
 > nó:
 >
 >
 >
-> E[h(X)] = Σ{mọi possible value x của X} h(x)f(x)
+> E[h(𝐗)] = Σ{mọi possible value x của 𝐗} h(x)f(x)
 >
 >
 >
-> = Σ{mọi possible value x của X} [-log(f(x))] f(x)
+> = Σ{mọi possible value x của 𝐗} [-log(f(x))] f(x)
 >
 >
 >
-> = - Σ{mọi possible value x của X} log(f(x) f(x). Đây chính là công thức 1.93
+> = - Σ{mọi possible value x của 𝐗} log(f(x) f(x). Đây chính là công thức 1.93
 >
 >
 >
@@ -204,8 +204,8 @@
 >
 >
 > Như vậy, có thể hiểu, Entropy là một **fixed number**, k**hông phải biến
-> ngẫu nhiên**, vì ta **đã lấy trung bình của biến ngẫu nhiên** h(X) -
-> information quantity của X rồi.
+> ngẫu nhiên**, vì ta **đã lấy trung bình của biến ngẫu nhiên** h(𝐗) -
+> information quantity của 𝐗 rồi.
 >
 >
 >
@@ -221,26 +221,26 @@
 <p align="center"><kbd><img src="assets/mj0agn9ced.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Thế thì để truyền giá trị của X cho receiver thì ta cần dùng một message
+> Thế thì để truyền giá trị của 𝐗 cho receiver thì ta cần dùng một message
 > có chiều dài 3 bits (vì cần 3 bits mới có thể mã hóa 8 giá trị khác nhau của
-> X).
+> 𝐗).
 >
 >
 >
-> Muốn cho receiver biết X = 1 hay 2, hay...8. Ta phải gửi chuỗi nhị phân
+> Muốn cho receiver biết 𝐗 = 1 hay 2, hay...8. Ta phải gửi chuỗi nhị phân
 > 000 hoặc 001, hoặc 010,... Với 1 bits, ta chỉ có thể gửi 2 giá trị, với 2 bits
 > ta có thể gửi 4 giá trị, và với 3 bits mới có thể gửi 8 giá trị khác nhau
 >
 >
 >
 > Thế thì, ý chính là, nếu mà ta chọn cách mã hóa trong đó coi mỗi trong 8
-> giá trị khả dĩ của X đều có xác suất như nhau. thì entropy tính theo công
+> giá trị khả dĩ của 𝐗 đều có xác suất như nhau. thì entropy tính theo công
 > thức trên sẽ ra = 3, phản ánh đúng câu chuyện trên: Là về trung bình, ta
-> cần 3 bits để chuyển đi giá trị của X.
+> cần 3 bits để chuyển đi giá trị của 𝐗.
 >
 >
 >
-> Nhưng giả sử X lại có xác suất pmf khác nhau ở các possible values. Thì
+> Nhưng giả sử 𝐗 lại có xác suất pmf khác nhau ở các possible values. Thì
 > entropy tính ra chỉ có 2 bits như trong ví dụ.
 >
 >
@@ -248,11 +248,11 @@
 > Điều này gợi ý rằng, bằng cách thiết kế kiểu mã hoá khác, sao cho các
 > possible value mà hay gặp  hơn bằng các chuỗi bits ngắn hơn và dành
 > chuỗi bit dài hơn để mã hóa  những giá trị khả dĩ ít gặp khi đó số bits trung
-> bình để truyền đạt đi giá trị của X sẽ chỉ là 2.
+> bình để truyền đạt đi giá trị của 𝐗 sẽ chỉ là 2.
 >
 >
 >
-> Ví dụ trong 8 possible values của X, tương ứng với 8 kí tự a,b..g,h. Với
+> Ví dụ trong 8 possible values của 𝐗, tương ứng với 8 kí tự a,b..g,h. Với
 > xác suất từ cao đến thấp là 1/2, 1/4,....1/64.
 >
 >
@@ -266,7 +266,7 @@
 >
 >
 >
-> đúng bằng 2 bits = entropy của X với phân phối không đều nói trên
+> đúng bằng 2 bits = entropy của 𝐗 với phân phối không đều nói trên
 >
 >
 >
@@ -307,9 +307,9 @@
 > [!NOTE]
 > Thế thì, nãy giờ ta đang định nghĩa, hay hiểu khái niệm entropy theo góc 
 > nhìn là "trung bình của số lượng thông tin chứa trong một biến ngẫu nhiên"
-> (nhớ công thức không: Entropy = E[h(X)] = E[-log(f(X))] = -Σi log(f(xi)) f(xi))
+> (nhớ công thức không: Entropy = E[h(𝐗)] = E[-log(f(𝐗))] = -Σi log(f(xi)) f(xi))
 > để rồi cho ta biết trung bình cần bao nhiêu bits thì mới transmit được đủ
-> giá trị của X.
+> giá trị của 𝐗.
 >
 >
 >
@@ -407,7 +407,7 @@
 >
 >
 >
-> Xét cái term này tại limit N → inf
+> 𝐗ét cái term này tại limit N → inf
 >
 >
 >
@@ -543,7 +543,7 @@
 
 > [!NOTE]
 > Nhớ lại chút xíu bài học hôm qua. Mình được học định nghĩa của entropy
-> theo góc nhìn thông tin: Cho biến X, thì ta dùng hàm -log(f(x)) để đo lượng
+> theo góc nhìn thông tin: Cho biến 𝐗, thì ta dùng hàm -log(f(x)) để đo lượng
 > thông tin trong mỗi possible value của nó. Possible value nào có xác suất
 > thấp thì chứa nhiều thông tin và ngược lại.
 >
@@ -556,11 +556,11 @@
 >
 > Và áp dụng vào bài toán truyền thông tin bằng chuỗi nhị phân thì nó sẽ cho 
 > biết giới hạn nhỏ nhất của số bit trong chuỗi có thể dùng để truyền đi đủ các giá
-> trị của X.
+> trị của 𝐗.
 >
 >
 >
-> Xong gs mới nói qua cách định nghĩa Entropy trong vật lí: Nó là đại lượng mô
+> 𝐗ong gs mới nói qua cách định nghĩa Entropy trong vật lí: Nó là đại lượng mô
 > tả sự hỗn loạn.
 >
 >
@@ -588,7 +588,7 @@
 >
 >
 >
-> Lúc này chỉ cần coi pi là ứng với P(X = xi), hay f(xi) thì ta có lạ công thức định
+> Lúc này chỉ cần coi pi là ứng với P(𝐗 = xi), hay f(xi) thì ta có lạ công thức định
 > nghĩa entropy theo cách thứ nhất
 
 <br>
@@ -613,9 +613,9 @@
 >
 >
 >
-> Mình nghĩ, vì entropy là gì, là trung bình / kì vọng của thông tin của X.
-> E[-log(f(X))] = Σi f(xi)log(f(xi)) và thông tin của X, đúng ra phải nói là thông tin
-> của một possible value x của X sẽ nhỏ nếu f(x) lớn và sẽ lớn nếu f(x) nhỏ.
+> Mình nghĩ, vì entropy là gì, là trung bình / kì vọng của thông tin của 𝐗.
+> E[-log(f(𝐗))] = Σi f(xi)log(f(xi)) và thông tin của 𝐗, đúng ra phải nói là thông tin
+> của một possible value x của 𝐗 sẽ nhỏ nếu f(x) lớn và sẽ lớn nếu f(x) nhỏ.
 >
 >
 >
@@ -677,7 +677,7 @@
 >
 >
 >
-> Xét bài toán minimize f0(x) s.t với n inequality constraint fi(x) ≤ 0 và m equality constrain hi(x) = 0, i = 1,2,..j = 1,2. ..
+> 𝐗ét bài toán minimize f0(x) s.t với n inequality constraint fi(x) ≤ 0 và m equality constrain hi(x) = 0, i = 1,2,..j = 1,2. ..
 >
 >
 >
@@ -899,7 +899,7 @@
 >
 >
 >
-> Xét d/dp \[Σi pi ln(pi)\]
+> 𝐗ét d/dp \[Σi pi ln(pi)\]
 >
 >
 >
@@ -935,7 +935,7 @@
 >
 >
 >
-> Xét df, f(p) = pᵀln(p).
+> 𝐗ét df, f(p) = pᵀln(p).
 >
 >
 >
@@ -1039,7 +1039,7 @@
 >
 >
 >
-> Xét Hessian của \[-entropy\] tại p\*:
+> 𝐗ét Hessian của \[-entropy\] tại p\*:
 >
 >
 >
@@ -1063,7 +1063,7 @@
 >
 >
 >
-> Xét vector ln(p + dp), phần tử thứ i: = ln(pi + dpi) = ln(pi(1+dpi/pi)) = ln(pi) + ln(1 + dpi/pi)
+> 𝐗ét vector ln(p + dp), phần tử thứ i: = ln(pi + dpi) = ln(pi(1+dpi/pi)) = ln(pi) + ln(1 + dpi/pi)
 >
 >
 >
@@ -1123,7 +1123,7 @@
 <p align="center"><kbd><img src="assets/2of8qsk7y2.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Tiếp, ta sẽ mở rộng qua trường hợp khi X là biến liên tục. Khi đó, như đã biết, hàm pmf sẽ ko còn ý nghĩa, vì P(X=x) đều bằng 0 với mọi x, f(x) lúc này là pdf.
+> Tiếp, ta sẽ mở rộng qua trường hợp khi 𝐗 là biến liên tục. Khi đó, như đã biết, hàm pmf sẽ ko còn ý nghĩa, vì P(𝐗=x) đều bằng 0 với mọi x, f(x) lúc này là pdf.
 >
 >
 >
@@ -1143,11 +1143,11 @@
 >
 >
 >
-> Khi đó cứ hình dung trong một khoảng Δ nào đó, nằm từ cái mốc (i\*Δ → i+1)\*Δ (giống như cái khoảng Δ thứ hai ở trên), thì xác suất X nằm trong khoảng này sẽ là P(X ∈ \[iΔ,(i+1)Δ\]) = ∫iΔ:(i+1)Δ f(x)dx
+> Khi đó cứ hình dung trong một khoảng Δ nào đó, nằm từ cái mốc (i\*Δ → i+1)\*Δ (giống như cái khoảng Δ thứ hai ở trên), thì xác suất 𝐗 nằm trong khoảng này sẽ là P(𝐗 ∈ \[iΔ,(i+1)Δ\]) = ∫iΔ:(i+1)Δ f(x)dx
 >
 >
 >
-> (Cái này chính là vì dựa trên định nghĩa của hàm pdf: Theo định nghĩa, pdf của random variable X là f(x) sao cho P(X ∈ A) = ∫\_A f(x)dx)
+> (Cái này chính là vì dựa trên định nghĩa của hàm pdf: Theo định nghĩa, pdf của random variable 𝐗 là f(x) sao cho P(𝐗 ∈ A) = ∫\_A f(x)dx)
 >
 >
 >
@@ -1199,7 +1199,7 @@
 >
 >
 >
-> Như vậy xác suất P(X ∈ \[iΔ, (i+1)Δ\]) = f(xi) Δ với xi là điểm nào đó trong \[iΔ, (i+1)Δ\]
+> Như vậy xác suất P(𝐗 ∈ \[iΔ, (i+1)Δ\]) = f(xi) Δ với xi là điểm nào đó trong \[iΔ, (i+1)Δ\]
 >
 >
 >
@@ -1325,7 +1325,7 @@
 >
 >
 >
-> Bằng một số biến đổi đại số, ta sẽ có Entropy = lim N → inf {-Σi (ni/N) ln (ni/N)} Và từ đó nếu coi việc banh rơi vào lọ i là event X = xi, thì lim N → inf {Σi (ni/N) log (ni/N)} chính là {Σi f(xi) ln f(xi)} để đồng nhất với công thức trước đó.
+> Bằng một số biến đổi đại số, ta sẽ có Entropy = lim N → inf {-Σi (ni/N) ln (ni/N)} Và từ đó nếu coi việc banh rơi vào lọ i là event 𝐗 = xi, thì lim N → inf {Σi (ni/N) log (ni/N)} chính là {Σi f(xi) ln f(xi)} để đồng nhất với công thức trước đó.
 >
 >
 >
@@ -1633,7 +1633,7 @@
 >
 >
 >
-> Xét  ∫[1/√2πσ²] exp[-(x-μ)²/2σ²] (x-μ)²/2σ²} dx
+> 𝐗ét  ∫[1/√2πσ²] exp[-(x-μ)²/2σ²] (x-μ)²/2σ²} dx
 >
 >
 >
@@ -1649,7 +1649,7 @@
 >
 >
 >
-> = (1/2σ²) E[(X - μ)²] | X ~ f(x)
+> = (1/2σ²) E[(𝐗 - μ)²] | 𝐗 ~ f(x)
 >
 >
 >
@@ -1689,7 +1689,7 @@
 
 > [!NOTE]
 > Cuối cùng ta được học một khái niệm nữa, đại khái là xét một joint distribution
-> f(𝐱,𝐲). Và draw 𝐗, 𝐘 từ đó. Tác giả cho biết giả sử đã biết **X=x**, thì lượng thông
+> f(𝐱,𝐲). Và draw 𝐗, 𝐘 từ đó. Tác giả cho biết giả sử đã biết **𝐗=x**, thì lượng thông
 > tin cần thiết để xác định giá trị của Y tương ứng là -ln f(𝐲|𝐱).
 >
 >
@@ -1699,14 +1699,14 @@
 >
 >
 > → Thì cái này chỉ là định nghĩa thôi. giống như khi ta định nghĩa lượng thông
-> tin chứa trong một giá trị khả dĩ của X: info(x) = - log(f(x)). Thì ở đây, tương tự
-> ta định nghĩa thông tin chứa trong giá trị khả dĩ y khi đã biết X=x là -log(f(y|x))
+> tin chứa trong một giá trị khả dĩ của 𝐗: info(x) = - log(f(x)). Thì ở đây, tương tự
+> ta định nghĩa thông tin chứa trong giá trị khả dĩ y khi đã biết 𝐗=x là -log(f(y|x))
 > Và ta dùng log base e, nên có -ln f(y|x). Hay ở đây là vector, nên là -ln(f(𝐲|𝐱))
 >
 >
 >
 > Và tương tự, khi ta định nghĩa entropy là trung bình của lượng thông tin 
-> trong mọi possible value của X: E[info(X)] = E[-ln(f(X))] = -∫f(x) ln f(x)dx
+> trong mọi possible value của 𝐗: E[info(𝐗)] = E[-ln(f(𝐗))] = -∫f(x) ln f(x)dx
 >
 >
 >
@@ -1714,7 +1714,7 @@
 >
 >
 >
-> được gọi là **CONDITIONAL ENTROPY** của 𝐘 given **X:** H(𝐘|𝐗)Mình hiểu cái này như vầy:
+> được gọi là **CONDITIONAL ENTROPY** của 𝐘 given **𝐗:** H(𝐘|𝐗)Mình hiểu cái này như vầy:
 >
 >
 >
@@ -1889,7 +1889,7 @@
 >
 >
 >
-> Xét Σi αi xi
+> 𝐗ét Σi αi xi
 >
 >
 >
@@ -2081,17 +2081,17 @@
 >
 >
 >
-> Thế thì, nếu ta coi x1,x2,...xn là các possible value của random variable X có
+> Thế thì, nếu ta coi x1,x2,...xn là các possible value của random variable 𝐗 có
 > pmf tương ứng là λ1,...λn (vì tính ko âm và tổng = 1 khiến ta có một valid pmf)
-> thì rõ ràng vế trái chính là f(Σi xiP(X=xi)), chính là f(EX).
+> thì rõ ràng vế trái chính là f(Σi xiP(𝐗=xi)), chính là f(E𝐗).
 >
 >
 >
-> Còn vế phải. Σi λif(xi) = Σi f(xi)P(X=xi), đây chính là E[f(X)]
+> Còn vế phải. Σi λif(xi) = Σi f(xi)P(𝐗=xi), đây chính là E[f(𝐗)]
 >
 >
 >
-> Vậy ta có f(EX) ≤ E[f(X)].
+> Vậy ta có f(E𝐗) ≤ E[f(𝐗)].
 >
 >
 >
@@ -2099,11 +2099,11 @@
 >
 >
 >
-> Với biến liên tục, với pdf fX(x) ta cũng có phiên bản tương đương:
+> Với biến liên tục, với pdf f𝐗(x) ta cũng có phiên bản tương đương:
 >
 >
 >
-> f(∫xfX(x)dx) ≤ ∫f(x)fX(x)dx
+> f(∫xf𝐗(x)dx) ≤ ∫f(x)f𝐗(x)dx
 
 <br>
 
@@ -2115,11 +2115,11 @@
 <p align="center"><kbd><img src="assets/d8l7npyh76u.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Thế thì vừa rồi ta đã biết Jensen's inequality: f(EX) ≤ E[f(X)].
+> Thế thì vừa rồi ta đã biết Jensen's inequality: f(E𝐗) ≤ E[f(𝐗)].
 >
 >
 >
-> và dĩ nhiên nó áp dụng với mọi random variable X.
+> và dĩ nhiên nó áp dụng với mọi random variable 𝐗.
 >
 >
 >
@@ -2131,8 +2131,8 @@
 >
 >
 >
-> Nếu đặt T(X) = q(X)/p(X), là random variable có được khi áp hàm q(x)/p(x) lên
-> X, và xét tính chất concave của hàm ln(), nên -ln() là convex function.
+> Nếu đặt T(𝐗) = q(𝐗)/p(𝐗), là random variable có được khi áp hàm q(x)/p(x) lên
+> 𝐗, và xét tính chất concave của hàm ln(), nên -ln() là convex function.
 >
 >
 >
@@ -2148,12 +2148,12 @@
 >
 >
 >
-> Vì T = q(X) / p(X), theo LOTUS khi ta có Y = g(X), ta có thể tính EY dùng
-> pdf/pmf của X: EY = Eg(X) = ∫g(x)fX(x)dx
+> Vì T = q(𝐗) / p(𝐗), theo LOTUS khi ta có Y = g(𝐗), ta có thể tính EY dùng
+> pdf/pmf của 𝐗: EY = Eg(𝐗) = ∫g(x)f𝐗(x)dx
 >
 >
 >
-> Nên E[T] = ∫T(x)fX(x)dx
+> Nên E[T] = ∫T(x)f𝐗(x)dx
 >
 >
 >
@@ -2166,11 +2166,11 @@
 >
 >
 > Còn E[-ln(T)], tương tự đây cũng chỉ là kì vọng của biến ngẫu nhiên có được
-> khi áp hàm -ln(T(x)) lên X, LOTUS cho ta tính:
+> khi áp hàm -ln(T(x)) lên 𝐗, LOTUS cho ta tính:
 >
 >
 >
-> E[-ln(T)] = ∫-ln(T(x))fX(x)dx = ∫-ln(q(x)/p(x))p(x)dx
+> E[-ln(T)] = ∫-ln(T(x))f𝐗(x)dx = ∫-ln(q(x)/p(x))p(x)dx
 >
 >
 >
@@ -2198,9 +2198,9 @@
 >
 >
 >
-> Dấu bằng xảy ra khi dấu bằng của Jensen's inequality xảy ra. Và f(EX) ≤
-> E[f(X)]. chỉ xảy ra khi EX = constant c. khi đó f(EX) = f(c) và vì f(X) = f(c) cũng
-> là hằng số nên E(f(X)) = f(c).
+> Dấu bằng xảy ra khi dấu bằng của Jensen's inequality xảy ra. Và f(E𝐗) ≤
+> E[f(𝐗)]. chỉ xảy ra khi E𝐗 = constant c. khi đó f(E𝐗) = f(c) và vì f(𝐗) = f(c) cũng
+> là hằng số nên E(f(𝐗)) = f(c).
 >
 >
 >
@@ -2272,20 +2272,20 @@
 >
 >
 >
-> Thế thì, như vậy xét một biến ngẫu nhiên rời rạc X, thì lượng thông tin chứa
-> trong event X = x sẽ là info(X=x) = -ln(f(x)) với f(x) là pmf của X.
+> Thế thì, như vậy xét một biến ngẫu nhiên rời rạc 𝐗, thì lượng thông tin chứa
+> trong event 𝐗 = x sẽ là info(𝐗=x) = -ln(f(x)) với f(x) là pmf của 𝐗.
 >
 >
 >
-> Và lấy trung bình trên của info(x) với mọi x: E[info(X)] = Σ{possible value x của
-> X} -ln(f(x))f(x) ta sẽ đặt nó là entropy của X, nói đúng hơn là của distribution của
-> X. Nó cho ta biết tính trung bình thì distribution của X, hay X cũng được chứa
+> Và lấy trung bình trên của info(x) với mọi x: E[info(𝐗)] = Σ{possible value x của
+> 𝐗} -ln(f(x))f(x) ta sẽ đặt nó là entropy của 𝐗, nói đúng hơn là của distribution của
+> 𝐗. Nó cho ta biết tính trung bình thì distribution của 𝐗, hay 𝐗 cũng được chứa
 > lượng thông tin bao nhiêu.
 >
 >
 >
 > Và nếu dùng lob base 2, thì đây cũng là số bits trong chuỗi nhị phân cần dùng
-> để truyền đi đầy đủ thông tin về các giá trị khả dĩ của X.
+> để truyền đi đầy đủ thông tin về các giá trị khả dĩ của 𝐗.
 >
 >
 >
@@ -2299,15 +2299,15 @@
 >
 >
 >
-> Khi đó, lượng thông tin của một possible value x của X sẽ là:
+> Khi đó, lượng thông tin của một possible value x của 𝐗 sẽ là:
 >
 >
 >
-> Info(X=x) = -ln(q(x)) (ta dùng q(x) thay cho p(x))
+> Info(𝐗=x) = -ln(q(x)) (ta dùng q(x) thay cho p(x))
 >
 >
 >
-> Và lấy trung bình cái này, tức E[Info(X)], sẽ là Σ{possible value x của X}
+> Và lấy trung bình cái này, tức E[Info(𝐗)], sẽ là Σ{possible value x của 𝐗}
 > -ln(q(x))p(x)
 >
 >
@@ -2316,14 +2316,14 @@
 >
 >
 >
-> Chú ý, trung bình, hay kì vọng của -ln(q(X)) thì đây là biến ngẫu nhiên được tạo
-> ra bằng cách áp hàm số -ln(q(x)) lên random variable X, nên LOTUS, cho phép
-> ta tính kì vọng của nó dựa trên pdf/pmf của X
+> Chú ý, trung bình, hay kì vọng của -ln(q(𝐗)) thì đây là biến ngẫu nhiên được tạo
+> ra bằng cách áp hàm số -ln(q(x)) lên random variable 𝐗, nên LOTUS, cho phép
+> ta tính kì vọng của nó dựa trên pdf/pmf của 𝐗
 >
 >
 >
 > Và người ta gọi sai khác giữa lượng thông tin trung bình khi ta dùng q(x) để đo
-> thông tin của X thay vì dùng phân phối thật của nó p(x), là relative enropy, hay
+> thông tin của 𝐗 thay vì dùng phân phối thật của nó p(x), là relative enropy, hay
 > KL-divergence(p||q):
 >
 >
@@ -2337,7 +2337,7 @@
 >
 >
 > mang ý nghĩa là lượng DƯ THỪA / BỊ LÃNG PHÍ THÊM, bắt nguồn từ việc ta ko
-> có distribution chính xác của X
+> có distribution chính xác của 𝐗
 
 <br>
 
@@ -2352,7 +2352,7 @@
 > Thế thì như vừa ôn lại, KL-divergence(p||q)), trung bình lượng thông tin cần
 > phải bổ sung / dư thừa khi ta dùng q(x) thay vì p(x) để transmit thông tin của
 > distribution p(x) = -∫ln(q(x)/p(x))p(x)dx, và cái này, dễ thấy cũng chính là
-> E{-ln[q(X)/p(X)]} với X ~ p(x)
+> E{-ln[q(𝐗)/p(𝐗)]} với 𝐗 ~ p(x)
 >
 >
 >
@@ -2362,7 +2362,7 @@
 >
 >
 >
-> Thế thì, quay lại nói về KL-divergence, E{-ln[q(X)/p(X)]}. vì ta ko biết p(x) là gì,
+> Thế thì, quay lại nói về KL-divergence, E{-ln[q(𝐗)/p(𝐗)]}. vì ta ko biết p(x) là gì,
 > nên dĩ nhiên ko thể tính chính xác cái này được.
 >
 >
@@ -2375,18 +2375,18 @@
 >
 >
 >
-> Vì sao lại approx như vậy? Mình có thể liên tưởng đến X̄, vì ta ko biết θ
+> Vì sao lại approx như vậy? Mình có thể liên tưởng đến 𝐗̄, vì ta ko biết θ
 > của population f(x|θ, σ²), tức có mean θ, variance σ², nơi sinh ra các giá trị
-> quan sát được của random sample X1,..Xn. Thì ta mới dùng X̄ = (Σi Xi)/n để
-> estimator cho θ. Và quả thật, đây là một unbiased estimator của θ khi E(X̄)
-> = θ và theo LLN (law of large number) khi kích thước mẫu n → inf thì X̄  sẽ
-> converge in probability về θ: lim n→inf P(|X̄ - θ| < ε) = 1 ∀ε
+> quan sát được của random sample 𝐗1,..𝐗n. Thì ta mới dùng 𝐗̄ = (Σi 𝐗i)/n để
+> estimator cho θ. Và quả thật, đây là một unbiased estimator của θ khi E(𝐗̄)
+> = θ và theo LLN (law of large number) khi kích thước mẫu n → inf thì 𝐗̄  sẽ
+> converge in probability về θ: lim n→inf P(|𝐗̄ - θ| < ε) = 1 ∀ε
 >
 >
 >
 > Vậy thì ở đây, đại khái là ta cũng đang xét một distribution của random
-> variable Y = -ln[q(X)/p(X)], và cụ thể là muốn estimate mean của nó: EY =
-> E{-ln[q(X)/p(X)]}.
+> variable Y = -ln[q(𝐗)/p(𝐗)], và cụ thể là muốn estimate mean của nó: EY =
+> E{-ln[q(𝐗)/p(𝐗)]}.
 >
 >
 >
@@ -2394,18 +2394,18 @@
 >
 >
 >
-> Ybar = (Σi Yi) / N = {Σi -ln[q(Xi|θ)/p(Xi)]} / N
+> Ybar = (Σi Yi) / N = {Σi -ln[q(𝐗i|θ)/p(𝐗i)]} / N
 >
 >
 >
 > Và dù sao thì N cũng chỉ là constant, nên có tiếp theo khi ta tìm cách
 > minimize cái này thì vai trò của nó ko quan trọng lắm nên trong sách Bishop
 > mới ko nhắc đến, chỉ dùng Σn=1:N [-ln[q(xn|θ)/p(xn)]] để estimate cho
-> KL-divergence = E{-ln[q(X)/p(X)]}.
+> KL-divergence = E{-ln[q(𝐗)/p(𝐗)]}.
 >
 >
 >
-> Rồi, như vậy, ta sẽ đi minimize_θ Ybar = {Σi -ln[q(Xi|θ)/p(Xi)]} / N
+> Rồi, như vậy, ta sẽ đi minimize_θ Ybar = {Σi -ln[q(𝐗i|θ)/p(𝐗i)]} / N
 >
 >
 >
@@ -2505,7 +2505,7 @@
 >
 >
 >
-> Nên tương tự, KL(fX,Y(x,y)||fY(x)fY(y)) sẽ = 0 khi fX,Y(x,y) = fX(x)fY(y) ∀ x,y
+> Nên tương tự, KL(f𝐗,Y(x,y)||fY(x)fY(y)) sẽ = 0 khi f𝐗,Y(x,y) = f𝐗(x)fY(y) ∀ x,y
 > tức là khi 𝐗, 𝐘 độc lập. Thành ra KL-divergence này có thể dùng để
 > thể hiện **mức độ** độc lập giữa 𝐗, 𝐘
 
@@ -2530,8 +2530,8 @@
 >
 >
 > Dưới góc nhìn của trường phái Bayesian, ta có thể xem p(x) là prior distribution
-> của X và p(x|y) là posterior distribution của X given Y = y. Khi đó, mutual
-> information là mức giảm của độ không chắc chắn về X sau khi ta biết giá
+> của 𝐗 và p(x|y) là posterior distribution của 𝐗 given Y = y. Khi đó, mutual
+> information là mức giảm của độ không chắc chắn về 𝐗 sau khi ta biết giá
 > trị của Y
 
 <br>
