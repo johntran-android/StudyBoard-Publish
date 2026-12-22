@@ -34,27 +34,27 @@
 <p align="center"><kbd><img src="assets/gzm9t7txiu5.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Rồi, đại khái là phần này gs nói về việc ta có thể dùng cách tiếp cận MLE để estimate tham số của một population Normal đa biến. Cho **X1** ,**X2**,....**XN** là các random variable **VECTOR**, được sample từ Normal(𝛍, **Σ**), và giả định rằng chúng độc lập ⇨ tức đây là một random sample size N iid (mutually independent, identically distributed).
+> Rồi, đại khái là phần này gs nói về việc ta có thể dùng cách tiếp cận MLE để estimate tham số của một population Normal đa biến. Cho **𝐗1** ,**𝐗2**,....**𝐗N** là các random variable **VECTOR**, được sample từ Normal(𝛍, **Σ**), và giả định rằng chúng độc lập ⇨ tức đây là một random sample size N iid (mutually independent, identically distributed).
 >
 >
 >
-> Review cực nhanh về MLE, đã học trong Casella: Nói ngắn gọn, trong Casella, chap 6, ta học bài toán inference: Point estimation, trong đó, với random sample size n X1,...Xn (gom thành random vector vector 𝐗) iid \~ f(𝐱|θ), ta muốn xây dựng một hàm số W(𝐱), để W(𝐗), là một statistic, sao cho với oserved value 𝐱 của 𝐗, ta có một giá trị estimate cho θ. Thế thì, làm sao để tìm W(𝐱) cho ra estimate tốt, thì một cách tiếp cận đó là (trong sách Casella nói về 3 cách: Method of moment, MLE, và Bayes estimator) MLE: Dùng cái hàm sau đây: W_mle(𝐗) = argmax\_θ L(θ|𝐱), với L(θ|𝐱) là likelihood function, được định nghĩa bằng (mang giá trị bằng) f(𝐱|θ), và mang ý nghĩa là với input θ, L(θ|𝐱) sẽ là độ hợp lí của θ đó giúp giải thích cho việc ta quan sát thấy 𝐗 = 𝐱. Và ý nghĩa của argmax\_..là, ta giải bài toán tối ưu: maximize\_θ L(θ|𝐱), tìm cái θ khíến có likelihood cao nhất, thì đó chính là maximum likelihood estimator cho θ, kí hiệu W_mle(𝐗) hay θ^mle(𝐗) đều được. Và thường ta sẽ chuyển thành bài toán tương đương: maximize log của hàm L(θ|𝐱), vì hàm log monotone increasing, nên giải ra θ\* khiến log L lớn nhất thì cũng là cái khiến L lớn nhất.
+> Review cực nhanh về MLE, đã học trong Casella: Nói ngắn gọn, trong Casella, chap 6, ta học bài toán inference: Point estimation, trong đó, với random sample size n 𝐗1,...𝐗n (gom thành random vector vector 𝐗) iid \~ f(𝐱|θ), ta muốn xây dựng một hàm số W(𝐱), để W(𝐗), là một statistic, sao cho với oserved value 𝐱 của 𝐗, ta có một giá trị estimate cho θ. Thế thì, làm sao để tìm W(𝐱) cho ra estimate tốt, thì một cách tiếp cận đó là (trong sách Casella nói về 3 cách: Method of moment, MLE, và Bayes estimator) MLE: Dùng cái hàm sau đây: W_mle(𝐗) = argmax\_θ L(θ|𝐱), với L(θ|𝐱) là likelihood function, được định nghĩa bằng (mang giá trị bằng) f(𝐱|θ), và mang ý nghĩa là với input θ, L(θ|𝐱) sẽ là độ hợp lí của θ đó giúp giải thích cho việc ta quan sát thấy 𝐗 = 𝐱. Và ý nghĩa của argmax\_..là, ta giải bài toán tối ưu: maximize\_θ L(θ|𝐱), tìm cái θ khíến có likelihood cao nhất, thì đó chính là maximum likelihood estimator cho θ, kí hiệu W_mle(𝐗) hay θ^mle(𝐗) đều được. Và thường ta sẽ chuyển thành bài toán tương đương: maximize log của hàm L(θ|𝐱), vì hàm log monotone increasing, nên giải ra θ\* khiến log L lớn nhất thì cũng là cái khiến L lớn nhất.
 >
 >
 >
-> Vậy thì quay lại đây, cũng y chang vậy. ta có random sample size N, mà mỗi sample là một D-dimensional RANDOM VECTOR **Xi** i=1,...N. Thành ra cả bộ random sample được thể hiện bởi một **MATRIX**: Tới đây mình có lẽ hiểu vì sao ông Bishop không theo quy ước của toán thống kê thông thường đó là viết hoa cho tên biến, viết thường (lowercase) cho giá trị biến (dù vẫn viết đậm với vector, viết nét thường với với giá trị biến), là vì ổng để dành chữ 𝐗 hoa cho matrix.
+> Vậy thì quay lại đây, cũng y chang vậy. ta có random sample size N, mà mỗi sample là một D-dimensional RANDOM VECTOR **𝐗i** i=1,...N. Thành ra cả bộ random sample được thể hiện bởi một **MATRI𝐗**: Tới đây mình có lẽ hiểu vì sao ông Bishop không theo quy ước của toán thống kê thông thường đó là viết hoa cho tên biến, viết thường (lowercase) cho giá trị biến (dù vẫn viết đậm với vector, viết nét thường với với giá trị biến), là vì ổng để dành chữ 𝐗 hoa cho matrix.
 >
 >
 >
-> Còn mình, vì theo cách kí hiệu chuẩn toán trong Casella, Stat110, trong đó viết 𝐗 thì hiểu là vector, dẫn đến giờ muốn viết matrix X chứa các random vector **X1**, **X2**,....thì buộc phải mượn một font chữ khác, phải chú thích (hoặc tự hiểu).
+> Còn mình, vì theo cách kí hiệu chuẩn toán trong Casella, Stat110, trong đó viết 𝐗 thì hiểu là vector, dẫn đến giờ muốn viết matrix 𝐗 chứa các random vector **𝐗1**, **𝐗2**,....thì buộc phải mượn một font chữ khác, phải chú thích (hoặc tự hiểu).
 >
 >
 >
-> Ok, vậy quay lại đây, ta có **X là matrix có các hàng là các random vector X1,X2,...XN**, là một random sample iid, \~ Normal(𝛍, **Σ**).
+> Ok, vậy quay lại đây, ta có **𝐗 là matrix có các hàng là các random vector 𝐗1,𝐗2,...𝐗N**, là một random sample iid, \~ Normal(𝛍, **Σ**).
 >
 >
 >
-> Vậy thì tương ứng với lí thuyết, ta tìm θ^mle(X) là ml estimator của θ, thì ở đây, θ chú ý, là bao gồm cả 𝛍 và **Σ**, nên phải viết là: ta sẽ đi tìm (𝛍, **Σ**)^\_mle, là ml estimator của (𝛍, **Σ**).
+> Vậy thì tương ứng với lí thuyết, ta tìm θ^mle(𝐗) là ml estimator của θ, thì ở đây, θ chú ý, là bao gồm cả 𝛍 và **Σ**, nên phải viết là: ta sẽ đi tìm (𝛍, **Σ**)^\_mle, là ml estimator của (𝛍, **Σ**).
 >
 >
 >
@@ -68,11 +68,11 @@
 >
 >
 >
-> Với random sample là vector 𝐗, tạo bởi các single variable X1,...Xn độc lập, có chung distribution với pdf f(x|θ), khi đó joint pdf của X1,...Xn (cũng là pdf của random vector 𝐗) là, f(𝐱|θ). Và định nghĩa của likelihood là: L(θ|𝐱) = f(𝐱|θ), tức là joint pdf của mọi random sample, tại observed value 𝐱 của 𝐗, và vì tính iid, nên joint pdf f(𝐱|θ) tách thành Πi=1:n f(**xi**|θ), nên bài toán tìm mle lúc này là: maximize\_θ Πi=1:n f(**xi**|θ)
+> Với random sample là vector 𝐗, tạo bởi các single variable 𝐗1,...𝐗n độc lập, có chung distribution với pdf f(x|θ), khi đó joint pdf của 𝐗1,...𝐗n (cũng là pdf của random vector 𝐗) là, f(𝐱|θ). Và định nghĩa của likelihood là: L(θ|𝐱) = f(𝐱|θ), tức là joint pdf của mọi random sample, tại observed value 𝐱 của 𝐗, và vì tính iid, nên joint pdf f(𝐱|θ) tách thành Πi=1:n f(**xi**|θ), nên bài toán tìm mle lúc này là: maximize\_θ Πi=1:n f(**xi**|θ)
 >
 >
 >
-> Nhưng ở đây, mỗi một sample trong N sample, là một random vector (**X1**,...**XN** đều là random vector) có pdf là f(𝐱|𝛍, **Σ**). Thì gom chúng lại, ta có random sample là **matrix X**, và joint pdf của chúng, ta phải kí hiệu là f(**matrix x** | 𝛍, **Σ**) để phân biệt với f(𝐱|𝛍, **Σ**), nhưng vì tính iid, ta cũng tách nó thành tích các marginal pdf: f(**matrix x** | 𝛍, **Σ**) = Πi=1:N f(**xi**|𝛍, **Σ**)
+> Nhưng ở đây, mỗi một sample trong N sample, là một random vector (**𝐗1**,...**𝐗N** đều là random vector) có pdf là f(𝐱|𝛍, **Σ**). Thì gom chúng lại, ta có random sample là **matrix 𝐗**, và joint pdf của chúng, ta phải kí hiệu là f(**matrix x** | 𝛍, **Σ**) để phân biệt với f(𝐱|𝛍, **Σ**), nhưng vì tính iid, ta cũng tách nó thành tích các marginal pdf: f(**matrix x** | 𝛍, **Σ**) = Πi=1:N f(**xi**|𝛍, **Σ**)
 >
 >
 >
@@ -112,7 +112,7 @@
 >
 >
 >
-> Xét objective, dùng tính chất log(ab) = log(a) + log(b):
+> 𝐗ét objective, dùng tính chất log(ab) = log(a) + log(b):
 >
 >
 >
@@ -252,7 +252,7 @@
 >
 >
 >
-> Đầu tiên, **xi**, nên nhắc lại, là giá trị của vector **Xi**, chủ yếu muốn nhấn mạnh đây là vector. Do đó **xi**ᵀ**Σ**inv**xi** là quadratic form của **Σ**inv, và nó là một scalar. Với scalar a ta sẽ dùng tính chất: a = tr(a) (trace a):
+> Đầu tiên, **xi**, nên nhắc lại, là giá trị của vector **𝐗i**, chủ yếu muốn nhấn mạnh đây là vector. Do đó **xi**ᵀ**Σ**inv**xi** là quadratic form của **Σ**inv, và nó là một scalar. Với scalar a ta sẽ dùng tính chất: a = tr(a) (trace a):
 >
 >
 >
@@ -300,11 +300,11 @@
 >
 >
 >
-> Có thể biến đổi thêm thêm tí ở cái term thứ 3: nhận ra Σi=1:N{**xixi**ᵀ}, là tổng của các rank 1 matrix, theo góc nhìn thứ 4 của việc nhân hai matrix, đây chính là tích của hai matrix: matrix thứ nhất có các cột là các vector **xi** (có thể thấy, đây chính là \[**matrix X**\]ᵀ) và matrix thứ hai có các hàng là các vector **xiᵀ** (đây chính là \[**matrix X**\]).
+> Có thể biến đổi thêm thêm tí ở cái term thứ 3: nhận ra Σi=1:N{**xixi**ᵀ}, là tổng của các rank 1 matrix, theo góc nhìn thứ 4 của việc nhân hai matrix, đây chính là tích của hai matrix: matrix thứ nhất có các cột là các vector **xi** (có thể thấy, đây chính là \[**matrix 𝐗**\]ᵀ) và matrix thứ hai có các hàng là các vector **xiᵀ** (đây chính là \[**matrix 𝐗**\]).
 >
 >
 >
-> Vậy tr(**Σ**inv Σi=1:N{**xixi**ᵀ}) = tr(**Σ**inv \[**matrix X**\]ᵀ\[**matrix X**\]}), đặt matrix 𝐆 là \[**matrix X**\]ᵀ\[**matrix X**\], G mình cố tình chọn, là vì ta còn nhớ trong MIT 1806, matrix AᵀA (A transposed nhân A) có tên gọi là Gram matrix. Thì cái cụm này là tr(**Σ**inv 𝐆).
+> Vậy tr(**Σ**inv Σi=1:N{**xixi**ᵀ}) = tr(**Σ**inv \[**matrix 𝐗**\]ᵀ\[**matrix 𝐗**\]}), đặt matrix 𝐆 là \[**matrix 𝐗**\]ᵀ\[**matrix 𝐗**\], G mình cố tình chọn, là vì ta còn nhớ trong MIT 1806, matrix AᵀA (A transposed nhân A) có tên gọi là Gram matrix. Thì cái cụm này là tr(**Σ**inv 𝐆).
 >
 >
 >
@@ -498,7 +498,7 @@
 >
 >
 >
-> Còn nhớ, trong Casella, mình cũng đã thấy, sample mean X̄ = (Σi Xi)/n là unbiased estimator của population mean, còn sample variance S² = (1/n) Σi (Xi-EX)² lại là biased estimator của population variance σ².
+> Còn nhớ, trong Casella, mình cũng đã thấy, sample mean 𝐗̄ = (Σi 𝐗i)/n là unbiased estimator của population mean, còn sample variance S² = (1/n) Σi (𝐗i-E𝐗)² lại là biased estimator của population variance σ².
 >
 >
 >
@@ -506,7 +506,7 @@
 >
 >
 >
-> E\[𝛍^ml\] = E\[(Σi **Xi**) / N\], theo linearity, = Σi E\[**Xi**\] / N = Σi 𝛍 / N = N 𝛍 / N = 𝛍
+> E\[𝛍^ml\] = E\[(Σi **𝐗i**) / N\], theo linearity, = Σi E\[**𝐗i**\] / N = Σi 𝛍 / N = N 𝛍 / N = 𝛍
 >
 >
 >
@@ -514,39 +514,39 @@
 >
 >
 >
-> Còn E\[**Σ**^ml\] = E\[(1/N) Σi=1:N (**Xi** - 𝛍^ml)(**Xi** - 𝛍^ml)ᵀ\]
+> Còn E\[**Σ**^ml\] = E\[(1/N) Σi=1:N (**𝐗i** - 𝛍^ml)(**𝐗i** - 𝛍^ml)ᵀ\]
 >
 >
 >
-> = (1/N) Σi=1:N E\[(**Xi** - 𝛍^ml)(**Xi** - 𝛍^ml)ᵀ\] (dùng tính linearity của kì vọng)
+> = (1/N) Σi=1:N E\[(**𝐗i** - 𝛍^ml)(**𝐗i** - 𝛍^ml)ᵀ\] (dùng tính linearity của kì vọng)
 >
 >
 >
-> = (1/N) Σi=1:N E\[(**Xi** - 𝛍 + 𝛍 - 𝛍^ml)(**Xi** - 𝛍 + 𝛍 - 𝛍^ml)ᵀ\]
+> = (1/N) Σi=1:N E\[(**𝐗i** - 𝛍 + 𝛍 - 𝛍^ml)(**𝐗i** - 𝛍 + 𝛍 - 𝛍^ml)ᵀ\]
 >
 >
 >
-> = (1/N) Σi=1:N E{\[(**Xi** - 𝛍) + (𝛍 - 𝛍^ml)\]\[(**Xi** - 𝛍) + (𝛍 - 𝛍^ml)\]ᵀ}
+> = (1/N) Σi=1:N E{\[(**𝐗i** - 𝛍) + (𝛍 - 𝛍^ml)\]\[(**𝐗i** - 𝛍) + (𝛍 - 𝛍^ml)\]ᵀ}
 >
 >
 >
-> = (1/N) Σi=1:N E{\[(**Xi** - 𝛍) + (𝛍 - 𝛍^ml)\]\[(**Xi** - 𝛍)ᵀ + (𝛍 - 𝛍^ml)ᵀ\]}
+> = (1/N) Σi=1:N E{\[(**𝐗i** - 𝛍) + (𝛍 - 𝛍^ml)\]\[(**𝐗i** - 𝛍)ᵀ + (𝛍 - 𝛍^ml)ᵀ\]}
 >
 >
 >
-> = (1/N) Σi=1:N E\[(**Xi** - 𝛍)(**Xi** - 𝛍)ᵀ + (𝛍 - 𝛍^ml)(**Xi** - 𝛍)ᵀ + (**Xi** - 𝛍)(𝛍 - 𝛍^ml)ᵀ + (𝛍 - 𝛍^ml)(𝛍 - 𝛍^ml)ᵀ\]
+> = (1/N) Σi=1:N E\[(**𝐗i** - 𝛍)(**𝐗i** - 𝛍)ᵀ + (𝛍 - 𝛍^ml)(**𝐗i** - 𝛍)ᵀ + (**𝐗i** - 𝛍)(𝛍 - 𝛍^ml)ᵀ + (𝛍 - 𝛍^ml)(𝛍 - 𝛍^ml)ᵀ\]
 >
 >
 >
-> = (1/N) Σi E\[(**Xi** - 𝛍)(**Xi** - 𝛍)ᵀ\] +
+> = (1/N) Σi E\[(**𝐗i** - 𝛍)(**𝐗i** - 𝛍)ᵀ\] +
 >
 >
 >
-> (1/N) Σi E\[(𝛍 - 𝛍^ml)(**Xi** - 𝛍)ᵀ\] +
+> (1/N) Σi E\[(𝛍 - 𝛍^ml)(**𝐗i** - 𝛍)ᵀ\] +
 >
 >
 >
-> (1/N) Σi E\[(**Xi** - 𝛍)(𝛍 - 𝛍^ml)ᵀ\] +
+> (1/N) Σi E\[(**𝐗i** - 𝛍)(𝛍 - 𝛍^ml)ᵀ\] +
 >
 >
 >
@@ -554,19 +554,19 @@
 >
 >
 >
->  Xét term thứ 2: (1/N) Σi E\[(𝛍 - 𝛍^ml)(**Xi** - 𝛍)ᵀ\]
+>  𝐗ét term thứ 2: (1/N) Σi E\[(𝛍 - 𝛍^ml)(**𝐗i** - 𝛍)ᵀ\]
 >
 >
 >
-> = (1/N) E\[Σi (𝛍 - 𝛍^ml)(**Xi** - 𝛍)ᵀ\]
+> = (1/N) E\[Σi (𝛍 - 𝛍^ml)(**𝐗i** - 𝛍)ᵀ\]
 >
 >
 >
-> = (1/N) E\[(𝛍 - 𝛍^ml) Σi (**Xi** - 𝛍)ᵀ\]
+> = (1/N) E\[(𝛍 - 𝛍^ml) Σi (**𝐗i** - 𝛍)ᵀ\]
 >
 >
 >
-> = E\[(𝛍 - 𝛍^ml) ((1/N)Σi **Xi** - 𝛍)ᵀ\] 
+> = E\[(𝛍 - 𝛍^ml) ((1/N)Σi **𝐗i** - 𝛍)ᵀ\] 
 >
 >
 >
@@ -574,7 +574,7 @@
 >
 >
 >
-> Xét term thứ 3 (1/N) Σi E\[(**Xi** - 𝛍)(𝛍 - 𝛍^ml)ᵀ\]
+> 𝐗ét term thứ 3 (1/N) Σi E\[(**𝐗i** - 𝛍)(𝛍 - 𝛍^ml)ᵀ\]
 >
 >
 >
@@ -582,7 +582,7 @@
 >
 >
 >
-> Do đó chỉ còn (1/N) Σi E\[(**Xi** - 𝛍)(**Xi** - 𝛍)ᵀ\] + (1/N) Σi E\[(𝛍 - 𝛍^ml)(𝛍 - 𝛍^ml)ᵀ\]
+> Do đó chỉ còn (1/N) Σi E\[(**𝐗i** - 𝛍)(**𝐗i** - 𝛍)ᵀ\] + (1/N) Σi E\[(𝛍 - 𝛍^ml)(𝛍 - 𝛍^ml)ᵀ\]
 >
 >
 >
