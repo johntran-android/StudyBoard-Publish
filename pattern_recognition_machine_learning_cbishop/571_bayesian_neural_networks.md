@@ -342,7 +342,7 @@
 >
 >
 >
-> Xấp xỉ bậc hai hàm g(𝐱) = log f(𝐱) tại 𝐱0:
+> 𝐗ấp xỉ bậc hai hàm g(𝐱) = log f(𝐱) tại 𝐱0:
 >
 >
 >
