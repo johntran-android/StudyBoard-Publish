@@ -36,11 +36,11 @@
 <p align="center"><kbd><img src="assets/vzil7lp5nbq.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Tiếp, phần trước mình đã thấy nếu f(𝐗) với \[**Xa**; **Xb**\] là Normal thì f(**Xa**|**Xb**) cũng là Normal. Nay xét marginal distribution của **Xa** (cũng như **Xb**) thì mr Bishop cho rằng ta cũng sẽ thấy nó là Normal. Và ta cũng sẽ làm theo cách làm như trước, chỉ quan tâm kernel (phần exp(...)) để chỉ ra rằng nó cũng là quadratic function của **Xa** (hoặc **Xb**), đồng nghĩa là nó có dạng của kernel của một phân phối Gaussian, và dùng cách là khớp mẫu, ta sẽ suy ra được mean và covariance matrix.
+> Tiếp, phần trước mình đã thấy nếu f(𝐗) với \[**𝐗a**; **𝐗b**\] là Normal thì f(**𝐗a**|**𝐗b**) cũng là Normal. Nay xét marginal distribution của **𝐗a** (cũng như **𝐗b**) thì mr Bishop cho rằng ta cũng sẽ thấy nó là Normal. Và ta cũng sẽ làm theo cách làm như trước, chỉ quan tâm kernel (phần exp(...)) để chỉ ra rằng nó cũng là quadratic function của **𝐗a** (hoặc **𝐗b**), đồng nghĩa là nó có dạng của kernel của một phân phối Gaussian, và dùng cách là khớp mẫu, ta sẽ suy ra được mean và covariance matrix.
 >
 >
 >
-> Thế thì như đã biết trong Stat110, Casella, khi ta có joint pdf của **Xa**, **Xb** (tức pdf của 𝐗), thì bằng cách marginalize over mọi possible value của **Xb**, thì ta sẽ có marginal pdf của **Xa**:
+> Thế thì như đã biết trong Stat110, Casella, khi ta có joint pdf của **𝐗a**, **𝐗b** (tức pdf của 𝐗), thì bằng cách marginalize over mọi possible value của **𝐗b**, thì ta sẽ có marginal pdf của **𝐗a**:
 >
 >
 >
@@ -48,7 +48,7 @@
 >
 >
 >
-> Với f(**xa**, **xb**), là công thức dài dòng bữa trước đã biết, ta tạm không quan tâm chi tiết, chỉ cần thấy nó có dạng \[normalizing constant\] exp\[-(1/2)...\] và phần trong exp\[-(1/2)...\] là quadratic form (𝐱-𝛍)ᵀ**Λ**(𝐱-𝛍) và thể hiện nó dưới dạng:
+> Với f(**xa**, **xb**), là công thức dài dòng bữa trước đã biết, ta tạm không quan tâm chi tiết, chỉ cần thấy nó có dạng \[normalizing constant\] exp\[-(1/2)...\] và phần trong exp\[-(1/2)...\] là quadratic form (𝐱-𝛍)ᵀ𝚲(𝐱-𝛍) và thể hiện nó dưới dạng:
 >
 >
 >
@@ -136,7 +136,7 @@
 >
 >
 >
-> Xét exp{-(1/2) g(**xb**)}, = exp{-(1/2) \[(**xb**-**μb**)ᵀ**Λbb**(**xb**-**μb**) + 2(**xa**-**μa**)ᵀ**Λabxb**\]}
+> 𝐗ét exp{-(1/2) g(**xb**)}, = exp{-(1/2) \[(**xb**-**μb**)ᵀ**Λbb**(**xb**-**μb**) + 2(**xa**-**μa**)ᵀ**Λabxb**\]}
 >
 >
 >
@@ -180,7 +180,7 @@
 >
 >
 >
-> **Xét riêng cái tích phân**, tí nữa nhớ rằng ở ngoài còn \[constant 1\] exp{-(1/2) h(**xa**)} exp\[-(1/2)**μb**ᵀ**Λbbμb**}
+> **𝐗ét riêng cái tích phân**, tí nữa nhớ rằng ở ngoài còn \[constant 1\] exp{-(1/2) h(**xa**)} exp\[-(1/2)**μb**ᵀ**Λbbμb**}
 >
 >
 >
@@ -256,7 +256,7 @@
 >
 >
 >
-> Xét toàn bộ, tức ∫f(**xa**,**xb**)d**xb** thì trở thành:
+> 𝐗ét toàn bộ, tức ∫f(**xa**,**xb**)d**xb** thì trở thành:
 >
 >
 >
@@ -308,7 +308,7 @@
 >
 >
 >
-> Xét thành phần trong mũ:
+> 𝐗ét thành phần trong mũ:
 >
 >
 >
@@ -384,7 +384,7 @@
 >
 >
 >
-> Vậy **Xa** có phân phối Normal(**μa**, **Λaa** - **ΛabΛbb⁻¹Λba**\]**inv**)
+> Vậy **𝐗a** có phân phối Normal(**μa**, **Λaa** - **ΛabΛbb⁻¹Λba**\]**inv**)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
@@ -401,7 +401,7 @@
 <p align="center"><kbd><img src="assets/5u9tjlqhrew.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Tiếp theo cũng không có gì khó hiểu, chỉ là nói rằng kết quả mean và covariance matrix của marginal distribution f(**xa**) vừa rồi: **Xa** có phân phối Normal(**μa**, **Λaa** - **ΛabΛbb_invΛba**\]**inv**), là đang biểu thị thông qua các matrix **Λaa**, **Λab**, **Λbb**, như đã biết, là các matrix con của matrix precision **Λ**. Thì dùng cái công thức Schur Complement, ta có thể biến đổi tí để đưa nó về dạng biểu thị bởi các **Σaa,Σbb,Σab**, là các matrix con của covariance matrix **Σ**.
+> Tiếp theo cũng không có gì khó hiểu, chỉ là nói rằng kết quả mean và covariance matrix của marginal distribution f(**xa**) vừa rồi: **𝐗a** có phân phối Normal(**μa**, **Λaa** - **ΛabΛbb_invΛba**\]**inv**), là đang biểu thị thông qua các matrix **Λaa**, **Λab**, **Λbb**, như đã biết, là các matrix con của matrix precision 𝚲. Thì dùng cái công thức Schur Complement, ta có thể biến đổi tí để đưa nó về dạng biểu thị bởi các **Σaa,Σbb,Σab**, là các matrix con của covariance matrix **Σ**.
 >
 >
 >
@@ -432,11 +432,11 @@
 <p align="center"><kbd><img src="assets/77kiwab961a.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Cuối cùng, tóm tắt lại việc ta chứng minh rằng với random variable vector 𝐗 có phân phối Normal(𝛍, **Σ**) phân tách thành hai random variable vector \[**Xa**; **Xb**\].
+> Cuối cùng, tóm tắt lại việc ta chứng minh rằng với random variable vector 𝐗 có phân phối Normal(𝛍, **Σ**) phân tách thành hai random variable vector \[**𝐗a**; **𝐗b**\].
 >
 >
 >
-> (nói là Partitioned Gaussians, có ý nghĩa chỉ là. ta có D-dimensional random vector 𝐗, mà dĩ nhiên cũng chỉ là một bộ các random vector X1,...XD, có joint distribution là thuộc loại Normal(𝛍, **Σ**). Nay ta tách ra (partition) làm hai bộ X1,..XM (đặt là vector **Xa**) và và XM+1,...XD (đặt là vector **Xb**)). Thì dĩ nhiên vẫn có thể nói hai random variable vector **Xa** và **Xb** có joint distribution là Normal(𝛍, **Σ**). Nên gọi là partitioned Gaussian, ko có gì ghê gớm cả)
+> (nói là Partitioned Gaussians, có ý nghĩa chỉ là. ta có D-dimensional random vector 𝐗, mà dĩ nhiên cũng chỉ là một bộ các random vector 𝐗1,...𝐗D, có joint distribution là thuộc loại Normal(𝛍, **Σ**). Nay ta tách ra (partition) làm hai bộ 𝐗1,..𝐗M (đặt là vector **𝐗a**) và và 𝐗M+1,...𝐗D (đặt là vector **𝐗b**)). Thì dĩ nhiên vẫn có thể nói hai random variable vector **𝐗a** và **𝐗b** có joint distribution là Normal(𝛍, **Σ**). Nên gọi là partitioned Gaussian, ko có gì ghê gớm cả)
 >
 >
 >
@@ -444,7 +444,7 @@
 >
 >
 >
-> và **Λ**, precision matrix, inverse của **Σ**, cũng tương ứng \[**Λaa, Λab; Λba, Λbb**\]
+> và 𝚲, precision matrix, inverse của **Σ**, cũng tương ứng \[**Λaa, Λab; Λba, Λbb**\]
 >
 >
 >
@@ -468,7 +468,7 @@
 >
 >
 >
-> Hình ảnh minh họa cho D=2, ramdom vector 𝐗 tách thành hai single random variable Xa, Xb. Thì hình bên trái thể hiện joint pdf, là một 2D normal. HÌnh bên phải, màu xanh, là pdf của 1D normal của Xa. Và hình màu đỏ là f(xa|xb), cũng là normal.
+> Hình ảnh minh họa cho D=2, ramdom vector 𝐗 tách thành hai single random variable 𝐗a, 𝐗b. Thì hình bên trái thể hiện joint pdf, là một 2D normal. HÌnh bên phải, màu xanh, là pdf của 1D normal của 𝐗a. Và hình màu đỏ là f(xa|xb), cũng là normal.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
