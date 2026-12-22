@@ -37,11 +37,11 @@
 <p align="center"><kbd><img src="assets/jwsklv9mz5t.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Qua phần này, đầu tiên gs nhắc lại, hai phần trước, ta bắt đầu với 𝐗 \~ Normal(𝛍, **Σ**), sau đó tách 𝐗 thành hai subvector **Xa**, **Xb**, để rồi ta chứng minh rằng f(**xa**|**xb**) và f(**xa**) đều là pdf của normal. Và trong quá trình đó, ta đã đề cập đến một điểm, mean f(**xa**|**xb**) là một hàm tuyến tính theo **xb**
+> Qua phần này, đầu tiên gs nhắc lại, hai phần trước, ta bắt đầu với 𝐗 \~ Normal(𝛍, **Σ**), sau đó tách 𝐗 thành hai subvector **𝐗a**, **𝐗b**, để rồi ta chứng minh rằng f(**xa**|**xb**) và f(**xa**) đều là pdf của normal. Và trong quá trình đó, ta đã đề cập đến một điểm, mean f(**xa**|**xb**) là một hàm tuyến tính theo **xb**
 >
 >
 >
-> Xem link tới note trước, ta có **μa|b** = **μa** - **Λaa⁻¹ Λab** (**xb** - **μb**) thế thì vì sao nó là hàm tuyến tính với **xb**? à là vì nó có dạng \[matrix\] **xb** + constant, mà matrix nhân vector có bản chất là một linear transformation như đã học trong MIT 18.06.
+> 𝐗em link tới note trước, ta có **μa|b** = **μa** - **Λaa⁻¹ Λab** (**xb** - **μb**) thế thì vì sao nó là hàm tuyến tính với **xb**? à là vì nó có dạng \[matrix\] **xb** + constant, mà matrix nhân vector có bản chất là một linear transformation như đã học trong MIT 18.06.
 >
 >
 >
@@ -71,7 +71,7 @@
 <p align="center"><kbd><img src="assets/3x26fcigfs.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Rồi, như đã nói, ta có 𝐗 \~ Normal và 𝐘|𝐗 \~ Normal với mean là hàm tuyến tinh của 𝐱, và covariance không phụ thuộc 𝐱. Nên ta gọi distribution của 𝐗 là Normal(𝛍, **Λ⁻¹**) và **Y|X** \~ Normal(A𝐱+b, **L⁻¹**).
+> Rồi, như đã nói, ta có 𝐗 \~ Normal và 𝐘|𝐗 \~ Normal với mean là hàm tuyến tinh của 𝐱, và covariance không phụ thuộc 𝐱. Nên ta gọi distribution của 𝐗 là Normal(𝛍, **Λ⁻¹**) và **Y|𝐗** \~ Normal(A𝐱+b, **L⁻¹**).
 >
 >
 >
@@ -79,7 +79,7 @@
 >
 >
 >
-> Một điểm lưu ý nữa, như đã biết, khi nói đến Normal(𝛍, **Σ**), thì Σ, như đã chứng minh, là covariance matrix, Cov(𝐗), và inverse của nó, **𝚺⁻¹**, gọi là precision matrix. Nên nay khi ghi 𝐗 \~ Normal(𝛍, **Λ⁻¹**) thì **Λ⁻¹** chính là covariance matrix, và **Λ**, dĩ nhiên là precision matrix. Tương tự với **L⁻¹**, cũng là covariance matrix của f(𝐲|𝐱)
+> Một điểm lưu ý nữa, như đã biết, khi nói đến Normal(𝛍, **Σ**), thì Σ, như đã chứng minh, là covariance matrix, Cov(𝐗), và inverse của nó, **𝚺⁻¹**, gọi là precision matrix. Nên nay khi ghi 𝐗 \~ Normal(𝛍, **Λ⁻¹**) thì **Λ⁻¹** chính là covariance matrix, và 𝚲, dĩ nhiên là precision matrix. Tương tự với **L⁻¹**, cũng là covariance matrix của f(𝐲|𝐱)
 >
 >
 >
@@ -87,7 +87,7 @@
 >
 >
 >
-> Một điểm có thể có bạn thấy bị ngáo: khi nói về random vector 𝐗 = (X1,...XM), thì nói về pdf của 𝐗, cũng chính là nói về joint pdf của X1,...XM. Tương tự, pdf của random vector 𝐘, cũng chính là joint pdf của các single random variable Y1,....YD. Vậy thì nay, nói đi tìm joint pdf của 𝐗, 𝐘 cũng chính là tìm joint pdf của X1,..XM, Y1,...YD. Hiểu vậy sẽ thấy việc ta tạo vector 𝐙 = \[𝐗; 𝐘\] (gắn nó lại thành vector M + D chiều) thì pdf của 𝐙 cũng chính là joint pdf của X1,..XM, Y1,...YD, hay joint pdf của 𝐗, 𝐘
+> Một điểm có thể có bạn thấy bị ngáo: khi nói về random vector 𝐗 = (𝐗1,...𝐗M), thì nói về pdf của 𝐗, cũng chính là nói về joint pdf của 𝐗1,...𝐗M. Tương tự, pdf của random vector 𝐘, cũng chính là joint pdf của các single random variable Y1,....YD. Vậy thì nay, nói đi tìm joint pdf của 𝐗, 𝐘 cũng chính là tìm joint pdf của 𝐗1,..𝐗M, Y1,...YD. Hiểu vậy sẽ thấy việc ta tạo vector 𝐙 = \[𝐗; 𝐘\] (gắn nó lại thành vector M + D chiều) thì pdf của 𝐙 cũng chính là joint pdf của 𝐗1,..𝐗M, Y1,...YD, hay joint pdf của 𝐗, 𝐘
 >
 >
 >
@@ -123,7 +123,7 @@
 >
 >
 >
-> log {C1 exp\[-(1/2) (𝐱-𝛍)ᵀ**Λ**(𝐱-𝛍)\] } + log {C2 exp\[-(1/2)(𝐲-A𝐱-b)ᵀ𝐋(𝐲-A𝐱-b)\]}
+> log {C1 exp\[-(1/2) (𝐱-𝛍)ᵀ𝚲(𝐱-𝛍)\] } + log {C2 exp\[-(1/2)(𝐲-A𝐱-b)ᵀ𝐋(𝐲-A𝐱-b)\]}
 >
 >
 >
@@ -131,15 +131,15 @@
 >
 >
 >
-> log {C1} + log exp\[-(1/2) (𝐱-𝛍)ᵀ**Λ**(𝐱-𝛍)\] } + log {C2} + log exp\[-(1/2)(𝐲-A𝐱-b)ᵀ𝐋(𝐲-A𝐱-b)\]}
+> log {C1} + log exp\[-(1/2) (𝐱-𝛍)ᵀ𝚲(𝐱-𝛍)\] } + log {C2} + log exp\[-(1/2)(𝐲-A𝐱-b)ᵀ𝐋(𝐲-A𝐱-b)\]}
 >
 >
 >
-> = -(1/2) (𝐱-𝛍)ᵀ**Λ**(𝐱-𝛍) -(1/2)(𝐲-A𝐱-b)ᵀ𝐋(𝐲-A𝐱-b) + log {C1} + log {C2}
+> = -(1/2) (𝐱-𝛍)ᵀ𝚲(𝐱-𝛍) -(1/2)(𝐲-A𝐱-b)ᵀ𝐋(𝐲-A𝐱-b) + log {C1} + log {C2}
 >
 >
 >
->  = -(1/2) (𝐱-𝛍)ᵀ**Λ**(𝐱-𝛍) -(1/2)(𝐲-A𝐱-b)ᵀ𝐋(𝐲-**Ax**-b) + conts (hai term cuối ko dính gì đến 𝐱, 𝐲, ta ko care)
+>  = -(1/2) (𝐱-𝛍)ᵀ𝚲(𝐱-𝛍) -(1/2)(𝐲-A𝐱-b)ᵀ𝐋(𝐲-**Ax**-b) + conts (hai term cuối ko dính gì đến 𝐱, 𝐲, ta ko care)
 >
 >
 >
@@ -163,7 +163,7 @@
 >
 >
 >
-> Bằng các xét cái matrix tạo bởi các block: \[**Λ** + 𝐀ᵀ**LA**, -𝐀ᵀ𝐋; -**LA**, 𝐋\], đặt là 𝐑, thì ta sẽ thấy cái trên chính là: -(1/2) 𝐳ᵀ**Rz**
+> Bằng các xét cái matrix tạo bởi các block: \[𝚲 + 𝐀ᵀ**LA**, -𝐀ᵀ𝐋; -**LA**, 𝐋\], đặt là 𝐑, thì ta sẽ thấy cái trên chính là: -(1/2) 𝐳ᵀ**Rz**
 >
 >
 >
@@ -179,15 +179,15 @@
 >
 >
 >
-> = -(1/2) \[- 2(𝛍ᵀ**Λ**-𝐛ᵀ**LA**)𝐱 - 2𝐛ᵀ**Ly**\]
+> = -(1/2) \[- 2(𝛍ᵀ𝚲-𝐛ᵀ**LA**)𝐱 - 2𝐛ᵀ**Ly**\]
 >
 >
 >
-> = (𝛍ᵀ**Λ**-𝐛ᵀ**LA**)𝐱 + 𝐛ᵀ**Ly**
+> = (𝛍ᵀ𝚲-𝐛ᵀ**LA**)𝐱 + 𝐛ᵀ**Ly**
 >
 >
 >
-> Bằng cách define vector 𝐡 = \[(𝛍ᵀ**Λ**-𝐛ᵀ**LA**)ᵀ, (𝐛ᵀ𝐋)ᵀ\] = (**Λ**ᵀ𝛍-𝐀ᵀ𝐋ᵀ𝐛, 𝐋ᵀ𝐛) = (**Λμ**-𝐀ᵀ**Lb**, **Lb**) (do tính đối xứng của L, **Λ**) , ta sẽ thấy đây chính là 𝐡ᵀ𝐳
+> Bằng cách define vector 𝐡 = \[(𝛍ᵀ𝚲-𝐛ᵀ**LA**)ᵀ, (𝐛ᵀ𝐋)ᵀ\] = (𝚲ᵀ𝛍-𝐀ᵀ𝐋ᵀ𝐛, 𝐋ᵀ𝐛) = (**Λμ**-𝐀ᵀ**Lb**, **Lb**) (do tính đối xứng của L, 𝚲) , ta sẽ thấy đây chính là 𝐡ᵀ𝐳
 >
 >
 >
@@ -227,7 +227,7 @@
 >
 >
 >
-> Và để tính ra covariance matrix, R⁻¹, ta có thể dùng công thức 2.76 Schur complement để tính inverse của 𝐑 = \[**Λ** + 𝐀ᵀ**LA**, -𝐀ᵀ𝐋; -**LA**, 𝐋\] = \[**Λ**inv, **Λ**inv𝐀ᵀ; **AΛ**inv, 𝐋inv + **AΛ**inv𝐀ᵀ\] (chỉ là bài toán đại số).
+> Và để tính ra covariance matrix, R⁻¹, ta có thể dùng công thức 2.76 Schur complement để tính inverse của 𝐑 = \[𝚲 + 𝐀ᵀ**LA**, -𝐀ᵀ𝐋; -**LA**, 𝐋\] = \[𝚲⁻¹, 𝚲⁻¹𝐀ᵀ; **AΛ**inv, 𝐋inv + **AΛ**inv𝐀ᵀ\] (chỉ là bài toán đại số).
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
@@ -258,15 +258,15 @@
 >
 >
 >
-> Nếu có random vector **X tách thành hai subvector Xa, Xb**, và joint distribution của chúng là Normal(𝛍, **Σ**) hay Normal(𝛍, **Λ⁻¹**), ứng với việc 𝐗 = \[**Xa**; **Xb**\] thì **Σ** và **Λ** (precision matrix) đều thể hiện ở dạng các matrix khối \[**Σaa, Σab; Σba, Σbb\]**, \[**Λaa, Λab; Λba, Λbb**\] thì f(**xa**|**xb**) và f(**xa**) đều là Gaussian. Trong đó với f(**xa**|**xb**) có covariance matrix thể hiện theo các matrix **Λ** sẽ gọn hơn là thể hiện theo **Σ**. Còn với f(**xa**) thì ngược lại, cụ thể ta còn **Xa** \~ Gaussian(**μa**, **Σaa**) (1) (công thức 2.92, 2.93, xem link).
+> Nếu có random vector **𝐗 tách thành hai subvector 𝐗a, 𝐗b**, và joint distribution của chúng là Normal(𝛍, **Σ**) hay Normal(𝛍, **Λ⁻¹**), ứng với việc 𝐗 = \[**𝐗a**; **𝐗b**\] thì **Σ** và 𝚲 (precision matrix) đều thể hiện ở dạng các matrix khối \[**Σaa, Σab; Σba, Σbb\]**, \[**Λaa, Λab; Λba, Λbb**\] thì f(**xa**|**xb**) và f(**xa**) đều là Gaussian. Trong đó với f(**xa**|**xb**) có covariance matrix thể hiện theo các matrix 𝚲 sẽ gọn hơn là thể hiện theo **Σ**. Còn với f(**xa**) thì ngược lại, cụ thể ta còn **𝐗a** \~ Gaussian(**μa**, **Σaa**) (1) (công thức 2.92, 2.93, xem link).
 >
 >
 >
-> Sau đó, ta qua bài toán khác là có marginal và conditional đều là nornal: f(𝐱) là normal (𝛍, **Λ**inv), conditional f(𝐲|𝐱) cũng là normal(**Aμ** + 𝐛, L⁻¹), thì a đã chứng minh cho thấy joint distribution f(𝐳), 𝐳 = \[𝐱; 𝐲\] cũng là normal. Và tiếp tục ở đây, ta sẽ nói về marginal f(𝐲).
+> Sau đó, ta qua bài toán khác là có marginal và conditional đều là nornal: f(𝐱) là normal (𝛍, 𝚲⁻¹), conditional f(𝐲|𝐱) cũng là normal(**Aμ** + 𝐛, L⁻¹), thì a đã chứng minh cho thấy joint distribution f(𝐳), 𝐳 = \[𝐱; 𝐲\] cũng là normal. Và tiếp tục ở đây, ta sẽ nói về marginal f(𝐲).
 >
 >
 >
-> Thế thì, lần này ko cần chứng minh gì, chỉ cần áp dụng kết luận đã làm: Vì ta đã có f(𝐳) là normal với mean E(𝐙) = \[𝛍; **Aμ** + 𝐛\] và covariance Cov(𝐙) = \[**Λ**inv, **Λ**inv𝐀ᵀ; **AΛ**inv, 𝐋inv + **AΛ**inv𝐀ᵀ\], theo ý (1) ở trên, có thể kết luận: marginal f(𝐲) cũng là Normal. Với tham số là:
+> Thế thì, lần này ko cần chứng minh gì, chỉ cần áp dụng kết luận đã làm: Vì ta đã có f(𝐳) là normal với mean E(𝐙) = \[𝛍; **Aμ** + 𝐛\] và covariance Cov(𝐙) = \[𝚲⁻¹, 𝚲⁻¹𝐀ᵀ; **AΛ**inv, 𝐋inv + **AΛ**inv𝐀ᵀ\], theo ý (1) ở trên, có thể kết luận: marginal f(𝐲) cũng là Normal. Với tham số là:
 >
 >
 >
@@ -274,7 +274,7 @@
 >
 >
 >
-> Covariance matrix: Trong chứng minh trước **Σ** = \[**Σaa, Σab; Σba, Σbb\]** là cov(𝐗 = \[**Xa**; **Xb**\]) thì cov(**Xa**) là **Σaa**, nên ở đây Cov(Y) chính là 𝐋inv + **AΛ**inv𝐀ᵀ.
+> Covariance matrix: Trong chứng minh trước **Σ** = \[**Σaa, Σab; Σba, Σbb\]** là cov(𝐗 = \[**𝐗a**; **𝐗b**\]) thì cov(**𝐗a**) là **Σaa**, nên ở đây Cov(Y) chính là 𝐋inv + **AΛ**inv𝐀ᵀ.
 >
 >
 >
@@ -301,27 +301,27 @@
 >
 >
 >
-> Ôn lại bối cảnh một chút, bài toán đang làm là, cho marginal và conditional distribution đều là Normal (Gaussian) trong đó mean của f(𝐲|𝐱) là hàm tuyến tính theo 𝐱, còn covariance độc lập với 𝐱. Nên ta có f(𝐱) \~ Normal(𝛍, **Λ**inv) và f(𝐲|𝐱) \~ Normal(𝐀x+𝐛, 𝐋inv).
+> Ôn lại bối cảnh một chút, bài toán đang làm là, cho marginal và conditional distribution đều là Normal (Gaussian) trong đó mean của f(𝐲|𝐱) là hàm tuyến tính theo 𝐱, còn covariance độc lập với 𝐱. Nên ta có f(𝐱) \~ Normal(𝛍, 𝚲⁻¹) và f(𝐲|𝐱) \~ Normal(𝐀x+𝐛, 𝐋inv).
 >
 >
 >
-> Nhiệm vụ là tìm joint distribution, và ta đã thấy nó cũng là Gaussian. Một khi có joint distribution, ta sẽ áp dụng kết quả ở phần trước, để thấy marginal distribution f(𝐲) cũng là Gaussian, có mean là E\[𝐘\] = **Aμ** + 𝐛 và cov(𝐘) = 𝐋inv + 𝐀 **Λ**inv 𝐀ᵀ.
+> Nhiệm vụ là tìm joint distribution, và ta đã thấy nó cũng là Gaussian. Một khi có joint distribution, ta sẽ áp dụng kết quả ở phần trước, để thấy marginal distribution f(𝐲) cũng là Gaussian, có mean là E\[𝐘\] = **Aμ** + 𝐛 và cov(𝐘) = 𝐋inv + 𝐀 𝚲⁻¹ 𝐀ᵀ.
 >
 >
 >
->  Thế thì ở đây mr Bishop nói rằng khi 𝐀 là **Identity matrix** thì distribution của Y hóa ra là convolution của hai Gaussian. Trong Stat110, thực sự thì gs Joe Blizstein chỉ nói rất sơ sơ về convolution. Cụ thể là ông cho ta biết convolution là tổng của hai random variable (ông nói convolution chỉ là một từ bóng bẩy của sum, tổng) X, Y. Có điều, ông chỉ nói nhiêu đó trong bối cảnh là nói về hàm MGF, rằng, MGF sẽ cho ta cách derive pdf của một tổng các random variable dễ hơn là dùng convolution, lợi dụng một tính chất của MGF đó là nếu X, Y độc lập thì MGF của X + Y = MGF của X nhân MGF của Y: M\_(X+Y)(t) = MX(t) × MY(t).
+>  Thế thì ở đây mr Bishop nói rằng khi 𝐀 là **Identity matrix** thì distribution của Y hóa ra là convolution của hai Gaussian. Trong Stat110, thực sự thì gs Joe Blizstein chỉ nói rất sơ sơ về convolution. Cụ thể là ông cho ta biết convolution là tổng của hai random variable (ông nói convolution chỉ là một từ bóng bẩy của sum, tổng) 𝐗, Y. Có điều, ông chỉ nói nhiêu đó trong bối cảnh là nói về hàm MGF, rằng, MGF sẽ cho ta cách derive pdf của một tổng các random variable dễ hơn là dùng convolution, lợi dụng một tính chất của MGF đó là nếu 𝐗, Y độc lập thì MGF của 𝐗 + Y = MGF của 𝐗 nhân MGF của Y: M\_(𝐗+Y)(t) = M𝐗(t) × MY(t).
 >
 >
 >
-> Thế thì, thử suy nghĩ một chút: Như vậy có thể thấy bài toán thực ra là, ta có hai biến ngẫu nhiên X, Y, biết pdf, và muốn tìm distribution của Z = X + Y.
+> Thế thì, thử suy nghĩ một chút: Như vậy có thể thấy bài toán thực ra là, ta có hai biến ngẫu nhiên 𝐗, Y, biết pdf, và muốn tìm distribution của Z = 𝐗 + Y.
 >
 >
 >
-> Thì cái này, thực ra trong Casella đã học rồi, nó chính là bài toán đổi biến (change of variable): Một cách tổng quát, bài toán là ta có X, Y với joint pdf/pmf fX,Y(x,y). Và muốn tìm distribution của (U,V) = với U = g(X, Y), V = h(X,Y), với hàm g và h có tính chất mapping 1-1 giữa (x,y) trong support set của random variable vector (X,Y) và (u,v) trong support set của (U,V). (hiểu đại khái là, với (x,y) được map với (u,v) thì vẫn có thể có (x', y') khác được map với (u,v) nhưng với điều kiện (u', v') đó phải không được nằm trong support set của (X,Y) (tập các giá trị mà joint pdf fX,Y(x,y) dương). Khi đó: với u = g1(x,y), v = g2(x,y) thì x = h1(u,v), y = h2(u,v). (g, h là hàm nào đó, ko phải đạo hàm). Ta sẽ có:
+> Thì cái này, thực ra trong Casella đã học rồi, nó chính là bài toán đổi biến (change of variable): Một cách tổng quát, bài toán là ta có 𝐗, Y với joint pdf/pmf f𝐗,Y(x,y). Và muốn tìm distribution của (U,V) = với U = g(𝐗, Y), V = h(𝐗,Y), với hàm g và h có tính chất mapping 1-1 giữa (x,y) trong support set của random variable vector (𝐗,Y) và (u,v) trong support set của (U,V). (hiểu đại khái là, với (x,y) được map với (u,v) thì vẫn có thể có (x', y') khác được map với (u,v) nhưng với điều kiện (u', v') đó phải không được nằm trong support set của (𝐗,Y) (tập các giá trị mà joint pdf f𝐗,Y(x,y) dương). Khi đó: với u = g1(x,y), v = g2(x,y) thì x = h1(u,v), y = h2(u,v). (g, h là hàm nào đó, ko phải đạo hàm). Ta sẽ có:
 >
 >
 >
-> fU,V(u,v) = fX,Y(x, y) |∂(x, y)/∂(u, v)| = fX,Y(h1(u, v),h2(u, v)) |∂(x, y)/∂(u, v)|
+> fU,V(u,v) = f𝐗,Y(x, y) |∂(x, y)/∂(u, v)| = f𝐗,Y(h1(u, v),h2(u, v)) |∂(x, y)/∂(u, v)|
 >
 >
 >
@@ -329,7 +329,7 @@
 >
 >
 >
-> Áp dụng vào đây, ta sẽ đặt vector (Z, X) là random vector có được bởi Z = g1(X, Y) = X + Y, V = g2(X, Y) = X (identity function) ⇨ X = h1(Z, V) = V, Y = h2(Z, V) = Z - V.
+> Áp dụng vào đây, ta sẽ đặt vector (Z, 𝐗) là random vector có được bởi Z = g1(𝐗, Y) = 𝐗 + Y, V = g2(𝐗, Y) = 𝐗 (identity function) ⇨ 𝐗 = h1(Z, V) = V, Y = h2(Z, V) = Z - V.
 >
 >
 >
@@ -341,19 +341,19 @@
 >
 >
 >
-> ⇨ fZ,V(z,v) = fX,Y(x,y) = fX,Y(v, z-v)
+> ⇨ fZ,V(z,v) = f𝐗,Y(x,y) = f𝐗,Y(v, z-v)
 >
 >
 >
-> = fX,Y(x, z-x) (Thay v = x)
+> = f𝐗,Y(x, z-x) (Thay v = x)
 >
 >
 >
-> Tới đây, cái ta đang có là joint pdf của Z, V (cũng là Z, X). Bằng cách marginalizing over mọi possible của X, ta sẽ có marginal pdf của Z:
+> Tới đây, cái ta đang có là joint pdf của Z, V (cũng là Z, 𝐗). Bằng cách marginalizing over mọi possible của 𝐗, ta sẽ có marginal pdf của Z:
 >
 >
 >
-> fZ(z) = ∫fZ,V(z,x) dx = ∫fX,Y(x, z-x) dx.
+> fZ(z) = ∫fZ,V(z,x) dx = ∫f𝐗,Y(x, z-x) dx.
 >
 >
 >
@@ -361,11 +361,11 @@
 >
 >
 >
-> Và nếu X, Y độc lập, ta có thể tách joint pdf của X, Y thành tích các marginal pdf:
+> Và nếu 𝐗, Y độc lập, ta có thể tách joint pdf của 𝐗, Y thành tích các marginal pdf:
 >
 >
 >
-> ⇨ fZ(z) = ∫ fX(x) fY(z-x) dx
+> ⇨ fZ(z) = ∫ f𝐗(x) fY(z-x) dx
 >
 >
 >
@@ -373,7 +373,7 @@
 >
 >
 >
->  Đầu tiên, ta đã kết luận 𝐘 given 𝐱, f(𝐲|𝐱) \~ Normal(**Ax**+𝐛, 𝐋inv), theo location scalae family theorem, khi random variable X \~ một pdf thuộc location scalar familty có location μ thì X - μ sẽ là random varialbe có pdf là standard member của familty đó, tức location = 0. Với normal, nó là một dạng location scale family, nên 𝐓 = 𝐘 - E𝐘 = 𝐘 - **Ax** - 𝐛 chính là một Normal(**0**, 𝐋inv).
+>  Đầu tiên, ta đã kết luận 𝐘 given 𝐱, f(𝐲|𝐱) \~ Normal(**Ax**+𝐛, 𝐋inv), theo location scalae family theorem, khi random variable 𝐗 \~ một pdf thuộc location scalar familty có location μ thì 𝐗 - μ sẽ là random varialbe có pdf là standard member của familty đó, tức location = 0. Với normal, nó là một dạng location scale family, nên 𝐓 = 𝐘 - E𝐘 = 𝐘 - **Ax** - 𝐛 chính là một Normal(**0**, 𝐋inv).
 >
 >
 >
@@ -389,7 +389,7 @@
 >
 >
 >
-> Bây giờ, nếu ta tính đến với 𝐗 là random variable, có distribution f(𝐱) là Normal(𝛍, **Λ**inv), thì theo location scale, ta cũng sẽ có 𝐔 = 𝐗 + 𝐛 sẽ là Normal(𝛍 + 𝐛, **Λ**inv)
+> Bây giờ, nếu ta tính đến với 𝐗 là random variable, có distribution f(𝐱) là Normal(𝛍, 𝚲⁻¹), thì theo location scale, ta cũng sẽ có 𝐔 = 𝐗 + 𝐛 sẽ là Normal(𝛍 + 𝐛, 𝚲⁻¹)
 >
 >
 >
@@ -397,7 +397,7 @@
 >
 >
 >
-> 𝐓 \~ Normal(**0**, 𝐋inv) và U \~ Normal(𝛍 + 𝐛, **Λ**inv)
+> 𝐓 \~ Normal(**0**, 𝐋inv) và U \~ Normal(𝛍 + 𝐛, 𝚲⁻¹)
 >
 >
 >
@@ -409,11 +409,11 @@
 >
 >
 >
-> Còn covarinance Cov(𝐘) = 𝐋inv + **Λ**inv = Cov(𝐓) + Cov(𝐔)
+> Còn covarinance Cov(𝐘) = 𝐋inv + 𝚲⁻¹ = Cov(𝐓) + Cov(𝐔)
 >
 >
 >
-> Và kết quả mà mình đã làm ở phần trước - marginal pdf của 𝐘, f(𝐲) cho thấy nó Normal(**Aμ** + 𝐛, 𝐋inv + **AΛ**inv𝐀ᵀ) , với 𝐀 = 𝐈, Normal(𝛍 + 𝐛, 𝐋inv + **Λ**inv) đã xác nhận điều này.
+> Và kết quả mà mình đã làm ở phần trước - marginal pdf của 𝐘, f(𝐲) cho thấy nó Normal(**Aμ** + 𝐛, 𝐋inv + **AΛ**inv𝐀ᵀ) , với 𝐀 = 𝐈, Normal(𝛍 + 𝐛, 𝐋inv + 𝚲⁻¹) đã xác nhận điều này.
 >
 >
 >
@@ -436,33 +436,33 @@
 <p align="center"><kbd><img src="assets/gudg6jzgga8.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Rồi, cuối cùng là ta sẽ tìm f(𝐱|𝐲) (nhắc lại nhé, đề bài cho ta có f(𝐱) \~ Normal(𝛍, **Λ**inv), f(𝐲|𝐱) là Normal(**Ax**+𝐛, 𝐋inv), xong chứng minh f(𝐱,𝐲) và f(𝐲) cũng là Gaussian, giờ đến cái f(𝐱|𝐲):
+> Rồi, cuối cùng là ta sẽ tìm f(𝐱|𝐲) (nhắc lại nhé, đề bài cho ta có f(𝐱) \~ Normal(𝛍, 𝚲⁻¹), f(𝐲|𝐱) là Normal(**Ax**+𝐛, 𝐋inv), xong chứng minh f(𝐱,𝐲) và f(𝐲) cũng là Gaussian, giờ đến cái f(𝐱|𝐲):
 >
 >
 >
-> Thì nhờ đã có f(𝐱,𝐲) ta cũng chỉ dùng cái kết quả ở mấy phần trước, khi trong đó ta có 𝐗 = \[**Xa**; **Xb**\] có pdf Normal(𝛍, **Σ**) với **Σ** = \[**Σaa**, **Σab**; **Σba**, **Σbb**\] và **Σ**inv = **Λ** = \[**Λaa**, **Λab**; **Λba**, **Λbb**\], thì f(**xa**|**xb**) sẽ là Normal có **μa|b** = **μa** - **Λaa⁻¹ Λab** (**xb** - **μb**) và covariance matrix là **Σa|b** = (**Λaa**)⁻¹.
+> Thì nhờ đã có f(𝐱,𝐲) ta cũng chỉ dùng cái kết quả ở mấy phần trước, khi trong đó ta có 𝐗 = \[**𝐗a**; **𝐗b**\] có pdf Normal(𝛍, **Σ**) với **Σ** = \[**Σaa**, **Σab**; **Σba**, **Σbb**\] và **Σ**inv = 𝚲 = \[**Λaa**, **Λab**; **Λba**, **Λbb**\], thì f(**xa**|**xb**) sẽ là Normal có **μa|b** = **μa** - **Λaa⁻¹ Λab** (**xb** - **μb**) và covariance matrix là **Σa|b** = (**Λaa**)⁻¹.
 >
 >
 >
-> Vậy thì áp dụng kết quả đó, cùng với ta có joint distribution của 𝐗, 𝐘 là Normal có mean = \[𝛍; **Aμ** + 𝐛\], precision = \[**Λ** + 𝐀ᵀ**LA**, -𝐀ᵀ𝐋; -**LA**, 𝐋\]
+> Vậy thì áp dụng kết quả đó, cùng với ta có joint distribution của 𝐗, 𝐘 là Normal có mean = \[𝛍; **Aμ** + 𝐛\], precision = \[𝚲 + 𝐀ᵀ**LA**, -𝐀ᵀ𝐋; -**LA**, 𝐋\]
 >
 >
 >
-> và distribution của 𝐘 là Normal(𝛍 + 𝐛, 𝐋inv + **Λ**inv)
+> và distribution của 𝐘 là Normal(𝛍 + 𝐛, 𝐋inv + 𝚲⁻¹)
 >
 >
 >
-> ⇨ **Λaa** ứng với **Λ** + 𝐀ᵀ**LA**, **Λ**ab ứng với -𝐀ᵀ𝐋, **xb** ứng với 𝐲, **μb** ứng với E\[𝐘\] =
+> ⇨ **Λaa** ứng với 𝚲 + 𝐀ᵀ**LA**, 𝚲ab ứng với -𝐀ᵀ𝐋, **xb** ứng với 𝐲, **μb** ứng với E\[𝐘\] =
 >
-> Rồi, cuối cùng là ta sẽ tìm f(𝐱|𝐲) (nhắc lại nhé, đề bài cho ta có f(𝐱) \~ Normal(𝛍, **Λ**inv), f(𝐲|𝐱) là Normal(**Ax**+𝐛, 𝐋inv), xong chứng minh f(𝐱,𝐲) và f(𝐲) cũng là Gaussian, giờ đến cái f(𝐱|𝐲):
->
->
->
-> Thì nhờ đã có f(𝐱,𝐲) ta cũng chỉ dùng cái kết quả ở mấy phần trước, khi trong đó ta có 𝐗 = \[**Xa**; **Xb**\] có pdf Normal(𝛍, **Σ**) với **Σ** = \[**Σaa**, **Σab**; **Σba**, **Σbb**\] và **Σ**inv = **Λ** = \[**Λaa**, **Λab**; **Λba**, **Λbb**\], thì f(**xa**|**xb**) sẽ là Normal có **μa|b** = **μa** - **Λaa⁻¹ Λab** (**xb** - **μb**) và covariance matrix là **Σa|b** = (**Λaa**)⁻¹.
+> Rồi, cuối cùng là ta sẽ tìm f(𝐱|𝐲) (nhắc lại nhé, đề bài cho ta có f(𝐱) \~ Normal(𝛍, 𝚲⁻¹), f(𝐲|𝐱) là Normal(**Ax**+𝐛, 𝐋inv), xong chứng minh f(𝐱,𝐲) và f(𝐲) cũng là Gaussian, giờ đến cái f(𝐱|𝐲):
 >
 >
 >
-> Vậy thì áp dụng kết quả đó, cùng với ta có joint distribution của 𝐗, 𝐘 là Normal có mean = \[𝛍; **Aμ** + 𝐛\], precision = \[**Λ** + 𝐀ᵀ**LA**, -𝐀ᵀ𝐋; -**LA**, 𝐋\]
+> Thì nhờ đã có f(𝐱,𝐲) ta cũng chỉ dùng cái kết quả ở mấy phần trước, khi trong đó ta có 𝐗 = \[**𝐗a**; **𝐗b**\] có pdf Normal(𝛍, **Σ**) với **Σ** = \[**Σaa**, **Σab**; **Σba**, **Σbb**\] và **Σ**inv = 𝚲 = \[**Λaa**, **Λab**; **Λba**, **Λbb**\], thì f(**xa**|**xb**) sẽ là Normal có **μa|b** = **μa** - **Λaa⁻¹ Λab** (**xb** - **μb**) và covariance matrix là **Σa|b** = (**Λaa**)⁻¹.
+>
+>
+>
+> Vậy thì áp dụng kết quả đó, cùng với ta có joint distribution của 𝐗, 𝐘 là Normal có mean = \[𝛍; **Aμ** + 𝐛\], precision = \[𝚲 + 𝐀ᵀ**LA**, -𝐀ᵀ𝐋; -**LA**, 𝐋\]
 >
 >
 >
@@ -470,7 +470,7 @@
 >
 >
 >
-> ⇨ **Λaa** ứng với **Λ** + 𝐀ᵀ**LA**, **Λ**ab ứng với -𝐀ᵀ𝐋, **xb** ứng với 𝐲, **μb** ứng với E\[𝐘\] = **Aμ** + 𝐛
+> ⇨ **Λaa** ứng với 𝚲 + 𝐀ᵀ**LA**, 𝚲ab ứng với -𝐀ᵀ𝐋, **xb** ứng với 𝐲, **μb** ứng với E\[𝐘\] = **Aμ** + 𝐛
 >
 >
 >
@@ -486,31 +486,31 @@
 >
 >
 >
-> = 𝛍 - (**Λ** + 𝐀ᵀ**LA**)\⁻¹ (-𝐀ᵀ𝐋)(𝐲 - **Aμ** - 𝐛)
+> = 𝛍 - (𝚲 + 𝐀ᵀ**LA**)\⁻¹ (-𝐀ᵀ𝐋)(𝐲 - **Aμ** - 𝐛)
 >
 >
 >
-> = 𝛍 + (**Λ** + 𝐀ᵀ**LA**)\⁻¹ (𝐀ᵀ𝐋)(𝐲 - **Aμ** - 𝐛) 
+> = 𝛍 + (𝚲 + 𝐀ᵀ**LA**)\⁻¹ (𝐀ᵀ𝐋)(𝐲 - **Aμ** - 𝐛) 
 >
 >
 >
-> = (**Λ** + 𝐀ᵀ**LA**)⁻¹(**Λ** + 𝐀ᵀ**LA**)𝛍 + (**Λ** + 𝐀ᵀ**LA**)\⁻¹\[𝐀ᵀ𝐋(𝐲 - 𝐛) - 𝐀ᵀ**LAμ**\] 
+> = (𝚲 + 𝐀ᵀ**LA**)⁻¹(𝚲 + 𝐀ᵀ**LA**)𝛍 + (𝚲 + 𝐀ᵀ**LA**)\⁻¹\[𝐀ᵀ𝐋(𝐲 - 𝐛) - 𝐀ᵀ**LAμ**\] 
 >
 >
 >
-> = (**Λ** + 𝐀ᵀ**LA**)⁻¹{(**Λ** + 𝐀ᵀ**LA**)𝛍 + \[𝐀ᵀ𝐋(𝐲 - 𝐛) - 𝐀ᵀ**LAμ**\]}
+> = (𝚲 + 𝐀ᵀ**LA**)⁻¹{(𝚲 + 𝐀ᵀ**LA**)𝛍 + \[𝐀ᵀ𝐋(𝐲 - 𝐛) - 𝐀ᵀ**LAμ**\]}
 >
 >
 >
-> = (**Λ** + 𝐀ᵀ**LA**)⁻¹ \[**Λμ** + 𝐀ᵀ**LAμ** + 𝐀ᵀ𝐋(𝐲 - 𝐛) - 𝐀ᵀ**LAμ**\]
+> = (𝚲 + 𝐀ᵀ**LA**)⁻¹ \[**Λμ** + 𝐀ᵀ**LAμ** + 𝐀ᵀ𝐋(𝐲 - 𝐛) - 𝐀ᵀ**LAμ**\]
 >
 >
 >
-> = (**Λ** + 𝐀ᵀ**LA**)⁻¹ \[**Λμ** + 𝐀ᵀ𝐋(𝐲 - 𝐛)\]
+> = (𝚲 + 𝐀ᵀ**LA**)⁻¹ \[**Λμ** + 𝐀ᵀ𝐋(𝐲 - 𝐛)\]
 >
 >
 >
-> = (**Λ** + 𝐀ᵀ**LA**)⁻¹ \[𝐀ᵀ𝐋(𝐲 - 𝐛) + **Λμ**\] → Đây là 2.111
+> = (𝚲 + 𝐀ᵀ**LA**)⁻¹ \[𝐀ᵀ𝐋(𝐲 - 𝐛) + **Λμ**\] → Đây là 2.111
 >
 >
 >
@@ -522,7 +522,7 @@
 >
 >
 >
-> = (**Λ** + 𝐀ᵀ**LA**)⁻¹ → Đây là 2.112
+> = (𝚲 + 𝐀ᵀ**LA**)⁻¹ → Đây là 2.112
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
