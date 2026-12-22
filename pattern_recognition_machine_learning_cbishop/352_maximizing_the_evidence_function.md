@@ -34,15 +34,23 @@
 <p align="center"><kbd><img src="assets/5jwvkqoof24.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Cùng tìm hiểu phần này. Đầu tiên gs nói ta sẽ đi maximizing model evidence f(𝐭|α, β) theo α. Ý nghĩa về model evidence này trong các note trước mình đã nói nhiều nên ko nói lại nữa cho bớt, dài nhưng có thể nói cực nhanh, rằng cái này chính là f(𝒟|**ℳ**i) là kết qủa khi đã average out f(𝒟|**ℳ**i, 𝐰) over 𝐰 \~ f(𝐰|α) và với ℳi là distribution model cụ thể sau đây: T|𝐱 \~ n(𝐰ᵀΦ(𝐱), 1/β). Nên f(𝒟|ℳi) này chính là f(𝐭|β, α,𝐗), bỏ đi 𝐗 cho gọn bớt thì ta có f(𝐭|α, β).
+> Cùng tìm hiểu phần này.
 >
 >
 >
-> Thế thì trước khi đi giải bài toán tối ưu maximize over α {f(𝐭|α, β}, tức tìm α, để f(t|α, β) lớn nhất gs làm vài công tác chuẩn bị: định nghĩa ra equation (β𝚽ᵀ𝚽)ui = λi ui và nói với 3.81 thì 𝐀 có eigenvalues là α + λi. Thế là thế nào nhỉ? 
+> Đầu tiên gs nói ta sẽ đi maximizing model evidence p(𝐭|α, β) theo α. Ý nghĩa về model evidence này trong các note trước mình đã nói nhiều nên ko nói lại nữa cho bớt, dài nhưng có thể nói cực nhanh, rằng cái này chính là p(𝒟|**ℳ**i) là kết qủa khi đã average out p(𝒟|**ℳ**i, 𝐰) over 𝐰 \~ p(𝐰|α) và với ℳi là distribution model cụ thể sau đây: T|𝐱 \~ 𝒩(𝐰ᵀΦ(𝐱), 1/β). Nên p(𝒟|ℳi) này chính là p(𝐭|β, α,𝐗), bỏ đi 𝐗 cho gọn bớt thì ta có p(𝐭|α, β).
 >
 >
 >
-> Là vầy: Theo link (Hessian of Regularized Error Function) ta thấy phần trước, ta đã đặt matrix 𝐀 = α𝐈 + β 𝚽ᵀ𝚽. Mà (β𝚽ᵀ𝚽 )𝐮i = λi 𝐮i ở đây chỉ đơn giản là có nghĩa là ta gọi λi và 𝐮i là eigenvalue và eigenvector tương ứng của matrix β𝚽ᵀ𝚽 (vì như đã học trong MIᵀ 18.06, eigenvector và eigenvalue của matrix 𝐀 là scalar λ và vector thỏa **Au** = λ𝐮, mang ý nghĩa là thông qua linear transformation bởi matrix 𝐀, vector 𝐮 chỉ bị kéo giãn bởi scalar λ chứ không bị đổi hướng). Thế thì lập luận như sau:
+> ---
+>
+>
+>
+> Thế thì trước khi đi giải bài toán tối ưu maximize over α {p(𝐭|α, β}, tức tìm α, để p(𝐭|α, β) lớn nhất gs làm vài công tác chuẩn bị: định nghĩa ra equation (β𝚽ᵀ𝚽)ui = λi ui và nói với 3.81 thì 𝐀 có eigenvalues là α + λi. Thế là thế nào nhỉ?
+>
+>
+>
+> Là vầy: Theo link (Hessian of Regularized Error Function) ta thấy phần trước, ta đã đặt matrix 𝐀 = α𝐈 + β 𝚽ᵀ𝚽. Mà (β𝚽ᵀ𝚽 )𝐮i = λi 𝐮i ở đây chỉ đơn giản là có nghĩa là ta gọi λi và 𝐮i là eigenvalue và eigenvector tương ứng của matrix β𝚽ᵀ𝚽 (vì như đã học trong MIᵀ 18.06, eigenvector và eigenvalue của matrix 𝐀 là scalar λ và vector thỏa 𝐀**𝐮** = λ𝐮, mang ý nghĩa là thông qua linear transformation bởi matrix 𝐀, vector 𝐮 chỉ bị kéo giãn bởi scalar λ chứ không bị đổi hướng). Thế thì lập luận như sau:
 >
 >
 >
@@ -72,7 +80,9 @@
 >
 > Tiếp, lôi ra lại công thức 3.86 bữa trước (xem link Log Marginal Likelihood Derivation):
 >
-> ln f(𝐭|α, β) = (M/2) ln(α) + (N/2) ln (β) - E(𝐦N) - 1/2 ln |𝐀| - (N/2) ln(2π),
+>
+>
+> ln p(𝐭|α, β) = (M/2) ln(α) + (N/2) ln (β) - E(𝐦N) - 1/2 ln |𝐀| - (N/2) ln(2π),
 >
 >
 >
@@ -80,7 +90,7 @@
 >
 >
 >
-> Ta sẽ tính đạo hàm theo α. (có thể hiểu là tí nữa mình sẽ dùng điều kiện tối ưu bậc chất: đạo hàm của objective function f(t|α,β), d/dα f(t|α, β) = 0, nên đây là ta đang chuẩn bị trước)
+> Ta sẽ tính đạo hàm theo α. (có thể hiểu là tí nữa mình sẽ dùng điều kiện tối ưu bậc chất: đạo hàm của objective function p(𝐭|α,β), d/dα p(𝐭|α, β) = 0, nên đây là ta đang chuẩn bị trước)
 >
 >
 >
@@ -88,7 +98,7 @@
 >
 >
 >
-> → Là vầy, cũng không khó hiểu, ta đã nói ở trên, matrix A có các eigenvalues là λi + α. Mà trong MIT 18.06 mình đã học, det (định thức của matrix) chính là tích các eigenvalue. Nên |A|, hay det A = Πi (λi + α).
+> → Là vầy, cũng không khó hiểu, ta đã nói ở trên, matrix 𝐀 có các eigenvalues là λi + α. Mà trong MIT 18.06 mình đã học, det (định thức của matrix) chính là tích các eigenvalue. Nên |𝐀|, hay det A = Πi (λi + α).
 >
 >
 >
@@ -110,15 +120,17 @@
 >
 > ---
 >
-> Rồi, như đã nói ở trên, để giải bài toán tối ưu maximize over α f(t|α, β), ta sẽ chuyển sang bài toán tương đương là maximize over α ln f(t|α, β) ta dùng điều kiện cần bậc nhất:
+>
+>
+> Tiếp, như đã nói ở trên, để giải bài toán tối ưu maximize over α p(𝐭|α, β), ta sẽ chuyển sang bài toán tương đương là maximize over α ln p(t|α, β) ta dùng điều kiện cần bậc nhất:
 >
 >
 >
-> d/dα ln f(𝐭|α, β) = 0
+> d/dα ln p(𝐭|α, β) = 0
 >
 >
 >
-> Thay công thức ln f(𝐭|α, β) bữa trước vào:
+> Thay công thức ln p(𝐭|α, β) bữa trước vào:
 >
 >
 >
@@ -126,27 +138,23 @@
 >
 >
 >
->
->
-> ---
->
->
->
-> Xét riêng đạo hàm theo α của E(𝐦N) = (β/2) ||𝐭 - 𝚽𝐦N||² + (α/2)(𝐦N)ᵀ𝐦N)
->
->
->
-> với 𝐦N = β𝐀⁻¹ 𝚽ᵀ𝐭
->
->
->
-> ...
+> ⇔ d/dα \[(M/2) ln(α)\] + d/dα \[E(𝐦N)\] - 1/2 d/dα ln |𝐀| = 0  
 >
 >
 >
 > ---
 >
 >
+>
+> Xét riêng đạo hàm theo α của E(𝐦N):
+>
+>
+>
+> dE = ∇E(𝐦N)ᵀd𝐦N = 𝟎ᵀ\[d𝐦N/dα\]dα = 0 dα ⇒ dE/dα = 0
+>
+>
+>
+> ---
 >
 >
 >
@@ -166,7 +174,7 @@
 >
 >
 >
-> ⇔ α = γ / (𝐦N)ᵀ𝐦N, đây là critical point (hay statationary point).
+> ⇔ α = γ / (𝐦N)ᵀ𝐦N, đây là critical point (hay stationary point).
 >
 >
 >
@@ -189,26 +197,33 @@
 > = Σi=1:M \[λi / (λi + α)\] → 3.91
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
+> 🤖 **AI Check** — 🟡 Minor issues — ⚠️ **88/100** · ✓ Move on
 >
-> Ghi chú rất chi tiết, mạch lạc và giải thích chính xác cách tìm trị riêng của ma trận A cũng như đạo hàm của log định thức. Cần lưu ý thêm rằng m_N cũng phụ thuộc vào alpha nên việc triệt tiêu đạo hàm cần giải thích qua tính chất cực trị của E(w) thay vì coi m_N là hằng số.
+> Ghi chú rất tốt, tự suy luận và chứng minh chi tiết các bước Bishop viết vắn tắt như giá trị riêng của A, đạo hàm log-định thức và biến đổi của γ. Chỉ còn một chỗ bỏ ngỏ về đạo hàm của E(m_N) và cần làm rõ rằng hệ thức cho α là phương trình ẩn.
 >
 > **🟡 Minor issues**
 >
-> **1.** *"đang lấy đạo hàm theo α nên nhưng gì trong tổng ko dính tới α bỏ hết"*
+> **1.** *"𝐗ét riêng đạo hàm theo α của E(𝐦N) = (β/2) ||𝐭 - 𝚽𝐦N||² + (α/2)(𝐦N)ᵀ𝐦N)
+với 𝐦N = β𝐀⁻¹ 𝚽ᵀ𝐭
+..."*
 >
-> Lập luận này chưa chặt chẽ vì thực tế vector nghiệm m_N phụ thuộc trực tiếp vào alpha thông qua m_N = beta * A^(-1) * Phi^T * t. Lý do chính xác mà số hạng đầu tiên và đạo hàm theo m_N biến mất là vì m_N là điểm cực tiểu của E(w), do đó grad_w E(w)|_{w=m_N} = 0 (theo Định lý Bao hình / Envelope Theorem), khiến đạo hàm theo hàm hợp triệt tiêu và chỉ còn lại đạo hàm riêng trực tiếp theo alpha.
+> Bạn chưa hoàn thành bước này: vì m_N cũng phụ thuộc vào α nên khi lấy đạo hàm toàn phần theo α của E(m_N), đúng ra phải có thêm số hạng theo quy tắc chuỗi liên quan đến dm_N/dα. Tuy nhiên số hạng này triệt tiêu vì m_N làm cực tiểu hoá E(w), tức ∇_w E(m_N) = 0.
+>
+> **2.** *"⇔ α = γ / (𝐦N)ᵀ𝐦N, đây là critical point (hay statationary point)."*
+>
+> Cần lưu ý rằng đây không phải là nghiệm tường minh (closed-form solution) để tính ngay ra α, vì cả γ và m_N đều là các hàm phụ thuộc vào α. Đây là một phương trình ẩn (implicit equation) dùng cho thuật toán lặp điểm bất động (fixed-point iteration).
 >
 >
 > **✓ Strengths**
-> - Chứng minh rõ ràng và chính xác tại sao ma trận A có các giá trị riêng là lambda_i + alpha thông qua định nghĩa eigenvector/eigenvalue.
-> - Khai triển đạo hàm của ln|A| qua tích các giá trị riêng rất chi tiết, chặt chẽ và dễ hiểu.
-> - Biến đổi đại số để đưa M - alpha * sum(1/(lambda_i + alpha)) về dạng gọn của gamma ở công thức (3.91) rất chuẩn xác.
+> - Chứng minh tường minh và chặt chẽ việc ma trận A có các giá trị riêng λ_i + α từ phương trình vector riêng ban đầu.
+> - Tự triển khai đầy đủ các bước tính đạo hàm d/dα ln|A| dựa trên tính chất định thức bằng tích các giá trị riêng.
+> - Biến đổi đại số chính xác từ điều kiện điểm dừng ra dạng gọn của hệ thức α và định nghĩa của γ.
 >
 > **💡 Deeper notes**
-> - Công thức (3.92) alpha = gamma / (m_N^T m_N) không phải là nghiệm đóng (closed-form solution) mà là một phương trình ẩn (implicit equation), vì cả gamma lẫn m_N đều phụ thuộc ngược lại vào alpha. Trong thực tế Bishop dùng phương thức này để giải lặp điểm bất động (fixed-point iteration).
+> - Đạo hàm toàn phần của E(m_N) theo α: theo định lý bao (envelope theorem), d/dα E(m_N) = ∂E/∂α + (∇_w E(m_N))^T (dm_N/dα). Vì m_N là điểm cực tiểu của E(w) nên ∇_w E(m_N) = 0, làm thành phần gián tiếp qua m_N biến mất, chỉ còn lại ∂E/∂α = 1/2 m_N^T m_N.
+> - Công thức (3.92) định nghĩa một phép lặp: ở mỗi bước, ta cố định α hiện tại để tính m_N và γ, sau đó dùng hệ thức này để cập nhật giá trị α mới cho đến khi hội tụ.
 
-**🔗 See also:** [Log marginal likelihood — step 1/2: completing square of error function](./351_evaluation_of_the_evidence_function.md#node-vpu7vqs) · [Lecture 21: Eigenvalues And Eigenvectors *(Mit 18.06)*](../mit1806_gstrang/lecture_21_eigenvalues_and_eigenvectors.md#node-aiwkaf3) · [Log marginal likelihood — step 2/2: gaussian integration](./351_evaluation_of_the_evidence_function.md#node-ddcs0pi) · [Maximizing for β — derivative of marginal log-likelihood](#node-l71837c) · [Iterative re-estimation — convergence and Figure 3.16](./353_effective_number_of_parameters.md#node-00gilsq) · [Exercise 3.21 — proof using eigenvalues and eigenvectors](./37_exercises.md#node-3ldsqi5) · [Evidence Framework Alpha Estimation](./572_hyperparameter_optimization.md#node-y03z4dg)
+**🔗 See also:** [Log marginal likelihood — step 1/2: completing square of error function](./351_evaluation_of_the_evidence_function.md#node-vpu7vqs) · [Lecture 21: Eigenvalues And Eigenvectors *(Mit 18.06)*](../mit1806_gstrang/lecture_21_eigenvalues_and_eigenvectors.md#node-aiwkaf3) · [Log marginal likelihood — step 2/2: gaussian integration](./351_evaluation_of_the_evidence_function.md#node-ddcs0pi) · [Maximizing for β — derivative of marginal log-likelihood](#node-l71837c) · [Iterative re-estimation — convergence and Figure 3.16](./353_effective_number_of_parameters.md#node-00gilsq) · [Exercise 3.21 — proof using eigenvalues and eigenvectors](./37_exercises.md#node-3ldsqi5) · [Evidence Framework Alpha Estimation](./572_hyperparameter_optimization.md#node-y03z4dg) · [Differential of A⁻¹ — derivation via product rule on identity *(MIT 18S096 Matrix Calculus for ML)*](../mit_18s096_matrix_calculus_for_ml/lec_2_part_2_vectorization_of_matrix_function.md#node-ms9bk9i)
 
 <br>
 
@@ -327,7 +342,7 @@
 >
 >
 >
-> Đến đây ta cần dλi/dβ, lập luận như sau. Xét (β𝚽ᵀ𝚽)𝐮i = λi 𝐮i, chia hai vế cho β, ta có 𝚽ᵀ**Φ u**i = (λi/β) 𝐮i ⇒ (λi/β) là eigenvalue của 𝚽ᵀ𝚽, với eigenvector là 𝐮i, ta đặt scalar này là 𝐞i: ei = λi/β.
+> Đến đây ta cần dλi/dβ, lập luận như sau. 𝐗ét (β𝚽ᵀ𝚽)𝐮i = λi 𝐮i, chia hai vế cho β, ta có 𝚽ᵀ**Φ u**i = (λi/β) 𝐮i ⇒ (λi/β) là eigenvalue của 𝚽ᵀ𝚽, với eigenvector là 𝐮i, ta đặt scalar này là 𝐞i: ei = λi/β.
 >
 >
 >
