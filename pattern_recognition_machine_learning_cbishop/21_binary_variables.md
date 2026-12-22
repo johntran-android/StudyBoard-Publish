@@ -57,7 +57,7 @@
 >
 >
 >
-> pmf của X \~ Bern(μ) thì như đã biết f(1) = P(X=1) = μ và f(0) = p(X=0) = 1 - μ.
+> pmf của 𝐗 \~ Bern(μ) thì như đã biết f(1) = P(𝐗=1) = μ và f(0) = p(𝐗=0) = 1 - μ.
 >
 >
 >
@@ -73,23 +73,23 @@
 >
 >
 >
-> Làm lại vụ tính EX, VarX đã làm trong Stat110, Casella:
+> Làm lại vụ tính E𝐗, Var𝐗 đã làm trong Stat110, Casella:
 >
 >
 >
-> EX, theo định nghĩa, là weighted sum các possible value của X, với weighted là xác suất tương ứng: EX = 1 × f(1) + 0 × f(0) = 1 × μ = μ.
+> E𝐗, theo định nghĩa, là weighted sum các possible value của 𝐗, với weighted là xác suất tương ứng: E𝐗 = 1 × f(1) + 0 × f(0) = 1 × μ = μ.
 >
 >
 >
-> Giả sử X có 3 possible x1,x2,x3
+> Giả sử 𝐗 có 3 possible x1,x2,x3
 >
 >
 >
-> E\[X\] = P(X=x1) x1 + P(X=x2) x2 + P(X=x3) x3
+> E\[𝐗\] = P(𝐗=x1) x1 + P(𝐗=x2) x2 + P(𝐗=x3) x3
 >
 >
 >
-> E\[X\] = ∫x f(x)dx
+> E\[𝐗\] = ∫x f(x)dx
 >
 >
 >
@@ -97,19 +97,19 @@
 >
 >
 >
-> VarX, theo công thức thứ nhất: E\[(X-EX)²\] = E\[X²\] - (EX)²
+> Var𝐗, theo công thức thứ nhất: E\[(𝐗-E𝐗)²\] = E\[𝐗²\] - (E𝐗)²
 >
 >
 >
-> dispersion X
+> dispersion 𝐗
 >
 >
 >
-> X x1 = 1 tỷ, x2 = - 1 tỷ, EX = 0,
+> 𝐗 x1 = 1 tỷ, x2 = - 1 tỷ, E𝐗 = 0,
 >
 >
 >
-> = E\[(X - EX)²\], = E\[(X - μ)²\],
+> = E\[(𝐗 - E𝐗)²\], = E\[(𝐗 - μ)²\],
 >
 >
 >
@@ -121,19 +121,19 @@
 >
 >
 >
-> EX = Σi=1,2,3 P(X=xi) xi, EX = ∫xfX(x)dx
+> E𝐗 = Σi=1,2,3 P(𝐗=xi) xi, E𝐗 = ∫xf𝐗(x)dx
 >
 >
 >
-> EY = E\[g(X)\] = Σi=1,2,3 P(X=xi) g(xi), ∫g(x)fX(x)dx
+> EY = E\[g(𝐗)\] = Σi=1,2,3 P(𝐗=xi) g(xi), ∫g(x)f𝐗(x)dx
 >
 >
 >
-> EX = μ × 1 + (1-μ) × 0
+> E𝐗 = μ × 1 + (1-μ) × 0
 >
 >
 >
-> EY, Y=(X - EX)², g(u) = (u - EX)² = (u - μ)²
+> EY, Y=(𝐗 - E𝐗)², g(u) = (u - E𝐗)² = (u - μ)²
 >
 >
 >
@@ -295,7 +295,7 @@ Deeper notes:
 >
 >
 >
-> Ôn lại chút, trong Casella, định nghiã của một random sample size n, là khi ta muốn quan sát giá trị của một đại lượng mang tính chất uncertainty n lần, mỗi lần đại diện bởi một random variable: X1,X2,....Xn, và được tiến hành sao cho các rvs này mutually independent và chúng có cùng distribution population distribution kí hiệu là f(x|θ).
+> Ôn lại chút, trong Casella, định nghiã của một random sample size n, là khi ta muốn quan sát giá trị của một đại lượng mang tính chất uncertainty n lần, mỗi lần đại diện bởi một random variable: 𝐗1,𝐗2,....𝐗n, và được tiến hành sao cho các rvs này mutually independent và chúng có cùng distribution population distribution kí hiệu là f(x|θ).
 >
 >
 >
@@ -303,7 +303,7 @@ Deeper notes:
 >
 >
 >
-> Khi đó, nếu xét joint pdf/pmf của X1,...Xn thì nhờ tính chất independent, ta có thể tách thành tích các marginal pdf: f(𝐱|θ) = Πi=1:n f(xi|θ)
+> Khi đó, nếu xét joint pdf/pmf của 𝐗1,...𝐗n thì nhờ tính chất independent, ta có thể tách thành tích các marginal pdf: f(𝐱|θ) = Πi=1:n f(xi|θ)
 >
 >
 >
@@ -315,7 +315,7 @@ Deeper notes:
 >
 >
 >
-> Quay lại đây, cái mà ta có cũng chính là một observed value của một random sample 𝐗 =(X1,...XN) iid: chúng mutually independent và indicator distributed Xi \~ Bern(μ).
+> Quay lại đây, cái mà ta có cũng chính là một observed value của một random sample 𝐗 =(𝐗1,...𝐗N) iid: chúng mutually independent và indicator distributed 𝐗i \~ Bern(μ).
 >
 >
 >
@@ -423,7 +423,7 @@ Deeper notes:
 >
 >
 >
-> 𝐱 = (x1,x2,..) = (1,2,3,4,5,6,7), random sample 𝐗 = (X1,X2,...X7) independent identically distributed, iid, \~ f(x|θ), n(μ,1) 
+> 𝐱 = (x1,x2,..) = (1,2,3,4,5,6,7), random sample 𝐗 = (𝐗1,𝐗2,...𝐗7) independent identically distributed, iid, \~ f(x|θ), n(μ,1) 
 >
 >
 >
@@ -471,11 +471,11 @@ Deeper notes:
 >
 >
 >
-> L(μ|𝐱) = f(𝐱|μ) = joint pmf/pdf của X1,....X7 evaluate tại observed data
+> L(μ|𝐱) = f(𝐱|μ) = joint pmf/pdf của 𝐗1,....𝐗7 evaluate tại observed data
 >
 >
 >
-> P(X1=x1, X2=x2,...X7=x7)|x1=1,x2=2,...x7=7
+> P(𝐗1=x1, 𝐗2=x2,...𝐗7=x7)|x1=1,x2=2,...x7=7
 >
 >
 >
@@ -491,23 +491,23 @@ Deeper notes:
 >
 >
 >
-> X1,X2,....XN có giá trị quan sát x1,x2...xN, Xi \~ Bern(μ), PMF P(X=x) = μ^x (1-μ)^(1-x)
+> 𝐗1,𝐗2,....𝐗N có giá trị quan sát x1,x2...xN, 𝐗i \~ Bern(μ), PMF P(𝐗=x) = μ^x (1-μ)^(1-x)
 >
 >
 >
-> Likelihood L(μ|𝒟) = joint pmf của X1,...XN, evaluate tại observer data 𝒟
+> Likelihood L(μ|𝒟) = joint pmf của 𝐗1,...𝐗N, evaluate tại observer data 𝒟
 >
 >
 >
-> = P(X1=x1, X2=x2,....XN=xn|μ)
+> = P(𝐗1=x1, 𝐗2=x2,....𝐗N=xn|μ)
 >
 >
 >
-> = P(X1=x1|μ)P(X2=x2|μ),....P(XN=xn|μ)
+> = P(𝐗1=x1|μ)P(𝐗2=x2|μ),....P(𝐗N=xn|μ)
 >
 >
 >
-> = Πi P(Xi=xi|μ)
+> = Πi P(𝐗i=xi|μ)
 >
 >
 >
@@ -632,7 +632,7 @@ Deeper notes:
 >
 >
 >
-> Vậy ở đây mình có thể chứng minh nhanh là với X1,...Xn ~ Bern(μ) thì  Σi Xi là
+> Vậy ở đây mình có thể chứng minh nhanh là với 𝐗1,...𝐗n ~ Bern(μ) thì  Σi 𝐗i là
 > sufficient:
 >
 >
@@ -676,12 +676,12 @@ Deeper notes:
 >
 >
 >
-> Còn mẫu số, với T(𝐗) = ΣXi với Xi iid Bern(μ) thì ΣXi chính là binomial(n, μ)
+> Còn mẫu số, với T(𝐗) = Σ𝐗i với 𝐗i iid Bern(μ) thì Σ𝐗i chính là binomial(n, μ)
 >
 >
 >
 > (còn nhớ trong Stat110, hay Casella, story của Binomial(n,p) là tổng các
-> success event của chuỗi n Bern(p) trials. có pmf là P(X=k) = (n choose
+> success event của chuỗi n Bern(p) trials. có pmf là P(𝐗=k) = (n choose
 > k)p^k(1-p)^(n-k)
 >
 >
@@ -857,7 +857,7 @@ Deeper notes:
 <p align="center"><kbd><img src="assets/jfde5jfctnm.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Rồi, thế thì binomial là gì thì stat110, Casella đã quá rành rồi, cái quan trọng nhất là story của nó: X \~ binomial(n, p) thì nó chính là số trial success trong n iid Bern(p) trial. có pmf: P(X=k) = (n choose k) p^k (1-p)^(n-k).
+> Rồi, thế thì binomial là gì thì stat110, Casella đã quá rành rồi, cái quan trọng nhất là story của nó: 𝐗 \~ binomial(n, p) thì nó chính là số trial success trong n iid Bern(p) trial. có pmf: P(𝐗=k) = (n choose k) p^k (1-p)^(n-k).
 >
 >
 >
@@ -865,7 +865,7 @@ Deeper notes:
 >
 >
 >
-> X \~ Binomial(n, p), X số lần thành công trong chuỗi n Bern(p) trials độc lập
+> 𝐗 \~ Binomial(n, p), 𝐗 số lần thành công trong chuỗi n Bern(p) trials độc lập
 >
 >
 >
@@ -873,7 +873,7 @@ Deeper notes:
 >
 >
 >
-> P(X=3)
+> P(𝐗=3)
 >
 >
 >
@@ -881,7 +881,7 @@ Deeper notes:
 >
 >
 >
-> P(X=3) ⇔ P(FFSSS ∪ FSFSS ∪ SSSFF,....)
+> P(𝐗=3) ⇔ P(FFSSS ∪ FSFSS ∪ SSSFF,....)
 >
 >
 >
@@ -977,11 +977,11 @@ Deeper notes:
 >
 >
 >
-> PMF Bin(n,p): P(X=k) = (n choose k) (1-p)^(n-k) p^k
+> PMF Bin(n,p): P(𝐗=k) = (n choose k) (1-p)^(n-k) p^k
 >
 >
 >
-> Bin(N, μ) P(X=m) = (N choose m) (1-μ)^(N-m) μ^m
+> Bin(N, μ) P(𝐗=m) = (N choose m) (1-μ)^(N-m) μ^m
 >
 >
 >
@@ -1029,11 +1029,11 @@ Deeper notes:
 >
 >
 >
-> Derive công thức EX cực nhanh: dùng story của nó, thì bên cạnh story trên, binomial còn có story khác: nó là tổng có n iid indicator random variable I\_{Aj} với Aj là trial thứ j, và I\_{Aj} j=1,2....n có hai possible value là 1 hoặc 0 nếu kết quả của trial là success hoặc failure, dễ thấy I\_{Aj} chính là Bern(μ)
+> Derive công thức E𝐗 cực nhanh: dùng story của nó, thì bên cạnh story trên, binomial còn có story khác: nó là tổng có n iid indicator random variable I\_{Aj} với Aj là trial thứ j, và I\_{Aj} j=1,2....n có hai possible value là 1 hoặc 0 nếu kết quả của trial là success hoặc failure, dễ thấy I\_{Aj} chính là Bern(μ)
 >
 >
 >
-> Khi đó EX = E\[Σi I\_{Ai}\]
+> Khi đó E𝐗 = E\[Σi I\_{Ai}\]
 >
 >
 >
@@ -1053,15 +1053,15 @@ Deeper notes:
 >
 >
 >
-> VarX: Trong Stat110 gs Joe đã trình bày 3 cách để tìm Var của binomial trong đó cách dễ nhất chính là dựa trên tính chất của Variance: Nếu X1,... Xn độc lập thì Var(Σi Xi) = Σi VarXi
+> Var𝐗: Trong Stat110 gs Joe đã trình bày 3 cách để tìm Var của binomial trong đó cách dễ nhất chính là dựa trên tính chất của Variance: Nếu 𝐗1,... 𝐗n độc lập thì Var(Σi 𝐗i) = Σi Var𝐗i
 >
 >
 >
-> ở đây, dựa trên story binomial random variable X là tổng các iid Bern I_Aj
+> ở đây, dựa trên story binomial random variable 𝐗 là tổng các iid Bern I_Aj
 >
 >
 >
-> ⇨ Var X = Σi Var(I_Aj)
+> ⇨ Var 𝐗 = Σi Var(I_Aj)
 >
 >
 >
@@ -1069,7 +1069,7 @@ Deeper notes:
 >
 >
 >
-> ⇨ Var X = Σi μ(1-μ) = nμ(1-μ) (hay trong sách là Nμ(1-μ))
+> ⇨ Var 𝐗 = Σi μ(1-μ) = nμ(1-μ) (hay trong sách là Nμ(1-μ))
 >
 >
 >
@@ -1081,7 +1081,7 @@ Deeper notes:
 >
 >
 >
-> theo định nghĩa EX = Σ{mọi possible value x của X} xP(X=x)
+> theo định nghĩa E𝐗 = Σ{mọi possible value x của 𝐗} xP(𝐗=x)
 >
 >
 >
@@ -1159,7 +1159,7 @@ Deeper notes:
 >
 >
 >
-> Nhờ các class stat110, casella, mình đã quen với distribution này. và trong Casella đã nhiều lần làm các ví dụ đi xây dựng Bayes estimator của θ, với sample X1,X2,... là iid Bern(θ). Để rồi khi ta chọn prior là β, tính ra posterior, ta sẽ thấy cái kernel có dạng kernel của môt β có tham số khác, từ đó giúp kết luận posterior là β, và ta cũng ko cần care các hằng số vì nó sẽ cùng nhau tạo thành normalizing constant. Do đó β distribution ngọi là binomial conjugate.
+> Nhờ các class stat110, casella, mình đã quen với distribution này. và trong Casella đã nhiều lần làm các ví dụ đi xây dựng Bayes estimator của θ, với sample 𝐗1,𝐗2,... là iid Bern(θ). Để rồi khi ta chọn prior là β, tính ra posterior, ta sẽ thấy cái kernel có dạng kernel của môt β có tham số khác, từ đó giúp kết luận posterior là β, và ta cũng ko cần care các hằng số vì nó sẽ cùng nhau tạo thành normalizing constant. Do đó β distribution ngọi là binomial conjugate.
 >
 >
 >
@@ -1167,7 +1167,7 @@ Deeper notes:
 >
 >
 >
-> Đây nhé, mình có hàm joint pdf của data (observation) f(𝐱|μ) của random sample iid X1,..Xn \~ Bern(μ) → f(𝐱|μ) = Πi f(xi|μ). Theo định nghĩa hàm likelihood thì L(μ|𝐱) = f(𝐱|μ).
+> Đây nhé, mình có hàm joint pdf của data (observation) f(𝐱|μ) của random sample iid 𝐗1,..𝐗n \~ Bern(μ) → f(𝐱|μ) = Πi f(xi|μ). Theo định nghĩa hàm likelihood thì L(μ|𝐱) = f(𝐱|μ).
 >
 >
 >
@@ -1239,7 +1239,7 @@ Deeper notes:
 >
 >
 >
-> Nếu joint pdf f(x|μ) mà là distribution khác, ví dụ Xi \~ normal, thì prior phải chọn normal thì posterior mới cũng ra normal, nên normal là prior conjugate của normal
+> Nếu joint pdf f(x|μ) mà là distribution khác, ví dụ 𝐗i \~ normal, thì prior phải chọn normal thì posterior mới cũng ra normal, nên normal là prior conjugate của normal
 >
 >
 >
@@ -1279,20 +1279,20 @@ Deeper notes:
 >
 >
 >
-> Cho X ~ β(a,b). tính EX
+> Cho 𝐗 ~ β(a,b). tính E𝐗
 >
 >
 >
-> Để cho dễ ta sẽ đi tính EXⁿ luôn, gọi là n'th moment:
+> Để cho dễ ta sẽ đi tính E𝐗ⁿ luôn, gọi là n'th moment:
 >
 >
 >
-> Theo LOTUS để tính EY với Y = g(X), ta có thể dùng pdf/pmf f(x) của X: Eg(X)
+> Theo LOTUS để tính EY với Y = g(𝐗), ta có thể dùng pdf/pmf f(x) của 𝐗: Eg(𝐗)
 > = ∫g(x)f(x)dx
 >
 >
 >
-> ⇨ EXⁿ = ∫xⁿ f(x)dx = ∫xⁿ [Γ(a+b)/Γ(a)Γ(b)] x^(a-1)(1-x)^(b-1) dx
+> ⇨ E𝐗ⁿ = ∫xⁿ f(x)dx = ∫xⁿ [Γ(a+b)/Γ(a)Γ(b)] x^(a-1)(1-x)^(b-1) dx
 >
 >
 >
@@ -1334,7 +1334,7 @@ Deeper notes:
 >
 >
 >
-> EX = Γ(a+b)Γ(1+a)/Γ(a)Γ(1+a+b)
+> E𝐗 = Γ(a+b)Γ(1+a)/Γ(a)Γ(1+a+b)
 >
 >
 >
@@ -1350,7 +1350,7 @@ Deeper notes:
 >
 >
 >
-> EX² = Γ(a+b)Γ(2+a)/Γ(a)Γ(2+a+b)
+> E𝐗² = Γ(a+b)Γ(2+a)/Γ(a)Γ(2+a+b)
 >
 >
 >
@@ -1366,7 +1366,7 @@ Deeper notes:
 >
 >
 >
-> Từ đó, áp dụng công thức thứ 2 của VarX = EX² - (EX)²
+> Từ đó, áp dụng công thức thứ 2 của Var𝐗 = E𝐗² - (E𝐗)²
 >
 >
 >
@@ -1590,11 +1590,11 @@ Deeper notes:
 >
 >
 >
-> Thế thì, X \~ f(x|θ), hay ở đây là X \~ Bern(μ).
+> Thế thì, 𝐗 \~ f(x|θ), hay ở đây là 𝐗 \~ Bern(μ).
 >
 >
 >
-> Nên f(x|μ)|x=1 (hay là dùng p như tác giả thì là p(x|μ)) = P\_μ(X=1) = μ.
+> Nên f(x|μ)|x=1 (hay là dùng p như tác giả thì là p(x|μ)) = P\_μ(𝐗=1) = μ.
 >
 >
 >
@@ -1614,7 +1614,7 @@ Deeper notes:
 >
 >
 >
-> Nhưng mà trong sách này, như đã thấy trong chap 1 (xem link), gs Bishop không làm kiểu đó. Mà thay vào đó, ông nói rằng vì trong bài toán machine learning, ta care nhiều hơn đến nhiệm vụ prediction, thay vì inference, tức là ta ko cần biết tham số của population distribution, mà chủ yếu là đưa ra dự đoán dựa trên tham số đó. Chính vì vậy, ví dụ như trong bài toán này, ta ko cần biết population parameter μ là bao nhiêu, mà ta cần dự đoán kết quả cho lần trial tiếp theo, thông qua việc tính xác suất của việc ra X = 1 hay X = 0. Do đó, thay vì dùng một point estimator của μ (ví dụ dùng posterior mean, hay median) ta sẽ lấy trung bình f(x|μ) over mọi possible value của μ với μ \~ posterior π(μ|𝐱), để có P(X=x|𝐱) gọi là **predictive distribution**
+> Nhưng mà trong sách này, như đã thấy trong chap 1 (xem link), gs Bishop không làm kiểu đó. Mà thay vào đó, ông nói rằng vì trong bài toán machine learning, ta care nhiều hơn đến nhiệm vụ prediction, thay vì inference, tức là ta ko cần biết tham số của population distribution, mà chủ yếu là đưa ra dự đoán dựa trên tham số đó. Chính vì vậy, ví dụ như trong bài toán này, ta ko cần biết population parameter μ là bao nhiêu, mà ta cần dự đoán kết quả cho lần trial tiếp theo, thông qua việc tính xác suất của việc ra 𝐗 = 1 hay 𝐗 = 0. Do đó, thay vì dùng một point estimator của μ (ví dụ dùng posterior mean, hay median) ta sẽ lấy trung bình f(x|μ) over mọi possible value của μ với μ \~ posterior π(μ|𝐱), để có P(𝐗=x|𝐱) gọi là **predictive distribution**
 >
 >
 >
@@ -1622,19 +1622,19 @@ Deeper notes:
 >
 >
 >
-> Tương tự như với X,Y: ∫f(x,y)dy = ∫f(x|y)f(y)dy = f(x) marginal pdf của X
+> Tương tự như với 𝐗,Y: ∫f(x,y)dy = ∫f(x|y)f(y)dy = f(x) marginal pdf của 𝐗
 >
 >
 >
-> hoặc với X rời rạc, Y liên tục:
+> hoặc với 𝐗 rời rạc, Y liên tục:
 >
 >
 >
-> ∫p(X=x, y)dy = P(X=x)
+> ∫p(𝐗=x, y)dy = P(𝐗=x)
 >
 >
 >
-> Σi p(X=xi, y) = f(y)
+> Σi p(𝐗=xi, y) = f(y)
 >
 >
 >
@@ -1642,11 +1642,11 @@ Deeper notes:
 >
 >
 >
-> P(X=x|𝐱) = ∫p(X=x, μ|𝐱) dμ = ∫p(X=x|μ) p(μ|𝐱) dμ
+> P(𝐗=x|𝐱) = ∫p(𝐗=x, μ|𝐱) dμ = ∫p(𝐗=x|μ) p(μ|𝐱) dμ
 >
 >
 >
-> ⇒ P(X=1|𝐱) = ∫p(X=1|μ) p(μ|𝐱) dμ = ∫μ p(μ|𝐱) dμ = E\[μ|𝐱\]
+> ⇒ P(𝐗=1|𝐱) = ∫p(𝐗=1|μ) p(μ|𝐱) dμ = ∫μ p(μ|𝐱) dμ = E\[μ|𝐱\]
 >
 >
 >
@@ -1656,7 +1656,7 @@ Deeper notes:
 >
 >
 >
-> f(x|𝐱) hay p(x|𝐱) = P(X=x|𝐱) = E\[f(x|μ)|𝐱\] với μ \~ π(μ|𝐱), = ∫f(x|μ) π(μ|𝐱)dμ
+> f(x|𝐱) hay p(x|𝐱) = P(𝐗=x|𝐱) = E\[f(x|μ)|𝐱\] với μ \~ π(μ|𝐱), = ∫f(x|μ) π(μ|𝐱)dμ
 >
 >
 >
@@ -1668,7 +1668,7 @@ Deeper notes:
 >
 >
 >
-> Để rồi P(X=1|𝐱) = E\[f(x|μ)|𝐱\]|x=1
+> Để rồi P(𝐗=1|𝐱) = E\[f(x|μ)|𝐱\]|x=1
 >
 >
 >
@@ -1696,7 +1696,7 @@ Deeper notes:
 >
 >
 >
-> Nhìn thế này sẽ hiểu: f(x|μ) là gì, nó là P(X=x|μ), tức là pmf của X, một random variable có distribution là Bern(μ), và evaluate tại x, mang ý nghĩa với xác suất của event X=x xảy ra là bao nhiêu nếu X \~ Bern(μ). Dĩ nhiên, theo định nghĩa của Bernoulli distribution thì P(X=x|μ) = \[μ^x\]\[(1-μ)^(1-x)\]
+> Nhìn thế này sẽ hiểu: f(x|μ) là gì, nó là P(𝐗=x|μ), tức là pmf của 𝐗, một random variable có distribution là Bern(μ), và evaluate tại x, mang ý nghĩa với xác suất của event 𝐗=x xảy ra là bao nhiêu nếu 𝐗 \~ Bern(μ). Dĩ nhiên, theo định nghĩa của Bernoulli distribution thì P(𝐗=x|μ) = \[μ^x\]\[(1-μ)^(1-x)\]
 >
 >
 >
@@ -1720,7 +1720,7 @@ Deeper notes:
 >
 >
 >
-> → LOTUS: Vì nó là hàm của μ, là random variable có distribution posterior π(μ|𝐱) nên theo LOTUS, khi một biến Y được tạo thành bởi áp hàm g lên biến X, thì EY = ∫g(x)f(x)dx.
+> → LOTUS: Vì nó là hàm của μ, là random variable có distribution posterior π(μ|𝐱) nên theo LOTUS, khi một biến Y được tạo thành bởi áp hàm g lên biến 𝐗, thì EY = ∫g(x)f(x)dx.
 >
 >
 >
@@ -1757,7 +1757,7 @@ Deeper notes:
 <p align="center"><kbd><img src="assets/1dq2nsxpmcc.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> P(X=1|μ) theo 2.19 cho ra E\[μ|𝒟\], và đây chính là mean của posterior distrubution
+> P(𝐗=1|μ) theo 2.19 cho ra E\[μ|𝒟\], và đây chính là mean của posterior distrubution
 >
 >
 >
@@ -1861,7 +1861,7 @@ Deeper notes:
 >
 >
 >
-> (ta nhớ lập luận theo chuỗi (sequential Bayesian) lúc nãy: tại mỗi mắt xích, posterior đóng vai prior, để rồi cùng với likelihood để update lại posterior mới ví dụ prior đang là β(a,b) quan sát thấy m+l observation với m success (X=1) và l failure (X=0) thì posterior mới sẽ là β(a+m, b+l)
+> (ta nhớ lập luận theo chuỗi (sequential Bayesian) lúc nãy: tại mỗi mắt xích, posterior đóng vai prior, để rồi cùng với likelihood để update lại posterior mới ví dụ prior đang là β(a,b) quan sát thấy m+l observation với m success (𝐗=1) và l failure (𝐗=0) thì posterior mới sẽ là β(a+m, b+l)
 >
 >
 >
@@ -1915,7 +1915,7 @@ Deeper notes:
 >
 >
 >
-> EX = E\[E(X|Y)\] (chứng minh cũng là bài tập 2.8, xem link)
+> E𝐗 = E\[E(𝐗|Y)\] (chứng minh cũng là bài tập 2.8, xem link)
 >
 >
 >
@@ -1963,7 +1963,7 @@ Deeper notes:
 >
 >
 >
-> Tiếp, theo Eve's Law: Var(Y) = E\[Var(Y|X)\] + Var\[E(Y|X)\], (nội dung bài tập 2.8b, xem link)
+> Tiếp, theo Eve's Law: Var(Y) = E\[Var(Y|𝐗)\] + Var\[E(Y|𝐗)\], (nội dung bài tập 2.8b, xem link)
 >
 >
 >
@@ -1979,7 +1979,7 @@ Deeper notes:
 >
 >
 >
-> Xét term thứ hai Var\[E(𝛉|𝒟)\]:
+> 𝐗ét term thứ hai Var\[E(𝛉|𝒟)\]:
 >
 >
 >
