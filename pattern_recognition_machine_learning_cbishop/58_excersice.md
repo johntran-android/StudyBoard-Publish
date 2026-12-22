@@ -57,7 +57,7 @@
 <p align="center"><kbd><img src="assets/rj4lvi9kzi9.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> (Xem link)
+> (𝐗em link)
 
 **🔗 See also:** [Multiclass classification — exercise 5.7: derivative of softmax cross-entropy](./52_training.md#node-5kuxlzr)
 
