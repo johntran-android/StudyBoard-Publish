@@ -63,7 +63,7 @@
 <p align="center"><kbd><img src="assets/jkbrwoqrhd.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Xấp xỉ bậc hai:
+> 𝐗ấp xỉ bậc hai:
 >
 >
 >
@@ -79,7 +79,7 @@
 >
 >
 >
-> Xấp xỉ bậc hai của E(𝐰) tại 𝐰̂
+> 𝐗ấp xỉ bậc hai của E(𝐰) tại 𝐰̂
 >
 >
 >
@@ -107,7 +107,7 @@
 >
 >
 >
-> Xét vế phải: E(𝐰̂) + 𝐇ᵀ(𝐰-𝐰̂) + (1/2)(𝐰-𝐰̂)ᵀ𝐇 (𝐰-𝐰̂)
+> 𝐗ét vế phải: E(𝐰̂) + 𝐇ᵀ(𝐰-𝐰̂) + (1/2)(𝐰-𝐰̂)ᵀ𝐇 (𝐰-𝐰̂)
 >
 >
 >
@@ -399,7 +399,7 @@
 >
 >
 >
-> Xét (Σi αi 𝐮i )ᵀ (Σi αi λi𝐮i), nhân phân phối vô ta sẽ có: (1/2)(Σi αi² λi)
+> 𝐗ét (Σi αi 𝐮i )ᵀ (Σi αi λi𝐮i), nhân phân phối vô ta sẽ có: (1/2)(Σi αi² λi)
 >
 >
 >
@@ -427,7 +427,7 @@
 >
 >
 >
-> Xét level set E(𝐰) = c
+> 𝐗ét level set E(𝐰) = c
 >
 >
 >
@@ -599,7 +599,7 @@
 >
 >
 >
-> Xét 𝐇 (Σi αi 𝐮i) = Σi 𝐇 αi 𝐮i = Σi αi 𝐇𝐮i = Σi αiλi 𝐮i
+> 𝐗ét 𝐇 (Σi αi 𝐮i) = Σi 𝐇 αi 𝐮i = Σi αi 𝐇𝐮i = Σi αiλi 𝐮i
 >
 >
 >
