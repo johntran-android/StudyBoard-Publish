@@ -28,7 +28,7 @@
 <p align="center"><kbd><img src="assets/7swge4ekywk.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Qua phần này, ta sẽ bàn về việc estimate parameter **η** của exponential family thông qua phương pháp MLE. Cũng đã quen với MLE, chỉ nhắc lại nhanh, MLE vốn dĩ là một trong các phương pháp để giải bài toán point estimation - là một trong những bài toán suy luận thống kê: Cho random sample 𝐗 = (X1,...Xn), có giá trị quan sát được là 𝐱 = (x1,x2,...xn), là các random varialle independent & identically distributed - iid \~ f(𝐱|θ) (θ là parameter của population distribution). Nhiệm vụ của bài toán point estimation là tìm một hàm W(𝐗), để với giá trị quan sát được của 𝐗: 𝐗 = 𝐱, thì W(𝐱) sẽ là estimate tốt cho θ. Phải nói thêm, với cách tiếp cận MLE, thì nó thuộc trường phái Classic hay Frequentist, vì ta chỉ xem θ như giá trị cố định nhưng chưa biết, chứ không xem nó như biến ngẫu nhiên.
+> Qua phần này, ta sẽ bàn về việc estimate parameter **η** của exponential family thông qua phương pháp MLE. Cũng đã quen với MLE, chỉ nhắc lại nhanh, MLE vốn dĩ là một trong các phương pháp để giải bài toán point estimation - là một trong những bài toán suy luận thống kê: Cho random sample 𝐗 = (𝐗1,...𝐗n), có giá trị quan sát được là 𝐱 = (x1,x2,...xn), là các random varialle independent & identically distributed - iid \~ f(𝐱|θ) (θ là parameter của population distribution). Nhiệm vụ của bài toán point estimation là tìm một hàm W(𝐗), để với giá trị quan sát được của 𝐗: 𝐗 = 𝐱, thì W(𝐱) sẽ là estimate tốt cho θ. Phải nói thêm, với cách tiếp cận MLE, thì nó thuộc trường phái Classic hay Frequentist, vì ta chỉ xem θ như giá trị cố định nhưng chưa biết, chứ không xem nó như biến ngẫu nhiên.
 >
 >
 >
@@ -40,7 +40,7 @@
 >
 >
 >
-> Và viết W(𝐱) = argmax (over θ) L(θ|𝐱) có ý nghĩa là ta sẽ giải bài toán tối ưu: maximize over θ L(θ|𝐱), cũng là maximize f(𝐱|θ), cũng là f(x1,x2,...xn), và với tính chất iid của X1,...Xn, thì f(𝐱|θ) = f(x1,...xn|θ) có thể được tách thành tích các marginal pdf: f(𝐱|θ) = f(x1,...xn|θ) = f(x1|θ) × f(x1|θ) × .. f(xn|θ) = Πi=1:n f(xi|θ)
+> Và viết W(𝐱) = argmax (over θ) L(θ|𝐱) có ý nghĩa là ta sẽ giải bài toán tối ưu: maximize over θ L(θ|𝐱), cũng là maximize f(𝐱|θ), cũng là f(x1,x2,...xn), và với tính chất iid của 𝐗1,...𝐗n, thì f(𝐱|θ) = f(x1,...xn|θ) có thể được tách thành tích các marginal pdf: f(𝐱|θ) = f(x1,...xn|θ) = f(x1|θ) × f(x1|θ) × .. f(xn|θ) = Πi=1:n f(xi|θ)
 >
 >
 >
@@ -58,7 +58,7 @@
 >
 >
 >
-> (trong sách, gs Bishop dùng 𝐗 để chỉ observed value của mọi sample, tức là tương ứng \[**matrix x**\] của mình, (vì đã nói nhiều lần, gs Bishop ko theo chuẩn kí hiệu thông thường, việc dùng X rất dễ gây lầm lẫn là một random vector X nào đó)
+> (trong sách, gs Bishop dùng 𝐗 để chỉ observed value của mọi sample, tức là tương ứng \[**matrix x**\] của mình, (vì đã nói nhiều lần, gs Bishop ko theo chuẩn kí hiệu thông thường, việc dùng 𝐗 rất dễ gây lầm lẫn là một random vector 𝐗 nào đó)
 >
 >
 >
@@ -102,7 +102,7 @@
 >
 >
 >
-> Xét cái d/d**η**\[∫h(𝐱)exp{**η**ᵀ𝐮(𝐱)} d𝐱\] trong term thứ 2: Đây là ta đang đạo hàm theo **η** của một cái tích phân theo 𝐱, được phép đưa đạo hàm vào trong, vì biên của tích phân không phụ thuộc **η**, cái này giống như ta đạo hàm theo **η** của một cái tổng các hàm số thôi.
+> 𝐗ét cái d/d**η**\[∫h(𝐱)exp{**η**ᵀ𝐮(𝐱)} d𝐱\] trong term thứ 2: Đây là ta đang đạo hàm theo **η** của một cái tích phân theo 𝐱, được phép đưa đạo hàm vào trong, vì biên của tích phân không phụ thuộc **η**, cái này giống như ta đạo hàm theo **η** của một cái tổng các hàm số thôi.
 >
 >
 >
@@ -160,23 +160,23 @@
 >
 >
 >
-> g(**η**)∫h(𝐱) exp{**η**ᵀ𝐮(𝐱)} 𝐮(𝐱)d𝐱 = ∫h(𝐱) g(**η**) exp{**η**ᵀ𝐮(𝐱)} 𝐮(𝐱)d𝐱 chính là = ∫𝐮(𝐱)f(𝐱|**η**)d𝐱, còn nhớ kiến thức về LOTUS, khi ta có X \~ pdf f(x), và Y = g(X), thì EY = Eg(X) = ∫g(x)f(x)dx. Nên tương tự, ta sẽ thấy ở đây cái ta đang có chính là E\[u(𝐗)\]
+> g(**η**)∫h(𝐱) exp{**η**ᵀ𝐮(𝐱)} 𝐮(𝐱)d𝐱 = ∫h(𝐱) g(**η**) exp{**η**ᵀ𝐮(𝐱)} 𝐮(𝐱)d𝐱 chính là = ∫𝐮(𝐱)f(𝐱|**η**)d𝐱, còn nhớ kiến thức về LOTUS, khi ta có 𝐗 \~ pdf f(x), và Y = g(𝐗), thì EY = Eg(𝐗) = ∫g(x)f(x)dx. Nên tương tự, ta sẽ thấy ở đây cái ta đang có chính là E\[u(𝐗)\]
 >
 >
 >
-> X, f(x),  P(X=x) {x1,...xn}
+> 𝐗, f(x),  P(𝐗=x) {x1,...xn}
 >
 >
 >
-> weighted average: EX = P(X=x1) x1 + ...+ P(X=xn) xn   | ∫xf(x)dx
+> weighted average: E𝐗 = P(𝐗=x1) x1 + ...+ P(𝐗=xn) xn   | ∫xf(x)dx
 >
 >
 >
-> Y = g(X)
+> Y = g(𝐗)
 >
 >
 >
-> LOTUS: EY = P(X=x1) g(x1) + ...+ P(X=xn) g(xn) = Σi g(xi)P(X=xi) | ∫g(x)f(x)dx = E\[g(X)\]
+> LOTUS: EY = P(𝐗=x1) g(x1) + ...+ P(𝐗=xn) g(xn) = Σi g(xi)P(𝐗=xi) | ∫g(x)f(x)dx = E\[g(𝐗)\]
 >
 >
 >
@@ -273,7 +273,7 @@
 >
 >
 >
-> Xét hàm likelihood, L(η|\[**matrix x**\]) = Πi=1:N f(𝐱i|**η**)
+> 𝐗ét hàm likelihood, L(η|\[**matrix x**\]) = Πi=1:N f(𝐱i|**η**)
 >
 >
 >
@@ -418,11 +418,11 @@
 >
 >
 >
-> Do đó, theo **Factorization theorem**, T(X1,X2,...) ∑i=1:N u(Xi) **chính là sufficient statistic**.
+> Do đó, theo **Factorization theorem**, T(𝐗1,𝐗2,...) ∑i=1:N u(𝐗i) **chính là sufficient statistic**.
 >
 >
 >
-> Và trong Casella mình đã biết ý nghĩa của sufficient statistic, đó là **inference về θ dựa trên một sufficient statistic T(x) cũng y như inference về θ dựa trên sample X**. Và thường thì sufficient statistic có kích thước nhỏ hơn sample X, nên ta có thể dùng T(x), vất bỏ đi observed data x.
+> Và trong Casella mình đã biết ý nghĩa của sufficient statistic, đó là **inference về θ dựa trên một sufficient statistic T(x) cũng y như inference về θ dựa trên sample 𝐗**. Và thường thì sufficient statistic có kích thước nhỏ hơn sample 𝐗, nên ta có thể dùng T(x), vất bỏ đi observed data x.
 >
 >
 >
@@ -524,7 +524,7 @@
 >
 >
 >
-> Vế phải, cái ta có chính là sample mean size n: u_bar_n, theo luật số lớn (WLLN, Weak Law Of Large Number đã học trong Casella), bất kì X̄_n = (Σi=1:n Xi)/n nào đều hội tự về population mean E\[Xi\].
+> Vế phải, cái ta có chính là sample mean size n: u_bar_n, theo luật số lớn (WLLN, Weak Law Of Large Number đã học trong Casella), bất kì 𝐗̄_n = (Σi=1:n 𝐗i)/n nào đều hội tự về population mean E\[𝐗i\].
 >
 >
 >
