@@ -104,7 +104,7 @@
 >
 >
 >
-> Và cái này, gọi là **ΜIXTURE OF GAUSSIAN**, là linear combination của các component k là các Gaussian, với 𝛍k, **Σ**k.
+> Và cái này, gọi là **ΜI𝐗TURE OF GAUSSIAN**, là linear combination của các component k là các Gaussian, với 𝛍k, **Σ**k.
 >
 >
 >
@@ -112,7 +112,7 @@
 >
 >
 >
-> Mình nghĩ, có vẻ như tổng hệ số bằng 1, mà như vậy thì nói đúng hơn, đây không phải linear combination, mà là **CONVEX COMBINATION**, và khi đó, như mình đã học bên Convex Optim S.Boyd, thì đúng là nó gọi là **MIXTURE**, vì convex combination còn có tên khác là mixture. Khác với linear combination, là tổ hợp tuyến tính với hệ số âm dương bất kì, nếu tổng phải bằng 1, thì ta sẽ có affine combination, và nếu **không âm + tổng bằng 1** thì ta sẽ convex combination.
+> Mình nghĩ, có vẻ như tổng hệ số bằng 1, mà như vậy thì nói đúng hơn, đây không phải linear combination, mà là **CONVE𝐗 COMBINATION**, và khi đó, như mình đã học bên Convex Optim S.Boyd, thì đúng là nó gọi là **MI𝐗TURE**, vì convex combination còn có tên khác là mixture. Khác với linear combination, là tổ hợp tuyến tính với hệ số âm dương bất kì, nếu tổng phải bằng 1, thì ta sẽ có affine combination, và nếu **không âm + tổng bằng 1** thì ta sẽ convex combination.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
@@ -191,11 +191,11 @@
 >
 >
 >
-> Vậy thì, dựa vào công thức đã học Stat110, Casella: Khi marginalizing joint pmf của hai random variable X, Y over mọi possible value của Y, ta sẽ có marginal pmf của X:
+> Vậy thì, dựa vào công thức đã học Stat110, Casella: Khi marginalizing joint pmf của hai random variable 𝐗, Y over mọi possible value của Y, ta sẽ có marginal pmf của 𝐗:
 >
 >
 >
-> P(X=x), hay fX(x) = Σ{mọi possible value y của Y} P(X=x, Y=y) = Σ{mọi possible value y của Y} fX,Y(x,y)
+> P(𝐗=x), hay f𝐗(x) = Σ{mọi possible value y của Y} P(𝐗=x, Y=y) = Σ{mọi possible value y của Y} f𝐗,Y(x,y)
 >
 >
 >
@@ -294,7 +294,7 @@
 >
 >
 >
-> nên nếu X là biến ngẫu nhiên đơn lẻ thì ta viết là X, có giá trị là x,
+> nên nếu 𝐗 là biến ngẫu nhiên đơn lẻ thì ta viết là 𝐗, có giá trị là x,
 >
 >
 >
