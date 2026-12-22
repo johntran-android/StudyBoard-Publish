@@ -115,7 +115,7 @@
 >
 >
 >
-> Ôn lại chút, theo định nghĩa của hàm likelihood trong bối cảnh thống kê đã học trong Casella: khi ta có random sample X1, X2,...Xn iid \~ f(xi|θ), có observation x1,x2,...xn thì hàm likelihood là hàm của θ, kí hiệu L(θ|x1,x2,..xn) hay L(θ|𝐱) sẽ mang ý nghĩa là độ hợp lí của θ giúp giải thích cho giá trị quan sát được x1,x2,...xn của X1,X2...Xn, và người ta định nghĩa giá trị hàm này = f(x1,x2,...xn|θ) hay f(𝐱|θ).
+> Ôn lại chút, theo định nghĩa của hàm likelihood trong bối cảnh thống kê đã học trong Casella: khi ta có random sample 𝐗1, 𝐗2,...𝐗n iid \~ f(xi|θ), có observation x1,x2,...xn thì hàm likelihood là hàm của θ, kí hiệu L(θ|x1,x2,..xn) hay L(θ|𝐱) sẽ mang ý nghĩa là độ hợp lí của θ giúp giải thích cho giá trị quan sát được x1,x2,...xn của 𝐗1,𝐗2...𝐗n, và người ta định nghĩa giá trị hàm này = f(x1,x2,...xn|θ) hay f(𝐱|θ).
 >
 >
 >
@@ -226,7 +226,7 @@
 >
 >
 >
-> Xét cái objective: Σi=1:N { ||𝐭i - 𝐖ᵀΦ(𝐱i)||² } m thử xem có thể thể hiện gọn hơn ko: Ta thấy nó có dạng tổng các scalar - mỗi scalar là square norm của một vector (𝐭i - 𝐖ᵀΦ(𝐱i)). Và tổng các scalar ta sẽ nghĩ đến trace. Nếu ta có AᵀA thì đường chéo của nó chính là chứa các dot product của row i của Aᵀ với column i của A, cũng là giữa column i của A với column i của A, tức ||column i của A||².
+> 𝐗ét cái objective: Σi=1:N { ||𝐭i - 𝐖ᵀΦ(𝐱i)||² } m thử xem có thể thể hiện gọn hơn ko: Ta thấy nó có dạng tổng các scalar - mỗi scalar là square norm của một vector (𝐭i - 𝐖ᵀΦ(𝐱i)). Và tổng các scalar ta sẽ nghĩ đến trace. Nếu ta có AᵀA thì đường chéo của nó chính là chứa các dot product của row i của Aᵀ với column i của A, cũng là giữa column i của A với column i của A, tức ||column i của A||².
 >
 >
 >
@@ -274,7 +274,7 @@
 >
 >
 >
-> Xét X, A là matrix và hàm matrix → scalar f(X) = tr(AX). df = tr(AX + AdX) - tr(AX) = tr(AdX). Và cái này, chính là Aᵀ . dX, tức inner product của matrix Aᵀ và matrix dX. Vậy ta có df = Aᵀ . dX, là một linear operator act on dX, theo định nghĩa của đạo hàm f'(X) dX cũng là một linear operator act on dX, từ đó ta suy ra nên d/dX f(X) = Aᵀ
+> 𝐗ét 𝐗, A là matrix và hàm matrix → scalar f(𝐗) = tr(A𝐗). df = tr(A𝐗 + Ad𝐗) - tr(A𝐗) = tr(Ad𝐗). Và cái này, chính là Aᵀ . d𝐗, tức inner product của matrix Aᵀ và matrix d𝐗. Vậy ta có df = Aᵀ . d𝐗, là một linear operator act on d𝐗, theo định nghĩa của đạo hàm f'(𝐗) d𝐗 cũng là một linear operator act on d𝐗, từ đó ta suy ra nên d/d𝐗 f(𝐗) = Aᵀ
 >
 >
 >
