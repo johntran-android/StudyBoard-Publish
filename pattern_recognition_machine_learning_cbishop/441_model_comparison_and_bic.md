@@ -37,7 +37,7 @@
 >
 >
 >
-> Xấp xỉ Z như sau: Z = ∫f(𝐳)d𝐳
+> 𝐗ấp xỉ Z như sau: Z = ∫f(𝐳)d𝐳
 >
 >
 >
@@ -85,11 +85,11 @@
 >
 >
 >
-> Bài toán là cho sample size n, 𝐗 = (X1,X2,...Xn), có giá trị quan sát được là 𝐱 = (x1,x2,...xn). Và giả định f(x|θ) là 𝒩(x|μ,σ²). Ta muốn đi estimate θ. Và một cách làm là, đặt ra likelihood L(θ|𝐱), là hàm của θ mang ý nghĩa độ hợp lí của θ khi giải thích cho giá trị quan sát được của 𝐗, để rồi ta đi giải bài toán tìm giá trị của θ có độ hợp lí cao nhất (và dùng nó để estiamte cho θ), thì đó là MLE của θ
+> Bài toán là cho sample size n, 𝐗 = (𝐗1,𝐗2,...𝐗n), có giá trị quan sát được là 𝐱 = (x1,x2,...xn). Và giả định f(x|θ) là 𝒩(x|μ,σ²). Ta muốn đi estimate θ. Và một cách làm là, đặt ra likelihood L(θ|𝐱), là hàm của θ mang ý nghĩa độ hợp lí của θ khi giải thích cho giá trị quan sát được của 𝐗, để rồi ta đi giải bài toán tìm giá trị của θ có độ hợp lí cao nhất (và dùng nó để estiamte cho θ), thì đó là MLE của θ
 >
 >
 >
-> Quay lại đây model, ℳ, đại khái là phản ánh một giả định cụ thể, mà giống như ở trên, chính là ta đang giả định phân phối của Xi là normal. Nó hoàn toàn có thể là phân phối khác, chứ ko chỉ là normal.
+> Quay lại đây model, ℳ, đại khái là phản ánh một giả định cụ thể, mà giống như ở trên, chính là ta đang giả định phân phối của 𝐗i là normal. Nó hoàn toàn có thể là phân phối khác, chứ ko chỉ là normal.
 >
 >
 >
@@ -344,7 +344,7 @@
 >
 >
 >
-> Ôn lại chút bài toán point estimation theo hai trường phái: cho random sample 𝐗 = X1,X2,....Xn có observed value 𝐱 = x1,x2,...với Xi iid \~ f(xi|θ). Yêu cầu tìm cách estimate ra θ. Ví dụ giả định, hoặc cho trước f(x|θ) là 𝒩(x|μ,σ²), estimate θ = (μ, σ²)
+> Ôn lại chút bài toán point estimation theo hai trường phái: cho random sample 𝐗 = 𝐗1,𝐗2,....𝐗n có observed value 𝐱 = x1,x2,...với 𝐗i iid \~ f(xi|θ). Yêu cầu tìm cách estimate ra θ. Ví dụ giả định, hoặc cho trước f(x|θ) là 𝒩(x|μ,σ²), estimate θ = (μ, σ²)
 >
 >
 >
@@ -360,7 +360,7 @@
 >
 >
 >
-> Bayesian: Coi θ như biến ngẫu nhiên, π(θ) prior distribution. Dùng Bayes để có posteriori π(θ|𝐱) = f(𝐱|θ)π(θ)/f(𝐱). Xong, để có estimate cho θ, ta có thể lấy θ có posterior probability cao nhất để estimate cho θ, gọi là θ̂\_MAP - maximum a posteriori estimator của θ
+> Bayesian: Coi θ như biến ngẫu nhiên, π(θ) prior distribution. Dùng Bayes để có posteriori π(θ|𝐱) = f(𝐱|θ)π(θ)/f(𝐱). 𝐗ong, để có estimate cho θ, ta có thể lấy θ có posterior probability cao nhất để estimate cho θ, gọi là θ̂\_MAP - maximum a posteriori estimator của θ
 >
 >
 >
@@ -368,7 +368,7 @@
 >
 >
 >
-> Xét 𝐀: là -∇² ln g(𝛉0) = -∇² ln f(𝒟|𝛉0)f(𝛉0)
+> 𝐗ét 𝐀: là -∇² ln g(𝛉0) = -∇² ln f(𝒟|𝛉0)f(𝛉0)
 >
 >
 >
@@ -452,7 +452,7 @@
 >
 >
 >
-> Xét cục đầu tiên:
+> 𝐗ét cục đầu tiên:
 >
 >
 >
@@ -500,7 +500,7 @@
 >
 >
 >
-> Xét 3 cục sau là Occam factor: ln f(𝛉\_MAP) + (M/2) ln(2π) - (1/2) ln |𝐀|, sẽ phạt mô hình khi nó phức tạp.
+> 𝐗ét 3 cục sau là Occam factor: ln f(𝛉\_MAP) + (M/2) ln(2π) - (1/2) ln |𝐀|, sẽ phạt mô hình khi nó phức tạp.
 >
 >
 >
@@ -508,7 +508,7 @@
 >
 >
 >
-> Xét công thức -∇² ln f(𝒟|𝛉\_MAP)f(𝛉\_MAP)
+> 𝐗ét công thức -∇² ln f(𝒟|𝛉\_MAP)f(𝛉\_MAP)
 >
 >
 >
