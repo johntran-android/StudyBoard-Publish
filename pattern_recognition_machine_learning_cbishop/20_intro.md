@@ -58,7 +58,7 @@
 >
 > Dừng lại chút, sau khi đã học Casella, thì mình thấy đây chính là bài 
 > toán statistical inference. Vì mục đích cũng là, dựa trên giá trị quan sát
-> được cuả một random sample X1,X2,...,Xn iid (mutually independent
+> được cuả một random sample 𝐗1,𝐗2,...,𝐗n iid (mutually independent
 > và identically distributed) ~ f(𝐱|θ), ta sẽ muốn estimate ra θ
 >
 >
@@ -128,7 +128,7 @@
 > [!NOTE]
 > Tiếp, ông nói sơ về conjugate priors. Như trong casella mình đã học, rằng
 > có những distribution nếu được chọn làm priori thì posterior hóa ra cũng
-> sẽ cùng loại. Ví dụ còn nhớ bài toán mà random sample X ~ binomial(n, θ)
+> sẽ cùng loại. Ví dụ còn nhớ bài toán mà random sample 𝐗 ~ binomial(n, θ)
 > bằng cách chọn prior của θ  là phân phối β, thì posterior hóa ra cũng là
 > phân phối β, chỉ thay đổi giá trị tham số.
 >
