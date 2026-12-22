@@ -36,27 +36,31 @@
 <p align="center"><kbd><img src="assets/unlta074jgk.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Qua phần này, đại khái là ta sẽ evaluate evidence function. Đầu tiên, có lẽ nên ôn lại chút xíu về marginal likelihood f(𝐭|α, β) và để hiểu rõ bản chất mình nên viết tường minh đầy đủ các yếu tố phụ thuộc thay vì bỏ bớt cho gọn (nhưng sẽ dễ khiến ta hiểu sai).
+> Qua phần này, đại khái là ta sẽ **evaluate evidence function**.
 >
 >
 >
-> Theo định nghĩa, model evidence hay marginal likelihood là xác suất của observed data 𝒟 dưới giả định mô hình phân phối gốc là ℳi: f(𝒟|**ℳ**i).
+> Đầu tiên, có lẽ nên ôn lại chút xíu về marginal likelihood p(𝐭|α, β) và để hiểu rõ bản chất mình nên viết tường minh đầy đủ các yếu tố phụ thuộc thay vì bỏ bớt cho gọn (nhưng sẽ dễ khiến ta hiểu sai).
 >
 >
 >
-> Và dưới một model ℳi, để sinh ra data 𝒟 ta còn phải xét đến giá trị tham số 𝐰 cụ thể, vậy thì f(𝒟|ℳi) chính là kết quả mang ý nghĩa ta trung bình f(𝒟|**ℳ**i, 𝐰) trên mọi possible value của 𝐰 với 𝐰 \~ phân phối nào đó.
+> Theo định nghĩa, model evidence hay marginal likelihood là xác suất của observed data 𝒟 dưới giả định mô hình phân phối gốc là ℳi: p(𝒟|**ℳ**i).
 >
 >
 >
-> f(𝒟|**ℳ**i,α) = ∫f(𝒟|**ℳ**i,𝐰)\[hàm probability distribution của 𝐰\]d𝐰
+> Và dưới một model ℳi, để sinh ra data 𝒟 ta còn phải xét đến giá trị tham số 𝐰 cụ thể, vậy thì p(𝒟|ℳi) chính là kết quả mang ý nghĩa ta trung bình p(𝒟|**ℳ**i, 𝐰) trên mọi possible value của 𝐰 với 𝐰 \~ phân phối nào đó.
 >
 >
 >
-> Và phân phối của 𝐰 ở đây là distribution f(𝐰|α)
+> p(𝒟|**ℳ**i,α) = ∫p(𝒟|**ℳ**i,𝐰)\[hàm probability distribution của 𝐰\]d𝐰
 >
 >
 >
-> f(𝒟|**ℳ**i,α) = ∫f(𝒟|**ℳ**i,𝐰)f(𝐰|α)d𝐰
+> Và phân phối của 𝐰 ở đây là distribution p(𝐰|α)
+>
+>
+>
+> p(𝒟|**ℳ**i,α) = ∫p(𝒟|**ℳ**i,𝐰)p(𝐰|α)d𝐰
 >
 >
 >
@@ -64,7 +68,7 @@
 >
 >
 >
-> f(𝐭|**ℳ**i,α,𝐗) = ∫f(𝐭|**ℳ**i,𝐰,𝐗)f(𝐰|α)d𝐰
+> p(𝐭|**ℳ**i,α,𝐗) = ∫p(𝐭|**ℳ**i,𝐰,𝐗)p(𝐰|α)d𝐰
 >
 >
 >
@@ -72,7 +76,7 @@
 >
 >
 >
-> f(𝐭|α,β,𝐗) = ∫f(𝐭|𝐰,β,𝐗)f(𝐰|α)d𝐰
+> p(𝐭|α,β,𝐗) = ∫p(𝐭|𝐰,β,𝐗)p(𝐰|α)d𝐰
 >
 >
 >
@@ -80,7 +84,7 @@
 >
 >
 >
-> f(𝐭|α, β) = ∫f(𝐭|𝐰,β)f(𝐰|α)d𝐰. Đây chính là 3.77
+> p(𝐭|α, β) = ∫p(𝐭|𝐰,β)p(𝐰|α)d𝐰. Đây chính là 3.77
 >
 >
 >
@@ -88,7 +92,7 @@
 >
 >
 >
-> f(𝒟|**ℳ**i,α) = ∫f(𝒟|**ℳ**i,𝐰)f(𝐰|α)d𝐰, **với trường hợp rất cụ thể khi mô hình ℳi là**: T \~ n(y(𝐰,𝐱), 1/β) và prior là f(𝐰|α)
+> p(𝒟|**ℳ**i,α) = ∫p(𝒟|**ℳ**i,𝐰)p(𝐰|α)d𝐰, **với trường hợp rất cụ thể khi mô hình ℳi là**: T \~ n(y(𝐰,𝐱), 1/β) và prior là p(𝐰|α)
 >
 >
 >
@@ -96,7 +100,7 @@
 >
 >
 >
-> Rồi, tiếp, để mà tính cái tích phân này, tác giả cho rằng ta có thể xài kết quả 2.115 (xem link), mà đại khái trong đó mình đã kết luận về công thức tham số của mô hình Normal là kết quả của nhân hai (pdf của) normal với nhau. Cụ thể là khi f(𝐱) = 𝒩(𝐱|𝛍, **Λ**inv), f(𝐲|𝐱) = 𝒩(𝐲|**Ax**+𝐛, 𝐋inv). Thì f(𝐲) sẽ là 𝒩(𝐲|**Aμ** + 𝐛, 𝐋inv + 𝐀 **Λ**inv 𝐀ᵀ)
+> Rồi, tiếp, để mà tính cái tích phân này, tác giả cho rằng ta có thể xài kết quả 2.115 (xem link), mà đại khái trong đó mình đã kết luận về công thức tham số của mô hình Normal là kết quả của nhân hai (pdf của) normal với nhau. Cụ thể là khi p(𝐱) = 𝒩(𝐱|𝛍, 𝚲⁻¹), p(𝐲|𝐱) = 𝒩(𝐲|𝐀𝐱+𝐛, 𝐋⁻¹). Thì p(𝐲) sẽ là 𝒩(𝐲|𝐀𝛍 + 𝐛, 𝐋⁻¹ + 𝐀𝚲⁻¹𝐀ᵀ)
 >
 >
 >
@@ -104,23 +108,23 @@
 >
 >
 >
-> f(𝐰|α) = 𝒩(𝐰|**0**,(1/α)𝐈) (chính là 3.52), cái này tương ứng với f(𝐱) = 𝒩(𝐱|𝛍, **Λ**inv)
+> p(𝐰|α) = 𝒩(𝐰|𝟎,(1/α)𝐈) (chính là 3.52), cái này tương ứng với p(𝐱) = 𝒩(𝐱|𝛍, 𝚲⁻¹)
 >
 >
 >
-> Tức 𝛍 = **0**, **Λ**inv = (1/α)𝐈
+> Tức 𝛍 = 𝟎, 𝚲⁻¹ = (1/α)𝐈
 >
 >
 >
-> f(𝐭|β,𝐰) thì là joint pdf của T1.....TN, với Ti \~ 𝒩(ti|𝐰ᵀΦ(𝐱), 1/β), nên theo tính iid, f(𝐭|β,𝐰) = Πi=1:N 𝒩(ti|𝐰ᵀΦ(𝐱), 1/β).
+> p(𝐭|β,𝐰) thì là joint pdf của T1.....TN, với Ti \~ 𝒩(ti|𝐰ᵀΦ(𝐱), 1/β), nên theo tính iid, p(𝐭|β,𝐰) = Πi=1:N 𝒩(ti|𝐰ᵀΦ(𝐱), 1/β).
 >
 >
 >
-> và trước đây ta đã làm cái này, nó chính là 𝒩(𝐭|**Φw**, (1/β)𝐈).
+> và trước đây ta đã làm cái này, nó chính là 𝒩(𝐭|𝚽𝐰, (1/β)𝐈).
 >
 >
 >
-> Và cái này tương ứng với f(𝐲|𝐱) = 𝒩(𝐲|**Ax**+𝐛, 𝐋inv), tức
+> Và cái này tương ứng với p(𝐲|𝐱) = 𝒩(𝐲|𝐀𝐱+𝐛, 𝐋⁻¹), tức
 >
 >
 >
@@ -132,11 +136,11 @@
 >
 >
 >
-> **Ax** + 𝐛 = **Φw** + **0**
+> 𝐀𝐱+𝐛= 𝚽𝐰 + 𝟎
 >
 >
 >
-> 𝐋inv = (1/β)𝐈
+> 𝐋⁻¹ = (1/β)𝐈
 >
 >
 >
@@ -144,31 +148,35 @@
 >
 >
 >
-> Vậy ∫f(𝐭|𝐰,β)f(𝐰|α)d𝐰 sẽ là 𝒩(𝐲|**Aμ** + 𝐛, 𝐋inv + 𝐀 **Λ**inv 𝐀ᵀ)
+> Vậy ∫p(𝐭|𝐰,β)p(𝐰|α)d𝐰 sẽ là 𝒩(𝐲|𝐀𝛍 + 𝐛, 𝐋⁻¹ + 𝐀 𝚲⁻¹ 𝐀ᵀ)
 >
 >
 >
-> = 𝒩(𝐭|**Φ0** + **0**, (1/β)𝐈 + 𝚽 (1/α)𝐈 𝚽ᵀ)
+> = 𝒩(𝐭|𝚽𝟎 + 𝟎, (1/β)𝐈 + 𝚽 (1/α)𝐈 𝚽ᵀ)
 >
 >
 >
-> = 𝒩(𝐭|**0**, (1/β)𝐈 + (1/α)**ΦΦ**ᵀ)
+> = 𝒩(𝐭|𝟎, (1/β)𝐈 + (1/α)𝚽𝚽ᵀ)
 >
 >
 >
-> Vậy f(𝐭|α, β) = 𝒩(𝐭|**0**, (1/β)𝐈 + (1/α)**ΦΦ**ᵀ)
+> Vậy p(𝐭|α, β) = 𝒩(𝐭|**0**, (1/β)𝐈 + (1/α)𝚽𝚽ᵀ)
 >
 >
 >
-> Đặt **Σ** = (1/β)𝐈 + (1/α)**ΦΦ**ᵀ, ta có f(𝐭|α, β) = 𝒩(𝐭|**0**, **Σ**)
+> Đặt 𝚺 = (1/β)𝐈 + (1/α)𝚽𝚽ᵀ, ta có p(𝐭|α, β) = 𝒩(𝐭|𝟎, 𝚺)
 >
 >
 >
-> Thay pdf của multivariate normal (1.52 xem link, nói rằng 𝒩(𝐱|𝛍, **Σ**) = \[1/(2π)^D/2\] \[1/|**Σ**|^1/2\] exp {-0.5(𝐱-𝛍)ᵀ **Σ**inv (𝐱-𝛍)}
+> Thay pdf của multivariate normal (1.52 xem link, nói rằng: 
 >
 >
 >
-> ..= \[1/(2π)^N/2\] \[1/|**Σ**|^1/2\] exp {-0.5(𝐭)ᵀ **Σ**inv (𝐭)}
+> 𝒩(𝐱|𝛍, 𝚺) = \[1/(2π)^D/2\] \[1/|𝚺|^1/2\] exp {-0.5(𝐱-𝛍)ᵀ 𝚺⁻¹ (𝐱-𝛍)}
+>
+>
+>
+> ..= \[1/(2π)^N/2\] \[1/|𝚺|^1/2\] exp {-0.5𝐭ᵀ 𝚺⁻¹𝐭}
 >
 >
 >
@@ -184,39 +192,47 @@
 >
 >
 >
-> ∫𝒩(𝐭|**Φw**, (1/β)𝐈)𝒩(𝐰|**0**,(1/α)𝐈) d𝐰
+> ∫𝒩(𝐭|𝚽d𝐰, (1/β)𝐈)𝒩(𝐰|𝟎,(1/α)𝐈) d𝐰
 >
 >
 >
-> = ∫𝒩(𝐭|**Φw**, (1/β)𝐈) 𝒩(𝐰|**0**,(1/α)𝐈) d𝐰
+> = ∫𝒩(𝐭|𝚽d𝐰, (1/β)𝐈) 𝒩(𝐰|𝟎,(1/α)𝐈) d𝐰
 >
 >
 >
-> Xét 𝒩(𝐭|**Φw**, (1/β)𝐈) 𝒩(𝐰|**0**,(1/α)𝐈)
+> 𝐗ét 𝒩(𝐭|𝚽d𝐰, (1/β)𝐈) 𝒩(𝐰|𝟎,(1/α)𝐈)
 >
 >
 >
-> Với 𝒩(𝐭|**Φw**, (1/β)𝐈) = \[1/(2π)^N/2\] \[1/|(1/β)𝐈|^1/2\] exp {-0.5(𝐭-**Φw**)ᵀ ((1/β)𝐈)⁻¹ (𝐭-**Φw**)}
+> Với 𝒩(𝐭|𝚽d𝐰, (1/β)𝐈) = \[1/(2π)^N/2\] \[1/|(1/β)𝐈|^1/2\] exp {-0.5(𝐭-𝚽d𝐰)ᵀ ((1/β)𝐈)⁻¹ (𝐭-𝚽d𝐰)}
 >
 >
 >
-> = \[1/(2π)^N/2\] \[1/|(1/β)𝐈|^1/2\] exp {-0.5β(𝐭-**Φw**)ᵀ(𝐭-**Φw**)}
+> = \[1/(2π)^N/2\] \[1/|(1/β)𝐈|^1/2\] exp {-0.5β(𝐭-𝚽d𝐰)ᵀ(𝐭-𝚽d𝐰)}
 >
 >
 >
-> = \[1/(2π)^N/2\] \[β^N/2\] exp {-0.5β(𝐭-**Φw**)ᵀ(𝐭-**Φw**)} (do determinant của (1/β)𝐈 với 𝐈 là identity matrix N × N = (1/β)^N = 1/β^N
+> = \[1/(2π)^N/2\] \[β^N/2\] exp {-0.5β(𝐭-𝚽d𝐰)ᵀ(𝐭-𝚽d𝐰)}
 >
 >
 >
-> = \[(β/2π)^N/2\] exp {-0.5β(𝐭-**Φw**)ᵀ(𝐭-**Φw**)}
+> (do determinant của (1/β)𝐈 với 𝐈 là identity matrix N × N = (1/β)^N = 1/β^N
 >
 >
 >
-> Còn 𝒩(𝐰|**0**,(1/α)𝐈) = 𝒩(𝐱|𝛍, **Σ**) = \[1/(2π)^M/2\] \[1/|(1/α)𝐈|^1/2\] exp {-0.5(𝐰-**0**)ᵀ ((1/α)𝐈)⁻¹ (𝐰-**0**)}
+> = \[(β/2π)^N/2\] exp {-0.5β(𝐭-𝚽d𝐰)ᵀ(𝐭-𝚽d𝐰)}
 >
 >
 >
-> = \[1/(2π)^M/2\] \[α^M/2\] exp {-0.5α𝐰ᵀ𝐰} (do determinant của (1/α)𝐈 với 𝐈 là identity matrix M × M = (1/α)^M = 1/α^M
+> Còn 𝒩(𝐰|𝟎,(1/α)𝐈) = 𝒩(𝐱|𝛍, **Σ**) = \[1/(2π)^M/2\] \[1/|(1/α)𝐈|^1/2\] exp {-0.5(𝐰-𝟎)ᵀ ((1/α)𝐈)⁻¹ (𝐰-𝟎)}
+>
+>
+>
+> = \[1/(2π)^M/2\] \[α^M/2\] exp {-0.5α𝐰ᵀ𝐰}
+>
+>
+>
+> (do determinant của (1/α)𝐈 với 𝐈 là identity matrix M × M = (1/α)^M = 1/α^M
 >
 >
 >
@@ -228,15 +244,15 @@
 >
 >
 >
-> ∫𝒩(𝐭|**Φw**, (1/β)𝐈)𝒩(𝐰|**0**,(1/α)𝐈) d𝐰
+> ∫𝒩(𝐭|𝚽d𝐰, (1/β)𝐈) 𝒩(𝐰|𝟎,(1/α)𝐈) d𝐰
 >
 >
 >
-> = ∫\[(β/2π)^N/2\] exp {-0.5β(𝐭-**Φw**)ᵀ(𝐭-**Φw**)} \[(α/2π)^M/2\] exp {-0.5α𝐰ᵀ𝐰} d𝐰
+> = ∫\[(β/2π)^N/2\] exp {-0.5β(𝐭-𝚽d𝐰)ᵀ(𝐭-𝚽d𝐰)} \[(α/2π)^M/2\] exp {-0.5α𝐰ᵀ𝐰} d𝐰
 >
 >
 >
-> = \[(β/2π)^N/2\] \[(α/2π)^M/2\] ∫ exp {-0.5β(𝐭-**Φw**)ᵀ(𝐭-**Φw**)} exp {-0.5α𝐰ᵀ𝐰} d𝐰
+> = \[(β/2π)^N/2\] \[(α/2π)^M/2\] ∫ exp {-0.5β(𝐭-𝚽d𝐰)ᵀ(𝐭-𝚽d𝐰)} exp {-0.5α𝐰ᵀ𝐰} d𝐰
 >
 >
 >
@@ -246,11 +262,11 @@
 >
 >
 >
-> Tới đây, xét ∫ exp {-0.5β(𝐭-**Φw**)ᵀ(𝐭-**Φw**)} exp {-0.5α𝐰ᵀ𝐰} d𝐰, xem nó là cái gì
+> Tới đây, xét ∫ exp {-0.5β(𝐭-𝚽d𝐰)ᵀ(𝐭-𝚽d𝐰)} exp {-0.5α𝐰ᵀ𝐰} d𝐰, xem nó là cái gì
 >
 >
 >
-> Cục (𝐭-**Φw**)ᵀ(𝐭-**Φw**), dễ thấy chính là ||**Φw**-𝐭||² (hay ||𝐭-**Φw**||²)
+> Cục (𝐭-𝚽d𝐰)ᵀ(𝐭-𝚽d𝐰), dễ thấy chính là ||𝚽d𝐰-𝐭||² (hay ||𝐭-𝚽d𝐰||²)
 >
 >
 >
@@ -258,11 +274,11 @@
 >
 >
 >
-> ∫ exp {-0.5β(𝐭-**Φw**)ᵀ(𝐭-**Φw**)} exp {-0.5α𝐰ᵀ𝐰} d𝐰
+> ∫ exp {-0.5β(𝐭-𝚽d𝐰)ᵀ(𝐭-𝚽d𝐰)} exp {-0.5α𝐰ᵀ𝐰} d𝐰
 >
 >
 >
-> = ∫ exp {-0.5β||𝐭-**Φw**||²} exp {-0.5α||𝐰||²} d𝐰
+> = ∫ exp {-0.5β||𝐭-𝚽d𝐰||²} exp {-0.5α||𝐰||²} d𝐰
 >
 >
 >
@@ -270,11 +286,15 @@
 >
 >
 >
-> = ∫ exp {-0.5β||𝐭-**Φw**||² -0.5α||𝐰||²} d𝐰
+> = ∫ exp {-0.5β||𝐭-𝚽d𝐰||² -0.5α||𝐰||²} d𝐰
 >
 >
 >
-> Và bằng cách **DEFINE** E_D\[𝐰\] = (1/2) ||𝐭-**Φw**||²
+> Và bằng cách define:
+>
+>
+>
+> E_D\[𝐰\] = (1/2) ||𝐭-𝚽d𝐰||²
 >
 >
 >
@@ -286,7 +306,7 @@
 >
 >
 >
-> f(𝐭|α,β) = ∫𝒩(𝐭|**Φw**, (1/β)𝐈)𝒩(𝐰|**0**,(1/α)𝐈) d**w chính là:**
+> p(𝐭|α,β) = ∫𝒩(𝐭|𝚽d𝐰, (1/β)𝐈)𝒩(𝐰|𝟎,(1/α)𝐈) d𝐰 **chính là:**
 >
 >
 >
@@ -329,11 +349,11 @@
 >
 >
 >
-> Mà mình đã biết rằng, bằng cách dùng kết quả từ chap 2, ta sẽ có đây chính là pdf của 𝒩(𝐭|**0**, **Σ**), **Σ** = (1/β)𝐈 + (1/α)**ΦΦ**ᵀ
+> Mà mình đã biết rằng, bằng cách dùng kết quả từ chap 2, ta sẽ có đây chính là pdf của 𝒩(𝐭|𝟎, 𝚺), 𝚺 = (1/β)𝐈 + (1/α)𝚽𝚽ᵀ
 >
 >
 >
-> Còn ở đây, ta sẽ đại ý là đi làm động tác complete the square: tức là biến đổi cái cục trong exp(...) để cho ra kết quả có dạng là quadratic function của 𝐰, và từ đó kết luận đây là pdf của normal, rồi dùng khớp mẫu, ta sẽ xác định được mean và covariance (mà kết qủa sẽ ra cái vừa nói: 𝒩(𝐭|**0**, **Σ**), **Σ** = (1/β)𝐈 + (1/α)**ΦΦ**ᵀ). Có nghĩa là thay vì áp dụng kết quả từ chapter 2, ta đi làm lại vậy.
+> Còn ở đây, ta sẽ đại ý là đi làm động tác complete the square: tức là biến đổi cái cục trong exp(...) để cho ra kết quả có dạng là quadratic function của 𝐰, và từ đó kết luận đây là pdf của normal, rồi dùng khớp mẫu, ta sẽ xác định được mean và covariance (mà kết qủa sẽ ra cái vừa nói: 𝒩(𝐭|𝟎, 𝚺), 𝚺 = (1/β)𝐈 + (1/α)𝚽𝚽ᵀ). Có nghĩa là thay vì áp dụng kết quả từ chapter 2, ta đi làm lại vậy.
 >
 >
 >
@@ -341,35 +361,35 @@
 >
 >
 >
-> Xét E(𝐰) = βE_D\[𝐰\] + α E_W\[𝐰\] với E_D\[𝐰\] = (1/2) ||𝐭-**Φw**||² và E_W(𝐰) = 0.5||𝐰||² = 0.5 𝐰ᵀ𝐰, ta có:
+> Xét E(𝐰) = βE_D\[𝐰\] + α E_W\[𝐰\] với E_D\[𝐰\] = (1/2) ||𝐭-𝚽𝐰||² và E_W(𝐰) = 0.5||𝐰||² = 0.5 𝐰ᵀ𝐰, ta có:
 >
 >
 >
-> E(𝐰) = β\[(1/2) ||𝐭-**Φw**||²\] + α (1/2) 𝐰ᵀ𝐰
+> E(𝐰) = β\[(1/2) ||𝐭-𝚽𝐰||²\] + α (1/2) 𝐰ᵀ𝐰
 >
 >
 >
-> = (β/2) (𝐭-**Φw**)ᵀ(𝐭-**Φw**) + (α/2) 𝐰ᵀ𝐰
+> = (β/2) (𝐭-𝚽𝐰)ᵀ(𝐭-𝚽𝐰) + (α/2) 𝐰ᵀ𝐰
 >
 >
 >
-> = (β/2) (𝐭ᵀ - 𝐰ᵀ𝚽ᵀ)(𝐭 - **Φw**) + (α/2) 𝐰ᵀ𝐰
+> = (β/2) (𝐭ᵀ - 𝐰ᵀ𝚽ᵀ)(𝐭 - 𝚽𝐰) + (α/2) 𝐰ᵀ𝐰
 >
 >
 >
-> = (β/2) (𝐭ᵀ𝐭 - 𝐰ᵀ𝚽ᵀ𝐭 - 𝐭ᵀ**Φw** + 𝐰ᵀ𝚽ᵀ**Φw**) + (α/2) 𝐰ᵀ𝐰
+> = (β/2) (𝐭ᵀ𝐭 - 𝐰ᵀ𝚽ᵀ𝐭 - 𝐭ᵀ𝚽𝐰 + 𝐰ᵀ𝚽ᵀ𝚽𝐰) + (α/2) 𝐰ᵀ𝐰
 >
 >
 >
-> = (β/2) (𝐭ᵀ𝐭 - 2𝐭ᵀ**Φw** + 𝐰ᵀ𝚽ᵀ**Φw**) + (α/2) 𝐰ᵀ𝐰
+> = (β/2) (𝐭ᵀ𝐭 - 2𝐭ᵀ𝚽𝐰 + 𝐰ᵀ𝚽ᵀ𝚽𝐰) + (α/2) 𝐰ᵀ𝐰
 >
 >
 >
-> = (β/2) 𝐭ᵀ𝐭 - (β/2)2𝐭ᵀ**Φw** + (β/2) 𝐰ᵀ𝚽ᵀ**Φw** + (α/2) 𝐰ᵀ𝐰
+> = (β/2) 𝐭ᵀ𝐭 - (β/2)2𝐭ᵀ𝚽𝐰 + (β/2) 𝐰ᵀ𝚽ᵀ𝚽𝐰 + (α/2) 𝐰ᵀ𝐰
 >
 >
 >
-> = (β/2) 𝐭ᵀ𝐭 - β𝐰ᵀ𝚽ᵀ𝐭 + (β/2) 𝐰ᵀ𝚽ᵀ**Φw** + (α/2) 𝐰ᵀ𝐰
+> = (β/2) 𝐭ᵀ𝐭 - β𝐰ᵀ𝚽ᵀ𝐭 + (β/2) 𝐰ᵀ𝚽ᵀ𝚽𝐰 + (α/2) 𝐰ᵀ𝐰
 >
 >
 >
@@ -385,7 +405,7 @@
 >
 >
 >
-> = (1/2)𝐰ᵀ**Aw** - β𝐰ᵀ𝚽ᵀ𝐭 + (β/2) 𝐭ᵀ𝐭
+> = (1/2)𝐰ᵀ𝐀𝐰 - β𝐰ᵀ𝚽ᵀ𝐭 + (β/2) 𝐭ᵀ𝐭
 >
 >
 >
@@ -397,15 +417,15 @@
 >
 >
 >
-> = (1/2)(𝐰ᵀ**Aw** - (𝐦N)ᵀ**Aw** - 𝐰ᵀ**Am**N + (𝐦N)ᵀ**Am**N) + C
+> = (1/2)(𝐰ᵀ𝐀𝐰 - (𝐦N)ᵀ𝐀𝐰 - 𝐰ᵀ𝐀𝐦N + (𝐦N)ᵀ𝐀𝐦N) + C
 >
 >
 >
-> = (1/2)(𝐰ᵀ**Aw** - 2𝐰ᵀ**Am**N + (𝐦N)ᵀ**Am**N) + C
+> = (1/2)(𝐰ᵀ𝐀𝐰 - 2𝐰ᵀ𝐀𝐦N + (𝐦N)ᵀ𝐀𝐦N) + C
 >
 >
 >
-> = (1/2)𝐰ᵀ**Aw** - 𝐰ᵀ**Am**N + (1/2)(𝐦N)ᵀ**Am**N) + C
+> = (1/2)𝐰ᵀ𝐀𝐰 - 𝐰ᵀ𝐀𝐦N + (1/2)(𝐦N)ᵀ𝐀𝐦N) + C
 >
 >
 >
@@ -413,27 +433,27 @@
 >
 >
 >
-> i) β𝐰ᵀ𝚽ᵀ𝐭 = 𝐰ᵀ**Am**N ⇒ β𝚽ᵀ𝐭 = **Am**N
+> i) β𝐰ᵀ𝚽ᵀ𝐭 = 𝐰ᵀ𝐀𝐦N ⇒ β𝚽ᵀ𝐭 = 𝐀𝐦N
 >
 >
 >
-> ⇔ 𝐦N = 𝐀inv β𝚽ᵀ𝐭 = β𝐀inv 𝚽ᵀ𝐭 → đây là 3.84
+> ⇔ 𝐦N = 𝐀⁻¹ β𝚽ᵀ𝐭 = β𝐀⁻¹ 𝚽ᵀ𝐭 → đây là 3.84
 >
 >
 >
-> ii) (β/2) 𝐭ᵀ𝐭 = (1/2)(𝐦N)ᵀ**Am**N) + C
+> ii) (β/2) 𝐭ᵀ𝐭 = (1/2)(𝐦N)ᵀ𝐀𝐦N) + C
 >
 >
 >
-> ⇔ C = -(1/2)(𝐦N)ᵀ**Am**N) + (β/2) 𝐭ᵀ𝐭
+> ⇔ C = -(1/2)(𝐦N)ᵀ𝐀𝐦N) + (β/2) 𝐭ᵀ𝐭
 >
 >
 >
-> ⇔ C = - (𝐦N)ᵀ**Am**N) + (1/2)(𝐦N)ᵀ**Am**N) + (β/2) 𝐭ᵀ𝐭
+> ⇔ C = - (𝐦N)ᵀ𝐀𝐦N) + (1/2)(𝐦N)ᵀ𝐀𝐦N) + (β/2) 𝐭ᵀ𝐭
 >
 >
 >
-> Thay β𝚽ᵀ𝐭 = **Am**N, và 𝐀 = β𝚽ᵀ𝚽+α𝐈
+> Thay β𝚽ᵀ𝐭 = 𝐀𝐦N, và 𝐀 = β𝚽ᵀ𝚽+α𝐈
 >
 >
 >
@@ -449,15 +469,15 @@
 >
 >
 >
-> ⇔ C = (β/2) 𝐭ᵀ𝐭 - β(𝐦N)ᵀ𝚽ᵀ𝐭 + (β/2)(𝐦N)ᵀ𝚽ᵀ**Φm**N + (α/2)(𝐦N)ᵀ𝐦N
+> ⇔ C = (β/2) 𝐭ᵀ𝐭 - β(𝐦N)ᵀ𝚽ᵀ𝐭 + (β/2)(𝐦N)ᵀ𝚽ᵀ𝚽𝐦N + (α/2)(𝐦N)ᵀ𝐦N
 >
 >
 >
-> ⇔ C = (β/2) \[𝐭ᵀ𝐭 - 2(𝐦N)ᵀ𝚽ᵀ𝐭 + (𝐦N)ᵀ𝚽ᵀ**Φm**N\] +(α/2)(𝐦N)ᵀ𝐦N)
+> ⇔ C = (β/2) \[𝐭ᵀ𝐭 - 2(𝐦N)ᵀ𝚽ᵀ𝐭 + (𝐦N)ᵀ𝚽ᵀ𝚽𝐦N\] +(α/2)(𝐦N)ᵀ𝐦N)
 >
 >
 >
-> ⇔ C = (β/2) ||𝐭 - **Φm**N||² + (α/2)(𝐦N)ᵀ𝐦N) → Đặt là E(𝐦N)
+> ⇔ C = (β/2) ||𝐭 - 𝚽𝐦N||² + (α/2)(𝐦N)ᵀ𝐦N) → Đặt là E(𝐦N)
 >
 >
 >
@@ -469,15 +489,7 @@
 >
 >
 >
-> ---
->
->
->
-> Tác gỉa lưu ý: A chính là Hessian của E(𝐰), kí hiệu ∇∇E(𝐰). Là sao?
->
->
->
-> Trả lời đơn giản là vì ta E(𝐰) = (1/2)𝐰ᵀ**Aw** - β𝐰ᵀ𝚽ᵀ𝐭 + (β/2) 𝐭ᵀ𝐭, Mà với quadratic function của 𝐰: (1/2)𝐰ᵀ**Pw** + **q**ᵀ𝐰 + r, nên với Hessian chính là 𝐏, nên Hessian của E(𝐰) chính là 𝐀.
+> với 𝐦N = 𝐀⁻¹ β𝚽ᵀ𝐭 = β𝐀⁻¹ 𝚽ᵀ𝐭 và 𝐀 = β𝚽ᵀ𝚽+α𝐈
 >
 >
 >
@@ -485,51 +497,57 @@
 >
 >
 >
-> Ý tiếp theo ông Bishop dùng kết quả 3.54 trong đó nói rằng: Khi prior của 𝐰 chọn là N(0, (1/α)𝐈), và dưới mô hình ta giả định T \~ N(𝐰ᵀΦ(𝐱), (1/β)) thì:
+> Tác gỉa lưu ý: 𝐀 chính là Hessian của E(𝐰), kí hiệu ∇∇E(𝐰). Là sao?
 >
 >
 >
-> posterior distribution của 𝐰 sẽ là Normal (𝐦N, 𝐒N⁻¹) với:
+> Trả lời đơn giản là vì ta E(𝐰) = (1/2)𝐰ᵀ𝐀𝐰 - β𝐰ᵀ𝚽ᵀ𝐭 + (β/2) 𝐭ᵀ𝐭, Mà với quadratic function của 𝐰: (1/2)𝐰ᵀ𝐏𝐰 + 𝐪ᵀ𝐰 + r, nên với Hessian chính là 𝐏, nên Hessian của E(𝐰) chính là 𝐀.
 >
 >
 >
-> 𝐦N = β**S𝐍Φ**ᵀ𝐭 (3.53)
+> ---
 >
 >
 >
-> 𝐒N⁻¹ = α𝐈 + β 𝚽ᵀ𝚽 (3.54)
+> Ý tiếp theo ông Bishop dùng kết quả 3.54 trong đó nói rằng: Khi prior của 𝐰 chọn là N(𝟎, (1/α)𝐈), và dưới mô hình ta giả định T \~ N(𝐰ᵀΦ(𝐱), (1/β)) thì:
 >
 >
 >
-> Vậy thì ở đây 𝐀 cũng là matrix được ta đặt cho β𝚽ᵀ𝚽+α𝐈. Do đó 𝐀 = 𝐒N⁻¹.
+> posterior distribution của 𝐰, p(𝐰|𝒟, α) sẽ là Normal (mean, covariance) với:
 >
 >
 >
-> Và như vậy cái mN ta đặt ở trên: 𝐦N = 𝐀inv β𝚽ᵀ𝐭 sẽ bằng (𝐒N⁻¹)⁻¹ β𝚽ᵀ𝐭 = 𝐒N β𝚽ᵀ𝐭 = β**S𝐍Φ**ᵀ𝐭, **CHÍNH LÀ MEAN CỦA POSTERIOR DISTRIBUTION 3.53**
+> mean = β𝐒N𝚽ᵀ𝐭 (3.53)
+>
+>
+>
+> covariance⁻¹ = α𝐈 + β 𝚽ᵀ𝚽 (3.54)
+>
+>
+>
+> mà β𝚽ᵀ𝚽+α𝐈 ở đây chính là 𝐀, do đó 𝐀 = 𝐒N⁻¹.
+>
+>
+>
+> và 𝐦N ta đặt ở trên: 
+>
+>
+>
+> 𝐦N = 𝐀⁻¹ β𝚽ᵀ𝐭 sẽ bằng (𝐒N⁻¹)⁻¹ β𝚽ᵀ𝐭 = 𝐒N β𝚽ᵀ𝐭 = β 𝐒N 𝚽ᵀ𝐭, chính là mean của posterior distribution 3.53 p(𝐰|𝒟, α)
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
 >
-> Ghi chú thực hiện phép biến đổi hoàn thành bình phương (complete the square) cho E(w) cực kỳ chi tiết, mạch lạc và chính xác từng bước đại số ma trận. Chỉ có hai điểm nhỏ về mặt quy ước ký hiệu ma trận hiệp phương sai và diễn đạt mục tiêu của tích phân Gaussian cần lưu ý thêm.
->
-> **🟡 Minor issues**
->
-> **1.** *"posterior distribution của 𝐰 sẽ là Normal (𝐦N, 𝐒N⁻¹)"*
->
-> Theo quy ước chuẩn của phân phối chuẩn nhiều chiều N(μ, Σ), đối số thứ hai là ma trận hiệp phương sai (covariance matrix). Ở đây hiệp phương sai của posterior là S_N, còn S_N^-1 là ma trận độ chính xác (precision matrix). Viết Normal(m_N, S_N^-1) dễ gây hiểu lầm rằng covariance bằng S_N^-1, dù các dòng sau bạn đã dùng S_N đúng cách.
->
-> **2.** *"biến đổi cái cục trong exp(...) để cho ra kết quả có dạng là quadratic function của 𝐰, và từ đó kết luận đây là pdf của normal, rồi dùng khớp mẫu, ta sẽ xác định được mean và covariance (mà kết qủa sẽ ra cái vừa nói: 𝒩(𝐭|0, Σ)...)"*
->
-> Mục tiêu của việc complete the square theo w trong tích phân ∫ exp{-E(w)} dw là tách thành phần phụ thuộc w dạng Gaussian chuẩn để tính ra tích phân Gauss theo w (cho ra (2π)^(M/2)|A|^(-1/2)). Phần còn lại không phụ thuộc w nằm ở exp{-E(m_N)}, và chính dạng toàn phương của t trong E(m_N) kết hợp với các hằng số chuẩn hóa mới cho ra pdf của t là N(t|0, Σ). Diễn đạt của bạn hơi gộp hai bước này lại.
->
+> Ghi chú xuất sắc! Bạn đã tự thực hiện trọn vẹn và chuẩn xác các bước biến đổi đại số hoàn thành bình phương (complete the square) để suy ra E(m_N) và m_N, cũng như liên hệ rõ ràng với ma trận Hessian và nghiệm hậu nghiệm ở phần trước.
 >
 > **✓ Strengths**
-> - Khai triển đại số ma trận và kỹ thuật thêm bớt để tìm hằng số C = E(m_N) rất chính xác, tỉ mỉ và chặt chẽ.
-> - Hiểu rõ mối liên hệ giữa ma trận A với ma trận Hessian của hàm sai số E(w).
-> - Kết nối chính xác A và m_N với các công thức phân phối hậu nghiệm (posterior) đã học ở mục 3.3 (phương trình 3.53 và 3.54).
+> - Tự triển khai chi tiết từng bước đại số ma trận khi hoàn thành bình phương để chứng minh hằng số C chính là E(m_N) (công thức 3.82) thay vì chỉ thừa nhận kết quả.
+> - Khớp mẫu chính xác để tìm ra m_N = beta * A^(-1) * Phi^T * t tương ứng với công thức (3.84).
+> - Hiểu bản chất ma trận Hessian của hàm bậc hai và liên hệ chính xác với ma trận hiệp phương sai của phân phối hậu nghiệm (S_N = A^(-1)).
 >
 > **💡 Deeper notes**
-> - A = αI + βΦᵀΦ luôn là ma trận đối xứng xác định dương (symmetric positive definite) do α > 0 và βΦᵀΦ nửa xác định dương, đảm bảo A luôn khả nghịch và E(w) có cực tiểu toàn cục duy nhất tại w = m_N.
+> - Quy tắc đạo hàm bậc hai ∇∇(1/2 w^T P w) = P yêu cầu ma trận P phải đối xứng; ở đây A = alpha*I + beta*Phi^T*Phi đối xứng và xác định dương (do alpha, beta > 0) nên tính chất này được thỏa mãn tuyệt đối.
+> - Ký hiệu p(w|D, alpha) ở cuối nên viết đầy đủ cả tham số nhiễu beta: p(w|t, alpha, beta).
 
 **🔗 See also:** [Posterior distribution — meaning: mode and point estimation](./331_bayesian_linear_regression.md#node-nt82rck) · [Maximizing for α — eigenvalue decomposition setup](./352_maximizing_the_evidence_function.md#node-nc5qxnz) · [Exercise 3.21 — proof using eigenvalues and eigenvectors](./37_exercises.md#node-3ldsqi5) · [Effective parameters γ — shrinkage of w_MAP along eigenvectors](./353_effective_number_of_parameters.md#node-jdgevif)
 
@@ -543,7 +561,15 @@
 <p align="center"><kbd><img src="assets/rj6zq21cue.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Rồi, tới đây, quay lại nhiệm vụ chính (nên nhớ ta vẫn đang muốn tính cái tích phân f(𝐭|α,β) = \[(β/2π)^N/2\] \[(α/2π)^M/2\] ∫ exp {-E(𝐰)} d𝐰)
+> Rồi, tới đây, quay lại nhiệm vụ chính (nên nhớ ta vẫn đang muốn tính cái tích phân
+>
+>
+>
+> p(𝐭|α,β) = \[(β/2π)^N/2\] \[(α/2π)^M/2\] ∫ exp {-E(𝐰)} d𝐰)
+>
+>
+>
+> ---
 >
 >
 >
@@ -579,7 +605,7 @@
 >
 >
 >
-> Viết lại: ∫ exp {-E(𝐰)} d𝐰  = exp {-E(𝐦N)} ∫ exp{-\[(1/2)(𝐰 - 𝐦N)ᵀ𝐀(𝐰 - 𝐦N)\]} d𝐰
+> Viết lại: ∫ exp {-E(𝐰)} d𝐰 = exp {-E(𝐦N)} ∫ exp{-\[(1/2)(𝐰 - 𝐦N)ᵀ𝐀(𝐰 - 𝐦N)\]} d𝐰
 >
 >
 >
@@ -587,11 +613,11 @@
 >
 >
 >
-> Tới đây sao nữa: Lập luận như sau, xét cái tích phân ∫ exp{-\[(1/2)(𝐰 - 𝐦N)ᵀ𝐀(𝐰 - 𝐦N)\]} d𝐰, nó có dạng là kernel của một Normal(𝐦N, 𝐀inv) do đó, bằng cách nhân thêm normalizing constant của pdf này, tạm gọi là C1. 
+> Tới đây sao nữa: Lập luận như sau, xét cái tích phân ∫ exp{-\[(1/2)(𝐰 - 𝐦N)ᵀ𝐀(𝐰 - 𝐦N)\]} d𝐰, nó có dạng là kernel của một Normal(𝐦N, 𝐀⁻¹) do đó, bằng cách nhân thêm normalizing constant của pdf này, tạm gọi là C1.
 >
 >
 >
-> Ta sẽ có: (1/C1) ∫ C1 exp{-\[(1/2)(𝐰 - 𝐦N)ᵀ𝐀(𝐰 - 𝐦N)\]} d𝐰.  
+> Ta sẽ có: (1/C1) ∫ C1 exp{-\[(1/2)(𝐰 - 𝐦N)ᵀ𝐀(𝐰 - 𝐦N)\]} d𝐰.
 >
 >
 >
@@ -603,15 +629,15 @@
 >
 >
 >
-> theo công thức pdf D-dimensional Normal(𝐱|𝛍, **Σ**) = \[(2π)^-D/2\] \[1/|**Σ**|^1/2\] exp\[(𝐱 - 𝛍)ᵀ**Σ**inv(𝐱 - μ)/2\], thì normalizing constant C1 của M-dimensional Normal (vì 𝐰 có M phần tử) ở đây chính là:
+> theo công thức pdf D-dimensional Normal(𝐱|𝛍, 𝚺) = \[(2π)^-D/2\] \[1/|𝚺|^1/2\] exp\[-(𝐱-𝛍)ᵀ𝚺⁻¹(𝐱-𝛍)/2\], thì normalizing constant C1 của M-dimensional Normal (vì 𝐰 có M phần tử) ở đây chính là:
 >
 >
 >
-> C1 = \[(2π)^-M/2\] (|𝐀inv|^-1/2) 
+> C1 = \[(2π)^-M/2\] (|𝐀⁻¹|^-1/2)
 >
 >
 >
-> ⇒ ∫ exp {-E(𝐰)} d𝐰 = exp {-E(𝐦N)} \[(2π)^M/2\] (|𝐀inv|^1/2)
+> ⇒ ∫ exp {-E(𝐰)} d𝐰 = exp {-E(𝐦N)} \[(2π)^M/2\] (|𝐀⁻¹|^1/2)
 >
 >
 >
@@ -627,15 +653,15 @@
 >
 >
 >
-> Vậy f(𝐭|α,β) = \[(β/2π)^N/2\] \[(α/2π)^M/2\] ∫ exp {-E(𝐰)} d𝐰)
+> Vậy p(𝐭|α,β) = \[(β/2π)^N/2\] \[(α/2π)^M/2\] ∫ exp {-E(𝐰)} d𝐰)
 >
 >
 >
-> ⇔ f(𝐭|α,β) = \[(β/2π)^N/2\] \[(α/2π)^M/2\] exp {-E(𝐦N)} \[(2π)^M/2\] (|𝐀|^-1/2)
+> ⇔ p(𝐭|α,β) = \[(β/2π)^N/2\] \[(α/2π)^M/2\] exp {-E(𝐦N)} \[(2π)^M/2\] (|𝐀|^-1/2)
 >
 >
 >
-> ⇒ ln f(𝐭|α,β) = ln { \[(β/2π)^N/2\] \[(α/2π)^M/2\] exp {-E(𝐦N)} \[(2π)^M/2 (|𝐀|^-1/2)\]
+> ⇒ ln p(𝐭|α,β) = ln { \[(β/2π)^N/2\] \[(α/2π)^M/2\] exp {-E(𝐦N)} \[(2π)^M/2 (|𝐀|^-1/2)\]
 >
 >
 >
@@ -655,34 +681,27 @@
 >
 >
 >
-> = (N/2) ln (β) - (N/2) ln(2π) + (M/2) ln(α)  - E(𝐦N) - 1/2 ln |𝐀|
+> = (N/2) ln (β) - (N/2) ln(2π) + (M/2) ln(α) - E(𝐦N) - 1/2 ln |𝐀|
 >
 >
 >
-> = (M/2) ln(α) + (N/2) ln (β) + - E(𝐦N) - 1/2 ln |𝐀|  - (N/2) ln(2π) 
+> = (M/2) ln(α) + (N/2) ln (β) - E(𝐦N) - 1/2 ln |𝐀| - (N/2) ln(2π)
 >
 >
 >
 > Đây là kết quả 3.86
 
 > [!TIP]
-> 🤖 **AI Check** — 🟡 Minor issues — ✅ **95/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
 >
-> Ghi chú rất chi tiết, mạch lạc và dẫn xuất hoàn toàn chính xác cả hai công thức (3.85) và (3.86). Chỉ có một lỗi đánh máy nhỏ (thiếu dấu trừ) khi viết lại công thức tổng quát của hàm mật độ Gaussian.
->
-> **🟡 Minor issues**
->
-> **1.** *"exp[(𝐱 - μ)ᵀΣinv(𝐱 - μ)/2]"*
->
-> Trong công thức tổng quát của phân phối chuẩn nhiều chiều, số mũ của hàm exp bị thiếu dấu trừ, đúng ra phải là exp[-(1/2)(𝐱 - μ)ᵀΣ⁻¹(𝐱 - μ)]. Tuy nhiên đây chỉ là lỗi gõ phím khi trích dẫn công thức phụ, không làm ảnh hưởng đến các bước tính toán bên dưới.
->
+> Ghi chú xuất sắc, từng bước biến đổi đại số và tích phân Gauss nhiều chiều đều rất rõ ràng, chi tiết và hoàn toàn chính xác.
 >
 > **✓ Strengths**
-> - Hiểu rất rõ cách biến đổi tích phân hàm mũ bằng việc quy về hằng số chuẩn hóa của phân phối Gaussian nhiều chiều.
-> - Khai triển logarit tỉ mỉ từng bước, triệt tiêu chính xác số hạng (M/2)ln(2π) để thu được biểu thức evidence (3.86).
+> - Diễn giải chi tiết cách tính tích phân Gauss bằng hằng số chuẩn hóa của phân phối chuẩn nhiều chiều thay vì chỉ chấp nhận công thức.
+> - Khai triển logarit chi tiết, thấy rõ sự triệt tiêu của số hạng (M/2)ln(2π) để dẫn đến công thức 3.86 một cách tự nhiên.
 >
 > **💡 Deeper notes**
-> - Để tích phân Gaussian hội tụ và hằng số chuẩn hóa tồn tại, ma trận Hessian A cần là ma trận đối xứng xác định dương (positive definite).
+> - Để tích phân Gauss hội tụ và chuẩn hóa được, ma trận Hessian A ngầm định phải là ma trận đối xứng xác định dương (positive definite).
 
 **🔗 See also:** [Multivariate Gaussian — derivation from standard normal vector](./124_the_gaussian_distribution.md#node-40ke7sj) · [Maximizing for α — eigenvalue decomposition setup](./352_maximizing_the_evidence_function.md#node-nc5qxnz) · [Exercise 3.21 — proof using eigenvalues and eigenvectors](./37_exercises.md#node-3ldsqi5)
 
@@ -704,15 +723,19 @@
 <p align="center"><kbd><img src="assets/4o7z8kl333x.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Tiếp tục phần cuối, dựa vào kết quả ta đã có của ln f(𝐭|α, β) = (M/2) ln(α) + (N/2) ln (β) - E(𝐦N) - 1/2 ln |𝐀| - (N/2) ln(2π), gs mới ốp vào bài toán polynomial curve fitting đã học.
+> Tiếp tục phần cuối, dựa vào kết quả ta đã có của ln p(𝐭|α, β) = (M/2) ln(α) + (N/2) ln (β) - E(𝐦N) - 1/2 ln |𝐀| - (N/2) ln(2π), gs mới ốp vào bài toán polynomial curve fitting đã học.
 >
 >
 >
-> Trước hết mình sẽ nói lại tí về ý nghĩa của f(𝐭|α, β), là model evidence, hay marginal likelihood, mà như các note trước mình đã hiểu bản chất của nó chính là: f(𝒟|**ℳ**i), hay f(𝐭|ℳi,𝐗) với ℳi là mô hình cụ thể trong đó ta cho T \~ n(y(𝐰,𝐱), 1/β). Và f(𝒟|**ℳ**i) = f(𝐭|ℳi,𝐗) được hiểu là kết quả có được khi ta marginalizing f(𝒟|**ℳ**i, 𝐰) = f(t|ℳi, 𝐰, 𝐗) over mọi possible value của 𝐰, với 𝐰 \~ n(0, 1/α)𝐈).
+> Trước hết mình sẽ nói lại tí về ý nghĩa của p(𝐭|α, β), là model evidence, hay marginal likelihood, mà như các note trước mình đã hiểu bản chất của nó chính là: p(𝒟|**ℳ**i), hay p(𝐭|ℳi,𝐗) với ℳi là mô hình cụ thể trong đó ta cho T \~ n(y(𝐰,𝐱), 1/β). Và p(𝒟|**ℳ**i) = p(𝐭|ℳi,𝐗) được hiểu là kết quả có được khi ta marginalizing p(𝒟|**ℳ**i, 𝐰) = p(t|ℳi, 𝐰, 𝐗) over mọi possible value của 𝐰, với 𝐰 \~ n(0, 1/α)𝐈).
 >
 >
 >
-> Do đó f(𝒟|**ℳ**i), cũng là f(𝐭|ℳi,𝐗), và viết thêm sự phụ thuộc vào α, β ta có f(𝐭|ℳi, α, β, 𝐗), cũng như bỏ đi ℳi, 𝐗 cho gọn (vì đã xét ℳi cụ thể cũng như tự biết sẽ phải phụ thuộc 𝐗) ta sẽ có f(𝐭|α, β). Và bản chất của nó mang ý nghĩa là: Giả định mô hình phân phối của data là ℳi, với tham số 𝐰 có giả định prior như vậy, thì khi ta lấy trung bình trên mọi giá trị của 𝐰, thì xác suất quan sát được bộ data set 𝒟 là bao nhiêu.
+> Do đó p(𝒟|**ℳ**i), cũng là p(𝐭|ℳi,𝐗), và viết thêm sự phụ thuộc vào α, β ta có p(𝐭|ℳi, α, β, 𝐗), cũng như bỏ đi ℳi, 𝐗 cho gọn (vì đã xét ℳi cụ thể cũng như tự biết sẽ phải phụ thuộc 𝐗) ta sẽ có p(𝐭|α, β). Và bản chất của nó mang ý nghĩa là: Giả định mô hình phân phối của data là ℳi, với tham số 𝐰 có giả định prior như vậy, thì khi ta lấy trung bình trên mọi giá trị của 𝐰, thì xác suất quan sát được bộ data set 𝒟 là bao nhiêu.
+>
+>
+>
+> ---
 >
 >
 >
@@ -720,7 +743,7 @@
 >
 >
 >
-> ln f(𝐭|α, β) = (M/2) ln(α) + (N/2) ln (β) - E(𝐦N) - 1/2 ln |𝐀| - (N/2) ln(2π). Người ta mới vẽ nó là hàm theo M, để có hình 3.14. Và tương ứng với hình 1.4, 1.4 Ta sẽ có thể giải thích bản chất.
+> ln p(𝐭|α, β) = (M/2) ln(α) + (N/2) ln (β) - E(𝐦N) - 1/2 ln |𝐀| - (N/2) ln(2π). Người ta mới vẽ nó là hàm theo M, để có hình 3.14. Và tương ứng với hình 1.4, Ta sẽ có thể giải thích bản chất.
 >
 >
 >
@@ -736,41 +759,51 @@
 >
 >
 >
-> = - (β/2) ||𝐭 - **Φm**N||² - (α/2) 𝐦Nᵀ𝐦N + (M/2) ln(α) + (N/2) ln (β) - 1/2 ln |𝐀| - (N/2) ln(2π)
+> = - (β/2) ||𝐭 - 𝚽𝐦N||² - (α/2) 𝐦Nᵀ𝐦N + (M/2) ln(α) + (N/2) ln (β) - 1/2 ln |𝐀| - (N/2) ln(2π)
 >
 >
 >
-> Xét term - (β/2) ||𝐭 - **Φm**N||² = - (β/2) ||𝐭 - **Φm**N||²:
->
->
->
-> Với 𝐦N = β**S𝐍Φ**ᵀ𝐭 mà ta nhận định chính là posterior mean của 𝐰, thì **Φm**N chính là gì? Chính là **Φw**MAP, và - (1/2) ||𝐭 - **Φm**N||² chính là sum squared error của mô hình khi dùng 𝐰MAP để lắp vào hàm dự đoán y(𝐰, 𝐱) = 𝐰ᵀΦ(𝐱). Và bữa trước ta cũng đã biết, khi có posterior distribution của 𝐰, thì một cách point estimate tốt cho 𝐰 là dùng 𝐰MAP (mà ta gọi là làm Bayesian kiểu nửa mùa đó).
->
->
->
-> Như vậy - (β/2) ||𝐭 - **Φm**N||² chính là (negative) của β × sum square error. Dĩ nhiên khi model fit data càng tốt thì sum square error càng nhỏ → - (β/2) ||𝐭 - **Φm**N||² càng bớt âm, đồng nghĩa sẽ kéo f(𝐭|α, β) tăng lên.
+> = - (β/2) ||𝐭 - 𝚽𝐦N||² + (M/2) ln(α) - 1/2 ln |𝐀| - (α/2) 𝐦Nᵀ𝐦N + (N/2) ln (β) - (N/2) ln(2π)
 >
 >
 >
 > ---
 >
-> Xét -(α/2) 𝐦Nᵀ𝐦N = -(α/2) ||𝐦N||², đây chỉ là penalty của regularization loss khi dùng 𝐰MAP, đương nhiên nó là norm của vector 𝐰MAP, nên nếu M càng lớn, thì norm vector cũng sẽ tăng, từ đó dấu trừ phía trước sẽ kéo cục này giảm, do đó, kéo f(𝐭|α, β) giảm
+>
+>
+> Xét term - (β/2) ||𝐭 - 𝚽𝐦N||² = - (β/2) ||𝐭 - 𝚽𝐦N||²:
 >
 >
 >
-> Xét - 1/2 ln |𝐀|. Thì 𝐀 như đã nói ở note trước, chính là nghịch đảo covariance của posterior của 𝐰, hay, chính là posterior precision matrix. Khi M càng lớn, thì det của matrix covariance đương nhiên càng nhỏ (vì càng nhiều data thì phương sai hậu nghiệm sẽ nhỏ lại → det càng nhỏ → det precision matrix |𝐀| càng lớn → ln |𝐀| sẽ càng lớn , và thêm dấu trừ đằng trước thì - 1/2 ln |𝐀| sẽ càng nhỏ 
+> Với 𝐦N = β𝐒N𝚽ᵀ𝐭 mà ta nhận định chính là posterior mean của 𝐰, thì 𝚽𝐦N chính là gì? Chính là 𝚽𝐰MAP, và - (1/2) ||𝐭 - 𝚽𝐦N||² chính là sum squared error của mô hình khi dùng 𝐰MAP để lắp vào hàm dự đoán y(𝐰, 𝐱) = 𝐰ᵀΦ(𝐱). Và bữa trước ta cũng đã biết, khi có posterior distribution của 𝐰, thì một cách point estimate tốt cho 𝐰 là dùng 𝐰MAP (mà ta gọi là làm Bayesian kiểu nửa mùa đó).
 >
 >
 >
-> Xét (M/2) ln(α), với α là số nhỏ, thì ln α âm, khiến term này nó cũng sẽ nhỏ lại khi M lớn lên.
+> Như vậy - (β/2) ||𝐭 - 𝚽𝐦N||² chính là (negative) của β × (1/2) sum square error. Dĩ nhiên khi model fit data càng tốt thì sum square error càng nhỏ → - (β/2) ||𝐭 - 𝚽𝐦N||² càng bớt âm, đồng nghĩa sẽ kéo p(𝐭|α, β) tăng lên.
 >
 >
 >
-> Như vậy, tóm lại, khi M thay đổi trong công thức của model evidence có hai phe đấu đá nhau: 
+> ---
 >
 >
 >
-> Khả năng fit của model tăng sẽ kéo sum square error nhỏ xuống → tăng model evidence. Nhưng M tăng sẽ khiến các term khác kéo model evidence tăng lên, và chúng mang ý nghĩa sẽ phạt mô hình phức tạp (M lớn)
+>
+>
+> (M/2) ln(α) - 1/2 ln |𝐀| = (1/2) Σi ln(α) - 1/2 Σi ln(α + λi) = -(1/2) Σi ln(1 + λi/α) 
+>
+>
+>
+> ⇒ sẽ luôn âm và giảm (càng âm) khi M tăng, khiến kéo model evidence xuống, thể hiện mức phạt tăng khi mô hình phức tạp
+>
+>
+>
+>
+>
+>  Như vậy, tóm lại, khi M thay đổi trong công thức của model evidence có hai phe đấu đá nhau:
+>
+>
+>
+> Khả năng fit của model tăng sẽ kéo sum square error nhỏ xuống → tăng model evidence. Nhưng M tăng sẽ khiến các term khác kéo model evidence giảm xuống, và chúng mang ý nghĩa sẽ phạt mô hình phức tạp (M lớn)
 >
 >
 >
@@ -790,7 +823,7 @@
 >
 >
 >
-> Khi M tăng lên 2, dựa trên sự thật là data sinh ra từ hàm sin, có bản chất là hàm lẻ, nên hiểu đại khái là dùng polynomial bậc hai (w0 + w1x + wx²) không giúp tạo ra model fit tốt hơn hơn data này. Do đó, SSE ko giảm bao nhiêu → không kéo model evidence lên bao nhiêu dẫn lực kéo lên bị yếu thế so với lực kéo model xuống → model evidence bị kéo xuống, tạo nên cái thung lũng ở hình 3.14.
+> Khi M tăng lên 2, dựa trên sự thật là data sinh ra từ hàm sin, có bản chất là hàm lẻ, nên hiểu đại khái là dùng polynomial bậc hai (w0 + w1x + w2x²) không giúp tạo ra model fit tốt hơn hơn data này. Do đó, SSE ko giảm bao nhiêu → không kéo model evidence lên bao nhiêu dẫn lực kéo lên bị yếu thế so với lực kéo model xuống → model evidence bị kéo xuống, tạo nên cái thung lũng ở hình 3.14.
 >
 >
 >
@@ -805,9 +838,18 @@
 > Và như vậy câu chốt một ý quan trọng, đó là nếu chỉ nhìn hình 1.5, ta sẽ thấy khi M = 3 → 7, thì ra sẽ ko biết nên dùng M bao nhiêu (vì khi dựa vào test performance (màu đỏ), nó đi ngang. Nhưng nếu dùng hình 3.14 thì rõ ràng là ta sẽ chọn M = 3, nơi có model evidence cao nhất.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
 >
-> Ghi chép cực kỳ xuất sắc, giải thích rất sâu sắc và chính xác bản chất toán học của các thành phần trong công thức model evidence cùng sự liên hệ hoàn hảo với các đồ thị. Để hoàn thiện hơn, bạn có thể giải thích rõ hơn về mặt toán học tại sao định thức của ma trận precision A tăng lên khi số chiều M tăng.
+> Ghi chú rất xuất sắc, nắm bắt trọn vẹn bản chất sự giằng co giữa độ khớp dữ liệu (data fit) và hình phạt độ phức tạp (Occam factor) trong model evidence, giải thích hoàn toàn chính xác hành vi của đồ thị Hình 3.14.
+>
+> **✓ Strengths**
+> - Giải thích rất chính xác cơ chế 'hai phe giằng co' giữa SSE (kéo evidence lên) và term Occam factor/định thức ma trận A (phạt độ phức tạp, kéo evidence xuống).
+> - Hiểu sâu sắc lý do đồ thị sụt giảm tại M = 2 là do hàm sin là hàm lẻ nên số hạng bậc chẵn không cải thiện data fit đáng kể để bù đắp cho penalty.
+> - So sánh chuẩn xác giữa việc chọn mô hình bằng Test error (Hình 1.5, bị bão hòa từ M = 3 đến 8) với Model evidence (Hình 3.14, chỉ rõ đỉnh tại M = 3 theo nguyên lý Occam's razor).
+>
+> **💡 Deeper notes**
+> - Công thức ln p(t|alpha, beta) trong mô hình tuyến tính với prior Gauss là nghiệm giải tích chính xác (exact integral), việc xuất hiện m_N ở E(m_N) là kết quả tích phân Gaussian chứ không phải do ta chủ động chọn điểm xấp xỉ point-estimate/MAP 'nửa mùa'.
+> - Về mặt ký hiệu, trong đa thức bậc M có M + 1 tham số (tính cả bias w0), nên số chiều tham số thực tế là M + 1 thay vì M (dù sách Bishop đôi khi dùng song song ký hiệu M vừa là bậc vừa là số basis functions).
 
 <br>
 
