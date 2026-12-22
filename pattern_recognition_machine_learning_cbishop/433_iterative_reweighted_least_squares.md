@@ -311,7 +311,7 @@
 >
 >
 >
-> Xét d𝐱ᵀ𝐏𝐱 = (d𝐱ᵀ𝐏𝐱)ᵀ = 𝐱ᵀ(d𝐱ᵀ𝐏)ᵀ | do (AB)ᵀ = BᵀAᵀ
+> 𝐗ét d𝐱ᵀ𝐏𝐱 = (d𝐱ᵀ𝐏𝐱)ᵀ = 𝐱ᵀ(d𝐱ᵀ𝐏)ᵀ | do (AB)ᵀ = BᵀAᵀ
 >
 >
 >
@@ -547,7 +547,7 @@
 >
 >
 >
-> Xét d𝐲
+> 𝐗ét d𝐲
 >
 >
 >
@@ -954,7 +954,7 @@
 >
 >
 >
-> Xét ai, = 𝐰ᵀΦi, là hàm theo 𝐰, nên viết ai(𝐰).
+> 𝐗ét ai, = 𝐰ᵀΦi, là hàm theo 𝐰, nên viết ai(𝐰).
 >
 >
 >
@@ -1146,15 +1146,15 @@
 >
 >
 >
-> = Var(-(yi - Ti)/\[yi(1-yi)\]) | dùng tính chất của variance Var(X + c) = Var(X)
+> = Var(-(yi - Ti)/\[yi(1-yi)\]) | dùng tính chất của variance Var(𝐗 + c) = Var(𝐗)
 >
 >
 >
-> = \[Var(yi - Ti)\] / \[yi(1-yi)\]² | Var(cX) = c²Var(X)
+> = \[Var(yi - Ti)\] / \[yi(1-yi)\]² | Var(c𝐗) = c²Var(𝐗)
 >
 >
 >
-> = Var(Ti) / \[yi(1-yi)\]² (tương tự, Var(X + c) = Var(X))
+> = Var(Ti) / \[yi(1-yi)\]² (tương tự, Var(𝐗 + c) = Var(𝐗))
 >
 >
 >
@@ -1162,11 +1162,11 @@
 >
 >
 >
-> X \~ Bern(p), EX = 0 × P(X=0) + 1 × P(X=1) = P(X=1) = p
+> 𝐗 \~ Bern(p), E𝐗 = 0 × P(𝐗=0) + 1 × P(𝐗=1) = P(𝐗=1) = p
 >
 >
 >
-> Var(X) = E\[(X-EX)²\], theo LOTUS, = (0 - p)² P(X=0) + (1-p)²P(X=1)
+> Var(𝐗) = E\[(𝐗-E𝐗)²\], theo LOTUS, = (0 - p)² P(𝐗=0) + (1-p)²P(𝐗=1)
 >
 >
 >
