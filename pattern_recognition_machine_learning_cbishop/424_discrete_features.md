@@ -42,11 +42,11 @@
 >
 >
 >
-> Như vậy số lượng parameter của joint distribution này tăng theo cấp lũy thừa, nên sẽ rất lớn khi D lớn. Do đó đây sẽ là một mô hình cực kì phức tạp (complex) và dùng nó sẽ bị overfit. Thành ra, người ta mới giảm bớt sự phức tạp cuả nó, bằng cách đơn giản bớt thông qua: thêm ràng buộc, và cụ thể ràng buộc là: các feature values sẽ độc lập nhau trong mỗi class. Tức là: với random vector 𝐗 = \[X1,...XD\]ᵀ, ta sẽ coi X1,...XD là các random variable independent xét trên một class 𝒞k nào đó.
+> Như vậy số lượng parameter của joint distribution này tăng theo cấp lũy thừa, nên sẽ rất lớn khi D lớn. Do đó đây sẽ là một mô hình cực kì phức tạp (complex) và dùng nó sẽ bị overfit. Thành ra, người ta mới giảm bớt sự phức tạp cuả nó, bằng cách đơn giản bớt thông qua: thêm ràng buộc, và cụ thể ràng buộc là: các feature values sẽ độc lập nhau trong mỗi class. Tức là: với random vector 𝐗 = \[𝐗1,...𝐗D\]ᵀ, ta sẽ coi 𝐗1,...𝐗D là các random variable independent xét trên một class 𝒞k nào đó.
 >
 >
 >
-> (Chú ý, giả định độc lập là độc lập dựa trên một class cụ thể, tức nếu viết thì viết thế này: conditioned on class 𝒞k thì X1,...XD độc lập, hat X1|𝒞k,....XD|𝒞k là độc lập, chứ không phải X1,...XD độc lập bất chấp)
+> (Chú ý, giả định độc lập là độc lập dựa trên một class cụ thể, tức nếu viết thì viết thế này: conditioned on class 𝒞k thì 𝐗1,...𝐗D độc lập, hat 𝐗1|𝒞k,....𝐗D|𝒞k là độc lập, chứ không phải 𝐗1,...𝐗D độc lập bất chấp)
 >
 >
 >
@@ -54,7 +54,7 @@
 >
 >
 >
-> Vì sao gọi là naive (ngây thơ) Bayes: Là vì với giả định này thì joint distribution của X1,X2,...XD sẽ tách thành tích các marginal pdf/pmf: Ví dụ với X1, X2: f(x1,x2) = f(x1|x2)f(x2) và vì X1 independent X2 nên f(x1|x2) = f(x1) ⇒ f(x1,x2) = f(x1)f(x2).
+> Vì sao gọi là naive (ngây thơ) Bayes: Là vì với giả định này thì joint distribution của 𝐗1,𝐗2,...𝐗D sẽ tách thành tích các marginal pdf/pmf: Ví dụ với 𝐗1, 𝐗2: f(x1,x2) = f(x1|x2)f(x2) và vì 𝐗1 independent 𝐗2 nên f(x1|x2) = f(x1) ⇒ f(x1,x2) = f(x1)f(x2).
 >
 >
 >
@@ -62,7 +62,7 @@
 >
 >
 >
-> Là như vầy, xét f(𝐱|𝒞k) = f(x1,...xD|𝒞k) và như vừa nói ở trên, do giả định X1, ...XD độc lập nên ta có thể tách thành tích các marginal distribution (vẫn conditional on 𝒞k):
+> Là như vầy, xét f(𝐱|𝒞k) = f(x1,...xD|𝒞k) và như vừa nói ở trên, do giả định 𝐗1, ...𝐗D độc lập nên ta có thể tách thành tích các marginal distribution (vẫn conditional on 𝒞k):
 >
 >
 >
@@ -70,7 +70,7 @@
 >
 >
 >
-> Xét f(xi|𝒞k), vì Xi chỉ có hai possible value 0, 1. Gọi μki là P(Xi = 1|𝒞k), thì Xi chính là một Bernouilly (μki) random variable, có pmf là P(Xi = xi) = (μki)^xi × (1-μki)^(1-xi)
+> 𝐗ét f(xi|𝒞k), vì 𝐗i chỉ có hai possible value 0, 1. Gọi μki là P(𝐗i = 1|𝒞k), thì 𝐗i chính là một Bernouilly (μki) random variable, có pmf là P(𝐗i = xi) = (μki)^xi × (1-μki)^(1-xi)
 >
 >
 >
@@ -122,7 +122,7 @@
 >
 >
 >
-> Ở trên là ông Bishop muốn chỉ ra rằng, à với 𝐗 = \[X1,...XD\]ᵀ với Xi là biến rời rạc Bernouilly thì ta thấy ak cũng là hàm tuyến tính với 𝐱 (để rồi decision boundary cũng là hyperplane)
+> Ở trên là ông Bishop muốn chỉ ra rằng, à với 𝐗 = \[𝐗1,...𝐗D\]ᵀ với 𝐗i là biến rời rạc Bernouilly thì ta thấy ak cũng là hàm tuyến tính với 𝐱 (để rồi decision boundary cũng là hyperplane)
 >
 >
 >
@@ -130,7 +130,7 @@
 >
 >
 >
-> Và nếu Xi là biến rời rạc nhưng không chỉ có 2 possible value mà là M thì cũng sẽ ra tương tự vậy.
+> Và nếu 𝐗i là biến rời rạc nhưng không chỉ có 2 possible value mà là M thì cũng sẽ ra tương tự vậy.
 >
 >
 >
