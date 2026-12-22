@@ -184,7 +184,7 @@
 >
 >
 >
-> random sample 𝐗 = (X1,X2,..Xn), 𝐱 = 1,2,3,4,5  Xi iid \~ n(μ=8, 1)
+> random sample 𝐗 = (𝐗1,𝐗2,..𝐗n), 𝐱 = 1,2,3,4,5  𝐗i iid \~ n(μ=8, 1)
 >
 >
 >
@@ -413,7 +413,7 @@
 >
 >
 >
-> Xét joint pdf của T1,T2,T3 conditioned on 𝐱:
+> 𝐗ét joint pdf của T1,T2,T3 conditioned on 𝐱:
 >
 >
 >
@@ -437,7 +437,7 @@
 >
 >
 >
-> Xét Σi=1,2,3 (ti-μi(𝐱))², nó chính là ||(𝐭-𝛍(𝐱)||², cũng là (𝐭-𝛍(𝐱))ᵀ(𝐭-𝛍(𝐱))
+> 𝐗ét Σi=1,2,3 (ti-μi(𝐱))², nó chính là ||(𝐭-𝛍(𝐱)||², cũng là (𝐭-𝛍(𝐱))ᵀ(𝐭-𝛍(𝐱))
 >
 >
 >
@@ -469,7 +469,7 @@
 >
 >
 >
-> Xét matrix (1/β)𝐈, có đường chéo là 1/β,1/β,1/β, det của nó chính là (1/β)³ = (β⁻¹)³
+> 𝐗ét matrix (1/β)𝐈, có đường chéo là 1/β,1/β,1/β, det của nó chính là (1/β)³ = (β⁻¹)³
 >
 >
 >
@@ -477,7 +477,7 @@
 >
 >
 >
-> Xem lại link của pdf normal đa biến: 𝒩(𝐱|𝛍, 𝚺) = \[(2π)^-D/2\] \[1/|𝚺|^1/2\] exp\[-(𝐱 - 𝛍)ᵀ𝚺⁻¹(𝐱 - μ)/2\]
+> 𝐗em lại link của pdf normal đa biến: 𝒩(𝐱|𝛍, 𝚺) = \[(2π)^-D/2\] \[1/|𝚺|^1/2\] exp\[-(𝐱 - 𝛍)ᵀ𝚺⁻¹(𝐱 - μ)/2\]
 >
 >
 >
@@ -898,7 +898,7 @@
 >
 >
 >
-> Xét các data point (𝐱1, t1),...(𝐱N, tN) độc lập thì t1,t2,...tN là các observed value của T1|𝐱1, T2|𝐱2,....TN|𝐱N trong đó, Ti|𝐱i \~ Bernouilly(y(𝐰,𝐱i)) với y(𝐰,𝐱i) hàm phi tuyến của 𝐰 và 𝐱i thể hiện bởi neural network, với output activation function là sigmoid.
+> 𝐗ét các data point (𝐱1, t1),...(𝐱N, tN) độc lập thì t1,t2,...tN là các observed value của T1|𝐱1, T2|𝐱2,....TN|𝐱N trong đó, Ti|𝐱i \~ Bernouilly(y(𝐰,𝐱i)) với y(𝐰,𝐱i) hàm phi tuyến của 𝐰 và 𝐱i thể hiện bởi neural network, với output activation function là sigmoid.
 >
 >
 >
@@ -942,7 +942,7 @@
 >
 >
 >
-> Nhớ lại pmf của Bern(p): P(X=1) = p, P(X=0) = 1-p, P(X=x) = p^x (1-p)^(1-x)
+> Nhớ lại pmf của Bern(p): P(𝐗=1) = p, P(𝐗=0) = 1-p, P(𝐗=x) = p^x (1-p)^(1-x)
 >
 >
 >
@@ -1179,11 +1179,11 @@
 >
 >
 >
-> X,Y discrete, y1,y2,y3
+> 𝐗,Y discrete, y1,y2,y3
 >
 >
 >
-> Joint pmf X,Y,  Σi=1,2,3 P(X=x,Y=yi) = P(X=x),
+> Joint pmf 𝐗,Y,  Σi=1,2,3 P(𝐗=x,Y=yi) = P(𝐗=x),
 >
 >
 >
@@ -1304,7 +1304,7 @@
 <p align="center"><kbd><img src="assets/88o35llcx08.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Xét qua bài toán multi label classification:
+> 𝐗ét qua bài toán multi label classification:
 >
 >
 >
@@ -1360,7 +1360,7 @@
 >
 >
 >
-> X \~ Bern(p) P(X=x) = p^x (1-p)^(1-x)
+> 𝐗 \~ Bern(p) P(𝐗=x) = p^x (1-p)^(1-x)
 >
 >
 >
@@ -1618,7 +1618,7 @@
 >
 >
 >
-> Xét một data point (𝐱, 𝐭), target 𝐭 lúc này là one-hot vector (one-of-K coding scheme). Nên dataset (𝐱i, 𝐭i) được xem như observed value của 𝐓i|𝐱i, với 𝐓i là random vector (Ti1, Ti2,...TiK). Với:
+> 𝐗ét một data point (𝐱, 𝐭), target 𝐭 lúc này là one-hot vector (one-of-K coding scheme). Nên dataset (𝐱i, 𝐭i) được xem như observed value của 𝐓i|𝐱i, với 𝐓i là random vector (Ti1, Ti2,...TiK). Với:
 >
 >
 >
@@ -1630,7 +1630,7 @@
 >
 >
 >
-> Xét joint event (T1=t1,T2=t2,..,Tk=tk)
+> 𝐗ét joint event (T1=t1,T2=t2,..,Tk=tk)
 >
 >
 >
@@ -1638,7 +1638,7 @@
 >
 >
 >
-> Xét 𝐭 = 𝐢1 = \[1,0,...0\]: event (T1=1, T2=0,..,TK=0) sẽ tương đương event T1=1 (vì khi đó T2,T3... dĩ nhiên = 0).
+> 𝐗ét 𝐭 = 𝐢1 = \[1,0,...0\]: event (T1=1, T2=0,..,TK=0) sẽ tương đương event T1=1 (vì khi đó T2,T3... dĩ nhiên = 0).
 >
 >
 >
@@ -1650,7 +1650,7 @@
 >
 >
 >
-> Xét 𝐭 = 𝐢2 = \[0,1,0,..0\]: event (T1=0,T2=1,..,Tk=0) sẽ tương đương event T2=1 (vì khi đó T1,T3.. dĩ nhiên = 0).
+> 𝐗ét 𝐭 = 𝐢2 = \[0,1,0,..0\]: event (T1=0,T2=1,..,Tk=0) sẽ tương đương event T2=1 (vì khi đó T1,T3.. dĩ nhiên = 0).
 >
 >
 >
@@ -1678,7 +1678,7 @@
 >
 >
 >
-> Và y như khi ta thể hiện PMF của Bern(p): P(X=1) = p, P(X=0) = 1-p bằng cách P(X=x) = p^x (1-p)^(1-x)
+> Và y như khi ta thể hiện PMF của Bern(p): P(𝐗=1) = p, P(𝐗=0) = 1-p bằng cách P(𝐗=x) = p^x (1-p)^(1-x)
 >
 >
 >
@@ -1871,7 +1871,7 @@
 >
 >
 >
-> Xét ∂/∂ak yi:
+> 𝐗ét ∂/∂ak yi:
 >
 >
 >
@@ -1879,7 +1879,7 @@
 >
 >
 >
-> Xét i = k, yi = yk = exp(ak) / Σj exp(aj)
+> 𝐗ét i = k, yi = yk = exp(ak) / Σj exp(aj)
 >
 >
 >
@@ -1895,7 +1895,7 @@
 >
 >
 >
-> Xét ∂/∂ak \[exp(ak)\] = exp(ak)
+> 𝐗ét ∂/∂ak \[exp(ak)\] = exp(ak)
 >
 >
 >
@@ -1915,7 +1915,7 @@
 >
 >
 >
-> Xét i ≠ k: ∂/∂ak yi = ∂/∂ak \[exp(ai) / Σj exp(aj)\]
+> 𝐗ét i ≠ k: ∂/∂ak yi = ∂/∂ak \[exp(ai) / Σj exp(aj)\]
 >
 >
 >
@@ -1975,7 +1975,7 @@
 >
 >
 >
-> Xét riêng {𝐈\_{i=k} × \[Σj exp(aj) - exp(ak)\] + 𝐈\_{i≠k} \[-exp(ai)\]} / \[Σj exp(aj)\] (3)
+> 𝐗ét riêng {𝐈\_{i=k} × \[Σj exp(aj) - exp(ak)\] + 𝐈\_{i≠k} \[-exp(ai)\]} / \[Σj exp(aj)\] (3)
 >
 >
 >
@@ -1983,7 +1983,7 @@
 >
 >
 >
-> Xét riêng: 𝐈\_{i=k} × \[Σj exp(aj) - exp(ak)\] / Σj exp(aj)
+> 𝐗ét riêng: 𝐈\_{i=k} × \[Σj exp(aj) - exp(ak)\] / Σj exp(aj)
 >
 >
 >
@@ -1995,7 +1995,7 @@
 >
 >
 >
-> Xét tiếp: 𝐈\_{i≠k} \[-exp(ai)\] / Σj exp(aj) = - 𝐈\_{i≠k} yi
+> 𝐗ét tiếp: 𝐈\_{i≠k} \[-exp(ai)\] / Σj exp(aj) = - 𝐈\_{i≠k} yi
 >
 >
 >
@@ -2011,7 +2011,7 @@
 >
 >
 >
-> Xét riêng: - 𝐈\_{i=k} yk - 𝐈\_{i≠k} yi
+> 𝐗ét riêng: - 𝐈\_{i=k} yk - 𝐈\_{i≠k} yi
 >
 >
 >
