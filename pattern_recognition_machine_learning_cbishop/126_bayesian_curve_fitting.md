@@ -60,21 +60,21 @@
 
 > [!NOTE]
 > Thế thì, để hiểu phần này, mình sẽ cần ôn lại một kiến thức xác suất gọi là khi
-> có joint pdf/pmf của hai random variable X, Y marginalizing over mọi possible
-> values của Y, ta sẽ có marginal pmf của X.
+> có joint pdf/pmf của hai random variable 𝐗, Y marginalizing over mọi possible
+> values của Y, ta sẽ có marginal pmf của 𝐗.
 >
 >
 >
-> Lấy ví dụ, xét X, Y là hai discrete random variables có possible value {x1,x2. .}
+> Lấy ví dụ, xét 𝐗, Y là hai discrete random variables có possible value {x1,x2. .}
 > và {y1,y2....}. Khi đó:
 >
 >
 >
-> P(X = x) = Σi P(X = x, Y = yi)
+> P(𝐗 = x) = Σi P(𝐗 = x, Y = yi)
 >
 >
 >
-> Dạng tương tự đối với continuous rvs: fX(x) = ∫_{range Y} f(x, y)dy
+> Dạng tương tự đối với continuous rvs: f𝐗(x) = ∫_{range Y} f(x, y)dy
 >
 >
 >
@@ -82,7 +82,7 @@
 >
 >
 >
-> f(x, y) = f(x|y)f(y), ta có fX(x) = ∫_{range Y} f(x|y)f(y)dy
+> f(x, y) = f(x|y)f(y), ta có f𝐗(x) = ∫_{range Y} f(x|y)f(y)dy
 >
 >
 >
@@ -128,7 +128,7 @@
 >
 >
 >
-> f(t) = ∫f(t,𝐰)d𝐰 (cái này tương tự như fX(x) = ∫_range Y f(x,y)dy
+> f(t) = ∫f(t,𝐰)d𝐰 (cái này tương tự như f𝐗(x) = ∫_range Y f(x,y)dy
 >
 >
 >
@@ -206,7 +206,7 @@
 
 > [!NOTE]
 > Gs nói trong phần sau, ta sẽ thấy posterior (với Prior giả định là Normal thì) hóa ra cũng sẽ là Normal. Cái này thì
-> trong ví dụ 7.2.16 sách Casella mình đã làm rồi, với random sample X ~ normal(θ, σ²) và θ được giả định có prior
+> trong ví dụ 7.2.16 sách Casella mình đã làm rồi, với random sample 𝐗 ~ normal(θ, σ²) và θ được giả định có prior
 > distribution θ ~ normal(μ, τ²) thì khi mình xây dựng posterior ta cũng sẽ thấy nó là pdf của normal
 >
 >
@@ -223,7 +223,7 @@
 >
 >
 >
-> Xét N(t|y(x,𝐰), 1/β).
+> 𝐗ét N(t|y(x,𝐰), 1/β).
 >
 >
 >
@@ -275,7 +275,7 @@
 >
 >
 >
-> Xét phần bên trong exp[..]:
+> 𝐗ét phần bên trong exp[..]:
 >
 >
 >
@@ -287,31 +287,31 @@
 >
 >
 >
-> .. = -(β/2) ||(𝐭-**Xw**)||² - (α/2)𝐰ᵀ𝐰
+> .. = -(β/2) ||(𝐭-**𝐗w**)||² - (α/2)𝐰ᵀ𝐰
 >
 >
 >
-> = -(β/2) (𝐭-**Xw**)ᵀ(𝐭-**Xw**) - (α/2)𝐰ᵀ𝐰
+> = -(β/2) (𝐭-**𝐗w**)ᵀ(𝐭-**𝐗w**) - (α/2)𝐰ᵀ𝐰
 >
 >
 >
-> = -(β/2) (𝐭ᵀ-𝐰ᵀ𝐗ᵀ)(𝐭-**Xw**) - (α/2)𝐰ᵀ𝐰
+> = -(β/2) (𝐭ᵀ-𝐰ᵀ𝐗ᵀ)(𝐭-**𝐗w**) - (α/2)𝐰ᵀ𝐰
 >
 >
 >
-> = -(β/2) (𝐭ᵀ𝐭-𝐰ᵀ𝐗ᵀ𝐭-𝐭ᵀ**Xw**+𝐰ᵀ𝐗ᵀ**Xw**) - (α/2)𝐰ᵀ𝐰
+> = -(β/2) (𝐭ᵀ𝐭-𝐰ᵀ𝐗ᵀ𝐭-𝐭ᵀ**𝐗w**+𝐰ᵀ𝐗ᵀ**𝐗w**) - (α/2)𝐰ᵀ𝐰
 >
 >
 >
-> = -(β/2) (𝐭ᵀ𝐭 - 2𝐭ᵀ**Xw** + 𝐰ᵀ𝐗ᵀ**Xw**) - (α/2)𝐰ᵀ𝐰
+> = -(β/2) (𝐭ᵀ𝐭 - 2𝐭ᵀ**𝐗w** + 𝐰ᵀ𝐗ᵀ**𝐗w**) - (α/2)𝐰ᵀ𝐰
 >
 >
 >
-> = -(1/2) (β𝐭ᵀ𝐭 - 2β𝐭ᵀ**Xw** + β𝐰ᵀ𝐗ᵀ**Xw** + α𝐰ᵀ𝐰)
+> = -(1/2) (β𝐭ᵀ𝐭 - 2β𝐭ᵀ**𝐗w** + β𝐰ᵀ𝐗ᵀ**𝐗w** + α𝐰ᵀ𝐰)
 >
 >
 >
-> = -(1/2) (𝐰ᵀ(β𝐗ᵀ𝐗 + **α**I)𝐰 - 2β𝐭ᵀ**Xw** + β𝐭ᵀ𝐭)
+> = -(1/2) (𝐰ᵀ(β𝐗ᵀ𝐗 + **α**I)𝐰 - 2β𝐭ᵀ**𝐗w** + β𝐭ᵀ𝐭)
 >
 >
 >
@@ -320,7 +320,7 @@
 >
 >
 >
-> Xét phần bên trong exp của multivariate Gaussian pdf: -(1/2)(𝐱 - 𝛍)ᵀ 𝚺⁻¹ (𝐱 - 𝛍)
+> 𝐗ét phần bên trong exp của multivariate Gaussian pdf: -(1/2)(𝐱 - 𝛍)ᵀ 𝚺⁻¹ (𝐱 - 𝛍)
 >
 >
 >
@@ -575,7 +575,7 @@
 >
 >
 >
-> Cái này chính là 𝐗ᵀ**X như công thức của mình**, vì sao? 
+> Cái này chính là 𝐗ᵀ**𝐗 như công thức của mình**, vì sao? 
 >
 >
 >
@@ -583,7 +583,7 @@
 >
 >
 >
-> Nên 𝐗ᵀ**X,** theo góc nhìn nhân matrix vs matrix thứ 4 của thầy Strang: 
+> Nên 𝐗ᵀ**𝐗,** theo góc nhìn nhân matrix vs matrix thứ 4 của thầy Strang: 
 >
 >
 >
@@ -626,23 +626,23 @@
 >
 >
 >
-> = Var(𝐗ᵀc)= Var(c1X1 + c2X2 + ...cnXn)
+> = Var(𝐗ᵀc)= Var(c1𝐗1 + c2𝐗2 + ...cn𝐗n)
 >
 >
 >
-> Công thức Var(X + Y) = VarX + VarY + 2Cov(X,Y)
+> Công thức Var(𝐗 + Y) = Var𝐗 + VarY + 2Cov(𝐗,Y)
 >
 >
 >
-> ⇨ Var(c1X1 + c2X2 + ...cnXn) 
+> ⇨ Var(c1𝐗1 + c2𝐗2 + ...cn𝐗n) 
 >
 >
 >
-> = Var(c1X1) + Var(c2X2) + ..Var(cnXn) + 2Cov(c1X1,c2X2) + 2Cov(c1X1,c3X3),,,
+> = Var(c1𝐗1) + Var(c2𝐗2) + ..Var(cn𝐗n) + 2Cov(c1𝐗1,c2𝐗2) + 2Cov(c1𝐗1,c3𝐗3),,,
 >
 >
 >
-> = c1²Var(X1) + c2²Var(X2) + ..
+> = c1²Var(𝐗1) + c2²Var(𝐗2) + ..
 >
 >
 >
@@ -750,8 +750,8 @@
 >
 >
 >
-> Dĩ nhiên với x khác nhau ta sẽ có các normal(mean = βΦ(xi)ᵀ (βXᵀX +
-> αI)⁻¹ Xᵀt, Variance = Φ(x)ᵀ (βXᵀX + αI)⁻¹ Φ(x) + 1/β) khác nhau
+> Dĩ nhiên với x khác nhau ta sẽ có các normal(mean = βΦ(xi)ᵀ (β𝐗ᵀ𝐗 +
+> αI)⁻¹ 𝐗ᵀt, Variance = Φ(x)ᵀ (β𝐗ᵀ𝐗 + αI)⁻¹ Φ(x) + 1/β) khác nhau
 >
 >
 >
