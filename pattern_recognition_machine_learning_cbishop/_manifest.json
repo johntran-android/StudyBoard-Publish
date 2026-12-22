@@ -1,6 +1,6 @@
 {
   "title": "Pattern Recognition Machine Learning_C.Bishop",
-  "publishedAt": 1797481520394,
+  "publishedAt": 1797917573612,
   "sections": [
     {
       "title": "📋 Overview",
@@ -288,7 +288,7 @@
       "title": "3.5 Evidence Approximation",
       "path": "pattern_recognition_machine_learning_cbishop/35_evidence_approximation.md",
       "noteCount": 6,
-      "imageCount": 6
+      "imageCount": 7
     },
     {
       "title": "3.5.2 Maximizing the evidence function",
@@ -652,8 +652,17 @@
     }
   ],
   "totalNotes": 554,
-  "totalImages": 978,
+  "totalImages": 979,
   "videos": [
+    {
+      "id": "ycaqhgLsrg8",
+      "title": "Tại sao không thể tích phân hoàn toàn theo alpha và beta?",
+      "uploadedAt": 1797915942498,
+      "at": [
+        "Section 3.5 — motivation: limitations of fixed hyperparameters in Bayesian regression",
+        "3.5 Evidence Approximation"
+      ]
+    },
     {
       "id": "hyT-_Ix70go",
       "title": "Vì sao đổi biến theo vectơ riêng làm các biến độc lập?",
