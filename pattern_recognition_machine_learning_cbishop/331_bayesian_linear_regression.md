@@ -65,7 +65,7 @@
 >
 >
 >
-> Trong Casella, với bối cảnh là bài toán point estimation: Tìm một statistic W(𝐗) để estimate cho population parameter θ (dựa trên cơ sở là ta có một random sample 𝐗 = X1,...Xn iid sampling từ population f(𝐱|θ).Thế thì, Classic (hay Frequentist) approach chỉ khác Bayesian approach ở chỗ: Frequentist coi θ là cố định nhưng chưa biết, còn Bayesian coi θ là random variable. Và vì coi θ là random variable, nên nó sẽ có probability distribution. Và chia làm hai loại: f(θ), hay người ta thường dùng π(θ), gọi là prior distribution, là distribution khi chưa dựa trên data. Thường người ta sẽ chọn dựa trên niềm tin, kiến thức nào đó về θ. Và π(θ|𝐱), posterior distribution, là distribution của θ conditioned on 𝐗 = 𝐱. Và dùng Bayes theorem, ta sẽ có π(θ|𝐱) = f(𝐱|θ) π(θ) / f(𝐱), (do đó mới gọi là Bayesian approach). Thế thì, khi đã có posterior distribution của θ, đối với bài toán point estimation với yêu cầu là đưa ra một hàm W(𝐗), thì ta có thể dùng W(𝐗) = θ^\_B(𝐗) = E\[θ|𝐱\], đây chính là mean của posterior, cũng là Bayes estimator khiến minimize posterior expected loss hay minimize Bayes risk với square error loss function.
+> Trong Casella, với bối cảnh là bài toán point estimation: Tìm một statistic W(𝐗) để estimate cho population parameter θ (dựa trên cơ sở là ta có một random sample 𝐗 = 𝐗1,...𝐗n iid sampling từ population f(𝐱|θ).Thế thì, Classic (hay Frequentist) approach chỉ khác Bayesian approach ở chỗ: Frequentist coi θ là cố định nhưng chưa biết, còn Bayesian coi θ là random variable. Và vì coi θ là random variable, nên nó sẽ có probability distribution. Và chia làm hai loại: f(θ), hay người ta thường dùng π(θ), gọi là prior distribution, là distribution khi chưa dựa trên data. Thường người ta sẽ chọn dựa trên niềm tin, kiến thức nào đó về θ. Và π(θ|𝐱), posterior distribution, là distribution của θ conditioned on 𝐗 = 𝐱. Và dùng Bayes theorem, ta sẽ có π(θ|𝐱) = f(𝐱|θ) π(θ) / f(𝐱), (do đó mới gọi là Bayesian approach). Thế thì, khi đã có posterior distribution của θ, đối với bài toán point estimation với yêu cầu là đưa ra một hàm W(𝐗), thì ta có thể dùng W(𝐗) = θ^\_B(𝐗) = E\[θ|𝐱\], đây chính là mean của posterior, cũng là Bayes estimator khiến minimize posterior expected loss hay minimize Bayes risk với square error loss function.
 >
 >
 >
@@ -173,7 +173,7 @@
 >
 >
 >
-> Xét cái term trong exp: Σi=1:N \[-(ti - 𝐰ᵀΦ(𝐱i))²/2(1/β)\]
+> 𝐗ét cái term trong exp: Σi=1:N \[-(ti - 𝐰ᵀΦ(𝐱i))²/2(1/β)\]
 >
 >
 >
@@ -244,7 +244,7 @@
 >
 >
 >
-> Cho f(𝐱) = N(𝐱|𝛍, **Λ**inv),
+> Cho f(𝐱) = N(𝐱|𝛍, 𝚲⁻¹),
 >
 >
 >
@@ -252,11 +252,11 @@
 >
 >
 >
-> thì f(𝐲) = N(𝐲|**Aμ** + 𝐛, 𝐋inv + 𝐀 **Λ**inv 𝐀ᵀ)
+> thì f(𝐲) = N(𝐲|**Aμ** + 𝐛, 𝐋inv + 𝐀 𝚲⁻¹ 𝐀ᵀ)
 >
 >
 >
-> và f(𝐱|𝐲) = N(𝐱| **Σ**{𝐀ᵀ𝐋(𝐲 - 𝐛) + **Λμ**}, **Σ**) với **Σ** = (**Λ** + 𝐀ᵀ 𝐋 𝐀)⁻¹
+> và f(𝐱|𝐲) = N(𝐱| **Σ**{𝐀ᵀ𝐋(𝐲 - 𝐛) + **Λμ**}, **Σ**) với **Σ** = (𝚲 + 𝐀ᵀ 𝐋 𝐀)⁻¹
 >
 >
 >
@@ -264,7 +264,7 @@
 >
 >
 >
-> và f(𝐰) = N(𝐰|𝐦0, 𝐒0) (tương đương 𝛍 = 𝐦0, **Λ**inv = 𝐒0 → **Λ** = 𝐒0inv
+> và f(𝐰) = N(𝐰|𝐦0, 𝐒0) (tương đương 𝛍 = 𝐦0, 𝚲⁻¹ = 𝐒0 → 𝚲 = 𝐒0inv
 >
 >
 >
@@ -276,7 +276,7 @@
 >
 >
 >
-> Covariance matrix, 𝐒N, tức là **Σ**, áp dụng công thức trên: (**Λ** + 𝐀ᵀ 𝐋 𝐀)⁻¹: thay **Λ** = 𝐒0inv, 𝐀 = 𝚽, 𝐋 = β𝐈
+> Covariance matrix, 𝐒N, tức là **Σ**, áp dụng công thức trên: (𝚲 + 𝐀ᵀ 𝐋 𝐀)⁻¹: thay 𝚲 = 𝐒0inv, 𝐀 = 𝚽, 𝐋 = β𝐈
 >
 >
 >
@@ -340,7 +340,7 @@
 >
 > \
 > \
-> Và một ý tiếp theo cũng không quá khó để hiểu đó là khi nói về chuyện N nếu bằng 0 thì phân phối hậu nghiệm nó cũng y như phân phối tiên nghiệm. Thì cái chuyện này cũng không khó để hiểu bởi vì phân phối hậu nghiệm về cơ bản chỉ là phân phối của W dựa trên những cái data, những giá trị quan sát được của dữ liệu. Vậy thì nếu mà chưa có giá trị quan sát nào thì phân phối hậu nghiệm nó cũng như là phân phối tiên nghiệm thôi. Và một điểm nữa mình cũng đã gặp ở trong những cái phần trước đó là cái chuyện mình có thể dùng cái cách diễn giải của Bayesians hoặc là của Bayes' rule đó để mà giải thích cho cái trường hợp mà dữ liệu nó không đến cùng một lúc ban đầu ngay có một cục có sẵn mà nó đến từng điểm một, nó đến một cách nối tiếp thì kết quả nó vẫn giống nhau. Nếu mà nó đến một cục có sẵn đó thì mình sẽ dùng Bayes' rule, mình xây dựng phân phối hậu nghiệm bằng phân phối tiên nghiệm nhân cho cái hàm likelihood của tham số dựa trên giá trị quan sát của cả cái cục đó. Còn nếu mà dữ liệu đến theo từng điểm thì ví dụ như mình có điểm thứ nhất thì mình sẽ tính phân phối hậu nghiệm bằng phân phối tiên nghiệm nhân cho cái likelihood của W dựa trên giá trị quan sát của X1. Sau đó mình lại dùng cái phân phối hậu nghiệm đó để làm phân phối tiên nghiệm tiếp tục nhân với hàm likelihood khi mà xuất hiện thêm X2 và thành ra một cái chuỗi như vậy thì kết quả nó sẽ vẫn ra là phân phối hậu nghiệm dựa trên toàn bộ dữ liệu. Còn cái đoạn cuối cùng thì chỉ là áp dụng lại một cái kiến thức đã học ở trong chương 2 đó là khi mình chọn cái phân phối tiên nghiệm là hàm phân phối chuẩn mean như vậy và ma trận hiệp phương sai như vậy cộng với hàm likelihood cũng là phân phối chuẩn thì mình sẽ ra được cái phân phối hậu nghiệm có mean và ma trận hiệp phương sai như công thức 3.53, 3.54.
+> Và một ý tiếp theo cũng không quá khó để hiểu đó là khi nói về chuyện N nếu bằng 0 thì phân phối hậu nghiệm nó cũng y như phân phối tiên nghiệm. Thì cái chuyện này cũng không khó để hiểu bởi vì phân phối hậu nghiệm về cơ bản chỉ là phân phối của W dựa trên những cái data, những giá trị quan sát được của dữ liệu. Vậy thì nếu mà chưa có giá trị quan sát nào thì phân phối hậu nghiệm nó cũng như là phân phối tiên nghiệm thôi. Và một điểm nữa mình cũng đã gặp ở trong những cái phần trước đó là cái chuyện mình có thể dùng cái cách diễn giải của Bayesians hoặc là của Bayes' rule đó để mà giải thích cho cái trường hợp mà dữ liệu nó không đến cùng một lúc ban đầu ngay có một cục có sẵn mà nó đến từng điểm một, nó đến một cách nối tiếp thì kết quả nó vẫn giống nhau. Nếu mà nó đến một cục có sẵn đó thì mình sẽ dùng Bayes' rule, mình xây dựng phân phối hậu nghiệm bằng phân phối tiên nghiệm nhân cho cái hàm likelihood của tham số dựa trên giá trị quan sát của cả cái cục đó. Còn nếu mà dữ liệu đến theo từng điểm thì ví dụ như mình có điểm thứ nhất thì mình sẽ tính phân phối hậu nghiệm bằng phân phối tiên nghiệm nhân cho cái likelihood của W dựa trên giá trị quan sát của 𝐗1. Sau đó mình lại dùng cái phân phối hậu nghiệm đó để làm phân phối tiên nghiệm tiếp tục nhân với hàm likelihood khi mà xuất hiện thêm 𝐗2 và thành ra một cái chuỗi như vậy thì kết quả nó sẽ vẫn ra là phân phối hậu nghiệm dựa trên toàn bộ dữ liệu. Còn cái đoạn cuối cùng thì chỉ là áp dụng lại một cái kiến thức đã học ở trong chương 2 đó là khi mình chọn cái phân phối tiên nghiệm là hàm phân phối chuẩn mean như vậy và ma trận hiệp phương sai như vậy cộng với hàm likelihood cũng là phân phối chuẩn thì mình sẽ ra được cái phân phối hậu nghiệm có mean và ma trận hiệp phương sai như công thức 3.53, 3.54.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
@@ -495,7 +495,7 @@
 >
 >
 >
-> Sampling X1,....X100 từ Uniform(-1,1)
+> Sampling 𝐗1,....𝐗100 từ Uniform(-1,1)
 >
 >
 >
@@ -628,7 +628,7 @@
 >
 >
 >
-> Xét cái hình bên trái hàng 3, nên nhớ ta đã nói nó sẽ chỉ là contour plor của hàm L(𝐰|data point mới nhất). Nên đây chính là của L(𝐰|x2, t2). Tương tự như của L(𝐰|x1, t1), đồ thị của nó sẽ nếu nhìn trong 3D sẽ là con sóng nằm chéo, mà tâm sóng nơi sóng cao nhất là cái đường w0 + w1x2 = t2 trong mặt phẳng w0w1
+> 𝐗ét cái hình bên trái hàng 3, nên nhớ ta đã nói nó sẽ chỉ là contour plor của hàm L(𝐰|data point mới nhất). Nên đây chính là của L(𝐰|x2, t2). Tương tự như của L(𝐰|x1, t1), đồ thị của nó sẽ nếu nhìn trong 3D sẽ là con sóng nằm chéo, mà tâm sóng nơi sóng cao nhất là cái đường w0 + w1x2 = t2 trong mặt phẳng w0w1
 >
 >
 >
