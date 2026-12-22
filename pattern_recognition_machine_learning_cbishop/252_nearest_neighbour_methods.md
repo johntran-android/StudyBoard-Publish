@@ -268,11 +268,11 @@
 >
 >
 >
-> Dù nghe có vẻ hiển nhiên, như vì sao? → Cái này trong chap 1 đã học rồi (Xem link) và thực chất, hiểu sâu hơn kết nối với kiến thức Casella đây chính là decision rule giúp giảm thiểu Bayes risk:
+> Dù nghe có vẻ hiển nhiên, như vì sao? → Cái này trong chap 1 đã học rồi (𝐗em link) và thực chất, hiểu sâu hơn kết nối với kiến thức Casella đây chính là decision rule giúp giảm thiểu Bayes risk:
 >
 >
 >
-> **CHỌN RA CÁI NÀO NHỎ NHẤT TRONG ĐÁM**: {Σk=1:K Lk1 f(x, Ck), Σk=1:K Lk2 f(x, Ck), ..Σk=1:K LkK f(x, Ck)} sau đó **LẤY INDEX** ĐỂ GÁN CLASS cho data point 𝐱.
+> **CHỌN RA CÁI NÀO NHỎ NHẤT TRONG ĐÁM**: {Σk=1:K Lk1 f(x, Ck), Σk=1:K Lk2 f(x, Ck), ..Σk=1:K LkK f(x, Ck)} sau đó **LẤY INDE𝐗** ĐỂ GÁN CLASS cho data point 𝐱.
 >
 >
 >
@@ -280,7 +280,7 @@
 >
 >
 >
-> Như vậy phân tích thì dài dòng chứ cuối cùng cái rule rất đơn giản: Xem trong K điểm data gần nhất với 𝐱, thì class k nào chiếm đa số thì dùng class đó để assign cho 𝐱
+> Như vậy phân tích thì dài dòng chứ cuối cùng cái rule rất đơn giản: 𝐗em trong K điểm data gần nhất với 𝐱, thì class k nào chiếm đa số thì dùng class đó để assign cho 𝐱
 >
 >
 >
