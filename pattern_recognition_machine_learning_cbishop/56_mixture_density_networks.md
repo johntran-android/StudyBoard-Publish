@@ -289,7 +289,7 @@
 <p align="center"><kbd><img src="assets/xqklpeqq13.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Xây dựng loss (negative log likelihood):
+> 𝐗ây dựng loss (negative log likelihood):
 >
 >
 >
@@ -457,7 +457,7 @@
 >
 >
 >
-> Xét ∂En/∂πi = ∂/∂πi (- ln {Σk πk 𝒩nk})
+> 𝐗ét ∂En/∂πi = ∂/∂πi (- ln {Σk πk 𝒩nk})
 >
 >
 >
@@ -597,7 +597,7 @@
 >
 >
 >
-> Xét ∂/∂aμ\_kl Σk' πk' 𝒩nk':
+> 𝐗ét ∂/∂aμ\_kl Σk' πk' 𝒩nk':
 >
 >
 >
@@ -725,7 +725,7 @@
 >
 >
 >
-> Xét ∂/∂aσ\_k Σk' πk' 𝒩nk':
+> 𝐗ét ∂/∂aσ\_k Σk' πk' 𝒩nk':
 >
 >
 >
@@ -745,7 +745,7 @@
 >
 >
 >
-> Xét det \[σk² 𝐈\]: det của diagonal matrix = tích đường chéo entries, nên cái này = \[σk²\]^L
+> 𝐗ét det \[σk² 𝐈\]: det của diagonal matrix = tích đường chéo entries, nên cái này = \[σk²\]^L
 >
 >
 >
@@ -765,7 +765,7 @@
 >
 >
 >
-> Xét ∂/∂aσ\_k {\[σk²\]^(-D/2) exp\[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]}:
+> 𝐗ét ∂/∂aσ\_k {\[σk²\]^(-D/2) exp\[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]}:
 >
 >
 >
@@ -781,7 +781,7 @@
 >
 >
 >
-> Xét ∂/∂aσ\_k {\[σk²\]^(-D/2)}
+> 𝐗ét ∂/∂aσ\_k {\[σk²\]^(-D/2)}
 >
 >
 >
@@ -821,7 +821,7 @@
 >
 >
 >
-> Xét ∂/∂aσ\_k exp\[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]} của hạng tử thứ 2:
+> 𝐗ét ∂/∂aσ\_k exp\[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]} của hạng tử thứ 2:
 >
 >
 >
@@ -829,7 +829,7 @@
 >
 >
 >
-> Xét ∂/∂aσ\_k \[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]
+> 𝐗ét ∂/∂aσ\_k \[-(1/2σk²)(𝐭n-𝛍k)ᵀ(𝐭n-𝛍k)\]
 >
 >
 >
@@ -1092,19 +1092,19 @@
 >
 >
 >
-> Đã học nếu có X \~ f(x) thì E\[X\] = ∫xf(x)dx.
+> Đã học nếu có 𝐗 \~ f(x) thì E\[𝐗\] = ∫xf(x)dx.
 >
 >
 >
-> Nếu có 𝐔 = (X, Y)ᵀ với 𝐔 \~ f(𝐮), cũng chính là f(x,y) thôi thì
+> Nếu có 𝐔 = (𝐗, Y)ᵀ với 𝐔 \~ f(𝐮), cũng chính là f(x,y) thôi thì
 >
 >
 >
-> E\[𝐔\] = (EX, EY)ᵀ
+> E\[𝐔\] = (E𝐗, EY)ᵀ
 >
 >
 >
-> EX = ∫xf(x)dx = ∫x\[∫f(x,y)dy\]dx
+> E𝐗 = ∫xf(x)dx = ∫x\[∫f(x,y)dy\]dx
 >
 >
 >
@@ -1256,7 +1256,7 @@
 >
 >
 >
-> Xét ∫ 𝐭ᵀ𝐭  𝒩(𝐭| 𝛍k, σ²k 𝐈) d𝐭, đổi sang biến 𝐥: ∫ 𝐥ᵀ𝐥  𝒩(𝐥| 𝛍k, σ²k 𝐈) d𝐥 chính E\[𝐋ᵀ𝐋|𝐱\] với 𝐋 \~ 𝒩(𝛍k, σ²k 𝐈)
+> 𝐗ét ∫ 𝐭ᵀ𝐭  𝒩(𝐭| 𝛍k, σ²k 𝐈) d𝐭, đổi sang biến 𝐥: ∫ 𝐥ᵀ𝐥  𝒩(𝐥| 𝛍k, σ²k 𝐈) d𝐥 chính E\[𝐋ᵀ𝐋|𝐱\] với 𝐋 \~ 𝒩(𝛍k, σ²k 𝐈)
 >
 >
 >
@@ -1276,7 +1276,7 @@
 >
 >
 >
-> Xét E\[||𝐋 - 𝛍k||²|𝐱\] = E\[Σi (Li - μki)² |𝐱\], 𝐋 \~ 𝒩(𝛍k, σ²k 𝐈)
+> 𝐗ét E\[||𝐋 - 𝛍k||²|𝐱\] = E\[Σi (Li - μki)² |𝐱\], 𝐋 \~ 𝒩(𝛍k, σ²k 𝐈)
 >
 >
 >
@@ -1324,7 +1324,7 @@
 >
 >
 >
-> Xét 5.160:
+> 𝐗ét 5.160:
 >
 >
 >
@@ -1336,7 +1336,7 @@
 >
 >
 >
-> Xét Σk πk ||𝛍k - 𝛍||²  = Σk πk (𝛍k - 𝛍)ᵀ(𝛍k - 𝛍)
+> 𝐗ét Σk πk ||𝛍k - 𝛍||²  = Σk πk (𝛍k - 𝛍)ᵀ(𝛍k - 𝛍)
 >
 >
 >
