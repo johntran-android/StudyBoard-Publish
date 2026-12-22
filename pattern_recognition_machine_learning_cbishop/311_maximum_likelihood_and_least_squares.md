@@ -532,7 +532,7 @@
 >
 >
 >
-> Xét d/d𝐰 (ti-𝐰ᵀΦ(𝐱i))², dùng chain rule:
+> 𝐗ét d/d𝐰 (ti-𝐰ᵀΦ(𝐱i))², dùng chain rule:
 >
 >
 >
@@ -592,7 +592,7 @@
 >
 >
 >
-> bên phải, cái tổng Σi{Φ(𝐱i)Φ(𝐱i)ᵀ}, chính là tổng các N marix rank 1 trong đó mỗi matrix được tạo bởi outer product của vector Φ(𝐱i) và chính nó. Theo góc nhìn thứ tư của việc nhân hai matrix mình đã học trong MIᵀ18.06, nói rằng AB là tích các rank 1 matrix tạo bởi \[cột i của A\] outer product với hàng i của B, thì ta sẽ thấy nếu đặt các cột của A là Φ(𝐱i) và các hàng của B là Φ(𝐱i)ᵀ, thì Σi{Φ(𝐱i)Φ(𝐱i)ᵀ} chính là AB. Và dĩ nhiên B = Aᵀ, và A = Bᵀ, nên cũng có thể thấy đây chính là BᵀB (B tranpose B). Và trong sách, ta sẽ dùng 𝚽 thay cho chữ B, là matrix có các hàng là các vector Φ(𝐱i) transpose, gọi là **DESIGN MAᵀRIX**
+> bên phải, cái tổng Σi{Φ(𝐱i)Φ(𝐱i)ᵀ}, chính là tổng các N marix rank 1 trong đó mỗi matrix được tạo bởi outer product của vector Φ(𝐱i) và chính nó. Theo góc nhìn thứ tư của việc nhân hai matrix mình đã học trong MIᵀ18.06, nói rằng AB là tích các rank 1 matrix tạo bởi \[cột i của A\] outer product với hàng i của B, thì ta sẽ thấy nếu đặt các cột của A là Φ(𝐱i) và các hàng của B là Φ(𝐱i)ᵀ, thì Σi{Φ(𝐱i)Φ(𝐱i)ᵀ} chính là AB. Và dĩ nhiên B = Aᵀ, và A = Bᵀ, nên cũng có thể thấy đây chính là BᵀB (B tranpose B). Và trong sách, ta sẽ dùng 𝚽 thay cho chữ B, là matrix có các hàng là các vector Φ(𝐱i) transpose, gọi là **DESIGN MAᵀRI𝐗**
 >
 >
 >
@@ -682,7 +682,7 @@
 >
 >
 >
-> Xét equation Ax = b, mình đã biết, nếu A full rank, invertible thì mới có thể có x = A⁻¹ b. Còn trong các trường hợp khác thì sao:
+> 𝐗ét equation Ax = b, mình đã biết, nếu A full rank, invertible thì mới có thể có x = A⁻¹ b. Còn trong các trường hợp khác thì sao:
 >
 >
 >
