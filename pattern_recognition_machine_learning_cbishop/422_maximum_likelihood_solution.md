@@ -40,11 +40,11 @@
 >
 >
 >
-> Có lẽ nên ôn lại tí về MLE, dù đã nói nhiều lần trước đây nhưng ôn lại để đặt ra cái khung sẽ giúp mình dễ làm hơn: Bài toán đặt ra là ta có observed data của môt random sample X1,....Xn, iid \~ f(x|θ). θ là tham số của population distribution, còn iid nghĩa là các random variable X1,..Xn đều độc lập nhau (gọi là multually independent) và có cùng chung distribution f(x|θ), tức pdf của X1, f(x1|θ) cũng là hàm pdf của X2, f(x2|θ) (chú ý, đừng có nhầm là f(x1|θ) = f(x2|θ) nhé, f(x1|θ) chỉ là nói về hàm pdf của X1, và f(x2|θ) chỉ là nói về hàm pdf của X2, ...và chúng là cùng một hàm số, distribution của chúng có chung một dạng, ví dụ đều là normal(μ, σ²) chẳng hạn)
+> Có lẽ nên ôn lại tí về MLE, dù đã nói nhiều lần trước đây nhưng ôn lại để đặt ra cái khung sẽ giúp mình dễ làm hơn: Bài toán đặt ra là ta có observed data của môt random sample 𝐗1,....𝐗n, iid \~ f(x|θ). θ là tham số của population distribution, còn iid nghĩa là các random variable 𝐗1,..𝐗n đều độc lập nhau (gọi là multually independent) và có cùng chung distribution f(x|θ), tức pdf của 𝐗1, f(x1|θ) cũng là hàm pdf của 𝐗2, f(x2|θ) (chú ý, đừng có nhầm là f(x1|θ) = f(x2|θ) nhé, f(x1|θ) chỉ là nói về hàm pdf của 𝐗1, và f(x2|θ) chỉ là nói về hàm pdf của 𝐗2, ...và chúng là cùng một hàm số, distribution của chúng có chung một dạng, ví dụ đều là normal(μ, σ²) chẳng hạn)
 >
 >
 >
-> Thế thì ta sẽ muốn đi tìm một estimator của θ, theo định nghĩa, là hàm số của sample W(𝐗) = W(X1,..,Xn), để với observed data 𝐗 = 𝐱 thì ta có một estimate value của θ: W(𝐱). Vậy thì MLE chỉ là một phương pháp để ta đi tìm cái estimator tương đối tốt, chứ không phải là duy nhất. Và trong phương pháp này, ta sẽ chọn hàm W(𝐗) là hàm argmax\_θ L(θ|𝐱) với L(θ|𝐱) là likelihood function, mang ý nghĩa là thấy data như vậy (𝐱) thì với input θ hàm L(θ|𝐱) cho biết độ hợp lý của θ khi data khi đóng vai trò giải thích cho data như vậy là bao nhiêu. 
+> Thế thì ta sẽ muốn đi tìm một estimator của θ, theo định nghĩa, là hàm số của sample W(𝐗) = W(𝐗1,..,𝐗n), để với observed data 𝐗 = 𝐱 thì ta có một estimate value của θ: W(𝐱). Vậy thì MLE chỉ là một phương pháp để ta đi tìm cái estimator tương đối tốt, chứ không phải là duy nhất. Và trong phương pháp này, ta sẽ chọn hàm W(𝐗) là hàm argmax\_θ L(θ|𝐱) với L(θ|𝐱) là likelihood function, mang ý nghĩa là thấy data như vậy (𝐱) thì với input θ hàm L(θ|𝐱) cho biết độ hợp lý của θ khi data khi đóng vai trò giải thích cho data như vậy là bao nhiêu. 
 >
 >
 >
@@ -52,7 +52,7 @@
 >
 >
 >
-> Dùng tính iid của X1,...Xn, ta có thể tách joint pdf/pmf của X1,...Xn thành tích các marginal pdf/pmf:
+> Dùng tính iid của 𝐗1,...𝐗n, ta có thể tách joint pdf/pmf của 𝐗1,...𝐗n thành tích các marginal pdf/pmf:
 >
 >
 >
@@ -740,7 +740,7 @@
 >
 >
 >
-> Xét Σn=1:N { \[tn(𝐱n-𝛍1)(𝐱n-𝛍1)ᵀ + (1-tn)(𝐱n-𝛍2)(𝐱n-𝛍2)ᵀ\]
+> 𝐗ét Σn=1:N { \[tn(𝐱n-𝛍1)(𝐱n-𝛍1)ᵀ + (1-tn)(𝐱n-𝛍2)(𝐱n-𝛍2)ᵀ\]
 >
 >
 >
@@ -1013,7 +1013,7 @@
 > **💡 Deeper notes**
 > - Khi đạo hàm theo một ma trận đối xứng, nếu xét theo quy tắc đạo hàm có ràng buộc đối xứng (symmetric matrix derivative), các phần tử ngoài đường chéo sẽ có thêm hệ số 2. Tuy nhiên khi giải phương trình đạo hàm bằng 0 với S là ma trận đối xứng, nghiệm cực trị vẫn cho ra chính xác 𝚺 = S.
 
-**🔗 See also:** [Vi phân hàm log(det(A)) *(MIT 18S096 Matrix Calculus for ML)*](../mit_18s096_matrix_calculus_for_ml/lec_5_p1_derivative_of_matrix_determinant_and_invers.md#node-l0pnip6) · [Đạo hàm det(x𝐈-A) *(MIT 18S096 Matrix Calculus for ML)*](../mit_18s096_matrix_calculus_for_ml/lec_5_p1_derivative_of_matrix_determinant_and_invers.md#node-k3i9hxw)
+**🔗 See also:** [Gradient of log det — derivation using chain rule *(MIT 18S096 Matrix Calculus for ML)*](../mit_18s096_matrix_calculus_for_ml/lec_5_p1_derivative_of_matrix_determinant_and_invers.md#node-l0pnip6) · [Characteristic polynomial — derivative with respect to λ *(MIT 18S096 Matrix Calculus for ML)*](../mit_18s096_matrix_calculus_for_ml/lec_5_p1_derivative_of_matrix_determinant_and_invers.md#node-k3i9hxw)
 
 <br>
 
@@ -1027,7 +1027,7 @@
 <p align="center"><kbd><img src="assets/q7852nkba3.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Covariance giữa hai random variable X, Y: Cov(X, Y) = E\[(X-EX)(Y-EY)\]
+> Covariance giữa hai random variable 𝐗, Y: Cov(𝐗, Y) = E\[(𝐗-E𝐗)(Y-EY)\]
 >
 >
 >
