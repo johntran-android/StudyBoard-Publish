@@ -334,7 +334,7 @@
 >
 >
 >
-> Xét hàm objective, thay pdf normal vào:
+> 𝐗ét hàm objective, thay pdf normal vào:
 >
 >
 >
@@ -422,7 +422,7 @@
 >
 >
 >
->  Xét term thứ 2: 2∫∫\[y(𝐱) - h(𝐱)\]\[h(𝐱) - t\]f(t|𝐱) f(𝐱) d𝐱dt
+>  𝐗ét term thứ 2: 2∫∫\[y(𝐱) - h(𝐱)\]\[h(𝐱) - t\]f(t|𝐱) f(𝐱) d𝐱dt
 >
 >
 >
@@ -442,7 +442,7 @@
 >
 >
 >
-> Xét ∫(h(𝐱) - t)f(t|𝐱)dt, nó chính là E\[h(𝐱) - T|𝐱\] theo linearity = E\[h(𝐱)\] - E\[T|𝐱\] = E\[T|𝐱\] - E\[T|𝐱\] = 0.
+> 𝐗ét ∫(h(𝐱) - t)f(t|𝐱)dt, nó chính là E\[h(𝐱) - T|𝐱\] theo linearity = E\[h(𝐱)\] - E\[T|𝐱\] = E\[T|𝐱\] - E\[T|𝐱\] = 0.
 >
 >
 >
@@ -538,7 +538,7 @@
 >
 >
 >
-> Xét riêng cụm này: ∫\[t - E\[T|𝐱\]\]² f(t|𝐱) dt, nó chính là Var\[T|𝐱\], tức Var(T) với T \~ f(T|𝐱). Và như vậy:
+> 𝐗ét riêng cụm này: ∫\[t - E\[T|𝐱\]\]² f(t|𝐱) dt, nó chính là Var\[T|𝐱\], tức Var(T) với T \~ f(T|𝐱). Và như vậy:
 >
 >
 >
@@ -554,7 +554,7 @@
 >
 >
 >
-> Và ở đoạn cuối cùng, mình hiểu ý gs Bishop như vầy: Xét cái term 1, là cái thứ ta có thể minimize được bằng cách tìm ra y(𝐱) tốt nhất, và tốt nhất ở đây chính là h(𝐱) = E\[T|𝐱\]. Có nghĩa là, ví dụ như dùng linear modal đi, y(𝐱) = 𝐰ᵀ Φ(𝐱), thì nếu ta có thể tìm ra 𝐰\* sao cho **với mọi** **x thì w**\*ᵀΦ(𝐱) = E\[T|𝐱\], thì ta sẽ có term 1 = 0.
+> Và ở đoạn cuối cùng, mình hiểu ý gs Bishop như vầy: 𝐗ét cái term 1, là cái thứ ta có thể minimize được bằng cách tìm ra y(𝐱) tốt nhất, và tốt nhất ở đây chính là h(𝐱) = E\[T|𝐱\]. Có nghĩa là, ví dụ như dùng linear modal đi, y(𝐱) = 𝐰ᵀ Φ(𝐱), thì nếu ta có thể tìm ra 𝐰\* sao cho **với mọi** **x thì w**\*ᵀΦ(𝐱) = E\[T|𝐱\], thì ta sẽ có term 1 = 0.
 >
 >
 >
@@ -599,7 +599,7 @@
 >
 >
 >
-> Và trong ví dụ cụ thể này thì 𝐰, là giá trị tham số của linear modal, mà ta có thể dùng data để inference: ví dụ MLE của 𝐰: 𝐰ML (chỗ này tuy hơi cấn, vì trong bối cảnh thống kê suy diễn (Casella), estimator thường là estimator của population parameter, ví dụ X \~ f(x|θ), thì MLE là một cách tiếp cận để estimate θ, còn ở đây w không phải là population parameter. Hoặc mình có thể hiểu khác một chút, bằng việc dùng linear modal, mình đang assume quan hệ của T và 𝐗 chi phối bởi một quy luật tuyến tính có tham số là 𝐰, và ta sẽ tính MLE của 𝐰.)
+> Và trong ví dụ cụ thể này thì 𝐰, là giá trị tham số của linear modal, mà ta có thể dùng data để inference: ví dụ MLE của 𝐰: 𝐰ML (chỗ này tuy hơi cấn, vì trong bối cảnh thống kê suy diễn (Casella), estimator thường là estimator của population parameter, ví dụ 𝐗 \~ f(x|θ), thì MLE là một cách tiếp cận để estimate θ, còn ở đây w không phải là population parameter. Hoặc mình có thể hiểu khác một chút, bằng việc dùng linear modal, mình đang assume quan hệ của T và 𝐗 chi phối bởi một quy luật tuyến tính có tham số là 𝐰, và ta sẽ tính MLE của 𝐰.)
 >
 >
 >
@@ -647,7 +647,7 @@
 >
 >
 >
-> Xét cái term thứ 3: 2E\[{y(𝐱, D) - E\[y(𝐱, D)\]}{E\[y(𝐱, D)\] - h(𝐱)}\], cần để ý E\[y(𝐱, D)\], đã là fixed number, không còn là random variable, vì như đã nói ở trên, khi ta đã lấy trung bình của y(𝐱, D) over mọi D thì không còn phụ thuộc D nữa. Do đó {E\[y(𝐱, D)\] - h(𝐱)} cũng là fixed number. Thành ra ta đưa ra ngoài:
+> 𝐗ét cái term thứ 3: 2E\[{y(𝐱, D) - E\[y(𝐱, D)\]}{E\[y(𝐱, D)\] - h(𝐱)}\], cần để ý E\[y(𝐱, D)\], đã là fixed number, không còn là random variable, vì như đã nói ở trên, khi ta đã lấy trung bình của y(𝐱, D) over mọi D thì không còn phụ thuộc D nữa. Do đó {E\[y(𝐱, D)\] - h(𝐱)} cũng là fixed number. Thành ra ta đưa ra ngoài:
 >
 >
 >
@@ -663,7 +663,7 @@
 >
 >
 >
-> Xét hai term này, term thứ 2:
+> 𝐗ét hai term này, term thứ 2:
 >
 >
 >
@@ -675,7 +675,7 @@
 >
 >
 >
-> Còn cái term thứ nhất: E\[{y(𝐱, D) - E\[y(𝐱, D)\]}²\]. Thì để dễ thấy nó là gì, chỉ cần ôn lại công thức Variance của random variance X: Var(X) = E\[X - EX\]². Vậy thì ở đây, như đã nói ở trên, y(𝐱, D) là random variable. Thành ra theo công thức của variance thì E\[{y(𝐱, D) - E\[y(𝐱, D)\]}²\] chính là Var\[y(𝐱, D)\].
+> Còn cái term thứ nhất: E\[{y(𝐱, D) - E\[y(𝐱, D)\]}²\]. Thì để dễ thấy nó là gì, chỉ cần ôn lại công thức Variance của random variance 𝐗: Var(𝐗) = E\[𝐗 - E𝐗\]². Vậy thì ở đây, như đã nói ở trên, y(𝐱, D) là random variable. Thành ra theo công thức của variance thì E\[{y(𝐱, D) - E\[y(𝐱, D)\]}²\] chính là Var\[y(𝐱, D)\].
 >
 >
 >
@@ -691,7 +691,7 @@
 >
 >
 >
-> Trong Casella, bối cảnh sẽ là, ta có random sample X = X1,...Xn iid \~ f(x|θ), và ta muốn đi xây dựng một funciton của sample W(𝐗) để estimator của θ. Có nghĩa là, với một observed value của sample: 𝐗 = 𝐱, ta sẽ co W(𝐱) là môt estiamate cho giá trị của θ. Và để xây dựng một estimator tốt, thì ta có các cách tiếp cận như MLE, hay Bayes, hay Method of Moment.
+> Trong Casella, bối cảnh sẽ là, ta có random sample 𝐗 = 𝐗1,...𝐗n iid \~ f(x|θ), và ta muốn đi xây dựng một funciton của sample W(𝐗) để estimator của θ. Có nghĩa là, với một observed value của sample: 𝐗 = 𝐱, ta sẽ co W(𝐱) là môt estiamate cho giá trị của θ. Và để xây dựng một estimator tốt, thì ta có các cách tiếp cận như MLE, hay Bayes, hay Method of Moment.
 >
 >
 >
@@ -715,7 +715,7 @@
 >
 >
 >
-> Và có khi để nhấn mạnh đây là hàm theo θ (vì bản chất khi lấy kì vọng cái L(W(𝐗), θ) - là random variable phụ thuộc 𝐗, với X có distribution phụ thuộc θ, nên tựu chung lại, đây là hàm phụ thuộc θ), người ta sẽ ghi là:
+> Và có khi để nhấn mạnh đây là hàm theo θ (vì bản chất khi lấy kì vọng cái L(W(𝐗), θ) - là random variable phụ thuộc 𝐗, với 𝐗 có distribution phụ thuộc θ, nên tựu chung lại, đây là hàm phụ thuộc θ), người ta sẽ ghi là:
 >
 >
 >
@@ -872,7 +872,7 @@
 >
 >
 >
-> Thế thì nếu bây giờ, ta tính trung bình của cái này trên mọi possible value của 𝐱, với trọng số là f(𝐱) thì ta sẽ có cái tích phân trên. Hoặc nhìn theo cách khác: Nếu ta xem xét random variable 𝐗, thì {E\[y(𝐗, D)\] - h(𝐱)}² trở thành một random variable. Và ta tính expected value của random variable này: E\[{E\[y(𝐱, D)\] - h(𝐱)}²\], theo công thức LOTUS đã học: khi có g(X) với X \~ f(x) thì Eg(X) = ∫g(x)f(x)dx, giúp ta có:
+> Thế thì nếu bây giờ, ta tính trung bình của cái này trên mọi possible value của 𝐱, với trọng số là f(𝐱) thì ta sẽ có cái tích phân trên. Hoặc nhìn theo cách khác: Nếu ta xem xét random variable 𝐗, thì {E\[y(𝐗, D)\] - h(𝐱)}² trở thành một random variable. Và ta tính expected value của random variable này: E\[{E\[y(𝐱, D)\] - h(𝐱)}²\], theo công thức LOTUS đã học: khi có g(𝐗) với 𝐗 \~ f(x) thì Eg(𝐗) = ∫g(x)f(x)dx, giúp ta có:
 >
 >
 >
@@ -945,7 +945,7 @@
 >
 >
 >
-> Sau đó, gs làm lại, với λ rất nhỏ, tạo ra các model rất flexible. Kết quả là hình cuối (ln λ = -2.4), các đường màu đỏ có vẻ rất "loạn xạ", mà nguyên nhân là, Var(y(𝐱, D)) lúc này lớn. Xét mặt cắt tại x = 0.5 sẽ thấy Var(y(x, D)) sẽ lớn hơn là trường hợp λ lớn. Nhưng khi tính trung bình, thì E\[y(𝐱, D) lại khá gần h(𝐱) → Bias thấp, dẫn đến thệ hiện trên hình bên phải là thì đường màu đỏ lại bám sát khá tốt đường màu xanh.
+> Sau đó, gs làm lại, với λ rất nhỏ, tạo ra các model rất flexible. Kết quả là hình cuối (ln λ = -2.4), các đường màu đỏ có vẻ rất "loạn xạ", mà nguyên nhân là, Var(y(𝐱, D)) lúc này lớn. 𝐗ét mặt cắt tại x = 0.5 sẽ thấy Var(y(x, D)) sẽ lớn hơn là trường hợp λ lớn. Nhưng khi tính trung bình, thì E\[y(𝐱, D) lại khá gần h(𝐱) → Bias thấp, dẫn đến thệ hiện trên hình bên phải là thì đường màu đỏ lại bám sát khá tốt đường màu xanh.
 >
 >
 >
@@ -1031,7 +1031,7 @@
 >
 >
 >
-> Vậy thì, ta hiểu rằng, bây giờ, vì không biết f(𝐱), nên ta sẽ tạm cho rằng X có empirical distribution là uniform discrete: với N possible value có xác suất bằng nhau: P(𝐗=𝐱1) = ... = P(𝐗=𝐱N) = 1/N
+> Vậy thì, ta hiểu rằng, bây giờ, vì không biết f(𝐱), nên ta sẽ tạm cho rằng 𝐗 có empirical distribution là uniform discrete: với N possible value có xác suất bằng nhau: P(𝐗=𝐱1) = ... = P(𝐗=𝐱N) = 1/N
 >
 >
 >
@@ -1095,7 +1095,7 @@
 >
 >
 >
-> Xét Var\[y(𝐱, D)\], tính chính xác phải là ∫ {y(𝐱, D) - E\[y(𝐱, D)\]}² f(D) dD. Nhưng dĩ nhiên ta không thể có f(D). Nên mới coi như D tuân theo empirical distribution là discrete uniform, có L possible value D1,...DL với xác suất bằng nhau. Từ đó cho phép tính Var\[y(𝐱, D)\] theo định nghĩa variance của biến rời rạc, và LOTUS, bằng:
+> 𝐗ét Var\[y(𝐱, D)\], tính chính xác phải là ∫ {y(𝐱, D) - E\[y(𝐱, D)\]}² f(D) dD. Nhưng dĩ nhiên ta không thể có f(D). Nên mới coi như D tuân theo empirical distribution là discrete uniform, có L possible value D1,...DL với xác suất bằng nhau. Từ đó cho phép tính Var\[y(𝐱, D)\] theo định nghĩa variance của biến rời rạc, và LOTUS, bằng:
 >
 >
 >
@@ -1119,7 +1119,7 @@
 >
 >
 >
-> Dĩ nhiên cũng không có f(𝐱), nên cũng chỉ có thể coi X có empirical distribition với N possible value x1,...xN xác suất bằng nhau = 1/N
+> Dĩ nhiên cũng không có f(𝐱), nên cũng chỉ có thể coi 𝐗 có empirical distribition với N possible value x1,...xN xác suất bằng nhau = 1/N
 >
 >
 >
