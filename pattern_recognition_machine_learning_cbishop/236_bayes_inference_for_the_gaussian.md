@@ -31,7 +31,7 @@
 <p align="center"><kbd><img src="assets/6180lkg4qcn.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Phần trước, đại khái là với maximum likelihood framework, thì gs Bishop cho ta một cách tiếp cận để point estimate giá trị của parameter. Nhờ cày xong cuốn Casella, nên mình hiểu vì sao lại point estimate. Nói sơ lại chút xíu: Như đã học trong chap 7 Casella - Point estimation, thì bài toán đặt ra là có một random sample iid X1,..Xn (gom lại thành vector 𝐗) có chung population distribution f(x|θ) (tụi này manually independent và có chung distribution (indetically distributed)), yêu cầu là xây dựng một function, W(𝐱), sao cho với observed value của sample 𝐗 = 𝐱, thì ta sẽ có một estimation - một giá trị ước lượng của θ. Và sự ước lượng này mang tính chất là một ước lượng điểm - đơn giản là vì ta muốn ước lượng ra một điểm giá trị của θ, thay vì với bài toán khác, interval estimation, ta sẽ muốn ước lượng ra một khoảng mà ta tin sẽ chứa θ. Thế thì, maximum likelihood là một cách tiếp cận để làm cái việc đi tìm hàm W này, vì nó sẽ giúp ta có một estimation tương đối tốt. Và với MLE, nó thuần túy là thuộc trường phái Frequentist, vì ta vẫn chỉ coi θ như tham số có giá trị cố định nhưng chưa biết (fixed & unknown).
+> Phần trước, đại khái là với maximum likelihood framework, thì gs Bishop cho ta một cách tiếp cận để point estimate giá trị của parameter. Nhờ cày xong cuốn Casella, nên mình hiểu vì sao lại point estimate. Nói sơ lại chút xíu: Như đã học trong chap 7 Casella - Point estimation, thì bài toán đặt ra là có một random sample iid 𝐗1,..𝐗n (gom lại thành vector 𝐗) có chung population distribution f(x|θ) (tụi này manually independent và có chung distribution (indetically distributed)), yêu cầu là xây dựng một function, W(𝐱), sao cho với observed value của sample 𝐗 = 𝐱, thì ta sẽ có một estimation - một giá trị ước lượng của θ. Và sự ước lượng này mang tính chất là một ước lượng điểm - đơn giản là vì ta muốn ước lượng ra một điểm giá trị của θ, thay vì với bài toán khác, interval estimation, ta sẽ muốn ước lượng ra một khoảng mà ta tin sẽ chứa θ. Thế thì, maximum likelihood là một cách tiếp cận để làm cái việc đi tìm hàm W này, vì nó sẽ giúp ta có một estimation tương đối tốt. Và với MLE, nó thuần túy là thuộc trường phái Frequentist, vì ta vẫn chỉ coi θ như tham số có giá trị cố định nhưng chưa biết (fixed & unknown).
 >
 >
 >
@@ -47,7 +47,7 @@
 >
 >
 >
-> Và cuối cùng, một điểm quan trọng nữa đã học trong Casella, đó là có một số loại distribution mà quan hệ của chúng có tính chất như sau: Ví dụ như nếu Xi \~ binomial (tức f(x|θ) là pdf của binomial distribtion), và prior π(θ) là beta, thì posterior π(θ|𝐱) hóa ra cũng sẽ là beta distribution. Đây gọi là tính chất conjugate: Beta là conjugate prior của binomial. Và tính chất này đem lại VÀI THUẬN LỢI TRONG TÍNH TOÁN. Tương tự, tí nữa ta sẽ thấy normal là prior conjugate với normal.
+> Và cuối cùng, một điểm quan trọng nữa đã học trong Casella, đó là có một số loại distribution mà quan hệ của chúng có tính chất như sau: Ví dụ như nếu 𝐗i \~ binomial (tức f(x|θ) là pdf của binomial distribtion), và prior π(θ) là beta, thì posterior π(θ|𝐱) hóa ra cũng sẽ là beta distribution. Đây gọi là tính chất conjugate: Beta là conjugate prior của binomial. Và tính chất này đem lại VÀI THUẬN LỢI TRONG TÍNH TOÁN. Tương tự, tí nữa ta sẽ thấy normal là prior conjugate với normal.
 >
 >
 >
@@ -55,7 +55,7 @@
 >
 >
 >
-> Việc ôn lại Casella như vậy giúp dễ dàng hiểu những gì nói đến ở đây: gs Bishop đặt ra bài toán là ta cần infer (suy luận / suy diễn) giá trị mean μ của một population Normal(μ, σ²) đã biết σ², dựa trên giá trị quan sát thấy của sample (data) 𝐗 = (X1,...Xn) iid. Vậy thì như mình đã ôn lại ở trên, likelihood function là function của tham số θ, ở đây là μ, được định nghĩa bởi L(μ, σ²|𝐱) = f(𝐱|μ, σ²). Dùng tính iid của random sample, f(𝐱|μ, σ²), tức joint pdf của chúng được tách thành tích các marginal pdf:
+> Việc ôn lại Casella như vậy giúp dễ dàng hiểu những gì nói đến ở đây: gs Bishop đặt ra bài toán là ta cần infer (suy luận / suy diễn) giá trị mean μ của một population Normal(μ, σ²) đã biết σ², dựa trên giá trị quan sát thấy của sample (data) 𝐗 = (𝐗1,...𝐗n) iid. Vậy thì như mình đã ôn lại ở trên, likelihood function là function của tham số θ, ở đây là μ, được định nghĩa bởi L(μ, σ²|𝐱) = f(𝐱|μ, σ²). Dùng tính iid của random sample, f(𝐱|μ, σ²), tức joint pdf của chúng được tách thành tích các marginal pdf:
 >
 >
 >
@@ -95,7 +95,7 @@
 >
 >
 >
-> (trong sách ông ghi là p(𝐗|μ), thì chỉ là ông ko kể để σ², vì ta đã biết cái này, còn mình thì ghi như vậy với ghi chú đã biết σ² cũng chẳng sao). Còn một điểm nữa, ông Bishop dùng 𝐗 nên hiểu là ông đang nói về giá trị của toàn bộ data set, tức 𝐗 là vector chứa các giá trị quan sát được của X1,X2,....: 𝐗 = (x1,x2....xN). Chỗ này ổng lại viết hoa mới đau, đáng lẽ ổng theo chuẩn kí hiệu thì chỗ này phải là viết 𝐱, vì với random vector 𝐗 = (X1,...XN) thì giá trị của nó là 𝐱, = (x1,...xN). Nói chung là trong sách này phải tỉnh lắm mới không bị rối kí hiệu của ngà Bishop)
+> (trong sách ông ghi là p(𝐗|μ), thì chỉ là ông ko kể để σ², vì ta đã biết cái này, còn mình thì ghi như vậy với ghi chú đã biết σ² cũng chẳng sao). Còn một điểm nữa, ông Bishop dùng 𝐗 nên hiểu là ông đang nói về giá trị của toàn bộ data set, tức 𝐗 là vector chứa các giá trị quan sát được của 𝐗1,𝐗2,....: 𝐗 = (x1,x2....xN). Chỗ này ổng lại viết hoa mới đau, đáng lẽ ổng theo chuẩn kí hiệu thì chỗ này phải là viết 𝐱, vì với random vector 𝐗 = (𝐗1,...𝐗N) thì giá trị của nó là 𝐱, = (x1,...xN). Nói chung là trong sách này phải tỉnh lắm mới không bị rối kí hiệu của ngà Bishop)
 >
 >
 >
@@ -325,7 +325,7 @@
 >
 >
 >
-> Tương tự, precision (nghịch đảo của variance) cũng là kết hợp của cả hai precision (nhưng hởi khác với mean, là một convex combination, thì với precision, nó là tổng của precision): Khi dữ liệu tăng lên, precision sẽ ngày càng tăng, và cứ mỗi một data sample quan sát được, sẽ làm tăng precision thêm một khoảng bằng precision của X distribution, tức 1/σ².
+> Tương tự, precision (nghịch đảo của variance) cũng là kết hợp của cả hai precision (nhưng hởi khác với mean, là một convex combination, thì với precision, nó là tổng của precision): Khi dữ liệu tăng lên, precision sẽ ngày càng tăng, và cứ mỗi một data sample quan sát được, sẽ làm tăng precision thêm một khoảng bằng precision của 𝐗 distribution, tức 1/σ².
 >
 >
 >
@@ -382,7 +382,7 @@
 >
 >
 >
-> (Thế thì ở đây cần ghi chú rõ xíu một cái có thể gây khó hiểu về kí hiệu 𝐱 trong π(𝛍|𝐱) (hay D trong p(𝛍|D) trong sách, mang ý nghĩa là toàn bộ data / observed value của N samples), ta có thể coi nó là matrix mà mỗi hàng là một observed value của một random variable vector **Xi**.)
+> (Thế thì ở đây cần ghi chú rõ xíu một cái có thể gây khó hiểu về kí hiệu 𝐱 trong π(𝛍|𝐱) (hay D trong p(𝛍|D) trong sách, mang ý nghĩa là toàn bộ data / observed value của N samples), ta có thể coi nó là matrix mà mỗi hàng là một observed value của một random variable vector **𝐗i**.)
 >
 >
 >
@@ -404,7 +404,7 @@
 >
 >
 >
-> Thì đến đây đại ý là: Ta có thể nhìn nhận posterior π(𝛍|𝐱) theo cách khác: Là coi Πi=1:N-1 f(**xi**|𝛍) π(𝛍) là prior distribution, và dùng Bayes theorem để cập nhật thêm distribution của 𝛍 sau khi quan sát thấy data thứ N: **xN**. Và như vậy, rõ ràng là Bayesian approach cho ta một cách giải thích theo kiểu sequential estimation rất tự nhiên: Ban đầu chưa biết gì (chưa có data), ta đoán 𝛍 có distribution π(𝛍). Sau đó, có một data sample **X1** = **x1**: Ta cập nhận lại distribution, để có posterior distribution π(𝛍|x1) = π(𝛍) f(x1|𝛍). Có thêm quan sát mới **X2** = **x2**, ta lại coi posterior trước đó là prior, cập nhật lại với posterior mới: π(𝛍|**x1**,**x2**) = \[π(𝛍) f(**x1**|𝛍)\] f(**x2**|𝛍). Cứ thế tiếp tục.
+> Thì đến đây đại ý là: Ta có thể nhìn nhận posterior π(𝛍|𝐱) theo cách khác: Là coi Πi=1:N-1 f(**xi**|𝛍) π(𝛍) là prior distribution, và dùng Bayes theorem để cập nhật thêm distribution của 𝛍 sau khi quan sát thấy data thứ N: **xN**. Và như vậy, rõ ràng là Bayesian approach cho ta một cách giải thích theo kiểu sequential estimation rất tự nhiên: Ban đầu chưa biết gì (chưa có data), ta đoán 𝛍 có distribution π(𝛍). Sau đó, có một data sample **𝐗1** = **x1**: Ta cập nhận lại distribution, để có posterior distribution π(𝛍|x1) = π(𝛍) f(x1|𝛍). Có thêm quan sát mới **𝐗2** = **x2**, ta lại coi posterior trước đó là prior, cập nhật lại với posterior mới: π(𝛍|**x1**,**x2**) = \[π(𝛍) f(**x1**|𝛍)\] f(**x2**|𝛍). Cứ thế tiếp tục.
 >
 > \
 > Và một điểm mình cần nhận ra, sở dĩ có thể làm được vậy, mấu chốt là nhờ có thể tách cái joint pdf f(𝐱|μ), tức f(**x1**,**x2**,...**xN**|𝛍) thành tích f(**x1**|𝛍)f(**x2**|𝛍)...f(**xN**|𝛍). Do đó, ta sẽ hiểu vì sao gs Bishop nói cái ý này:
@@ -440,7 +440,7 @@
 >
 >
 >
-> Cần nhắc lại chút về đầu bài: Ta có random sample (data set): X1,X2,...XN iid \~ Normal(μ, σ²). Và observed value của chúng, là x1, x2,....Gom lại thành vector 𝐱 = (x1,...xN) (trong sách gs viết hoa, thành 𝐗, mình cho là trái quy tắc, không biết để làm gì, nhưng kệ). Ở đây ta coi như biết μ, cần infer (suy diễn. statistical inference: suy diễn thống kê) ra σ². Với cách làm Bayesian đã biết, ta sẽ cũng coi variance là một random variable, chọn một prior distribution của nó, và dựa vào Bayes theorem để xây dựng posterior distribution.
+> Cần nhắc lại chút về đầu bài: Ta có random sample (data set): 𝐗1,𝐗2,...𝐗N iid \~ Normal(μ, σ²). Và observed value của chúng, là x1, x2,....Gom lại thành vector 𝐱 = (x1,...xN) (trong sách gs viết hoa, thành 𝐗, mình cho là trái quy tắc, không biết để làm gì, nhưng kệ). Ở đây ta coi như biết μ, cần infer (suy diễn. statistical inference: suy diễn thống kê) ra σ². Với cách làm Bayesian đã biết, ta sẽ cũng coi variance là một random variable, chọn một prior distribution của nó, và dựa vào Bayes theorem để xây dựng posterior distribution.
 >
 >
 >
@@ -452,7 +452,7 @@
 >
 >
 >
-> Xét f(𝐱|λ), như đã biết, theo định nghĩa hàm likelihood, nó cũng là likelihood của λ, L(λ|𝐱) mang ý nghĩa độ hợp lí của λ khi quan sát thấy 𝐗 = 𝐱, dùng tính iid, ta tách nó ra thành tích các marginal pdf của các Xi, là các hàm Normal pdf N(x|μ,1/λ)
+> 𝐗ét f(𝐱|λ), như đã biết, theo định nghĩa hàm likelihood, nó cũng là likelihood của λ, L(λ|𝐱) mang ý nghĩa độ hợp lí của λ khi quan sát thấy 𝐗 = 𝐱, dùng tính iid, ta tách nó ra thành tích các marginal pdf của các 𝐗i, là các hàm Normal pdf N(x|μ,1/λ)
 >
 >
 >
@@ -496,7 +496,7 @@
 >
 >
 >
-> Như đã viết về khái niệm conjugate prior: Đó là, có những loại distribution mà chúng có tính chất: ví dụ, nếu joint pdf của X là binomial (n, p) thì khi chọn Beta là prior distribution của tham số (p, rate of success) thì posterior của p hóa ra cũng sẽ là Beta. Và việc này, mục đích chính chỉ là: Bằng cách chọn pror distribution là conjugate của hàm joint pdf của data, thì posterior sẽ ra cùng loại, khiến tính toán thuận lợi. Mình nhớ trong sách nào đó cũng đã từng đề cập, đây thật ra là một dạng bias, mà những người theo trường phái Frequentist dùng để chê cách làm của Bayesian, vì việc chọn prior để tính toán thuận lợi đã tạo ra một bias trong quá trình làm thống kê.
+> Như đã viết về khái niệm conjugate prior: Đó là, có những loại distribution mà chúng có tính chất: ví dụ, nếu joint pdf của 𝐗 là binomial (n, p) thì khi chọn Beta là prior distribution của tham số (p, rate of success) thì posterior của p hóa ra cũng sẽ là Beta. Và việc này, mục đích chính chỉ là: Bằng cách chọn pror distribution là conjugate của hàm joint pdf của data, thì posterior sẽ ra cùng loại, khiến tính toán thuận lợi. Mình nhớ trong sách nào đó cũng đã từng đề cập, đây thật ra là một dạng bias, mà những người theo trường phái Frequentist dùng để chê cách làm của Bayesian, vì việc chọn prior để tính toán thuận lợi đã tạo ra một bias trong quá trình làm thống kê.
 >
 >
 >
@@ -512,7 +512,7 @@
 >
 >
 >
-> Và nó có dạng của kernel của một distribution đã học trong Stat110 và Casella: GAMMA. Một X \~ Gamma(α, β) có pdf là:
+> Và nó có dạng của kernel của một distribution đã học trong Stat110 và Casella: GAMMA. Một 𝐗 \~ Gamma(α, β) có pdf là:
 >
 >
 >
@@ -564,7 +564,7 @@
 >
 >
 >
-> Và với việc kernel của một X \~ Gamma(α, β) có dạng x^(α-1) e^-xβ
+> Và với việc kernel của một 𝐗 \~ Gamma(α, β) có dạng x^(α-1) e^-xβ
 >
 >
 >
@@ -820,7 +820,7 @@
 >
 >
 >
-> Xét π(λ) là (λ^β/2) exp\[-(d-c²/2β)λ\]
+> 𝐗ét π(λ) là (λ^β/2) exp\[-(d-c²/2β)λ\]
 >
 >
 >
