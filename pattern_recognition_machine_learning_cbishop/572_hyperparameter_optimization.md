@@ -92,7 +92,7 @@
 >
 >
 >
-> Xét p(𝒟|𝐰)p(𝐰)/p(𝒟) chính là p(𝐰|𝒟) theo Bayes theorem:
+> 𝐗ét p(𝒟|𝐰)p(𝐰)/p(𝒟) chính là p(𝐰|𝒟) theo Bayes theorem:
 >
 >
 >
@@ -124,7 +124,7 @@
 >
 >
 >
-> Xét hàm f(𝐳), theo 4.135 (xem link) nói rằng ta có thể có normalizing constant của nó:
+> 𝐗ét hàm f(𝐳), theo 4.135 (xem link) nói rằng ta có thể có normalizing constant của nó:
 >
 >
 >
@@ -180,7 +180,7 @@
 >
 >
 >
-> Xét ln p(𝒟|𝐰MAP,β) = ln Πi 𝒩(ti|y(𝐱i,𝐰MAP),β⁻¹)
+> 𝐗ét ln p(𝒟|𝐰MAP,β) = ln Πi 𝒩(ti|y(𝐱i,𝐰MAP),β⁻¹)
 >
 >
 >
@@ -208,7 +208,7 @@
 >
 >
 >
-> Xét ln p(𝐰MAP|α): = ln 𝒩(𝐰|𝟎,α⁻¹𝐈)|𝐰=𝐰MAP
+> 𝐗ét ln p(𝐰MAP|α): = ln 𝒩(𝐰|𝟎,α⁻¹𝐈)|𝐰=𝐰MAP
 >
 >
 >
