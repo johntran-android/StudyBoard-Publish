@@ -49,7 +49,7 @@
 <p align="center"><kbd><img src="assets/v7h0vkwaobp.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Ví dụ về một bài toán regression đơn giản: Xây dựng một thuật toán
+> Ví dụ về một bài toán regression đơn giản: 𝐗ây dựng một thuật toán
 > học máy làm cái việc, nhận vào một con số thực x, dự đoán con số t
 >
 >
@@ -261,7 +261,7 @@
 >
 >
 >
-> Còn ở dưới, y(w, X) là prediction.
+> Còn ở dưới, y(w, 𝐗) là prediction.
 >
 >
 >
@@ -269,7 +269,7 @@
 >
 >
 >
-> [g(δ(X) - g(θ)]² với g mang ý nghĩa là một prediction function nào đó.
+> [g(δ(𝐗) - g(θ)]² với g mang ý nghĩa là một prediction function nào đó.
 >
 >
 >
@@ -277,7 +277,7 @@
 >
 >
 >
-> Với risk function, ta lấy kì vọng của loss, và như đã biết, L(δ(X), θ) với θ
+> Với risk function, ta lấy kì vọng của loss, và như đã biết, L(δ(𝐗), θ) với θ
 > fix, thì có thể coi nó như một random variable. Và lấy kì vọng chính là lấy
 > POPULATION MEAN của loss's distribution
 >
@@ -598,7 +598,7 @@
 >
 > Lúc này ta có thể hình dung cây nứa đã trở thành: cuộn dây, có thể map
 > hoàn  hảo các cây đinh dữ liệu nhưng, nó "thích map kiểu nào thì map", có
-> VÔ VÀN CÁCH để đi qua hết cây đinh, và do đó, nó có XÁC SUẤT RẤT
+> VÔ VÀN CÁCH để đi qua hết cây đinh, và do đó, nó có 𝐗ÁC SUẤT RẤT
 > THẤP để đi theo đường cong mà ta muốn nó đi: đường sin(2πx).
 
 <br>
@@ -796,7 +796,7 @@
 > interval estimator theo lối tiếp cận optimality function: Trong bài toán interval
 > estimator, ta đã biết là mình quan tâm đến hai thứ: Muốn nó chứa θ, và size
 > (length) nhỏ. Do đó, ta sẽ thiết kế hàm loss của một interval estimator:
-> L(C(X), θ) = b * Length[C(𝐗)] + I_C(θ)
+> L(C(𝐗), θ) = b * Length[C(𝐗)] + I_C(θ)
 >
 >
 >
