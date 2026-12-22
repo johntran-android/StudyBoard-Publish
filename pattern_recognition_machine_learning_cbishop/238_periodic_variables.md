@@ -33,11 +33,11 @@
 >
 >
 >
-> Một trường hợp như vậy là preriodic variable. Ví dụ như hướng gió. (Kiểu như ta cho rằng X1,...Xn là các random variable, mang gía trị là hướng gió. Và muốn estimate distribution của chúng) Thì đoạn này nói rằng, một mô hình như vậy sẽ **phụ thuộc vào gốc tham chiếu nếu ta làm như kiểu thông thường** (ví dụ như dùng các random variable để mang giá trị của các observation và đi xây dựng (inference) tham số của population distribution)
+> Một trường hợp như vậy là preriodic variable. Ví dụ như hướng gió. (Kiểu như ta cho rằng 𝐗1,...𝐗n là các random variable, mang gía trị là hướng gió. Và muốn estimate distribution của chúng) Thì đoạn này nói rằng, một mô hình như vậy sẽ **phụ thuộc vào gốc tham chiếu nếu ta làm như kiểu thông thường** (ví dụ như dùng các random variable để mang giá trị của các observation và đi xây dựng (inference) tham số của population distribution)
 >
 >
 >
-> Ví dụ như ta có 2 observed value của hai random variable θ1, θ2 với θ1 = 1 độ, và θ2 = 359 độ. (θ1, θ2, chỉ là như X1, X2 thôi, là random variable trong sample, chẳng qua là vì trong bài toán này người ta sẽ dùng / đo hướng gió nên các random variable đây thể hiện góc của hướng gió. Có thể hiểu là θ1, θ2 là iid random sample \~ f(θ|μ, σ²) Thì nếu lấy chọn gốc lại tại 0 độ, thì sample mean sẽ là 180, với standard deviation là 179. Nhưng nếu chọn gốc tại θ0 = 180 thì sample mean lại là 0, và standard deviation lại là 1.
+> Ví dụ như ta có 2 observed value của hai random variable θ1, θ2 với θ1 = 1 độ, và θ2 = 359 độ. (θ1, θ2, chỉ là như 𝐗1, 𝐗2 thôi, là random variable trong sample, chẳng qua là vì trong bài toán này người ta sẽ dùng / đo hướng gió nên các random variable đây thể hiện góc của hướng gió. Có thể hiểu là θ1, θ2 là iid random sample \~ f(θ|μ, σ²) Thì nếu lấy chọn gốc lại tại 0 độ, thì sample mean sẽ là 180, với standard deviation là 179. Nhưng nếu chọn gốc tại θ0 = 180 thì sample mean lại là 0, và standard deviation lại là 1.
 >
 >
 >
@@ -78,7 +78,7 @@
 >
 >
 >
-> **X̄** = (𝐱bar_1, 𝐱bar_2) = (rbar × cos(θbar), rbar × sin(θbar)).
+> **𝐗̄** = (𝐱bar_1, 𝐱bar_2) = (rbar × cos(θbar), rbar × sin(θbar)).
 >
 >
 >
@@ -143,7 +143,7 @@
 >
 >
 >
-> Và ta sẽ bắt đầu việc derive ra công thức của pdf von Mises như sau: Xét một phân phối Normal 2D: 𝐗 \~ Normal(𝛍, **Σ**) có mean là 𝛍 = (μ1, μ2), covariance là σ² 𝐈 (là 2x2 matrix).
+> Và ta sẽ bắt đầu việc derive ra công thức của pdf von Mises như sau: 𝐗ét một phân phối Normal 2D: 𝐗 \~ Normal(𝛍, **Σ**) có mean là 𝛍 = (μ1, μ2), covariance là σ² 𝐈 (là 2x2 matrix).
 >
 >
 >
@@ -242,11 +242,11 @@
 >
 > Theo change of variable theorem đã học ở Stat110 hoặc Casella, cụ thể ở đây là bivariate change of variable:
 >
-> Ôn lại nhanh, với random variable vector (X,Y) có pdf fX,Y(x,y), và ta có U = g1(X,Y), V = g2(X,Y), với mapping 1-1 từ support set của (X,Y) với support set của (U,V): X = h1(U,V), Y = h2(U,V), thì change of variable theorem cho ta:
+> Ôn lại nhanh, với random variable vector (𝐗,Y) có pdf f𝐗,Y(x,y), và ta có U = g1(𝐗,Y), V = g2(𝐗,Y), với mapping 1-1 từ support set của (𝐗,Y) với support set của (U,V): 𝐗 = h1(U,V), Y = h2(U,V), thì change of variable theorem cho ta:
 >
 >
 >
-> fU,V(u,v) = fX,Y(x,y) |∂(x,y)/∂(u,v)| = fX,Y(h1(u,v), h2(u,v)) |∂(x,y)/∂(u,v)|
+> fU,V(u,v) = f𝐗,Y(x,y) |∂(x,y)/∂(u,v)| = f𝐗,Y(h1(u,v), h2(u,v)) |∂(x,y)/∂(u,v)|
 >
 >
 >
@@ -414,7 +414,7 @@
 >
 >
 >
-> Vậy thì cái ý tưởng Đại khái là mình cứ nhìn vô cái hình trong sách. Người ta bắt đầu với một cái mô hình normal. Xét một cái hàm một cái hàm density. Cái hàm density đặc biệt ở chỗ này là nó cái hàm cái đường màu đỏ là đại khái vậy. Mình đang có một cái hàm hai biến một cái chuông ở trong không gian 3D, đúng không? Mình có cái hàm hai biến. Bây giờ mình mới restrict nó trên một cái đường tròn unit. Thì khi đó cái hàm số mà hai biến, cái hàm PDF của normal đó nhưng mà bị restrict trên một cái đường tròn đơn vị thì lúc bây giờ nó chỉ còn là một cái hàm một biến. Mà khi mà mình đi trên cái đường tròn đó thì nó có một cái tính chất thế này. Đó là khi mà mình đi một vòng thì mình lại về lại chỗ cũ. Ví dụ như mình xuất phát tại cái điểm mà tại đó cái độ lớn hàm PDF là lớn nhất đi thì khi mình đi đúng một vòng thì mình lại quay lại đúng cái chỗ cũ. Tức là mình có được một cái hàm số có cái tính chất là chu kỳ.
+> Vậy thì cái ý tưởng Đại khái là mình cứ nhìn vô cái hình trong sách. Người ta bắt đầu với một cái mô hình normal. 𝐗ét một cái hàm một cái hàm density. Cái hàm density đặc biệt ở chỗ này là nó cái hàm cái đường màu đỏ là đại khái vậy. Mình đang có một cái hàm hai biến một cái chuông ở trong không gian 3D, đúng không? Mình có cái hàm hai biến. Bây giờ mình mới restrict nó trên một cái đường tròn unit. Thì khi đó cái hàm số mà hai biến, cái hàm PDF của normal đó nhưng mà bị restrict trên một cái đường tròn đơn vị thì lúc bây giờ nó chỉ còn là một cái hàm một biến. Mà khi mà mình đi trên cái đường tròn đó thì nó có một cái tính chất thế này. Đó là khi mà mình đi một vòng thì mình lại về lại chỗ cũ. Ví dụ như mình xuất phát tại cái điểm mà tại đó cái độ lớn hàm PDF là lớn nhất đi thì khi mình đi đúng một vòng thì mình lại quay lại đúng cái chỗ cũ. Tức là mình có được một cái hàm số có cái tính chất là chu kỳ.
 >
 >
 >
@@ -443,7 +443,7 @@
 >
 >
 >
-> Ý là, ví dụ nếu như cứ cho X1,X2,...Xn là các random variable thể hiện cho các giá trị quan sát của hướng gió (còn nhớ, trong Casella đã học định nghĩa của random sample size n: Tiến hành quan sát giá trị của một đại lượng ngẫu nhiên n lần, mỗi lần dùng một random variable Xi để ghi nhận giá trị của nó, và thực hiện theo lối sao cho các random variable mutually independent và có cùng distribution. Vì tính chất random của đại lượng được quan sát nên dĩ nhiên Xi là random variable, vì nó có thể có nhiều possible values), thì vấn đề là, hướng gió (giả sử dùng đơn vị độ) 179 độ và 1 độ thật ra rất gần nhau. Dẫn đến vấn đề là, nếu ta chọn gốc khác thì mô hình sẽ khác. Ví dụ, chọn gốc tham chiếu là mốc 0 độ thì sample mean sẽ khác, mà chọn ở mốc khác thì sample mean sẽ khác.
+> Ý là, ví dụ nếu như cứ cho 𝐗1,𝐗2,...𝐗n là các random variable thể hiện cho các giá trị quan sát của hướng gió (còn nhớ, trong Casella đã học định nghĩa của random sample size n: Tiến hành quan sát giá trị của một đại lượng ngẫu nhiên n lần, mỗi lần dùng một random variable 𝐗i để ghi nhận giá trị của nó, và thực hiện theo lối sao cho các random variable mutually independent và có cùng distribution. Vì tính chất random của đại lượng được quan sát nên dĩ nhiên 𝐗i là random variable, vì nó có thể có nhiều possible values), thì vấn đề là, hướng gió (giả sử dùng đơn vị độ) 179 độ và 1 độ thật ra rất gần nhau. Dẫn đến vấn đề là, nếu ta chọn gốc khác thì mô hình sẽ khác. Ví dụ, chọn gốc tham chiếu là mốc 0 độ thì sample mean sẽ khác, mà chọn ở mốc khác thì sample mean sẽ khác.
 >
 >
 >
@@ -455,11 +455,11 @@
 >
 >
 >
-> Và đại ý là, khi ta đi xây dựng một phân phối Chuẩn dành cho biến periodic, ta sẽ thấy đây chính là công thức của ML estimator của mean θ của phân phối đó (y như X̄, tức sample mean cũng là ML estimator của μ vậy)
+> Và đại ý là, khi ta đi xây dựng một phân phối Chuẩn dành cho biến periodic, ta sẽ thấy đây chính là công thức của ML estimator của mean θ của phân phối đó (y như 𝐗̄, tức sample mean cũng là ML estimator của μ vậy)
 >
 >
 >
-> Thế rồi, để đi xây dựng một phân phối chuẩn nhưng dành cho biến chu kì (periodic variable), người ta có ý tưởng làm như sau: Lôi một phân phối 2D Normal(𝛍, σ² × 𝐈), và phương hướng làm (xây dựng một hàm density có tính chất của một phân phối Normal hình chuông nhưng lại có tính chu kì, đó là pdf tại θ + 2π phải bằng pdf tại θ (theo quy ước, người ta dùng chu kì 2π) như sau: CHUYỂN HÀM NORMAL SANG BIẾN θ, r (dùng change of variable, để xây dựng pdf của θ, r từ pdf của X1, X2), sau đó, GIỚI HẠN NÓ TRÊN RÀNG BUỘC R = 1. Lúc này, ta được một cái hàm density có tính chất chu kì (có được là do ràng buộc r = 1, khiến khi θ thay đổi, sẽ tương ứng ta chạy vòng quanh đường tròn đơn vị → mang lại tính chu kì) và đồng thời thừa hưởng đặc điểm của phân phối Normal, vì kiểu như khi chạy một vòng quanh đường tròn đơn vị, giá trị hàm số cũng thay đổi theo hình chuông: cao khi tới gần góc phần tư thứ 1, giảm khi đi xa ra khỏi đó.
+> Thế rồi, để đi xây dựng một phân phối chuẩn nhưng dành cho biến chu kì (periodic variable), người ta có ý tưởng làm như sau: Lôi một phân phối 2D Normal(𝛍, σ² × 𝐈), và phương hướng làm (xây dựng một hàm density có tính chất của một phân phối Normal hình chuông nhưng lại có tính chu kì, đó là pdf tại θ + 2π phải bằng pdf tại θ (theo quy ước, người ta dùng chu kì 2π) như sau: CHUYỂN HÀM NORMAL SANG BIẾN θ, r (dùng change of variable, để xây dựng pdf của θ, r từ pdf của 𝐗1, 𝐗2), sau đó, GIỚI HẠN NÓ TRÊN RÀNG BUỘC R = 1. Lúc này, ta được một cái hàm density có tính chất chu kì (có được là do ràng buộc r = 1, khiến khi θ thay đổi, sẽ tương ứng ta chạy vòng quanh đường tròn đơn vị → mang lại tính chu kì) và đồng thời thừa hưởng đặc điểm của phân phối Normal, vì kiểu như khi chạy một vòng quanh đường tròn đơn vị, giá trị hàm số cũng thay đổi theo hình chuông: cao khi tới gần góc phần tư thứ 1, giảm khi đi xa ra khỏi đó.
 >
 >
 >
@@ -540,7 +540,7 @@
 >
 >
 >
-> (chỗ này dễ lú, nên nhắc lại lí thuyết chút: trong cách thể hiện theo lí thuyết trong sách Casella, ta có random sample X = X1,X2,...Xn, độc lập, và có cùng phân phối f(x|θ), và ta muốn infer θ, tức là xây dựng hàm W(𝐗), sao cho giá trị W(𝐱), tức W(𝐗) evaluate tại giá trị quan sát 𝐗 = 𝐱 = (x1,x2,....xn) sẽ có thể estimate tốt cho giá trị θ chưa biết. Và một trong cách làm, đó là dùng hàm W(𝐗) = argmax L(θ|𝐗), gọi là maximum likelihood, có nghĩa là, viêc đi giải bài tóan tối ưu này sẽ cho ta ra một cái hàm theo 𝐗, mà khi lắp giá trị quan sát được của 𝐗 vào, tức W(𝐱) = argmax L(θ|𝐱), thì ta sẽ có giá trị θ hợp lí nhất giải thích cho sự kiện 𝐗 = 𝐱.
+> (chỗ này dễ lú, nên nhắc lại lí thuyết chút: trong cách thể hiện theo lí thuyết trong sách Casella, ta có random sample 𝐗 = 𝐗1,𝐗2,...𝐗n, độc lập, và có cùng phân phối f(x|θ), và ta muốn infer θ, tức là xây dựng hàm W(𝐗), sao cho giá trị W(𝐱), tức W(𝐗) evaluate tại giá trị quan sát 𝐗 = 𝐱 = (x1,x2,....xn) sẽ có thể estimate tốt cho giá trị θ chưa biết. Và một trong cách làm, đó là dùng hàm W(𝐗) = argmax L(θ|𝐗), gọi là maximum likelihood, có nghĩa là, viêc đi giải bài tóan tối ưu này sẽ cho ta ra một cái hàm theo 𝐗, mà khi lắp giá trị quan sát được của 𝐗 vào, tức W(𝐱) = argmax L(θ|𝐱), thì ta sẽ có giá trị θ hợp lí nhất giải thích cho sự kiện 𝐗 = 𝐱.
 >
 >
 >
