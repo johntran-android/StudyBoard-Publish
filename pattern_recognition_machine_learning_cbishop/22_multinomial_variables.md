@@ -68,9 +68,9 @@
 >
 >
 >
-> Như vậy mình sẽ xem xét một random variable vector: 𝐗 = (X1,...X6)
-> mà trong đó X1,...X6 là các Bernoulli random variables. Và có ràng buộc
-> X1 + ...+X6 = 1,  X1,X2,...X6 ∈ {0,1}
+> Như vậy mình sẽ xem xét một random variable vector: 𝐗 = (𝐗1,...𝐗6)
+> mà trong đó 𝐗1,...𝐗6 là các Bernoulli random variables. Và có ràng buộc
+> 𝐗1 + ...+𝐗6 = 1,  𝐗1,𝐗2,...𝐗6 ∈ {0,1}
 >
 >
 >
@@ -90,11 +90,11 @@
 >
 >
 >
-> ⇔ P_𝛍(X1=1,X2=0,...,X6=0) = μ1.
+> ⇔ P_𝛍(𝐗1=1,𝐗2=0,...,𝐗6=0) = μ1.
 >
 >
 >
-> Tương tự P_𝛍(X1=0,X2=1,...,X6=0) = μ2
+> Tương tự P_𝛍(𝐗1=0,𝐗2=1,...,𝐗6=0) = μ2
 >
 >
 >
@@ -103,7 +103,7 @@
 >
 >
 > (cái này chỉ là khái quát của pmf của binary / Bern(μ) variable vốn có thể
-> coi như K = 2: P_μ(X=x) = μ^x(1-μ)^(1-x))
+> coi như K = 2: P_μ(𝐗=x) = μ^x(1-μ)^(1-x))
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
@@ -172,21 +172,21 @@
 > các observation của U, hiểu theo góc nhìn Casella, thì ta có một random
 > sample U1, U2..UN iid, ~ fU(u), nhưng ta represent U bởi 𝐗 như đã nói để rồi
 > observed value {u1,u2,...uN} của random sample **U1,..Un**  sẽ được represent
-> bởi {**x1**, **x2**,..**xN**} của random sample **X1**, **X2, ..XN**
+> bởi {**x1**, **x2**,..**xN**} của random sample **𝐗1**, **𝐗2, ..𝐗N**
 >
 >
 >
-> (chú ý, chỗ này dễ confuse về kí hiệu nên nói rõ tí:  **X1** là random variable
-> vector [**X1**1, **X1**2,...**X1**K] mà giá trị quan sát thấy của nó là **x1**, là
+> (chú ý, chỗ này dễ confuse về kí hiệu nên nói rõ tí:  **𝐗1** là random variable
+> vector [**𝐗1**1, **𝐗1**2,...**𝐗1**K] mà giá trị quan sát thấy của nó là **x1**, là
 > một one hot vector nào đó (số 1 nằm ở đâu đó) ví dụ (0,1,0,..0)ᵀ
 >
 >
 >
-> Và X1 là random variable vector tương ứng với U1,
+> Và 𝐗1 là random variable vector tương ứng với U1,
 >
 >
 >
-> Tương tự X2, ...XN cũng vậy, sẽ tương ứng với U2,...
+> Tương tự 𝐗2, ...𝐗N cũng vậy, sẽ tương ứng với U2,...
 >
 >
 >
@@ -196,13 +196,13 @@
 >
 >
 > Trong Casella, mình được học định nghĩa của hàm likelihood như sau. Giả sử
-> ta có random sample 𝐗 = X1,...Xn iid ~ f(x|θ), có observed value 𝐗 = 𝐱
+> ta có random sample 𝐗 = 𝐗1,...𝐗n iid ~ f(x|θ), có observed value 𝐗 = 𝐱
 > Thì hàm likelihood là hàm số của θ, kí hiệu L(θ|𝐱) được định nghĩa là =
 > f(𝐱|θ) mang ý nghĩa là độ hợp lí của θ khi quan sát thấy 𝐗 = 𝐱.
 >
 >
 >
-> L(θ|𝐱) = f(𝐱|θ). Mà vì tính iid, nên joint pdf của X có thể tách thành tích các
+> L(θ|𝐱) = f(𝐱|θ). Mà vì tính iid, nên joint pdf của 𝐗 có thể tách thành tích các
 > marginal pdf: f(𝐱|θ) = Πi=1:N f(xi|θ).
 >
 >
@@ -211,7 +211,7 @@
 >
 >
 >
-> Quay lại đây, bối cảnh là ta cũng đang có D = **X1**, **X2**,...**XN** iid ~
+> Quay lại đây, bối cảnh là ta cũng đang có D = **𝐗1**, **𝐗2**,...**𝐗N** iid ~
 > f(𝐱|𝛍).
 >
 >
@@ -265,7 +265,7 @@
 >
 >
 >
-> Như vậy T(𝐗) = Σi=1:N **Xi chính là sufficient statistic**
+> Như vậy T(𝐗) = Σi=1:N **𝐗i chính là sufficient statistic**
 >
 >
 >
@@ -338,7 +338,7 @@
 >
 >
 >
-> Xét objective ln L(𝛍|D) = ln { Πk=1:K μk^mk }
+> 𝐗ét objective ln L(𝛍|D) = ln { Πk=1:K μk^mk }
 >
 >
 >
@@ -374,7 +374,7 @@
 >
 >
 >
-> Xét d/dμ [𝐦ᵀln(𝛍)], tính gradient theo cách đã học trong MIᵀ 18.s096:
+> 𝐗ét d/dμ [𝐦ᵀln(𝛍)], tính gradient theo cách đã học trong MIᵀ 18.s096:
 >
 >
 >
@@ -418,7 +418,7 @@
 >
 >
 >
-> Xét d/dμ (𝛍ᵀ**1**-1)
+> 𝐗ét d/dμ (𝛍ᵀ**1**-1)
 >
 >
 >
@@ -568,15 +568,15 @@
 >
 >
 >
-> Nhớ lại **X1, X2,...XN** là các random variable vector trong D
+> Nhớ lại **𝐗1, 𝐗2,...𝐗N** là các random variable vector trong D
 >
 >
 >
-> dĩ nhiên **X1**\_1, **X1**\_2,...**X1**\_K, **X2**\_1, **X2**\_2,... đều là các random variable
+> dĩ nhiên **𝐗1**\_1, **𝐗1**\_2,...**𝐗1**\_K, **𝐗2**\_1, **𝐗2**\_2,... đều là các random variable
 >
 >
 >
-> thành ra nếu coi Mk = (Σi=1:N **Xi**\_k) thì dĩ nhiên nó là random variable
+> thành ra nếu coi Mk = (Σi=1:N **𝐗i**\_k) thì dĩ nhiên nó là random variable
 >
 >
 >
@@ -596,7 +596,7 @@
 >
 >
 >
-> M2 = Σi=1:N **Xi**\_2, tổng số phần tử thứ 2 của các random vector **X1**,...**XN**.
+> M2 = Σi=1:N **𝐗i**\_2, tổng số phần tử thứ 2 của các random vector **𝐗1**,...**𝐗N**.
 >
 >
 >
@@ -604,11 +604,11 @@
 >
 >
 >
-> Xét ý nghĩa của M2 thì có thể thấy nó giống như là ta thực hiện N trial: mỗi lần / mỗi trial, ví dụ trial thứ 1, chính là: xét giá trị của U xem nó có phải là bằng u2, để khiến **X1** = (0,1,..0) cũng là phần tử thứ 2 của **X1**là 1 hay. không.
+> 𝐗ét ý nghĩa của M2 thì có thể thấy nó giống như là ta thực hiện N trial: mỗi lần / mỗi trial, ví dụ trial thứ 1, chính là: xét giá trị của U xem nó có phải là bằng u2, để khiến **𝐗1** = (0,1,..0) cũng là phần tử thứ 2 của **𝐗1**là 1 hay. không.
 >
 >
 >
-> Và các random vector **X1**,...**XN** dĩ nhiên là độc lập, (iid).
+> Và các random vector **𝐗1**,...**𝐗N** dĩ nhiên là độc lập, (iid).
 >
 >
 >
@@ -644,11 +644,11 @@
 >
 >
 >
-> Xét vector random variable 𝐌 = (M1,M2,...MK)
+> 𝐗ét vector random variable 𝐌 = (M1,M2,...MK)
 >
 >
 >
-> Xét một possible value của nó, (m1,m2,...mK): Σk mk = N
+> 𝐗ét một possible value của nó, (m1,m2,...mK): Σk mk = N
 >
 >
 >
@@ -764,7 +764,7 @@
 >
 >
 >
-> Quay lại đây, theo axiom 3: Xác suất của các union các disjoint event = tổng xác suất của từng event đó.
+> Quay lại đây, theo axiom 3: 𝐗ác suất của các union các disjoint event = tổng xác suất của từng event đó.
 >
 >
 >
@@ -772,7 +772,7 @@
 >
 >
 >
-> Xét một event như vậy, thì đây lại là joint event của chuỗi event này độc lập (các data sample độc lập)
+> 𝐗ét một event như vậy, thì đây lại là joint event của chuỗi event này độc lập (các data sample độc lập)
 >
 >
 >
@@ -857,7 +857,7 @@
 >
 >
 >
-> Như vậy thì chỗ này mình cần hiểu thế này, giống như là ta có một joint distribution của K random variable X1,X2,....XK với một đặc điểm là X1+X2+... +XK = 1 vậy. Cái điều kiện này khiến cho mình gặp một thứ mà trong các lớp Stat110, Casella chưa hề gặp qua, vì thường thì ta chỉ xét joint của các randomvariable X1,...Xn iid, chứ chưa khi nào gặp ràng buộc Σi Xi = 1. Và gs Bishop cho biết cái này gọi là một **simplex**.
+> Như vậy thì chỗ này mình cần hiểu thế này, giống như là ta có một joint distribution của K random variable 𝐗1,𝐗2,....𝐗K với một đặc điểm là 𝐗1+𝐗2+... +𝐗K = 1 vậy. Cái điều kiện này khiến cho mình gặp một thứ mà trong các lớp Stat110, Casella chưa hề gặp qua, vì thường thì ta chỉ xét joint của các randomvariable 𝐗1,...𝐗n iid, chứ chưa khi nào gặp ràng buộc Σi 𝐗i = 1. Và gs Bishop cho biết cái này gọi là một **simplex**.
 >
 >
 >
@@ -869,11 +869,11 @@
 >
 >
 >
-> 𝐗 = (X1,X2) \~ f(x1,x2|α,β) = \[Γ(α+β)/Γ(α)Γ(b)\] x1^(α-1) x2^(β-1) với x1 + x2 = 1
+> 𝐗 = (𝐗1,𝐗2) \~ f(x1,x2|α,β) = \[Γ(α+β)/Γ(α)Γ(b)\] x1^(α-1) x2^(β-1) với x1 + x2 = 1
 >
 >
 >
-> Từ đó ta có pdf của 𝐗 = (X1,..XK) \~ Dirichlet distribution f(x1,x2...xK|α1,α2,...,αK)
+> Từ đó ta có pdf của 𝐗 = (𝐗1,..𝐗K) \~ Dirichlet distribution f(x1,x2...xK|α1,α2,...,αK)
 >
 >
 >
