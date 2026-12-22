@@ -242,7 +242,7 @@
 >
 >
 >
-> Trong Casella, bàn toán point estimation là cho ta observed data của một random sample iid 𝐗 = X1,...Xn, \~ f(x|θ) (iid nghĩa là đám random variable Xi này đều độc lập (mutually independent) và có chung distribution f(x|θ) (identically distributed). Nhiệm vụ của point estimation là đi tìm một hàm số của sample W(𝐗), và dùng nó để estimate cho θ. Để với observed value 𝐱 của 𝐗 thì ta sẽ có W(𝐱), là giá trị ước lượng của θ. W(𝐗) được gọi là một point estimator của θ và theo định nghĩa, nó có thể là bất kì hàm số nào của sample 𝐗 (xem link qua định nghĩa của estimator sách Casella). Nhưng để có estimator tốt thì ta có vài phương pháp. Điển hình nhất là dùng hàm số sau: W(𝐱) = argmax\_θ L(θ|𝐱). Với L(θ|𝐱) được define là hàm số của θ, mang ý nghĩa là: với data quan sát được như vậy (𝐗 = 𝐱), thì với input θ, thì độ hợp lí của nó là bao nhiêu để giải thích cho việc thấy data như vậy, và giá trị của nó người ta đặt cho bằng f(𝐱|θ), tức joint pdf/pmf của random sample 𝐗 tại 𝐱.
+> Trong Casella, bàn toán point estimation là cho ta observed data của một random sample iid 𝐗 = 𝐗1,...𝐗n, \~ f(x|θ) (iid nghĩa là đám random variable 𝐗i này đều độc lập (mutually independent) và có chung distribution f(x|θ) (identically distributed). Nhiệm vụ của point estimation là đi tìm một hàm số của sample W(𝐗), và dùng nó để estimate cho θ. Để với observed value 𝐱 của 𝐗 thì ta sẽ có W(𝐱), là giá trị ước lượng của θ. W(𝐗) được gọi là một point estimator của θ và theo định nghĩa, nó có thể là bất kì hàm số nào của sample 𝐗 (xem link qua định nghĩa của estimator sách Casella). Nhưng để có estimator tốt thì ta có vài phương pháp. Điển hình nhất là dùng hàm số sau: W(𝐱) = argmax\_θ L(θ|𝐱). Với L(θ|𝐱) được define là hàm số của θ, mang ý nghĩa là: với data quan sát được như vậy (𝐗 = 𝐱), thì với input θ, thì độ hợp lí của nó là bao nhiêu để giải thích cho việc thấy data như vậy, và giá trị của nó người ta đặt cho bằng f(𝐱|θ), tức joint pdf/pmf của random sample 𝐗 tại 𝐱.
 >
 >
 >
@@ -282,7 +282,7 @@
 >
 >
 >
-> (chú thích chút xíu, trong cái khung trên thì random sample X1,....Xn iid, tức độc lập và có cùng distribution. Nhưng ở đây T1|Φ1,...,TN, ΦN chỉ độc lập chứ có thể khác distribution, nhưng ta chỉ cần độc lập là đủ để tách rồi)
+> (chú thích chút xíu, trong cái khung trên thì random sample 𝐗1,....𝐗n iid, tức độc lập và có cùng distribution. Nhưng ở đây T1|Φ1,...,TN, ΦN chỉ độc lập chứ có thể khác distribution, nhưng ta chỉ cần độc lập là đủ để tách rồi)
 >
 >
 >
@@ -294,7 +294,7 @@
 >
 >
 >
-> Casella hay Stat110 đã học, với random variable X \~ Bern(p) hay bữa trước cũng đã gặp, PMF của nó: P(X=1) = p, P(X=0) = 1-p, và gom lại thể hiện bởi P(X=x) = (p^x) (1-p)^(1-x).
+> Casella hay Stat110 đã học, với random variable 𝐗 \~ Bern(p) hay bữa trước cũng đã gặp, PMF của nó: P(𝐗=1) = p, P(𝐗=0) = 1-p, và gom lại thể hiện bởi P(𝐗=x) = (p^x) (1-p)^(1-x).
 >
 >
 >
@@ -430,7 +430,7 @@
 >
 >
 >
-> Xét d/d𝐰 ln yi = d/d𝐰 ln f(𝒞1|Φi) = d/d𝐰 ln σ(𝐰ᵀΦi)
+> 𝐗ét d/d𝐰 ln yi = d/d𝐰 ln f(𝒞1|Φi) = d/d𝐰 ln σ(𝐰ᵀΦi)
 >
 >
 >
