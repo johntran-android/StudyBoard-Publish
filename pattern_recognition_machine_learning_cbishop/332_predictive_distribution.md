@@ -33,7 +33,7 @@
 >
 >
 >
-> Active recall tí xíu: Bữa giờ mình hay nói về bài toán point estimation trong Statistical Inference của Casella, đó là cho random sample size n 𝐗 = (X1,..Xn) sampling từ population distribution f(x|θ), với θ chưa biết, và bài toán đặt ra là tìm một estimator (theo định nghĩa, là một function của sample: W(𝐗)) để khi evaluate trên observed value 𝐱 = (x1,...xn) của sample thì ta có một estimate value của θ. Thế thì, hai cách tiếp cận lớn, một theo trường phái Clasical (hay Frequentist) và một theo trường phái Bayesian: Maximum likelihood estimator, và Bayes estimator.
+> Active recall tí xíu: Bữa giờ mình hay nói về bài toán point estimation trong Statistical Inference của Casella, đó là cho random sample size n 𝐗 = (𝐗1,..𝐗n) sampling từ population distribution f(x|θ), với θ chưa biết, và bài toán đặt ra là tìm một estimator (theo định nghĩa, là một function của sample: W(𝐗)) để khi evaluate trên observed value 𝐱 = (x1,...xn) của sample thì ta có một estimate value của θ. Thế thì, hai cách tiếp cận lớn, một theo trường phái Clasical (hay Frequentist) và một theo trường phái Bayesian: Maximum likelihood estimator, và Bayes estimator.
 >
 >
 >
@@ -165,7 +165,7 @@
 >
 >
 >
-> Và ôn nhanh LOTUS đã học trong Stat110: khi có X \~ f(x), và Y = g(X), thì EY = E\[g(X)\] = ∫g(x)f(x)dx. Áp dụng vào đây:
+> Và ôn nhanh LOTUS đã học trong Stat110: khi có 𝐗 \~ f(x), và Y = g(𝐗), thì EY = E\[g(𝐗)\] = ∫g(x)f(x)dx. Áp dụng vào đây:
 >
 >
 >
@@ -209,7 +209,7 @@
 >
 >
 >
-> Với f(𝐱) = N(𝐱|𝛍, **Λ**inv)
+> Với f(𝐱) = N(𝐱|𝛍, 𝚲⁻¹)
 >
 >
 >
@@ -217,7 +217,7 @@
 >
 >
 >
-> thì f(𝐲) (= ∫f(𝐱,𝐲)d𝐱 = ∫f(𝐱|𝐲)f(𝐲)d𝐱) sẽ = N(𝐲|**Aμ** + 𝐛, 𝐋inv + 𝐀 **Λ**inv 𝐀ᵀ) 
+> thì f(𝐲) (= ∫f(𝐱,𝐲)d𝐱 = ∫f(𝐱|𝐲)f(𝐲)d𝐱) sẽ = N(𝐲|**Aμ** + 𝐛, 𝐋inv + 𝐀 𝚲⁻¹ 𝐀ᵀ) 
 >
 >
 >
@@ -233,7 +233,7 @@
 >
 >
 >
-> (cái này tương ứng với f(𝐱) = N(𝐱|𝛍, **Λ**inv)) với 𝛍 tương ứng 𝐦N, **Λ**inv tương ứng 𝐒N)
+> (cái này tương ứng với f(𝐱) = N(𝐱|𝛍, 𝚲⁻¹)) với 𝛍 tương ứng 𝐦N, 𝚲⁻¹ tương ứng 𝐒N)
 >
 >
 >
@@ -245,11 +245,11 @@
 >
 >
 >
-> ⇒ f(t|𝐭, α, β) theo công thức sẽ là tương ứng với N(t|**Aμ** + 𝐛, 𝐋inv + 𝐀 **Λ**inv 𝐀ᵀ)
+> ⇒ f(t|𝐭, α, β) theo công thức sẽ là tương ứng với N(t|**Aμ** + 𝐛, 𝐋inv + 𝐀 𝚲⁻¹ 𝐀ᵀ)
 >
 >
 >
-> thay 𝐀, 𝐛, 𝛍, 𝐋inv, **Λ**inv vào
+> thay 𝐀, 𝐛, 𝛍, 𝐋inv, 𝚲⁻¹ vào
 >
 >
 >
@@ -368,7 +368,7 @@
 >
 >
 >
-> Xét hình 1, khi ta fit model với dataset chỉ có 1 điểm data:
+> 𝐗ét hình 1, khi ta fit model với dataset chỉ có 1 điểm data:
 >
 >
 >
@@ -440,7 +440,7 @@
 >
 >
 >
-> Xét biết thiên hàm f(x) = 1/β + Φ(x)ᵀ 𝐒1 Φ(x)
+> 𝐗ét biết thiên hàm f(x) = 1/β + Φ(x)ᵀ 𝐒1 Φ(x)
 >
 >
 >
@@ -591,7 +591,7 @@
 >
 >
 >
-> Tuy nhiên, gs đề cập đến việc, ta muốn biết sự tương quan của variance tại các vị trí khác nhau (có nghĩa là, ví dụ như tại x1, variance là vầy, tại x2 variance là vầy, nhưng tương quan của chúng thế nào, vì đây là một dạng thông tin khác, cho biết tương quan giữa variance giữa hai điểm) - giống như ta có hai variable X, Y. Var(X), Var(Y) sẽ cho ta biết về mức biến động của nó quanh mean của mỗi đứa, nhưng covariance Cov(X,Y) sẽ cho biết sự tương quan giữa mức biến động của hai thằng với nhau.
+> Tuy nhiên, gs đề cập đến việc, ta muốn biết sự tương quan của variance tại các vị trí khác nhau (có nghĩa là, ví dụ như tại x1, variance là vầy, tại x2 variance là vầy, nhưng tương quan của chúng thế nào, vì đây là một dạng thông tin khác, cho biết tương quan giữa variance giữa hai điểm) - giống như ta có hai variable 𝐗, Y. Var(𝐗), Var(Y) sẽ cho ta biết về mức biến động của nó quanh mean của mỗi đứa, nhưng covariance Cov(𝐗,Y) sẽ cho biết sự tương quan giữa mức biến động của hai thằng với nhau.
 >
 >
 >
@@ -659,7 +659,7 @@
 >
 >
 >
-> Vậy thì hệ quả là gì: Để hiểu, ta cần hiểu ý nghĩa của covariance matrix, nó tương tự như variance σ² trong normal đơn biến n(μ, σ²) vậy: Khi σ² càng nhỏ, thì cái dạng hình chuông càng nhọn tại μ, xác suất tập trung cao tại đây. Và ý nghĩa của chuyện này là: NẾU TA SAMPLING TỪ DISTRIBUTION NHỌN NÀY, CÁC GIÁ TRỊ SẼ XUẤT HIỆN GIỐNG GIỐNG NHAU (VÀ GIỐNG μ). Ngược lại, nếu σ² lớn, cái xác suất phân tán rộng, nên khi sampling, các giá trị có được sẽ rất khác nhau.
+> Vậy thì hệ quả là gì: Để hiểu, ta cần hiểu ý nghĩa của covariance matrix, nó tương tự như variance σ² trong normal đơn biến n(μ, σ²) vậy: Khi σ² càng nhỏ, thì cái dạng hình chuông càng nhọn tại μ, xác suất tập trung cao tại đây. Và ý nghĩa của chuyện này là: NẾU TA SAMPLING TỪ DISTRIBUTION NHỌN NÀY, CÁC GIÁ TRỊ SẼ 𝐗UẤT HIỆN GIỐNG GIỐNG NHAU (VÀ GIỐNG μ). Ngược lại, nếu σ² lớn, cái xác suất phân tán rộng, nên khi sampling, các giá trị có được sẽ rất khác nhau.
 >
 >
 >
@@ -691,7 +691,7 @@
 >
 >
 >
-> và đi xét covarinance của hai random variable này. Dùng công thức Cov(X,Y) đã học trong Stat110 hay Casella, = E\[(X - EX)(Y - EY)\], ta có:
+> và đi xét covarinance của hai random variable này. Dùng công thức Cov(𝐗,Y) đã học trong Stat110 hay Casella, = E\[(𝐗 - E𝐗)(Y - EY)\], ta có:
 >
 >
 >
@@ -751,7 +751,7 @@
 >
 >
 >
-> Xét cục ở giữa: E(**ww**ᵀ) - E(𝐰) E(𝐰)ᵀ, thì đây chính là định nghĩa của cov(𝐰, 𝐰) hay cov(𝐰), tức covariance matrix (Xem link).
+> 𝐗ét cục ở giữa: E(**ww**ᵀ) - E(𝐰) E(𝐰)ᵀ, thì đây chính là định nghĩa của cov(𝐰, 𝐰) hay cov(𝐰), tức covariance matrix (𝐗em link).
 >
 >
 >
@@ -767,7 +767,7 @@
 >
 >
 >
-> Và kết quả này giúp ta trả lời câu hỏi, Cov(X, Y) sẽ cho biết tương quan của chúng, nếu covariance lớn, thì sẽ biểu hiện xu hướng hai thằng cùng lớn hoặc cùng bé, ví dụ X lớn hơn EX thì Y cũng vậy. Còn ngược lại, nếu nó nhỏ, thì biểu hiện xu hướng một thằng lớn thì thằng kia bé.
+> Và kết quả này giúp ta trả lời câu hỏi, Cov(𝐗, Y) sẽ cho biết tương quan của chúng, nếu covariance lớn, thì sẽ biểu hiện xu hướng hai thằng cùng lớn hoặc cùng bé, ví dụ 𝐗 lớn hơn E𝐗 thì Y cũng vậy. Còn ngược lại, nếu nó nhỏ, thì biểu hiện xu hướng một thằng lớn thì thằng kia bé.
 >
 >
 >
@@ -819,7 +819,7 @@
 >
 >
 >
-> Và do đó, với x1 ≈ Φ(x1)ᵀ 𝐒N Φ(x2) = Cov(Y1, Y2) sẽ luôn là số dương, khiến cho Y1, Y2 đều luôn có xu hướng lớn nhỏ cùng nhau và điều này dẫn tới đồ thị đường màu đỏ y(𝐰, x) = 𝐰ᵀΦ(x) SẼ UỐN LƯỢN, VÌ CÁI SỰ UỐN LƯỢN NÀY CHÍNH LÀ HỆ QỦA VIỆC VIỆC HAI ĐIỂM X GẦN NHAU SẼ CÓ XU HƯỚNG CÓ GIÁ TRỊ HÀM SỐ GIỐNG NHAU, NẾU KHÔNG, ĐỒ THỊ SẼ GIẬT CỤC NHƯ RĂNG CƯA VẬY.
+> Và do đó, với x1 ≈ Φ(x1)ᵀ 𝐒N Φ(x2) = Cov(Y1, Y2) sẽ luôn là số dương, khiến cho Y1, Y2 đều luôn có xu hướng lớn nhỏ cùng nhau và điều này dẫn tới đồ thị đường màu đỏ y(𝐰, x) = 𝐰ᵀΦ(x) SẼ UỐN LƯỢN, VÌ CÁI SỰ UỐN LƯỢN NÀY CHÍNH LÀ HỆ QỦA VIỆC VIỆC HAI ĐIỂM 𝐗 GẦN NHAU SẼ CÓ 𝐗U HƯỚNG CÓ GIÁ TRỊ HÀM SỐ GIỐNG NHAU, NẾU KHÔNG, ĐỒ THỊ SẼ GIẬT CỤC NHƯ RĂNG CƯA VẬY.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
