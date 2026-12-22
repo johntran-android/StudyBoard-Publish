@@ -90,7 +90,7 @@
 >
 >
 >
-> Xét exp \[ln f(Φ|𝒞k)\] = exp \[ln \[c(𝚺) exp(-(1/2)(Φ-𝛍k)ᵀ𝚺⁻¹(Φ-𝛍k)\]\]
+> 𝐗ét exp \[ln f(Φ|𝒞k)\] = exp \[ln \[c(𝚺) exp(-(1/2)(Φ-𝛍k)ᵀ𝚺⁻¹(Φ-𝛍k)\]\]
 >
 >
 >
@@ -233,7 +233,7 @@
 >
 >
 >
-> Xét ∂/∂ak yk:
+> 𝐗ét ∂/∂ak yk:
 >
 >
 >
@@ -277,7 +277,7 @@
 >
 >
 >
-> Xét ∂/∂aj yk, với j ≠ k:
+> 𝐗ét ∂/∂aj yk, với j ≠ k:
 >
 >
 >
@@ -353,7 +353,7 @@
 >
 >
 >
-> Viết lại cái khung của bài toán point estimation tham số θ của sample X1,...Xn iid \~ f(x|θ). Ta sẽ đi tìm θ sao cho maximize hàm likelihood L(θ|𝐱), mang ý nghĩa là độ hợp lý của θ khi quan sát thấy giá trị của 𝐗 là bằng 𝐱, và giá trị hàm L(θ|𝐱) theo định nghĩa = f(𝐱|θ) = f(x1,x2..xn|θ), nhờ tính independent của X1,...Xn, = Πi f(xi|θ).
+> Viết lại cái khung của bài toán point estimation tham số θ của sample 𝐗1,...𝐗n iid \~ f(x|θ). Ta sẽ đi tìm θ sao cho maximize hàm likelihood L(θ|𝐱), mang ý nghĩa là độ hợp lý của θ khi quan sát thấy giá trị của 𝐗 là bằng 𝐱, và giá trị hàm L(θ|𝐱) theo định nghĩa = f(𝐱|θ) = f(x1,x2..xn|θ), nhờ tính independent của 𝐗1,...𝐗n, = Πi f(xi|θ).
 >
 >
 >
@@ -560,7 +560,7 @@
 >
 >
 >
-> Xét Σk=1:K ∂/∂𝐰j  \[tnk ln(ynk)\]
+> 𝐗ét Σk=1:K ∂/∂𝐰j  \[tnk ln(ynk)\]
 >
 >
 >
@@ -630,7 +630,7 @@
 >
 >
 >
-> Xét Σk=1:K tk 𝐈kj = t1 𝐈1j + t2 𝐈2j + ... tj 𝐈jj + = t1 × 0 + t2 × 0 + ...tj × 1 = tj
+> 𝐗ét Σk=1:K tk 𝐈kj = t1 𝐈1j + t2 𝐈2j + ... tj 𝐈jj + = t1 × 0 + t2 × 0 + ...tj × 1 = tj
 >
 >
 >
@@ -900,7 +900,7 @@
 >
 >
 >
-> Xét \[∂/∂𝐰k (ynj - tnj) Φn\]
+> 𝐗ét \[∂/∂𝐰k (ynj - tnj) Φn\]
 >
 >
 >
