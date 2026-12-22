@@ -1,6 +1,6 @@
 # 2.3.1 Conditional Gaussian
 
-📊 **Progress:** `6` Notes | `7` Screenshots | `5` AI Reviews
+📊 **Progress:** `6` Notes | `7` Screenshots | `6` AI Reviews
 
 ---
 
@@ -40,11 +40,11 @@
 >
 >
 >
-> Lấy ví dụ ta sẽ xét random vector 𝐗 có D-dimensions, dĩ nhiên có nghĩa là ta có D random variable X1,...XD. Và 𝐗 \~ Normal(𝛍, **Σ**), tức X1,...XD có joint distribution là Normal(𝛍, **Σ**).
+> Lấy ví dụ ta sẽ xét random vector 𝐗 có D-dimensions, dĩ nhiên có nghĩa là ta có D random variable 𝐗1,...𝐗D. Và 𝐗 \~ Normal(𝛍, **Σ**), tức 𝐗1,...𝐗D có joint distribution là Normal(𝛍, **Σ**).
 >
 >
 >
-> Sau đó, ta mới tách random vector 𝐗 thành **Xa** và **Xb**, với **Xa** là M phần tử đầu tiên của 𝐗, **Xb** là phần còn lại. Dĩ nhiên **Xa** là M-dimensinal random variable vector và **Xb** là D-M dimensional random variables vector.
+> Sau đó, ta mới tách random vector 𝐗 thành **𝐗a** và **𝐗b**, với **𝐗a** là M phần tử đầu tiên của 𝐗, **𝐗b** là phần còn lại. Dĩ nhiên **𝐗a** là M-dimensinal random variable vector và **𝐗b** là D-M dimensional random variables vector.
 >
 >
 >
@@ -52,11 +52,11 @@
 >
 >
 >
-> Suy ngẫm chút xíu: Vì sao 𝐗 = \[**Xa**; **Xb**\] thì 𝛍 = \[**μa; μb**\] và **Σ =** \[**Σaa Σab; Σba Σbb**\]
+> Suy ngẫm chút xíu: Vì sao 𝐗 = \[**𝐗a**; **𝐗b**\] thì 𝛍 = \[**μa; μb**\] và **Σ =** \[**Σaa Σab; Σba Σbb**\]
 >
 >
 >
-> 𝛍 là location của distribution Normal(𝛍, **Σ**), và ta đã chứng minh nó chính là mean của X: E𝐗 = 𝛍, nên khi X tách ra thành Xa và Xb, để 𝐗 = \[**Xa**; **Xb**\] thì EX dĩ nhiên cũng tách thành E\[**Xa**; **Xb**\] = \[E(**Xa**); E(**Xb**)\] và người ta đặt E(**Xa**) là **μa**, E(**Xa**) là **μb**. Nên 𝛍 = \[**μa; μb**\]
+> 𝛍 là location của distribution Normal(𝛍, **Σ**), và ta đã chứng minh nó chính là mean của 𝐗: E𝐗 = 𝛍, nên khi 𝐗 tách ra thành 𝐗a và 𝐗b, để 𝐗 = \[**𝐗a**; **𝐗b**\] thì E𝐗 dĩ nhiên cũng tách thành E\[**𝐗a**; **𝐗b**\] = \[E(**𝐗a**); E(**𝐗b**)\] và người ta đặt E(**𝐗a**) là **μa**, E(**𝐗a**) là **μb**. Nên 𝛍 = \[**μa; μb**\]
 >
 >
 >
@@ -95,15 +95,28 @@
 <p align="center"><kbd><img src="assets/9murfka4f98.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Tiếp, gs nói rằng trong nhiều tình huống ta sẽ thấy làm việc với inverse của covariance **Σ** thì tiện hơn **Σ**, ta đặt nó là **Λ**. Dĩ nhiên **Λ** cũng đối xứng. Và ta gọi nó là **precision matrix**.
+> Tiếp, gs nói rằng trong nhiều tình huống ta sẽ thấy làm việc với inverse của covariance **Σ** thì tiện hơn **Σ**, ta đặt nó là 𝚲. Dĩ nhiên 𝚲 cũng đối xứng. Và ta gọi nó là **precision matrix**.
 >
 >
 >
-> Và với việc 𝐗 = \[**Xa**; **Xb**\], **Λ** cũng tách thành \[**Λaa Λab; Λba Λbb**\] 
+> Và với việc 𝐗 = \[**𝐗a**; **𝐗b**\], 𝚲 cũng tách thành \[𝚲**aa** 𝚲**ab;** 𝚲**ba** 𝚲**bb**\]
 >
 >
 >
-> Một chú ý là chưa chắc **Λaa, và Λbb đã là inverse của Σaa, Σbb.**
+> Một chú ý là chưa chắc 𝚲**aa, và** 𝚲**bb đã là inverse của Σaa, Σbb.**
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú tóm tắt rất chính xác các khái niệm then chốt về ma trận precision và dạng phân khối của nó. Điểm lưu ý quan trọng về mối quan hệ giữa các khối nghịch đảo cũng được nắm bắt tốt.
+>
+> **✓ Strengths**
+> - Nắm rõ định nghĩa ma trận precision là nghịch đảo của ma trận hiệp phương sai và tính chất đối xứng của nó.
+> - Hiểu đúng cảnh báo quan trọng trong sách: khối ma trận con của ma trận precision nói chung không phải là nghịch đảo của khối ma trận con tương ứng trong ma trận hiệp phương sai.
+>
+> **💡 Deeper notes**
+> - Từ tính chất đối xứng của ma trận nghịch đảo, ta có $\Lambda_{aa}$ và $\Lambda_{bb}$ đối xứng, còn $\Lambda_{ab}^T = \Lambda_{ba}$.
+> - Thực tế $\Lambda_{aa} = (\Sigma_{aa} - \Sigma_{ab}\Sigma_{bb}^{-1}\Sigma_{ba})^{-1}$ (nghịch đảo bù Schur), và $\Lambda_{aa} = \Sigma_{aa}^{-1}$ chỉ xảy ra khi và chỉ khi hai biến không tương quan ($\Sigma_{ab} = 0$).
 
 <br>
 
@@ -123,7 +136,7 @@
 >
 >
 >
-> Mình nghĩ cái này đơn giản chỉ là gs đang nói đến định nghĩa của conditional distribution. Ta biết theo định nghĩa, giả sử ta có hai random variable X, Y: thì fX|Y(x|y) = fX,Y(x, y) / fY(y). Áp dụng với trường hợp này, ta có f(**xa**|**xb**) = f(**xa**, **xb**) / f(**xb**). Thì như vậy nếu ta có joint pdf của f(**xa**, **xb**) với evaluate tại **xb** (tức là joint pdf **Xa**, **Xb**, cũng là pdf của 𝐗, f(**xa**, **xb**) chỉ là hàm theo **xa**) và chia nó f(**xb**) là joint pdf của **Xb** tại **xb**, thì ta sẽ có conditional pdf của **xa** given **xb**. Và cái bước chia cho f(**xb**) này chính là bước normalizing the resulting expression mà gs Bishop nói đến.
+> Mình nghĩ cái này đơn giản chỉ là gs đang nói đến định nghĩa của conditional distribution. Ta biết theo định nghĩa, giả sử ta có hai random variable 𝐗, Y: thì f𝐗|Y(x|y) = f𝐗,Y(x, y) / fY(y). Áp dụng với trường hợp này, ta có f(**xa**|**xb**) = f(**xa**, **xb**) / f(**xb**). Thì như vậy nếu ta có joint pdf của f(**xa**, **xb**) với evaluate tại **xb** (tức là joint pdf **𝐗a**, **𝐗b**, cũng là pdf của 𝐗, f(**xa**, **xb**) chỉ là hàm theo **xa**) và chia nó f(**xb**) là joint pdf của **𝐗b** tại **xb**, thì ta sẽ có conditional pdf của **xa** given **xb**. Và cái bước chia cho f(**xb**) này chính là bước normalizing the resulting expression mà gs Bishop nói đến.
 >
 >
 >
@@ -135,11 +148,11 @@
 >
 >
 >
-> Xét cái quaratic form: -(1/2)(𝐱-𝛍)ᵀ **𝚺⁻¹** (𝐱-𝛍)
+> 𝐗ét cái quaratic form: -(1/2)(𝐱-𝛍)ᵀ **𝚺⁻¹** (𝐱-𝛍)
 >
 >
 >
-> = -(1/2)(𝐱-𝛍)ᵀ **Λ** (𝐱-𝛍)
+> = -(1/2)(𝐱-𝛍)ᵀ 𝚲 (𝐱-𝛍)
 >
 >
 >
