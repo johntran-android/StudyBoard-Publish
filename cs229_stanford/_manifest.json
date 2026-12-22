@@ -1,6 +1,6 @@
 {
   "title": "CS229_Stanford",
-  "publishedAt": 1797559860902,
+  "publishedAt": 1797982388883,
   "sections": [
     {
       "title": "📋 Overview",
@@ -17,13 +17,28 @@
     {
       "title": "2 Classification and logistic regression",
       "path": "cs229_stanford/2_classification_and_logistic_regression.md",
+      "noteCount": 2,
+      "imageCount": 11
+    },
+    {
+      "title": "Ps1",
+      "path": "cs229_stanford/ps1.md",
       "noteCount": 1,
-      "imageCount": 8
+      "imageCount": 2
     }
   ],
-  "totalNotes": 11,
-  "totalImages": 42,
+  "totalNotes": 13,
+  "totalImages": 47,
   "videos": [
+    {
+      "id": "2ggYVk3DoDo",
+      "title": "Làm sao xây dựng hàm likelihood từ phân phối Bernoulli?",
+      "uploadedAt": 1797979796084,
+      "at": [
+        "2.1 Logistic regression",
+        "2 Classification and logistic regression"
+      ]
+    },
     {
       "id": "sePt1jQv8pE",
       "title": "Tại sao hàm sigmoid xuất hiện tự nhiên trong logistic regression?",
