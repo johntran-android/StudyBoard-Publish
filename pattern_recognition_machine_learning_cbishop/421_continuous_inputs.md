@@ -50,7 +50,7 @@
 >
 >
 >
-> Xét bài toán K=2 trước, với 4.57 và 4.57, tức f(𝒞1|𝐱) = σ(a) và a = ln \[f(𝐱|𝒞1)f(𝒞1)/f(𝐱|𝒞2)f(𝒞2)\], ta có:
+> 𝐗ét bài toán K=2 trước, với 4.57 và 4.57, tức f(𝒞1|𝐱) = σ(a) và a = ln \[f(𝐱|𝒞1)f(𝒞1)/f(𝐱|𝒞2)f(𝒞2)\], ta có:
 >
 >
 >
@@ -66,7 +66,7 @@
 >
 >
 >
-> Xét cục f(𝐱|𝒞1)/f(𝐱|𝒞2), thế pdf ở trên vô, các term 1, 2 sẽ triệt tiêu nhau (do có cùng covariance, tức 𝚺 bằng nhau) chỉ còn: 
+> 𝐗ét cục f(𝐱|𝒞1)/f(𝐱|𝒞2), thế pdf ở trên vô, các term 1, 2 sẽ triệt tiêu nhau (do có cùng covariance, tức 𝚺 bằng nhau) chỉ còn: 
 >
 >
 >
@@ -424,7 +424,7 @@
 >
 >
 >
-> Xét tử số: exp\[-(1/2)(𝐱-𝛍k)ᵀ𝚺⁻¹(𝐱-𝛍k)\] f(𝒞k)
+> 𝐗ét tử số: exp\[-(1/2)(𝐱-𝛍k)ᵀ𝚺⁻¹(𝐱-𝛍k)\] f(𝒞k)
 >
 >
 >
