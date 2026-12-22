@@ -70,31 +70,31 @@
 >
 >
 >
-> X random variable rời rạc x1, x2, x3. P(X=x)
+> 𝐗 random variable rời rạc x1, x2, x3. P(𝐗=x)
 >
 >
 >
-> E\[X\] = P(X=x1)x1 + P(X=x2)x2 + P(X=x3)x3 = Σi xi P(X=xi)
+> E\[𝐗\] = P(𝐗=x1)x1 + P(𝐗=x2)x2 + P(𝐗=x3)x3 = Σi xi P(𝐗=xi)
 >
 >
 >
-> E\[X\] = ∫xfX(x)dx
+> E\[𝐗\] = ∫xf𝐗(x)dx
 >
 >
 >
-> Y = g(X) Nếu có fY(y) EY = ∫yfY(y)dy
+> Y = g(𝐗) Nếu có fY(y) EY = ∫yfY(y)dy
 >
 >
 >
-> LOTUS: EY = ∫g(x)fX(x)dx
+> LOTUS: EY = ∫g(x)f𝐗(x)dx
 >
 >
 >
-> X,Y. joint f(x,y)
+> 𝐗,Y. joint f(x,y)
 >
 >
 >
-> Z = g(X,Y). ví dụ g(x,y) = xy
+> Z = g(𝐗,Y). ví dụ g(x,y) = xy
 >
 >
 >
@@ -284,7 +284,7 @@
 >
 >
 >
-> Xét hàm d/dξ y(𝐬(𝐱, ξ)), như trên đã có = ∇y(𝐬(𝐱, ξ))ᵀ\[d/dξ 𝐬(𝐱, ξ)\]
+> 𝐗ét hàm d/dξ y(𝐬(𝐱, ξ)), như trên đã có = ∇y(𝐬(𝐱, ξ))ᵀ\[d/dξ 𝐬(𝐱, ξ)\]
 >
 >
 >
@@ -372,7 +372,7 @@
 >
 >
 >
-> Xét \[A + ξB + ξ² C + O(ξ³)\]², khai triển ra ta có A² + 2ABξ + (B² + 2AC)ξ² + O(ξ³)
+> 𝐗ét \[A + ξB + ξ² C + O(ξ³)\]², khai triển ra ta có A² + 2ABξ + (B² + 2AC)ξ² + O(ξ³)
 >
 >
 >
@@ -388,7 +388,7 @@
 >
 >
 >
-> Xét ∫\[(1/2)A² + ABξ + ((1/2)B² + AC)ξ² + O(ξ³)\] p(ξ)dξ
+> 𝐗ét ∫\[(1/2)A² + ABξ + ((1/2)B² + AC)ξ² + O(ξ³)\] p(ξ)dξ
 >
 >
 >
@@ -547,7 +547,7 @@
 >
 > ---
 >
-> Xét ∫\[(y(𝐱) - t) p(t|𝐱)dt\]
+> 𝐗ét ∫\[(y(𝐱) - t) p(t|𝐱)dt\]
 >
 >
 >
