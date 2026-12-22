@@ -88,7 +88,7 @@
 >
 >
 >
-> X discrete {x1,x2,x3}, E\[X\] = weighted average = P(X=x1)x1 + P(X=x2)x2 + P(X=x3)x3
+> 𝐗 discrete {x1,x2,x3}, E\[𝐗\] = weighted average = P(𝐗=x1)x1 + P(𝐗=x2)x2 + P(𝐗=x3)x3
 >
 >
 >
@@ -258,7 +258,7 @@
 >
 >
 >
-> Nhưng ở đây, data set là các cặp (vector 𝐱1, VECTOR target 𝐭1), (𝐱2, 𝐭2),....Với 𝐭1, 𝐭2,... là vector one-hot vector, ví dụ 𝐭1 = (0,1,0,...0)ᵀ nếu như giá trị quan sát được của loại của 𝐱1 là class 𝒞2. Và vì vậy, ta gom các vector 𝐭1,𝐭2...𝐭N lại thành MATRIX 𝐓 có các hàng là 𝐭1ᵀ, 𝐭2ᵀ,...
+> Nhưng ở đây, data set là các cặp (vector 𝐱1, VECTOR target 𝐭1), (𝐱2, 𝐭2),....Với 𝐭1, 𝐭2,... là vector one-hot vector, ví dụ 𝐭1 = (0,1,0,...0)ᵀ nếu như giá trị quan sát được của loại của 𝐱1 là class 𝒞2. Và vì vậy, ta gom các vector 𝐭1,𝐭2...𝐭N lại thành MATRI𝐗 𝐓 có các hàng là 𝐭1ᵀ, 𝐭2ᵀ,...
 >
 >
 >
@@ -708,7 +708,7 @@
 >
 >
 >
-> Nói nhanh: Bài toán point estimation là bài toán mà ta có obsered data của random sample X1, X2,...XN iid, và Xi \~ f(x|θ). Mục tiêu là đi tìm một point estimator của θ, bản chất là một hàm θ(𝐗). Thì một cách làm thông thường của trường phái Classic là: Đi tìm θ để maximize hàm likelihood L(θ|𝐱), và kết quả ta sẽ có hàm W(𝐗), hay với MLE ta dùng θ̂\_ml(𝐗) = argmax\_Θ L(θ|𝐗). Và ý nghĩa của nó là, với data quan sát được của X bỏ vào, thì hàm này sẽ lấy ra cho ta giá trị của θ có độ hợp lí cao nhất. Và hàm likelihood thì được định nghĩa chính là có giá trị bằng joint pdf của 𝐗 tại 𝐱 dựa trên tham số θ: L(θ|𝐱) = f(𝐱|θ)
+> Nói nhanh: Bài toán point estimation là bài toán mà ta có obsered data của random sample 𝐗1, 𝐗2,...𝐗N iid, và 𝐗i \~ f(x|θ). Mục tiêu là đi tìm một point estimator của θ, bản chất là một hàm θ(𝐗). Thì một cách làm thông thường của trường phái Classic là: Đi tìm θ để maximize hàm likelihood L(θ|𝐱), và kết quả ta sẽ có hàm W(𝐗), hay với MLE ta dùng θ̂\_ml(𝐗) = argmax\_Θ L(θ|𝐗). Và ý nghĩa của nó là, với data quan sát được của 𝐗 bỏ vào, thì hàm này sẽ lấy ra cho ta giá trị của θ có độ hợp lí cao nhất. Và hàm likelihood thì được định nghĩa chính là có giá trị bằng joint pdf của 𝐗 tại 𝐱 dựa trên tham số θ: L(θ|𝐱) = f(𝐱|θ)
 >
 >
 >
