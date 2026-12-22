@@ -1,6 +1,6 @@
 # 3.5 Evidence Approximation
 
-📊 **Progress:** `6` Notes | `6` Screenshots | `5` AI Reviews
+📊 **Progress:** `6` Notes | `7` Screenshots | `6` AI Reviews
 
 ---
 
@@ -8,20 +8,20 @@
 
 ### 🗺️ Bản đồ mục này
 
-**6 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+**6 note · 1 video** — mỗi video thường giảng vài note liền nhau, bắt đầu ở note có ▶. Bấm tên note để nhảy tới.
 
-| # | Ghi chú |
-|:-:|:--|
-| | **Section 3.5 — Introduction to the evidence approximation** · Mục 3.5 — Mở đầu về xấp xỉ evidence |
-| 1 | [Section 3.5 — motivation: limitations of fixed hyperparameters in Bayesian regression](#node-b9cf3zb)<br><sub>Mục 3.5 — động lực: giới hạn của siêu tham số cố định trong hồi quy Bayesian</sub> |
-| | **Evidence approximation framework** · Khuôn khổ xấp xỉ evidence |
-| 2 | [Evidence framework — step (1/3): fully Bayesian predictive distribution](#node-0sy5yof)<br><sub>Khuôn khổ evidence — bước (1/3): phân phối dự đoán Bayesian đầy đủ</sub> |
-| 3 | [Evidence framework — step (2/3): approximation via sharply peaked posterior](#node-emrqua3)<br><sub>Khuôn khổ evidence — bước (2/3): xấp xỉ qua hậu nghiệm có đỉnh nhọn</sub> |
-| 4 | [Evidence framework — step (3/3): point estimation of hyperparameters via evidence](#node-8npf22g)<br><sub>Khuôn khổ evidence — bước (3/3): ước lượng điểm siêu tham số qua evidence</sub> |
-| | **Full marginalization with conjugate priors** · Tích phân hoàn toàn với tiền nghiệm liên hợp |
-| 5 | [Full marginalization — comparison: gamma priors and Laplace approximation](#node-cq897a6)<br><sub>Tích phân hoàn toàn — so sánh: tiền nghiệm Gamma và xấp xỉ Laplace</sub> |
-| | **Maximizing the evidence function** · Cực đại hóa hàm evidence |
-| 6 | [Evidence maximization — methods: analytical optimization versus EM algorithm](#node-x5m4676)<br><sub>Cực đại hóa evidence — phương pháp: tối ưu hóa giải tích so với thuật toán EM</sub> |
+| # | Ghi chú | Video |
+|:-:|:--|:--|
+| | **Section 3.5 — Introduction to the evidence approximation** · Mục 3.5 — Mở đầu về xấp xỉ evidence | |
+| 1 | [Section 3.5 — motivation: limitations of fixed hyperparameters in Bayesian regression](#node-b9cf3zb)<br><sub>Mục 3.5 — động lực: giới hạn của siêu tham số cố định trong hồi quy Bayesian</sub> | [▶ Video 1](https://youtu.be/ycaqhgLsrg8)<br><sub>Tại sao không thể tích phân hoàn toàn theo alpha và beta?</sub> |
+| | **Evidence approximation framework** · Khuôn khổ xấp xỉ evidence | |
+| 2 | [Evidence framework — step (1/3): fully Bayesian predictive distribution](#node-0sy5yof)<br><sub>Khuôn khổ evidence — bước (1/3): phân phối dự đoán Bayesian đầy đủ</sub> |  |
+| 3 | [Evidence framework — step (2/3): approximation via sharply peaked posterior](#node-emrqua3)<br><sub>Khuôn khổ evidence — bước (2/3): xấp xỉ qua hậu nghiệm có đỉnh nhọn</sub> |  |
+| 4 | [Evidence framework — step (3/3): point estimation of hyperparameters via evidence](#node-8npf22g)<br><sub>Khuôn khổ evidence — bước (3/3): ước lượng điểm siêu tham số qua evidence</sub> |  |
+| | **Full marginalization with conjugate priors** · Tích phân hoàn toàn với tiền nghiệm liên hợp | |
+| 5 | [Full marginalization — comparison: gamma priors and Laplace approximation](#node-cq897a6)<br><sub>Tích phân hoàn toàn — so sánh: tiền nghiệm Gamma và xấp xỉ Laplace</sub> |  |
+| | **Maximizing the evidence function** · Cực đại hóa hàm evidence | |
+| 6 | [Evidence maximization — methods: analytical optimization versus EM algorithm](#node-x5m4676)<br><sub>Cực đại hóa evidence — phương pháp: tối ưu hóa giải tích so với thuật toán EM</sub> |  |
 
 ---
 
@@ -34,13 +34,13 @@
 ## Section 3.5 — motivation: limitations of fixed hyperparameters in Bayesian regression
 <sub>Mục 3.5 — động lực: giới hạn của siêu tham số cố định trong hồi quy Bayesian</sub>
 
+> ▶ **Video 1/1** bắt đầu ở note này (note 1/6) · không còn video nào bắt đầu ở phía dưới · [🗺️ Bản đồ](#ban-do)
+
 <p align="center"><kbd><img src="assets/qjaliil2od.png" width="80%"></kbd></p>
 
+<p align="center"><kbd><img src="assets/dgmom608noo.png" width="80%"></kbd></p>
+
 > [!NOTE]
-> Hiểu đại ý như sau:
->
->
->
 > Có thể tóm tắt nhanh vài ý chính: Khi tiếp cận bài toán regression theo Bayesian approach, ta sẽ coi tham số 𝐰 như random variable, sau đó, chọn prior distribution f(𝐰) (ví dụ f(𝐰|α) là normal(0, (1/α)𝐈) và dùng Bayes theorem xây dựng posterior distribution f(𝐰|𝒟) (ví dụ ra một normal distribution). Để rồi, nếu theo Bayesian "nửa mùa", ta sẽ lấy một point estimate của 𝐰 từ posterior (ví dụ dùng 𝐰 có posterior probability cao nhất, 𝐰MAP) để gắn vào hàm prediction y(𝐰, 𝐱). Hoặc làm Bayesian "hoàn toàn", thì ta marginalizing f(t|x, 𝐰, 𝒟) over w theo posterior distribution của, để có predictive distribution f(t|𝐱, 𝒟) không còn phụ thuộc 𝐰 nữa. Vậy thì có thể thấy, trong quá trình đó ta cũng đã đặt ra giả định về prior distribution của 𝐰, cụ thể là dạng của nó và (siêu) tham số α.
 >
 >
@@ -58,20 +58,158 @@
 >
 >
 > Do đó ở đây, ta sẽ thảo luận một hướng, trong đó ta sẽ làm theo lối XẤP XỈ HÓA. Và ý tưởng cũng đơn giản, giống như khi ta không marginalizing over mọi 𝐰, để có predictive distribution, thì ta có thể làm theo lối xấp xỉ bằng cách dùng 𝐰 có posterior distribution cao nhất rồi lắp vào hàm prediction mà ta nói là làm theo kiểu nửa mùa ở trên. Thì đây cũng vậy, ta không marginalizing over mọi α, β. Thì ta chọn point estimate α, β theo tiêu chí nào đó, Và cụ thể là: maximize marginal likelihood (và cách làm này có vài tên khác như empirical Bayes, ....)
+>
+>
+>
+> ---
+>
+>
+>
+> Phần ghi chú trong video:
+>
+>
+>
+> Linear regression model:
+>
+>
+>
+> (𝐱1, t1), (𝐱2, t2), ...(𝐱n, tn)
+>
+>
+>
+> Set các assupmtions:
+>
+>
+>
+> 𝐱1, 𝐱2...là các vector mang giá trị đã biết 𝐗
+>
+>
+>
+> 𝐭 = t1, t2,....là giá trị quan sát được của các random variables T1, T2,....Tn (conditional independent) độc lập
+>
+>
+>
+> 𝒟 = (𝐭, 𝐗)
+>
+>
+>
+> Conditional normal: 𝐰, β
+>
+>
+>
+> Ti \~ 𝒩(μ(𝐱i), 1/β), μ(𝐱i) = 𝐰ᵀφ(𝐱i)
+>
+>
+>
+> Frequentist: Coi 𝐰, β fixed & unknown.
+>
+>
+>
+> Maximum Likelihood Estimation: 𝐰ML, βML là giá trị khiến maximize L(𝐰, β|𝒟)
+>
+>
+>
+> Bayesian: Coi 𝐰, β là biến ngẫu nhiên.
+>
+>
+>
+> Chọn prior distribution của 𝐰: 𝒩(𝟎, (1/α) 𝐈)
+>
+>
+>
+> Chọn prior distribution của β: p(β)
+>
+>
+>
+> Chọn prior distribution của α: p(α)
+>
+>
+>
+> Dựa trên Bayes, xây dựng posterior distribution.
+>
+>
+>
+> p(𝐰|𝐭,𝐗) = p(𝐭|𝐰,𝐗)p(𝐰|α)/p(𝐭|𝐗,α,β)
+>
+>
+>
+> p(𝐰|𝐭) ∝ p(𝐭|𝐰)p(𝐰|α)
+>
+>
+>
+> Trong video mình viết là:
+>
+>
+>
+> p(β|𝐭)∝ p(𝐭|β)p(β)
+>
+>
+>
+> p(α|𝐭)∝ p(𝐭|α)p(α)
+>
+>
+>
+> Nhưng phải **đính chính** rằng, nói cho chính xác thì phải xây dựng joint distribution của α, β: p(α, β|𝐭), nhưng ý chính là, phải làm cho cả α, β thì mới là "fully Bayesian"
+>
+>
+>
+> p(t|𝐱,𝐰,β) = 𝒩(t|μ(𝐱), 1/β) = 1/√\[2π(β⁻¹)\] exp\[-(t-𝐰ᵀφ(𝐱))²/2β⁻¹\]
+>
+>
+>
+> Frequentist: p(t|𝐱,𝐰ML,βML) = 1/√2π(β⁻¹) exp\[-(t-𝐰MLᵀφ(𝐱))²/2(βML)⁻¹\]
+>
+>
+>
+> Bayesian: p(𝐰|𝐭)
+>
+>
+>
+> Decision theory: Inference - Prediction
+>
+>
+>
+> 𝐱, t = E\[T|𝐱\]
+>
+>
+>
+> Frequentist: E\[T|𝐱\] = 𝐰MLᵀφ(𝐱)
+>
+>
+>
+> Bayesian cách 1: E\[T|𝐱\] = 𝐰MAPᵀφ(𝐱)
+>
+>
+>
+> Bayesian cách 2: p(t|𝐱,β,α) = ∫p(t|𝐱,𝐰,β)p(𝐰|𝒟,α,β) d𝐰
+>
+>
+>
+> p(t|𝐱,α) = ∫p(t|𝐱,β,α)p(β|𝐭)dβ
+>
+>
+>
+> p(t|𝐱) = ∫p(t|𝐱,α)p(α|𝐭) dα
+>
+>
+>
+> p(t|𝐱) = ∫∫∫p(t|𝐱,𝐰,β) p(𝐰|𝐭,α,β) p(α,β|𝐭) d𝐰dβdα
+
+📹 [Xem video trên YouTube](https://youtu.be/ycaqhgLsrg8)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
 >
-> Ghi chú thể hiện sự thấu hiểu rất tốt bản chất của phương pháp Evidence Approximation và cách tiếp cận Bayesian từ cấp độ tham số đến siêu tham số.
+> Ghi chú thể hiện sự hiểu biết rất sâu sắc và rõ ràng về bản chất của phương pháp Bayesian đầy đủ (fully Bayesian), lý do dẫn đến tính bất khả quy (intractability), và động lực hình thành xấp xỉ bằng chứng (evidence approximation / empirical Bayes).
 >
 > **✓ Strengths**
-> - Nắm rất vững sự khác biệt giữa Bayesian đầy đủ (marginalizing) và ước lượng điểm (MAP/point estimate).
-> - Hiểu chính xác bản chất vì sao phải dùng xấp xỉ: việc lấy tích phân đồng thời trên cả tham số w và các siêu tham số α, β là không khả thi về mặt giải tích (analytically intractable).
-> - Nhận diện đúng kỹ thuật cốt lõi: tối đa hóa hàm marginal likelihood (evidence) để chọn giá trị cho siêu tham số α, β.
+> - Nắm rất vững sự khác biệt giữa ước lượng điểm (Frequentist ML, Bayesian MAP), tích phân biên (marginalization) từng phần và marginalization toàn phần.
+> - Giải thích chính xác vì sao Bishop gọi việc cố định alpha, beta là chưa fully Bayesian và việc tối đa hóa marginal likelihood (evidence) là một dạng xấp xỉ điểm cho siêu tham số.
+> - Tự phát hiện và đính chính chuẩn xác về việc cần xây dựng phân phối đồng thời p(alpha, beta|t) thay vì xét rời rạc từng siêu tham số khi làm fully Bayesian.
 >
 > **💡 Deeper notes**
-> - Một điểm thú vị được sách nhấn mạnh là ta có thể giải tích phân giải tích riêng lẻ trên w HOẶC riêng lẻ trên các siêu tham số, nhưng chỉ khi lấy tích phân đồng thời trên cả hai nhóm biến thì mới bị analytically intractable.
-> - Cần lưu ý sự khác biệt giữa MAP của w và Evidence Approximation: trong Evidence Approximation, tham số w vẫn được tích phân triệt để (fully integrated out) để tạo ra marginal likelihood p(D|α, β), chứ không bị ước lượng điểm như trong MAP thông thường.
+> - Sách của Bishop có một chi tiết kỹ thuật thú vị: ta có thể tích phân giải tích riêng biệt theo w (khi cố định alpha, beta) HOẶC tích phân riêng theo hyperparameters (nếu dùng conjugate priors thích hợp), nhưng không thể lấy tích phân giải tích đồng thời trên toàn bộ các biến này.
+> - Việc tối đa hóa marginal likelihood p(t|alpha, beta) để tìm alpha, beta thực chất tương đương với MAP trên siêu tham số dưới giả định prior p(alpha, beta) là phân phối đều (flat prior).
 
 <br>
 
@@ -275,7 +413,7 @@
 >
 >
 >
-> Và nếu lờ 𝐱, **X cho gọn** đi như cách gs Bishop làm, thì nó ra f(t|𝐭,α,β) chính là cái predictive distribution 3.57 (xem link), nhưng ta biết đầy đủ của nó phải là f(t|𝐭,𝐱,β,α,𝐗).
+> Và nếu lờ 𝐱, **𝐗 cho gọn** đi như cách gs Bishop làm, thì nó ra f(t|𝐭,α,β) chính là cái predictive distribution 3.57 (xem link), nhưng ta biết đầy đủ của nó phải là f(t|𝐭,𝐱,β,α,𝐗).
 >
 >
 >
@@ -343,12 +481,20 @@
 >
 >
 >
-> Và với ở đây ta cũng có thể có một thắc mắc, rằng gọi f(α,β|𝐭,𝐗) (hay như ông Bishop bỏ đi X, là p(α,β|𝐭)) mà ông gọi là HYPER-PRIOR, tức hyperparameter prior distribution của α, β. Mình cho là không đúng, vì nó rõ ràng là posterior distribution (giống như f(𝐰|𝐭,α,β,𝐗) vậy). Do đó mình đoán phải hiểu cái hyper-prior không phải là nói về f(α,β|𝐭,𝐗) hay p(α,β|𝐭), mà cái này là hyper-posterior. Còn ông Bishop nói vậy là ý là, "à nếu ta cũng coi α, β là random variable có prior distribution f(α,β) và dùng Bayes rule để derive posterior cho nó f(α,β|𝐭,𝐗), thì ta sẽ marginalizing over cả α và β theo posterior distribution này để có 3.74.
+> Và với ở đây ta cũng có thể có một thắc mắc, rằng gọi f(α,β|𝐭,𝐗) (hay như ông Bishop bỏ đi 𝐗, là p(α,β|𝐭)) mà ông gọi là HYPER-PRIOR, tức hyperparameter prior distribution của α, β. Mình cho là không đúng, vì nó rõ ràng là posterior distribution (giống như f(𝐰|𝐭,α,β,𝐗) vậy). Do đó mình đoán phải hiểu cái hyper-prior không phải là nói về f(α,β|𝐭,𝐗) hay p(α,β|𝐭), mà cái này là hyper-posterior. Còn ông Bishop nói vậy là ý là, "à nếu ta cũng coi α, β là random variable có prior distribution f(α,β) và dùng Bayes rule để derive posterior cho nó f(α,β|𝐭,𝐗), thì ta sẽ marginalizing over cả α và β theo posterior distribution này để có 3.74.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
 >
-> Ghi chú cực kỳ chi tiết và chính xác khi làm rõ các biến bị ẩn như X và x, đồng thời phân biệt rất tốt giữa hyperprior và hyper-posterior. Cách giải thích từng bước tích phân và chuẩn hóa ký hiệu toán học giúp làm sáng tỏ hoàn toàn bản chất của công thức 3.74.
+> Ghi chú xuất sắc, hiểu rất sâu và chính xác bản chất xác suất cũng như lý do lược bỏ ký hiệu của Bishop. Lập luận phân tách vai trò của input X, target t và việc tích phân biên (marginalization) rất rõ ràng.
+>
+> **✓ Strengths**
+> - Giải thích chính xác việc Bishop ẩn các biến điều kiện x và X (input data matrix) để tránh cồng kềnh ký hiệu.
+> - Bản chất tích phân biên (marginalization) được nhìn nhận chuẩn xác dưới góc độ kỳ vọng (Law of Total Probability) theo các phân phối hậu nghiệm.
+> - Nhận diện cực kỳ sắc bén rằng p(α, β|t) là hyper-posterior chứ không phải hyper-prior, hiểu đúng câu văn dẫn dắt của Bishop (đặt hyper-prior p(α, β) rồi mới suy ra hyper-posterior để tích phân).
+>
+> **💡 Deeper notes**
+> - Trong mô hình phân cấp đầy đủ (hierarchical Bayesian model), cấu trúc đồ thị nhân quả thường giả định tính độc lập tiên nghiệm p(α, β) = p(α)p(β), và w độc lập với β khi đã biết α; sau khi quan sát dữ liệu t, α và β mới trở nên phụ thuộc có điều kiện trong hyper-posterior p(α, β|t).
 
 **🔗 See also:** [3.3.2 Predictive distribution](./332_predictive_distribution.md#node-wdjepxb)
 
@@ -374,23 +520,23 @@
 >
 >
 >
-> Mà bản chất của kì vọng, còn nhớ trong Stat110, gs Joe đã nói, nó chỉ là weighted average. Ví dụ với discrete variable X có 3 possible value x1,x2,x3. Thì EX chỉ là trung bình của 3 giá trị này, với trọng số là P(X=x1),P(X=x2),P(X=x3) tương ứng: EX = Σi=1,2,3 {xi P(X=xi)}. Và với biến liên tục thì chuyển thành tích phân nhưng ý nghĩa nó vẫn vậy. Và như đã hiểu bản chất của tích phân, ∫xf(x)dx, có thể coi như là tổng vô hạn các hạng tử xi f(xi) δ (với δ nhỏ về 0) mà trong MIT 18.01 gọi là Riemann sum.
+> Mà bản chất của kì vọng, còn nhớ trong Stat110, gs Joe đã nói, nó chỉ là weighted average. Ví dụ với discrete variable 𝐗 có 3 possible value x1,x2,x3. Thì E𝐗 chỉ là trung bình của 3 giá trị này, với trọng số là P(𝐗=x1),P(𝐗=x2),P(𝐗=x3) tương ứng: E𝐗 = Σi=1,2,3 {xi P(𝐗=xi)}. Và với biến liên tục thì chuyển thành tích phân nhưng ý nghĩa nó vẫn vậy. Và như đã hiểu bản chất của tích phân, ∫xf(x)dx, có thể coi như là tổng vô hạn các hạng tử xi f(xi) δ (với δ nhỏ về 0) mà trong MIT 18.01 gọi là Riemann sum.
 >
 >
 >
-> Vậy thì ở đây nói nếu như distribution f(α,β|𝐭) nó có dạng là tập trung hầu hết xác suất vào hai giá trị α^ và β^. lúc này mình có thể hiểu như sau: Ta sẽ coi tích phân ∫f(t|𝐭,α,β) dα dβ, dưới dạng Riemann sum như trên:
+> Vậy thì ở đây nói nếu như distribution f(α,β|𝐭) nó có dạng là tập trung hầu hết xác suất vào hai giá trị α̂ và β̂ . lúc này mình có thể hiểu như sau: Ta sẽ coi tích phân ∫f(t|𝐭,α,β)f(α,β|𝐭) dα dβ, dưới dạng Riemann sum như trên:
 >
 >
 >
-> ∫f(t|𝐭,α,β) dα dβ ≈ Σi f(t|𝐭,αi,βi) f(αi,βi|𝐭) δα,β (δα ,δβ rất nhỏ)
+> ∫f(t|𝐭,α,β)f(α,β|𝐭) dα dβ ≈ Σi f(t|𝐭,αi,βi) f(αi,βi|𝐭) δα,β (δα ,δβ rất nhỏ)
 >
 >
 >
-> Và với dạng phân phối của α,β tập trung hầu hết vào α^, β^ nên:
+> Và với dạng phân phối của α,β tập trung hầu hết vào α̂, β̂ nên:
 >
 >
 >
-> tại vị trí tương ứng với α^ và β^, f(αi,βi|𝐭) δαδβ ≈ 1 và
+> tại vị trí tương ứng với α̂ và β̂ , f(α̂,β̂|𝐭) δαδβ ≈ 1 và
 >
 >
 >
@@ -402,24 +548,31 @@
 >
 >
 >
-> ≈ f(t|𝐭,α^,β^) × 1 + Σ{các hạng tử khác} f(t|𝐭,αi,βi) × 0
+> ≈ f(t|𝐭,α̂,β̂ ) × 1 + Σ{các hạng tử khác} f(t|𝐭,αi,βi) × 0
 >
 >
 >
-> ≈ f(t|𝐭,α^,β^)
+> ≈ f(t|𝐭,α̂,β̂ )
 >
 >
 >
-> Do đó E\[f(t|𝐭,α,β)\] ≈ f(t|𝐭,α^,β^)
+> Do đó E\[f(t|𝐭,α,β)\] ≈ f(t|𝐭,α̂,β̂ )
 >
 >
 >
-> và = ∫f(t|𝐰,β)f(𝐰|𝐭,α^,β^) d𝐰 → chính là 3.75
+> và = ∫f(t|𝐰,β̂ )f(𝐰|𝐭,α̂,β̂ ) d𝐰 → chính là 3.75
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
 >
-> Ghi chú giải thích rất chính xác và trực quan bản chất của việc xấp xỉ tích phân khi phân phối posterior tập trung cao độ bằng cách liên hệ với Riemann sum và kỳ vọng. Để hoàn thiện hơn, bạn có thể bổ sung khái niệm hàm Dirac delta vốn là mô tả toán học chính thức cho trường hợp phân phối cực kỳ nhọn này.
+> Ghi chú giải thích rất trực quan và chính xác bản chất xác suất của phép xấp xỉ khi phân phối hậu nghiệm tập trung nhọn quanh một điểm.
+>
+> **✓ Strengths**
+> - Hiểu chính xác bản chất tích phân dự đoán toàn phần là kỳ vọng của p(t|t, α, β) theo phân phối p(α, β|t).
+> - Dùng trực giác tổng Riemann và trung bình có trọng số để giải thích vì sao tích phân suy biến về giá trị tại điểm cực trị rất dễ hiểu và hợp lý.
+>
+> **💡 Deeper notes**
+> - Về mặt toán học giải tích nâng cao, việc xấp xỉ một phân phối xác suất liên tục có dạng 'sharply peaked' thường được biểu diễn chặt chẽ thông qua hàm Dirac delta: p(α, β|t) ≈ δ(α - α̂)δ(β - β̂), qua đó tính chất chọn lọc (sifting property) của hàm delta cho thẳng ra p(t|t, α̂, β̂).
 
 <br>
 
@@ -447,20 +600,35 @@
 >
 >
 >
-> Và cái này thì liên quan gì mà gs lại nói là "nó cho phép ta xác định giá trị của các hyperparameter CHỈ DỰA TRÊN TRAINING DATA mà không cần phải làm cái cách làm của Frequentist là cross-validation"" (chia training data thành 1 phần dành cho validation set, khiến lãng phí data). 
+> Và cái này thì liên quan gì mà gs lại nói là "nó cho phép ta xác định giá trị của các hyperparameter CHỈ DỰA TRÊN TRAINING DATA mà không cần phải làm cái cách làm của Frequentist là cross-validation"" (chia training data thành 1 phần dành cho validation set, khiến lãng phí data).
 >
 >
 >
-> Đó là vì α/β chính là tương đương với regularization parameter, nên ý quan trọng muốn nói ở đây: 
+> Đó là vì α/β chính là tương đương với regularization parameter, nên ý quan trọng muốn nói ở đây:
 >
 >
 >
-> BÀI TOÁN MÀ MÌNH VỪA NÓI: ĐI TÌM α, β GIÚP MAXIMIZE f(α,β|𝐭), CHÍNH LÀ CÁCH ĐỂ TUNING REGULARIZATION HYPERPARAMETER MÀ KHÔNG CẦN DÙNG VALIDATION SET.
+> BÀI TOÁN MÀ MÌNH VỪA NÓI: ĐI TÌM α, β GIÚP MA𝐗IMIZE f(α,β|𝐭), CHÍNH LÀ CÁCH ĐỂ TUNING REGULARIZATION HYPERPARAMETER MÀ KHÔNG CẦN DÙNG VALIDATION SET.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
 >
-> Ghi chú rất xuất sắc, thể hiện sự hiểu biết sâu sắc và chính xác về bản chất của phương pháp Evidence Approximation cũng như cách xấp xỉ phân phối dự đoán bằng point estimate. Bạn đã giải thích rất rõ ràng lý do tại sao phương pháp này giúp tối ưu hóa hyperparameter trực tiếp từ training data mà không cần dùng cross-validation.
+> Ghi chú nắm rất chắc và sâu sắc bản chất của evidence framework: tối đa hóa marginal likelihood để tìm hyperparameter (tương đương hệ số regularization) chỉ từ training data mà không cần cross-validation.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"nếu tình huống thuận lợi, khi xác suất f(α,β|𝐭) tập trung hết vào α^, β^... Nhưng khi không được như vậy, ta đành gắn một point estimate khác vào."*
+>
+> Trong evidence framework, việc dùng mode (giá trị cực đại của posterior/marginal likelihood) không phải là hai trường hợp tách rời ('thuận lợi thì dồn hết', 'không thuận lợi thì lấy point estimate khác'). Thực chất, giả định posterior tập trung nhọn (sharply peaked) quanh mode chính là cơ sở toán học biện minh cho việc xấp xỉ tích phân bằng point estimate tại mode đó.
+>
+>
+> **✓ Strengths**
+> - Liên hệ rất chính xác giữa tỉ số α/β với tham số regularization và giải thích rõ tại sao phương pháp này giúp tối ưu hyperparameter mà không cần chia tập validation.
+> - Hiểu đúng vai trò của giả định prior 'flat' để chuyển từ bài toán MAP sang tối đa hóa marginal likelihood (evidence).
+> - So sánh tương quan chuẩn xác giữa việc chọn point estimate cho hyperparameter với việc lấy w_MAP thay vì marginalize qua w.
+>
+> **💡 Deeper notes**
+> - Dù evidence framework tránh được cross-validation, marginal likelihood có thể có nhiều cực trị địa phương (local maxima) và việc tối ưu hoàn toàn trên training data vẫn có thể tiềm ẩn rủi ro overfit hyperparameter nếu tập dữ liệu quá nhỏ.
 
 <br>
 
@@ -495,9 +663,28 @@
 > Khi đó việc tính cái tích phân này là không còn tính được (no longer analytically tracable) Tuy nhiên ta có thể làm bằng cách dùng xấp xỉ Laplace. Tuy nhiên, cách làm này có vài nhược điểm. (chưa hiểu lắm nhưng có thể các chương sau sẽ nói)
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **90/100** · ✓ Move on
+> 🤖 **AI Check** — 🟡 Minor issues — ⚠️ **85/100** · ✓ Move on
 >
-> Bạn đã hiểu rất tốt ý tưởng cốt lõi và biểu diễn toán học của việc tích phân các siêu tham số để tạo ra phân phối Student's t. Tuy nhiên, bạn nên lưu ý thêm lý do xấp xỉ Laplace thất bại ở đây là do hàm dưới dấu tích phân có cực trị bị lệch rất mạnh (strongly skewed), khiến xấp xỉ Gaussian cục bộ bỏ sót phần lớn khối lượng xác suất.
+> Ghi chú nắm rất tốt mạch lập luận từ việc chọn tiên nghiệm Gamma để ra phân phối Student's t đến việc xấp xỉ tích phân theo w bằng Laplace. Cần lưu ý chuẩn hóa ký hiệu khi tích phân triệt tiêu tham số beta và bổ sung lý do trực tiếp khiến Laplace thất bại.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"∫f(t|𝐰,β)f(𝐰|𝐭) d𝐰"*
+>
+> Trong biểu thức này, biến beta vẫn còn sót lại trong thành phần f(t|w, beta). Vì beta đã được tích phân triệt tiêu (marginalized out) cùng với alpha, hàm dưới dấu tích phân chỉ còn là hàm phụ thuộc vào w và t.
+>
+> **2.** *"Tuy nhiên, cách làm này có vài nhược điểm. (chưa hiểu lắm nhưng có thể các chương sau sẽ nói)"*
+>
+> Đoạn văn đã nêu rõ lý do Laplace thất bại: hàm dưới tích phân theo w thường có mode bị lệch mạnh (strongly skewed mode), khiến phép xấp xỉ Gauss đối xứng quanh mode bỏ sót phần lớn khối lượng xác suất (probability mass).
+>
+>
+> **✓ Strengths**
+> - Hiểu chính xác rằng việc đặt tiên nghiệm Gamma cho alpha và beta cho phép tích phân giải tích ra phân phối Student's t.
+> - Nắm được việc tích phân còn lại theo w không còn dạng giải tích kín và dẫn đến ý tưởng dùng Laplace approximation để xấp xỉ quanh mode.
+>
+> **💡 Deeper notes**
+> - Sự xuất hiện của phân phối Student's t là kết quả kinh điển của việc cận biên hóa precision của một phân phối Gauss có tiên nghiệm Gamma (conjugate prior).
+> - Xấp xỉ Laplace dựa trên phân phối chuẩn đối xứng quanh mode, nên đối với các hàm mục tiêu bất đối xứng (skewed), mode không đại diện tốt cho vùng tập trung xác suất, dẫn đến kết quả kém hơn việc tối đa hóa evidence.
 
 <br>
 
@@ -510,6 +697,18 @@
 
 > [!NOTE]
 > Rồi, cuối cùng, gs nói, quay lại bài toán tìm α,β khiến maximize hàm f(t|α,β) (evidence). thì ta có thể làm theo giải tích (tức tìm đạo hàm, cho bằng 0 (điều kiện cần bậc nhất và giải ra) hoặc dùng một thuật toán gọi là Expectation Maximization, sẽ học trong chapter 9.
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
+>
+> Ghi chú tóm tắt rất chính xác hai hướng tiếp cận để tối đa hóa evidence tìm α và β theo bài giảng. Bạn có thể tự tin tiếp tục.
+>
+> **✓ Strengths**
+> - Nắm bắt chính xác hai phương pháp tối ưu hàm log evidence: giải tích (đạo hàm bằng 0) và thuật toán kỳ vọng cực đại (EM).
+>
+> **💡 Deeper notes**
+> - Việc cho đạo hàm bằng 0 ở phương pháp giải tích không dẫn đến nghiệm đóng (closed-form) ngay lập tức, mà dẫn tới các công thức tái ước lượng dạng lặp (re-estimation equations) cho α và β.
+> - Giáo trình cũng nhấn mạnh thêm một điểm quan trọng là cả hai phương pháp này (giải tích và EM) đều sẽ hội tụ về cùng một nghiệm.
 
 <br>
 
