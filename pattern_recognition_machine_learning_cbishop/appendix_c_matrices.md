@@ -190,7 +190,7 @@
 >
 > Thế thì vì nó là tổng tất cả các đường chéo, cho nên giả sử mình xét một cái ma trận A nhân B thì tổng tất cả đường chéo nó cũng là bằng với tổng tất cả các đường chéo của ma trận B nhân A. Do đó trace AB bằng trace BA. Tiếp, vì dùng cái tính chất này, nếu mình xét một cái tích của ba ma trận ABC thì mình sẽ dễ dàng thấy rằng mình sẽ có cái dạng là trace ABC bằng trace của CAB bằng trace của BCA. Và cái này nó gọi là cái tính chất cyclic. Tính chất gọi là xoay vòng vị trí.\
 > \
-> Còn tiếp theo là nói về định thức. Thì giáo sư nhắc sơ về một cái công thức tính định thức là mình liên tưởng tới một cái bài trong MIT 1806 đã học. Đó là cái cofactor formula, công thức cofactor. Mà theo cái công thức đó, giả sử mình gặp một cái ma trận A mình muốn tính định thức thì mình sẽ làm như sau, mình sẽ chọn ra một hàng hoặc là một cột bất kỳ. Giả sử mình chọn cái hàng đầu tiên. Vậy thì mình sẽ làm như sau, mình sẽ lấy một cái phần tử. Lần lượt mình lấy một cái phần tử của cái hàng đó và mình mới nhân nó với định thức của cái ma trận nhỏ hơn. Mà cái ma trận đó được hình thành bằng cách là loại bỏ cái hàng và cái cột của mà chứa cái phần tử mình đang xét, giả sử mình đang xét cái phần tử A11. Vậy thì mình bỏ cái cột 1 và hàng 1 thì mình sẽ có một cái ma trận nhỏ hơn, mình sẽ tính định thức của ma trận đó. Rồi mình lấy cái định thức của ma trận đó mình nhân với A11. Đồng thời nhân 1 hoặc là -1 tùy vào việc là tổng của hai index của cái phần tử A11 là chẵn hay lẻ. Trong trường hợp này nó là số chẵn cho nên mình sẽ nhân với 1. Còn nếu là số lẻ thì mình sẽ nhân với -1. Như vậy có nghĩa là mình sẽ lấy A11, mình nhân với định thức của cái ma trận nhỏ hơn được tạo thành bằng cách loại bỏ hàng 1 cột 1. Xong, mình mới cộng tiếp cho cái phần tử A12 nhân với cái định thức của một cái ma trận nhỏ hơn bằng cách bỏ đi hàng 1 cột 2 và nhân với -1. Vì lần này ta có cái tổng hệ số của cái A12 là bằng 3 là số lẻ. Cứ thế cho đến hết các phần tử của cái hàng 1 của ma trận A. Thì đó mình sẽ có được là cái cách tính định thức của ma trận A theo cái cofactor formula. Thì nếu mình tiếp tục tính định thức của mấy cái ma trận nhỏ hơn theo cái kiểu đó thì mình sẽ ra được cái công thức C10 nói ở trong sách Bishop.
+> Còn tiếp theo là nói về định thức. Thì giáo sư nhắc sơ về một cái công thức tính định thức là mình liên tưởng tới một cái bài trong MIT 1806 đã học. Đó là cái cofactor formula, công thức cofactor. Mà theo cái công thức đó, giả sử mình gặp một cái ma trận A mình muốn tính định thức thì mình sẽ làm như sau, mình sẽ chọn ra một hàng hoặc là một cột bất kỳ. Giả sử mình chọn cái hàng đầu tiên. Vậy thì mình sẽ làm như sau, mình sẽ lấy một cái phần tử. Lần lượt mình lấy một cái phần tử của cái hàng đó và mình mới nhân nó với định thức của cái ma trận nhỏ hơn. Mà cái ma trận đó được hình thành bằng cách là loại bỏ cái hàng và cái cột của mà chứa cái phần tử mình đang xét, giả sử mình đang xét cái phần tử A11. Vậy thì mình bỏ cái cột 1 và hàng 1 thì mình sẽ có một cái ma trận nhỏ hơn, mình sẽ tính định thức của ma trận đó. Rồi mình lấy cái định thức của ma trận đó mình nhân với A11. Đồng thời nhân 1 hoặc là -1 tùy vào việc là tổng của hai index của cái phần tử A11 là chẵn hay lẻ. Trong trường hợp này nó là số chẵn cho nên mình sẽ nhân với 1. Còn nếu là số lẻ thì mình sẽ nhân với -1. Như vậy có nghĩa là mình sẽ lấy A11, mình nhân với định thức của cái ma trận nhỏ hơn được tạo thành bằng cách loại bỏ hàng 1 cột 1. 𝐗ong, mình mới cộng tiếp cho cái phần tử A12 nhân với cái định thức của một cái ma trận nhỏ hơn bằng cách bỏ đi hàng 1 cột 2 và nhân với -1. Vì lần này ta có cái tổng hệ số của cái A12 là bằng 3 là số lẻ. Cứ thế cho đến hết các phần tử của cái hàng 1 của ma trận A. Thì đó mình sẽ có được là cái cách tính định thức của ma trận A theo cái cofactor formula. Thì nếu mình tiếp tục tính định thức của mấy cái ma trận nhỏ hơn theo cái kiểu đó thì mình sẽ ra được cái công thức C10 nói ở trong sách Bishop.
 
 > [!TIP]
 > 🤖 **AI Check** — 🟡 Minor issues — ❌ **65/100** · ✓ Move on
@@ -702,7 +702,7 @@
 >
 >
 >
-> Xét hàm f(A) = tr(AB)
+> 𝐗ét hàm f(A) = tr(AB)
 >
 >
 >
@@ -1044,32 +1044,29 @@
 > Ngoài ra thì như mình còn nhớ trong MIT 1806 đã học với matrix đối xứng thì ta luôn có đủ n eigenvector độc lập, để có thể tách thành Q Λ Qᵀ, với Q là các orthogonal eigenvector, Λ là diagonal matrix các eigenvalue.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ⚠️ **85/100** · ✓ Move on
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
 >
-> Bạn đã nắm bắt rất tốt các ý chính từ tài liệu tham khảo và cung cấp một phân tích chi tiết, thể hiện sự hiểu biết sâu sắc về các ma trận đối xứng và tính chất của chúng. Tuy nhiên, có một lỗi nhỏ trong phần nhắc lại về số phức liên hợp cần được điều chỉnh.
-> ## Phân tích chi tiết
+> Ghi chú rất tốt, thể hiện sự hiểu bài sâu sắc và tự tái lập lại các bước chứng minh một cách tường minh, dễ hiểu.
 >
-> ### Điểm mạnh
-> *   **Hiểu biết tổng quát:** Bạn đã nắm được trọng tâm của đoạn văn bản, đó là sự quan tâm đặc biệt đến ma trận đối xứng trong Machine Learning và các tính chất của chúng.
-> *   **Chứng minh Ainv đối xứng:** Bạn đã hiểu đúng lý do tại sao ma trận nghịch đảo của một ma trận đối xứng cũng là đối xứng, và logic chứng minh của bạn khá sát với ý tưởng trong tài liệu gốc.
-> *   **Chứng minh eigenvalue là số thực:** Các bước chứng minh eigenvalue của ma trận đối xứng là số thực được bạn triển khai rất chi tiết và bám sát các phương trình (C.31), (C.32) trong tài liệu. Việc bạn sử dụng tích vô hướng complex conjugate (u*)^T u một cách nhất quán là chính xác.
-> *   **Lý luận chặt chẽ:** Các bước suy luận từ Au = λu đến λ = λ* và kết luận λ là số thực đều được trình bày rõ ràng.
-> *   **Kiến thức bổ sung liên quan:** Việc bạn kết nối với kiến thức từ khóa học MIT 18.06 về định lý phổ cho ma trận đối xứng (QΛQ^T với các eigenvector trực giao) cho thấy bạn có cái nhìn tổng quan và sâu rộng hơn về chủ đề này.
+> **🟡 Minor issues**
 >
-> ### Các điểm cần cải thiện
-> *   **Phần chứng minh Ainv đối xứng:** Bước "AinvT A = AinvA" trong chuỗi suy luận có thể gây hiểu lầm. Nên tách thành hai nhận định: "(Ainv)^T A = I" (từ vế trái) và "Ainv A = I" (theo định nghĩa), sau đó suy ra "(Ainv)^T = Ainv" bằng cách nhân Ainv từ bên phải. Điều này sẽ làm cho chứng minh mạch lạc và chính xác hơn.
-> *   **Nhắc lại kiến thức số phức liên hợp:** Có một lỗi nhỏ nhưng quan trọng trong phần nhắc lại về số phức liên hợp: $(a+ib)(a-ib)$ phải bằng $a^2 + b^2$, không phải $a^2 - b^2$. Đây là một kiến thức cơ bản về số phức cần được làm rõ để tránh nhầm lẫn trong các tính toán sau này.
-> *   **Ký hiệu tích vô hướng vector phức:** Cách bạn viết "uTu* = Σi ui*u*i" có vẻ hơi khó hiểu. Trong đại số tuyến tính, tích vô hướng của một vector phức với liên hợp phức của nó thường được viết là u^H u (Hermitian transpose) hoặc (u*)^T u = Σi ui u_i* để rõ ràng hơn, và kết quả này đúng là một số thực dương (chuẩn bình phương của vector).
-> *   **Giải thích sự bằng nhau của vế trái:** Khi giải thích "Vế trái u*TAu và uTAu* là giống nhau, vì là scalar nên bằng transpose của chính nó," bạn đã nắm được ý chính nhưng giải thích có thể chi tiết hơn. Cụ thể, bạn có thể nói rằng (u^T A u*)^T = (u*)^T A^T (u^T)^T = (u*)^T A u (vì A^T = A và (u^T)^T = u), do đó chúng bằng nhau.
+> **1.** *"Suy ra vế phải bằng nhau λ u*ᵀu = λ* uᵀ u* ⇨ λ = λ*"*
 >
-> ### Gợi ý để làm sâu sắc hơn sự hiểu biết
-> *   **Xem lại kiến thức cơ bản về số phức:** Đảm bảo bạn nắm vững các phép toán cơ bản với số phức, đặc biệt là phép nhân với số phức liên hợp, vì đây là nền tảng cho việc làm việc với các vector và ma trận phức.
-> *   **Thực hành các chứng minh:** Cố gắng tự viết lại các chứng minh mà không nhìn vào tài liệu tham khảo để củng cố sự hiểu biết và tìm ra những điểm còn mơ hồ. Đặc biệt chú ý đến tính chính xác của từng bước biến đổi.
-> *   **Đọc thêm về Định lý Phổ:** Khám phá sâu hơn về Định lý Phổ cho ma trận đối xứng (hoặc Hermitian nói chung), bao gồm ý nghĩa hình học của nó và ứng dụng trong các lĩnh vực khác nhau (ví dụ: Phân tích Thành phần Chính - PCA trong Machine Learning).
+> Để suy ra λ = λ*, cần có điều kiện triệt tiêu là (u*)ᵀu ≠ 0. Điểm này luôn đúng vì theo định nghĩa eigenvector u ≠ 0 nên (u*)ᵀu = ∑ |u_i|² > 0, nhưng ghi chú nên nói rõ để bước suy luận chặt chẽ hơn.
 >
-> **⭐ Bonus points**
-> - Đề cập đến khóa học MIT 18.06 như một nguồn kiến thức trước đó về các tính chất của ma trận đối xứng.
-> - Nhắc lại Định lý Phổ cho ma trận đối xứng, cụ thể là việc có đủ n eigenvector độc lập và có thể phân tích thành QΛQ^T với Q là các eigenvector trực giao và Λ là ma trận đường chéo chứa các eigenvalue.
+> **2.** *"A⁻¹ᵀ A = A⁻¹A (thì Iᵀ = I, Aᵀ=A, và A⁻¹A = I) → A⁻¹ᵀ = A⁻¹"*
+>
+> Từ đẳng thức này suy ra A⁻¹ᵀ = A⁻¹ bản chất là nhân cả hai vế từ bên phải với A⁻¹ (hoặc dùng tính duy nhất của ma trận nghịch đảo).
+>
+>
+> **✓ Strengths**
+> - Tự triển khai chi tiết các bước biến đổi liên hợp phức và chuyển vị mà sách giáo trình lược bớt.
+> - Nắm vững định nghĩa và tính chất của tích vô hướng trên trường số phức.
+> - Liên hệ tốt với định lý phổ (Spectral Theorem) $A = Q \Lambda Q^T$ từ kiến thức đại số tuyến tính đã học.
+>
+> **💡 Deeper notes**
+> - Ma trận đối xứng chỉ có nghịch đảo khi tất cả các eigenvalue khác 0 (đầy đủ hạng / khả nghịch), tính chất A⁻¹ đối xứng chỉ áp dụng cho ma trận đối xứng khả nghịch.
+> - Trong ký hiệu chuẩn toán học/vật lý, phép lấy chuyển vị kết hợp liên hợp phức thường được gọi là liên hợp Hermite (Hermitian conjugate) và ký hiệu là $u^\dagger$ hoặc $u^H$.
 
 <br>
 
@@ -1255,7 +1252,7 @@
 >
 >
 >
-> Xét cosine góc của Ux và Uy kí hiệu cos(Ux, Uy).
+> 𝐗ét cosine góc của Ux và Uy kí hiệu cos(Ux, Uy).
 >
 >
 >
