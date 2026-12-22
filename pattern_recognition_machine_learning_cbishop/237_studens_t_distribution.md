@@ -50,7 +50,7 @@
 >
 >
 >
-> Vậy thì quay lại đây, ta sẽ thấy bản chất của Normal(x|μ,1/τ)Gam(τ|a,b), chính là joint pdf của X và τ: f(x,τ|μ,a,b). Nên như trên vừa nói, marginalizing cái này over τ ta sẽ có marginal pdf của x:
+> Vậy thì quay lại đây, ta sẽ thấy bản chất của Normal(x|μ,1/τ)Gam(τ|a,b), chính là joint pdf của 𝐗 và τ: f(x,τ|μ,a,b). Nên như trên vừa nói, marginalizing cái này over τ ta sẽ có marginal pdf của x:
 >
 >
 >
@@ -235,7 +235,7 @@
 >
 >
 >
-> Có thể hiểu thế này, **thay vì ta giả định X \~ Normal, rồi giải bài toán inference Normal param. Sẽ dễ bị outlier trong data ảnh hưởng xấu. thì ta có thể giải định X \~ Student's t, và giải bài toán inference param, sẽ ít bị ảnh hưởng bởi outlier trong data hơn.**
+> Có thể hiểu thế này, **thay vì ta giả định 𝐗 \~ Normal, rồi giải bài toán inference Normal param. Sẽ dễ bị outlier trong data ảnh hưởng xấu. thì ta có thể giải định 𝐗 \~ Student's t, và giải bài toán inference param, sẽ ít bị ảnh hưởng bởi outlier trong data hơn.**
 >
 >  \
 > Có thể nói thêm về tính robust của Student's t so với Normal: Như đã biết, cái đuôi của Student t dày hơn, đồng nghĩa, đối với mô hình này, xác suất của một observed data có giá trị extreme (kéo về 2 đầu cách xa mean) là cao hơn so với của Normal. Mà bài toán MLE, vốn có bản chất là: tìm dạng của distribution để giải thích tốt nhất cho observed data. nên nếu như có các extreme data, thì sẽ dẫn đến hai cách ứng xử khác nhau của hai mô hình (kết quả MLE của Normal và Student's t):
