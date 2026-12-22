@@ -50,7 +50,7 @@
 >
 >
 >
-> Thế thì y như khi marginalize joint pdf của X,Y over y ta có f(x): f(x) = ∫f(x,y)dy = ∫f(x|y)f(y)dy
+> Thế thì y như khi marginalize joint pdf của 𝐗,Y over y ta có f(x): f(x) = ∫f(x,y)dy = ∫f(x|y)f(y)dy
 >
 >
 >
@@ -86,15 +86,15 @@
 >
 >
 >
-> Bên cạnh đó, nhớ LOTUS không: Nó nói nếu Y = g(X) thì EY = ∫g(x)fX(x)dx.
+> Bên cạnh đó, nhớ LOTUS không: Nó nói nếu Y = g(𝐗) thì EY = ∫g(x)f𝐗(x)dx.
 >
 >
 >
-> X, fX(x). EX = ∫xfX(x)dx
+> 𝐗, f𝐗(x). E𝐗 = ∫xf𝐗(x)dx
 >
 >
 >
-> Y, fY(y). EY = ∫g(x)fX(x)dx
+> Y, fY(y). EY = ∫g(x)f𝐗(x)dx
 >
 >
 >
@@ -218,7 +218,7 @@
 >
 >
 >
-> Ôn lại tính chất variance: Var(X1+X2+...Xn) = Σi Var(Xi) + Σi≠j Cov(Xi, Xj)
+> Ôn lại tính chất variance: Var(𝐗1+𝐗2+...𝐗n) = Σi Var(𝐗i) + Σi≠j Cov(𝐗i, 𝐗j)
 >
 >
 >
@@ -226,7 +226,7 @@
 >
 >
 >
-> Dùng tính chất Var(cX) = c² Var(X); Cov(aX, bY) = aCov(X,bY) = abCov(X,Y)
+> Dùng tính chất Var(c𝐗) = c² Var(𝐗); Cov(a𝐗, bY) = aCov(𝐗,bY) = abCov(𝐗,Y)
 >
 >
 >
@@ -234,7 +234,7 @@
 >
 >
 >
-> Nhắc lại vài công thức xác suất: Cov(X,X) = Var(X), Var(X) = E\[(X-EX)²\], Cov(X, Y) = E\[(X-EX)(Y-EY)\]
+> Nhắc lại vài công thức xác suất: Cov(𝐗,𝐗) = Var(𝐗), Var(𝐗) = E\[(𝐗-E𝐗)²\], Cov(𝐗, Y) = E\[(𝐗-E𝐗)(Y-EY)\]
 >
 >
 >
@@ -270,7 +270,7 @@
 >
 >
 >
-> Xét Σj ΦjCov(wi, wj): chính là vector mà phần tử i là tích vô hướng của hàng i của matrix Cov(𝐰), và Φ
+> 𝐗ét Σj ΦjCov(wi, wj): chính là vector mà phần tử i là tích vô hướng của hàng i của matrix Cov(𝐰), và Φ
 >
 >
 >
@@ -386,11 +386,11 @@
 >
 >
 >
-> Với X, mgf của X được định nghĩa như sau: MX(t) = E\[exp(tX)\]
+> Với 𝐗, mgf của 𝐗 được định nghĩa như sau: M𝐗(t) = E\[exp(t𝐗)\]
 >
 >
 >
-> Với 𝐗 = (X1,X2,....), M𝐗(𝐭) = E\[exp\[Σi tiXi\]\] = E\[exp(𝐭ᵀ𝐗)\]
+> Với 𝐗 = (𝐗1,𝐗2,....), M𝐗(𝐭) = E\[exp\[Σi ti𝐗i\]\] = E\[exp(𝐭ᵀ𝐗)\]
 >
 >
 >
@@ -418,7 +418,7 @@
 >
 >
 >
-> Xét M𝐗(𝐭), để derive lại công thức mgf của 𝒩(𝛍, 𝚺), ta xây dựng cho 𝐙 \~ 𝒩(𝟎, 𝐈) trước:
+> 𝐗ét M𝐗(𝐭), để derive lại công thức mgf của 𝒩(𝛍, 𝚺), ta xây dựng cho 𝐙 \~ 𝒩(𝟎, 𝐈) trước:
 >
 >
 >
@@ -430,7 +430,7 @@
 >
 >
 >
-> Nên áp dụng tính chất: nếu X, Y độc lập thì E\[XY\] = E\[X\] E\[Y\]. Chứng minh cũng nhanh: E\[XY\] = ∫∫xyf(x,y)dxdy = ∫∫xyf(x)f(y)dxdy (do X, Y độc lập nên joint pdf tách thành tích các marginal pdf) = ∫yf(y)(∫xf(x)dx)dy = ∫yf(y)(EX)dy = EX EY
+> Nên áp dụng tính chất: nếu 𝐗, Y độc lập thì E\[𝐗Y\] = E\[𝐗\] E\[Y\]. Chứng minh cũng nhanh: E\[𝐗Y\] = ∫∫xyf(x,y)dxdy = ∫∫xyf(x)f(y)dxdy (do 𝐗, Y độc lập nên joint pdf tách thành tích các marginal pdf) = ∫yf(y)(∫xf(x)dx)dy = ∫yf(y)(E𝐗)dy = E𝐗 EY
 >
 >
 >
@@ -446,7 +446,7 @@
 >
 >
 >
-> (again dùng LOTUS: EY = Eg(X) LOTUS cho phép = ∫g(x)fX(x)dx)
+> (again dùng LOTUS: EY = Eg(𝐗) LOTUS cho phép = ∫g(x)f𝐗(x)dx)
 >
 >
 >
@@ -510,15 +510,15 @@
 >
 >
 >
-> Tiếp, với Z \~ 𝒩(0,1) thì X = σZ + μ sẽ \~ 𝒩(μ, σ²)
+> Tiếp, với Z \~ 𝒩(0,1) thì 𝐗 = σZ + μ sẽ \~ 𝒩(μ, σ²)
 >
 >
 >
-> MX(t) = E\[exp(tX)\] = E\[exp(t(σZ + μ))\] = E\[exp(tσZ + tμ)\] = E\[exp(tσZ)exp(tμ)\]
+> M𝐗(t) = E\[exp(t𝐗)\] = E\[exp(t(σZ + μ))\] = E\[exp(tσZ + tμ)\] = E\[exp(tσZ)exp(tμ)\]
 >
 >
 >
-> = exp(tμ) E\[exp(tσZ)\] (do linearity: E(cX) = cE(X))
+> = exp(tμ) E\[exp(tσZ)\] (do linearity: E(c𝐗) = cE(𝐗))
 >
 >
 >
@@ -530,7 +530,7 @@
 >
 >
 >
-> Như vậy ta đã cũng đã derive mgf của 𝒩(μ, σ²): MX(t) = exp(tμ+t²σ²/2).
+> Như vậy ta đã cũng đã derive mgf của 𝒩(μ, σ²): M𝐗(t) = exp(tμ+t²σ²/2).
 >
 >
 >
@@ -747,15 +747,15 @@
 >
 >
 >
-> Xét biến ngẫu nhiên X: 
+> 𝐗ét biến ngẫu nhiên 𝐗: 
 >
 >
 >
-> Định nghĩa của cdf F(x) = P(X ≤ x) 
+> Định nghĩa của cdf F(x) = P(𝐗 ≤ x) 
 >
 >
 >
-> Định nghĩa của pdf f(x): P(X ≤ x) = ∫-∞:x f(t)dt
+> Định nghĩa của pdf f(x): P(𝐗 ≤ x) = ∫-∞:x f(t)dt
 >
 >
 >
@@ -882,11 +882,11 @@
 >
 >
 >
-> X \~ fX(x). P(X ∈ A) = ∫\_A fX(x)dx, ví dụ A = \[a, b\] P(a ≤ X ≤ b) = ∫a:b fX(x)dx
+> 𝐗 \~ f𝐗(x). P(𝐗 ∈ A) = ∫\_A f𝐗(x)dx, ví dụ A = \[a, b\] P(a ≤ 𝐗 ≤ b) = ∫a:b f𝐗(x)dx
 >
 >
 >
-> X,Y \~ f(x,y). P((X,Y) ∈ R) = ∫∫\_R f(x,y)dxdy
+> 𝐗,Y \~ f(x,y). P((𝐗,Y) ∈ R) = ∫∫\_R f(x,y)dxdy
 >
 >
 >
@@ -934,7 +934,7 @@
 >
 >
 >
-> Cho Xi \~ 𝒩(μi, σi²) i=1,2....n. multually independent.
+> Cho 𝐗i \~ 𝒩(μi, σi²) i=1,2....n. multually independent.
 >
 >
 >
@@ -942,7 +942,7 @@
 >
 >
 >
-> Thì Y = (Σi aiXi + bi) \~ 𝒩(Σi (aiμi + bi), Σi ai²σi²)
+> Thì Y = (Σi ai𝐗i + bi) \~ 𝒩(Σi (aiμi + bi), Σi ai²σi²)
 >
 >
 >
@@ -1002,7 +1002,7 @@
 >
 >
 >
-> Ngược lại nếu có X có phân phối thuộc họ location scale, ứng với location a, scale b thì Z'=(X - a)/b sẽ là random variable có phân phối là thành viên chuẩn của họ đó: location 0, scale 1.
+> Ngược lại nếu có 𝐗 có phân phối thuộc họ location scale, ứng với location a, scale b thì Z'=(𝐗 - a)/b sẽ là random variable có phân phối là thành viên chuẩn của họ đó: location 0, scale 1.
 >
 >
 >
@@ -1010,7 +1010,7 @@
 >
 >
 >
-> Do đó X \~ 𝒩(1, 5) chính là thành viên có location 1, scale √5, thì Z' = (X - 1)/√5 sẽ có phân phối là thành viên chuẩn của họ, location 0, scale 1, tức 𝒩(0,1)
+> Do đó 𝐗 \~ 𝒩(1, 5) chính là thành viên có location 1, scale √5, thì Z' = (𝐗 - 1)/√5 sẽ có phân phối là thành viên chuẩn của họ, location 0, scale 1, tức 𝒩(0,1)
 >
 >
 >
@@ -1079,7 +1079,7 @@
 >
 >
 >
-> Xét 1 / λ√(λ⁻²+σ²) = 1 / √\[λ²(λ⁻²+σ²)\] = \[λ²(λ⁻²+σ²)\]^(-1/2)
+> 𝐗ét 1 / λ√(λ⁻²+σ²) = 1 / √\[λ²(λ⁻²+σ²)\] = \[λ²(λ⁻²+σ²)\]^(-1/2)
 >
 >
 >
