@@ -240,15 +240,15 @@
 <p align="center"><kbd><img src="assets/tf2z2xcfq6i.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Đại ý là ông dùng ví dụ này để ta hiểu về sum rule và product rule: Cho X, Y là hai rvs
+> Đại ý là ông dùng ví dụ này để ta hiểu về sum rule và product rule: Cho 𝐗, Y là hai rvs
 > với possible values là x1,....xM, và y1,...yL. Thực hiện thử nghiệm nào đó để có hai gía
-> trị cụ thể của X, Y, và làm vậy N lần. (Có thể hình dung ném N viên bi vào một cái bảng
-> có L cột và M hàng. Bi rơi vào ô ij, thì tức là X = xi, Y = yj).
+> trị cụ thể của 𝐗, Y, và làm vậy N lần. (Có thể hình dung ném N viên bi vào một cái bảng
+> có L cột và M hàng. Bi rơi vào ô ij, thì tức là 𝐗 = xi, Y = yj).
 >
 >
 >
-> Trong đó gọi ci là số bi rơi vào hàng i (X = xi) (ví dụ c2 là số lần X ra bằng x2),  rj là số bi
-> rơi vào cột j (số lần Y = yj) Và nij là số viên bi rơi vào hàng i, cột j (X = xi, Y = yj)
+> Trong đó gọi ci là số bi rơi vào hàng i (𝐗 = xi) (ví dụ c2 là số lần 𝐗 ra bằng x2),  rj là số bi
+> rơi vào cột j (số lần Y = yj) Và nij là số viên bi rơi vào hàng i, cột j (𝐗 = xi, Y = yj)
 >
 >
 >
@@ -257,7 +257,7 @@
 >
 >
 >
-> Thì ở đây, nó tương ứng với việc ta đặt câu hỏi tính xác suất X = xi.
+> Thì ở đây, nó tương ứng với việc ta đặt câu hỏi tính xác suất 𝐗 = xi.
 >
 >
 >
@@ -270,16 +270,16 @@
 >
 >
 >
-> P(X = xi) = P({s ∈ Ω: X(s) = xi}), ý nghĩa tổng xác suất các biến cố (possible outcome)
-> trong không gian mẫu mà map với X ra xi.
+> P(𝐗 = xi) = P({s ∈ Ω: 𝐗(s) = xi}), ý nghĩa tổng xác suất các biến cố (possible outcome)
+> trong không gian mẫu mà map với 𝐗 ra xi.
 >
 >
 >
-> Giờ xét cái tập {s ∈ Ω: X(s) = xi},
+> Giờ xét cái tập {s ∈ Ω: 𝐗(s) = xi},
 >
 >
 >
-> Dĩ nhiên nó là tập con của Ω: {s ∈ Ω: X(s) = xi} ⊂ Ω
+> Dĩ nhiên nó là tập con của Ω: {s ∈ Ω: 𝐗(s) = xi} ⊂ Ω
 >
 >
 >
@@ -287,7 +287,7 @@
 >
 >
 >
-> ⇨ {s ∈ Ω: X(s) = xi} = {s ∈ Ω: X(s) = xi} ∩ Ω
+> ⇨ {s ∈ Ω: 𝐗(s) = xi} = {s ∈ Ω: 𝐗(s) = xi} ∩ Ω
 >
 >
 >
@@ -295,7 +295,7 @@
 >
 >
 >
-> ⇨ {s ∈ Ω: X(s) = xi} ∩ Ω = {s ∈ Ω: X(s) = xi} ∩ [U{mọi possible value yj} {s ∈ Ω: Y(s) = yj}]
+> ⇨ {s ∈ Ω: 𝐗(s) = xi} ∩ Ω = {s ∈ Ω: 𝐗(s) = xi} ∩ [U{mọi possible value yj} {s ∈ Ω: Y(s) = yj}]
 >
 >
 >
@@ -303,19 +303,19 @@
 >
 >
 >
-> .. = U{mọi possible value yj} [{s ∈ Ω: X(s) = xi} ∩ {s ∈ Ω: Y(s) = yj}]
+> .. = U{mọi possible value yj} [{s ∈ Ω: 𝐗(s) = xi} ∩ {s ∈ Ω: Y(s) = yj}]
 >
 >
 >
-> = U{mọi possible value yj} {s ∈ Ω: X(s) = xi, Y(s) = yj}
+> = U{mọi possible value yj} {s ∈ Ω: 𝐗(s) = xi, Y(s) = yj}
 >
 >
 >
-> Viết lại {s ∈ Ω: X(s) = xi} = U{mọi possible value yj} {s ∈ Ω: X(s) = xi, Y(s) = yj}
+> Viết lại {s ∈ Ω: 𝐗(s) = xi} = U{mọi possible value yj} {s ∈ Ω: 𝐗(s) = xi, Y(s) = yj}
 >
 >
 >
-> ⇨ P[{s ∈ Ω: X(s) = xi}] = P{U{mọi possible value yj} {s ∈ Ω: X(s) = xi, Y(s) = yj}]
+> ⇨ P[{s ∈ Ω: 𝐗(s) = xi}] = P{U{mọi possible value yj} {s ∈ Ω: 𝐗(s) = xi, Y(s) = yj}]
 >
 >
 >
@@ -323,11 +323,11 @@
 >
 >
 >
-> = Σ_{mọi possible value yj} P({s ∈ Ω: X(s) = xi, Y(s) = yj})
+> = Σ_{mọi possible value yj} P({s ∈ Ω: 𝐗(s) = xi, Y(s) = yj})
 >
 >
 >
-> Viết lại P[{s ∈ Ω: X(s) = xi}] = Σ_{mọi possible value yj} P({s ∈ Ω: X(s) = xi, Y(s) = yj})
+> Viết lại P[{s ∈ Ω: 𝐗(s) = xi}] = Σ_{mọi possible value yj} P({s ∈ Ω: 𝐗(s) = xi, Y(s) = yj})
 >
 >
 >
@@ -335,8 +335,8 @@
 >
 >
 >
-> P(X = xi) = Σj=1:L P(X = xi, Y = yj), là sum rule, hoặc gọi là marginalize joint pmf trên mọi
-> possible value của Y, cũng là lí do ta P(X = xi) gọi là marginal distribution của X
+> P(𝐗 = xi) = Σj=1:L P(𝐗 = xi, Y = yj), là sum rule, hoặc gọi là marginalize joint pmf trên mọi
+> possible value của Y, cũng là lí do ta P(𝐗 = xi) gọi là marginal distribution của 𝐗
 >
 >
 >
@@ -348,40 +348,40 @@
 >
 >
 >
-> Là nếu gọi nij là số viên bi (trong N viên bi) rơi vào ô X=xi, Y=yj, thì P(X=xi,Y=yj) = nij / N
+> Là nếu gọi nij là số viên bi (trong N viên bi) rơi vào ô 𝐗=xi, Y=yj, thì P(𝐗=xi,Y=yj) = nij / N
 > với điều kiện ta **phải ngầm hiểu là N → inf**.
 >
 >
 >
-> Rồi, tương tự ci là số viên bi rơi vào ô X=xi, thì P(X=xi) = ci / N (cũng ngầm hiểu N →
+> Rồi, tương tự ci là số viên bi rơi vào ô 𝐗=xi, thì P(𝐗=xi) = ci / N (cũng ngầm hiểu N →
 > inf)
 >
 >
 >
-> thì ci = Σj nij ⇨ P(X=xi) = ci / N = Σj nij / N = Σj P(X=xi, Y=yj)
+> thì ci = Σj nij ⇨ P(𝐗=xi) = ci / N = Σj nij / N = Σj P(𝐗=xi, Y=yj)
 >
 >
 >
-> ⇨ P(X=xi) = Σj P(X=xi, Y=yj)
+> ⇨ P(𝐗=xi) = Σj P(𝐗=xi, Y=yj)
 >
 >
 >
 > Và ông nói cái này chính là sum rule của xác suất. (còn mình thì nhìn nó theo góc nhìn
-> của stat110, Casella, để nói nó chính là **marginalizing joint distribution của X, Y để có
-> marginal distribution  của X**)
+> của stat110, Casella, để nói nó chính là **marginalizing joint distribution của 𝐗, Y để có
+> marginal distribution  của 𝐗**)
 >
 >
 >
-> Tương tự, với P(X = xi, Y = yj) thì nó sẽ là nij / N (N → inf), và = (nij / ci) (ci / N)
+> Tương tự, với P(𝐗 = xi, Y = yj) thì nó sẽ là nij / N (N → inf), và = (nij / ci) (ci / N)
 >
 >
 >
 > Thì nij / ci là: số bi rơi vào hàng i cột j trong tổng số bi rơi vào hàng i. Và ông cho rằng
-> nó chính là P(Y = yj | X = xi)
+> nó chính là P(Y = yj | 𝐗 = xi)
 >
 >
 >
-> ⇨ P(X = xi, Y = yj) = P(Y = yj|X = xi)P(X = xi) và gs nói đây là minh họa của product rule.
+> ⇨ P(𝐗 = xi, Y = yj) = P(Y = yj|𝐗 = xi)P(𝐗 = xi) và gs nói đây là minh họa của product rule.
 >
 >
 >
@@ -418,11 +418,11 @@
 >
 >
 >
-> p(X) = ΣY p(X, Y)
+> p(𝐗) = ΣY p(𝐗, Y)
 >
 >
 >
-> và p(X, Y) = p(Y|X)p(X)
+> và p(𝐗, Y) = p(Y|𝐗)p(𝐗)
 >
 >
 >
@@ -430,12 +430,12 @@
 >
 >
 >
-> Thì đây là fX(x) = Σy fX,Y(x,y), cũng là marginalizing joint pdf/pmf, và cũng là,
+> Thì đây là f𝐗(x) = Σy f𝐗,Y(x,y), cũng là marginalizing joint pdf/pmf, và cũng là,
 > bản chất  chính là LOTP
 >
 >
 >
-> Và fX,Y(x,y) = fX|Y(x|y)fX(x)
+> Và f𝐗,Y(x,y) = f𝐗|Y(x|y)f𝐗(x)
 >
 >
 >
@@ -458,11 +458,11 @@
 >
 >
 >
-> P(X=x) = Σy P(X=x, Y=y),
+> P(𝐗=x) = Σy P(𝐗=x, Y=y),
 >
 >
 >
-> P(X=x, Y=y) = P(X=x|Y=y)P(Y=y)
+> P(𝐗=x, Y=y) = P(𝐗=x|Y=y)P(Y=y)
 >
 >
 >
@@ -470,11 +470,11 @@
 >
 >
 >
-> fX(x) = ∫_range Y fX,Y(x,y)dy
+> f𝐗(x) = ∫_range Y f𝐗,Y(x,y)dy
 >
 >
 >
-> fX,Y(x,y) = fX|Y(x|y)fY(y)
+> f𝐗,Y(x,y) = f𝐗|Y(x|y)fY(y)
 >
 >
 >
@@ -482,11 +482,11 @@
 >
 >
 >
-> p(X) sẽ chỉ **HÀM DISTRIBUTION CỦA** X, (pmf hoặc pdf)
+> p(𝐗) sẽ chỉ **HÀM DISTRIBUTION CỦA** 𝐗, (pmf hoặc pdf)
 >
 >
 >
-> p(x) sẽ là **GÍA TRỊ HÀM PMF/PDF CỦA X TẠI x
+> p(x) sẽ là **GÍA TRỊ HÀM PMF/PDF CỦA 𝐗 TẠI x
 >
 >
 >
@@ -556,15 +556,15 @@
 <p align="center"><kbd><img src="assets/3vr83ycirjz.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Gs Bishop cho mình hình ảnh minh họa joint distribution của hai rv X, Y.
+> Gs Bishop cho mình hình ảnh minh họa joint distribution của hai rv 𝐗, Y.
 >
 >
 >
-> Cũng ko có gì khó hiểu, chỉ lưu ý là: Cái này KHÔNG PHẢI LÀ hình ảnh của marginal distribution của X, Y.
+> Cũng ko có gì khó hiểu, chỉ lưu ý là: Cái này KHÔNG PHẢI LÀ hình ảnh của marginal distribution của 𝐗, Y.
 >
 >
 >
-> NÓ CHỈ LÀ GIÚP CHO TA MỘT Ý NIỆM NÀO ĐÓ VỀ DISTRIBUTION CỦA X, Y với N hữu hạn mà thôi, (gọi là **EMPIRICAL DISTRIBUTION**) vì để có distribution của X, Y, ta phải xét số lần thực hiện thử nghiệm N → infinity.
+> NÓ CHỈ LÀ GIÚP CHO TA MỘT Ý NIỆM NÀO ĐÓ VỀ DISTRIBUTION CỦA 𝐗, Y với N hữu hạn mà thôi, (gọi là **EMPIRICAL DISTRIBUTION**) vì để có distribution của 𝐗, Y, ta phải xét số lần thực hiện thử nghiệm N → infinity.
 >
 >
 >
