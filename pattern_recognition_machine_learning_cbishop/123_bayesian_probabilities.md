@@ -48,7 +48,7 @@
 >
 >
 >
-> Trường phái này nhìn nhận xác suất của một event theo kiểu TỈ LỆ XUẤT
+> Trường phái này nhìn nhận xác suất của một event theo kiểu TỈ LỆ 𝐗UẤT
 > HIỆN của event, nếu như ta lặp lại thử nghiệm vô số lần.
 >
 >
@@ -174,13 +174,13 @@
 >
 >
 > Cụ thể là trong chương 7, về point estimator. Bài toán đặt ra là ta quan sát
-> được giá trị của sample X1,....Xn iid ~ f(x|θ), và ta muốn inference giá trị
+> được giá trị của sample 𝐗1,....𝐗n iid ~ f(x|θ), và ta muốn inference giá trị
 > của θ.
 >
 >
 >
 > Đầu tiên, theo định nghĩa chính thức, estimator của θ là "any function of
-> sample" W(X), nói cách khác, any statistic đều có thể làm một estimator.
+> sample" W(𝐗), nói cách khác, any statistic đều có thể làm một estimator.
 > Nhưng dĩ nhiên là, với cách định nghĩa này, nó quá mơ hồ, từ đó cần đến
 > một vài phương pháp tiếp cận để giúp ta tìm được một estimator tốt, và
 > trong sách Casella giới thiệu 3 cái: MoM (Method of Moment, MLE Maximum
@@ -216,7 +216,7 @@
 >
 >
 >
-> = argmax_θ Πi=1:n f(xi|θ) với f(xi|θ) là marginal distribution của sample Xi(và dĩ nhiên là giống như với mọi i, do tính iid)
+> = argmax_θ Πi=1:n f(xi|θ) với f(xi|θ) là marginal distribution của sample 𝐗i(và dĩ nhiên là giống như với mọi i, do tính iid)
 >
 >
 >
@@ -449,9 +449,9 @@
 >
 > Và theo góc nhìn xác suất của Frequentist / Classical, thì như đầu sách đến
 > giờ gs Bishop đã nói nhiều lần, góc nhìn đó sẽ là: Cho thử nghiệm vô số  lần
-> thì TỈ LỆ XẢY RA LÀ BAO NHIÊU. Với góc nhìn này, ta sẽ hiểu theo kiểu:
+> thì TỈ LỆ 𝐗ẢY RA LÀ BAO NHIÊU. Với góc nhìn này, ta sẽ hiểu theo kiểu:
 > LẤY MẪU (SAMPLING) 𝐗 V**Ô SỐ LẦN** THÌ **TỈ LỆ MÀ TA CÓ ĐƯỢC
-> KHOẢNG [L(X), U(X)] CHỨA θ TRONG ĐÓ LÀ BAO NHIÊU.
+> KHOẢNG [L(𝐗), U(𝐗)] CHỨA θ TRONG ĐÓ LÀ BAO NHIÊU.
 >
 >
 >
@@ -635,17 +635,17 @@
 >
 >
 >
-> Bối cảnh này, là bài toán ta có 𝐗 = X1, X2, X3 là iid ~ Bern(θ) và x1 =
+> Bối cảnh này, là bài toán ta có 𝐗 = 𝐗1, 𝐗2, 𝐗3 là iid ~ Bern(θ) và x1 =
 > x2 = x3 = 1.
 >
 >
 >
-> Xây dựng MLE của θ: = argmax_θ L(θ|𝐱)
+> 𝐗ây dựng MLE của θ: = argmax_θ L(θ|𝐱)
 >
 >
 >
 > Theo định nghĩa likelihood function L(θ|𝐱) = f(𝐱|θ) với f là joint pdf
-> của X1, X2, X3
+> của 𝐗1, 𝐗2, 𝐗3
 >
 >
 >
@@ -742,7 +742,7 @@
 >
 >
 >
-> Như vậy MLE của θ chính là: sample mean: θ^_mle(𝐗) = X̄
+> Như vậy MLE của θ chính là: sample mean: θ^_mle(𝐗) = 𝐗̄
 >
 >
 >
@@ -793,7 +793,7 @@
 >
 >
 >
-> Xét tử số = [θ^Σixi (1-θ)^Σi(1-xi) [1/B(a, b)] θ^(a-1)(1-θ)^b-1
+> 𝐗ét tử số = [θ^Σixi (1-θ)^Σi(1-xi) [1/B(a, b)] θ^(a-1)(1-θ)^b-1
 >
 >
 >
@@ -929,8 +929,8 @@
 >
 >
 >
-> θ mà ta muốn inference, là tham số của Bern distribution của mỗi Xi
-> nhưng xét cả bài toán, thì nó chính là tham số của ΣXi ~ binomial(n, θ)
+> θ mà ta muốn inference, là tham số của Bern distribution của mỗi 𝐗i
+> nhưng xét cả bài toán, thì nó chính là tham số của Σ𝐗i ~ binomial(n, θ)
 > với n = 3 đã biết.
 >
 >
