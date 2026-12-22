@@ -61,7 +61,7 @@
 >
 >
 >
-> X \~ 𝒩(μ, σ²), f(x) = (1/√2πσ²) exp{-(x-μ)²/2σ²}
+> 𝐗 \~ 𝒩(μ, σ²), f(x) = (1/√2πσ²) exp{-(x-μ)²/2σ²}
 >
 >
 >
@@ -273,7 +273,7 @@
 >
 >
 >
-> Xấp xỉ bậc hai hàm g(𝐳) = ln f(𝐳) tại 𝐳0:
+> 𝐗ấp xỉ bậc hai hàm g(𝐳) = ln f(𝐳) tại 𝐳0:
 >
 >
 >
@@ -408,7 +408,7 @@
 >
 >
 >
-> Đó chính là CLT Central Limit Theorem. Trong Casella đã học rằng, CLT nói rằng, cho X1,...Xn có EX = μ, VarX = σ² thì √n(X̄ -μ)/σ converge in distribution về 𝒩(0,1)
+> Đó chính là CLT Central Limit Theorem. Trong Casella đã học rằng, CLT nói rằng, cho 𝐗1,...𝐗n có E𝐗 = μ, Var𝐗 = σ² thì √n(𝐗̄ -μ)/σ converge in distribution về 𝒩(0,1)
 >
 >
 >
