@@ -155,19 +155,19 @@
 >
 >
 >
-> Xét - ∫(t/s) (1/s) h(t/s) g(η) exp(ηt/s) dt = - ∫(t/s) f(t|η) dt = -∫g(t) f(t|η) dt = - E\[g(T)\] = - E\[T/s\]
+> 𝐗ét - ∫(t/s) (1/s) h(t/s) g(η) exp(ηt/s) dt = - ∫(t/s) f(t|η) dt = -∫g(t) f(t|η) dt = - E\[g(T)\] = - E\[T/s\]
 >
 >
 >
-> Y = g(X), X \~ fX(x)
+> Y = g(𝐗), 𝐗 \~ f𝐗(x)
 >
 >
 >
-> EX = ∫xfX(x)dx
+> E𝐗 = ∫xf𝐗(x)dx
 >
 >
 >
-> Theo LOTUS: EY = ∫g(x)fX(x)dx
+> Theo LOTUS: EY = ∫g(x)f𝐗(x)dx
 >
 >
 >
@@ -177,7 +177,7 @@
 >
 >
 >
-> ⇔ \[g'(η)/g(η)\] × 1 = - E\[T/s\] = (-1/s) E\[T\] (linearity E\[cX\] = cE\[X\])
+> ⇔ \[g'(η)/g(η)\] × 1 = - E\[T/s\] = (-1/s) E\[T\] (linearity E\[c𝐗\] = cE\[𝐗\])
 >
 >
 >
