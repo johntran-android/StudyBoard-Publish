@@ -237,7 +237,7 @@
 >
 >
 >
-> Nói túm lại, về mặt trực giác chỉ cần hiểu đơn giản thôi: Để giảm error tổng, sẽ là sự giằng co trong việc giảm E_D và E_W (và kết quả dằng co này sẽ chi phối bởi λ, tham số chi phối tương quan giữa hài objective). Kết quả sẽ là một w\*. Xét hai contour plot của hai hàm số mà w\* là tiếp điểm, thì với trường hợp của q = 2 (tức L2 regularizer) và q = 1 (L1 regularizer), thì đại khái là vì sự khác nhau giữa hình dạng của contour plot của hai hàm L1 và L2, nên sẽ khiến với L1, w\* nằm ở trên trục (đồng nghĩa một số param trở thành 0) hoặc không (các param chỉ nhỏ, chứ ko thành 0)
+> Nói túm lại, về mặt trực giác chỉ cần hiểu đơn giản thôi: Để giảm error tổng, sẽ là sự giằng co trong việc giảm E_D và E_W (và kết quả dằng co này sẽ chi phối bởi λ, tham số chi phối tương quan giữa hài objective). Kết quả sẽ là một w\*. 𝐗ét hai contour plot của hai hàm số mà w\* là tiếp điểm, thì với trường hợp của q = 2 (tức L2 regularizer) và q = 1 (L1 regularizer), thì đại khái là vì sự khác nhau giữa hình dạng của contour plot của hai hàm L1 và L2, nên sẽ khiến với L1, w\* nằm ở trên trục (đồng nghĩa một số param trở thành 0) hoặc không (các param chỉ nhỏ, chứ ko thành 0)
 >
 >
 >
