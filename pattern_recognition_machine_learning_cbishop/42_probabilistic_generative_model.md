@@ -73,23 +73,23 @@
 >
 >
 >
-> Giả sử xét X, Y là hai discrete random variable có các possible value x1,x2,...xn và y1,y2,..ym.
+> Giả sử xét 𝐗, Y là hai discrete random variable có các possible value x1,x2,...xn và y1,y2,..ym.
 >
 >
 >
-> Xét Pmf của X tại x: P(X=x), theo định nghĩa của hàm xác suất, bản chất của nó chính là:
+> 𝐗ét Pmf của 𝐗 tại x: P(𝐗=x), theo định nghĩa của hàm xác suất, bản chất của nó chính là:
 >
 >
 >
-> P({s ∈ Ω: X(s) = x}) (tức event X=x, có bản chất là tập các possible outcome trong original sample space Ω sao cho được X, có bản chất là function map giữa s trong Ω và range 𝒳, map với x)
+> P({s ∈ Ω: 𝐗(s) = x}) (tức event 𝐗=x, có bản chất là tập các possible outcome trong original sample space Ω sao cho được 𝐗, có bản chất là function map giữa s trong Ω và range 𝒳, map với x)
 >
 >
 >
-> = Σ\_{s ∈ Ω: X(s) = x} P({s})
+> = Σ\_{s ∈ Ω: 𝐗(s) = x} P({s})
 >
 >
 >
-> Xét tập {s ∈ Ω: X(s) = x}, đương nhiên là tập con của Ω, mà theo lí thuyết tập hợp, nếu A ⊆ B thì A ∩ B = A. Do đó {s ∈ Ω: X(s) = x} = {s ∈ Ω: X(s) = x} ∩ Ω
+> 𝐗ét tập {s ∈ Ω: 𝐗(s) = x}, đương nhiên là tập con của Ω, mà theo lí thuyết tập hợp, nếu A ⊆ B thì A ∩ B = A. Do đó {s ∈ Ω: 𝐗(s) = x} = {s ∈ Ω: 𝐗(s) = x} ∩ Ω
 >
 >
 >
@@ -97,7 +97,7 @@
 >
 >
 >
-> Do đó ta có: {s ∈ Ω: X(s) = x} = {s ∈ Ω: X(s) = x} ∩ \[∪\_i=1,2,..m {s ∈ Ω: Y(s) = yi}\]
+> Do đó ta có: {s ∈ Ω: 𝐗(s) = x} = {s ∈ Ω: 𝐗(s) = x} ∩ \[∪\_i=1,2,..m {s ∈ Ω: Y(s) = yi}\]
 >
 >
 >
@@ -105,19 +105,19 @@
 >
 >
 >
-> {s ∈ Ω: X(s) = x} = ∪\_i=1,2,..m \[{s ∈ Ω: X(s) = x} ∩ {s ∈ Ω: Y(s) = yi}\]
+> {s ∈ Ω: 𝐗(s) = x} = ∪\_i=1,2,..m \[{s ∈ Ω: 𝐗(s) = x} ∩ {s ∈ Ω: Y(s) = yi}\]
 >
 >
 >
-> và {s ∈ Ω: X(s) = x} ∩ {s ∈ Ω: Y(s) = yi} = {s ∈ Ω: X(s) = x, Y(s) = yi}
+> và {s ∈ Ω: 𝐗(s) = x} ∩ {s ∈ Ω: Y(s) = yi} = {s ∈ Ω: 𝐗(s) = x, Y(s) = yi}
 >
 >
 >
-> .. ⇔ {s ∈ Ω: X(s) = x} = ∪\_i=1,2,..m \[{s ∈ Ω: X(s) = x, Y(s) = yi}\]
+> .. ⇔ {s ∈ Ω: 𝐗(s) = x} = ∪\_i=1,2,..m \[{s ∈ Ω: 𝐗(s) = x, Y(s) = yi}\]
 >
 >
 >
-> Nên P({s ∈ Ω: X(s) = x}) = P(∪\_i=1,2,..m \[{s ∈ Ω: X(s) = x, Y(s) = yi}\])
+> Nên P({s ∈ Ω: 𝐗(s) = x}) = P(∪\_i=1,2,..m \[{s ∈ Ω: 𝐗(s) = x, Y(s) = yi}\])
 >
 >
 >
@@ -125,15 +125,15 @@
 >
 >
 >
-> P({s ∈ Ω: X(s) = x}) = Σi=1,2,..m P({s ∈ Ω: X(s) = x, Y(s) = yi})
+> P({s ∈ Ω: 𝐗(s) = x}) = Σi=1,2,..m P({s ∈ Ω: 𝐗(s) = x, Y(s) = yi})
 >
 >
 >
-> ⇔ P(X=x) = Σi=1,2,..m P(X=x, Y=yi), và dùng conditional probability theorem: P(X=x, Y=yi) = P(X=x|Y=yi)P(Y=yi) ta có:
+> ⇔ P(𝐗=x) = Σi=1,2,..m P(𝐗=x, Y=yi), và dùng conditional probability theorem: P(𝐗=x, Y=yi) = P(𝐗=x|Y=yi)P(Y=yi) ta có:
 >
 >
 >
-> ..⇔ P(X=x) = Σi=1,2,..m P(X=x|Y=yi)P(Y=yi)
+> ..⇔ P(𝐗=x) = Σi=1,2,..m P(𝐗=x|Y=yi)P(Y=yi)
 >
 >
 >
