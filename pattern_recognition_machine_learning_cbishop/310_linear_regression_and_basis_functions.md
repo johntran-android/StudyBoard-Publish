@@ -120,7 +120,7 @@
 >
 >
 >
-> Đầu tiên sẽ có ích khi **ôn lại bài toán point estimation của Casella**: Cho random sample 𝐗 = (X1,....Xn) iid \~ f(x|θ). Nhiệm vụ là muốn xây dựng một hàm của sample W(𝐗), sao cho tại observed value của 𝐗, ta có W(𝐱) **estimate tốt** cho giá trị của θ. Sau đó, vì định nghĩa của point estimator quá mơ hồ (bất cứ hàm của sample nào cũng có thể là một point estiamator cho θ (nhưng có là estimator tốt hay không thì chưa biết) nên ta mới có vài phương pháp tiếp cận chính: Method of Moment, Maximum Likelihood, Bayes estimator.
+> Đầu tiên sẽ có ích khi **ôn lại bài toán point estimation của Casella**: Cho random sample 𝐗 = (𝐗1,....𝐗n) iid \~ f(x|θ). Nhiệm vụ là muốn xây dựng một hàm của sample W(𝐗), sao cho tại observed value của 𝐗, ta có W(𝐱) **estimate tốt** cho giá trị của θ. Sau đó, vì định nghĩa của point estimator quá mơ hồ (bất cứ hàm của sample nào cũng có thể là một point estiamator cho θ (nhưng có là estimator tốt hay không thì chưa biết) nên ta mới có vài phương pháp tiếp cận chính: Method of Moment, Maximum Likelihood, Bayes estimator.
 >
 >
 >
@@ -168,7 +168,7 @@
 >
 >
 >
-> Var(X) = E\[(X-EX)²\] = EX² - (EX)²
+> Var(𝐗) = E\[(𝐗-E𝐗)²\] = E𝐗² - (E𝐗)²
 >
 >
 >
@@ -220,11 +220,11 @@
 >
 >
 >
-> X \~ f(x), EX = ∫xf(x)dx , Σi xi P(X=xi)
+> 𝐗 \~ f(x), E𝐗 = ∫xf(x)dx , Σi xi P(𝐗=xi)
 >
 >
 >
-> LOTUS: Y = g(X), EY = ∫g(x)f(x)dx
+> LOTUS: Y = g(𝐗), EY = ∫g(x)f(x)dx
 >
 >
 >
@@ -326,7 +326,7 @@
 >
 >
 >
-> Và bài toán lúc này tương đương: tìm a để E\[(a-X)²\] nhỏ nhất. Ta có E\[(X - a)²\] = E\[X² - 2aX + a²\] = E\[X²\] - E\[2aX\] + E\[a²\] = E\[X²\] - 2a(EX) + a². Để cái này nhỏ nhất, thì -2a EX + a² nhỏ nhất. Đây là hàm bậc hai của a. Đạo hàm: 2a - 2EX. Cho đạo hàm bằng 0, ta có a = EX, chính là minimizer.
+> Và bài toán lúc này tương đương: tìm a để E\[(a-𝐗)²\] nhỏ nhất. Ta có E\[(𝐗 - a)²\] = E\[𝐗² - 2a𝐗 + a²\] = E\[𝐗²\] - E\[2a𝐗\] + E\[a²\] = E\[𝐗²\] - 2a(E𝐗) + a². Để cái này nhỏ nhất, thì -2a E𝐗 + a² nhỏ nhất. Đây là hàm bậc hai của a. Đạo hàm: 2a - 2E𝐗. Cho đạo hàm bằng 0, ta có a = E𝐗, chính là minimizer.
 >
 >
 >
