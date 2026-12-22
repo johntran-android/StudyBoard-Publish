@@ -58,7 +58,7 @@
 >
 >
 >
-> Xét tam giác vuông OAB (xem hình) thì ||x|| cos α chính là khoảng cách cần tính (cạnh huyền nhân cos kề)
+> 𝐗ét tam giác vuông OAB (xem hình) thì ||x|| cos α chính là khoảng cách cần tính (cạnh huyền nhân cos kề)
 >
 >
 >
