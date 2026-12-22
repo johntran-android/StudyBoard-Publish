@@ -42,11 +42,11 @@
 >
 >
 >
-> Đầu tiên gs cho rằng ta có một distribution có pdf f(𝐱) nào đó có dimension. (Ý này nói theo ngôn ngữ thống kê chỉ là: xét một random variable vector 𝐗 = (X1,...XD) có pdf là f(𝐱). Và ta lấy mẫu (sampling) từ nó, với mong muốn là estimate hàm pdf này.
+> Đầu tiên gs cho rằng ta có một distribution có pdf f(𝐱) nào đó có dimension. (Ý này nói theo ngôn ngữ thống kê chỉ là: xét một random variable vector 𝐗 = (𝐗1,...𝐗D) có pdf là f(𝐱). Và ta lấy mẫu (sampling) từ nó, với mong muốn là estimate hàm pdf này.
 >
 >
 >
-> Rồi, đại khái gọi 𝐱 là một điểm nào đó, và gọi vùng nhỏ lân cận 𝐱 là 𝐑.  Còn nhớ theo định nghĩa của hàm pdf đã học trong Casella hay Stat110, pdf của biến ngẫu nhiên liên tục X, kí hiệu fX(x) là hàm được định nghĩa là P(X ∈ A) = ∫A fX(x)dx. Nên tương tự, với f(𝐱) là pdf của 𝐗, thì P(𝐗 ∈ R) = ∫R f(𝐱) d𝐱. Và ở đây gs đặt gía trị này là P.  (tóm lại 2.242 chỉ là từ định nghĩa của hàm pdf, không có gì cao siêu)
+> Rồi, đại khái gọi 𝐱 là một điểm nào đó, và gọi vùng nhỏ lân cận 𝐱 là 𝐑.  Còn nhớ theo định nghĩa của hàm pdf đã học trong Casella hay Stat110, pdf của biến ngẫu nhiên liên tục 𝐗, kí hiệu f𝐗(x) là hàm được định nghĩa là P(𝐗 ∈ A) = ∫A f𝐗(x)dx. Nên tương tự, với f(𝐱) là pdf của 𝐗, thì P(𝐗 ∈ R) = ∫R f(𝐱) d𝐱. Và ở đây gs đặt gía trị này là P.  (tóm lại 2.242 chỉ là từ định nghĩa của hàm pdf, không có gì cao siêu)
 >
 >
 >
@@ -54,39 +54,39 @@
 >
 >
 >
-> Chỗ này, nếu nói theo ngôn ngữ Casella, thì ta có một **random sample** size N, iid **X1**, **X2**,...**XN** đều \~ f(𝐱) (dĩ nhiên phải hiểu, **X1**, viết đậm, là random variable vector trong sample, bản thân nó là vector có D phần tử **X1** = (X11, X12,..X1D).
+> Chỗ này, nếu nói theo ngôn ngữ Casella, thì ta có một **random sample** size N, iid **𝐗1**, **𝐗2**,...**𝐗N** đều \~ f(𝐱) (dĩ nhiên phải hiểu, **𝐗1**, viết đậm, là random variable vector trong sample, bản thân nó là vector có D phần tử **𝐗1** = (𝐗11, 𝐗12,..𝐗1D).
 >
 >
 >
-> Ôn nhanh định nghĩa của random sample size n: Đó là ta có một đại lượng có tính không chắc chắn nào đó, và ta sẽ tiến hành quan sát giá trị của nó n lần, sao cho mỗi lần là độc lập nhau. Vì mỗi lần quan sát, do tính không chắc chắn, nên giá trị quan sát được sẽ có thể có nhiều possible value, do đó giá trị quan sát sẽ được thể hiện bởi một random variable: X1, ...Xn. Vì thí nghiệm được tiến hành độc lập, nên các random variable này đều độc lập lẫn nhau (mutually independent), và vì cùng quan sát một đại lượng có tính không chắc, nên các random variable này đều có chung một population distribution (indentically distributed), viết tắt lạ iid.
+> Ôn nhanh định nghĩa của random sample size n: Đó là ta có một đại lượng có tính không chắc chắn nào đó, và ta sẽ tiến hành quan sát giá trị của nó n lần, sao cho mỗi lần là độc lập nhau. Vì mỗi lần quan sát, do tính không chắc chắn, nên giá trị quan sát được sẽ có thể có nhiều possible value, do đó giá trị quan sát sẽ được thể hiện bởi một random variable: 𝐗1, ...𝐗n. Vì thí nghiệm được tiến hành độc lập, nên các random variable này đều độc lập lẫn nhau (mutually independent), và vì cùng quan sát một đại lượng có tính không chắc, nên các random variable này đều có chung một population distribution (indentically distributed), viết tắt lạ iid.
 >
 >
 >
->  Thế thì, **X1**, **X2**,... **XN**,cần hiểu rằng, là các random variable vector thuộc distribution f(𝐱), nên: 
+>  Thế thì, **𝐗1**, **𝐗2**,... **𝐗N**,cần hiểu rằng, là các random variable vector thuộc distribution f(𝐱), nên: 
 >
 >
 >
-> P(**X1** ∈ R) = ∫R f(𝐱) d𝐱
+> P(**𝐗1** ∈ R) = ∫R f(𝐱) d𝐱
 >
 >
 >
-> và đối với **X2**,..,**XN** cũng vậy
+> và đối với **𝐗2**,..,**𝐗N** cũng vậy
 >
 >
 >
-> Nên P(**X1** ∈ R) = P(**X2** ∈ R) = ..∫R f(𝐱) d𝐱, và giá trị này ta đã đặt là 𝐏 ở trên.
+> Nên P(**𝐗1** ∈ R) = P(**𝐗2** ∈ R) = ..∫R f(𝐱) d𝐱, và giá trị này ta đã đặt là 𝐏 ở trên.
 >
 >
 >
-> Thế thì tiếp theo, ta sẽ gọi K là số data point rơi vào vùng R. Thì vì **X1**,...**XN** như đã nói, là các random variable, nên chúng có nhiều possible value dẫn đến việc giá trị của chúng có thuộc vùng R không và dẫn đến giá trị của K sẽ có nhiều khả năng, do đó, **K là một random variable**, và người ta quan tâm đến distribution của K.
+> Thế thì tiếp theo, ta sẽ gọi K là số data point rơi vào vùng R. Thì vì **𝐗1**,...**𝐗N** như đã nói, là các random variable, nên chúng có nhiều possible value dẫn đến việc giá trị của chúng có thuộc vùng R không và dẫn đến giá trị của K sẽ có nhiều khả năng, do đó, **K là một random variable**, và người ta quan tâm đến distribution của K.
 >
 >
 >
-> Thế thì, các possible value của K, dễ thấy sẽ từ 0,1,2... đến N. K = 0 khi mọi random variable **Xi** đều không ∈ R và K = N khi mọi **X1**, ...**XN** đều ∈ R.
+> Thế thì, các possible value của K, dễ thấy sẽ từ 0,1,2... đến N. K = 0 khi mọi random variable **𝐗i** đều không ∈ R và K = N khi mọi **𝐗1**, ...**𝐗N** đều ∈ R.
 >
 >
 >
-> Như vậy, nhớ lại Stat110, ta nhớ story của binomial(n,p), là ta có n Bern(p) trial iid, và ta quan tâm đến tổng số trial success. Khi đó, đại lượng này sẽ là một random variable thuộc phân phối binomial(n,p). Vậy thì ở đây, ta cũng có N Bern trial. Mỗi trial là check xem Xi có thuộc R hay không. Và vì **Xi** đều độc lập, nên ta cũng có các Bern trial độc lập. Hơn nữa, xác suất thành công của trial này đều là P, nên đây thỏa mãn story trên: Đó là ta có N iid Bern(P), nên tổng số data point rơi vào vùng R, tức là random variable K, sẽ là một random variable \~ Binomial(N, P).
+> Như vậy, nhớ lại Stat110, ta nhớ story của binomial(n,p), là ta có n Bern(p) trial iid, và ta quan tâm đến tổng số trial success. Khi đó, đại lượng này sẽ là một random variable thuộc phân phối binomial(n,p). Vậy thì ở đây, ta cũng có N Bern trial. Mỗi trial là check xem 𝐗i có thuộc R hay không. Và vì **𝐗i** đều độc lập, nên ta cũng có các Bern trial độc lập. Hơn nữa, xác suất thành công của trial này đều là P, nên đây thỏa mãn story trên: Đó là ta có N iid Bern(P), nên tổng số data point rơi vào vùng R, tức là random variable K, sẽ là một random variable \~ Binomial(N, P).
 >
 >
 >
@@ -127,11 +127,11 @@
 <p align="center"><kbd><img src="assets/lo9kmluuxx.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Rồi, thế thì với X \~ binomial(n, p) ta đã chứng minh nhiều lần (trong Casella và Stat110): EX = np, Var(X) = np(1-p)
+> Rồi, thế thì với 𝐗 \~ binomial(n, p) ta đã chứng minh nhiều lần (trong Casella và Stat110): E𝐗 = np, Var(𝐗) = np(1-p)
 >
 >
 >
-> Vậy ở đây, K \~ binomial(N, P) ⇨ E\[K\] = NP ⇨ E\[K\] / N = P. Vì 1/N chỉ là constant, ta dùng tính chất linearity của kì vọng (E\[cX\] = cEX) đưa nó vào trong: E\[K\] / N = P ⇔ **E\[K/N\] = P**
+> Vậy ở đây, K \~ binomial(N, P) ⇨ E\[K\] = NP ⇨ E\[K\] / N = P. Vì 1/N chỉ là constant, ta dùng tính chất linearity của kì vọng (E\[c𝐗\] = cE𝐗) đưa nó vào trong: E\[K\] / N = P ⇔ **E\[K/N\] = P**
 >
 >
 >
@@ -139,7 +139,7 @@
 >
 >
 >
-> Dùng tính chất của Variance: Var(cX) = c² Var(X)
+> Dùng tính chất của Variance: Var(c𝐗) = c² Var(𝐗)
 >
 >
 >
@@ -167,7 +167,7 @@
 >
 >
 >
-> Một điểm nữa, hãy để ý, nếu ta đặt Ij = là indicator random variable gắn với event **Xj** ∈ R, j = 1,...N. Khi đó bối cảnh bài toán ta sẽ random sample I1, I2, ...IN iid \~ Bern(P) Và K/N = (∑j Ij) / N chính là sample mean. Khi đó, nhớ lại Weak Law of Large Number theorem, nói rằng: với một số điều kiện, thì sample mean sẽ hội tụ phân phối về population mean. Vậy nên ở đây K/N = (∑j Ij) / N sẽ hội tụ về E\[Ij\] = P: K/N → P. Viết ở dạng toán học: lim N→∞ K/N = P, hay có thể ghi là tại limit khi N lớn, K/N ≈ P ⇔ K ≈ PN
+> Một điểm nữa, hãy để ý, nếu ta đặt Ij = là indicator random variable gắn với event **𝐗j** ∈ R, j = 1,...N. Khi đó bối cảnh bài toán ta sẽ random sample I1, I2, ...IN iid \~ Bern(P) Và K/N = (∑j Ij) / N chính là sample mean. Khi đó, nhớ lại Weak Law of Large Number theorem, nói rằng: với một số điều kiện, thì sample mean sẽ hội tụ phân phối về population mean. Vậy nên ở đây K/N = (∑j Ij) / N sẽ hội tụ về E\[Ij\] = P: K/N → P. Viết ở dạng toán học: lim N→∞ K/N = P, hay có thể ghi là tại limit khi N lớn, K/N ≈ P ⇔ K ≈ PN
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
@@ -214,7 +214,7 @@
 >
 >
 >
->  Một ý cốt lõi để WLLN work đó là Var(Xi) phải < ∞, thì X̄_n mới hội tụ xác suất về E\[Xi\].
+>  Một ý cốt lõi để WLLN work đó là Var(𝐗i) phải < ∞, thì 𝐗̄_n mới hội tụ xác suất về E\[𝐗i\].
 >
 >
 >
@@ -226,7 +226,7 @@
 >
 >
 >
-> i) Xét một vùng R quanh lân cận điểm 𝐱.
+> i) 𝐗ét một vùng R quanh lân cận điểm 𝐱.
 >
 >
 >
@@ -238,7 +238,7 @@
 >
 >
 >
-> Đồng thời, nếu ta xét \[Σj I\_(𝐗j ∈ R)\] / N, thì đây là sample mean size N của random sample size N Bern(P) I\_(X1 ∈ R), I\_(X2 ∈ R),..... viết gọn là I1, I2,...IN. Thì theo WLLN, nếu ta đảm bảo Var\[Ij\] < ∞, thì \[Σj I\_(𝐗j ∈ R)\] / N sẽ hội tụ xác suất về E\[Ij\] = P.
+> Đồng thời, nếu ta xét \[Σj I\_(𝐗j ∈ R)\] / N, thì đây là sample mean size N của random sample size N Bern(P) I\_(𝐗1 ∈ R), I\_(𝐗2 ∈ R),..... viết gọn là I1, I2,...IN. Thì theo WLLN, nếu ta đảm bảo Var\[Ij\] < ∞, thì \[Σj I\_(𝐗j ∈ R)\] / N sẽ hội tụ xác suất về E\[Ij\] = P.
 >
 >
 >
