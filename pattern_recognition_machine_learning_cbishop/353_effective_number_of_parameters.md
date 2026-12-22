@@ -212,7 +212,7 @@
 >
 >
 >
-> Xét level curve (contour), hay đường đồng mức L(𝐰'|𝒟) = c: (1/2)𝐰'ᵀ(-β𝚽ᵀ𝚽)𝐰' + c4 = c
+> 𝐗ét level curve (contour), hay đường đồng mức L(𝐰'|𝒟) = c: (1/2)𝐰'ᵀ(-β𝚽ᵀ𝚽)𝐰' + c4 = c
 >
 >
 >
@@ -507,7 +507,7 @@
 >
 >
 >
-> Xét vector 𝐱 có tọa độ (a1,...an) trong input space, kí hiệu \[𝐱\]\_v's. Ta có:
+> 𝐗ét vector 𝐱 có tọa độ (a1,...an) trong input space, kí hiệu \[𝐱\]\_v's. Ta có:
 >
 >
 >
@@ -754,7 +754,7 @@
 >
 >
 >
-> Xét α𝐈 + 𝐐𝚲𝐐ᵀ = α𝐐𝐐ᵀ + 𝐐𝚲𝐐ᵀ
+> 𝐗ét α𝐈 + 𝐐𝚲𝐐ᵀ = α𝐐𝐐ᵀ + 𝐐𝚲𝐐ᵀ
 >
 >
 >
@@ -929,6 +929,10 @@
 >
 >
 >
+> ---
+>
+>
+>
 > Vậy thì để hiểu về ý nghĩa của kết quả này, gs Bishop muốn ta nhớ lại rằng, khi đi giải bài toán tìm MLE của σ², tức variance của phân phối normal(μ, σ²), thì kết quả ra được là:
 >
 >
@@ -937,7 +941,7 @@
 >
 >
 >
-> trong đó μML, là MLE của μ, và ta còn nhớ nó chính là sample mean: (Σi xi)/N.
+> trong đó μML, là MLE của μ, và ta còn nhớ nó chính là sample mean: (Σi xi)/N = X̄
 >
 >
 >
@@ -945,7 +949,7 @@
 >
 >
 >
-> Là như vầy: Ở đây có một kiến thức về statistic, mà trong các lớp như Stat110, hay Statistical Inference của Casella đã nói (mình có để link) đó là, sample variance, sách Casella kí hiệu S², có công thức là (1/N-1) Σi (Xi - X̄)² là một unbiased estimator của sample variance. Còn nếu dùng công thức (1/N) Σi (Xi - X̄)², thì nó sẽ là biased estimator. Lí do là, khi tính kì vọng E\[(1/N-1) Σi (Xi - X̄)²\], ta sẽ ra chính xác σ² (và trong 1.58, xem link, tác giả Bishop cũng từng nói vụ này)
+> Là như vầy: Ở đây có một kiến thức về statistic, mà trong các lớp như Stat110, hay Statistical Inference của Casella đã nói (mình có để link) đó là, sample variance, sách Casella kí hiệu S², có công thức là (1/N-1) Σi (𝐗i - 𝐗̄)² là một unbiased estimator của population variance. Còn nếu dùng công thức (1/N) Σi (𝐗i - 𝐗̄)², thì nó sẽ là biased estimator. Lí do là, khi tính kì vọng E\[(1/N-1) Σi (𝐗i - 𝐗̄)²\], ta sẽ ra chính xác σ² (và trong 1.58, xem link, tác giả Bishop cũng từng nói vụ này)
 >
 >
 >
@@ -953,7 +957,11 @@
 >
 >
 >
-> Vậy thì như vậy, ở đây, (σ²)\_ML chính công thức của sample variance với mẫu số là N, nên nó chính là biased estimator của σ². Và trong phần 1.59 ông cũng đã nói rằng nếu ta giải theo Bayesian ta sẽ có (σ²)\_MAP chính là công thức unbiased, E\[(1/N-1) Σi (Xi - X̄)²\].
+> ---
+>
+>
+>
+> Vậy thì ở đây, (σ²)\_ML chính công thức của sample variance với mẫu số là N, nên nó chính là biased estimator của σ². Và trong phần 1.59 ông cũng đã nói rằng nếu ta giải theo Bayesian ta sẽ có (σ²)\_MAP chính là công thức unbiased, E\[\[1/(N-1)\] Σi (𝐗i - 𝐗̄)²\].
 >
 >
 >
@@ -965,15 +973,23 @@
 >
 >
 >
-> Còn với Bayesian, ta coi μ, σ² như biến ngẫu nhiên. Mà như vậy thì chúng sẽ có probability distribution, gồm hai loại: prior distribution, là f(μ, σ²) và f(μ, σ²|𝐱). Bằng cách chọn prior distribution của μ, và σ² là một distribution nào đó, ta sẽ dùng Bayes rule để có posterior: f(μ, σ²|𝐱) ∝ f(x|μ, σ²)f(μ, σ²). Và sau khi có posterior distribution. Để đưa ra một point estimator của μ, và σ², ta có thể chọn gía trị khiến posterior probability là lớn nhất, đây chính là maximum posterior estimator μ\_MAP và (σ^)\_MAP.
+> Còn với Bayesian, ta coi μ, σ² như biến ngẫu nhiên. Mà như vậy thì chúng sẽ có probability distribution, gồm hai loại: prior distribution, là f(μ, σ²) và f(μ, σ²|𝐱). Bằng cách chọn prior distribution của μ, và σ² là một distribution nào đó, ta sẽ dùng Bayes rule để có posterior: f(μ, σ²|𝐱) ∝ f(𝐱|μ, σ²)f(μ, σ²). Và sau khi có posterior distribution. Để đưa ra một point estimator của μ, và σ², ta có thể chọn gía trị khiến posterior probability là lớn nhất, đây chính là maximum posterior estimator μ̂\_MAP và (σ̂)\_MAP.
 >
 >
 >
-> Và theo lời gs nói ở đây, kết quả bài toán này ta sẽ có (σ^)\_MAP = (1/N-1) Σi (Xi - X̄)², là cái công thức unbiased estimator của σ² nói trên.
+> Tuy nhiên, một cách khác là chọn prior distribution của μ và tích phân f(𝐱|μ, σ²) theo phân phối này, giúp triệt đi tham số μ (chính là ý marginalizing over the unknown mean f(𝐱|σ²) = ∫f(𝐱|μ, σ²)f(μ)dμ). sau đó đi tìm σ² maximize f(𝐱|σ²) = ∫f(𝐱|μ, σ²)f(μ)dμ)
 >
 >
 >
-> Như vậy là sao? Như vậy có nghĩa là cách làm của Bayesian tốt hơn, khi cách làm của MLE tạo ra một biased estimator trong khi của Bayesian thì ra unbiased.
+> Và theo lời gs nói ở đây, kết quả bài toán này ta sẽ có (σ̂)\_MAP = (1/N-1) Σi (𝐗i - 𝐗̄)², là cái công thức unbiased estimator của σ² nói trên.
+>
+>
+>
+> ---
+>
+>
+>
+> Như vậy có nghĩa là cách làm của Bayesian tốt hơn, khi cách làm của MLE tạo ra một biased estimator trong khi của Bayesian thì ra unbiased.
 >
 >
 >
@@ -1001,7 +1017,7 @@
 >
 >
 >
-> = (1/N) Σi (ti - (𝐰ᵀ Φ(𝐱i))²
+> = (1/N) Σi (ti - (𝐰ᵀΦ(𝐱i))²
 >
 >
 >
@@ -1013,6 +1029,10 @@
 >
 >
 >
+> ---
+>
+>
+>
 > Còn là theo lối đi maximize model evidence thì ta ra công thức:
 >
 >
@@ -1021,7 +1041,7 @@
 >
 >
 >
-> Và từ đó đại khái ta hiểu có sự tương tự:
+> Và từ đó đại khái ta thấy có sự tương tự:
 >
 >
 >
@@ -1049,11 +1069,11 @@
 >
 >
 >
-> Một ý mà ta có thể thấy khó hiểu, là vì sao đi maximize model evidence lại làm theo Bayesian? Trong khi ta đâu có phải là đi maximize posterior của f(α, β|𝐭), vốn phải ∝ f(t|α, β)f(α,β)) mà đang maximize f(𝐭|α,β) cơ mà.
+> Một ý mà ta có thể thấy khó hiểu, là **vì sao đi maximize model evidence lại làm theo Bayesian**? T
 >
 >
 >
-> Câu trả lời: Là vì đúng là cách làm này là cách làm nửa mùa. Và giáo sư Bishop đã nói ở phần đầu của phần 3.4 (xem hình)
+> Câu trả lời: Là vì đúng là cách làm này là cách làm nửa mùa. Và giáo sư Bishop đã nói ở phần đầu của phần 3.5 (xem hình)
 >
 >
 >
@@ -1065,11 +1085,11 @@
 >
 >
 >
-> Ta phải coi 𝐰, α, β đều là random variable.
+> Ta phải **coi** 𝐰, α, β **đều là random variable**.
 >
 >
 >
-> Rồi đi xây dựng posterior f(𝐰, α, β|𝒟) ∝ f(𝒟|𝐰, α, β)f(𝐰, α, β). Khi có posterior, ta mới đi lấy trung bình của 𝐰, β, α dựa trên phân phối này. 
+> Xây dựng posterior f(𝐰,α,β|𝒟) ∝ f(𝒟|𝐰, α, β)f(𝐰, α, β). Khi có posterior, ta mới đi lấy trung bình của 𝐰, β, α dựa trên phân phối này. 
 >
 >
 >
@@ -1093,15 +1113,23 @@
 >
 >
 >
-> Rồi đi derive posterior: f(α|𝒟,β). Và đi marginalizing over α ta sẽ có f(𝒟|β)
+> Rồi đi derive posterior: f(α|𝒟,β). Và đi marginalizing f(t|𝒟, α, β) over α \~ f(α|𝒟,β) ta sẽ có f(t|𝒟,β):
 >
 >
 >
-> Rồi, cuối cùng, coi β như random variable, có prior f(β), đi derive posterior f(β|𝒟), và đi lấy trung bìng marginalizing over β, ta sẽ có cáo β (hay 1/β) theo kiểu fully Bayesian.
+> f(t|𝒟,β) = ∫f(t|𝒟,α,β)f(α|𝒟,β)dα
 >
 >
 >
-> Vấn đề là, khi marginalizing 𝐰 xong, để có f(𝒟|α,β) (cũng là f(𝐭|α, β)) thì vì hai bước tiếp theo quá phức tạp (cũng như gs Bishop đã nói, để tích phân 3 lớp (đối với w, với α, β) sẽ intractable) do đó, sau khi có f(𝒟|α, β) người ta lại làm theo kiểu nửa mùa, là lại đi tìm MLE của α, β. Để cho ra cái 1/β 3.95
+> Rồi, cuối cùng, coi β như random variable, có prior f(β), đi derive posterior f(β|𝒟), và tiếp tục tính 
+>
+>
+>
+> f(t|𝒟) = ∫f(t|𝒟,β)f(β|𝒟)dβ
+>
+>
+>
+> Vấn đề là hai bước tiếp theo quá phức tạp (cũng như gs Bishop đã nói, để tích phân 3 lớp (đối với w, với α, β) sẽ intractable) do đó, sau khi có f(𝒟|α, β) người ta lại làm theo kiểu nửa mùa, là lại đi tìm MLE của α, β. Để cho ra cái 1/β 3.95
 >
 >
 >
@@ -1110,33 +1138,26 @@
 > [!TIP]
 > 🤖 **AI Check** — 🟡 Minor issues — ⚠️ **85/100** · ✓ Move on
 >
-> Ghi chú nắm rất tốt bản chất trực giác của việc trừ đi số bậc tự do hiệu dụng (N - γ) trong công thức tái ước lượng β, cũng như hiểu rõ vì sao Evidence Approximation được xem là 'nửa mùa' (Empirical Bayes). Một vài chi tiết kỹ thuật về cách suy diễn Bayesian ra mẫu số N - 1 và định nghĩa ước lượng cần được chỉnh lại cho chuẩn xác hơn.
+> Ghi chú nắm rất chắc bản chất trực giác của việc trừ đi gamma bậc tự do (N - gamma) cũng như lý do Evidence Approximation được coi là 'Bayesian nửa mùa'. Một số điểm về mặt thuật ngữ như marginalization và ký hiệu kỳ vọng cần được làm chuẩn xác hơn.
 >
 > **🟡 Minor issues**
 >
-> **1.** *"Bằng cách chọn prior distribution của μ, và σ² là một distribution nào đó, ta sẽ dùng Bayes rule để có posterior: f(μ, σ²|𝐱) ∝ f(x|μ, σ²)f(μ, σ²). Và sau khi có posterior distribution. Để đưa ra một point estimator của μ, và σ², ta có thể chọn gía trị khiến posterior probability là lớn nhất, đây chính là maximum posterior estimator μ_MAP và (σ^)_MAP."*
+> **1.** *"Và đi marginalizing over α ta sẽ có f(𝒟|β) ... đi derive posterior f(β|𝒟), và đi lấy trung bìng marginalizing over β, ta sẽ có cáo β (hay 1/β) theo kiểu fully Bayesian."*
 >
-> Trong văn bản gốc, Bishop nhấn mạnh kết quả mẫu số N - 1 thu được khi ta marginalize (tích phân triệt tiêu) qua tham số kỳ vọng μ không biết trước với prior phẳng, chứ không phải tìm MAP cực đại hóa posterior đồng thời f(μ, σ²|x) (cực đại hóa đồng thời với prior phẳng vẫn sẽ cho mẫu số là N hoặc N+2 tùy tham số hóa).
+> Có sự nhầm lẫn khái niệm: 'marginalize' (tích phân ngoài lề) là để triệt tiêu/loại bỏ biến ngẫu nhiên đó khỏi phân phối chứ không phải để tìm ra giá trị của biến đó. Trong fully Bayesian, mục tiêu là tích phân triệt tiêu toàn bộ w, alpha, beta để tính phân phối dự báo p(t|t) như công thức (3.74). Nếu muốn ước lượng điểm cho beta theo Bayesian, ta tính kỳ vọng hậu nghiệm E[beta|D], không gọi là marginalizing beta.
 >
-> **2.** *"công thức là (1/N-1) Σi (Xi - Xbar)² là một unbiased estimator của sample variance"*
+> **2.** *"chính là công thức unbiased, E[[1/(N-1)] Σi (𝐗i - 𝐗̄)²]"*
 >
-> Nói nhầm thuật ngữ: S² là unbiased estimator của 'population variance' (phương sai tổng thể / phương sai của phân phối), không phải của chính 'sample variance'.
->
-> **3.** *"và do đó công thức 1/β = 1/(N - γ) Σi=1:N {ti - (𝐦N)ᵀ Φ(𝐱i)}² chính là unbiased."*
->
-> Việc có mẫu số N - γ giúp hiệu chỉnh độ chệch (bias correction) tương tự như N - 1, nhưng không hẳn là một 'unbiased estimator' hoàn toàn theo nghĩa thống kê thường nghiệm vì γ là số chiều hiệu dụng phụ thuộc phi tuyến vào dữ liệu và chính các siêu tham số.
->
-> **4.** *"giáo sư Bishop đã nói ở phần đầu của phần 3.4 (xem hình)"*
->
-> Lỗi nhỏ về số thứ tự mục: Trong hình đính kèm là mục 3.5 (The Evidence Approximation), không phải 3.4.
+> Viết nhầm toán tử kỳ vọng E[...]: bản thân thống kê lượng S^2 = 1/(N-1) sum(X_i - X_bar)^2 mới là ước lượng không chệch (unbiased estimator), còn kỳ vọng của nó mới bằng sigma^2, tức E[S^2] = sigma^2.
 >
 >
 > **✓ Strengths**
-> - Hiểu rất rõ và diễn giải sinh động trực giác vì sao mẫu số lại là N - γ thay vì N (mất đi γ bậc tự do cho các tham số hiệu dụng được xác định bởi dữ liệu).
-> - Phân biệt chính xác giữa Fully Bayesian (tích phân ba lớp qua w, α, β) và Evidence Approximation (marginalize w rồi tối ưu hóa điểm cho α, β).
+> - Nắm rất vững trực giác về bậc tự do: mẫu số N - gamma phản ánh việc gamma tham số hiệu dụng đã được xác định bởi dữ liệu, tương tự như việc mất 1 bậc tự do cho kỳ vọng mẫu.
+> - Hiểu chính xác bản chất lai của Evidence Approximation: tích phân triệt tiêu w để ra marginal likelihood, nhưng sau đó lại tối đa hóa (type-2 MLE) theo alpha và beta thay vì tích phân tiếp.
+> - Liên hệ so sánh mạch lạc, dễ hiểu giữa bài toán ước lượng phương sai phân phối chuẩn đơn biến với bài toán hồi quy tuyến tính Bayesian.
 >
 > **💡 Deeper notes**
-> - Khái niệm γ (effective number of parameters) trong Bayesian linear regression đo lường mức độ các tham số w bị ràng buộc bởi dữ liệu so với prior; khi prior rất lỏng (α -> 0), γ -> M và mẫu số trở thành N - M như trong hồi quy OLS chuẩn.
+> - Ký hiệu sigma^2_MAP ở công thức (3.97) trong sách Bishop có thể gây hiểu nhầm: để thu được mẫu số N - 1 từ góc nhìn Bayesian, ta cần tích phân triệt tiêu (marginalize) tham số trung bình mu với prior phẳng (hoặc Jeffreys prior), chứ nếu làm MAP đồng thời trên cả mu và sigma^2 thì thông thường mẫu số vẫn là N.
 
 **🔗 See also:** [MLE for β — derivation of noise precision estimator](./311_maximum_likelihood_and_least_squares.md#node-vz4hsaf) · [MSE & bias — example: unbiasedness of X̄ and S² for normal sample *(Statistical Inference - Casella)*](../statistical_inference_casella/73_methods_of_evaluating_estimators.md#node-dgdrvpi) · [MLE bias — unbiased variance estimator and relation to overfitting](./124_the_gaussian_distribution.md#node-wki4nv2) · [MLE bias — evaluating bias of mean and variance estimators](./124_the_gaussian_distribution.md#node-1g51yok)
 
@@ -1249,9 +1270,29 @@
 > ---
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
 >
-> Ghi chú cực kỳ chính xác và thể hiện sự hiểu biết sâu sắc về mặt toán học lẫn ý nghĩa trực quan của các hình vẽ, đặc biệt là phần giải thích về cơ chế 'giằng co' giữa prior và likelihood ở Hình 3.17. Chỉ có một vài lỗi chính tả rất nhỏ không đáng kể (như 'itererative', 'errorr').
+> Ghi chú nắm rất chắc bản chất của Figure 3.16 và 3.17: sự tương giao giữa hai vế phương trình implicit, mối liên hệ giữa cực đại evidence với generalization (test error), và cơ chế giằng co giữa prior và likelihood thể hiện qua số tham số hiệu dụng γ.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"Và khi γ lớn, tức là số parameter hiệu dụng lớn, mọi param đều có gía trị lớn (các xa 0)"*
+>
+> Cách diễn đạt 'mọi tham số đều có giá trị lớn' là chưa hoàn toàn chính xác về mặt quan sát. Trên Figure 3.17, khi γ -> 10 (tức α -> 0), các trọng số có độ phân tán lớn và nhiều trọng số bùng nổ độ lớn do overfitting, nhưng vẫn có một số trọng số ở mức khá gần 0 (ví dụ đường số 6).
+>
+> **2.** *"thấp nhất cũng đâu đó tại αMAP này"*
+>
+> Trong evidence framework (type II maximum likelihood / empirical Bayes), việc tối đa hóa marginal likelihood ln p(t|α, β) cho ta nghiệm ML của hyperparameter α, chứ không phải αMAP (trừ phi ta gán một prior phẳng p(α) lên α).
+>
+>
+> **✓ Strengths**
+> - Hiểu chính xác điều kiện nghiệm 2αE_W(m_N) = γ là phương trình ẩn (implicit) và điểm giao nhau trên Figure 3.16 bên trái tương ứng với cực trị của log evidence trên hình bên phải.
+> - Liên hệ chuẩn xác giữa việc tối đa hóa model evidence và việc tối ưu hóa khả năng tổng quát hóa (minimum của test set error).
+> - Giải thích trực giác rất tốt về vai trò của α (độ tập trung của prior) và cách nó kéo các trọng số về 0 khi α lớn (γ -> 0).
+>
+> **💡 Deeper notes**
+> - Về thuật toán lặp tìm α: đây là dạng fixed-point iteration (hoặc có thể xem như một trường hợp của thuật toán EM), Bishop sẽ trình bày chi tiết thuật toán cập nhật xen kẽ m_N và α, β trong các phần sau của mục 3.5.
+> - Trên Figure 3.16 bên phải, điểm cực tiểu của test error nằm rất gần nhưng không trùng khít hoàn toàn 100% với đỉnh của log evidence; tuy nhiên việc tối đa hóa evidence hoàn toàn không dùng đến test set mà vẫn tiệm cận điểm tối ưu này là ưu thế then chốt của Bayesian model selection.
 
 **🔗 See also:** [Maximizing for α — eigenvalue decomposition setup](./352_maximizing_the_evidence_function.md#node-nc5qxnz) · [3.1.4 Regularized least squares](./314_regularized_least_squares.md#node-y97v4o1) · [Maximizing for β — derivative of marginal log-likelihood](./352_maximizing_the_evidence_function.md#node-l71837c)
 
