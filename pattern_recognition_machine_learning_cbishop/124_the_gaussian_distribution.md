@@ -1,6 +1,6 @@
 # 1.2.4 The Gaussian distribution
 
-📊 **Progress:** `10` Notes | `14` Screenshots | `5` AI Reviews
+📊 **Progress:** `10` Notes | `14` Screenshots | `8` AI Reviews
 
 ---
 
@@ -59,8 +59,8 @@
 >
 > Rồi ông nói công thức này dễ nhớ hơn, để từ đó ta mới dùng location scale
 > family để derive công thức pdf của normal(μ, σ). Location scale theorem nói
-> rằng: nếu ta có X ~ f(x) là pdf thuộc location scale family, ứng với location μ,
-> scale σ thì Z = (X - μ) / σ sẽ là random variable có pdf thuộc family ứng với
+> rằng: nếu ta có 𝐗 ~ f(x) là pdf thuộc location scale family, ứng với location μ,
+> scale σ thì Z = (𝐗 - μ) / σ sẽ là random variable có pdf thuộc family ứng với
 > location 0, scale = 1 gọi là standard member. Ngược lại nếu Z là rv ~ pdf
 > standard member thì σZ + μ  sẽ là thành viên ứng với location μ, scale σ
 >
@@ -71,12 +71,12 @@
 >
 >
 >
-> Nên ở đây ta có f(z) là standard member thì X = σZ + μ sẽ là thành viên có
+> Nên ở đây ta có f(z) là standard member thì 𝐗 = σZ + μ sẽ là thành viên có
 > location μ, scale σ
 >
 >
 >
-> Dùng transformation theorem ta derive pdf của X = σZ + μ như sau:
+> Dùng transformation theorem ta derive pdf của 𝐗 = σZ + μ như sau:
 >
 >
 >
@@ -84,7 +84,7 @@
 >
 >
 >
-> fX(x) = fZ(z) |dz/dx|
+> f𝐗(x) = fZ(z) |dz/dx|
 >
 >
 >
@@ -104,7 +104,7 @@
 >
 >
 >
-> Và đây là pdf của X, là thành viên trong họ location scale, ứng với location μ,
+> Và đây là pdf của 𝐗, là thành viên trong họ location scale, ứng với location μ,
 > scale σ, Mà như đã nói, với Normal thì location cũng là mean, scale cũng là
 > standard deviation. Do đó, đây chính là pdf của normal(μ, σ).
 >
@@ -146,7 +146,7 @@
 >
 >
 >
-> Còn ở đây, dĩ nhiên để tính mean, tức EX với X ~ normal(μ, σ) có pdf như vậy, thì
+> Còn ở đây, dĩ nhiên để tính mean, tức E𝐗 với 𝐗 ~ normal(μ, σ) có pdf như vậy, thì
 > ta sẽ theo định nghĩa của kì vọng mà tính: ∫x f(x)dx
 >
 >
@@ -211,7 +211,7 @@
 >
 >
 >
-> Vậy EX = E(σZ + μ), theo tính linearity của kì vọng, = σEZ + μ = 0 + μ = μ 
+> Vậy E𝐗 = E(σZ + μ), theo tính linearity của kì vọng, = σEZ + μ = 0 + μ = μ 
 >
 >
 >
@@ -231,25 +231,25 @@
 
 > [!NOTE]
 > Tiếp, còn nhớ trong stat110 và Casella đã học khái niệm mgf (moment generating
-> function) - hàm sinh moment. Với moment được định nghĩa là EX là first moment, EX²
+> function) - hàm sinh moment. Với moment được định nghĩa là E𝐗 là first moment, E𝐗²
 > là second moment.
 >
 >
 >
-> Hàm mgf, được định nghĩa là mX(t) = E[e^tX].
+> Hàm mgf, được định nghĩa là m𝐗(t) = E[e^t𝐗].
 >
 >
 >
-> Thế thì có thể tính second moment bằng cách dùng lotus: ∫x²fX(x)dx
+> Thế thì có thể tính second moment bằng cách dùng lotus: ∫x²f𝐗(x)dx
 >
 >
 >
-> Cũng có thể derive công thức mgf của X, để rồi Taylor expansion và lấy hệ số của term
+> Cũng có thể derive công thức mgf của 𝐗, để rồi Taylor expansion và lấy hệ số của term
 > bậc hai, thì nó cũng chính là second moment.
 >
 >
 >
-> Tính theo cách 1: E[X²] = ∫x²fX(x)dx (fX(x) là pdf của normal(μ, σ) nếu muốn ghi rườm
+> Tính theo cách 1: E[𝐗²] = ∫x²f𝐗(x)dx (f𝐗(x) là pdf của normal(μ, σ) nếu muốn ghi rườm
 > ra thì ghi là f(x|μ, σ) như trong sách này gs Bishop kí hiệu là chữ N hoa luôn)
 >
 >
@@ -283,12 +283,12 @@
 >
 >
 >
-> Còn làm theo cách kia, thì mgf của X là exp[μt + (1/2)σ²t²]
+> Còn làm theo cách kia, thì mgf của 𝐗 là exp[μt + (1/2)σ²t²]
 >
 >
 >
 > Lấy đạo hàm bậc 1 (cũng chính là expand Taylor và lấy hệ số gắn với term bậc 1)
-> evaluate tại t = 0 thì ta có fisrt moment (EX)
+> evaluate tại t = 0 thì ta có fisrt moment (E𝐗)
 >
 >
 >
@@ -308,7 +308,7 @@
 >
 >
 >
-> Lấy đạo hàm bậc 2, evaluate tại t = 0 ta sẽ có second moment, EX²:
+> Lấy đạo hàm bậc 2, evaluate tại t = 0 ta sẽ có second moment, E𝐗²:
 >
 >
 >
@@ -337,7 +337,7 @@
 >
 >
 >
-> Và dùng công thức thứ hai của Variance: VarX = EX² - (EX)² = μ² + σ² - μ² = σ².
+> Và dùng công thức thứ hai của Variance: Var𝐗 = E𝐗² - (E𝐗)² = μ² + σ² - μ² = σ².
 >
 >
 >
@@ -413,7 +413,7 @@
 >
 >
 >
-> Thế thì, tất nhiên E𝐙 = \[EZ1, EZ2,...EZd\] = \[0, ...0\] = **0** Bữa trước đã nói covariance của hai random variable vector 𝐗, 𝐘 sẽ là một matrix: Cov(𝐗, 𝐘) = E\[(𝐗 - E𝐗)(𝐘 - E𝐘)ᵀ\], để rồi phần tử hàng i cột j: ij sẽ là E\[(Xi - EXi)(Yj - EYj)\] chính là Cov(Xi, Yj)
+> Thế thì, tất nhiên E𝐙 = \[EZ1, EZ2,...EZd\] = \[0, ...0\] = **0** Bữa trước đã nói covariance của hai random variable vector 𝐗, 𝐘 sẽ là một matrix: Cov(𝐗, 𝐘) = E\[(𝐗 - E𝐗)(𝐘 - E𝐘)ᵀ\], để rồi phần tử hàng i cột j: ij sẽ là E\[(𝐗i - E𝐗i)(Yj - EYj)\] chính là Cov(𝐗i, Yj)
 >
 >
 >
@@ -429,11 +429,11 @@
 >
 >
 >
-> Vấn đề là Zi, Zj độc lập, do ta đang xét iid Zi: Nhớ lại định nghĩa iid đã học trong Stat110 và Casella: Random sample of size n X1,....Xn \~ f(x|θ) được định nghĩa là: Ta thực hiện quan sát một đại lượng ngẫu nhiên nào đó, n lần Mỗi lần giá trị của nó sẽ được đại diện bằng random variables Xi. Và cách thực hiện đảm bảo sao cho các rvs Xi MUTUALLY INDEPENDENT, và chúng đều có chung population distribution f(x|θ), gọi là IDENTICALLY DISTRIBUTED.
+> Vấn đề là Zi, Zj độc lập, do ta đang xét iid Zi: Nhớ lại định nghĩa iid đã học trong Stat110 và Casella: Random sample of size n 𝐗1,....𝐗n \~ f(x|θ) được định nghĩa là: Ta thực hiện quan sát một đại lượng ngẫu nhiên nào đó, n lần Mỗi lần giá trị của nó sẽ được đại diện bằng random variables 𝐗i. Và cách thực hiện đảm bảo sao cho các rvs 𝐗i MUTUALLY INDEPENDENT, và chúng đều có chung population distribution f(x|θ), gọi là IDENTICALLY DISTRIBUTED.
 >
 >
 >
-> Và đã biết nếu X, Y độc lập thì E(XY) = EXEY ⇨ Cov(X, Y) = 0. Vậy Cov(Zi, Zj) = 0 ∀ i ≠ j.
+> Và đã biết nếu 𝐗, Y độc lập thì E(𝐗Y) = E𝐗EY ⇨ Cov(𝐗, Y) = 0. Vậy Cov(Zi, Zj) = 0 ∀ i ≠ j.
 >
 >
 >
@@ -441,7 +441,7 @@
 >
 >
 >
-> Do đó Cov(𝐙,𝐙) CHÍNH LÀ IDENTITY MATRIX.
+> Do đó Cov(𝐙,𝐙) CHÍNH LÀ IDENTITY MATRI𝐗.
 >
 >
 >
@@ -469,11 +469,11 @@
 >
 >
 >
-> Điều này đồng nghĩa với việc Xi có phải là normal distribution nữa không.
+> Điều này đồng nghĩa với việc 𝐗i có phải là normal distribution nữa không.
 >
 >
 >
-> Với 𝐗 = **AZ** + 𝛍, Xi = \[hàng i của A\]ᵀZ + μi
+> Với 𝐗 = **AZ** + 𝛍, 𝐗i = \[hàng i của A\]ᵀZ + μi
 >
 >
 >
@@ -485,51 +485,51 @@
 >
 >
 >
-> Thế thì hồi Stat110 đã học, nếu X, Y đều là normal rv thì X + Y cũng là normal
+> Thế thì hồi Stat110 đã học, nếu 𝐗, Y đều là normal rv thì 𝐗 + Y cũng là normal
 >
 >
 >
-> Chứng minh thì cũng dễ thôi, dùng một theorem liên quan MGF: Đó là nếu X, Y độc lập thì với U = X + Y thì ΜU(t) = MX(t)\*MY(t). Chứng minh rất dễ:
+> Chứng minh thì cũng dễ thôi, dùng một theorem liên quan MGF: Đó là nếu 𝐗, Y độc lập thì với U = 𝐗 + Y thì ΜU(t) = M𝐗(t)\*MY(t). Chứng minh rất dễ:
 >
 >
 >
-> Theo định nghĩa, moment generating function mgt của X, kí hiệu là MX(t) được định nghĩa là = E\[e^tX\].
+> Theo định nghĩa, moment generating function mgt của 𝐗, kí hiệu là M𝐗(t) được định nghĩa là = E\[e^t𝐗\].
 >
 >
 >
-> ⇨ Μ(t) = E\[e^tU\] = E\[e^t(X+Y)\] = E\[e^tX \* e^tY\]
+> ⇨ Μ(t) = E\[e^tU\] = E\[e^t(𝐗+Y)\] = E\[e^t𝐗 \* e^tY\]
 >
 >
 >
-> Và theo 2D LOTUS, ta tính cái này: ∫∫ e^tx e^ty fXY(x,y)dxdy (fXY(.) là joint pdf của X, Y)
+> Và theo 2D LOTUS, ta tính cái này: ∫∫ e^tx e^ty f𝐗Y(x,y)dxdy (f𝐗Y(.) là joint pdf của 𝐗, Y)
 >
 >
 >
-> Mà X, Y độc lập thì joint pdf = tích marginal pdf:
+> Mà 𝐗, Y độc lập thì joint pdf = tích marginal pdf:
 >
 >
 >
-> ∫∫ e^tx e^ty fXY(x,y)dxdy = ∫∫ e^tx e^ty fX(x)fY(y)dxdy
+> ∫∫ e^tx e^ty f𝐗Y(x,y)dxdy = ∫∫ e^tx e^ty f𝐗(x)fY(y)dxdy
 >
 >
 >
-> = ∫e^tyfY(y) \[∫e^tx fX(x)dx\] dy | tính tích phân theo x trước coi term liên quan đến y như constant, đưa ra
+> = ∫e^tyfY(y) \[∫e^tx f𝐗(x)dx\] dy | tính tích phân theo x trước coi term liên quan đến y như constant, đưa ra
 >
 >
 >
-> = ∫e^tx fX(x)dx ∫e^tyfY(y)dy | tính tích phân theo y thì coi ∫e^tx fX(x)dx như constant, đưa ra
+> = ∫e^tx f𝐗(x)dx ∫e^tyfY(y)dy | tính tích phân theo y thì coi ∫e^tx f𝐗(x)dx như constant, đưa ra
 >
 >
 >
-> = Đây chính là E\[e^tX\] E\[e^tY\]
+> = Đây chính là E\[e^t𝐗\] E\[e^tY\]
 >
 >
 >
-> cũng chính là MX(t) \* MY(t).
+> cũng chính là M𝐗(t) \* MY(t).
 >
 >
 >
-> Áp dụng theorem này, nếu X \~ normal(μ1, σ1²) và Y \~ normal(μ2, σ2²)
+> Áp dụng theorem này, nếu 𝐗 \~ normal(μ1, σ1²) và Y \~ normal(μ2, σ2²)
 >
 >
 >
@@ -537,7 +537,7 @@
 >
 >
 >
-> thì ΜU(t) = MX(t) \* MY(t) = exp(μ1t + σ1²t²/2) exp(μ2t + σ2²t²/2)
+> thì ΜU(t) = M𝐗(t) \* MY(t) = exp(μ1t + σ1²t²/2) exp(μ2t + σ2²t²/2)
 >
 >
 >
@@ -553,7 +553,7 @@
 >
 >
 >
-> và như đã biết trong Stat110, hay Casella, MGF, cũng như CDF, PDF, PMF có thể định nghĩa một distribution. Có nghĩa là ta có thể kết luận U = X + U chính là một normal(μ1 + μ2, σ1² + σ2²).
+> và như đã biết trong Stat110, hay Casella, MGF, cũng như CDF, PDF, PMF có thể định nghĩa một distribution. Có nghĩa là ta có thể kết luận U = 𝐗 + U chính là một normal(μ1 + μ2, σ1² + σ2²).
 >
 >
 >
@@ -585,11 +585,11 @@
 >
 >
 >
-> Vậy X1 là normal(μ1, Σj a1j²), ..
+> Vậy 𝐗1 là normal(μ1, Σj a1j²), ..
 >
 >
 >
-> Xi \~ normal(μi, Σj aij²)
+> 𝐗i \~ normal(μi, Σj aij²)
 >
 >
 >
@@ -597,7 +597,7 @@
 >
 >
 >
-> Với Xi \~ normal(μi, Σj aij) ⇨ E\[𝐗\] = \[EX1,...EXd\] = \[μ1, ..μd\] = 𝛍.
+> Với 𝐗i \~ normal(μi, Σj aij) ⇨ E\[𝐗\] = \[E𝐗1,...E𝐗d\] = \[μ1, ..μd\] = 𝛍.
 >
 >
 >
@@ -625,7 +625,7 @@
 >
 >
 >
-> Xét E\[**ZZ**ᵀ\]: Để thấy nó là cái gì, ta xét Cov(𝐙,𝐙) = E\[(𝐙-E𝐙)(𝐙-E𝐙)ᵀ\] = E\[(𝐙 - **0**)(𝐙ᵀ - **0**ᵀ\] (**0** là vector zero)
+> 𝐗ét E\[**ZZ**ᵀ\]: Để thấy nó là cái gì, ta xét Cov(𝐙,𝐙) = E\[(𝐙-E𝐙)(𝐙-E𝐙)ᵀ\] = E\[(𝐙 - **0**)(𝐙ᵀ - **0**ᵀ\] (**0** là vector zero)
 >
 >
 >
@@ -645,39 +645,39 @@
 >
 >
 >
-> Tới đây ta đã chứng minh xong 𝐗 sẽ là normal(𝛍, **Σ**). Việc bây giờ là xây dựng pdf của X
+> Tới đây ta đã chứng minh xong 𝐗 sẽ là normal(𝛍, **Σ**). Việc bây giờ là xây dựng pdf của 𝐗
 >
 >
 >
-> Tất nhiên là ko thể tích các marginal pdf của Xi được, vì Xi KHÔNG ĐỘC LẬP, COVARIANCE MATRIX KO PHẢI LÀ DIAGONAL MATRIX (các term ngoài đường chéo, là covariance các Xi, Xj)
+> Tất nhiên là ko thể tích các marginal pdf của 𝐗i được, vì 𝐗i KHÔNG ĐỘC LẬP, COVARIANCE MATRI𝐗 KO PHẢI LÀ DIAGONAL MATRI𝐗 (các term ngoài đường chéo, là covariance các 𝐗i, 𝐗j)
 >
 >
 >
-> Ta sẽ dùng công cụ transformation:Thế thì, đã học trong Casella, nếu ta có random vector (vector of random variable) \[X,Y\] và thông qua một phép biến đổi để có \[U,V\] = \[g1(X,Y), g2(X,Y)\]
+> Ta sẽ dùng công cụ transformation:Thế thì, đã học trong Casella, nếu ta có random vector (vector of random variable) \[𝐗,Y\] và thông qua một phép biến đổi để có \[U,V\] = \[g1(𝐗,Y), g2(𝐗,Y)\]
 >
 >
 >
-> Sao cho mapping giữa (X,Y) ∈ support set của \[X,Y\] và (U,V) là 1-1.
+> Sao cho mapping giữa (𝐗,Y) ∈ support set của \[𝐗,Y\] và (U,V) là 1-1.
 >
 >
 >
-> (support set của X còn nhớ, đại khái là subset của range X sao cho tại đó / trên đó pdf/pmf của X dương, vậy thì support set của random vector \[X, Y\], là subset của R², sao cho trên đó joint pdf fX,Y(x,y) dương)
+> (support set của 𝐗 còn nhớ, đại khái là subset của range 𝐗 sao cho tại đó / trên đó pdf/pmf của 𝐗 dương, vậy thì support set của random vector \[𝐗, Y\], là subset của R², sao cho trên đó joint pdf f𝐗,Y(x,y) dương)
 >
 >
 >
-> Có nghĩa là, với U,V ∈ support set của \[U,V\] ta có thể tìm được (X, Y) = \[h1(U,V), h2(U,V)\] thuộc support set của random vector \[X,Y\])
+> Có nghĩa là, với U,V ∈ support set của \[U,V\] ta có thể tìm được (𝐗, Y) = \[h1(U,V), h2(U,V)\] thuộc support set của random vector \[𝐗,Y\])
 >
 >
 >
-> Thì khi đó ta có transformation theorem cho phép tính joint pdf của U,V từ joint pdf của X,Y:
+> Thì khi đó ta có transformation theorem cho phép tính joint pdf của U,V từ joint pdf của 𝐗,Y:
 >
 >
 >
-> fU,V(u,v) = fX,Y(x,y) |J|
+> fU,V(u,v) = f𝐗,Y(x,y) |J|
 >
 >
 >
-> = fX,Y(h1(u,v), h2(u,v)) |∂(x,y) /∂(u,v)|
+> = f𝐗,Y(h1(u,v), h2(u,v)) |∂(x,y) /∂(u,v)|
 >
 >
 >
@@ -685,7 +685,7 @@
 >
 >
 >
-> Thế thì giả sử \[U,V\]ᵀ = A \[X,Y\]ᵀ + μ (tức là cũng là một affine transformation)
+> Thế thì giả sử \[U,V\]ᵀ = A \[𝐗,Y\]ᵀ + μ (tức là cũng là một affine transformation)
 >
 >
 >
@@ -729,7 +729,7 @@
 >
 >
 >
-> Tiếp tục: fU,V(u,v) = fX,Y(x,y) |J|
+> Tiếp tục: fU,V(u,v) = f𝐗,Y(x,y) |J|
 >
 >
 >
@@ -737,11 +737,11 @@
 >
 >
 >
-> Nên áp dụng nó, với random vector X = A Z + μ
+> Nên áp dụng nó, với random vector 𝐗 = A Z + μ
 >
 >
 >
-> fX(x) = fZ(z) |J|
+> f𝐗(x) = fZ(z) |J|
 >
 >
 >
@@ -924,12 +924,12 @@
 >
 >
 > Như trong cái note vừa rồi mình derive công thức pdf của multivariate Gaussian cũng đã
-> ôn lại khái niệm iid: random sample là một bộ các random variable X1,..Xn có cùng
+> ôn lại khái niệm iid: random sample là một bộ các random variable 𝐗1,..𝐗n có cùng
 > population distribution f(x|θ) (identically distributed) và chúng mutually independent
 >
 >
 >
-> Khi đó xét random vector 𝐗 = [X1,...Xn] có pdf, cũng là joint pdf của X1,..Xn f(𝐱).
+> Khi đó xét random vector 𝐗 = [𝐗1,...𝐗n] có pdf, cũng là joint pdf của 𝐗1,..𝐗n f(𝐱).
 > Do tính iid, = Πi=1:n f(xi|θ)
 >
 >
@@ -948,8 +948,8 @@
 >
 >
 > Hồi nãy, khi xây dựng công thức multivariate Gaussian (𝛍, **Σ**), mình đã bắt đầu với
-> 𝐙 = (Z1,...ZD) là random variable vector, với Zi ~ normal(0,1). Để rồi đổi biến với X =
-> A𝐙 + 𝛍 ta có 𝐗 là vector (X1,...XD)
+> 𝐙 = (Z1,...ZD) là random variable vector, với Zi ~ normal(0,1). Để rồi đổi biến với 𝐗 =
+> A𝐙 + 𝛍 ta có 𝐗 là vector (𝐗1,...𝐗D)
 >
 >
 >
@@ -963,13 +963,13 @@
 >
 >
 >
-> Còn ở đây, 𝐗 = (X1,...,Xn) chính là một random sample, như định nghĩa vừa nhắc lại
+> Còn ở đây, 𝐗 = (𝐗1,...,𝐗n) chính là một random sample, như định nghĩa vừa nhắc lại
 > ở trên. Do đó vector thì lúc này 𝐱 = (x1,...xn) lại là vector các observed values tức là
-> X1 = x1, X2 = x2,...
+> 𝐗1 = x1, 𝐗2 = x2,...
 >
 >
 >
-> Nên X trong bối cảnh sau và bối cảnh trước nó hơi khác nhau.
+> Nên 𝐗 trong bối cảnh sau và bối cảnh trước nó hơi khác nhau.
 >
 >
 >
@@ -979,9 +979,9 @@
 >
 >
 > Và sự thật thì distribution của 𝐗 trong bối cảnh sau cũng là N-dimensional Normal chỉ
-> có điều μ và Σ = diag(σ²) = σ² I (vì các biến X1,...Xn độc lập, nên Covariance matrix
-> sẽ là matrix chéo có đường chéo là variance của các Xi, đều là σ², còn ngoài đường
-> chéo thì = 0 hết do Cov(Xi, Xj) = 0
+> có điều μ và Σ = diag(σ²) = σ² I (vì các biến 𝐗1,...𝐗n độc lập, nên Covariance matrix
+> sẽ là matrix chéo có đường chéo là variance của các 𝐗i, đều là σ², còn ngoài đường
+> chéo thì = 0 hết do Cov(𝐗i, 𝐗j) = 0
 >
 >
 >
@@ -998,23 +998,23 @@
 >
 >
 >
-> thì X là vector các random variable [X1,...XD] trong đó:
+> thì 𝐗 là vector các random variable [𝐗1,...𝐗D] trong đó:
 >
 >
 >
-> Xi sẽ có distribution là Normal(μi, Σii),
+> 𝐗i sẽ có distribution là Normal(μi, Σii),
 >
 >
 >
-> Xj có distribution là Normal(μj, Σjj)
+> 𝐗j có distribution là Normal(μj, Σjj)
 >
 >
 >
-> Cov(Xi, Xj) = Σij
+> Cov(𝐗i, 𝐗j) = Σij
 >
 >
 >
-> Và x = (x1,...xD)là vector các possible value / observed values của X1,...XD
+> Và x = (x1,...xD)là vector các possible value / observed values của 𝐗1,...𝐗D
 >
 >
 >
@@ -1022,7 +1022,7 @@
 >
 >
 >
-> Rồi, nếu bây giờ, đổi distribution của X đi chút, để nó là **D-dimensional Normal**(μ
+> Rồi, nếu bây giờ, đổi distribution của 𝐗 đi chút, để nó là **D-dimensional Normal**(μ
 > **1**, σ² 𝐈)
 >
 >
@@ -1036,11 +1036,11 @@
 >
 >
 >
-> Thì khi đó, Xi sẽ ~ Normal(μ, σ²) ∀i, và Cov(Xi, Xj) = 0
+> Thì khi đó, 𝐗i sẽ ~ Normal(μ, σ²) ∀i, và Cov(𝐗i, 𝐗j) = 0
 >
 >
 >
-> Và x = (x1, ...xD) cũng là vector các possible value của X1,...XD
+> Và x = (x1, ...xD) cũng là vector các possible value của 𝐗1,...𝐗D
 >
 >
 >
@@ -1049,15 +1049,15 @@
 >
 >
 > Nhưng nếu, ta có **1-dimensional distribution Normal**(μ, σ²), và ta sampling từ nó N
-> lần, để tạo random sample size N: X1,..Xn, independent identically distributed.
+> lần, để tạo random sample size N: 𝐗1,..𝐗n, independent identically distributed.
 >
 >
 >
-> Thì khi đó Xi cũng ~ Normal (μ, σ²) với mọi i
+> Thì khi đó 𝐗i cũng ~ Normal (μ, σ²) với mọi i
 >
 >
 >
-> Và nếu gom tụi nó lại, để có vector 𝐗' = (X1,...XN) thì VỀ BẢN CHẤT, X' SẼ CÓ
+> Và nếu gom tụi nó lại, để có vector 𝐗' = (𝐗1,...𝐗N) thì VỀ BẢN CHẤT, 𝐗' SẼ CÓ
 > DISTRIBUTION LÀ Normal(μ * **1**, σ² * I) y như ở case trên
 >
 >
@@ -1074,8 +1074,8 @@
 > 𝐱, vốn là đã khiến ta mệt mỏi, vì ông làm vậy ông đã không còn theo quy tắc đặt tên
 > của toán rồi nhưng may mà mình học Casella nên hiểu rõ để ko bị lú. Nên cứ viết theo
 > notation của Stat110 hay Casella: Viết hoa cho biến, viết thường cho giá trị biến, chữ
-> đậm cho vector, chữ ốm cho scalar) là random sample của các X1,...XN có population
-> distribution là Normal (μ, σ²) (và như đã nói, đồng nghĩa 𝐗 = (X1,..Xn) sẽ ~
+> đậm cho vector, chữ ốm cho scalar) là random sample của các 𝐗1,...𝐗N có population
+> distribution là Normal (μ, σ²) (và như đã nói, đồng nghĩa 𝐗 = (𝐗1,..𝐗n) sẽ ~
 > N-dimensional Normal(μ * **1**, σ² * I) Để rồi sampling từ cái 1-dimensional Normal(μ,
 > σ²) n lần để có 𝐱 = (x1,...xn) thì cũng Y CHANG sampling đúng một lần, từ
 > N-dimensional Normal(μ * **1**, σ² * I) để có 𝐱 = (x1,...xn)
@@ -1098,7 +1098,7 @@
 >
 >
 >
-> GIÁ TRỊ JOINT PDF CỦA RANDOM SAMPLE 𝐗 = (X1,.. XN) TẠI OBSERVED VALUE 𝐗 = 𝐱
+> GIÁ TRỊ JOINT PDF CỦA RANDOM SAMPLE 𝐗 = (𝐗1,.. 𝐗N) TẠI OBSERVED VALUE 𝐗 = 𝐱
 >
 >
 >
@@ -1107,7 +1107,7 @@
 >
 >
 >
-> f𝐗(x1,...xn|μ,σ²), với X1,...Xn iid, tức independent, nên joint pdf  = tích marginal pdf:
+> f𝐗(x1,...xn|μ,σ²), với 𝐗1,...𝐗n iid, tức independent, nên joint pdf  = tích marginal pdf:
 >
 >
 >
@@ -1119,7 +1119,7 @@
 >
 >
 >
-> Còn nếu theo góc nhìn là giá trị của pdf của **X, ~ N-dimensional Normal**(μ * **1**, σ²
+> Còn nếu theo góc nhìn là giá trị của pdf của **𝐗, ~ N-dimensional Normal**(μ * **1**, σ²
 > * I), tại 𝐗 = 𝐱, thì ta có:
 >
 >
@@ -1232,7 +1232,7 @@
 >
 >
 >
-> ĐỂ RỒI TA SẼ ĐI MAXIMIZE CÁI LIKELIHOOD, CHÍNH LÀ ĐI TÌM MỘT CẶP (μ, σ²) SAO CHO TÍCH CỦA MẤY CÁCH ĐOẠN MÀU XANH LÁ NÀY LỚN NHẤT.
+> ĐỂ RỒI TA SẼ ĐI MA𝐗IMIZE CÁI LIKELIHOOD, CHÍNH LÀ ĐI TÌM MỘT CẶP (μ, σ²) SAO CHO TÍCH CỦA MẤY CÁCH ĐOẠN MÀU 𝐗ANH LÁ NÀY LỚN NHẤT.
 >
 >
 >
@@ -1240,7 +1240,7 @@
 >
 >
 >
-> Và đó chính là MAXIMUM LIKELIHOOD ESTIMATOR CỦA θ = (μ, σ²)
+> Và đó chính là MA𝐗IMUM LIKELIHOOD ESTIMATOR CỦA θ = (μ, σ²)
 
 > [!TIP]
 > 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
@@ -1287,6 +1287,29 @@
 > π(θ|𝐱) = f(𝐱|θ) π(θ) / f**(**x) và với f(𝐱|θ) = L(θ|𝐱) nên  π(θ|𝐱) = L(θ|𝐱) π(θ) / f(𝐱)
 > và nếu π(θ) chọn là uniform, tức π(θ) = constant thì maximize L(θ|𝐱) cũng
 > chính là maximize π(θ|𝐱)
+
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **92/100** · ✓ Move on
+>
+> Ghi chú rất tốt, bạn đã hiểu chính xác điểm nghịch lý mà tác giả nêu ra và tự giải thích thỏa đáng mối liên hệ giữa MLE và MAP thông qua định lý Bayes với prior đều.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"maximize distribution của param dựa trên observed data"*
+>
+> Diễn đạt chưa thật chuẩn xác về mặt thuật ngữ: ta không 'maximize phân phối' mà là tối đa hóa hàm mật độ xác suất hậu định (posterior probability density/MAP) theo tham số θ.
+>
+> **2.** *"nếu π(θ) chọn là uniform, tức π(θ) = constant thì maximize L(θ|𝐱) cũng chính là maximize π(θ|𝐱)"*
+>
+> Lập luận thiếu một chi tiết nhỏ nhưng cần thiết: mẫu số f(x) (evidence) không phụ thuộc vào θ, do đó việc tối đa hóa theo θ chỉ phụ thuộc vào tử số.
+>
+>
+> **✓ Strengths**
+> - Nắm bắt chính xác trực giác của tác giả về lý do tại sao trực giác ban đầu muốn cực đại hóa p(θ|x) thay vì p(x|θ).
+> - Chủ động dùng công thức Bayes để chứng minh mối liên hệ cụ thể giữa MLE và MAP khi prior là uniform.
+>
+> **💡 Deeper notes**
+> - Trong không gian tham số liên tục không bị chặn (như R), phân phối uniform π(θ) = const là một improper prior, dù vậy nghiệm cực đại MAP vẫn tương đương nghiệm MLE nếu posterior khả tích.
 
 <br>
 
@@ -1340,7 +1363,7 @@
 >
 >
 >
-> argmax_θ f(𝐗|θ) = argmax_θ Πi=1:n f(Xi|θ)
+> argmax_θ f(𝐗|θ) = argmax_θ Πi=1:n f(𝐗i|θ)
 >
 >
 >
@@ -1512,7 +1535,7 @@
 >
 >
 >
-> ⇔ (Σixi-nμ) = 0 ⇔ Σixi = nμ ⇔ μ =Σixi/n ⇨ μ = X̄
+> ⇔ (Σixi-nμ) = 0 ⇔ Σixi = nμ ⇔ μ =Σixi/n ⇨ μ = 𝐗̄
 >
 >
 >
@@ -1520,35 +1543,35 @@
 >
 >
 >
-> Thay μ = X̄
+> Thay μ = 𝐗̄
 >
 >
 >
-> ⇔ -(1/2σ⁴) n σ² - (1/2σ⁴) [Σi-(xi - X̄)²] = 0
+> ⇔ -(1/2σ⁴) n σ² - (1/2σ⁴) [Σi-(xi - 𝐗̄)²] = 0
 >
 >
 >
-> ⇔ -(1/2σ⁴) [n σ² + Σi-(xi - X̄)²] = 0
+> ⇔ -(1/2σ⁴) [n σ² + Σi-(xi - 𝐗̄)²] = 0
 >
 >
 >
-> ⇨ n σ² + Σi-(xi - X̄)² = 0
+> ⇨ n σ² + Σi-(xi - 𝐗̄)² = 0
 >
 >
 >
-> ⇔ n σ² = Σi(xi - X̄)²
+> ⇔ n σ² = Σi(xi - 𝐗̄)²
 >
 >
 >
-> ⇔ σ² = Σi(xi - X̄)² / n
+> ⇔ σ² = Σi(xi - 𝐗̄)² / n
 >
 >
 >
-> Và đây chính là công thức **biased sample variance**: [Σi (Xi - X̄)²] / n
+> Và đây chính là công thức **biased sample variance**: [Σi (𝐗i - 𝐗̄)²] / n
 >
 >
 >
-> vs **unbiased sample variance** S² = [Σi (Xi - X̄)²] / (n - 1)
+> vs **unbiased sample variance** S² = [Σi (𝐗i - 𝐗̄)²] / (n - 1)
 >
 >
 >
@@ -1575,12 +1598,12 @@
 >
 >
 >
-> μ_ML(𝐗) = X̄, sample mean
+> μ_ML(𝐗) = 𝐗̄, sample mean
 >
 >
 >
-> (Mình cũng có thể viết X̄(𝐗), viết vậy để nhớ trong Casella từng nói, X̄ chỉ là viết tắt của
-> X̄(𝐗) vì nó là một hàm của sample 𝐗)
+> (Mình cũng có thể viết 𝐗̄(𝐗), viết vậy để nhớ trong Casella từng nói, 𝐗̄ chỉ là viết tắt của
+> 𝐗̄(𝐗) vì nó là một hàm của sample 𝐗)
 >
 >
 >
@@ -1592,7 +1615,7 @@
 >
 >
 >
-> (σ²)_ml = [Σi (Xi - X̄)²] / n
+> (σ²)_ml = [Σi (𝐗i - 𝐗̄)²] / n
 >
 >
 >
@@ -1626,8 +1649,8 @@
 
 > [!NOTE]
 > Đạon này ông nói về việc MLE có những hạn chế. Cụ thể là như mình vừa làm
-> xong, μ_ML(𝐗) = X̄, theo Casella đã biết, gọi là unbiased estimator của
-> μ, còn (σ²)_ML(𝐗) = (1/n) Σi (Xi - X̄)² thì lại là biased estimator của σ².
+> xong, μ_ML(𝐗) = 𝐗̄, theo Casella đã biết, gọi là unbiased estimator của
+> μ, còn (σ²)_ML(𝐗) = (1/n) Σi (𝐗i - 𝐗̄)² thì lại là biased estimator của σ².
 >
 >
 >
@@ -1645,7 +1668,7 @@
 >
 >
 >
-> Xem thử μ_ML và σ²_ML có phải là biased estimator không:
+> 𝐗em thử μ_ML và σ²_ML có phải là biased estimator không:
 >
 >
 >
@@ -1653,15 +1676,15 @@
 >
 >
 >
-> Nên Bias_μ[X̄] = E_μ,σ²[X̄] - μ = E_μ[(ΣiXi)/n] - μ 
+> Nên Bias_μ[𝐗̄] = E_μ,σ²[𝐗̄] - μ = E_μ[(Σi𝐗i)/n] - μ 
 >
 >
 >
-> = Σi E_μ,σ² (Xi)/n - μ (linearity)
+> = Σi E_μ,σ² (𝐗i)/n - μ (linearity)
 >
 >
 >
-> = (Σiμ) /n - μ = μ - μ = 0 Do đó **X̄** là **unbiased** **estimator của μ** 
+> = (Σiμ) /n - μ = μ - μ = 0 Do đó **𝐗̄** là **unbiased** **estimator của μ** 
 >
 >
 >
@@ -1669,11 +1692,11 @@
 >
 >
 >
-> Bias_σ²[(σ²)_ML] = E_μ,σ²[(1/n) Σi (Xi - X̄)²] - σ²
+> Bias_σ²[(σ²)_ML] = E_μ,σ²[(1/n) Σi (𝐗i - 𝐗̄)²] - σ²
 >
 >
 >
-> Để tính kì vọng của (1/n) Σi (Xi - X̄)², theo sách Casella, sẽ 
+> Để tính kì vọng của (1/n) Σi (𝐗i - 𝐗̄)², theo sách Casella, sẽ 
 >
 >
 >
@@ -1681,48 +1704,48 @@
 >
 >
 >
-> Σi (xi - a)² = Σi (xi - X̄ + X̄ - a)² 
+> Σi (xi - a)² = Σi (xi - 𝐗̄ + 𝐗̄ - a)² 
 >
 >
 >
-> = Σi [(xi - X̄)² + 2(xi - X̄)(X̄ - a) + (X̄ - a)²]
+> = Σi [(xi - 𝐗̄)² + 2(xi - 𝐗̄)(𝐗̄ - a) + (𝐗̄ - a)²]
 >
 >
 >
-> =  Σi (xi - X̄)² + 2Σi [(xi - X̄)(X̄ - a)] + Σi (X̄ - a)²
+> =  Σi (xi - 𝐗̄)² + 2Σi [(xi - 𝐗̄)(𝐗̄ - a)] + Σi (𝐗̄ - a)²
 >
 >
 >
-> =  Σi (xi - X̄)² + 2(X̄ - a) Σi [(xi - X̄)] + Σi (X̄ - a)²
+> =  Σi (xi - 𝐗̄)² + 2(𝐗̄ - a) Σi [(xi - 𝐗̄)] + Σi (𝐗̄ - a)²
 >
 >
 >
-> =  Σi (xi - X̄)² + 2(X̄ - a) [(n X̄ - n X̄)] + Σi (X̄ - a)²
+> =  Σi (xi - 𝐗̄)² + 2(𝐗̄ - a) [(n 𝐗̄ - n 𝐗̄)] + Σi (𝐗̄ - a)²
 >
 >
 >
-> =  Σi (xi - X̄)² + 2(X̄ - a) * 0 + Σi (X̄ - a)²
+> =  Σi (xi - 𝐗̄)² + 2(𝐗̄ - a) * 0 + Σi (𝐗̄ - a)²
 >
 >
 >
-> =  Σi (xi - X̄)² + Σi (X̄ - a)²
+> =  Σi (xi - 𝐗̄)² + Σi (𝐗̄ - a)²
 >
 >
 >
-> Viết lại: Σi (xi - a)² = Σi (xi - X̄)² + Σi (X̄ - a)²
+> Viết lại: Σi (xi - a)² = Σi (xi - 𝐗̄)² + Σi (𝐗̄ - a)²
 >
 >
 >
-> Từ đây, nếu muốn cái này nhỏ nhất thì a chính là X̄, đó là ý a) của Thereom
+> Từ đây, nếu muốn cái này nhỏ nhất thì a chính là 𝐗̄, đó là ý a) của Thereom
 > 5.2.4 Casella
 >
 >
 >
-> Và áp dụng a = 0, thì ta sẽ có công thức: Σi (xi)² = Σi (xi - X̄)² + Σi (X̄)²
+> Và áp dụng a = 0, thì ta sẽ có công thức: Σi (xi)² = Σi (xi - 𝐗̄)² + Σi (𝐗̄)²
 >
 >
 >
-> ⇔ Σi (xi - X̄)² = Σi (xi)² - Σi (X̄)², đây là ý b) của Theorem 5.2.4 Casella.
+> ⇔ Σi (xi - 𝐗̄)² = Σi (xi)² - Σi (𝐗̄)², đây là ý b) của Theorem 5.2.4 Casella.
 >
 >
 >
@@ -1730,31 +1753,31 @@
 >
 >
 >
-> Như vậy E[(1/n) Σi (Xi - X̄)²]
+> Như vậy E[(1/n) Σi (𝐗i - 𝐗̄)²]
 >
 >
 >
-> = E[(1/n) [Σi (Xi)² - Σi (X̄)²]]
+> = E[(1/n) [Σi (𝐗i)² - Σi (𝐗̄)²]]
 >
 >
 >
-> = (1/n) E[Σi (Xi)² - Σi (X̄)²] | linearity E[cX] = cEX
+> = (1/n) E[Σi (𝐗i)² - Σi (𝐗̄)²] | linearity E[c𝐗] = cE𝐗
 >
 >
 >
-> = (1/n) [Σi E(Xi)² - Σi E(X̄)²] | linearity E[X + Y] = EX + EY (1)
+> = (1/n) [Σi E(𝐗i)² - Σi E(𝐗̄)²] | linearity E[𝐗 + Y] = E𝐗 + EY (1)
 >
 >
 >
-> Tới đây ta cần E(Xi)² và E(X̄)²
+> Tới đây ta cần E(𝐗i)² và E(𝐗̄)²
 >
 >
 >
-> Xét E(Xi)², ta đã biết công thức hai của VarX = EX² - (EX)² ⇨ EX² = Var(X) + (EX)²
+> 𝐗ét E(𝐗i)², ta đã biết công thức hai của Var𝐗 = E𝐗² - (E𝐗)² ⇨ E𝐗² = Var(𝐗) + (E𝐗)²
 >
 >
 >
-> ⇨ E(Xi)² = Var(Xi) + (EXi)² 
+> ⇨ E(𝐗i)² = Var(𝐗i) + (E𝐗i)² 
 >
 >
 >
@@ -1762,43 +1785,43 @@
 >
 >
 >
-> (Dĩ nhiên vì X1,...Xn là các rv ~ normal(μ, σ²) nên EXi chính là μ, VarXi = σ²)
+> (Dĩ nhiên vì 𝐗1,...𝐗n là các rv ~ normal(μ, σ²) nên E𝐗i chính là μ, Var𝐗i = σ²)
 >
 >
 >
-> Tương tự E(X̄)² = Var(X̄) + [E(X̄)]²
+> Tương tự E(𝐗̄)² = Var(𝐗̄) + [E(𝐗̄)]²
 >
 >
 >
-> Với X̄, Casella cho ta theorem 5.2.6:
+> Với 𝐗̄, Casella cho ta theorem 5.2.6:
 >
 >
 >
-> EX̄ = μ, Var(X̄) = σ²/n, chứng minh dễ:
+> E𝐗̄ = μ, Var(𝐗̄) = σ²/n, chứng minh dễ:
 >
 >
 >
-> EX̄ = E[(Σi Xi) / n] = (Σi EXi) / n = n μ / n = μ 
+> E𝐗̄ = E[(Σi 𝐗i) / n] = (Σi E𝐗i) / n = n μ / n = μ 
 >
 >
 >
-> Var[X̄] = E[X̄ - EX̄]² = E[X̄ - μ]² = E[(Σi Xi) / n - μ]²
+> Var[𝐗̄] = E[𝐗̄ - E𝐗̄]² = E[𝐗̄ - μ]² = E[(Σi 𝐗i) / n - μ]²
 >
 >
 >
-> = E[(Σi Xi - n μ) / n]²
+> = E[(Σi 𝐗i - n μ) / n]²
 >
 >
 >
-> = E[Σi (Xi - μ) / n]²
+> = E[Σi (𝐗i - μ) / n]²
 >
 >
 >
-> = (1/n²) E[Σi (Xi - μ)]²
+> = (1/n²) E[Σi (𝐗i - μ)]²
 >
 >
 >
-> = (1/n²) Σi Var(Xi)
+> = (1/n²) Σi Var(𝐗i)
 >
 >
 >
@@ -1806,7 +1829,7 @@
 >
 >
 >
-> ⇨ E(X̄)² = Var(X̄) + [E(X̄)]²
+> ⇨ E(𝐗̄)² = Var(𝐗̄) + [E(𝐗̄)]²
 >
 >
 >
@@ -1818,7 +1841,7 @@
 >
 >
 >
-> (1/n) [Σi E(Xi)² - Σi E(X̄)²]
+> (1/n) [Σi E(𝐗i)² - Σi E(𝐗̄)²]
 >
 >
 >
@@ -1838,7 +1861,7 @@
 >
 >
 >
-> Vậy Bias_σ²[(σ²)_ML] = E_μ,σ²[(1/n) Σi (Xi - X̄)²] - σ²
+> Vậy Bias_σ²[(σ²)_ML] = E_μ,σ²[(1/n) Σi (𝐗i - 𝐗̄)²] - σ²
 >
 >
 >
@@ -1846,7 +1869,7 @@
 >
 >
 >
-> Phiên bản unbiased như đã biết, chính là S², sample variance = (1/n-1) Σi (Xi - X̄)²
+> Phiên bản unbiased như đã biết, chính là S², sample variance = (1/n-1) Σi (𝐗i - 𝐗̄)²
 > (nếu tính kì vọng sẽ ra đúng bằng σ²)
 >
 >
@@ -1857,6 +1880,26 @@
 >
 > Thành ra gs Bishop nói rằng, **trung bình** mà nói thì **maximum likelihood** sẽ cho ta **giá trị
 > đúng của μ** nhưng cho **giá trị underestimate của true variance σ²**.
+
+> [!TIP]
+> 🤖 **AI Check** — 🟢 Pass — ✅ **98/100** · ✓ Move on
+>
+> Ghi chú rất xuất sắc, trình bày chi tiết và tường minh toàn bộ phép dẫn chứng minh tính chệch (bias) của ước lượng hợp lý cực đại đối với phương sai và tính không chệch đối với kỳ vọng.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"(1/n²) E[Σi (𝐗i - μ)]² = (1/n²) Σi Var(𝐗i)"*
+>
+> Bước này ngầm giả định các biến ngẫu nhiên X_i là độc lập (hoặc không tương quan) để các số hạng tích chéo E[(X_i - μ)(X_j - μ)] = 0. Nên ghi chú rõ giả định i.i.d (hoặc độc lập) để phép biến đổi chặt chẽ hơn.
+>
+>
+> **✓ Strengths**
+> - Thực hiện đầy đủ, chi tiết và chính xác từng bước biến đổi đại số và kỳ vọng thay vì chỉ chép lại kết quả sách.
+> - Kết nối rất tốt giữa khái niệm bias trong thống kê toán (Casella & Berger) và kiến thức trong sách PRML của Bishop.
+> - Hiểu đúng bản chất của việc MLE làm đánh giá thấp (underestimate) phương sai mẫu và nguồn gốc của hệ số hiệu chỉnh Bessel (n - 1).
+>
+> **💡 Deeper notes**
+> - Dù trong ví dụ sách xét phân phối chuẩn Gaussian, kết quả E[μ_ML] = μ và E[σ²_ML] = (n-1)/n σ² thực chất áp dụng cho mọi mẫu ngẫu nhiên độc lập cùng phân phối (i.i.d) có kỳ vọng và phương sai hữu hạn, không nhất thiết phải tuân theo phân phối chuẩn.
 
 **🔗 See also:** [Degrees of freedom — interpretation of N - γ in variance formula](./353_effective_number_of_parameters.md#node-tdezntx)
 
@@ -1874,7 +1917,7 @@
 <p align="center"><kbd><img src="assets/o106u371tb.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Như vừa nói,  (1/(n-1))Σi (Xi - X̄), tức sample variance (theo sách Casella) mới là **unbiased estimator cho σ²**
+> Như vừa nói,  (1/(n-1))Σi (𝐗i - 𝐗̄), tức sample variance (theo sách Casella) mới là **unbiased estimator cho σ²**
 >
 >
 >
@@ -1887,6 +1930,25 @@
 >
 >
 > Ông cũng nói thêm, ta sẽ thấy, biased này có bản chất là hiện tượng **overfit**mà ta đã gặp trong bài toán polynomial fitting.
+
+> [!TIP]
+> 🤖 **AI Check** — 🟡 Minor issues — ✅ **90/100** · ✓ Move on
+>
+> Ghi chú nắm rất tốt các ý chính từ giáo trình (tiếp cận Bayes, ảnh hưởng của kích thước mẫu N và mối liên hệ giữa chệch số của ML với overfitting). Tuy nhiên có một lỗi viết thiếu dấu bình phương ở công thức phương sai.
+>
+> **🟡 Minor issues**
+>
+> **1.** *"(1/(n-1))Σi (𝐗i - 𝐗̄)"*
+>
+> Công thức bị thiếu số mũ bình phương: đúng ra phải là (Xi - X̄)^2, vì nếu chỉ lấy tổng (Xi - X̄) thì kết quả luôn bằng 0.
+>
+>
+> **✓ Strengths**
+> - Nắm chuẩn xác rằng chệch số (bias) của phương sai ML sẽ tiệm cận về 0 khi kích thước mẫu N tiến ra vô cùng.
+> - Liên hệ chuẩn xác nhận định của Bishop về việc bias trong hợp lý cực đại là nguồn gốc cốt lõi dẫn đến hiện tượng quá khớp (overfitting).
+>
+> **💡 Deeper notes**
+> - Dù phương sai mẫu s² là ước lượng không chệch cho σ², độ lệch chuẩn mẫu s = sqrt(s²) nói chung vẫn là một ước lượng bị chệch (biased) cho σ do bất đẳng thức Jensen.
 
 **🔗 See also:** [Degrees of freedom — interpretation of N - γ in variance formula](./353_effective_number_of_parameters.md#node-tdezntx)
 
