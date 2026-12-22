@@ -67,7 +67,7 @@
 >
 >
 > Nên ta sẽ không nói để pmf. Thay vào đó người ta define ra cái gọi là pdf.
-> Và mình nhớ, trong Casella, pdf của biến liên tục X được định nghĩa như
+> Và mình nhớ, trong Casella, pdf của biến liên tục 𝐗 được định nghĩa như
 > sau:
 >
 >
@@ -83,8 +83,8 @@
 >
 >
 > Do đó ở đây vì f được định nghĩa như vậy nên F là nguyên hàm của f. Mà
-> khi đó theo FTC1, thì ta sẽ có: ∫a:b f(x)dx = F(b) - F(a) = P(X ≤ b) - P(X ≤ a)
-> = P(a < X < b) = P(X ∈ (a,b))
+> khi đó theo FTC1, thì ta sẽ có: ∫a:b f(x)dx = F(b) - F(a) = P(𝐗 ≤ b) - P(𝐗 ≤ a)
+> = P(a < 𝐗 < b) = P(𝐗 ∈ (a,b))
 >
 >
 >
@@ -123,14 +123,14 @@
 >
 >
 >
-> Nhớ lại trong Stat110, Casella, nếu ta có X ~ fX(x) và Y = g(X) và
-> mapping giữa x ∈ range X tới y ∈ range Y là 1-1. Tức là nếu y = g(x) thì
-> tồn tại duy nhất x trong range X = g⁻¹(y) trong range X (vẫn cho phép có
-> thể có x' khác cũng map với y nhưng x' phải không thuộc range X)
+> Nhớ lại trong Stat110, Casella, nếu ta có 𝐗 ~ f𝐗(x) và Y = g(𝐗) và
+> mapping giữa x ∈ range 𝐗 tới y ∈ range Y là 1-1. Tức là nếu y = g(x) thì
+> tồn tại duy nhất x trong range 𝐗 = g⁻¹(y) trong range 𝐗 (vẫn cho phép có
+> thể có x' khác cũng map với y nhưng x' phải không thuộc range 𝐗)
 >
 >
 >
-> Khi đó fY(y) = fX(x) |dx/dy| = fX(g⁻¹(y) |d/dy x| = fX(g⁻¹(y)) |d/dy g⁻¹(y)|
+> Khi đó fY(y) = f𝐗(x) |dx/dy| = f𝐗(g⁻¹(y) |d/dy x| = f𝐗(g⁻¹(y)) |d/dy g⁻¹(y)|
 >
 >
 >
@@ -152,7 +152,7 @@
 >
 >
 >
-> Ý tác giả là, giá trị x* khiến maximize pdf fX(x) thì y = g(x*) CHƯA CHẮC
+> Ý tác giả là, giá trị x* khiến maximize pdf f𝐗(x) thì y = g(x*) CHƯA CHẮC
 > ĐÃ là maximizer của fY(y).
 >
 >
@@ -161,15 +161,15 @@
 >
 >
 >
-> Nếu x* là maximizer của f(x): thì theo calculus: f'X(x*) = 0 và f''X(x*) < 0
+> Nếu x* là maximizer của f(x): thì theo calculus: f'𝐗(x*) = 0 và f''𝐗(x*) < 0
 >
 >
 >
-> Ta có fY(y) = fX(x) |d/dy g⁻¹(y)|
+> Ta có fY(y) = f𝐗(x) |d/dy g⁻¹(y)|
 >
 >
 >
-> Đặt g⁻¹ là h cho gọn: fY(y) =  fX(x) |h'(y)| = fX(h(y)) |h'(y)|
+> Đặt g⁻¹ là h cho gọn: fY(y) =  f𝐗(x) |h'(y)| = f𝐗(h(y)) |h'(y)|
 >
 >
 >
@@ -177,23 +177,23 @@
 >
 >
 >
-> fY'(y) = d/dy fY(y) = d/dy fX(h(y)) |h'(y)|
+> fY'(y) = d/dy fY(y) = d/dy f𝐗(h(y)) |h'(y)|
 >
 >
 >
-> = [d/dy fX(h(y))] |h'(y)| + fX(h(y)) d/dy |h'(y)| (product rule)
+> = [d/dy f𝐗(h(y))] |h'(y)| + f𝐗(h(y)) d/dy |h'(y)| (product rule)
 >
 >
 >
-> = [d/dh(y) fX(h(y)) . d/dy h(y)] |h'(y)| + fX(h(y)) d/dy |h'(y)|  (chain rule)
+> = [d/dh(y) f𝐗(h(y)) . d/dy h(y)] |h'(y)| + f𝐗(h(y)) d/dy |h'(y)|  (chain rule)
 >
 >
 >
-> = [fX'(h(y)) . d/dy h(y)] |h'(y)| + fX(h(y)) d/dy |h'(y)|
+> = [f𝐗'(h(y)) . d/dy h(y)] |h'(y)| + f𝐗(h(y)) d/dy |h'(y)|
 >
 >
 >
-> = fX'(h(y)) . h'(y) |h'(y)| + fX(h(y)) d/dy |h'(y)|
+> = f𝐗'(h(y)) . h'(y) |h'(y)| + f𝐗(h(y)) d/dy |h'(y)|
 >
 >
 >
@@ -201,23 +201,23 @@
 >
 >
 >
-> fY'(g(x*)) = fX'(h(g(x*))) . h'(g(x*)) |h'(g(x*))| + fX(h(g(x*))) d/dy |h'(g(x*))|
+> fY'(g(x*)) = f𝐗'(h(g(x*))) . h'(g(x*)) |h'(g(x*))| + f𝐗(h(g(x*))) d/dy |h'(g(x*))|
 >
 >
 >
-> = fX'(x*)) . h'(g(x*)) |h'(g(x*))| + fX(x*)) d/dy |h'(g(x*))|
+> = f𝐗'(x*)) . h'(g(x*)) |h'(g(x*))| + f𝐗(x*)) d/dy |h'(g(x*))|
 >
 >
 >
-> = 0 + fX(x*) d/dy |h'(g(x*))| (Do f'X(x*) = 0)
+> = 0 + f𝐗(x*) d/dy |h'(g(x*))| (Do f'𝐗(x*) = 0)
 >
 >
 >
-> = fX(x*) d/dy |h'(g(x*))|
+> = f𝐗(x*) d/dy |h'(g(x*))|
 >
 >
 >
-> Và fX(x*) thì là maximum value của fX(x),
+> Và f𝐗(x*) thì là maximum value của f𝐗(x),
 >
 >
 >
@@ -244,7 +244,7 @@
 >
 >
 >
-> Như vậy chưa chắc fX(x*) d/dy |h'(g(x*))| đã bằng 0 ⇨ g(x*) chưa chắc đã
+> Như vậy chưa chắc f𝐗(x*) d/dy |h'(g(x*))| đã bằng 0 ⇨ g(x*) chưa chắc đã
 > là critical point ⇨ chưa chắc đã là maximizer của fY
 
 <br>
@@ -257,8 +257,8 @@
 <p align="center"><kbd><img src="assets/g6ijk00qxt5.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Gs lướt qua cdf, như đã biết trong stat110, Casella, cdf của X được kí hiệu FX(x)
-> và là hàm định nghĩa bởi FX(x) = P(X ≤ x). Và vì định nghĩa của pdf nên dùng
+> Gs lướt qua cdf, như đã biết trong stat110, Casella, cdf của 𝐗 được kí hiệu F𝐗(x)
+> và là hàm định nghĩa bởi F𝐗(x) = P(𝐗 ≤ x). Và vì định nghĩa của pdf nên dùng
 > FTC ta có F là nguyên hàm của f như lúc nãy đã nói
 
 **🔗 See also:** [Probability densities — definition and relation to CDF](#node-ainsl7e)
@@ -275,8 +275,8 @@
 <p align="center"><kbd><img src="assets/awm71a060x.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Gs tiếp tục lướt qua joint pdf của nhiều random variables X1,...Xn làm thành
-> vector 𝐗 = [X1,...Xn] (ở đây là x = [x1,...xn], again, phải hiểu là đang nói
+> Gs tiếp tục lướt qua joint pdf của nhiều random variables 𝐗1,...𝐗n làm thành
+> vector 𝐗 = [𝐗1,...𝐗n] (ở đây là x = [x1,...xn], again, phải hiểu là đang nói
 > đến random variable vì mr Bishop đã thoát li khỏi convention kí hiệu của
 > toán như trong Casella, Stat110, vốn viết hoa để chỉ rv, viết thường để 
 > chỉ possible value của rv)
@@ -331,39 +331,39 @@
 >
 > Nhờ được soi sáng bởi stat110, Casella, mình nhận ra đây chính là LOTUS.
 > Nhớ lại kiến thức trong stat110, gs Joe đầu tiên khi nói về kì vọng, ông nói nó
-> chỉ là tính trung bình, ví dụ ta có random variable X, giả sử là một discrete rv,
-> có các possible value x1,x2,.... Thì E[X], chỉ là weighted average của X: Σi
-> αixi với αi là xác suất X mang giá trị possible xi: P(X = xi), cũng là pmf của X
+> chỉ là tính trung bình, ví dụ ta có random variable 𝐗, giả sử là một discrete rv,
+> có các possible value x1,x2,.... Thì E[𝐗], chỉ là weighted average của 𝐗: Σi
+> αixi với αi là xác suất 𝐗 mang giá trị possible xi: P(𝐗 = xi), cũng là pmf của 𝐗
 > tại xi.
 >
 >
 >
-> E[X] = Σxi xiP(X=xi)
+> E[𝐗] = Σxi xiP(𝐗=xi)
 >
 >
 >
-> Với biến liên tục, thì ta có công thức E[X] = ∫-inf:inf xfX(x)dx với fX(x) là pdf
-> của X
+> Với biến liên tục, thì ta có công thức E[𝐗] = ∫-inf:inf xf𝐗(x)dx với f𝐗(x) là pdf
+> của 𝐗
 >
 >
 >
 > Rồi, ông mới nói qua việc, giả sử ta có random variable khác, Y, tạo thành
-> bằng cách áp hàm g(.) vào X. Y = g(X), thì khi muốn tính E[Y], tức E[g(X)],
+> bằng cách áp hàm g(.) vào 𝐗. Y = g(𝐗), thì khi muốn tính E[Y], tức E[g(𝐗)],
 > theo lẽ  thường, ta sẽ phải đi tìm distribution của Y, tức P(Y = y) với discrete
 > case, hay fY(y), pdf của Y với continuous case.
 >
 >
 >
 > Nhưng nhờ có LOTUS (Law Of Unconscious Statistician) ta có thể chỉ việc áp
-> cái hàm g vào trong x của công thức EX, còn lại, cứ dùng pmf/pdf của X:
+> cái hàm g vào trong x của công thức E𝐗, còn lại, cứ dùng pmf/pdf của 𝐗:
 >
 >
 >
-> EY = E[g(X)] = Σxi g(xi)P(X=xi) (discrete)
+> EY = E[g(𝐗)] = Σxi g(xi)P(𝐗=xi) (discrete)
 >
 >
 >
-> EY = E[g(X)] = ∫-inf:inf g(x)fX(x)dx (continuous)
+> EY = E[g(𝐗)] = ∫-inf:inf g(x)f𝐗(x)dx (continuous)
 >
 >
 >
@@ -379,11 +379,11 @@
 >
 >
 >
-> x, viết thường, thật ra là random variable, tương ứng với X ở trên
+> x, viết thường, thật ra là random variable, tương ứng với 𝐗 ở trên
 >
 >
 >
-> p(x) chính là pmf (tương ứng với P(X=x) của X) hoặc pdf fX(x) của X ở trên.
+> p(x) chính là pmf (tương ứng với P(𝐗=x) của 𝐗) hoặc pdf f𝐗(x) của 𝐗 ở trên.
 >
 >
 >
@@ -431,31 +431,31 @@
 >
 >
 > Thì cái này chính là dựa trên thứ đã học trong Casella: LLN: Law of Large
-> Number theorem, đại khái nói là, nếu ta có random sample X1,...Xn có
-> population distribution với mean μ, (dĩ nhiên tức là E[Xi] = μ), thì với vài điều kiện
-> cần thiết, sample mean X̄ sẽ converge in probability về μ (Weak LLN) hay
+> Number theorem, đại khái nói là, nếu ta có random sample 𝐗1,...𝐗n có
+> population distribution với mean μ, (dĩ nhiên tức là E[𝐗i] = μ), thì với vài điều kiện
+> cần thiết, sample mean 𝐗̄ sẽ converge in probability về μ (Weak LLN) hay
 > converges almost surely về μ (Strong LLN)
 >
 >
 >
-> lim n→inf P(|X̄_n - μ| < ε) = 1 ∀ ε > 0 (Weak LLN)
+> lim n→inf P(|𝐗̄_n - μ| < ε) = 1 ∀ ε > 0 (Weak LLN)
 >
 >
 >
-> P(lim n → inf |X̄_n - μ| < ε) = 1 ∀ ε > 0 (Strong LLN)
+> P(lim n → inf |𝐗̄_n - μ| < ε) = 1 ∀ ε > 0 (Strong LLN)
 >
 >
 >
-> X̄ → μ. tức là, ta đã học Theorem nói rằng:
+> 𝐗̄ → μ. tức là, ta đã học Theorem nói rằng:
 >
 >
 >
-> Và ý nghĩa là, khi **số lượng sample càng lớn** đến vô hạn thì **X̄ sẽ converge
+> Và ý nghĩa là, khi **số lượng sample càng lớn** đến vô hạn thì **𝐗̄ sẽ converge
 > về true population mean** của distribution.
 >
 >
 >
-> Thì khi n → inf,  X̄ →  θ
+> Thì khi n → inf,  𝐗̄ →  θ
 >
 >
 >
@@ -467,13 +467,13 @@
 >
 >
 >
-> Ta có random sample X1,...XN (và dù gs Bishop ko nói, nhưng mình đoán là ngầm
-> hiểu chúng iid), áp hàm f vào ta có các rvs f(X1),...f(XN)
+> Ta có random sample 𝐗1,...𝐗N (và dù gs Bishop ko nói, nhưng mình đoán là ngầm
+> hiểu chúng iid), áp hàm f vào ta có các rvs f(𝐗1),...f(𝐗N)
 >
 >
 >
 > Cũng làm thành một random sample F1,...Fn, cũng iid: đều mutually independent, và 
-> identity distribution: đều ~ theo phân phối của f(Xi), có mean E[Fi] = E[f(Xi)]
+> identity distribution: đều ~ theo phân phối của f(𝐗i), có mean E[Fi] = E[f(𝐗i)]
 >
 >
 >
@@ -481,7 +481,7 @@
 >
 >
 >
-> Khi N → inf, Fbar converge về E[f(X)] , nên Fbar ≈ E[f(X)]
+> Khi N → inf, Fbar converge về E[f(𝐗)] , nên Fbar ≈ E[f(𝐗)]
 >
 >
 >
@@ -509,30 +509,30 @@
 >
 >
 >
-> Thì thật ra cái này ko có gì lạ. Giả sử ta có random variables X và Z, áp cái hàm
-> f(x, z) vào X, Z ta có một random variable mới f(X, Z).
+> Thì thật ra cái này ko có gì lạ. Giả sử ta có random variables 𝐗 và Z, áp cái hàm
+> f(x, z) vào 𝐗, Z ta có một random variable mới f(𝐗, Z).
 >
 >
 >
-> Thế thì, nếu xét trên mỗi giá trị possible value z của Z, thì f(X, z) sẽ cũng là một
-> random variable, phụ thuộc X.
+> Thế thì, nếu xét trên mỗi giá trị possible value z của Z, thì f(𝐗, z) sẽ cũng là một
+> random variable, phụ thuộc 𝐗.
 >
 >
 >
-> Khi đó, muốn tính kì vọng của f(X, z) thì câu chuyện giống như ta có rv X. và muốn
-> tính kì vọng của Y = g(X), LOTUS cho phép ta tính:
+> Khi đó, muốn tính kì vọng của f(𝐗, z) thì câu chuyện giống như ta có rv 𝐗. và muốn
+> tính kì vọng của Y = g(𝐗), LOTUS cho phép ta tính:
 >
 >
 >
-> EY = E[g(X)] = ∫g(x)fX(x)dx với fX(x) là pdf của X vậy.
+> EY = E[g(𝐗)] = ∫g(x)f𝐗(x)dx với f𝐗(x) là pdf của 𝐗 vậy.
 >
 >
 >
-> Thì ở đâu E[f(X,z)] = ∫f(x,z)fX(x)dx
+> Thì ở đâu E[f(𝐗,z)] = ∫f(x,z)f𝐗(x)dx
 >
 >
 >
-> và khi đã tích phân trên toàn range của X rồi thì kết quả không còn phụ thuộc x
+> và khi đã tích phân trên toàn range của 𝐗 rồi thì kết quả không còn phụ thuộc x
 > nữa, chỉ còn phụ thuộc z, nên nó là hàm theo z.
 >
 >
@@ -586,7 +586,7 @@
 >
 > Có thể cần nói thêm, khi theo trường phái cổ điển (Frequentist), θ là fixed, nhưng
 > unknown thì ta có thể cho là ví dụ trên ko xác đáng lắm, vì mình đang ví dụ hàm
-> f(X,Z) với cả X, Z đều là rv.
+> f(𝐗,Z) với cả 𝐗, Z đều là rv.
 >
 >
 >
@@ -594,7 +594,7 @@
 >
 >
 >
-> Nên lúc này tính MSE(δ(𝐗), θ)) với δ là Bayes estimator thì quả thật cả δ(X) và θ
+> Nên lúc này tính MSE(δ(𝐗), θ)) với δ là Bayes estimator thì quả thật cả δ(𝐗) và θ
 > đều là rv thì khi đó MSE(δ(𝐗), θ)) là ví dụ điển hình của cái mà gs Bishop đang
 > nói tới.
 >
@@ -700,14 +700,14 @@
 > Gs lướt qua variance, ko có gì mới. Nhớ lại lời giảng của gs Joe Blizstein trong
 > Stat110, câu chuyện là ban đầu ta muốn một đại lượng để đo tính phân tán
 > (dispersion) của phân phối. Thì đầu tiên, ta có thể nghĩ đến việc tính sai khác
-> của nó mean giá trị trung bình: X - EX. Và lấy trung bình của cái này, tức
-> E[X - EX]. Tuy nhiên làm vậy, theo linearity, ta sẽ ra 0: E[X - EX] = EX - E[EX]
-> = EX - EX = 0. Lí do là vì các gía trị đối xứng qua mean sẽ triệt nhau.
+> của nó mean giá trị trung bình: 𝐗 - E𝐗. Và lấy trung bình của cái này, tức
+> E[𝐗 - E𝐗]. Tuy nhiên làm vậy, theo linearity, ta sẽ ra 0: E[𝐗 - E𝐗] = E𝐗 - E[E𝐗]
+> = E𝐗 - E𝐗 = 0. Lí do là vì các gía trị đối xứng qua mean sẽ triệt nhau.
 >
 >
 >
 > Do đó, ta có thể lấy trị tuyệt đối nhưng có cách hay hơn là bình phương lên.
-> Và đó chính là Variance: VarX = E[(X - EX)²].
+> Và đó chính là Variance: Var𝐗 = E[(𝐗 - E𝐗)²].
 >
 >
 >
@@ -715,28 +715,28 @@
 >
 >
 >
-> VarX = E[(X - EX)²] = E[X² -2XEX + (EX)²] 
+> Var𝐗 = E[(𝐗 - E𝐗)²] = E[𝐗² -2𝐗E𝐗 + (E𝐗)²] 
 >
 >
 >
-> = EX² -E[2XEX] + E[(EX)²]
+> = E𝐗² -E[2𝐗E𝐗] + E[(E𝐗)²]
 >
 >
 >
-> = EX² -2EXE[X] + (EX)² | EX là constant, dùng linearity E[cX] = cEX
+> = E𝐗² -2E𝐗E[𝐗] + (E𝐗)² | E𝐗 là constant, dùng linearity E[c𝐗] = cE𝐗
 >
 >
 >
-> = EX² -2(EX)² + (EX)²
+> = E𝐗² -2(E𝐗)² + (E𝐗)²
 >
 >
 >
-> = EX² - (EX)²
+> = E𝐗² - (E𝐗)²
 >
 >
 >
 > Thì ở đây gs Bishop nói về Var[f(x)] thì cũng coi như ta đang tính variance
-> của random variable F, F = f(X) thôi. Nói chung ko có gì
+> của random variable F, F = f(𝐗) thôi. Nói chung ko có gì
 
 <br>
 
@@ -748,7 +748,7 @@
 <p align="center"><kbd><img src="assets/wiqfx5jzlsl.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Lướt qua khái niệm covariance, như còn nhớ, Cov(X,Y) = E[(X - EX)(Y - EY)]
+> Lướt qua khái niệm covariance, như còn nhớ, Cov(𝐗,Y) = E[(𝐗 - E𝐗)(Y - EY)]
 >
 >
 >
@@ -756,19 +756,19 @@
 >
 >
 >
-> = E[XY - (EX)Y - XEY + EXEY]
+> = E[𝐗Y - (E𝐗)Y - 𝐗EY + E𝐗EY]
 >
 >
 >
-> = E[XY] - E[(EX)Y] - E[XEY] + E[EXEY]
+> = E[𝐗Y] - E[(E𝐗)Y] - E[𝐗EY] + E[E𝐗EY]
 >
 >
 >
-> = E[XY] - EXEY - EYE[X] + EXEY
+> = E[𝐗Y] - E𝐗EY - EYE[𝐗] + E𝐗EY
 >
 >
 >
-> = E[XY] - EXEY
+> = E[𝐗Y] - E𝐗EY
 >
 >
 >
@@ -776,7 +776,7 @@
 >
 >
 >
-> Khi X, Y độc lập thì E[XY] = EXEY, nên Cov(X,Y) = EXEY - EXEY = 0.
+> Khi 𝐗, Y độc lập thì E[𝐗Y] = E𝐗EY, nên Cov(𝐗,Y) = E𝐗EY - E𝐗EY = 0.
 >
 >
 >
@@ -788,24 +788,24 @@
 >
 >
 >
-> E[XY], là E[Z] với Z = g(X,Y) = XY
+> E[𝐗Y], là E[Z] với Z = g(𝐗,Y) = 𝐗Y
 >
 >
 >
-> Theo 2D LOTUS, E[Z] = ∫g(x,y)f(x,y)dxdy (f(x,y) là joint pdf của X,Y)
+> Theo 2D LOTUS, E[Z] = ∫g(x,y)f(x,y)dxdy (f(x,y) là joint pdf của 𝐗,Y)
 >
 >
 >
-> Vì X, Y độc lập, nên joint pdf = tích marginal pdf: f(x,y) = fX(x) fY(y) (fX(x) và
-> fY(y) là marginal pdf của X, Y)
+> Vì 𝐗, Y độc lập, nên joint pdf = tích marginal pdf: f(x,y) = f𝐗(x) fY(y) (f𝐗(x) và
+> fY(y) là marginal pdf của 𝐗, Y)
 >
 >
 >
-> ⇨ E[Z] = ∫∫g(x,y)fX(x)fY(y)dxdy
+> ⇨ E[Z] = ∫∫g(x,y)f𝐗(x)fY(y)dxdy
 >
 >
 >
-> ∫∫xyfX(x)fY(y)dxdy
+> ∫∫xyf𝐗(x)fY(y)dxdy
 >
 >
 >
@@ -813,24 +813,24 @@
 >
 >
 >
-> = ∫yfY(y)[∫xfX(x)dx]dy
+> = ∫yfY(y)[∫xf𝐗(x)dx]dy
 >
 >
 >
-> Xét tích phân theo y, thì nguyên cái cục [∫xfX(x)dx] như constant, đưa ra ngoài
+> 𝐗ét tích phân theo y, thì nguyên cái cục [∫xf𝐗(x)dx] như constant, đưa ra ngoài
 > tích phân
 >
 >
 >
-> = [∫xfX(x)dx] ∫yfY(y)dy
+> = [∫xf𝐗(x)dx] ∫yfY(y)dy
 >
 >
 >
-> = ∫xfX(x)dx ∫yfY(y)dy
+> = ∫xf𝐗(x)dx ∫yfY(y)dy
 >
 >
 >
-> Và đây chính là EX*EY
+> Và đây chính là E𝐗*EY
 >
 >
 >
@@ -839,7 +839,7 @@
 >
 >
 > Nói một chút về kí hiệu của gs Bishop khi ghi là E_x,y[...] thì ý giáo sư là  tính
-> kì vọng này theo joint pdf/pmf của X, Y (Nhưng thật ra theo kiến thức Stat110,
+> kì vọng này theo joint pdf/pmf của 𝐗, Y (Nhưng thật ra theo kiến thức Stat110,
 > mình đương nhiên phải hiểu là ta sẽ dùng joint distribution)
 
 <br>
@@ -868,16 +868,16 @@
 >
 > Cái này thì quả thật trong Casella lẫn Stat110 thật sự chưa từng nói tới. Nhưng có
 > thể nó cũng ko có gì khó, vì cơ bản là trong case này, Covariance giữa 𝐗, 𝐘
-> sẽ là phản ánh covariance giữa từng random variable Xi (phần tử của 𝐗) và Yj
+> sẽ là phản ánh covariance giữa từng random variable 𝐗i (phần tử của 𝐗) và Yj
 > (phần tử của 𝐘) thôi.
 >
 >
 >
-> Khi 𝐗 là vector, = [X1,...Xn]ᵀ, thì E𝐗 cũng là vector**:** [EX1, EX2, ... EXn]ᵀ
+> Khi 𝐗 là vector, = [𝐗1,...𝐗n]ᵀ, thì E𝐗 cũng là vector**:** [E𝐗1, E𝐗2, ... E𝐗n]ᵀ
 >
 >
 >
-> → 𝐗 - E𝐗 sẽ là vector [X1 - EX1, X2 - EX2, ...Xn - EXn]
+> → 𝐗 - E𝐗 sẽ là vector [𝐗1 - E𝐗1, 𝐗2 - E𝐗2, ...𝐗n - E𝐗n]
 >
 >
 >
@@ -894,11 +894,11 @@
 >
 >
 >
-> Mà mỗi phần tử sẽ là (Xi - EXi)(Yj - EYj)
+> Mà mỗi phần tử sẽ là (𝐗i - E𝐗i)(Yj - EYj)
 >
 >
 >
-> Xong, lấy kì vọng của cái này, ta sẽ có Covariance giữa Xi, Yj
+> 𝐗ong, lấy kì vọng của cái này, ta sẽ có Covariance giữa 𝐗i, Yj
 >
 >
 >
@@ -911,8 +911,8 @@
 >
 >
 > Cũng dễ thấy nếu tính Covariance của 𝐗 với chính nó: Cov(𝐗, 𝐗) thì phần
-> tử trên đường chéo, sẽ chính là E[(Xi - EXi)(Ei - EXi)] = E[(Xi - EXi)²] chính là
-> Var(Xi)
+> tử trên đường chéo, sẽ chính là E[(𝐗i - E𝐗i)(Ei - E𝐗i)] = E[(𝐗i - E𝐗i)²] chính là
+> Var(𝐗i)
 >
 >
 >
@@ -933,19 +933,19 @@
 >
 >
 >
-> = E{**XY**ᵀ - (E𝐗)(𝐘ᵀ) - 𝐗E(𝐘ᵀ) + E𝐗E(𝐘ᵀ)} (nhân phân phối vô)
+> = E{**𝐗Y**ᵀ - (E𝐗)(𝐘ᵀ) - 𝐗E(𝐘ᵀ) + E𝐗E(𝐘ᵀ)} (nhân phân phối vô)
 >
 >
 >
-> = E[**XY**ᵀ] - E[(E𝐗)(𝐘ᵀ)] - E[𝐗E(𝐘ᵀ)] + E[E𝐗E(𝐘ᵀ)] (linearity)
+> = E[**𝐗Y**ᵀ] - E[(E𝐗)(𝐘ᵀ)] - E[𝐗E(𝐘ᵀ)] + E[E𝐗E(𝐘ᵀ)] (linearity)
 >
 >
 >
-> = E[**XY**ᵀ] - (E𝐗) E[(𝐘ᵀ)] - E(𝐘ᵀ) E[𝐗] + E𝐗E(𝐘ᵀ) (linearity)
+> = E[**𝐗Y**ᵀ] - (E𝐗) E[(𝐘ᵀ)] - E(𝐘ᵀ) E[𝐗] + E𝐗E(𝐘ᵀ) (linearity)
 >
 >
 >
-> = E[**XY**ᵀ] - (E𝐗)E(𝐘ᵀ), chính là công thức 1.42
+> = E[**𝐗Y**ᵀ] - (E𝐗)E(𝐘ᵀ), chính là công thức 1.42
 
 **🔗 See also:** [Sinusoidal example — covariance across inputs and function samples](./332_predictive_distribution.md#node-yslp52z)
 
