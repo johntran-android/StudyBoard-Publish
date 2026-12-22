@@ -95,7 +95,7 @@
 >
 >
 >
-> Ví dụ, ta quan sát được một chuỗi số X1,.....Xn. Và ta muốn dựng mô hình cái quy luật sinh ra bộ giá trị này, thì cái quy luật này, chính là phân phối xác suất (population distribution), và nó chỉ là một cái hàm số, quy định rằng với giá trị nào đó, thì xác suất sinh ra data có giá trị đó nên cao hay thấp. Vậy ta dựng mô hình bằng cách nào. Có hai cách, một là mô hình có tham số (parametric model), trong đó ta dùng một hàm số, có quy luật bị chi phối bởi tham số: f(x|θ) và ta sẽ đi tìm cái tham số cũng như dạng của hàm f này và hai là, mô hình phi tham số (non-parametric model).
+> Ví dụ, ta quan sát được một chuỗi số 𝐗1,.....𝐗n. Và ta muốn dựng mô hình cái quy luật sinh ra bộ giá trị này, thì cái quy luật này, chính là phân phối xác suất (population distribution), và nó chỉ là một cái hàm số, quy định rằng với giá trị nào đó, thì xác suất sinh ra data có giá trị đó nên cao hay thấp. Vậy ta dựng mô hình bằng cách nào. Có hai cách, một là mô hình có tham số (parametric model), trong đó ta dùng một hàm số, có quy luật bị chi phối bởi tham số: f(x|θ) và ta sẽ đi tìm cái tham số cũng như dạng của hàm f này và hai là, mô hình phi tham số (non-parametric model).
 >
 >
 >
@@ -115,7 +115,7 @@
 >
 >
 >
-> Với bài toán population parameter inference, thì mô hình là cái distribution f(x|θ) của X1,X2,...Xn mà ta muốn tìm dạng của nó và giá trị parameter θ.
+> Với bài toán population parameter inference, thì mô hình là cái distribution f(x|θ) của 𝐗1,𝐗2,...𝐗n mà ta muốn tìm dạng của nó và giá trị parameter θ.
 >
 >
 >
@@ -217,7 +217,7 @@
 <p align="center"><kbd><img src="assets/k9q5rh88uuj.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Thế thì f(ℳ) là cách để ta đưa vào PREFERENCE / PRIOR BELIEF về mô hình- ý là, cũng là việc ví dụ như ta ưu ái những mô hình này hơn mô hình kia (thông qua việc đưa nó vào danh sách, và thông qua việc gán giá trị xác suất lớn nhỏ cho nó).
+> Thế thì f(ℳ) là cách để ta đưa vào PREFERENCE / PRIOR BELIEF về mô hình - ý là, cũng là việc ví dụ như ta ưu ái những mô hình này hơn mô hình kia (thông qua việc đưa nó vào danh sách, và thông qua việc gán giá trị xác suất lớn nhỏ cho nó).
 >
 >
 >
@@ -241,7 +241,7 @@
 >
 >
 >
-> thì π(θ) mang ý nghĩa là phản ánh niềm tin ban đầu của mình (experimenter) về giá trị của θ. Ví dụ như mình tin θ là biến rời rạc có các possible value θ1,..θL, nhưng ko favor thằng nào, khi đó ta cho priori là discrete uniform distribution.
+> Thì π(θ) mang ý nghĩa là phản ánh niềm tin ban đầu của mình (experimenter) về giá trị của θ. Ví dụ như mình tin θ là biến rời rạc có các possible value θ1,..θL, nhưng ko favor thằng nào, khi đó ta cho priori là discrete uniform distribution.
 >
 >
 >
@@ -304,11 +304,11 @@
 >
 >
 >
-> Giải thích công thức này: Rất đơn giản, giống như ta có fX,Y(x,y) với X,Y là discrete random variable, thì bằng cách marginalizing joint pdf của X,Y over mọi possible value y1,...yK của Y ta sẽ có marginal distribution của X: fX(x) = Σi=1,2..K fX,Y(X,yi). Và f(X, yi) = f(X|yi)fY(yi). Nên:
+> Giải thích công thức này: Rất đơn giản, giống như ta có f𝐗,Y(x,y) với 𝐗,Y là discrete random variable, thì bằng cách marginalizing joint pdf của 𝐗,Y over mọi possible value y1,...yK của Y ta sẽ có marginal distribution của 𝐗: f𝐗(x) = Σi=1,2..K f𝐗,Y(𝐗,yi). Và f(𝐗, yi) = f(𝐗|yi)fY(yi). Nên:
 >
 >
 >
->  fX(x) = Σi=1,2..K f(X|yi)fY(yi)
+> f𝐗(x) = Σi=1,2..K f(𝐗|yi)fY(yi)
 >
 >
 >
@@ -326,8 +326,6 @@
 >
 > Trước đây predictive distribution f(t|𝐱, 𝒟) thật ra là đang dựa trên một model cụ thể (ví dụ như mô hình linear với regularization factor là bao nhiêu đó), kí hiệu nó là **ℳ**, nên ta có thể ghi là f(t|𝐱, ℳ, 𝒟) với ℳ chỉ là fix value, chỉ một mô hình cụ thể. Và với ℳ, 𝒟, 𝐱 đều fix, thì f(t|𝐱, ℳ, 𝒟) là một fixed value.
 >
->
->
 > Nhưng nay, với cách tiếp cận Bayesian, ta coi ℳ là random variable, và posterior distribution là f(ℳ|𝒟). Thì lúc này f(t|𝐱, ℳ, 𝒟) không còn là fixed value nữa, nó là hàm của random variable ℳ nên bây giờ nó trở thành random variable luôn (nhớ thần chú thầy Joe mập trong Stat110: hàm của random variable là random variable). Và vì là random variable ta có thể lấy kì vọng:
 >
 >
@@ -336,11 +334,11 @@
 >
 >
 >
-> Dùng LOTUS (ôn nhanh, cho discrete X \~ f(x) có các possible value x1,...xN, thì với Y = g(X), LOTUS cho phép tính E\[Y\] = E\[g(X)\] = Σi=1:N g(xi)f(xi).
+> Dùng LOTUS (ôn nhanh, cho discrete 𝐗 \~ f(x) có các possible value x1,...xN, thì với Y = g(𝐗), LOTUS cho phép tính E\[Y\] = E\[g(𝐗)\] = Σi=1:N g(xi)f(xi).
 >
 >
 >
-> Vậy ở đây, E\[g(ℳ)\] = Σi=1:L g(ℳi)f(ℳi|𝒟) 
+> Vậy ở đây, E\[g(ℳ)\] = Σi=1:L g(ℳi)f(ℳi|𝒟)
 >
 >
 >
@@ -415,9 +413,17 @@
 > Thế thì, tuy đó là cách làm mang tính là thuần túy Bayesian, nhưng quay ngược lại, ta cũng có thể làm theo kiểu nửa mùa Bayessian, đó là lại đi chọn một cái point estimation của model ℳ (y như làm nửa mùa bằng cách lấy point estimation của 𝐰 và ráp vào y(𝐰,𝐱) đã nói ở trên). Và một cách hợp lý để chọn là lấy cái model có xác suất cao nhất (y như lấy 𝐰 có posterior probability cao nhất), à cái này được gọi là model selection.
 
 > [!TIP]
-> 🤖 **AI Check** — 🟢 Pass — ✅ **100/100** · ✓ Move on
+> 🤖 **AI Check** — 🟢 Pass — ✅ **95/100** · ✓ Move on
 >
-> Ghi chú cực kỳ xuất sắc, giải thích rất sâu sắc và chính xác bản chất của 'model selection' bằng cách so sánh tương quan hoàn hảo với việc ước lượng điểm tham số trong thống kê Bayes. Lối tư duy liên hệ bản chất này vô cùng tốt và giúp hiểu rõ ngọn ngành của phương pháp xấp xỉ.
+> Ghi chú thể hiện khả năng liên hệ và tư duy trực quan rất xuất sắc khi so sánh sự tương đồng giữa 'marginalization over parameters vs. MAP' với 'Bayesian Model Averaging vs. Model Selection'.
+>
+> **✓ Strengths**
+> - Nắm bắt rất chính xác bản chất của Model Selection như một dạng xấp xỉ điểm (tương tự MAP) cho việc lấy trung bình Bayes (Bayesian Model Averaging).
+> - Hiểu rõ vai trò của việc marginalize trên không gian tham số cũng như không gian mô hình để tạo ra predictive distribution hoàn chỉnh.
+>
+> **💡 Deeper notes**
+> - Trong không gian mô hình, tập hợp các mô hình {M_m} thường là tập rời rạc, do đó phép tích phân (marginalizing) thực tế thường là phép lấy tổng có trọng số theo posterior: p(t|x, D) = sum_m p(t|x, M_m, D) p(M_m|D).
+> - Việc chọn mô hình có xác suất hậu nghiệm lớn nhất p(M|D) (Maximum A Posteriori Model) tương ứng với hàm loss 0-1 trong lý thuyết quyết định (Decision Theory) ở cấp độ mô hình.
 
 <br>
 
@@ -457,7 +463,7 @@
 >
 >
 >
-> ..thì lúc này, f(𝒟|**ℳ**i, 𝐰), là hàm số của một random variable, nên cũng là random variable. Và ta sẽ lấy kì vọng của cái random variable này, tức E\[f(𝒟|**ℳ**i, 𝐰)\] với 𝐰 \~ f(𝐰|ℳi) Theo LOTUS, nhắc lại nhanh, nói rằng khi ta có X có distribution pdf f(x), và Y = g(X), thì EY = ∫g(x)f(x)dx, vậy thì ở đây áp dụng LOTUS ta cũng có:
+> ..thì lúc này, f(𝒟|**ℳ**i, 𝐰), là hàm số của một random variable, nên cũng là random variable. Và ta sẽ lấy kì vọng của cái random variable này, tức E\[f(𝒟|**ℳ**i, 𝐰)\] với 𝐰 \~ f(𝐰|ℳi) Theo LOTUS, nhắc lại nhanh, nói rằng khi ta có 𝐗 có distribution pdf f(x), và Y = g(𝐗), thì EY = ∫g(x)f(x)dx, vậy thì ở đây áp dụng LOTUS ta cũng có:
 >
 >
 >
@@ -509,7 +515,7 @@
 >
 >
 >
-> Đơn giản là, ta xét joint probability: f(𝒟, 𝐰|ℳi), và đi marginalizing over mọi possible value của 𝐰 với 𝐰 \~ f(𝐰|ℳi) thì như đã học ở Stat110 hay Casella, khi marginalizing joint pdf của X, Y over y thì ta có marginal pdf của X: fX(x) = ∫f(x,y)dy. Thay f(x,y) bằng f(x|y)f(y), ta có fX(x) = ∫f(x|y)f(y)dy. Vậy ở đây cũng vậy:
+> Đơn giản là, ta xét joint probability: f(𝒟, 𝐰|ℳi), và đi marginalizing over mọi possible value của 𝐰 với 𝐰 \~ f(𝐰|ℳi) thì như đã học ở Stat110 hay Casella, khi marginalizing joint pdf của 𝐗, Y over y thì ta có marginal pdf của 𝐗: f𝐗(x) = ∫f(x,y)dy. Thay f(x,y) bằng f(x|y)f(y), ta có f𝐗(x) = ∫f(x|y)f(y)dy. Vậy ở đây cũng vậy:
 >
 >
 >
@@ -517,7 +523,7 @@
 >
 >
 >
-> Vậy thì cái vụ marginalizing joint pdf của X, Y over y sẽ cho ra marginal distribution của X chính là sum rule và product rule đó, mà ta còn nhớ, nguồn gốc của nó trong Stat110, chính là có cái tên gọi là LOTP: Luật xác suất toàn phần.
+> Vậy thì cái vụ marginalizing joint pdf của 𝐗, Y over y sẽ cho ra marginal distribution của 𝐗 chính là sum rule và product rule đó, mà ta còn nhớ, nguồn gốc của nó trong Stat110, chính là có cái tên gọi là LOTP: Luật xác suất toàn phần.
 >
 >
 >
@@ -744,7 +750,7 @@
 >
 >
 >
-> Xét term thứ nhất ln f(𝒟|wMAP,**ℳ**i), nó là cái gì?
+> 𝐗ét term thứ nhất ln f(𝒟|wMAP,**ℳ**i), nó là cái gì?
 >
 >
 >
@@ -764,7 +770,7 @@
 >
 >
 >
-> Xét cái term thứ hai: ln \[Δw_posterior / Δw_prior\]
+> 𝐗ét cái term thứ hai: ln \[Δw_posterior / Δw_prior\]
 >
 >
 >
@@ -788,7 +794,7 @@
 >
 >
 >
-> Và nếu mượn khái niệm likelihood, để đặt ra hàm likelihood L(ℳi|𝒟) mang ý nghĩa độ hợp lý của model ℳi nếu như data quan sát được là 𝒟. Và trong phần trên (Xem link Model Evidence and Bayes Factor), gs Bishop cũng có nói ý này, đó ta model evidence có thể được gọi là marginal likelihood vì ta có thể xem nó như likelihood function xét trên không gian models.
+> Và nếu mượn khái niệm likelihood, để đặt ra hàm likelihood L(ℳi|𝒟) mang ý nghĩa độ hợp lý của model ℳi nếu như data quan sát được là 𝒟. Và trong phần trên (𝐗em link Model Evidence and Bayes Factor), gs Bishop cũng có nói ý này, đó ta model evidence có thể được gọi là marginal likelihood vì ta có thể xem nó như likelihood function xét trên không gian models.
 >
 >
 >
