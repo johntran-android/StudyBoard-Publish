@@ -93,7 +93,7 @@
 >
 >
 >
-> Pdf f(x|μ) của X \~ Bern(p), hay trong sách Bishop gs thường ghi luôn là Bern(x|μ):
+> Pdf f(x|μ) của 𝐗 \~ Bern(p), hay trong sách Bishop gs thường ghi luôn là Bern(x|μ):
 >
 >
 >
@@ -238,7 +238,7 @@
 >
 >
 >
-> Nhưng chú ý ông Bishop **ĐANG XÉT** **N = 1**, khi ổng nói "for a single observation 𝐱". 
+> Nhưng chú ý ông Bishop **ĐANG 𝐗ÉT** **N = 1**, khi ổng nói "for a single observation 𝐱". 
 >
 >
 >
@@ -281,15 +281,15 @@
 >
 >
 >
-> Và kết qủa này là story của một random vector X = (X1,X2,X3) tuân theo phân phối multinomial(N=5,K=3)
+> Và kết qủa này là story của một random vector 𝐗 = (𝐗1,𝐗2,𝐗3) tuân theo phân phối multinomial(N=5,K=3)
 >
 >
 >
-> Có nghĩa là story của X là X1 là số lần bốc được banh 1 trong M lần bốc, ...Xi là số lần bốc được banh i trong N lần bốc.
+> Có nghĩa là story của 𝐗 là 𝐗1 là số lần bốc được banh 1 trong M lần bốc, ...𝐗i là số lần bốc được banh i trong N lần bốc.
 >
 >
 >
-> Nên Σk=1:K Xk = N
+> Nên Σk=1:K 𝐗k = N
 >
 >
 >
@@ -297,11 +297,11 @@
 >
 >
 >
-> Lập luận là: event X = (2,2,1) sẽ là union của các event (hay chuỗi kết quả) trong đó đều có số banh 1, 2, 3 là 2, 2, 1. gọi chung các event này là E221_j, và J là tổng số event này. Ta có:
+> Lập luận là: event 𝐗 = (2,2,1) sẽ là union của các event (hay chuỗi kết quả) trong đó đều có số banh 1, 2, 3 là 2, 2, 1. gọi chung các event này là E221_j, và J là tổng số event này. Ta có:
 >
 >
 >
-> P(X = (2,2,1) = P(E221_1 U E221_2 U....E221_J)
+> P(𝐗 = (2,2,1) = P(E221_1 U E221_2 U....E221_J)
 >
 >
 >
@@ -309,7 +309,7 @@
 >
 >
 >
-> ⇨ P(X = (2,2,1) = ∑j=1:J P(E221_j)
+> ⇨ P(𝐗 = (2,2,1) = ∑j=1:J P(E221_j)
 >
 >
 >
@@ -325,7 +325,7 @@
 >
 >
 >
-> (X1 = 1, X2 = 2, X3 = 3, X4 = 1, X5 = 2)
+> (𝐗1 = 1, 𝐗2 = 2, 𝐗3 = 3, 𝐗4 = 1, 𝐗5 = 2)
 >
 >
 >
@@ -333,7 +333,7 @@
 >
 >
 >
-> P(E221_1) = P(X1 = 1, X2 = 2, X3 = 3, X4 = 1, X5 = 2) = P(X1=1)P(X2=2)P(X3=3)P(X4=1)P(X5=2)
+> P(E221_1) = P(𝐗1 = 1, 𝐗2 = 2, 𝐗3 = 3, 𝐗4 = 1, 𝐗5 = 2) = P(𝐗1=1)P(𝐗2=2)P(𝐗3=3)P(𝐗4=1)P(𝐗5=2)
 >
 >
 >
@@ -397,7 +397,7 @@
 >
 >
 >
-> = N! ∏k=1:K (μk^xk)/xk! → Đây chính là pdf của 𝐗 = (X1,...XK) \~ multinomial(N, 𝛍)
+> = N! ∏k=1:K (μk^xk)/xk! → Đây chính là pdf của 𝐗 = (𝐗1,...𝐗K) \~ multinomial(N, 𝛍)
 >
 >
 >
@@ -405,7 +405,7 @@
 >
 >
 >
-> Nói ngắn gọn, **ÔNG ĐANG NÓI ĐẾN MULTINOMIAL X** = (X1,X2,...XM) \~ (N=1, 𝛍), nên pmf sẽ là:
+> Nói ngắn gọn, **ÔNG ĐANG NÓI ĐẾN MULTINOMIAL 𝐗** = (𝐗1,𝐗2,...𝐗M) \~ (N=1, 𝛍), nên pmf sẽ là:
 >
 >
 >
@@ -432,7 +432,7 @@
 <p align="center"><kbd><img src="assets/gvqvwpraok.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Xét constraint của các μk: ∑k=1:M μk = 1 (constrain này đơn giản là do định nghĩa của multinomial distribution)
+> 𝐗ét constraint của các μk: ∑k=1:M μk = 1 (constrain này đơn giản là do định nghĩa của multinomial distribution)
 >
 >
 >
@@ -517,7 +517,7 @@
 >
 >
 >
-> (cần chú ý, đây chỉ là việc ta bỏ bớt một tham số μM dùng constraint Σk=1:M μk = 1, và cũng như cùng constraint Σk=M xk = N = 1. Và lưu ý cái số 1 đầu tiên là do định nghĩa của multinomial, tổng các xác xuất μ1,...μM phải bằng 1, còn cái số 1 thứ hai là do ta đang xét một multinomial(N, 𝛍) với N = 1, tương ứng với ý nghĩa của X = x1,x2...xM là: trong N=1 lần bốc, thì có bao nhiêu lần bốc được banh 1, bao nhiêu lần bốc được banh 2, ..bao nhiêu lần bốc được banh M, và như vậy ta thấy với multinomual(1, 𝛍) thì các observed value của nó luôn chỉ có dạng one-hot vector. ví dụ (1,0,0,..0), hoặc (0,1,....0))
+> (cần chú ý, đây chỉ là việc ta bỏ bớt một tham số μM dùng constraint Σk=1:M μk = 1, và cũng như cùng constraint Σk=M xk = N = 1. Và lưu ý cái số 1 đầu tiên là do định nghĩa của multinomial, tổng các xác xuất μ1,...μM phải bằng 1, còn cái số 1 thứ hai là do ta đang xét một multinomial(N, 𝛍) với N = 1, tương ứng với ý nghĩa của 𝐗 = x1,x2...xM là: trong N=1 lần bốc, thì có bao nhiêu lần bốc được banh 1, bao nhiêu lần bốc được banh 2, ..bao nhiêu lần bốc được banh M, và như vậy ta thấy với multinomual(1, 𝛍) thì các observed value của nó luôn chỉ có dạng one-hot vector. ví dụ (1,0,0,..0), hoặc (0,1,....0))
 >
 >
 >
@@ -549,7 +549,7 @@
 >
 >
 >
-> và đây gọi là hàm SOFTMAX (đã gặp nhiều)
+> và đây gọi là hàm SOFTMA𝐗 (đã gặp nhiều)
 >
 >
 >
