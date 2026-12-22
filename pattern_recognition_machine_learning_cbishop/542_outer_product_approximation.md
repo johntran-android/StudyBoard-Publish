@@ -231,7 +231,7 @@
 >
 >
 >
-> Vậy thì ý định của ông là: Xét cái term thứ hai của 5.83:
+> Vậy thì ý định của ông là: 𝐗ét cái term thứ hai của 5.83:
 >
 >
 >
