@@ -84,11 +84,11 @@
 >
 >
 >
-> định nghĩa của hàm cdf: F(x) = P(X ≤ x) = P(X ∈ (-∞, x\]) 
+> định nghĩa của hàm cdf: F(x) = P(𝐗 ≤ x) = P(𝐗 ∈ (-∞, x\]) 
 >
 >
 >
-> còn định nghĩa của pdf: f(x) là hàm define bởi P(-inf ≤ X ≤ x) = ∫-inf:x f(t)dt.
+> còn định nghĩa của pdf: f(x) là hàm define bởi P(-inf ≤ 𝐗 ≤ x) = ∫-inf:x f(t)dt.
 >
 >
 >
@@ -96,7 +96,7 @@
 >
 >
 >
-> Do đó P(X ≤ x) = P(-inf ≤ X ≤ x) = ∫-inf:x f(t)dt, và theo định nghĩa cdf ở trên, thì đây là F(x): F(x) = ∫-inf:x f(t)dt
+> Do đó P(𝐗 ≤ x) = P(-inf ≤ 𝐗 ≤ x) = ∫-inf:x f(t)dt, và theo định nghĩa cdf ở trên, thì đây là F(x): F(x) = ∫-inf:x f(t)dt
 >
 >
 >
@@ -463,7 +463,7 @@
 >
 >
 >
-> X,Y P(X=x) = Σy P(X=x, Y=y) = Σy P(X=x|Y=y)P(Y=y)
+> 𝐗,Y P(𝐗=x) = Σy P(𝐗=x, Y=y) = Σy P(𝐗=x|Y=y)P(Y=y)
 >
 >
 >
