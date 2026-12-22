@@ -58,7 +58,7 @@
 >
 >
 >
-> Phương pháp này đại ý là như sau: giả sử ta muốn estimate density (hàm mật độ xác suất - pdf) của một continous random variable X, ta sẽ làm như sau: Chia trục x thành các khoảng nhỏ i gọi có bề rộng Δi, và thường cho bề rộng bằng nhau hết = Δ. Sau đó, đặt pi = ni / NΔi với ni là số sample quan sát được của random variable X rơi vào cái bins thứ i này. Và N là tổng số sample.
+> Phương pháp này đại ý là như sau: giả sử ta muốn estimate density (hàm mật độ xác suất - pdf) của một continous random variable 𝐗, ta sẽ làm như sau: Chia trục x thành các khoảng nhỏ i gọi có bề rộng Δi, và thường cho bề rộng bằng nhau hết = Δ. Sau đó, đặt pi = ni / NΔi với ni là số sample quan sát được của random variable 𝐗 rơi vào cái bins thứ i này. Và N là tổng số sample.
 >
 >
 >
@@ -72,7 +72,7 @@
 >
 >
 >
-> Xét tích phân ∫f(x)dx, ta biết bản chất của tích phân này là diện tích dưới đồ thị hàm pdf f(x) từ -inf tới inf. Ở đây vì hàm f(x) có dạng step function như nói trên, nên ta sẽ chia nó thành tổng các phần diện tích con tương ứng với các bins, và theo cách định nghĩa của hàm pdf như trên, thì tại bin i, f(x) = pi = ni / NΔi nên diện tích phần này sẽ là pi × Δi
+> 𝐗ét tích phân ∫f(x)dx, ta biết bản chất của tích phân này là diện tích dưới đồ thị hàm pdf f(x) từ -inf tới inf. Ở đây vì hàm f(x) có dạng step function như nói trên, nên ta sẽ chia nó thành tổng các phần diện tích con tương ứng với các bins, và theo cách định nghĩa của hàm pdf như trên, thì tại bin i, f(x) = pi = ni / NΔi nên diện tích phần này sẽ là pi × Δi
 >
 >
 >
@@ -92,7 +92,7 @@
 >
 >
 >
-> Cần chú ý, đây vẫn là pdf của một biến liên tục, tức X vẫn mang giá trị liên tục, nhưng chỉ là hàm pdf là một step function, mang các giá trị rời rạc.
+> Cần chú ý, đây vẫn là pdf của một biến liên tục, tức 𝐗 vẫn mang giá trị liên tục, nhưng chỉ là hàm pdf là một step function, mang các giá trị rời rạc.
 >
 >
 >
@@ -110,7 +110,7 @@
 <p align="center"><kbd><img src="assets/wzufi3rg7s.png" width="80%"></kbd></p>
 
 > [!NOTE]
-> Rồi, thế thì gs cho minh họa, cho 50 sample (observed data) của X có population distribution là một Gaussan mixture từ hai Gaussian, mà pdf thật của nó là đường màu xanh lá.
+> Rồi, thế thì gs cho minh họa, cho 50 sample (observed data) của 𝐗 có population distribution là một Gaussan mixture từ hai Gaussian, mà pdf thật của nó là đường màu xanh lá.
 >
 >
 >
