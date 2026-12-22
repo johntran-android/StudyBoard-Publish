@@ -47,7 +47,7 @@
 >
 >
 >
-> Còn trong lần này, ta sẽ tiếp cận nó dưới GÓC NHÌN XÁC SUẤT
+> Còn trong lần này, ta sẽ tiếp cận nó dưới GÓC NHÌN 𝐗ÁC SUẤT
 > (probability perspective)
 >
 >
@@ -162,10 +162,10 @@
 >
 >
 > Chỗ này cần hiểu vầy, rất quan trọng. Nên ôn lại chút về định nghĩa của random
-> sample, trong Stat110 và Casella, đã được biết, random sample size n X1,...Xn
+> sample, trong Stat110 và Casella, đã được biết, random sample size n 𝐗1,...𝐗n
 > là một bộ các random variable được thu thập sao cho chúng **mutually
 > independent** và có chung một population distribution, gọi là **identically
-> distributed**. Có nghĩa là marginal distribution của Xi ~ f(xi|θ) với mọi i (thằng
+> distributed**. Có nghĩa là marginal distribution của 𝐗i ~ f(xi|θ) với mọi i (thằng
 > nào cũng có chung pdf/pmf f(.|θ) hết.
 >
 >
@@ -220,9 +220,9 @@
 > sample 𝐗 ~ f(𝐱|θ)thì likelihood là hàm số của θ, kí hiệu: L(θ|𝐱), có độ
 > lớn  được đặt bởi độ lớn của hàm joint pdf của 𝐗 tại 𝐱: f(𝐱|θ), và mang ý
 > nghĩa là độ hợp lí của θ khi ta quan sát thấy giá trị 𝐗 = 𝐱 (nói nôm na là:
-> tao biết giá trị của **X bị quy định bởi θ**, vậy thì nếu tao thấy giá trị cụ thể x của
+> tao biết giá trị của **𝐗 bị quy định bởi θ**, vậy thì nếu tao thấy giá trị cụ thể x của
 > nó, thì với các giá trị θ = θ1 thì có hợp lí không / độ hợp lí là bao nhiêu để giải
-> thích hiện tượng này (quan  sát được giá trị này của X), thì cái độ hợp lí đó là
+> thích hiện tượng này (quan  sát được giá trị này của 𝐗), thì cái độ hợp lí đó là
 > L(θ1|x).
 >
 >
@@ -376,7 +376,7 @@
 >
 >
 >
-> **ĐI TÌM w BẰNG CÁCH MINIMIZE SUM OF SQUARED ERROR LOSS CŨNG CHÍNH LÀ VIỆC ĐI TÌM MAXIMUM LIKELIHOOD ESTIMATOR CỦA w VỚI GIẢ ĐỊNH GAUSSIAN NOISE**.
+> **ĐI TÌM w BẰNG CÁCH MINIMIZE SUM OF SQUARED ERROR LOSS CŨNG CHÍNH LÀ VIỆC ĐI TÌM MA𝐗IMUM LIKELIHOOD ESTIMATOR CỦA w VỚI GIẢ ĐỊNH GAUSSIAN NOISE**.
 >
 >
 >
@@ -392,7 +392,7 @@
 >
 >
 >
-> Y như việc ta có X \~ Normal(μ, σ²) thì theo location scale theorem X - μ chính là một Normal(0, σ²).
+> Y như việc ta có 𝐗 \~ Normal(μ, σ²) thì theo location scale theorem 𝐗 - μ chính là một Normal(0, σ²).
 >
 >
 >
@@ -440,23 +440,23 @@
 >
 >
 >
-> = (1/2) (𝐭 - X𝐰)ᵀ(𝐭 - X𝐰) với row i của X = Φ(xi)ᵀ
+> = (1/2) (𝐭 - 𝐗𝐰)ᵀ(𝐭 - 𝐗𝐰) với row i của 𝐗 = Φ(xi)ᵀ
 >
 >
 >
-> = (1/2) (𝐭ᵀ - 𝐰ᵀXᵀ)(𝐭 - X𝐰)
+> = (1/2) (𝐭ᵀ - 𝐰ᵀ𝐗ᵀ)(𝐭 - 𝐗𝐰)
 >
 >
 >
-> = (1/2) (𝐭ᵀ𝐭 - 𝐰ᵀXᵀ𝐭 - 𝐭ᵀX𝐰 + 𝐰ᵀXᵀX𝐰)
+> = (1/2) (𝐭ᵀ𝐭 - 𝐰ᵀ𝐗ᵀ𝐭 - 𝐭ᵀ𝐗𝐰 + 𝐰ᵀ𝐗ᵀ𝐗𝐰)
 >
 >
 >
-> = (1/2) (𝐭ᵀ𝐭 - 2𝐭ᵀX𝐰 + 𝐰ᵀXᵀX𝐰)
+> = (1/2) (𝐭ᵀ𝐭 - 2𝐭ᵀ𝐗𝐰 + 𝐰ᵀ𝐗ᵀ𝐗𝐰)
 >
 >
 >
-> = (1/2)𝐰ᵀXᵀX𝐰 - 𝐭ᵀX𝐰 + (1/2) 𝐭ᵀ𝐭
+> = (1/2)𝐰ᵀ𝐗ᵀ𝐗𝐰 - 𝐭ᵀ𝐗𝐰 + (1/2) 𝐭ᵀ𝐭
 >
 >
 >
@@ -472,7 +472,7 @@
 >
 >
 >
-> ∇f(𝐰) = XᵀX𝐰 - Xᵀ𝐭
+> ∇f(𝐰) = 𝐗ᵀ𝐗𝐰 - 𝐗ᵀ𝐭
 >
 >
 >
@@ -480,11 +480,11 @@
 >
 >
 >
-> ⇔ XᵀX𝐰 - Xᵀ𝐭 = 0
+> ⇔ 𝐗ᵀ𝐗𝐰 - 𝐗ᵀ𝐭 = 0
 >
 >
 >
-> ⇔ 𝐰 = (XᵀX)⁻¹Xᵀ𝐭
+> ⇔ 𝐰 = (𝐗ᵀ𝐗)⁻¹𝐗ᵀ𝐭
 >
 >
 >
@@ -493,9 +493,9 @@
 >
 >
 >
-> Dễ thấy Hessian chính là XᵀX, và đương nhiên nhờ MIT 1806 ta biết,  nó gọi là
+> Dễ thấy Hessian chính là 𝐗ᵀ𝐗, và đương nhiên nhờ MIT 1806 ta biết,  nó gọi là
 > Gram matrix, chắc chắn là positive semi definite vì: Check quadratic form:
-> zᵀ(XᵀX)z = (Xᵀz)ᵀ(Xᵀz) = ||Xz||² ≥ 0 ∀z.Và đây chính là 𝐰_ML, dĩ nhiên nó là hàm của 𝐭,𝐱 (vì 𝐗 là hàm
+> zᵀ(𝐗ᵀ𝐗)z = (𝐗ᵀz)ᵀ(𝐗ᵀz) = ||𝐗z||² ≥ 0 ∀z.Và đây chính là 𝐰_ML, dĩ nhiên nó là hàm của 𝐭,𝐱 (vì 𝐗 là hàm
 > của 𝐱)(nói vậy để soi chiếu kiến thức trong Casella: point estimator của θ  ,
 > θ^_ml(𝐗) là hàm của sample 𝐗)
 >
@@ -505,7 +505,7 @@
 >
 >
 >
-> Nhưng tiện thể nói thêm tí về w_ML = (XᵀX)_⁻¹Xᵀ𝐭
+> Nhưng tiện thể nói thêm tí về w_ML = (𝐗ᵀ𝐗)_⁻¹𝐗ᵀ𝐭
 >
 >
 >
@@ -535,17 +535,17 @@
 >
 >
 >
-> Vậy xem lại cái phương trình XᵀX𝐰 - Xᵀ𝐭 = 0 ở trên để thấy nó chính là
-> normal equation, đi tìm 𝐰, là hệ số giúp linear combination các cột của XᵀX
+> Vậy xem lại cái phương trình 𝐗ᵀ𝐗𝐰 - 𝐗ᵀ𝐭 = 0 ở trên để thấy nó chính là
+> normal equation, đi tìm 𝐰, là hệ số giúp linear combination các cột của 𝐗ᵀ𝐗
 > cho ra 𝐭.
 >
 >
 >
-> Và X𝐰 = chính là gì, chính là projection của 𝐭 lên C(𝐗)
+> Và 𝐗𝐰 = chính là gì, chính là projection của 𝐭 lên C(𝐗)
 >
 >
 >
-> Mà X**w là gì nhìn lại coi:** Với X là matrix mà row i là Φ(xi)ᵀ thì X𝐰 chính là
+> Mà 𝐗**w là gì nhìn lại coi:** Với 𝐗 là matrix mà row i là Φ(xi)ᵀ thì 𝐗𝐰 chính là
 > vector [Φ(x1)ᵀ𝐰, Φ(x2)ᵀ𝐰, ...]  = [y(x1,𝐰),...y(xn,𝐰)]
 >
 >
@@ -558,7 +558,7 @@
 >
 >
 >
-> Xét hàm objective - (β/2) Σi [ti-y(xi,𝐰_ML)]² + (n/2) log β - (n/2) log (2π), lúc này
+> 𝐗ét hàm objective - (β/2) Σi [ti-y(xi,𝐰_ML)]² + (n/2) log β - (n/2) log (2π), lúc này
 >
 >
 >
@@ -630,7 +630,7 @@
 >
 >
 > Trong Casella, để thực hiện một inference point estimation cho θ, tham số chi phối
-> phân phối xác suất của sample 𝐗: (X1,...,Xn) ~ f(𝐱|θ). Thì ta có ba phương
+> phân phối xác suất của sample 𝐗: (𝐗1,...,𝐗n) ~ f(𝐱|θ). Thì ta có ba phương
 > pháp quan trọng. MoM, MLE và Bayes.
 >
 >
@@ -689,7 +689,7 @@
 > Thế thì một điểm cần nhấn mạnh: Đây dĩ nhiên vẫn chỉ là làm theo trường phái cổ
 > điển / Frequentist. Vì dù ra nói là coi Ti là biến, có distribution N(y(xi, w), 1/β) thì
 > mean của distribution này, là y(xi, w) và variance 1/β **VẪN ĐANG ĐƯỢC COI
-> NHƯ CÓ GIÁ TRỊ CỐ ĐỊNH NHƯNG CHƯA BIẾT (FIXED UNKNOWN**
+> NHƯ CÓ GIÁ TRỊ CỐ ĐỊNH NHƯNG CHƯA BIẾT (FI𝐗ED UNKNOWN**
 >
 >
 >
@@ -705,7 +705,7 @@
 >
 > Với việc dùng (w, β)_ML, ta sẽ có phân phối xác suất của Ti. Và cũng hiểu rằng,
 > cũng như θ^_mle(x)  **chỉ là giá trị θ hợp lí nhất**  giải thích cho dữ liệu quan sát được
-> X = x, chứ  **chưa chắc nó đã là giá trị chính xác của θ**.
+> 𝐗 = x, chứ  **chưa chắc nó đã là giá trị chính xác của θ**.
 >
 >
 >
@@ -919,7 +919,7 @@
 > Đối chiếu với việc tìm Bayes estimator trong Casella: Với công thức posteriori
 > π(θ|𝐱) = f(𝐱|θ) π(θ) / f(𝐱), mình sẽ áp công thức f(𝐱|θ) và π(θ) vô, triển khai
 > ra và xác định được nó là kernel của pdf của distribution nào đó, và từ đó với f(𝐱)
-> đóng vai normalizing constant thì ta sẽ kết luận distribution của θ given 𝐗 = 𝐱.Xong, ta sẽ lấy kì vọng của cái này E[θ|𝐱], và đó sẽ chính Bayes estimator giúp
+> đóng vai normalizing constant thì ta sẽ kết luận distribution của θ given 𝐗 = 𝐱.𝐗ong, ta sẽ lấy kì vọng của cái này E[θ|𝐱], và đó sẽ chính Bayes estimator giúp
 > minimize sum squared error loss Bayes risk function.(nếu chọn loss là absolute error loss thì
 > Bayes estimator minimize Bayes risk sẽ là median của π(θ|𝐱)
 >
@@ -939,7 +939,7 @@
 >
 >
 >
-> Đây gọi là **MAXIMIZE POSTERIORI**
+> Đây gọi là **MA𝐗IMIZE POSTERIORI**
 >
 >
 >
