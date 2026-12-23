@@ -3,19 +3,64 @@
 📊 **Progress:** `21` Notes | `22` Screenshots
 
 ---
-<a id="node-qt3ot0x"></a>
 
-## Lec 4: Chain Rule
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**22 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Review of derivative rules** · Ôn tập các quy tắc đạo hàm |
+| 1 | [Review — lecture introduction](#node-e14hp3g)<br><sub>Ôn tập — giới thiệu bài giảng</sub> |
+| 2 | [Review — constant multiple and sum rules](#node-d8gwbgr)<br><sub>Ôn tập — quy tắc nhân hằng số và cộng</sub> |
+| | **Product rule** · Quy tắc tích |
+| 3 | [Product rule — statement and motivation](#node-806fe16)<br><sub>Quy tắc tích — phát biểu và bài toán dẫn dắt</sub> |
+| 4 | [Product rule — proof (1/2): difference of products](#node-95hp5np)<br><sub>Quy tắc tích — chứng minh (1/2): biến đổi sai phân</sub> |
+| 5 | [Product rule — proof (2/2): limit evaluation and continuity](#node-jvfb8ys)<br><sub>Quy tắc tích — chứng minh (2/2): tính giới hạn và tính liên tục</sub> |
+| | **Quotient rule** · Quy tắc thương |
+| 6 | [Quotient rule — statement](#node-g2yv8j8)<br><sub>Quy tắc thương — phát biểu</sub> |
+| 7 | [Quotient rule — proof (1/2): difference quotient setup](#node-izru60v)<br><sub>Quy tắc thương — chứng minh (1/2): thiết lập tỉ số sai phân</sub> |
+| 8 | [Quotient rule — proof (2/2): limit evaluation](#node-ewo9qkd)<br><sub>Quy tắc thương — chứng minh (2/2): tính giới hạn</sub> |
+| | **Power rule for negative integers** · Quy tắc luỹ thừa với số mũ âm |
+| 9 | [Negative powers — reciprocal rule derivative](#node-6vpz0g3)<br><sub>Số mũ âm — đạo hàm của hàm nghịch đảo</sub> |
+| 10 | [Negative powers — derivative of x^(-n)](#node-8q807o7)<br><sub>Số mũ âm — đạo hàm của x^(-n)</sub> |
+| 11 | [Negative powers — extension to negative powers](#node-r3zq70n)<br><sub>Số mũ âm — mở rộng cho số mũ âm</sub> |
+| | **Chain rule** · Quy tắc chuỗi |
+| 12 | [Chain rule — motivation via composition](#node-oohi6sz)<br><sub>Quy tắc chuỗi — động lực từ hàm hợp</sub> |
+| 13 | [Chain rule — proof via difference quotients](#node-hmjvnnw)<br><sub>Quy tắc chuỗi — chứng minh bằng tỉ số sai phân</sub> |
+| 14 | [Chain rule — example 1: derivative of sin^10(t)](#node-m9bc55w)<br><sub>Quy tắc chuỗi — ví dụ 1: đạo hàm của sin^10(t)</sub> |
+| 15 | [Chain rule — example 2: derivative of sin(10t)](#node-cq3p2nf)<br><sub>Quy tắc chuỗi — ví dụ 2: đạo hàm của sin(10t)</sub> |
+| 16 | [Chain rule — example 2: shortcut without intermediate variable](#node-apra5s8)<br><sub>Quy tắc chuỗi — ví dụ 2: cách tính nhanh không đặt biến</sub> |
+| | **Higher derivatives and operator notation** · Đạo hàm bậc cao và ký hiệu toán tử |
+| 17 | [Higher derivatives — definition and cyclic example](#node-mo4wb13)<br><sub>Đạo hàm bậc cao — định nghĩa và ví dụ tuần hoàn</sub> |
+| 18 | [Higher derivatives — differential operator notation d/dx and D](#node-jo2xxdp)<br><sub>Đạo hàm bậc cao — ký hiệu toán tử vi phân d/dx và D</sub> |
+| 19 | [Higher derivatives — meaning of Leibniz notation d^2/dx^2](#node-lwhl7ui)<br><sub>Đạo hàm bậc cao — Ý nghĩa ký hiệu Leibniz d^2/dx^2</sub> |
+| 20 | [Higher derivatives — operator notation D^n for higher orders](#node-vtahx42)<br><sub>Đạo hàm bậc cao — ký hiệu toán tử D^n cho bậc cao</sub> |
+| | **Higher derivatives of x^n** · Đạo hàm bậc cao của x^n |
+| 21 | [Derivatives of x^n — the n-th derivative](#node-hvuf4rw)<br><sub>Đạo hàm của x^n — đạo hàm cấp n</sub> |
+| 22 | [Derivatives of x^n — the (n+1)-th derivative](#node-f04zz6v)<br><sub>Đạo hàm của x^n — đạo hàm cấp n+1</sub> |
+
+---
+
+<a id="node-qt3ot0x"></a>
 
 <br>
 
 <a id="node-e14hp3g"></a>
+
+## Review — lecture introduction
+<sub>Ôn tập — giới thiệu bài giảng</sub>
 
 <p align="center"><kbd><img src="assets/3wt8onwhdrl.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-d8gwbgr"></a>
+
+### Review — constant multiple and sum rules
+<sub>Ôn tập — quy tắc nhân hằng số và cộng</sub>
 
 <p align="center"><kbd><img src="assets/cx5a7f73ptm.png" width="80%"></kbd></p>
 
@@ -31,6 +76,9 @@
 
 <a id="node-806fe16"></a>
 
+#### Product rule — statement and motivation
+<sub>Quy tắc tích — phát biểu và bài toán dẫn dắt</sub>
+
 <p align="center"><kbd><img src="assets/zpa990l37z.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -40,6 +88,9 @@
 <br>
 
 <a id="node-95hp5np"></a>
+
+##### Product rule — proof (1/2): difference of products
+<sub>Quy tắc tích — chứng minh (1/2): biến đổi sai phân</sub>
 
 <p align="center"><kbd><img src="assets/49bm7qr8wzo.png" width="80%"></kbd></p>
 
@@ -63,6 +114,9 @@
 <br>
 
 <a id="node-jvfb8ys"></a>
+
+###### Product rule — proof (2/2): limit evaluation and continuity
+<sub>Quy tắc tích — chứng minh (2/2): tính giới hạn và tính liên tục</sub>
 
 <p align="center"><kbd><img src="assets/0nyc9suje0v.png" width="80%"></kbd></p>
 
@@ -89,11 +143,14 @@
 >
 > Như vậy là chứng minh xong
 
-**🔗 See also:** [linked note](./lec_2_limits.md#node-b4tdkfq)
+**🔗 See also:** [Continuity — definition at a point](./lec_2_limits.md#node-b4tdkfq)
 
 <br>
 
 <a id="node-g2yv8j8"></a>
+
+###### Quotient rule — statement
+<sub>Quy tắc thương — phát biểu</sub>
 
 <p align="center"><kbd><img src="assets/15ghbx68rqm.png" width="80%"></kbd></p>
 
@@ -104,6 +161,9 @@
 <br>
 
 <a id="node-izru60v"></a>
+
+###### Quotient rule — proof (1/2): difference quotient setup
+<sub>Quy tắc thương — chứng minh (1/2): thiết lập tỉ số sai phân</sub>
 
 <p align="center"><kbd><img src="assets/u0tlgui9hgm.png" width="80%"></kbd></p>
 
@@ -131,6 +191,9 @@
 
 <a id="node-ewo9qkd"></a>
 
+###### Quotient rule — proof (2/2): limit evaluation
+<sub>Quy tắc thương — chứng minh (2/2): tính giới hạn</sub>
+
 <p align="center"><kbd><img src="assets/lcpin33z3sq.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -141,6 +204,9 @@
 <br>
 
 <a id="node-6vpz0g3"></a>
+
+###### Negative powers — reciprocal rule derivative
+<sub>Số mũ âm — đạo hàm của hàm nghịch đảo</sub>
 
 <p align="center"><kbd><img src="assets/svluc2wbbag.png" width="80%"></kbd></p>
 
@@ -186,6 +252,9 @@
 
 <a id="node-8q807o7"></a>
 
+###### Negative powers — derivative of x^(-n)
+<sub>Số mũ âm — đạo hàm của x^(-n)</sub>
+
 <p align="center"><kbd><img src="assets/ge7arvdx4m.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -207,6 +276,9 @@
 
 <a id="node-r3zq70n"></a>
 
+###### Negative powers — extension to negative powers
+<sub>Số mũ âm — mở rộng cho số mũ âm</sub>
+
 <p align="center"><kbd><img src="assets/5zu08pznfdp.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -216,6 +288,9 @@
 <br>
 
 <a id="node-oohi6sz"></a>
+
+###### Chain rule — motivation via composition
+<sub>Quy tắc chuỗi — động lực từ hàm hợp</sub>
 
 <p align="center"><kbd><img src="assets/5ke76qqpfq.png" width="80%"></kbd></p>
 
@@ -236,6 +311,9 @@
 <br>
 
 <a id="node-hmjvnnw"></a>
+
+###### Chain rule — proof via difference quotients
+<sub>Quy tắc chuỗi — chứng minh bằng tỉ số sai phân</sub>
 
 <p align="center"><kbd><img src="assets/7wr3jsz3iwi.png" width="80%"></kbd></p>
 
@@ -260,6 +338,9 @@
 
 <a id="node-m9bc55w"></a>
 
+###### Chain rule — example 1: derivative of sin^10(t)
+<sub>Quy tắc chuỗi — ví dụ 1: đạo hàm của sin^10(t)</sub>
+
 <p align="center"><kbd><img src="assets/kvfemn9a2t.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -271,6 +352,9 @@
 
 <a id="node-cq3p2nf"></a>
 
+###### Chain rule — example 2: derivative of sin(10t)
+<sub>Quy tắc chuỗi — ví dụ 2: đạo hàm của sin(10t)</sub>
+
 <p align="center"><kbd><img src="assets/c97o28hkf7n.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -280,6 +364,9 @@
 <br>
 
 <a id="node-apra5s8"></a>
+
+###### Chain rule — example 2: shortcut without intermediate variable
+<sub>Quy tắc chuỗi — ví dụ 2: cách tính nhanh không đặt biến</sub>
 
 <p align="center"><kbd><img src="assets/ymjpaig21dk.png" width="80%"></kbd></p>
 
@@ -296,6 +383,9 @@
 
 <a id="node-mo4wb13"></a>
 
+###### Higher derivatives — definition and cyclic example
+<sub>Đạo hàm bậc cao — định nghĩa và ví dụ tuần hoàn</sub>
+
 <p align="center"><kbd><img src="assets/vn2i1tb9cf.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -311,6 +401,9 @@
 <br>
 
 <a id="node-jo2xxdp"></a>
+
+###### Higher derivatives — differential operator notation d/dx and D
+<sub>Đạo hàm bậc cao — ký hiệu toán tử vi phân d/dx và D</sub>
 
 <p align="center"><kbd><img src="assets/li8llw5e0t.png" width="80%"></kbd></p>
 
@@ -332,6 +425,9 @@
 <br>
 
 <a id="node-lwhl7ui"></a>
+
+###### Higher derivatives — meaning of Leibniz notation d^2/dx^2
+<sub>Đạo hàm bậc cao — Ý nghĩa ký hiệu Leibniz d^2/dx^2</sub>
 
 <p align="center"><kbd><img src="assets/3htgfwdutd4.png" width="80%"></kbd></p>
 
@@ -360,6 +456,9 @@
 
 <a id="node-vtahx42"></a>
 
+###### Higher derivatives — operator notation D^n for higher orders
+<sub>Đạo hàm bậc cao — ký hiệu toán tử D^n cho bậc cao</sub>
+
 <p align="center"><kbd><img src="assets/s28o5vl0bvr.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -372,6 +471,9 @@
 <br>
 
 <a id="node-hvuf4rw"></a>
+
+###### Derivatives of x^n — the n-th derivative
+<sub>Đạo hàm của x^n — đạo hàm cấp n</sub>
 
 <p align="center"><kbd><img src="assets/b3167tlkg3.png" width="80%"></kbd></p>
 
@@ -398,6 +500,9 @@
 <br>
 
 <a id="node-f04zz6v"></a>
+
+###### Derivatives of x^n — the (n+1)-th derivative
+<sub>Đạo hàm của x^n — đạo hàm cấp n+1</sub>
 
 <p align="center"><kbd><img src="assets/prkbavmzwrm.png" width="80%"></kbd></p>
 
