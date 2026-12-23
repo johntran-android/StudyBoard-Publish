@@ -3,13 +3,52 @@
 📊 **Progress:** `21` Notes | `22` Screenshots
 
 ---
-<a id="node-5f4jb9v"></a>
 
-## Lec 3: Derivatives
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**21 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Introduction** · Mở đầu |
+| 1 | [Introduction — lecture overview](#node-fn63tsb)<br><sub>Mở đầu — tổng quan bài giảng</sub> |
+| | **Derivatives of sin(x) and cos(x)** · Đạo hàm của sin(x) và cos(x) |
+| 2 | [sin(x) and cos(x) — derivative of sin(x) (1/3): difference quotient](#node-s2734rr)<br><sub>sin(x) và cos(x) — đạo hàm của sin(x) (1/3): tỉ số sai phân</sub> |
+| 3 | [sin(x) and cos(x) — derivative of sin(x) (2/3): reduction to limits](#node-e1fo8ye)<br><sub>sin(x) và cos(x) — đạo hàm của sin(x) (2/3): quy về hai giới hạn</sub> |
+| 4 | [sin(x) and cos(x) — derivative of sin(x) (3/3): formula conclusion](#node-g5ntng6)<br><sub>sin(x) và cos(x) — đạo hàm của sin(x) (3/3): kết luận công thức</sub> |
+| 5 | [sin(x) and cos(x) — derivative of cos(x) (1/2): angle addition formula](#node-5jkxuyy)<br><sub>sin(x) và cos(x) — đạo hàm của cos(x) (1/2): công thức cộng góc</sub> |
+| 6 | [sin(x) and cos(x) — derivative of cos(x) (2/2): formula conclusion](#node-iek48eb)<br><sub>sin(x) và cos(x) — đạo hàm của cos(x) (2/2): kết luận công thức</sub> |
+| | **Fundamental trigonometric limits** · Các giới hạn lượng giác cơ bản |
+| 7 | [Trig limits — meaning of limits A and B as derivatives at 0](#node-bzb6gp1)<br><sub>Giới hạn lượng giác — Ý nghĩa của giới hạn A và B tại 0</sub> |
+| 8 | [Trig limits — verification of sin'(0) using limit B](#node-dnlspdz)<br><sub>Giới hạn lượng giác — kiểm tra sin'(0) thông qua giới hạn B</sub> |
+| 9 | [Trig limits — proof of limit B (1/2): unit circle geometry](#node-c3dtuwr)<br><sub>Giới hạn lượng giác — chứng minh giới hạn B (1/2): hình học đường tròn đơn vị</sub> |
+| 10 | [Trig limits — proof of limit B (2/2): ratio of chord to arc](#node-0d51d96)<br><sub>Giới hạn lượng giác — chứng minh giới hạn B (2/2): tỉ số dây cung và cung</sub> |
+| 11 | [Trig limits — proof of limit A (1/2): geometric setup for 1 - cos(θ)](#node-rvuuy6n)<br><sub>Giới hạn lượng giác — chứng minh giới hạn A (1/2): thiết lập hình học cho 1 - cos(θ)</sub> |
+| 12 | [Trig limits — proof of limit A (2/2): comparing vanishing rates](#node-lpkbrjr)<br><sub>Giới hạn lượng giác — chứng minh giới hạn A (2/2): so sánh tốc độ triệt tiêu</sub> |
+| 13 | [Trig limits — remark: arc length formula in radians](#node-dbe7ei9)<br><sub>Giới hạn lượng giác — nhận xét: công thức độ dài cung theo radian</sub> |
+| | **Geometric proof of d/dθ sin(θ) = cos(θ)** · Chứng minh hình học d/dθ sin(θ) = cos(θ) |
+| 14 | [Geometric derivative of sin(θ) — motivation: general θ on unit circle](#node-vtik7va)<br><sub>Đạo hàm hình học của sin(θ) — động lực: góc θ tổng quát trên đường tròn</sub> |
+| 15 | [Geometric derivative of sin(θ) — proof (1/5): points P, Q and Δy](#node-q7hpc7i)<br><sub>Đạo hàm hình học của sin(θ) — chứng minh (1/5): các điểm P, Q và Δy</sub> |
+| 16 | [Geometric derivative of sin(θ) — proof (2/5): approximating arc PQ by chord](#node-slotpqt)<br><sub>Đạo hàm hình học của sin(θ) — chứng minh (2/5): xấp xỉ cung PQ bằng dây cung</sub> |
+| 17 | [Geometric derivative of sin(θ) — proof (3/5): showing angle QPR equals θ](#node-cj7kswt)<br><sub>Đạo hàm hình học của sin(θ) — chứng minh (3/5): chỉ ra góc QPR bằng θ</sub> |
+| 18 | [Geometric derivative of sin(θ) — proof (4/5): expressing PR as Δθ cos(θ)](#node-lenfvxh)<br><sub>Đạo hàm hình học của sin(θ) — chứng minh (4/5): biểu diễn PR thành Δθ cos(θ)</sub> |
+| 19 | [Geometric derivative of sin(θ) — proof (5/5): taking limit Δθ → 0](#node-myxitju)<br><sub>Đạo hàm hình học của sin(θ) — chứng minh (5/5): lấy giới hạn Δθ → 0</sub> |
+| | **Product and quotient rules** · Quy tắc nhân và chia |
+| 20 | [Product and quotient rules — product rule: statement and intuition](#node-3dckex3)<br><sub>Quy tắc nhân và chia — quy tắc nhân: phát biểu và trực giác</sub> |
+| 21 | [Product and quotient rules — quotient rule: statement](#node-nmigofk)<br><sub>Quy tắc nhân và chia — quy tắc chia: phát biểu</sub> |
+
+---
+
+<a id="node-5f4jb9v"></a>
 
 <br>
 
 <a id="node-fn63tsb"></a>
+
+## Introduction — lecture overview
+<sub>Mở đầu — tổng quan bài giảng</sub>
 
 <p align="center"><kbd><img src="assets/41hhs9cvffm.png" width="80%"></kbd></p>
 
@@ -21,6 +60,9 @@
 <br>
 
 <a id="node-s2734rr"></a>
+
+### sin(x) and cos(x) — derivative of sin(x) (1/3): difference quotient
+<sub>sin(x) và cos(x) — đạo hàm của sin(x) (1/3): tỉ số sai phân</sub>
 
 <p align="center"><kbd><img src="assets/tkh6tka0su.png" width="80%"></kbd></p>
 
@@ -37,11 +79,14 @@
 > Thế thì, ta sẽ dùng công thức sin(a+b) = sin(a)cos(b) - cos(a)sin(b)
 > để triển khai sin(x+delta_x) ra.
 
-**🔗 See also:** [Difference Quotient Limit](./lec_1_rate_of_change.md#node-hmphcem)
+**🔗 See also:** [Derivative definition — difference quotient terminology](./lec_1_rate_of_change.md#node-hmphcem)
 
 <br>
 
 <a id="node-e1fo8ye"></a>
+
+#### sin(x) and cos(x) — derivative of sin(x) (2/3): reduction to limits
+<sub>sin(x) và cos(x) — đạo hàm của sin(x) (2/3): quy về hai giới hạn</sub>
 
 <p align="center"><kbd><img src="assets/b2ozbvf3gc8.png" width="80%"></kbd></p>
 
@@ -70,6 +115,9 @@
 
 <a id="node-g5ntng6"></a>
 
+##### sin(x) and cos(x) — derivative of sin(x) (3/3): formula conclusion
+<sub>sin(x) và cos(x) — đạo hàm của sin(x) (3/3): kết luận công thức</sub>
+
 <p align="center"><kbd><img src="assets/ufizgfg7xjr.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -80,6 +128,9 @@
 
 <a id="node-5jkxuyy"></a>
 
+###### sin(x) and cos(x) — derivative of cos(x) (1/2): angle addition formula
+<sub>sin(x) và cos(x) — đạo hàm của cos(x) (1/2): công thức cộng góc</sub>
+
 <p align="center"><kbd><img src="assets/q9j8b8y5frn.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -89,6 +140,9 @@
 <br>
 
 <a id="node-iek48eb"></a>
+
+###### sin(x) and cos(x) — derivative of cos(x) (2/2): formula conclusion
+<sub>sin(x) và cos(x) — đạo hàm của cos(x) (2/2): kết luận công thức</sub>
 
 <p align="center"><kbd><img src="assets/iciog264s.png" width="80%"></kbd></p>
 
@@ -108,6 +162,9 @@
 <br>
 
 <a id="node-bzb6gp1"></a>
+
+###### Trig limits — meaning of limits A and B as derivatives at 0
+<sub>Giới hạn lượng giác — Ý nghĩa của giới hạn A và B tại 0</sub>
 
 <p align="center"><kbd><img src="assets/pratfkjx1w.png" width="80%"></kbd></p>
 
@@ -129,6 +186,9 @@
 
 <a id="node-dnlspdz"></a>
 
+###### Trig limits — verification of sin'(0) using limit B
+<sub>Giới hạn lượng giác — kiểm tra sin'(0) thông qua giới hạn B</sub>
+
 <p align="center"><kbd><img src="assets/j4yci85yi6b.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -139,6 +199,9 @@
 <br>
 
 <a id="node-c3dtuwr"></a>
+
+###### Trig limits — proof of limit B (1/2): unit circle geometry
+<sub>Giới hạn lượng giác — chứng minh giới hạn B (1/2): hình học đường tròn đơn vị</sub>
 
 <p align="center"><kbd><img src="assets/xk55ph38s6n.png" width="80%"></kbd></p>
 
@@ -163,6 +226,9 @@
 <br>
 
 <a id="node-0d51d96"></a>
+
+###### Trig limits — proof of limit B (2/2): ratio of chord to arc
+<sub>Giới hạn lượng giác — chứng minh giới hạn B (2/2): tỉ số dây cung và cung</sub>
 
 <p align="center"><kbd><img src="assets/yp5aaktkjgr.png" width="80%"></kbd></p>
 
@@ -197,6 +263,9 @@
 
 <a id="node-rvuuy6n"></a>
 
+###### Trig limits — proof of limit A (1/2): geometric setup for 1 - cos(θ)
+<sub>Giới hạn lượng giác — chứng minh giới hạn A (1/2): thiết lập hình học cho 1 - cos(θ)</sub>
+
 <p align="center"><kbd><img src="assets/2t2hl3c0rdy.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -209,6 +278,9 @@
 <br>
 
 <a id="node-lpkbrjr"></a>
+
+###### Trig limits — proof of limit A (2/2): comparing vanishing rates
+<sub>Giới hạn lượng giác — chứng minh giới hạn A (2/2): so sánh tốc độ triệt tiêu</sub>
 
 <p align="center"><kbd><img src="assets/g0jdk27i478.png" width="80%"></kbd></p>
 
@@ -236,6 +308,9 @@
 
 <a id="node-dbe7ei9"></a>
 
+###### Trig limits — remark: arc length formula in radians
+<sub>Giới hạn lượng giác — nhận xét: công thức độ dài cung theo radian</sub>
+
 <p align="center"><kbd><img src="assets/chpx2wdt4sr.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -245,6 +320,9 @@
 <br>
 
 <a id="node-vtik7va"></a>
+
+###### Geometric derivative of sin(θ) — motivation: general θ on unit circle
+<sub>Đạo hàm hình học của sin(θ) — động lực: góc θ tổng quát trên đường tròn</sub>
 
 <p align="center"><kbd><img src="assets/5t2qh5mjdk4.png" width="80%"></kbd></p>
 
@@ -256,6 +334,9 @@
 <br>
 
 <a id="node-q7hpc7i"></a>
+
+###### Geometric derivative of sin(θ) — proof (1/5): points P, Q and Δy
+<sub>Đạo hàm hình học của sin(θ) — chứng minh (1/5): các điểm P, Q và Δy</sub>
 
 <p align="center"><kbd><img src="assets/69so1n232dd.png" width="80%"></kbd></p>
 
@@ -277,6 +358,9 @@
 <br>
 
 <a id="node-slotpqt"></a>
+
+###### Geometric derivative of sin(θ) — proof (2/5): approximating arc PQ by chord
+<sub>Đạo hàm hình học của sin(θ) — chứng minh (2/5): xấp xỉ cung PQ bằng dây cung</sub>
 
 <p align="center"><kbd><img src="assets/u7lv5d295c8.png" width="80%"></kbd></p>
 
@@ -302,6 +386,9 @@
 
 <a id="node-cj7kswt"></a>
 
+###### Geometric derivative of sin(θ) — proof (3/5): showing angle QPR equals θ
+<sub>Đạo hàm hình học của sin(θ) — chứng minh (3/5): chỉ ra góc QPR bằng θ</sub>
+
 <p align="center"><kbd><img src="assets/tzewkhgzjb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -320,6 +407,9 @@
 
 <a id="node-lenfvxh"></a>
 
+###### Geometric derivative of sin(θ) — proof (4/5): expressing PR as Δθ cos(θ)
+<sub>Đạo hàm hình học của sin(θ) — chứng minh (4/5): biểu diễn PR thành Δθ cos(θ)</sub>
+
 <p align="center"><kbd><img src="assets/3s0z92e154n.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -330,6 +420,9 @@
 <br>
 
 <a id="node-myxitju"></a>
+
+###### Geometric derivative of sin(θ) — proof (5/5): taking limit Δθ → 0
+<sub>Đạo hàm hình học của sin(θ) — chứng minh (5/5): lấy giới hạn Δθ → 0</sub>
 
 <p align="center"><kbd><img src="assets/k3q2yi0oun8.png" width="80%"></kbd></p>
 
@@ -345,6 +438,9 @@
 <br>
 
 <a id="node-3dckex3"></a>
+
+###### Product and quotient rules — product rule: statement and intuition
+<sub>Quy tắc nhân và chia — quy tắc nhân: phát biểu và trực giác</sub>
 
 <p align="center"><kbd><img src="assets/rawqle64ueq.png" width="80%"></kbd></p>
 
@@ -362,6 +458,9 @@
 <br>
 
 <a id="node-nmigofk"></a>
+
+###### Product and quotient rules — quotient rule: statement
+<sub>Quy tắc nhân và chia — quy tắc chia: phát biểu</sub>
 
 <p align="center"><kbd><img src="assets/6161uoal1k.png" width="80%"></kbd></p>
 
