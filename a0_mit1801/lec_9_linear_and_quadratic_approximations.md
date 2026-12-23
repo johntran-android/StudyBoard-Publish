@@ -1,17 +1,67 @@
-# Lec 9: Linear And Quadratic
-approximations
+# Lec 9: Linear And Quadratic Approximations
 
 📊 **Progress:** `27` Notes | `28` Screenshots
 
 ---
-<a id="node-0bpd4vr"></a>
 
-## Lec 9: Linear And Quadratic
-approximations
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**28 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 28 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Linear approximation and tangent line** · Xấp xỉ tuyến tính và tiếp tuyến |
+| 1 | [Linear approximation — formula statement](#node-roq6au6)<br><sub>Xấp xỉ tuyến tính — phát biểu công thức</sub> |
+| 2 | [Linear approximation — geometric interpretation as tangent line](#node-nhu0wnn)<br><sub>Xấp xỉ tuyến tính — ý nghĩa hình học là tiếp tuyến</sub> |
+| 3 | [Linear approximation — example: ln(x) at x₀ = 1](#node-65epbzs)<br><sub>Xấp xỉ tuyến tính — ví dụ: ln(x) tại x₀ = 1</sub> |
+| 4 | [Linear approximation — graph of ln(x) and tangent line](#node-9pi7fl3)<br><sub>Xấp xỉ tuyến tính — đồ thị ln(x) và tiếp tuyến</sub> |
+| 5 | [Linear approximation — local agreement of curve and tangent line](#node-ovsyxqz)<br><sub>Xấp xỉ tuyến tính — sự tương đồng cục bộ giữa đường cong và tiếp tuyến</sub> |
+| | **Derivation of linear approximation from derivative** · Dẫn xuất công thức xấp xỉ tuyến tính từ đạo hàm |
+| 6 | [Derivation of formula — recall of derivative definition](#node-2s75epi)<br><sub>Dẫn xuất công thức — nhắc lại định nghĩa đạo hàm</sub> |
+| 7 | [Derivation of formula — approximating Δf/Δx for small Δx](#node-2kojwva)<br><sub>Dẫn xuất công thức — xấp xỉ Δf/Δx khi Δx rất nhỏ</sub> |
+| 8 | [Derivation of formula — obtaining the linear approximation formula](#node-wusds9e)<br><sub>Dẫn xuất công thức — suy ra công thức xấp xỉ tuyến tính</sub> |
+| 9 | [Derivation of formula — algebraic equivalence of forms](#node-9tto41u)<br><sub>Dẫn xuất công thức — sự tương đương đại số của hai dạng</sub> |
+| 10 | [Derivation of formula — validity condition near x₀](#node-xdwqjzb)<br><sub>Dẫn xuất công thức — điều kiện áp dụng ở lân cận x₀</sub> |
+| 11 | [Derivation of formula — requirement of small Δx](#node-8hx4h4t)<br><sub>Dẫn xuất công thức — yêu cầu sai số Δx rất nhỏ</sub> |
+| | **Linear approximations near x = 0 for basic functions** · Xấp xỉ tuyến tính gần x = 0 cho các hàm cơ bản |
+| 12 | [Approximations near 0 — formula at x₀ = 0](#node-26u56tc)<br><sub>Xấp xỉ gần 0 — công thức tại x₀ = 0</sub> |
+| 13 | [Approximations near 0 — basic formulas: sin(x), cos(x), and eˣ](#node-c2c5dvm)<br><sub>Xấp xỉ gần 0 — các công thức cơ bản: sin(x), cos(x) và eˣ</sub> |
+| 14 | [Approximations near 0 — geometric view for sin(x) and cos(x)](#node-t2ktwol)<br><sub>Xấp xỉ gần 0 — minh họa hình học cho sin(x) và cos(x)</sub> |
+| 15 | [Approximations near 0 — geometric view for eˣ](#node-h731j6e)<br><sub>Xấp xỉ gần 0 — minh họa hình học cho eˣ</sub> |
+| | **Linear approximations for ln(1+x) and (1+x)^r** · Xấp xỉ tuyến tính của ln(1+x) và (1+x)^r |
+| 16 | [ln(1+x) and (1+x)^r — linear approximations shifted to 0](#node-k6pi9t0)<br><sub>ln(1+x) và (1+x)^r — xấp xỉ tuyến tính tịnh tiến về 0</sub> |
+| 17 | [ln(1+x) and (1+x)^r — summary table of approximations](#node-6f8ugkv)<br><sub>ln(1+x) và (1+x)^r — bảng tổng hợp các xấp xỉ</sub> |
+| 18 | [ln(1+x) and (1+x)^r — numerical example: ln(1.1)](#node-uagxmbq)<br><sub>ln(1+x) và (1+x)^r — ví dụ số: tính ln(1,1)</sub> |
+| 19 | [ln(1+x) and (1+x)^r — advantage in simplifying computations](#node-z4olzi1)<br><sub>ln(1+x) và (1+x)^r — ưu điểm đơn giản hóa tính toán</sub> |
+| | **Example: approximating e^(-3x)/√(1+x)** · Ví dụ: xấp xỉ e^(-3x)/√(1+x) |
+| 20 | [Example e^(-3x)/√(1+x) — problem statement](#node-nejxorj)<br><sub>Ví dụ e^(-3x)/√(1+x) — bài toán đặt ra</sub> |
+| 21 | [Example e^(-3x)/√(1+x) — calculation by combining known approximations](#node-uxib0fz)<br><sub>Ví dụ e^(-3x)/√(1+x) — tính toán bằng cách kết hợp các xấp xỉ đã biết</sub> |
+| 22 | [Example e^(-3x)/√(1+x) — verification using direct derivative](#node-b9sle9n)<br><sub>Ví dụ e^(-3x)/√(1+x) — kiểm chứng bằng đạo hàm trực tiếp</sub> |
+| | **Quadratic approximation** · Xấp xỉ bậc hai |
+| 23 | [Quadratic approximation — definition and quadratic term](#node-s8yhrx2)<br><sub>Xấp xỉ bậc hai — định nghĩa và số hạng bậc hai</sub> |
+| 24 | [Quadratic approximation — example: ln(1+x) and ln(1.1)](#node-2zmwtat)<br><sub>Xấp xỉ bậc hai — ví dụ: ln(1+x) và ln(1,1)</sub> |
+| 25 | [Quadratic approximation — formula near x = 0](#node-guc3om0)<br><sub>Xấp xỉ bậc hai — công thức gần x = 0</sub> |
+| 26 | [Quadratic approximation — updating sin(x), cos(x), and eˣ](#node-c49opcp)<br><sub>Xấp xỉ bậc hai — cập nhật cho sin(x), cos(x) và eˣ</sub> |
+| 27 | [Quadratic approximation — geometric interpretation as tangent parabola](#node-09ofj4v)<br><sub>Xấp xỉ bậc hai — ý nghĩa hình học là parabol tiếp xúc</sub> |
+| | **Application to relativistic time dilation** · Ứng dụng vào độ giãn thời gian tương đối tính |
+| 28 | [Relativistic time dilation — approximation of satellite clock time](#node-t6kq18g)<br><sub>Độ giãn thời gian — xấp xỉ thời gian đồng hồ vệ tinh</sub> |
+
+</details>
+
+---
+
+<a id="node-0bpd4vr"></a>
 
 <br>
 
 <a id="node-roq6au6"></a>
+
+## Linear approximation — formula statement
+<sub>Xấp xỉ tuyến tính — phát biểu công thức</sub>
 
 <p align="center"><kbd><img src="assets/vjibud5clwd.png" width="80%"></kbd></p>
 
@@ -28,6 +78,9 @@ approximations
 
 <a id="node-nhu0wnn"></a>
 
+### Linear approximation — geometric interpretation as tangent line
+<sub>Xấp xỉ tuyến tính — ý nghĩa hình học là tiếp tuyến</sub>
+
 <p align="center"><kbd><img src="assets/sujb29ccswe.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -38,6 +91,9 @@ approximations
 <br>
 
 <a id="node-65epbzs"></a>
+
+#### Linear approximation — example: ln(x) at x₀ = 1
+<sub>Xấp xỉ tuyến tính — ví dụ: ln(x) tại x₀ = 1</sub>
 
 <p align="center"><kbd><img src="assets/7fibg4y2kl9.png" width="80%"></kbd></p>
 
@@ -57,6 +113,9 @@ approximations
 
 <a id="node-9pi7fl3"></a>
 
+##### Linear approximation — graph of ln(x) and tangent line
+<sub>Xấp xỉ tuyến tính — đồ thị ln(x) và tiếp tuyến</sub>
+
 <p align="center"><kbd><img src="assets/pvs452aiqe.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -67,6 +126,9 @@ approximations
 <br>
 
 <a id="node-ovsyxqz"></a>
+
+###### Linear approximation — local agreement of curve and tangent line
+<sub>Xấp xỉ tuyến tính — sự tương đồng cục bộ giữa đường cong và tiếp tuyến</sub>
 
 <p align="center"><kbd><img src="assets/6ggm96iusrp.png" width="80%"></kbd></p>
 
@@ -79,6 +141,9 @@ approximations
 <br>
 
 <a id="node-2s75epi"></a>
+
+###### Derivation of formula — recall of derivative definition
+<sub>Dẫn xuất công thức — nhắc lại định nghĩa đạo hàm</sub>
 
 <p align="center"><kbd><img src="assets/t0yxvgavf6k.png" width="80%"></kbd></p>
 
@@ -95,6 +160,9 @@ approximations
 <br>
 
 <a id="node-2kojwva"></a>
+
+###### Derivation of formula — approximating Δf/Δx for small Δx
+<sub>Dẫn xuất công thức — xấp xỉ Δf/Δx khi Δx rất nhỏ</sub>
 
 <p align="center"><kbd><img src="assets/9ltzwgndu2k.png" width="80%"></kbd></p>
 
@@ -122,6 +190,9 @@ approximations
 
 <a id="node-wusds9e"></a>
 
+###### Derivation of formula — obtaining the linear approximation formula
+<sub>Dẫn xuất công thức — suy ra công thức xấp xỉ tuyến tính</sub>
+
 <p align="center"><kbd><img src="assets/dsdcbimibg.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -131,6 +202,9 @@ approximations
 <br>
 
 <a id="node-9tto41u"></a>
+
+###### Derivation of formula — algebraic equivalence of forms
+<sub>Dẫn xuất công thức — sự tương đương đại số của hai dạng</sub>
 
 <p align="center"><kbd><img src="assets/lg2k7n3j6u.png" width="80%"></kbd></p>
 
@@ -143,6 +217,9 @@ approximations
 
 <a id="node-xdwqjzb"></a>
 
+###### Derivation of formula — validity condition near x₀
+<sub>Dẫn xuất công thức — điều kiện áp dụng ở lân cận x₀</sub>
+
 <p align="center"><kbd><img src="assets/68ffbq7zzry.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -152,6 +229,9 @@ approximations
 <br>
 
 <a id="node-8hx4h4t"></a>
+
+###### Derivation of formula — requirement of small Δx
+<sub>Dẫn xuất công thức — yêu cầu sai số Δx rất nhỏ</sub>
 
 <p align="center"><kbd><img src="assets/xmv9fodvjb.png" width="80%"></kbd></p>
 
@@ -163,6 +243,9 @@ approximations
 
 <a id="node-26u56tc"></a>
 
+###### Approximations near 0 — formula at x₀ = 0
+<sub>Xấp xỉ gần 0 — công thức tại x₀ = 0</sub>
+
 <p align="center"><kbd><img src="assets/sbyq7gijww.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -172,6 +255,9 @@ approximations
 <br>
 
 <a id="node-c2c5dvm"></a>
+
+###### Approximations near 0 — basic formulas: sin(x), cos(x), and eˣ
+<sub>Xấp xỉ gần 0 — các công thức cơ bản: sin(x), cos(x) và eˣ</sub>
 
 <p align="center"><kbd><img src="assets/05j8f8bhat0x.png" width="80%"></kbd></p>
 
@@ -201,6 +287,9 @@ approximations
 
 <a id="node-t2ktwol"></a>
 
+###### Approximations near 0 — geometric view for sin(x) and cos(x)
+<sub>Xấp xỉ gần 0 — minh họa hình học cho sin(x) và cos(x)</sub>
+
 <p align="center"><kbd><img src="assets/2fy98xfv0nz.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -212,6 +301,9 @@ approximations
 
 <a id="node-h731j6e"></a>
 
+###### Approximations near 0 — geometric view for eˣ
+<sub>Xấp xỉ gần 0 — minh họa hình học cho eˣ</sub>
+
 <p align="center"><kbd><img src="assets/puj7btq5o9k.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -220,6 +312,9 @@ approximations
 <br>
 
 <a id="node-k6pi9t0"></a>
+
+###### ln(1+x) and (1+x)^r — linear approximations shifted to 0
+<sub>ln(1+x) và (1+x)^r — xấp xỉ tuyến tính tịnh tiến về 0</sub>
 
 <p align="center"><kbd><img src="assets/izz5cygysuj.png" width="80%"></kbd></p>
 
@@ -254,11 +349,17 @@ approximations
 
 <a id="node-6f8ugkv"></a>
 
+###### ln(1+x) and (1+x)^r — summary table of approximations
+<sub>ln(1+x) và (1+x)^r — bảng tổng hợp các xấp xỉ</sub>
+
 <p align="center"><kbd><img src="assets/naex5qplokj.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-uagxmbq"></a>
+
+###### ln(1+x) and (1+x)^r — numerical example: ln(1.1)
+<sub>ln(1+x) và (1+x)^r — ví dụ số: tính ln(1,1)</sub>
 
 <p align="center"><kbd><img src="assets/w8k120gwc5i.png" width="80%"></kbd></p>
 
@@ -281,6 +382,9 @@ approximations
 
 <a id="node-z4olzi1"></a>
 
+###### ln(1+x) and (1+x)^r — advantage in simplifying computations
+<sub>ln(1+x) và (1+x)^r — ưu điểm đơn giản hóa tính toán</sub>
+
 <p align="center"><kbd><img src="assets/knts90bvv4.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -296,6 +400,9 @@ approximations
 
 <a id="node-nejxorj"></a>
 
+###### Example e^(-3x)/√(1+x) — problem statement
+<sub>Ví dụ e^(-3x)/√(1+x) — bài toán đặt ra</sub>
+
 <p align="center"><kbd><img src="assets/d3patq9xak.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -307,6 +414,9 @@ approximations
 <br>
 
 <a id="node-uxib0fz"></a>
+
+###### Example e^(-3x)/√(1+x) — calculation by combining known approximations
+<sub>Ví dụ e^(-3x)/√(1+x) — tính toán bằng cách kết hợp các xấp xỉ đã biết</sub>
 
 <p align="center"><kbd><img src="assets/3ralr6lgw0j.png" width="80%"></kbd></p>
 
@@ -340,6 +450,9 @@ approximations
 
 <a id="node-b9sle9n"></a>
 
+###### Example e^(-3x)/√(1+x) — verification using direct derivative
+<sub>Ví dụ e^(-3x)/√(1+x) — kiểm chứng bằng đạo hàm trực tiếp</sub>
+
 <p align="center"><kbd><img src="assets/iseqtcplk1a.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -357,6 +470,9 @@ approximations
 
 <a id="node-s8yhrx2"></a>
 
+###### Quadratic approximation — definition and quadratic term
+<sub>Xấp xỉ bậc hai — định nghĩa và số hạng bậc hai</sub>
+
 <p align="center"><kbd><img src="assets/u1siul6fni.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -366,6 +482,9 @@ approximations
 <br>
 
 <a id="node-2zmwtat"></a>
+
+###### Quadratic approximation — example: ln(1+x) and ln(1.1)
+<sub>Xấp xỉ bậc hai — ví dụ: ln(1+x) và ln(1,1)</sub>
 
 <p align="center"><kbd><img src="assets/udxh850puqj.png" width="80%"></kbd></p>
 
@@ -380,6 +499,9 @@ approximations
 
 <a id="node-guc3om0"></a>
 
+###### Quadratic approximation — formula near x = 0
+<sub>Xấp xỉ bậc hai — công thức gần x = 0</sub>
+
 <p align="center"><kbd><img src="assets/ckzyxn2mp.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -389,6 +511,9 @@ approximations
 <br>
 
 <a id="node-c49opcp"></a>
+
+###### Quadratic approximation — updating sin(x), cos(x), and eˣ
+<sub>Xấp xỉ bậc hai — cập nhật cho sin(x), cos(x) và eˣ</sub>
 
 <p align="center"><kbd><img src="assets/neobmls501.png" width="80%"></kbd></p>
 
@@ -404,6 +529,9 @@ approximations
 <br>
 
 <a id="node-09ofj4v"></a>
+
+###### Quadratic approximation — geometric interpretation as tangent parabola
+<sub>Xấp xỉ bậc hai — ý nghĩa hình học là parabol tiếp xúc</sub>
 
 <p align="center"><kbd><img src="assets/diu92ldq2bc.png" width="80%"></kbd></p>
 
@@ -424,6 +552,9 @@ approximations
 <br>
 
 <a id="node-t6kq18g"></a>
+
+###### Relativistic time dilation — approximation of satellite clock time
+<sub>Độ giãn thời gian — xấp xỉ thời gian đồng hồ vệ tinh</sub>
 
 <p align="center"><kbd><img src="assets/igseddso37.png" width="80%"></kbd></p>
 
