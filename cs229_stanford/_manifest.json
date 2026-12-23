@@ -1,6 +1,6 @@
 {
   "title": "CS229_Stanford",
-  "publishedAt": 1797982388883,
+  "publishedAt": 1798010624052,
   "sections": [
     {
       "title": "📋 Overview",
@@ -24,12 +24,18 @@
       "title": "Ps1",
       "path": "cs229_stanford/ps1.md",
       "noteCount": 1,
-      "imageCount": 2
+      "imageCount": 3
     }
   ],
   "totalNotes": 13,
-  "totalImages": 47,
+  "totalImages": 48,
   "videos": [
+    {
+      "id": "G3GpchlN0EI",
+      "title": "Làm sao chứng minh hàm loss của Logistic Regression là hàm lồi?",
+      "uploadedAt": 1798007254566,
+      "at": []
+    },
     {
       "id": "2ggYVk3DoDo",
       "title": "Làm sao xây dựng hàm likelihood từ phân phối Bernoulli?",
