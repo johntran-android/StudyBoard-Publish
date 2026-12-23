@@ -3,13 +3,62 @@
 📊 **Progress:** `26` Notes | `28` Screenshots
 
 ---
-<a id="node-ddx9qif"></a>
 
-## Lec 13: Newton's Method
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**27 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 27 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Related rates — police radar gun example** · Tốc độ liên quan — ví dụ súng bắn tốc độ cảnh sát |
+| 1 | [Police radar — problem statement](#node-8atn2r7)<br><sub>Radar cảnh sát — phát biểu bài toán</sub> |
+| 2 | [Police radar — implicit differentiation](#node-lwz8f7o)<br><sub>Radar cảnh sát — đạo hàm ẩn</sub> |
+| 3 | [Police radar — velocity calculation and conclusion](#node-i8qghy7)<br><sub>Radar cảnh sát — tính vận tốc và kết luận</sub> |
+| | **Related rates — conical water tank** · Tốc độ liên quan — bể nước hình nón |
+| 4 | [Conical tank — problem statement](#node-kh6d82c)<br><sub>Bể hình nón — phát biểu bài toán</sub> |
+| 5 | [Conical tank — geometric diagram and relations](#node-d8h0c10)<br><sub>Bể hình nón — sơ đồ hình học và tỉ lệ</sub> |
+| 6 | [Conical tank — volume formula and rate](#node-w9fxn2u)<br><sub>Bể hình nón — công thức và tốc độ biến thiên thể tích</sub> |
+| 7 | [Conical tank — target rate of water level](#node-2mrqyic)<br><sub>Bể hình nón — tốc độ dâng mực nước cần tìm</sub> |
+| 8 | [Conical tank — implicit differentiation with respect to time](#node-t0b783k)<br><sub>Bể hình nón — đạo hàm ẩn theo thời gian</sub> |
+| 9 | [Conical tank — solving for dh/dt](#node-k9rea37)<br><sub>Bể hình nón — giải tìm dh/dt</sub> |
+| 10 | [Conical tank — concept and chain rule](#node-5qi459b)<br><sub>Bể hình nón — ý nghĩa tốc độ liên quan và quy tắc chuỗi</sub> |
+| | **Constrained optimization — hanging weight problem** · Tối ưu hóa có ràng buộc — bài toán vật treo |
+| 11 | [Hanging weight — setup for suspended weight](#node-efcss3a)<br><sub>Vật treo — thiết lập bài toán vật treo lệch</sub> |
+| 12 | [Hanging weight — constrained minimization formulation](#node-9qcc40x)<br><sub>Vật treo — mô hình bài toán tối ưu có ràng buộc</sub> |
+| 13 | [Hanging weight — segment lengths by Pythagoras](#node-eprr2au)<br><sub>Vật treo — độ dài các đoạn theo Pythagoras</sub> |
+| 14 | [Hanging weight — constraint equation and critical point](#node-rsk1nyx)<br><sub>Vật treo — phương trình ràng buộc và điểm tới hạn</sub> |
+| 15 | [Hanging weight — verifying the minimum](#node-jg0nthc)<br><sub>Vật treo — xác định điểm cực tiểu</sub> |
+| 16 | [Hanging weight — implicit differentiation of constraint](#node-7gst0w9)<br><sub>Vật treo — đạo hàm ẩn phương trình ràng buộc</sub> |
+| 17 | [Hanging weight — applying critical condition y' = 0](#node-a7pvodl)<br><sub>Vật treo — áp dụng điều kiện tới hạn y' = 0</sub> |
+| 18 | [Hanging weight — equal angles condition](#node-jbhqpcc)<br><sub>Vật treo — điều kiện các góc bằng nhau</sub> |
+| 19 | [Hanging weight — connection to law of reflection](#node-7ens644)<br><sub>Vật treo — liên hệ với định luật phản xạ</sub> |
+| | **Newton's method — derivation and geometry** · Phương pháp Newton — ý nghĩa hình học và công thức |
+| 20 | [Newton's method — motivation and root finding](#node-fy1rxa9)<br><sub>Phương pháp Newton — động lực và bài toán tìm nghiệm</sub> |
+| 21 | [Newton's method — geometric idea using tangent lines](#node-4uryaza)<br><sub>Phương pháp Newton — ý tưởng hình học qua tiếp tuyến</sub> |
+| 22 | [Newton's method — tangent line equation and x-intercept](#node-86cgcjh)<br><sub>Phương pháp Newton — phương trình tiếp tuyến và giao điểm trục x</sub> |
+| 23 | [Newton's method — derivation of the single-step formula](#node-muqy4zt)<br><sub>Phương pháp Newton — dẫn xuất công thức một bước lặp</sub> |
+| 24 | [Newton's method — general iteration formula](#node-13qilww)<br><sub>Phương pháp Newton — công thức lặp tổng quát</sub> |
+| | **Newton's method — approximating square root of 5** · Phương pháp Newton — xấp xỉ căn bậc hai của 5 |
+| 25 | [Approximating √5 — formula setup for f(x) = x² - 5](#node-ldnsgy1)<br><sub>Xấp xỉ √5 — thiết lập công thức cho f(x) = x² - 5</sub> |
+| 26 | [Approximating √5 — calculating first iterations](#node-uchhecu)<br><sub>Xấp xỉ √5 — tính toán các bước lặp đầu tiên</sub> |
+| 27 | [Approximating √5 — rapid convergence](#node-r5rp9oq)<br><sub>Xấp xỉ √5 — sự hội tụ nhanh chóng</sub> |
+
+</details>
+
+---
+
+<a id="node-ddx9qif"></a>
 
 <br>
 
 <a id="node-8atn2r7"></a>
+
+## Police radar — problem statement
+<sub>Radar cảnh sát — phát biểu bài toán</sub>
 
 <p align="center"><kbd><img src="assets/fo0ojv6yw5u.png" width="80%"></kbd></p>
 
@@ -22,6 +71,9 @@
 <br>
 
 <a id="node-lwz8f7o"></a>
+
+### Police radar — implicit differentiation
+<sub>Radar cảnh sát — đạo hàm ẩn</sub>
 
 <p align="center"><kbd><img src="assets/66uwil1dq0j.png" width="80%"></kbd></p>
 
@@ -60,6 +112,9 @@
 
 <a id="node-i8qghy7"></a>
 
+#### Police radar — velocity calculation and conclusion
+<sub>Radar cảnh sát — tính vận tốc và kết luận</sub>
+
 <p align="center"><kbd><img src="assets/rxxtfnek.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -71,6 +126,9 @@
 <br>
 
 <a id="node-kh6d82c"></a>
+
+##### Conical tank — problem statement
+<sub>Bể hình nón — phát biểu bài toán</sub>
 
 <p align="center"><kbd><img src="assets/0iwzklg8kz3c.png" width="80%"></kbd></p>
 
@@ -87,6 +145,9 @@
 
 <a id="node-d8h0c10"></a>
 
+###### Conical tank — geometric diagram and relations
+<sub>Bể hình nón — sơ đồ hình học và tỉ lệ</sub>
+
 <p align="center"><kbd><img src="assets/uiibzfduk2p.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -101,6 +162,9 @@
 <br>
 
 <a id="node-w9fxn2u"></a>
+
+###### Conical tank — volume formula and rate
+<sub>Bể hình nón — công thức và tốc độ biến thiên thể tích</sub>
 
 <p align="center"><kbd><img src="assets/qoihohme5t.png" width="80%"></kbd></p>
 
@@ -117,6 +181,9 @@
 
 <a id="node-2mrqyic"></a>
 
+###### Conical tank — target rate of water level
+<sub>Bể hình nón — tốc độ dâng mực nước cần tìm</sub>
+
 <p align="center"><kbd><img src="assets/ly7alzm3rq.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -126,6 +193,9 @@
 <br>
 
 <a id="node-t0b783k"></a>
+
+###### Conical tank — implicit differentiation with respect to time
+<sub>Bể hình nón — đạo hàm ẩn theo thời gian</sub>
 
 <p align="center"><kbd><img src="assets/dhmya41bteg.png" width="80%"></kbd></p>
 
@@ -142,6 +212,9 @@
 
 <a id="node-k9rea37"></a>
 
+###### Conical tank — solving for dh/dt
+<sub>Bể hình nón — giải tìm dh/dt</sub>
+
 <p align="center"><kbd><img src="assets/riqb5oybn6q.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -151,6 +224,9 @@
 <br>
 
 <a id="node-5qi459b"></a>
+
+###### Conical tank — concept and chain rule
+<sub>Bể hình nón — ý nghĩa tốc độ liên quan và quy tắc chuỗi</sub>
 
 <p align="center"><kbd><img src="assets/igs3nhl9svs.png" width="80%"></kbd></p>
 
@@ -165,6 +241,9 @@
 
 <a id="node-efcss3a"></a>
 
+###### Hanging weight — setup for suspended weight
+<sub>Vật treo — thiết lập bài toán vật treo lệch</sub>
+
 <p align="center"><kbd><img src="assets/0q0dm4flp61o.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -174,6 +253,9 @@
 <br>
 
 <a id="node-9qcc40x"></a>
+
+###### Hanging weight — constrained minimization formulation
+<sub>Vật treo — mô hình bài toán tối ưu có ràng buộc</sub>
 
 <p align="center"><kbd><img src="assets/y3vcactzl8r.png" width="80%"></kbd></p>
 
@@ -189,6 +271,9 @@
 
 <a id="node-eprr2au"></a>
 
+###### Hanging weight — segment lengths by Pythagoras
+<sub>Vật treo — độ dài các đoạn theo Pythagoras</sub>
+
 <p align="center"><kbd><img src="assets/cn2x4huov8j.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -199,6 +284,9 @@
 <br>
 
 <a id="node-rsk1nyx"></a>
+
+###### Hanging weight — constraint equation and critical point
+<sub>Vật treo — phương trình ràng buộc và điểm tới hạn</sub>
 
 <p align="center"><kbd><img src="assets/cqw4djcyf5g.png" width="80%"></kbd></p>
 
@@ -220,6 +308,9 @@
 
 <a id="node-jg0nthc"></a>
 
+###### Hanging weight — verifying the minimum
+<sub>Vật treo — xác định điểm cực tiểu</sub>
+
 <p align="center"><kbd><img src="assets/n78znkgwel.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -240,6 +331,9 @@
 
 <a id="node-7gst0w9"></a>
 
+###### Hanging weight — implicit differentiation of constraint
+<sub>Vật treo — đạo hàm ẩn phương trình ràng buộc</sub>
+
 <p align="center"><kbd><img src="assets/z9uozqgwjwn.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -254,6 +348,9 @@
 
 <a id="node-a7pvodl"></a>
 
+###### Hanging weight — applying critical condition y' = 0
+<sub>Vật treo — áp dụng điều kiện tới hạn y' = 0</sub>
+
 <p align="center"><kbd><img src="assets/nukiwvyamrf.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -263,6 +360,9 @@
 <br>
 
 <a id="node-jbhqpcc"></a>
+
+###### Hanging weight — equal angles condition
+<sub>Vật treo — điều kiện các góc bằng nhau</sub>
 
 <p align="center"><kbd><img src="assets/sz35h4l3vgs.png" width="80%"></kbd></p>
 
@@ -279,11 +379,17 @@
 
 <a id="node-7ens644"></a>
 
+###### Hanging weight — connection to law of reflection
+<sub>Vật treo — liên hệ với định luật phản xạ</sub>
+
 <p align="center"><kbd><img src="assets/pd4pa6no9jo.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-fy1rxa9"></a>
+
+###### Newton's method — motivation and root finding
+<sub>Phương pháp Newton — động lực và bài toán tìm nghiệm</sub>
 
 <p align="center"><kbd><img src="assets/zh9996mh8h8.png" width="80%"></kbd></p>
 
@@ -304,6 +410,9 @@
 <br>
 
 <a id="node-4uryaza"></a>
+
+###### Newton's method — geometric idea using tangent lines
+<sub>Phương pháp Newton — ý tưởng hình học qua tiếp tuyến</sub>
 
 <p align="center"><kbd><img src="assets/q03bt33f4z8.png" width="80%"></kbd></p>
 
@@ -336,6 +445,9 @@
 
 <a id="node-86cgcjh"></a>
 
+###### Newton's method — tangent line equation and x-intercept
+<sub>Phương pháp Newton — phương trình tiếp tuyến và giao điểm trục x</sub>
+
 <p align="center"><kbd><img src="assets/vsfm7e6p5hl.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -355,6 +467,9 @@
 
 <a id="node-muqy4zt"></a>
 
+###### Newton's method — derivation of the single-step formula
+<sub>Phương pháp Newton — dẫn xuất công thức một bước lặp</sub>
+
 <p align="center"><kbd><img src="assets/4fvoyol1av7.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -373,6 +488,9 @@
 
 <a id="node-13qilww"></a>
 
+###### Newton's method — general iteration formula
+<sub>Phương pháp Newton — công thức lặp tổng quát</sub>
+
 <p align="center"><kbd><img src="assets/0rvpuekpqlw.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -387,6 +505,9 @@
 
 <a id="node-ldnsgy1"></a>
 
+###### Approximating √5 — formula setup for f(x) = x² - 5
+<sub>Xấp xỉ √5 — thiết lập công thức cho f(x) = x² - 5</sub>
+
 <p align="center"><kbd><img src="assets/24h7lvkhsrti.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -396,6 +517,9 @@
 <br>
 
 <a id="node-uchhecu"></a>
+
+###### Approximating √5 — calculating first iterations
+<sub>Xấp xỉ √5 — tính toán các bước lặp đầu tiên</sub>
 
 <p align="center"><kbd><img src="assets/r1sccv1w8tc.png" width="80%"></kbd></p>
 
@@ -407,6 +531,9 @@
 <br>
 
 <a id="node-r5rp9oq"></a>
+
+###### Approximating √5 — rapid convergence
+<sub>Xấp xỉ √5 — sự hội tụ nhanh chóng</sub>
 
 <p align="center"><kbd><img src="assets/kckjf0hxi3c.png" width="80%"></kbd></p>
 
