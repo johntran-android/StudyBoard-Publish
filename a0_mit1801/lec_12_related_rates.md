@@ -3,13 +3,55 @@
 📊 **Progress:** `24` Notes | `25` Screenshots
 
 ---
-<a id="node-t7m2mwt"></a>
 
-## Lec 12: Related Rates
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**25 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Example: maximizing area of two squares from a wire** · Ví dụ: tối đa hóa diện tích hai hình vuông từ một sợi dây |
+| 1 | [Two squares problem — problem statement](#node-wffqdh2)<br><sub>Bài toán hai hình vuông — đề bài</sub> |
+| 2 | [Two squares problem — area formulation](#node-m3py0c0)<br><sub>Bài toán hai hình vuông — thiết lập hàm diện tích</sub> |
+| 3 | [Two squares problem — critical point calculation](#node-e7v0b9f)<br><sub>Bài toán hai hình vuông — tìm điểm tới hạn</sub> |
+| 4 | [Two squares problem — evaluation at critical point](#node-40pwssr)<br><sub>Bài toán hai hình vuông — tính giá trị tại điểm tới hạn</sub> |
+| 5 | [Two squares problem — endpoint evaluation](#node-q9881mh)<br><sub>Bài toán hai hình vuông — kiểm tra giá trị tại mút</sub> |
+| 6 | [Two squares problem — graph analysis](#node-x36gm6n)<br><sub>Bài toán hai hình vuông — phân tích đồ thị</sub> |
+| 7 | [Two squares problem — identifying maximum and minimum](#node-gzcfznb)<br><sub>Bài toán hai hình vuông — xác định giá trị lớn nhất và nhỏ nhất</sub> |
+| 8 | [Two squares problem — interpretation as a trick question](#node-mp7nbjp)<br><sub>Bài toán hai hình vuông — ý nghĩa câu hỏi bẫy</sub> |
+| | **Example: open box with minimal surface area** · Ví dụ: hộp không nắp có diện tích bề mặt nhỏ nhất |
+| 9 | [Open box problem — problem statement](#node-izi5tlw)<br><sub>Bài toán chiếc hộp không nắp — đề bài</sub> |
+| 10 | [Open box problem — setup and constraint](#node-hhza6ep)<br><sub>Bài toán chiếc hộp không nắp — thiết lập biến và ràng buộc</sub> |
+| 11 | [Open box problem — objective function](#node-0on2066)<br><sub>Bài toán chiếc hộp không nắp — hàm mục tiêu</sub> |
+| 12 | [Open box problem — critical point](#node-65losu6)<br><sub>Bài toán chiếc hộp không nắp — tìm điểm tới hạn</sub> |
+| 13 | [Open box problem — domain of base length](#node-ytf8au1)<br><sub>Bài toán chiếc hộp không nắp — miền xác định của cạnh đáy</sub> |
+| 14 | [Open box problem — limit as base approaches zero](#node-iks4mci)<br><sub>Bài toán chiếc hộp không nắp — giới hạn khi đáy dần về 0</sub> |
+| 15 | [Open box problem — limit as base approaches infinity](#node-okt9qi7)<br><sub>Bài toán chiếc hộp không nắp — giới hạn khi đáy tiến ra vô cùng</sub> |
+| 16 | [Open box problem — confirming global minimum](#node-fi5tq76)<br><sub>Bài toán chiếc hộp không nắp — kết luận cực tiểu toàn cục</sub> |
+| 17 | [Open box problem — second derivative test](#node-hqxu7dm)<br><sub>Bài toán chiếc hộp không nắp — kiểm tra bằng đạo hàm cấp hai</sub> |
+| 18 | [Open box problem — optimal dimensions and area](#node-d8fscy1)<br><sub>Bài toán chiếc hộp không nắp — kích thước và diện tích tối ưu</sub> |
+| 19 | [Open box problem — dimensionless ratio](#node-u0rfsa2)<br><sub>Bài toán chiếc hộp không nắp — tỉ số không thứ nguyên</sub> |
+| 20 | [Open box problem — extension to non-square base](#node-q14kyzi)<br><sub>Bài toán chiếc hộp không nắp — mở rộng đáy không vuông</sub> |
+| | **Implicit differentiation approach to optimization** · Phương pháp đạo hàm hàm ẩn trong tối ưu hóa |
+| 21 | [Implicit method — differentiating constraint and area](#node-yf8xb26)<br><sub>Phương pháp hàm ẩn — đạo hàm ràng buộc và diện tích</sub> |
+| 22 | [Implicit method — finding critical condition](#node-140hqi3)<br><sub>Phương pháp hàm ẩn — tìm điều kiện điểm tới hạn</sub> |
+| 23 | [Implicit method — optimal ratio result](#node-g7xjh38)<br><sub>Phương pháp hàm ẩn — kết quả tỉ số tối ưu</sub> |
+| 24 | [Implicit method — advantages and limitations](#node-5n6pyfo)<br><sub>Phương pháp hàm ẩn — ưu điểm và hạn chế</sub> |
+| | **Introduction to related rates** · Mở đầu về tốc độ liên hệ |
+| 25 | [Related rates — introduction](#node-zzeqaga)<br><sub>Tốc độ liên hệ — mở đầu</sub> |
+
+---
+
+<a id="node-t7m2mwt"></a>
 
 <br>
 
 <a id="node-wffqdh2"></a>
+
+## Two squares problem — problem statement
+<sub>Bài toán hai hình vuông — đề bài</sub>
 
 <p align="center"><kbd><img src="assets/azm9vgnmysw.png" width="80%"></kbd></p>
 
@@ -22,6 +64,9 @@
 
 <a id="node-m3py0c0"></a>
 
+### Two squares problem — area formulation
+<sub>Bài toán hai hình vuông — thiết lập hàm diện tích</sub>
+
 <p align="center"><kbd><img src="assets/rln79v138w.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -32,6 +77,9 @@
 
 <a id="node-e7v0b9f"></a>
 
+#### Two squares problem — critical point calculation
+<sub>Bài toán hai hình vuông — tìm điểm tới hạn</sub>
+
 <p align="center"><kbd><img src="assets/k2jo5itywq.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -41,6 +89,9 @@
 <br>
 
 <a id="node-40pwssr"></a>
+
+##### Two squares problem — evaluation at critical point
+<sub>Bài toán hai hình vuông — tính giá trị tại điểm tới hạn</sub>
 
 <p align="center"><kbd><img src="assets/wsw55z3oaw.png" width="80%"></kbd></p>
 
@@ -60,6 +111,9 @@
 
 <a id="node-q9881mh"></a>
 
+###### Two squares problem — endpoint evaluation
+<sub>Bài toán hai hình vuông — kiểm tra giá trị tại mút</sub>
+
 <p align="center"><kbd><img src="assets/30eap8kc7yo.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -74,11 +128,17 @@
 
 <a id="node-x36gm6n"></a>
 
+###### Two squares problem — graph analysis
+<sub>Bài toán hai hình vuông — phân tích đồ thị</sub>
+
 <p align="center"><kbd><img src="assets/8btqkp9zw0i.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-gzcfznb"></a>
+
+###### Two squares problem — identifying maximum and minimum
+<sub>Bài toán hai hình vuông — xác định giá trị lớn nhất và nhỏ nhất</sub>
 
 <p align="center"><kbd><img src="assets/4exfz4gicof.png" width="80%"></kbd></p>
 
@@ -92,6 +152,9 @@
 <br>
 
 <a id="node-mp7nbjp"></a>
+
+###### Two squares problem — interpretation as a trick question
+<sub>Bài toán hai hình vuông — ý nghĩa câu hỏi bẫy</sub>
 
 <p align="center"><kbd><img src="assets/oyx2j2eo0bl.png" width="80%"></kbd></p>
 
@@ -109,6 +172,9 @@
 
 <a id="node-izi5tlw"></a>
 
+###### Open box problem — problem statement
+<sub>Bài toán chiếc hộp không nắp — đề bài</sub>
+
 <p align="center"><kbd><img src="assets/fp01p2u081j.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -119,6 +185,9 @@
 <br>
 
 <a id="node-hhza6ep"></a>
+
+###### Open box problem — setup and constraint
+<sub>Bài toán chiếc hộp không nắp — thiết lập biến và ràng buộc</sub>
 
 <p align="center"><kbd><img src="assets/4iqoxnm1e2.png" width="80%"></kbd></p>
 
@@ -134,6 +203,9 @@
 
 <a id="node-0on2066"></a>
 
+###### Open box problem — objective function
+<sub>Bài toán chiếc hộp không nắp — hàm mục tiêu</sub>
+
 <p align="center"><kbd><img src="assets/acv7uxxs19.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -144,6 +216,9 @@
 
 <a id="node-65losu6"></a>
 
+###### Open box problem — critical point
+<sub>Bài toán chiếc hộp không nắp — tìm điểm tới hạn</sub>
+
 <p align="center"><kbd><img src="assets/6zfoork5ynx.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -153,6 +228,9 @@
 <br>
 
 <a id="node-ytf8au1"></a>
+
+###### Open box problem — domain of base length
+<sub>Bài toán chiếc hộp không nắp — miền xác định của cạnh đáy</sub>
 
 <p align="center"><kbd><img src="assets/m0t5e4qdii.png" width="80%"></kbd></p>
 
@@ -169,6 +247,9 @@
 
 <a id="node-iks4mci"></a>
 
+###### Open box problem — limit as base approaches zero
+<sub>Bài toán chiếc hộp không nắp — giới hạn khi đáy dần về 0</sub>
+
 <p align="center"><kbd><img src="assets/1xcou7y1s6.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -184,6 +265,9 @@
 
 <a id="node-okt9qi7"></a>
 
+###### Open box problem — limit as base approaches infinity
+<sub>Bài toán chiếc hộp không nắp — giới hạn khi đáy tiến ra vô cùng</sub>
+
 <p align="center"><kbd><img src="assets/uxzxiv4jdnh.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -194,6 +278,9 @@
 
 <a id="node-fi5tq76"></a>
 
+###### Open box problem — confirming global minimum
+<sub>Bài toán chiếc hộp không nắp — kết luận cực tiểu toàn cục</sub>
+
 <p align="center"><kbd><img src="assets/gq0qx97ik6.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -203,6 +290,9 @@
 <br>
 
 <a id="node-hqxu7dm"></a>
+
+###### Open box problem — second derivative test
+<sub>Bài toán chiếc hộp không nắp — kiểm tra bằng đạo hàm cấp hai</sub>
 
 <p align="center"><kbd><img src="assets/oobawu7po6.png" width="80%"></kbd></p>
 
@@ -224,6 +314,9 @@
 
 <a id="node-d8fscy1"></a>
 
+###### Open box problem — optimal dimensions and area
+<sub>Bài toán chiếc hộp không nắp — kích thước và diện tích tối ưu</sub>
+
 <p align="center"><kbd><img src="assets/s1aewwcm3xn.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -233,6 +326,9 @@
 <br>
 
 <a id="node-u0rfsa2"></a>
+
+###### Open box problem — dimensionless ratio
+<sub>Bài toán chiếc hộp không nắp — tỉ số không thứ nguyên</sub>
 
 <p align="center"><kbd><img src="assets/ojcau3d51ia.png" width="80%"></kbd></p>
 
@@ -250,6 +346,9 @@
 
 <a id="node-q14kyzi"></a>
 
+###### Open box problem — extension to non-square base
+<sub>Bài toán chiếc hộp không nắp — mở rộng đáy không vuông</sub>
+
 <p align="center"><kbd><img src="assets/waf2exob86g.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -264,6 +363,9 @@
 <br>
 
 <a id="node-yf8xb26"></a>
+
+###### Implicit method — differentiating constraint and area
+<sub>Phương pháp hàm ẩn — đạo hàm ràng buộc và diện tích</sub>
 
 <p align="center"><kbd><img src="assets/y0l7m3xeaeq.png" width="80%"></kbd></p>
 
@@ -300,6 +402,9 @@
 
 <a id="node-140hqi3"></a>
 
+###### Implicit method — finding critical condition
+<sub>Phương pháp hàm ẩn — tìm điều kiện điểm tới hạn</sub>
+
 <p align="center"><kbd><img src="assets/mqqvlabnrd.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -309,6 +414,9 @@
 <br>
 
 <a id="node-g7xjh38"></a>
+
+###### Implicit method — optimal ratio result
+<sub>Phương pháp hàm ẩn — kết quả tỉ số tối ưu</sub>
 
 <p align="center"><kbd><img src="assets/9utkvrp43nc.png" width="80%"></kbd></p>
 
@@ -320,6 +428,9 @@
 <br>
 
 <a id="node-5n6pyfo"></a>
+
+###### Implicit method — advantages and limitations
+<sub>Phương pháp hàm ẩn — ưu điểm và hạn chế</sub>
 
 <p align="center"><kbd><img src="assets/7ybx3afp9zi.png" width="80%"></kbd></p>
 
@@ -343,6 +454,9 @@
 <br>
 
 <a id="node-zzeqaga"></a>
+
+###### Related rates — introduction
+<sub>Tốc độ liên hệ — mở đầu</sub>
 
 <p align="center"><kbd><img src="assets/mu564kxc24f.png" width="80%"></kbd></p>
 
