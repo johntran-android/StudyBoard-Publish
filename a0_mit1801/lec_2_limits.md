@@ -3,13 +3,63 @@
 📊 **Progress:** `28` Notes | `30` Screenshots
 
 ---
-<a id="node-j3c8rdt"></a>
 
-## Lec 2: Limits
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**28 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 28 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Derivative as rate of change** · Đạo hàm là tốc độ biến thiên |
+| 1 | [Rate of change — recap of lecture 1](#node-5kqe7vj)<br><sub>Tốc độ biến thiên — ôn lại bài giảng 1</sub> |
+| 2 | [Rate of change — second interpretation of the derivative](#node-e7ad7up)<br><sub>Tốc độ biến thiên — góc nhìn thứ hai về đạo hàm</sub> |
+| 3 | [Rate of change — average vs instantaneous rate of change](#node-pm97zdi)<br><sub>Tốc độ biến thiên — tốc độ biến thiên trung bình và tức thời</sub> |
+| 4 | [Rate of change — velocity as derivative of position](#node-f1h121d)<br><sub>Tốc độ biến thiên — vận tốc là đạo hàm của quãng đường</sub> |
+| 5 | [Rate of change — falling melon example: average speed](#node-kdc0ctq)<br><sub>Tốc độ biến thiên — ví dụ quả dưa rơi: tốc độ trung bình</sub> |
+| 6 | [Rate of change — falling melon example: instantaneous speed](#node-2sufsq0)<br><sub>Tốc độ biến thiên — ví dụ quả dưa rơi: tốc độ tức thời</sub> |
+| | **Limits and one-sided limits** · Giới hạn và giới hạn một phía |
+| 7 | [Limits — easy limits vs indeterminate forms](#node-n0uks0j)<br><sub>Giới hạn — giới hạn cơ bản và dạng vô định</sub> |
+| 8 | [Limits — derivative limit as a 0/0 form](#node-bvps9b7)<br><sub>Giới hạn — giới hạn đạo hàm có dạng 0/0</sub> |
+| 9 | [Limits — right-hand limit](#node-ijzcbog)<br><sub>Giới hạn — giới hạn bên phải</sub> |
+| 10 | [Limits — left-hand limit](#node-vgeexa2)<br><sub>Giới hạn — giới hạn bên trái</sub> |
+| 11 | [Limits — piecewise function example](#node-4rw9t7j)<br><sub>Giới hạn — ví dụ hàm từng khúc</sub> |
+| 12 | [Limits — graphical notation for boundary points](#node-kte26zv)<br><sub>Giới hạn — ký hiệu đồ thị tại điểm biên</sub> |
+| | **Definition of continuity** · Định nghĩa tính liên tục |
+| 13 | [Continuity — definition at a point](#node-b4tdkfq)<br><sub>Tính liên tục — định nghĩa tại một điểm</sub> |
+| 14 | [Continuity — three conditions for continuity](#node-adv1lh6)<br><sub>Tính liên tục — ba điều kiện liên tục</sub> |
+| 15 | [Continuity — meaning of the definition](#node-migmzvd)<br><sub>Tính liên tục — ý nghĩa của định nghĩa</sub> |
+| | **Types of discontinuity** · Các dạng gián đoạn |
+| 16 | [Discontinuities — jump discontinuity](#node-lfj9x90)<br><sub>Điểm gián đoạn — gián đoạn bước nhảy</sub> |
+| 17 | [Discontinuities — removable discontinuity](#node-ihbsztt)<br><sub>Điểm gián đoạn — gián đoạn khử được</sub> |
+| 18 | [Discontinuities — examples of removable discontinuities](#node-bq38pmv)<br><sub>Điểm gián đoạn — ví dụ về gián đoạn khử được</sub> |
+| 19 | [Discontinuities — limits of sin(x)/x and (1-cos(x))/x](#node-0mqtoqv)<br><sub>Điểm gián đoạn — giới hạn của sin(x)/x và (1-cos(x))/x</sub> |
+| 20 | [Discontinuities — infinite discontinuity of 1/x](#node-pytt2kd)<br><sub>Điểm gián đoạn — gián đoạn vô cực của 1/x</sub> |
+| 21 | [Discontinuities — graph and slope of derivative -1/x²](#node-caixsde)<br><sub>Điểm gián đoạn — đồ thị và độ dốc của đạo hàm -1/x²</sub> |
+| 22 | [Discontinuities — infinite discontinuity of -1/x²](#node-jkjk3b1)<br><sub>Điểm gián đoạn — gián đoạn vô cực của -1/x²</sub> |
+| 23 | [Discontinuities — parity of 1/x and its derivative](#node-k7ciy06)<br><sub>Điểm gián đoạn — tính chẵn lẻ của 1/x và đạo hàm</sub> |
+| 24 | [Discontinuities — oscillating discontinuity of sin(1/x)](#node-wombpxy)<br><sub>Điểm gián đoạn — gián đoạn dao động của sin(1/x)</sub> |
+| | **Theorem — differentiability implies continuity** · Định lý — tính khả vi suy ra tính liên tục |
+| 25 | [Diff implies cont — statement](#node-gpumkh5)<br><sub>Khả vi suy ra liên tục — phát biểu</sub> |
+| 26 | [Diff implies cont — proof (1/2): reduction to zero limit](#node-i335yb4)<br><sub>Khả vi suy ra liên tục — chứng minh (1/2): quy về giới hạn bằng không</sub> |
+| 27 | [Diff implies cont — proof (2/2): algebraic manipulation](#node-96embij)<br><sub>Khả vi suy ra liên tục — chứng minh (2/2): biến đổi đại số</sub> |
+| 28 | [Diff implies cont — validity of dividing by x - x₀](#node-vq4orcf)<br><sub>Khả vi suy ra liên tục — tính hợp lệ của phép chia cho x - x₀</sub> |
+
+</details>
+
+---
+
+<a id="node-j3c8rdt"></a>
 
 <br>
 
 <a id="node-5kqe7vj"></a>
+
+## Rate of change — recap of lecture 1
+<sub>Tốc độ biến thiên — ôn lại bài giảng 1</sub>
 
 <p align="center"><kbd><img src="assets/bhb5uguc77m.png" width="80%"></kbd></p>
 
@@ -24,6 +74,9 @@
 
 <a id="node-e7ad7up"></a>
 
+### Rate of change — second interpretation of the derivative
+<sub>Tốc độ biến thiên — góc nhìn thứ hai về đạo hàm</sub>
+
 <p align="center"><kbd><img src="assets/duls7owuj7.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -36,6 +89,9 @@
 <br>
 
 <a id="node-pm97zdi"></a>
+
+#### Rate of change — average vs instantaneous rate of change
+<sub>Tốc độ biến thiên — tốc độ biến thiên trung bình và tức thời</sub>
 
 <p align="center"><kbd><img src="assets/tvhqkwbma4.png" width="80%"></kbd></p>
 
@@ -50,6 +106,9 @@
 
 <a id="node-f1h121d"></a>
 
+##### Rate of change — velocity as derivative of position
+<sub>Tốc độ biến thiên — vận tốc là đạo hàm của quãng đường</sub>
+
 <p align="center"><kbd><img src="assets/jeahjh4q62j.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -59,6 +118,9 @@
 <br>
 
 <a id="node-kdc0ctq"></a>
+
+###### Rate of change — falling melon example: average speed
+<sub>Tốc độ biến thiên — ví dụ quả dưa rơi: tốc độ trung bình</sub>
 
 <p align="center"><kbd><img src="assets/qxp9glksu3k.png" width="80%"></kbd></p>
 
@@ -71,6 +133,9 @@
 <br>
 
 <a id="node-2sufsq0"></a>
+
+###### Rate of change — falling melon example: instantaneous speed
+<sub>Tốc độ biến thiên — ví dụ quả dưa rơi: tốc độ tức thời</sub>
 
 <p align="center"><kbd><img src="assets/xmxkr8dcd4.png" width="80%"></kbd></p>
 
@@ -92,6 +157,9 @@
 
 <a id="node-n0uks0j"></a>
 
+###### Limits — easy limits vs indeterminate forms
+<sub>Giới hạn — giới hạn cơ bản và dạng vô định</sub>
+
 <p align="center"><kbd><img src="assets/g539l9mgxwv.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -107,6 +175,9 @@
 <br>
 
 <a id="node-bvps9b7"></a>
+
+###### Limits — derivative limit as a 0/0 form
+<sub>Giới hạn — giới hạn đạo hàm có dạng 0/0</sub>
 
 <p align="center"><kbd><img src="assets/cv6p0j4mq6l.png" width="80%"></kbd></p>
 
@@ -124,6 +195,9 @@
 
 <a id="node-ijzcbog"></a>
 
+###### Limits — right-hand limit
+<sub>Giới hạn — giới hạn bên phải</sub>
+
 <p align="center"><kbd><img src="assets/fnqsr83qf4.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -135,6 +209,9 @@
 
 <a id="node-vgeexa2"></a>
 
+###### Limits — left-hand limit
+<sub>Giới hạn — giới hạn bên trái</sub>
+
 <p align="center"><kbd><img src="assets/kfr6m9ik6lr.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -144,6 +221,9 @@
 <br>
 
 <a id="node-4rw9t7j"></a>
+
+###### Limits — piecewise function example
+<sub>Giới hạn — ví dụ hàm từng khúc</sub>
 
 <p align="center"><kbd><img src="assets/zihinkfu3r.png" width="80%"></kbd></p>
 
@@ -161,6 +241,9 @@
 
 <a id="node-kte26zv"></a>
 
+###### Limits — graphical notation for boundary points
+<sub>Giới hạn — ký hiệu đồ thị tại điểm biên</sub>
+
 <p align="center"><kbd><img src="assets/3pl5flimhv4.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -174,6 +257,9 @@
 
 <a id="node-b4tdkfq"></a>
 
+###### Continuity — definition at a point
+<sub>Tính liên tục — định nghĩa tại một điểm</sub>
+
 <p align="center"><kbd><img src="assets/s6pf6l3t0ta.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -181,11 +267,14 @@
 > đó là, khi nói hàm f liên tục tại x0 thì điều này có nghĩa là lim x->x0 f(x)
 > = f(x0)
 
-**🔗 See also:** [linked note](./lec_4_chain_rule.md#node-jvfb8ys)
+**🔗 See also:** [Product rule — proof (2/2): limit evaluation and continuity](./lec_4_chain_rule.md#node-jvfb8ys)
 
 <br>
 
 <a id="node-adv1lh6"></a>
+
+###### Continuity — three conditions for continuity
+<sub>Tính liên tục — ba điều kiện liên tục</sub>
 
 <p align="center"><kbd><img src="assets/jvolcp1x77g.png" width="80%"></kbd></p>
 
@@ -209,6 +298,9 @@
 
 <a id="node-migmzvd"></a>
 
+###### Continuity — meaning of the definition
+<sub>Tính liên tục — ý nghĩa của định nghĩa</sub>
+
 <p align="center"><kbd><img src="assets/0ogie3ge6k3.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -225,6 +317,9 @@
 
 <a id="node-lfj9x90"></a>
 
+###### Discontinuities — jump discontinuity
+<sub>Điểm gián đoạn — gián đoạn bước nhảy</sub>
+
 <p align="center"><kbd><img src="assets/18tvdzeqnaw.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -235,6 +330,9 @@
 <br>
 
 <a id="node-ihbsztt"></a>
+
+###### Discontinuities — removable discontinuity
+<sub>Điểm gián đoạn — gián đoạn khử được</sub>
 
 <p align="center"><kbd><img src="assets/8ruzp4l3hue.png" width="80%"></kbd></p>
 
@@ -249,6 +347,9 @@
 
 <a id="node-bq38pmv"></a>
 
+###### Discontinuities — examples of removable discontinuities
+<sub>Điểm gián đoạn — ví dụ về gián đoạn khử được</sub>
+
 <p align="center"><kbd><img src="assets/r63wbqidjyk.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -258,6 +359,9 @@
 <br>
 
 <a id="node-0mqtoqv"></a>
+
+###### Discontinuities — limits of sin(x)/x and (1-cos(x))/x
+<sub>Điểm gián đoạn — giới hạn của sin(x)/x và (1-cos(x))/x</sub>
 
 <p align="center"><kbd><img src="assets/0fsuxdgtqu8a.png" width="80%"></kbd></p>
 
@@ -269,6 +373,9 @@
 <br>
 
 <a id="node-pytt2kd"></a>
+
+###### Discontinuities — infinite discontinuity of 1/x
+<sub>Điểm gián đoạn — gián đoạn vô cực của 1/x</sub>
 
 <p align="center"><kbd><img src="assets/sxm5ssjm1p.png" width="80%"></kbd></p>
 
@@ -290,6 +397,9 @@
 
 <a id="node-caixsde"></a>
 
+###### Discontinuities — graph and slope of derivative -1/x²
+<sub>Điểm gián đoạn — đồ thị và độ dốc của đạo hàm -1/x²</sub>
+
 <p align="center"><kbd><img src="assets/c1km97uzw04.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -306,6 +416,9 @@
 
 <a id="node-jkjk3b1"></a>
 
+###### Discontinuities — infinite discontinuity of -1/x²
+<sub>Điểm gián đoạn — gián đoạn vô cực của -1/x²</sub>
+
 <p align="center"><kbd><img src="assets/ukhc1n6nk57.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -317,6 +430,9 @@
 
 <a id="node-k7ciy06"></a>
 
+###### Discontinuities — parity of 1/x and its derivative
+<sub>Điểm gián đoạn — tính chẵn lẻ của 1/x và đạo hàm</sub>
+
 <p align="center"><kbd><img src="assets/5c3kzdvnbf5.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -327,6 +443,9 @@
 <br>
 
 <a id="node-wombpxy"></a>
+
+###### Discontinuities — oscillating discontinuity of sin(1/x)
+<sub>Điểm gián đoạn — gián đoạn dao động của sin(1/x)</sub>
 
 <p align="center"><kbd><img src="assets/bdvgd8c3a57.png" width="80%"></kbd></p>
 
@@ -340,6 +459,9 @@
 
 <a id="node-gpumkh5"></a>
 
+###### Diff implies cont — statement
+<sub>Khả vi suy ra liên tục — phát biểu</sub>
+
 <p align="center"><kbd><img src="assets/cmp51tqxw5k.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -350,6 +472,9 @@
 <br>
 
 <a id="node-i335yb4"></a>
+
+###### Diff implies cont — proof (1/2): reduction to zero limit
+<sub>Khả vi suy ra liên tục — chứng minh (1/2): quy về giới hạn bằng không</sub>
 
 <p align="center"><kbd><img src="assets/4l8rfuwqso8.png" width="80%"></kbd></p>
 
@@ -371,6 +496,9 @@
 
 <a id="node-96embij"></a>
 
+###### Diff implies cont — proof (2/2): algebraic manipulation
+<sub>Khả vi suy ra liên tục — chứng minh (2/2): biến đổi đại số</sub>
+
 <p align="center"><kbd><img src="assets/ldhkk1iuq9c.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -385,6 +513,9 @@
 <br>
 
 <a id="node-vq4orcf"></a>
+
+###### Diff implies cont — validity of dividing by x - x₀
+<sub>Khả vi suy ra liên tục — tính hợp lệ của phép chia cho x - x₀</sub>
 
 <p align="center"><kbd><img src="assets/rh7torvczfb.png" width="80%"></kbd></p>
 
