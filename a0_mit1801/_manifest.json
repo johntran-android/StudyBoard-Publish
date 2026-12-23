@@ -1,37 +1,7 @@
 {
-  "title": "MIT 18.01 — Single Variable Calculus",
-  "publishedAt": 1786562249185,
+  "title": "MIT 18.01",
+  "publishedAt": 1798057978987,
   "sections": [
-    {
-      "title": "Lec 10: Curve Sketching",
-      "path": "a0_mit1801/lec_10_curve_sketching.md",
-      "noteCount": 28,
-      "imageCount": 29
-    },
-    {
-      "title": "Lec 11: Max-min",
-      "path": "a0_mit1801/lec_11_max_min.md",
-      "noteCount": 29,
-      "imageCount": 30
-    },
-    {
-      "title": "Lec 12: Related Rates",
-      "path": "a0_mit1801/lec_12_related_rates.md",
-      "noteCount": 24,
-      "imageCount": 25
-    },
-    {
-      "title": "Lec 13: Newton's Method",
-      "path": "a0_mit1801/lec_13_newtons_method.md",
-      "noteCount": 26,
-      "imageCount": 28
-    },
-    {
-      "title": "Lec 14: Mean",
-      "path": "a0_mit1801/lec_14_mean_value_theorem.md",
-      "noteCount": 24,
-      "imageCount": 24
-    },
     {
       "title": "Lec 1: Rate Of Change",
       "path": "a0_mit1801/lec_1_rate_of_change.md",
@@ -57,13 +27,13 @@
       "imageCount": 22
     },
     {
-      "title": "Lec 5: Implicit",
+      "title": "Lec 5: Implicit Differentiaion",
       "path": "a0_mit1801/lec_5_implicit_differentiaion.md",
       "noteCount": 29,
       "imageCount": 30
     },
     {
-      "title": "Lec 6: Exponential &",
+      "title": "Lec 6: Exponential & Log",
       "path": "a0_mit1801/lec_6_exponential_log.md",
       "noteCount": 36,
       "imageCount": 37
@@ -75,10 +45,40 @@
       "imageCount": 0
     },
     {
-      "title": "Lec 9: Linear And Quadratic",
+      "title": "Lec 9: Linear And Quadratic Approximations",
       "path": "a0_mit1801/lec_9_linear_and_quadratic_approximations.md",
       "noteCount": 27,
       "imageCount": 28
+    },
+    {
+      "title": "Lec 10: Curve Sketching",
+      "path": "a0_mit1801/lec_10_curve_sketching.md",
+      "noteCount": 28,
+      "imageCount": 29
+    },
+    {
+      "title": "Lec 11: Max-min",
+      "path": "a0_mit1801/lec_11_max_min.md",
+      "noteCount": 29,
+      "imageCount": 30
+    },
+    {
+      "title": "Lec 12: Related Rates",
+      "path": "a0_mit1801/lec_12_related_rates.md",
+      "noteCount": 24,
+      "imageCount": 25
+    },
+    {
+      "title": "Lec 13: Newton's Method",
+      "path": "a0_mit1801/lec_13_newtons_method.md",
+      "noteCount": 26,
+      "imageCount": 28
+    },
+    {
+      "title": "Lec 14: Mean Value Theorem",
+      "path": "a0_mit1801/lec_14_mean_value_theorem.md",
+      "noteCount": 24,
+      "imageCount": 24
     }
   ],
   "totalNotes": 317,
