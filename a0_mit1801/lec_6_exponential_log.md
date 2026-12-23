@@ -1,17 +1,77 @@
-# Lec 6: Exponential &
-log
+# Lec 6: Exponential & Log
 
 📊 **Progress:** `36` Notes | `37` Screenshots
 
 ---
-<a id="node-pn80kq0"></a>
 
-## Lec 6: Exponential &
-log
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**37 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 37 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Exponential functions** · Hàm số mũ |
+| 1 | [Exponential function — properties of exponents](#node-kbhjr3b)<br><sub>Hàm số mũ — các tính chất của số mũ</sub> |
+| 2 | [Exponential function — definition for real exponents](#node-pf46txp)<br><sub>Hàm số mũ — định nghĩa cho số mũ thực</sub> |
+| 3 | [Exponential function — graph of y = 2^x](#node-w0cx6ro)<br><sub>Hàm số mũ — đồ thị hàm số y = 2^x</sub> |
+| | **Derivative of a^x and the constant M(a)** · Đạo hàm của a^x và hằng số M(a) |
+| 4 | [Derivative of a^x — definition of difference quotient](#node-73ivwrx)<br><sub>Đạo hàm của a^x — thiết lập tỉ số sai phân theo định nghĩa</sub> |
+| 5 | [Derivative of a^x — factoring the numerator](#node-vd74w5u)<br><sub>Đạo hàm của a^x — phân tích tử số</sub> |
+| 6 | [Derivative of a^x — factoring out a^x from limit](#node-o0sdhj3)<br><sub>Đạo hàm của a^x — đưa thừa số a^x ra ngoài giới hạn</sub> |
+| 7 | [Derivative of a^x — definition of M(a)](#node-2tazxr4)<br><sub>Đạo hàm của a^x — định nghĩa hàm hằng M(a)</sub> |
+| 8 | [Derivative of a^x — slope at x = 0](#node-zzkytl4)<br><sub>Đạo hàm của a^x — hệ số góc tại x = 0</sub> |
+| 9 | [Derivative of a^x — example of base a = 2](#node-ohqubjt)<br><sub>Đạo hàm của a^x — ví dụ với cơ số a = 2</sub> |
+| 10 | [Derivative of a^x — comparison with trigonometric derivatives](#node-c5xhgb6)<br><sub>Đạo hàm của a^x — so sánh với đạo hàm hàm lượng giác</sub> |
+| | **Definition of e and derivative of e^x** · Định nghĩa số e và đạo hàm của e^x |
+| 11 | [Base e — definition such that M(e) = 1](#node-hgqiv48)<br><sub>Cơ số e — định nghĩa số e sao cho M(e) = 1</sub> |
+| 12 | [Base e — derivative formula d/dx e^x = e^x](#node-7qa1r74)<br><sub>Cơ số e — công thức đạo hàm d/dx e^x = e^x</sub> |
+| 13 | [Base e — existence proof (1/3): horizontal scaling](#node-5lyl0s4)<br><sub>Cơ số e — chứng minh tồn tại (1/3): co giãn hoành độ</sub> |
+| 14 | [Base e — existence proof (2/3): geometric effect on slope](#node-25mhzqv)<br><sub>Cơ số e — chứng minh tồn tại (2/3): ảnh hưởng hình học lên độ dốc</sub> |
+| 15 | [Base e — existence proof (3/3): choosing k for M(e) = 1](#node-6r1jfjm)<br><sub>Cơ số e — chứng minh tồn tại (3/3): chọn k để M(e) = 1</sub> |
+| | **Natural logarithm and its derivative** · Logarit tự nhiên và đạo hàm của nó |
+| 16 | [Natural logarithm — definition as inverse of e^x](#node-vij3xci)<br><sub>Logarit tự nhiên — định nghĩa là hàm ngược của e^x</sub> |
+| 17 | [Natural logarithm — basic properties](#node-nd6jxr2)<br><sub>Logarit tự nhiên — các tính chất cơ bản</sub> |
+| 18 | [Natural logarithm — symmetry of graphs across y = x](#node-cm2geyj)<br><sub>Logarit tự nhiên — tính đối xứng của đồ thị qua y = x</sub> |
+| 19 | [Natural logarithm — derivative (1/2): implicit differentiation setup](#node-3ooa9qb)<br><sub>Logarit tự nhiên — đạo hàm (1/2): thiết lập đạo hàm ẩn</sub> |
+| 20 | [Natural logarithm — derivative (2/2): obtaining d/dx ln(x) = 1/x](#node-rdsvdjj)<br><sub>Logarit tự nhiên — đạo hàm (2/2): thu được d/dx ln(x) = 1/x</sub> |
+| | **Derivative of a^x via base e** · Đạo hàm của a^x qua cơ số e |
+| 21 | [Derivative of a^x (base e) — returning to general base](#node-c65wxzw)<br><sub>Đạo hàm của a^x (cơ số e) — quay lại bài toán cơ số tổng quát</sub> |
+| 22 | [Derivative of a^x (base e) — rewriting a^x in base e](#node-dnntmux)<br><sub>Đạo hàm của a^x (cơ số e) — viết lại a^x qua cơ số e</sub> |
+| 23 | [Derivative of a^x (base e) — applying chain rule](#node-x5ul21g)<br><sub>Đạo hàm của a^x (cơ số e) — áp dụng quy tắc chuỗi</sub> |
+| 24 | [Derivative of a^x (base e) — result and identifying M(a) = ln(a)](#node-qt9plpa)<br><sub>Đạo hàm của a^x (cơ số e) — kết quả và xác định M(a) = ln(a)</sub> |
+| 25 | [Derivative of a^x (base e) — natural emergence of base e](#node-qylh9jo)<br><sub>Đạo hàm của a^x (cơ số e) — sự xuất hiện tự nhiên của cơ số e</sub> |
+| | **Logarithmic differentiation** · Phương pháp đạo hàm logarit |
+| 26 | [Logarithmic differentiation — derivation of (ln u)' = u'/u](#node-ube5up2)<br><sub>Đạo hàm logarit — chứng minh công thức (ln u)' = u'/u</sub> |
+| 27 | [Logarithmic differentiation — alternative proof for d/dx a^x](#node-mg56n5m)<br><sub>Đạo hàm logarit — cách chứng minh thứ hai cho d/dx a^x</sub> |
+| 28 | [Logarithmic differentiation — board overview](#node-7gjde7f)<br><sub>Đạo hàm logarit — tổng hợp trên bảng</sub> |
+| | **Derivative of x^x** · Đạo hàm của x^x |
+| 29 | [Derivative of x^x — differentiation of moving exponent](#node-05g9wjk)<br><sub>Đạo hàm của x^x — lấy đạo hàm với số mũ biến thiên</sub> |
+| 30 | [Derivative of x^x — final formula](#node-rkusah0)<br><sub>Đạo hàm của x^x — công thức kết quả</sub> |
+| | **Limit definition of e** · Định nghĩa số e qua giới hạn |
+| 31 | [Limit definition of e — step 1: taking natural log](#node-ss85h2o)<br><sub>Định nghĩa số e qua giới hạn — bước 1: lấy logarit tự nhiên</sub> |
+| 32 | [Limit definition of e — step 2: substitution with ∆x](#node-3cjklx7)<br><sub>Định nghĩa số e qua giới hạn — bước 2: đổi biến với ∆x</sub> |
+| 33 | [Limit definition of e — step 3: forming difference quotient](#node-djbopqo)<br><sub>Định nghĩa số e qua giới hạn — bước 3: đưa về tỉ số sai phân</sub> |
+| 34 | [Limit definition of e — step 4: recognizing derivative at x = 1](#node-drhcw2k)<br><sub>Định nghĩa số e qua giới hạn — bước 4: nhận diện đạo hàm tại x = 1</sub> |
+| 35 | [Limit definition of e — step 5: evaluating limit of log](#node-hddfgy2)<br><sub>Định nghĩa số e qua giới hạn — bước 5: tính giới hạn của logarit</sub> |
+| 36 | [Limit definition of e — step 6: exponentiating to obtain e](#node-km5iq4l)<br><sub>Định nghĩa số e qua giới hạn — bước 6: lấy hàm mũ thu được e</sub> |
+| 37 | [Limit definition of e — numerical approximation of e](#node-kv5d2nd)<br><sub>Định nghĩa số e qua giới hạn — tính xấp xỉ giá trị số e</sub> |
+
+</details>
+
+---
+
+<a id="node-pn80kq0"></a>
 
 <br>
 
 <a id="node-kbhjr3b"></a>
+
+## Exponential function — properties of exponents
+<sub>Hàm số mũ — các tính chất của số mũ</sub>
 
 <p align="center"><kbd><img src="assets/ttr9dkwn0n.png" width="80%"></kbd></p>
 
@@ -22,6 +82,9 @@ log
 <br>
 
 <a id="node-pf46txp"></a>
+
+### Exponential function — definition for real exponents
+<sub>Hàm số mũ — định nghĩa cho số mũ thực</sub>
 
 <p align="center"><kbd><img src="assets/p4bc18jkpr.png" width="80%"></kbd></p>
 
@@ -34,6 +97,9 @@ log
 
 <a id="node-w0cx6ro"></a>
 
+#### Exponential function — graph of y = 2^x
+<sub>Hàm số mũ — đồ thị hàm số y = 2^x</sub>
+
 <p align="center"><kbd><img src="assets/2t9a1kidj5m.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -42,6 +108,9 @@ log
 <br>
 
 <a id="node-73ivwrx"></a>
+
+##### Derivative of a^x — definition of difference quotient
+<sub>Đạo hàm của a^x — thiết lập tỉ số sai phân theo định nghĩa</sub>
 
 <p align="center"><kbd><img src="assets/fi0lziajaoi.png" width="80%"></kbd></p>
 
@@ -62,6 +131,9 @@ log
 
 <a id="node-vd74w5u"></a>
 
+###### Derivative of a^x — factoring the numerator
+<sub>Đạo hàm của a^x — phân tích tử số</sub>
+
 <p align="center"><kbd><img src="assets/m2xji1jmwrt.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -76,6 +148,9 @@ log
 
 <a id="node-o0sdhj3"></a>
 
+###### Derivative of a^x — factoring out a^x from limit
+<sub>Đạo hàm của a^x — đưa thừa số a^x ra ngoài giới hạn</sub>
+
 <p align="center"><kbd><img src="assets/ol8xnlargfi.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -87,6 +162,9 @@ log
 
 <a id="node-2tazxr4"></a>
 
+###### Derivative of a^x — definition of M(a)
+<sub>Đạo hàm của a^x — định nghĩa hàm hằng M(a)</sub>
+
 <p align="center"><kbd><img src="assets/tnt2ng29w5o.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -96,6 +174,9 @@ log
 <br>
 
 <a id="node-zzkytl4"></a>
+
+###### Derivative of a^x — slope at x = 0
+<sub>Đạo hàm của a^x — hệ số góc tại x = 0</sub>
 
 <p align="center"><kbd><img src="assets/e86yxtnoqh5.png" width="80%"></kbd></p>
 
@@ -116,6 +197,9 @@ log
 
 <a id="node-ohqubjt"></a>
 
+###### Derivative of a^x — example of base a = 2
+<sub>Đạo hàm của a^x — ví dụ với cơ số a = 2</sub>
+
 <p align="center"><kbd><img src="assets/dvk6cx5fd9s.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -130,6 +214,9 @@ log
 
 <a id="node-c5xhgb6"></a>
 
+###### Derivative of a^x — comparison with trigonometric derivatives
+<sub>Đạo hàm của a^x — so sánh với đạo hàm hàm lượng giác</sub>
+
 <p align="center"><kbd><img src="assets/ktth7hve2yc.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -142,6 +229,9 @@ log
 
 <a id="node-hgqiv48"></a>
 
+###### Base e — definition such that M(e) = 1
+<sub>Cơ số e — định nghĩa số e sao cho M(e) = 1</sub>
+
 <p align="center"><kbd><img src="assets/5vzy79ggg2w.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -152,11 +242,14 @@ log
 > Thế thì tới đây ta sẽ dùng một cái **trick** đó là ta sẽ **DEFINE e
 > LÀ MỘT UNIQUE NUMHER SAO CHO  M(e) = 1**
 
-**🔗 See also:** [linked note](#node-qt9plpa)
+**🔗 See also:** [Derivative of a^x (base e) — result and identifying M(a) = ln(a)](#node-qt9plpa)
 
 <br>
 
 <a id="node-7qa1r74"></a>
+
+###### Base e — derivative formula d/dx e^x = e^x
+<sub>Cơ số e — công thức đạo hàm d/dx e^x = e^x</sub>
 
 <p align="center"><kbd><img src="assets/4npojz0a9i.png" width="80%"></kbd></p>
 
@@ -176,6 +269,9 @@ log
 <br>
 
 <a id="node-5lyl0s4"></a>
+
+###### Base e — existence proof (1/3): horizontal scaling
+<sub>Cơ số e — chứng minh tồn tại (1/3): co giãn hoành độ</sub>
 
 <p align="center"><kbd><img src="assets/tvi27hg4trs.png" width="80%"></kbd></p>
 
@@ -200,6 +296,9 @@ log
 
 <a id="node-25mhzqv"></a>
 
+###### Base e — existence proof (2/3): geometric effect on slope
+<sub>Cơ số e — chứng minh tồn tại (2/3): ảnh hưởng hình học lên độ dốc</sub>
+
 <p align="center"><kbd><img src="assets/562m8ff3ah4.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -210,6 +309,9 @@ log
 <br>
 
 <a id="node-6r1jfjm"></a>
+
+###### Base e — existence proof (3/3): choosing k for M(e) = 1
+<sub>Cơ số e — chứng minh tồn tại (3/3): chọn k để M(e) = 1</sub>
 
 <p align="center"><kbd><img src="assets/90hh07z82h.png" width="80%"></kbd></p>
 
@@ -243,6 +345,9 @@ log
 
 <a id="node-vij3xci"></a>
 
+###### Natural logarithm — definition as inverse of e^x
+<sub>Logarit tự nhiên — định nghĩa là hàm ngược của e^x</sub>
+
 <p align="center"><kbd><img src="assets/wk4hpo3izak.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -258,6 +363,9 @@ log
 
 <a id="node-nd6jxr2"></a>
 
+###### Natural logarithm — basic properties
+<sub>Logarit tự nhiên — các tính chất cơ bản</sub>
+
 <p align="center"><kbd><img src="assets/zqj32uaqrs.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -270,6 +378,9 @@ log
 <br>
 
 <a id="node-cm2geyj"></a>
+
+###### Natural logarithm — symmetry of graphs across y = x
+<sub>Logarit tự nhiên — tính đối xứng của đồ thị qua y = x</sub>
 
 <p align="center"><kbd><img src="assets/qiry3uyxr1.png" width="80%"></kbd></p>
 
@@ -288,6 +399,9 @@ log
 <br>
 
 <a id="node-3ooa9qb"></a>
+
+###### Natural logarithm — derivative (1/2): implicit differentiation setup
+<sub>Logarit tự nhiên — đạo hàm (1/2): thiết lập đạo hàm ẩn</sub>
 
 <p align="center"><kbd><img src="assets/af4lbgwtrmi.png" width="80%"></kbd></p>
 
@@ -314,6 +428,9 @@ log
 <br>
 
 <a id="node-rdsvdjj"></a>
+
+###### Natural logarithm — derivative (2/2): obtaining d/dx ln(x) = 1/x
+<sub>Logarit tự nhiên — đạo hàm (2/2): thu được d/dx ln(x) = 1/x</sub>
 
 <p align="center"><kbd><img src="assets/m4vh4f2ctjp.png" width="80%"></kbd></p>
 
@@ -343,6 +460,9 @@ log
 
 <a id="node-c65wxzw"></a>
 
+###### Derivative of a^x (base e) — returning to general base
+<sub>Đạo hàm của a^x (cơ số e) — quay lại bài toán cơ số tổng quát</sub>
+
 <p align="center"><kbd><img src="assets/evpdkf239xr.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -352,6 +472,9 @@ log
 <br>
 
 <a id="node-dnntmux"></a>
+
+###### Derivative of a^x (base e) — rewriting a^x in base e
+<sub>Đạo hàm của a^x (cơ số e) — viết lại a^x qua cơ số e</sub>
 
 <p align="center"><kbd><img src="assets/a8w3hxcnmti.png" width="80%"></kbd></p>
 
@@ -372,6 +495,9 @@ log
 <br>
 
 <a id="node-x5ul21g"></a>
+
+###### Derivative of a^x (base e) — applying chain rule
+<sub>Đạo hàm của a^x (cơ số e) — áp dụng quy tắc chuỗi</sub>
 
 <p align="center"><kbd><img src="assets/18y2tz7x5xe.png" width="80%"></kbd></p>
 
@@ -403,6 +529,9 @@ log
 
 <a id="node-qt9plpa"></a>
 
+###### Derivative of a^x (base e) — result and identifying M(a) = ln(a)
+<sub>Đạo hàm của a^x (cơ số e) — kết quả và xác định M(a) = ln(a)</sub>
+
 <p align="center"><kbd><img src="assets/ieks81k2xk.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -428,11 +557,14 @@ log
 > Chúng minh d/dx a^x = ln(a) a^x theo
 > cách CHUYỂN SANG BASE e
 
-**🔗 See also:** [linked note](#node-hgqiv48)
+**🔗 See also:** [Base e — definition such that M(e) = 1](#node-hgqiv48)
 
 <br>
 
 <a id="node-qylh9jo"></a>
+
+###### Derivative of a^x (base e) — natural emergence of base e
+<sub>Đạo hàm của a^x (cơ số e) — sự xuất hiện tự nhiên của cơ số e</sub>
 
 <p align="center"><kbd><img src="assets/np1iijx7d8r.png" width="80%"></kbd></p>
 
@@ -453,6 +585,9 @@ log
 <br>
 
 <a id="node-ube5up2"></a>
+
+###### Logarithmic differentiation — derivation of (ln u)' = u'/u
+<sub>Đạo hàm logarit — chứng minh công thức (ln u)' = u'/u</sub>
 
 <p align="center"><kbd><img src="assets/7w8d63r4v08.png" width="80%"></kbd></p>
 
@@ -475,6 +610,9 @@ log
 <br>
 
 <a id="node-mg56n5m"></a>
+
+###### Logarithmic differentiation — alternative proof for d/dx a^x
+<sub>Đạo hàm logarit — cách chứng minh thứ hai cho d/dx a^x</sub>
 
 <p align="center"><kbd><img src="assets/sx72ebapca.png" width="80%"></kbd></p>
 
@@ -523,11 +661,17 @@ log
 
 <a id="node-7gjde7f"></a>
 
+###### Logarithmic differentiation — board overview
+<sub>Đạo hàm logarit — tổng hợp trên bảng</sub>
+
 <p align="center"><kbd><img src="assets/gft4nqp6f4.png" width="80%"></kbd></p>
 
 <br>
 
 <a id="node-05g9wjk"></a>
+
+###### Derivative of x^x — differentiation of moving exponent
+<sub>Đạo hàm của x^x — lấy đạo hàm với số mũ biến thiên</sub>
 
 <p align="center"><kbd><img src="assets/f490nqekhjv.png" width="80%"></kbd></p>
 
@@ -573,6 +717,9 @@ log
 
 <a id="node-rkusah0"></a>
 
+###### Derivative of x^x — final formula
+<sub>Đạo hàm của x^x — công thức kết quả</sub>
+
 <p align="center"><kbd><img src="assets/l20uewpolxb.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -585,6 +732,9 @@ log
 <br>
 
 <a id="node-ss85h2o"></a>
+
+###### Limit definition of e — step 1: taking natural log
+<sub>Định nghĩa số e qua giới hạn — bước 1: lấy logarit tự nhiên</sub>
 
 <p align="center"><kbd><img src="assets/ojryu7sezzs.png" width="80%"></kbd></p>
 
@@ -605,6 +755,9 @@ log
 
 <a id="node-3cjklx7"></a>
 
+###### Limit definition of e — step 2: substitution with ∆x
+<sub>Định nghĩa số e qua giới hạn — bước 2: đổi biến với ∆x</sub>
+
 <p align="center"><kbd><img src="assets/ve30bb0f50a.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -617,6 +770,9 @@ log
 <br>
 
 <a id="node-djbopqo"></a>
+
+###### Limit definition of e — step 3: forming difference quotient
+<sub>Định nghĩa số e qua giới hạn — bước 3: đưa về tỉ số sai phân</sub>
 
 <p align="center"><kbd><img src="assets/nvu9cl6auce.png" width="80%"></kbd></p>
 
@@ -638,6 +794,9 @@ log
 
 <a id="node-drhcw2k"></a>
 
+###### Limit definition of e — step 4: recognizing derivative at x = 1
+<sub>Định nghĩa số e qua giới hạn — bước 4: nhận diện đạo hàm tại x = 1</sub>
+
 <p align="center"><kbd><img src="assets/w3lgru8x6i.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -646,6 +805,9 @@ log
 <br>
 
 <a id="node-hddfgy2"></a>
+
+###### Limit definition of e — step 5: evaluating limit of log
+<sub>Định nghĩa số e qua giới hạn — bước 5: tính giới hạn của logarit</sub>
 
 <p align="center"><kbd><img src="assets/zkddl281s2.png" width="80%"></kbd></p>
 
@@ -659,6 +821,9 @@ log
 <br>
 
 <a id="node-km5iq4l"></a>
+
+###### Limit definition of e — step 6: exponentiating to obtain e
+<sub>Định nghĩa số e qua giới hạn — bước 6: lấy hàm mũ thu được e</sub>
 
 <p align="center"><kbd><img src="assets/o7x9ogrkxpi.png" width="80%"></kbd></p>
 
@@ -689,6 +854,9 @@ log
 <br>
 
 <a id="node-kv5d2nd"></a>
+
+###### Limit definition of e — numerical approximation of e
+<sub>Định nghĩa số e qua giới hạn — tính xấp xỉ giá trị số e</sub>
 
 <p align="center"><kbd><img src="assets/vai9y6v81zr.png" width="80%"></kbd></p>
 
