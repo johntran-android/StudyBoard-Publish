@@ -1,17 +1,67 @@
-# Lec 5: Implicit
-differentiaion
+# Lec 5: Implicit Differentiaion
 
 📊 **Progress:** `29` Notes | `30` Screenshots
 
 ---
-<a id="node-ymgd7fy"></a>
 
-## Lec 5: Implicit
-differentiaion
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**29 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 29 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Power rule for rational exponents** · Quy tắc lũy thừa cho số mũ hữu tỉ |
+| 1 | [Rational power rule — motivation and setup](#node-i186me0)<br><sub>Đạo hàm lũy thừa hữu tỉ — động lực và thiết lập</sub> |
+| 2 | [Rational power rule — proof (1/5): differentiating both sides](#node-gkqja76)<br><sub>Đạo hàm lũy thừa hữu tỉ — chứng minh (1/5): lấy đạo hàm hai vế</sub> |
+| 3 | [Rational power rule — proof (2/5): applying chain rule](#node-82ye1m1)<br><sub>Đạo hàm lũy thừa hữu tỉ — chứng minh (2/5): áp dụng quy tắc chuỗi</sub> |
+| 4 | [Rational power rule — proof (3/5): solving for dy/dx](#node-b1ieyli)<br><sub>Đạo hàm lũy thừa hữu tỉ — chứng minh (3/5): giải tìm dy/dx</sub> |
+| 5 | [Rational power rule — proof (4/5): simplifying exponents](#node-ky521qz)<br><sub>Đạo hàm lũy thừa hữu tỉ — chứng minh (4/5): rút gọn số mũ</sub> |
+| 6 | [Rational power rule — proof (5/5): conclusion for rational power](#node-8db677n)<br><sub>Đạo hàm lũy thừa hữu tỉ — chứng minh (5/5): kết luận cho số mũ hữu tỉ</sub> |
+| | **Example: Circle equation x² + y² = 1** · Ví dụ: Phương trình đường tròn x² + y² = 1 |
+| 7 | [Circle x² + y² = 1 — method 1: explicit differentiation](#node-bm9wvc8)<br><sub>Đường tròn x² + y² = 1 — cách 1: đạo hàm tường minh</sub> |
+| 8 | [Circle x² + y² = 1 — method 2: implicit differentiation setup](#node-q1ilgyi)<br><sub>Đường tròn x² + y² = 1 — cách 2: thiết lập đạo hàm ẩn</sub> |
+| 9 | [Circle x² + y² = 1 — method 2: solving for y'](#node-gb1may5)<br><sub>Đường tròn x² + y² = 1 — cách 2: giải tìm y'</sub> |
+| 10 | [Circle x² + y² = 1 — comparison of explicit and implicit methods](#node-mwkuvoe)<br><sub>Đường tròn x² + y² = 1 — so sánh cách làm tường minh và hàm ẩn</sub> |
+| | **Example: Equation y⁴ + xy² - 2 = 0** · Ví dụ: Phương trình y⁴ + xy² - 2 = 0 |
+| 11 | [y⁴ + xy² - 2 = 0 — motivation: difficulty of explicit differentiation](#node-8i9rvud)<br><sub>y⁴ + xy² - 2 = 0 — động lực: khó khăn khi đạo hàm tường minh</sub> |
+| 12 | [y⁴ + xy² - 2 = 0 — applying implicit differentiation](#node-csjic6p)<br><sub>y⁴ + xy² - 2 = 0 — áp dụng đạo hàm ẩn</sub> |
+| 13 | [y⁴ + xy² - 2 = 0 — formula for derivative y'](#node-ujx3mg7)<br><sub>y⁴ + xy² - 2 = 0 — công thức cho đạo hàm y'</sub> |
+| 14 | [y⁴ + xy² - 2 = 0 — evaluating derivative at x = 1](#node-mpep5iw)<br><sub>y⁴ + xy² - 2 = 0 — tính giá trị đạo hàm tại x = 1</sub> |
+| 15 | [y⁴ + xy² - 2 = 0 — caveat: dependence on knowing the point (x, y)](#node-deq55cy)<br><sub>y⁴ + xy² - 2 = 0 — lưu ý: cần xác định được điểm (x, y)</sub> |
+| | **Inverse functions and their graphs** · Hàm số ngược và đồ thị hình học |
+| 16 | [Inverse functions — motivation: application of implicit differentiation](#node-h8cznpz)<br><sub>Hàm số ngược — động lực: ứng dụng của đạo hàm ẩn</sub> |
+| 17 | [Inverse functions — definition and relationship](#node-6i3kehm)<br><sub>Hàm số ngược — định nghĩa và mối quan hệ</sub> |
+| 18 | [Inverse functions — geometric representation of inverse curve](#node-7rpl5tc)<br><sub>Hàm số ngược — biểu diễn hình học của đường cong hàm ngược</sub> |
+| 19 | [Inverse functions — graph reflection across line y = x](#node-pqobgyu)<br><sub>Hàm số ngược — đồ thị đối xứng qua đường y = x</sub> |
+| | **Derivative of the inverse tangent function** · Đạo hàm của hàm tan ngược (arctan) |
+| 20 | [Derivative of arctan — overview of inverse differentiation](#node-czkwjb7)<br><sub>Đạo hàm của arctan — tổng quan đạo hàm của hàm ngược</sub> |
+| 21 | [Derivative of arctan — problem formulation: y = arctan(x)](#node-xemlkkq)<br><sub>Đạo hàm của arctan — đặt bài toán: y = arctan(x)</sub> |
+| 22 | [Derivative of arctan — visualizing graphs of tan(x) and arctan(x)](#node-nn0mqs3)<br><sub>Đạo hàm của arctan — trực quan hóa đồ thị tan(x) và arctan(x)</sub> |
+| 23 | [Derivative of arctan — review: derivative of tan(y)](#node-wsbai0s)<br><sub>Đạo hàm của arctan — ôn tập: đạo hàm của hàm tan(y)</sub> |
+| 24 | [Derivative of arctan — applying implicit differentiation](#node-scs80ld)<br><sub>Đạo hàm của arctan — áp dụng đạo hàm ẩn</sub> |
+| 25 | [Derivative of arctan — expressing y' in terms of cos²(y)](#node-t6hxgf4)<br><sub>Đạo hàm của arctan — biểu diễn y' qua cos²(y)</sub> |
+| 26 | [Derivative of arctan — reference right triangle setup](#node-9aqj5b5)<br><sub>Đạo hàm của arctan — thiết lập hình học với tam giác vuông</sub> |
+| 27 | [Derivative of arctan — computing cos²(y) geometrically](#node-1s1ujnm)<br><sub>Đạo hàm của arctan — tính cos²(y) theo hình học tam giác</sub> |
+| 28 | [Derivative of arctan — final simplified formula](#node-8pi6yn7)<br><sub>Đạo hàm của arctan — công thức rút gọn cuối cùng</sub> |
+| | **Derivative of the inverse sine function** · Đạo hàm của hàm sin ngược (arcsin) |
+| 29 | [Derivative of arcsin — derivation using implicit differentiation](#node-ksx8u3q)<br><sub>Đạo hàm của arcsin — thiết lập công thức bằng đạo hàm ẩn</sub> |
+
+</details>
+
+---
+
+<a id="node-ymgd7fy"></a>
 
 <br>
 
 <a id="node-i186me0"></a>
+
+## Rational power rule — motivation and setup
+<sub>Đạo hàm lũy thừa hữu tỉ — động lực và thiết lập</sub>
 
 <p align="center"><kbd><img src="assets/odbdvgwz26.png" width="80%"></kbd></p>
 
@@ -42,6 +92,9 @@ differentiaion
 <br>
 
 <a id="node-gkqja76"></a>
+
+### Rational power rule — proof (1/5): differentiating both sides
+<sub>Đạo hàm lũy thừa hữu tỉ — chứng minh (1/5): lấy đạo hàm hai vế</sub>
 
 <p align="center"><kbd><img src="assets/0n3voiplurra.png" width="80%"></kbd></p>
 
@@ -74,6 +127,9 @@ differentiaion
 
 <a id="node-82ye1m1"></a>
 
+#### Rational power rule — proof (2/5): applying chain rule
+<sub>Đạo hàm lũy thừa hữu tỉ — chứng minh (2/5): áp dụng quy tắc chuỗi</sub>
+
 <p align="center"><kbd><img src="assets/8r06725id34.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -96,6 +152,9 @@ differentiaion
 
 <a id="node-b1ieyli"></a>
 
+##### Rational power rule — proof (3/5): solving for dy/dx
+<sub>Đạo hàm lũy thừa hữu tỉ — chứng minh (3/5): giải tìm dy/dx</sub>
+
 <p align="center"><kbd><img src="assets/63cruqx1m4v.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -106,6 +165,9 @@ differentiaion
 
 <a id="node-ky521qz"></a>
 
+###### Rational power rule — proof (4/5): simplifying exponents
+<sub>Đạo hàm lũy thừa hữu tỉ — chứng minh (4/5): rút gọn số mũ</sub>
+
 <p align="center"><kbd><img src="assets/n8olmrti4.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -115,6 +177,9 @@ differentiaion
 <br>
 
 <a id="node-8db677n"></a>
+
+###### Rational power rule — proof (5/5): conclusion for rational power
+<sub>Đạo hàm lũy thừa hữu tỉ — chứng minh (5/5): kết luận cho số mũ hữu tỉ</sub>
 
 <p align="center"><kbd><img src="assets/0rovbqnlfskg.png" width="80%"></kbd></p>
 
@@ -127,6 +192,9 @@ differentiaion
 <br>
 
 <a id="node-bm9wvc8"></a>
+
+###### Circle x² + y² = 1 — method 1: explicit differentiation
+<sub>Đường tròn x² + y² = 1 — cách 1: đạo hàm tường minh</sub>
 
 <p align="center"><kbd><img src="assets/63hzwhox9qg.png" width="80%"></kbd></p>
 
@@ -175,6 +243,9 @@ differentiaion
 
 <a id="node-q1ilgyi"></a>
 
+###### Circle x² + y² = 1 — method 2: implicit differentiation setup
+<sub>Đường tròn x² + y² = 1 — cách 2: thiết lập đạo hàm ẩn</sub>
+
 <p align="center"><kbd><img src="assets/mwyny69dk5.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -213,6 +284,9 @@ differentiaion
 
 <a id="node-gb1may5"></a>
 
+###### Circle x² + y² = 1 — method 2: solving for y'
+<sub>Đường tròn x² + y² = 1 — cách 2: giải tìm y'</sub>
+
 <p align="center"><kbd><img src="assets/ggoa0sl5hnd.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -221,6 +295,9 @@ differentiaion
 <br>
 
 <a id="node-mwkuvoe"></a>
+
+###### Circle x² + y² = 1 — comparison of explicit and implicit methods
+<sub>Đường tròn x² + y² = 1 — so sánh cách làm tường minh và hàm ẩn</sub>
 
 <p align="center"><kbd><img src="assets/y0qcb41h2xr.png" width="80%"></kbd></p>
 
@@ -238,6 +315,9 @@ differentiaion
 
 <a id="node-8i9rvud"></a>
 
+###### y⁴ + xy² - 2 = 0 — motivation: difficulty of explicit differentiation
+<sub>y⁴ + xy² - 2 = 0 — động lực: khó khăn khi đạo hàm tường minh</sub>
+
 <p align="center"><kbd><img src="assets/30pnic3mn9r.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -248,6 +328,9 @@ differentiaion
 <br>
 
 <a id="node-csjic6p"></a>
+
+###### y⁴ + xy² - 2 = 0 — applying implicit differentiation
+<sub>y⁴ + xy² - 2 = 0 — áp dụng đạo hàm ẩn</sub>
 
 <p align="center"><kbd><img src="assets/soi80h1rlpi.png" width="80%"></kbd></p>
 
@@ -285,6 +368,9 @@ differentiaion
 
 <a id="node-ujx3mg7"></a>
 
+###### y⁴ + xy² - 2 = 0 — formula for derivative y'
+<sub>y⁴ + xy² - 2 = 0 — công thức cho đạo hàm y'</sub>
+
 <p align="center"><kbd><img src="assets/5sdre1fejm6.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -296,6 +382,9 @@ differentiaion
 
 <a id="node-mpep5iw"></a>
 
+###### y⁴ + xy² - 2 = 0 — evaluating derivative at x = 1
+<sub>y⁴ + xy² - 2 = 0 — tính giá trị đạo hàm tại x = 1</sub>
+
 <p align="center"><kbd><img src="assets/412bzlbdaix.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -306,6 +395,9 @@ differentiaion
 <br>
 
 <a id="node-deq55cy"></a>
+
+###### y⁴ + xy² - 2 = 0 — caveat: dependence on knowing the point (x, y)
+<sub>y⁴ + xy² - 2 = 0 — lưu ý: cần xác định được điểm (x, y)</sub>
 
 <p align="center"><kbd><img src="assets/i0tti2d8oqj.png" width="80%"></kbd></p>
 
@@ -335,6 +427,9 @@ differentiaion
 
 <a id="node-h8cznpz"></a>
 
+###### Inverse functions — motivation: application of implicit differentiation
+<sub>Hàm số ngược — động lực: ứng dụng của đạo hàm ẩn</sub>
+
 <p align="center"><kbd><img src="assets/x8534djrye.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -350,6 +445,9 @@ differentiaion
 
 <a id="node-6i3kehm"></a>
 
+###### Inverse functions — definition and relationship
+<sub>Hàm số ngược — định nghĩa và mối quan hệ</sub>
+
 <p align="center"><kbd><img src="assets/tfpwuv7jvhn.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -362,6 +460,9 @@ differentiaion
 <br>
 
 <a id="node-7rpl5tc"></a>
+
+###### Inverse functions — geometric representation of inverse curve
+<sub>Hàm số ngược — biểu diễn hình học của đường cong hàm ngược</sub>
 
 <p align="center"><kbd><img src="assets/55nq6oilhop.png" width="80%"></kbd></p>
 
@@ -385,6 +486,9 @@ differentiaion
 
 <a id="node-pqobgyu"></a>
 
+###### Inverse functions — graph reflection across line y = x
+<sub>Hàm số ngược — đồ thị đối xứng qua đường y = x</sub>
+
 <p align="center"><kbd><img src="assets/c5nu9wlgtcf.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -395,6 +499,9 @@ differentiaion
 <br>
 
 <a id="node-czkwjb7"></a>
+
+###### Derivative of arctan — overview of inverse differentiation
+<sub>Đạo hàm của arctan — tổng quan đạo hàm của hàm ngược</sub>
 
 <p align="center"><kbd><img src="assets/4ioao87v1t8.png" width="80%"></kbd></p>
 
@@ -407,6 +514,9 @@ differentiaion
 
 <a id="node-xemlkkq"></a>
 
+###### Derivative of arctan — problem formulation: y = arctan(x)
+<sub>Đạo hàm của arctan — đặt bài toán: y = arctan(x)</sub>
+
 <p align="center"><kbd><img src="assets/nrs5obdk8z.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -416,6 +526,9 @@ differentiaion
 <br>
 
 <a id="node-nn0mqs3"></a>
+
+###### Derivative of arctan — visualizing graphs of tan(x) and arctan(x)
+<sub>Đạo hàm của arctan — trực quan hóa đồ thị tan(x) và arctan(x)</sub>
 
 <p align="center"><kbd><img src="assets/x3jlp8djqx8.png" width="80%"></kbd></p>
 
@@ -427,6 +540,9 @@ differentiaion
 <br>
 
 <a id="node-wsbai0s"></a>
+
+###### Derivative of arctan — review: derivative of tan(y)
+<sub>Đạo hàm của arctan — ôn tập: đạo hàm của hàm tan(y)</sub>
 
 <p align="center"><kbd><img src="assets/1zsqfju4uso.png" width="80%"></kbd></p>
 
@@ -446,6 +562,9 @@ differentiaion
 <br>
 
 <a id="node-scs80ld"></a>
+
+###### Derivative of arctan — applying implicit differentiation
+<sub>Đạo hàm của arctan — áp dụng đạo hàm ẩn</sub>
 
 <p align="center"><kbd><img src="assets/lze69wcinle.png" width="80%"></kbd></p>
 
@@ -477,6 +596,9 @@ differentiaion
 
 <a id="node-t6hxgf4"></a>
 
+###### Derivative of arctan — expressing y' in terms of cos²(y)
+<sub>Đạo hàm của arctan — biểu diễn y' qua cos²(y)</sub>
+
 <p align="center"><kbd><img src="assets/8rbgn0y1p0j.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -502,6 +624,9 @@ differentiaion
 
 <a id="node-9aqj5b5"></a>
 
+###### Derivative of arctan — reference right triangle setup
+<sub>Đạo hàm của arctan — thiết lập hình học với tam giác vuông</sub>
+
 <p align="center"><kbd><img src="assets/9l0o8ei5e1s.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -521,6 +646,9 @@ differentiaion
 
 <a id="node-1s1ujnm"></a>
 
+###### Derivative of arctan — computing cos²(y) geometrically
+<sub>Đạo hàm của arctan — tính cos²(y) theo hình học tam giác</sub>
+
 <p align="center"><kbd><img src="assets/v6eh98bchfk.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -534,6 +662,9 @@ differentiaion
 
 <a id="node-8pi6yn7"></a>
 
+###### Derivative of arctan — final simplified formula
+<sub>Đạo hàm của arctan — công thức rút gọn cuối cùng</sub>
+
 <p align="center"><kbd><img src="assets/gaurxpol6c9.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -543,6 +674,9 @@ differentiaion
 <br>
 
 <a id="node-ksx8u3q"></a>
+
+###### Derivative of arcsin — derivation using implicit differentiation
+<sub>Đạo hàm của arcsin — thiết lập công thức bằng đạo hàm ẩn</sub>
 
 <p align="center"><kbd><img src="assets/5ikvfs2v66a.png" width="80%"></kbd></p>
 
