@@ -3,13 +3,64 @@
 📊 **Progress:** `28` Notes | `29` Screenshots
 
 ---
-<a id="node-on6z7jc"></a>
 
-## Lec 10: Curve Sketching
+<a id="ban-do"></a>
+
+### 🗺️ Bản đồ mục này
+
+**28 note** — mục này chưa có video. Bấm tên note để nhảy tới.
+
+<details><summary>Bảng 28 note (bấm để mở)</summary>
+
+| # | Ghi chú |
+|:-:|:--|
+| | **Quadratic approximation formula** · Công thức xấp xỉ bậc hai |
+| 1 | [Quadratic approx — motivation from relativity example](#node-k4oitms)<br><sub>Xấp xỉ bậc hai — động lực từ ví dụ thuyết tương đối</sub> |
+| 2 | [Quadratic approx — general formula near zero](#node-uecr96d)<br><sub>Xấp xỉ bậc hai — công thức tổng quát gần điểm 0</sub> |
+| 3 | [Quadratic approx — justification of the 1/2 factor](#node-4mobtu4)<br><sub>Xấp xỉ bậc hai — giải thích hệ số 1/2</sub> |
+| 4 | [Quadratic approx — formulas for standard functions](#node-k0z445d)<br><sub>Xấp xỉ bậc hai — công thức cho các hàm cơ bản</sub> |
+| | **Limit of (1+1/k)^k and rate of convergence** · Giới hạn của (1+1/k)^k và tốc độ hội tụ |
+| 5 | [Limit of (1+1/k)^k — method 1: derivative definition](#node-l5e7iaw)<br><sub>Giới hạn (1+1/k)^k — cách 1: dùng định nghĩa đạo hàm</sub> |
+| 6 | [Limit of (1+1/k)^k — method 2: linear approximation](#node-ney00l9)<br><sub>Giới hạn (1+1/k)^k — cách 2: dùng xấp xỉ tuyến tính</sub> |
+| 7 | [Limit of (1+1/k)^k — validity of linear approx as k - inf](#node-thvnxi2)<br><sub>Giới hạn (1+1/k)^k — điều kiện dùng xấp xỉ tuyến tính khi k - inf</sub> |
+| 8 | [Limit of (1+1/k)^k — notion of rate of convergence](#node-up63aqz)<br><sub>Giới hạn (1+1/k)^k — khái niệm tốc độ hội tụ</sub> |
+| 9 | [Limit of (1+1/k)^k — rate of convergence via quadratic approx](#node-5emc0vf)<br><sub>Giới hạn (1+1/k)^k — tìm tốc độ hội tụ bằng xấp xỉ bậc hai</sub> |
+| | **Example — Quadratic approx of e^(-3x)(1+x)^(-1/2)** · Ví dụ — Xấp xỉ bậc hai của e^(-3x)(1+x)^(-1/2) |
+| 10 | [Example e^(-3x)(1+x)^(-1/2) — problem statement](#node-dvwukdu)<br><sub>Ví dụ e^(-3x)(1+x)^(-1/2) — đề bài</sub> |
+| 11 | [Example e^(-3x)(1+x)^(-1/2) — step 1: expanding individual factors](#node-ciyuipq)<br><sub>Ví dụ e^(-3x)(1+x)^(-1/2) — bước 1: khai triển từng thừa số</sub> |
+| 12 | [Example e^(-3x)(1+x)^(-1/2) — step 2: multiplying and truncating](#node-vfpvn74)<br><sub>Ví dụ e^(-3x)(1+x)^(-1/2) — bước 2: nhân và lược bỏ bậc cao</sub> |
+| 13 | [Example e^(-3x)(1+x)^(-1/2) — reason for dropping higher orders](#node-ls46wdu)<br><sub>Ví dụ e^(-3x)(1+x)^(-1/2) — lý do lược bỏ số hạng bậc cao</sub> |
+| 14 | [Example e^(-3x)(1+x)^(-1/2) — final simplified result](#node-1lfamkn)<br><sub>Ví dụ e^(-3x)(1+x)^(-1/2) — kết quả rút gọn cuối cùng</sub> |
+| | **Derivations of basic quadratic approximations** · Khai triển xấp xỉ bậc hai các hàm cơ bản |
+| 15 | [Basic quadratic approx — derivation for ln(1+x)](#node-6vfitph)<br><sub>Xấp xỉ bậc hai cơ bản — khai triển cho ln(1+x)</sub> |
+| 16 | [Basic quadratic approx — derivation for (1+x)^r](#node-zxbq48k)<br><sub>Xấp xỉ bậc hai cơ bản — khai triển cho (1+x)^r</sub> |
+| | **Principles of curve sketching** · Nguyên lý vẽ đồ thị hàm số |
+| 17 | [Curve sketching principles — goal and role of derivatives](#node-8i7bp7s)<br><sub>Nguyên lý vẽ đồ thị — mục tiêu và vai trò của đạo hàm</sub> |
+| 18 | [Curve sketching principles — first derivative and monotonicity](#node-4feqjg1)<br><sub>Nguyên lý vẽ đồ thị — đạo hàm bậc nhất và tính đơn điệu</sub> |
+| 19 | [Curve sketching principles — second derivative and concavity](#node-mrtpetn)<br><sub>Nguyên lý vẽ đồ thị — đạo hàm bậc hai và tính lồi lõm</sub> |
+| | **Example — Sketching f(x) = 3x - x^3** · Ví dụ — Vẽ đồ thị hàm số f(x) = 3x - x^3 |
+| 20 | [Example f(x) = 3x - x^3 — step 1: sign of f'(x)](#node-153i0jc)<br><sub>Ví dụ f(x) = 3x - x^3 — bước 1: xét dấu của f'(x)</sub> |
+| 21 | [Example f(x) = 3x - x^3 — step 2: identifying turning points](#node-xwe3zhk)<br><sub>Ví dụ f(x) = 3x - x^3 — bước 2: xác định điểm đổi chiều</sub> |
+| 22 | [Example f(x) = 3x - x^3 — critical points and values](#node-vao93gk)<br><sub>Ví dụ f(x) = 3x - x^3 — điểm tới hạn và giá trị tới hạn</sub> |
+| 23 | [Example f(x) = 3x - x^3 — step 3: plotting local extrema](#node-qn9zov6)<br><sub>Ví dụ f(x) = 3x - x^3 — bước 3: vẽ các điểm cực trị cục bộ</sub> |
+| 24 | [Example f(x) = 3x - x^3 — step 4: symmetry and origin](#node-jcvkes2)<br><sub>Ví dụ f(x) = 3x - x^3 — bước 4: tính đối xứng và gốc tọa độ</sub> |
+| 25 | [Example f(x) = 3x - x^3 — step 5: limits at infinity](#node-t1kvbya)<br><sub>Ví dụ f(x) = 3x - x^3 — bước 5: giới hạn tại vô cực</sub> |
+| 26 | [Example f(x) = 3x - x^3 — step 6: sketching the tails](#node-lrvvmvq)<br><sub>Ví dụ f(x) = 3x - x^3 — bước 6: phác thảo hai nhánh vô cực</sub> |
+| 27 | [Example f(x) = 3x - x^3 — step 7: concavity and inflection](#node-ingmi6y)<br><sub>Ví dụ f(x) = 3x - x^3 — bước 7: độ lồi lõm và điểm uốn</sub> |
+| 28 | [Example f(x) = 3x - x^3 — step 8: complete sketched graph](#node-jyzmts4)<br><sub>Ví dụ f(x) = 3x - x^3 — bước 8: đồ thị hoàn chỉnh</sub> |
+
+</details>
+
+---
+
+<a id="node-on6z7jc"></a>
 
 <br>
 
 <a id="node-k4oitms"></a>
+
+## Quadratic approx — motivation from relativity example
+<sub>Xấp xỉ bậc hai — động lực từ ví dụ thuyết tương đối</sub>
 
 <p align="center"><kbd><img src="assets/m766t5etzhp.png" width="80%"></kbd></p>
 
@@ -39,6 +90,9 @@
 
 <a id="node-uecr96d"></a>
 
+### Quadratic approx — general formula near zero
+<sub>Xấp xỉ bậc hai — công thức tổng quát gần điểm 0</sub>
+
 <p align="center"><kbd><img src="assets/ngl8pmzwzx.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -57,6 +111,9 @@
 <br>
 
 <a id="node-4mobtu4"></a>
+
+#### Quadratic approx — justification of the 1/2 factor
+<sub>Xấp xỉ bậc hai — giải thích hệ số 1/2</sub>
 
 <p align="center"><kbd><img src="assets/vggnymlc3po.png" width="80%"></kbd></p>
 
@@ -82,6 +139,9 @@
 
 <a id="node-k0z445d"></a>
 
+##### Quadratic approx — formulas for standard functions
+<sub>Xấp xỉ bậc hai — công thức cho các hàm cơ bản</sub>
+
 <p align="center"><kbd><img src="assets/6jwd7jmtvdo.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -91,6 +151,9 @@
 <br>
 
 <a id="node-l5e7iaw"></a>
+
+###### Limit of (1+1/k)^k — method 1: derivative definition
+<sub>Giới hạn (1+1/k)^k — cách 1: dùng định nghĩa đạo hàm</sub>
 
 <p align="center"><kbd><img src="assets/ymz59hc28h.png" width="80%"></kbd></p>
 
@@ -112,7 +175,7 @@
 >
 >
 >
-> - Ta sẽ đặt 1/k = ∆x, thì khi k -> inf, ∆x sẽ -> 0.
+> \- Ta sẽ đặt 1/k = ∆x, thì khi k -> inf, ∆x sẽ -> 0.
 >
 >
 >
@@ -120,7 +183,7 @@
 >
 >
 >
-> - Trừ đi cho 0 = ln(1) (ta nhớ e^0 = 1, nên ln(e^0) = ln(1) <=> 
+> \- Trừ đi cho 0 = ln(1) (ta nhớ e^0 = 1, nên ln(e^0) = ln(1) <=> 
 > 0*ln(e) = ln(1) <=> 0 = ln(1)):
 >
 >
@@ -145,6 +208,9 @@
 
 <a id="node-ney00l9"></a>
 
+###### Limit of (1+1/k)^k — method 2: linear approximation
+<sub>Giới hạn (1+1/k)^k — cách 2: dùng xấp xỉ tuyến tính</sub>
+
 <p align="center"><kbd><img src="assets/ao70p02zf4l.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -163,6 +229,9 @@
 <br>
 
 <a id="node-thvnxi2"></a>
+
+###### Limit of (1+1/k)^k — validity of linear approx as k - inf
+<sub>Giới hạn (1+1/k)^k — điều kiện dùng xấp xỉ tuyến tính khi k - inf</sub>
 
 <p align="center"><kbd><img src="assets/k06g1knimwr.png" width="80%"></kbd></p>
 
@@ -183,6 +252,9 @@
 
 <a id="node-up63aqz"></a>
 
+###### Limit of (1+1/k)^k — notion of rate of convergence
+<sub>Giới hạn (1+1/k)^k — khái niệm tốc độ hội tụ</sub>
+
 <p align="center"><kbd><img src="assets/zk69t6gup6.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -195,6 +267,9 @@
 <br>
 
 <a id="node-5emc0vf"></a>
+
+###### Limit of (1+1/k)^k — rate of convergence via quadratic approx
+<sub>Giới hạn (1+1/k)^k — tìm tốc độ hội tụ bằng xấp xỉ bậc hai</sub>
 
 <p align="center"><kbd><img src="assets/fk6s7h9pev6.png" width="80%"></kbd></p>
 
@@ -209,6 +284,9 @@
 
 <a id="node-dvwukdu"></a>
 
+###### Example e^(-3x)(1+x)^(-1/2) — problem statement
+<sub>Ví dụ e^(-3x)(1+x)^(-1/2) — đề bài</sub>
+
 <p align="center"><kbd><img src="assets/mln3nxf4mtr.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -218,6 +296,9 @@
 <br>
 
 <a id="node-ciyuipq"></a>
+
+###### Example e^(-3x)(1+x)^(-1/2) — step 1: expanding individual factors
+<sub>Ví dụ e^(-3x)(1+x)^(-1/2) — bước 1: khai triển từng thừa số</sub>
 
 <p align="center"><kbd><img src="assets/6r3vpood1n.png" width="80%"></kbd></p>
 
@@ -274,6 +355,9 @@
 
 <a id="node-vfpvn74"></a>
 
+###### Example e^(-3x)(1+x)^(-1/2) — step 2: multiplying and truncating
+<sub>Ví dụ e^(-3x)(1+x)^(-1/2) — bước 2: nhân và lược bỏ bậc cao</sub>
+
 <p align="center"><kbd><img src="assets/zy7kvayand.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -285,6 +369,9 @@
 <br>
 
 <a id="node-ls46wdu"></a>
+
+###### Example e^(-3x)(1+x)^(-1/2) — reason for dropping higher orders
+<sub>Ví dụ e^(-3x)(1+x)^(-1/2) — lý do lược bỏ số hạng bậc cao</sub>
 
 <p align="center"><kbd><img src="assets/tpgxt8qvus.png" width="80%"></kbd></p>
 
@@ -307,6 +394,9 @@
 
 <a id="node-1lfamkn"></a>
 
+###### Example e^(-3x)(1+x)^(-1/2) — final simplified result
+<sub>Ví dụ e^(-3x)(1+x)^(-1/2) — kết quả rút gọn cuối cùng</sub>
+
 <p align="center"><kbd><img src="assets/qj60dtixsti.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -320,6 +410,9 @@
 <br>
 
 <a id="node-6vfitph"></a>
+
+###### Basic quadratic approx — derivation for ln(1+x)
+<sub>Xấp xỉ bậc hai cơ bản — khai triển cho ln(1+x)</sub>
 
 <p align="center"><kbd><img src="assets/y28bm7dkue.png" width="80%"></kbd></p>
 
@@ -345,6 +438,9 @@
 
 <a id="node-zxbq48k"></a>
 
+###### Basic quadratic approx — derivation for (1+x)^r
+<sub>Xấp xỉ bậc hai cơ bản — khai triển cho (1+x)^r</sub>
+
 <p align="center"><kbd><img src="assets/zmq9lwn2f6.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -354,6 +450,9 @@
 <br>
 
 <a id="node-8i7bp7s"></a>
+
+###### Curve sketching principles — goal and role of derivatives
+<sub>Nguyên lý vẽ đồ thị — mục tiêu và vai trò của đạo hàm</sub>
 
 <p align="center"><kbd><img src="assets/wi43ua9fda8.png" width="80%"></kbd></p>
 
@@ -369,6 +468,9 @@
 
 <a id="node-4feqjg1"></a>
 
+###### Curve sketching principles — first derivative and monotonicity
+<sub>Nguyên lý vẽ đồ thị — đạo hàm bậc nhất và tính đơn điệu</sub>
+
 <p align="center"><kbd><img src="assets/4byn4f642cp.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -380,6 +482,9 @@
 <br>
 
 <a id="node-mrtpetn"></a>
+
+###### Curve sketching principles — second derivative and concavity
+<sub>Nguyên lý vẽ đồ thị — đạo hàm bậc hai và tính lồi lõm</sub>
 
 <p align="center"><kbd><img src="assets/loec6he2yj.png" width="80%"></kbd></p>
 
@@ -397,6 +502,9 @@
 <br>
 
 <a id="node-153i0jc"></a>
+
+###### Example f(x) = 3x - x^3 — step 1: sign of f'(x)
+<sub>Ví dụ f(x) = 3x - x^3 — bước 1: xét dấu của f'(x)</sub>
 
 <p align="center"><kbd><img src="assets/qw6loweypt.png" width="80%"></kbd></p>
 
@@ -419,6 +527,9 @@
 
 <a id="node-xwe3zhk"></a>
 
+###### Example f(x) = 3x - x^3 — step 2: identifying turning points
+<sub>Ví dụ f(x) = 3x - x^3 — bước 2: xác định điểm đổi chiều</sub>
+
 <p align="center"><kbd><img src="assets/6swicpo20ro.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -429,6 +540,9 @@
 <br>
 
 <a id="node-vao93gk"></a>
+
+###### Example f(x) = 3x - x^3 — critical points and values
+<sub>Ví dụ f(x) = 3x - x^3 — điểm tới hạn và giá trị tới hạn</sub>
 
 <p align="center"><kbd><img src="assets/u6aj01ibdz.png" width="80%"></kbd></p>
 
@@ -444,6 +558,9 @@
 <br>
 
 <a id="node-qn9zov6"></a>
+
+###### Example f(x) = 3x - x^3 — step 3: plotting local extrema
+<sub>Ví dụ f(x) = 3x - x^3 — bước 3: vẽ các điểm cực trị cục bộ</sub>
 
 <p align="center"><kbd><img src="assets/t24x07vfdrf.png" width="80%"></kbd></p>
 
@@ -465,6 +582,9 @@
 
 <a id="node-jcvkes2"></a>
 
+###### Example f(x) = 3x - x^3 — step 4: symmetry and origin
+<sub>Ví dụ f(x) = 3x - x^3 — bước 4: tính đối xứng và gốc tọa độ</sub>
+
 <p align="center"><kbd><img src="assets/u7oq0j8t1q.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -475,6 +595,9 @@
 <br>
 
 <a id="node-t1kvbya"></a>
+
+###### Example f(x) = 3x - x^3 — step 5: limits at infinity
+<sub>Ví dụ f(x) = 3x - x^3 — bước 5: giới hạn tại vô cực</sub>
 
 <p align="center"><kbd><img src="assets/w8pnjbkx74i.png" width="80%"></kbd></p>
 
@@ -491,6 +614,9 @@
 
 <a id="node-lrvvmvq"></a>
 
+###### Example f(x) = 3x - x^3 — step 6: sketching the tails
+<sub>Ví dụ f(x) = 3x - x^3 — bước 6: phác thảo hai nhánh vô cực</sub>
+
 <p align="center"><kbd><img src="assets/k78k9jua8o9.png" width="80%"></kbd></p>
 
 > [!NOTE]
@@ -500,6 +626,9 @@
 <br>
 
 <a id="node-ingmi6y"></a>
+
+###### Example f(x) = 3x - x^3 — step 7: concavity and inflection
+<sub>Ví dụ f(x) = 3x - x^3 — bước 7: độ lồi lõm và điểm uốn</sub>
 
 <p align="center"><kbd><img src="assets/qyyw18xjr2.png" width="80%"></kbd></p>
 
@@ -511,6 +640,9 @@
 <br>
 
 <a id="node-jyzmts4"></a>
+
+###### Example f(x) = 3x - x^3 — step 8: complete sketched graph
+<sub>Ví dụ f(x) = 3x - x^3 — bước 8: đồ thị hoàn chỉnh</sub>
 
 <p align="center"><kbd><img src="assets/oh98jr6l9gf.png" width="80%"></kbd></p>
 
