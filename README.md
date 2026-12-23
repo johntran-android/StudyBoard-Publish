@@ -155,6 +155,7 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 `317 notes · 331 screenshots · 12 sections`
 
 > A comprehensive set of study notes for MIT 18.01 Single Variable Calculus, covering core topics from limits and derivatives to practical applications such as optimization, curve sketching, and approximation methods.
+> 
 > Tập hợp chi tiết các ghi chép học tập cho khóa học Giải tích một biến MIT 18.01, bao gồm các chủ đề cốt lõi từ giới hạn, đạo hàm cho đến các ứng dụng thực tế như tối ưu hóa, khảo sát hàm số và các phương pháp xấp xỉ.
 
 <details open>
@@ -162,18 +163,18 @@ Repository này vì vậy chủ yếu là một **learning log** — dấu vết
 
 | Section | Notes | Screenshots |
 |---|---:|---:|
-| [Lec 10: Curve Sketching](a0_mit1801/lec_10_curve_sketching.md) | 28 | 29 |
-| [Lec 11: Max-min](a0_mit1801/lec_11_max_min.md) | 29 | 30 |
-| [Lec 12: Related Rates](a0_mit1801/lec_12_related_rates.md) | 24 | 25 |
-| [Lec 13: Newton's Method](a0_mit1801/lec_13_newtons_method.md) | 26 | 28 |
-| [Lec 14: Mean](a0_mit1801/lec_14_mean_value_theorem.md) | 24 | 24 |
 | [Lec 1: Rate Of Change](a0_mit1801/lec_1_rate_of_change.md) | 24 | 26 |
 | [Lec 2: Limits](a0_mit1801/lec_2_limits.md) | 28 | 30 |
 | [Lec 3: Derivatives](a0_mit1801/lec_3_derivatives.md) | 21 | 22 |
 | [Lec 4: Chain Rule](a0_mit1801/lec_4_chain_rule.md) | 21 | 22 |
-| [Lec 5: Implicit](a0_mit1801/lec_5_implicit_differentiaion.md) | 29 | 30 |
-| [Lec 6: Exponential &](a0_mit1801/lec_6_exponential_log.md) | 36 | 37 |
-| [Lec 9: Linear And Quadratic](a0_mit1801/lec_9_linear_and_quadratic_approximations.md) | 27 | 28 |
+| [Lec 5: Implicit Differentiaion](a0_mit1801/lec_5_implicit_differentiaion.md) | 29 | 30 |
+| [Lec 6: Exponential & Log](a0_mit1801/lec_6_exponential_log.md) | 36 | 37 |
+| [Lec 9: Linear And Quadratic Approximations](a0_mit1801/lec_9_linear_and_quadratic_approximations.md) | 27 | 28 |
+| [Lec 10: Curve Sketching](a0_mit1801/lec_10_curve_sketching.md) | 28 | 29 |
+| [Lec 11: Max-min](a0_mit1801/lec_11_max_min.md) | 29 | 30 |
+| [Lec 12: Related Rates](a0_mit1801/lec_12_related_rates.md) | 24 | 25 |
+| [Lec 13: Newton's Method](a0_mit1801/lec_13_newtons_method.md) | 26 | 28 |
+| [Lec 14: Mean Value Theorem](a0_mit1801/lec_14_mean_value_theorem.md) | 24 | 24 |
 
 </details>
 
