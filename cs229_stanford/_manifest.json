@@ -1,6 +1,6 @@
 {
   "title": "CS229_Stanford",
-  "publishedAt": 1798010624052,
+  "publishedAt": 1798074852027,
   "sections": [
     {
       "title": "📋 Overview",
@@ -17,19 +17,29 @@
     {
       "title": "2 Classification and logistic regression",
       "path": "cs229_stanford/2_classification_and_logistic_regression.md",
-      "noteCount": 2,
-      "imageCount": 11
+      "noteCount": 4,
+      "imageCount": 21
     },
     {
       "title": "Ps1",
       "path": "cs229_stanford/ps1.md",
       "noteCount": 1,
-      "imageCount": 3
+      "imageCount": 4
     }
   ],
-  "totalNotes": 13,
-  "totalImages": 48,
+  "totalNotes": 15,
+  "totalImages": 59,
   "videos": [
+    {
+      "id": "u9ZkgPTCV8Y",
+      "title": "Làm sao dùng phương pháp Newton tối đa hoá hàm log-likelihood?",
+      "uploadedAt": 1798072879549,
+      "at": [
+        "Section 2.3 Newton's Method",
+        "2.1 Logistic regression",
+        "2 Classification and logistic regression"
+      ]
+    },
     {
       "id": "G3GpchlN0EI",
       "title": "Làm sao chứng minh hàm loss của Logistic Regression là hàm lồi?",
